@@ -864,6 +864,8 @@ window.MedBillScene3D = (() => {
   /* ---------- beats ---------- */
   const KEYS = ['px', 'py', 'pz', 'tx', 'ty', 'tz', 'span', 'look', 'lean', 'side', 'tilt', 'phone', 'blur'];
   const view = (px, py, pz, tx, ty, tz, span) => ({ px, py, pz, tx, ty, tz, span });
+  /* opening view, used only while the story says the hero is on screen (lens.open, 1 at the top, 0 once the first beat starts) */
+  const OPEN = { tall: view(0.08, 2.62, 2.35, -0.03, 1.16, 0.5), wide: view(0.08, 2.42, 2.35, -0.02, 1.18, 0.48) };
   const BEATS = [ // span is the height in metres seen at the target
     { tall: view(0.13, 1.95, 3.6, 0.072, 1.41, 0.1, 2.52), wide: view(0.12, 1.8, 3.2, 0.02, 1.45, 0.1, 1.5), look: 0.55, lean: 0, side: 0, tilt: 0.02, phone: 0, blur: 0.8 },
     { tall: view(0.14, 1.82, 2.2, -0.015, 1.32, 0.25, 1.44), wide: view(0.3, 1.72, 2.0, 0.06, 1.36, 0.2, 0.95), look: 1, lean: 0.75, side: -0.05, tilt: 0.04, phone: 0, blur: 1.3 },
@@ -905,9 +907,17 @@ window.MedBillScene3D = (() => {
   function pass(material, from, to) { quad.mesh.material = material; material.uniforms.map.value = from.texture; renderer.setRenderTarget(to); renderer.render(quadScene, quadCam); }
   function draw() {
     const s = state;
-    camera.position.set(s.px, s.py, s.pz); camera.lookAt(s.tx, s.ty, s.tz);
-    camera.fov = 2 * Math.atan(s.span / 2 / camera.position.distanceTo(V(s.tx, s.ty, s.tz))) * 180 / Math.PI;
-    if (lens) camera.fov = 2 * Math.atan(lens.span / camera.aspect / 2 / camera.position.distanceTo(V(s.tx, s.ty, s.tz))) * 180 / Math.PI;
+    let px = s.px, py = s.py, pz = s.pz, tx = s.tx, ty = s.ty, tz = s.tz;
+    const open = lens && lens.open > 0 ? Math.min(1, lens.open) : 0; // missing or NaN means the normal beat camera
+    if (open) { // blend from the overhead opening view back to the beat camera as the hero scrolls away
+      const w = smooth(aspect, 0.55, 1.35), e = open * open * (3 - 2 * open);
+      const o = (n) => mix(OPEN.tall[n], OPEN.wide[n], w);
+      px = mix(px, o('px'), e); py = mix(py, o('py'), e); pz = mix(pz, o('pz'), e);
+      tx = mix(tx, o('tx'), e); ty = mix(ty, o('ty'), e); tz = mix(tz, o('tz'), e);
+    }
+    camera.position.set(px, py, pz); camera.lookAt(tx, ty, tz);
+    camera.fov = 2 * Math.atan(s.span / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
+    if (lens) camera.fov = 2 * Math.atan(lens.span / camera.aspect / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
     if (shift) shift(camera);
     camera.updateProjectionMatrix(); camera.updateMatrixWorld();
     if (lens) { // moved in the projection, so the perspective stays natural
