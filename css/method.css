@@ -25,17 +25,17 @@
 .drawer.d1 { background: #0b2a27; color: #eef4f2; box-shadow: 0 2px 0 #00806b; }
 .drawer.d1 span { color: #a9cbc4; }
 
-.v-harness { justify-items: center; text-align: center; }
-.v-harness .q { display: flex; align-items: center; justify-content: center; gap: 12px; }
-.v-harness .q code { padding: 9px 16px; border-radius: 9px; background: #fff; font-weight: 600; font-size: 1.1rem; }
-.v-harness .q i { font-style: normal; color: var(--dim); }
-.v-harness .pipe { width: 3px; height: 40px; margin: 8px auto; background: linear-gradient(#00806b 50%, transparent 50%) 0 0 / 3px 12px; animation: flow .7s linear infinite; }
+.v-lookup { justify-items: center; text-align: center; }
+.v-lookup .q { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.v-lookup .q code { padding: 9px 16px; border-radius: 9px; background: #fff; font-weight: 600; font-size: 1.1rem; }
+.v-lookup .q i { font-style: normal; color: var(--dim); }
+.v-lookup .pipe { width: 3px; height: 40px; margin: 8px auto; background: linear-gradient(#00806b 50%, transparent 50%) 0 0 / 3px 12px; animation: flow .7s linear infinite; }
 @keyframes flow { to { background-position: 0 12px; } }
-.v-harness .box { padding: 24px 44px; border-radius: 16px; background: #0b2a27; color: #eef4f2; box-shadow: 0 0 0 6px rgb(0 128 107 / .16); }
-.v-harness .box b { display: block; font: 700 1.5rem var(--display); }
-.v-harness .box span { font-size: .9rem; color: #a9cbc4; }
-.v-harness .a { max-width: 340px; margin: 0 auto; padding: 16px 20px; border-radius: 12px; background: #fff; box-shadow: inset 0 0 0 2px var(--bad); font-size: .92rem; line-height: 1.4; }
-.v-harness .a b { display: block; color: var(--bad); font-size: 1.05rem; }
+.v-lookup .box { padding: 24px 44px; border-radius: 16px; background: #0b2a27; color: #eef4f2; box-shadow: 0 0 0 6px rgb(0 128 107 / .16); }
+.v-lookup .box b { display: block; font: 700 1.5rem var(--display); }
+.v-lookup .box span { font-size: .9rem; color: #a9cbc4; }
+.v-lookup .a { max-width: 340px; margin: 0 auto; padding: 16px 20px; border-radius: 12px; background: #fff; box-shadow: inset 0 0 0 2px var(--bad); font-size: .92rem; line-height: 1.4; }
+.v-lookup .a b { display: block; color: var(--bad); font-size: 1.05rem; }
 
 .v-docs { display: grid; grid-template-columns: repeat(2, minmax(0, 190px)); gap: 16px; justify-content: center; }
 .doc { min-height: 178px; padding: 16px; background: #fff; border-radius: 4px; box-shadow: 0 10px 26px rgb(30 70 65 / .14); border-top: 5px solid #cb2f2a; line-height: 1.3; transition: transform .7s var(--ease); }

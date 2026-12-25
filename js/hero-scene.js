@@ -6,12 +6,12 @@
   const ROW_TOP = 0.95, ROW_H = 0.33, ROW_GAP = 0.115;
   const ROWS = [
     { code: "70450", text: "CT scan of the head", amt: "$429.02" },
-    { code: "70450", text: "CT scan of the head", amt: "$429.02", tag: ["Duplicate", "70450 posted twice"] },
-    { code: "73562 RT", text: "Knee x-ray, 3 pictures", amt: "$367.86" },
-    { code: "73560 59", text: "Knee x-ray, 1 or 2", amt: "$287.42", tag: ["Unbundled NCCI", "73560 is part of 73562"] },
-    { code: "29881 RT", text: "Knee scope, trimming", amt: "$18,415.87", tag: ["Extreme Markup", "5.51x Medicare"] },
-    { code: "99222", text: "Hospital care, day 1", amt: "$422.60", tag: ["No Surprises Act", "$240.95 over the limit"] },
-    { code: "Income", text: "3 people, $41,500", amt: "Self-pay", tag: ["IRS 501(r) Charity Care", "151.90% of poverty level"] },
+    { code: "70450", text: "CT scan of the head", amt: "$429.02", tag: ["Billed twice", "one scan, two charges"] },
+    { code: "73562 RT", text: "Knee X-ray, 3 pictures", amt: "$367.86" },
+    { code: "73560 59", text: "Knee X-ray, 1 or 2", amt: "$287.42", tag: ["One job, split in two", "part of the X-ray above"] },
+    { code: "29881 RT", text: "Knee scope, trimming", amt: "$18,415.87", tag: ["Extreme markup", "5.51x Medicare's price"] },
+    { code: "99222", text: "Hospital care, day 1", amt: "$422.60", tag: ["Surprise doctor bill", "$240.95 over the limit"] },
+    { code: "Income", text: "3 people, $41,500", amt: "Uninsured", tag: ["Charity care missed", "low family income"] },
   ];
   const rowY = (i) => ROW_TOP + i * (ROW_H + ROW_GAP);   // distance from the top edge
 
@@ -25,7 +25,7 @@
     if (part === "sheet") {
       g.fillStyle = base; g.fillRect(0, 0, c.width, c.height);
       g.fillStyle = ink; g.font = '700 62px "Bricolage", sans-serif'; g.fillText("Itemized statement", L, y(0.38));
-      g.fillStyle = dim; g.font = '400 30px "Plex Mono", monospace'; g.fillText("Synthetic test bill", L, y(0.54));
+      g.fillStyle = dim; g.font = '400 30px "Plex Mono", monospace'; g.fillText("Made-up test bill", L, y(0.54));
       g.fillStyle = film ? "#4f9a8d" : "#cb2f2a"; g.fillRect(L, y(0.68), R - L, 5);
       g.font = '600 26px "Plex Mono", monospace'; g.fillStyle = dim;
       g.fillText("CODE", L + 16, y(0.85)); g.fillText("SERVICE", L + 270, y(0.85)); g.textAlign = "right"; g.fillText("CHARGE", R - 16, y(0.85)); g.textAlign = "left";
@@ -108,7 +108,7 @@
       return { g, tag, at: (top + ROW_H / 2) / H, lift: 0 };
     });
 
-    const backs = [["Explanation of Benefits", "Insurer", "#00806b", 1], ["Doctor bill", "CMS-1500 style", "#c26a14", 2]].map(([a, b, c, k]) => {
+    const backs = [["Explanation of Benefits", "From your insurer", "#00806b", 1], ["Doctor bill", "A separate bill", "#c26a14", 2]].map(([a, b, c, k]) => {
       const m = new T.Mesh(new T.PlaneGeometry(W, H), new T.MeshBasicMaterial({ map: tex(backSheet(a, b, c)), color: k === 1 ? 0xa9bcb8 : 0x7d9290, side: T.DoubleSide }));
       bill.add(m);
       return { m, k };

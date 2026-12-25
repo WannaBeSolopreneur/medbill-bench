@@ -1,0 +1,70 @@
+/* What the traps are and why they happen, plus the step-by-step summary above the score tabs. */
+.why { --bg: #dce7e3; --dim: #485b60; }
+.why h4, .steps-card h4 { margin: 0; font: 650 1.16rem/1.25 var(--display); letter-spacing: -.01em; }
+.part { font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.025em; }
+.part-sub { margin-top: 6px; color: var(--dim); }
+
+/* Cause on the left, the traps it leads to on the right */
+.causes { margin-top: 20px; }
+.causes li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 3fr); gap: 10px 36px; padding: 22px 0; border-top: 1px solid #b4c7c1; }
+.causes p { max-width: 58ch; text-wrap: pretty; }
+.leads { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding-left: 18px; border-left: 3px solid var(--bad); }
+.leads span { font-size: .84rem; color: var(--dim); }
+.leads a { padding: 3px 0; font-weight: 600; color: #a8231f; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+.blind { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 5fr); gap: 28px 36px; align-items: center; margin: 32px 0 clamp(56px, 7vw, 84px); padding: clamp(22px, 3vw, 38px); border-radius: 18px; }
+.blind p { margin-top: 10px; color: var(--dim); }
+.blind dl { margin: 0; display: grid; gap: 14px; }
+.blind dl div { padding-left: 16px; border-left: 2px dashed #5d8580; }
+.blind dt { font-weight: 600; }
+.blind dd { margin: 0; font-size: .92rem; color: var(--dim); }
+
+.kinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+.kind { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 20px; padding: 22px; border-radius: 16px; background: var(--panel); scroll-margin-top: 84px; }
+.kind .sheet { border: 1px solid var(--line); min-height: 158px; }
+.kind:target { box-shadow: 0 0 0 3px var(--check); }
+.kind p, .also p { margin-top: 8px; font-size: .98rem; text-wrap: pretty; }
+.miss { padding-top: 10px; color: var(--dim); }
+.miss b { display: block; font-size: .88rem; color: var(--ink); }
+.more { display: inline-block; margin-top: 10px; padding: 4px 0; font-weight: 600; color: #00695a; text-underline-offset: 4px; }
+
+.kinds-note { margin-top: 20px; }
+.also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-top: 40px; padding-top: 28px; border-top: 1px solid #b4c7c1; }
+.also p { max-width: 62ch; }
+
+/* Step-by-step summary */
+.steps-card { margin-bottom: 44px; }
+.steps { margin: 0; table-layout: fixed; }
+.steps th, .steps td { white-space: normal; vertical-align: top; padding: 14px 18px 14px 0; line-height: 1.35; }
+.steps thead th { font-size: .88rem; vertical-align: bottom; }
+.steps th:first-child { width: 34%; }
+.steps tbody tr:last-child > * { border-bottom: 0; padding-bottom: 0; }
+.steps th b { display: block; color: var(--ink); font: 650 1.05rem/1.25 var(--display); }
+.steps th small { display: block; margin-top: 4px; font-size: .86rem; font-weight: 400; }
+.steps td { font: 700 1.5rem/1.2 var(--display); letter-spacing: -.02em; }
+.steps .g0 { color: #9a4f08; } .steps .g1 { color: #00695a; } .steps .g2 { color: var(--bad); }
+.steps .say { font: 400 .96rem/1.5 var(--body); letter-spacing: 0; color: var(--dim); }
+
+.aside { margin-top: 28px; }
+.aside h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.025em; }
+.aside p { margin-top: 8px; color: var(--dim); }
+
+@media (max-width: 900px) {
+  .causes li { grid-template-columns: minmax(0, 1fr); }
+  .causes .leads { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin-top: 4px; padding-left: 14px; }
+  .blind { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .kinds, .also { grid-template-columns: minmax(0, 1fr); }
+  .kind { padding: 18px; }
+  .kind .sheet { min-height: 0; }
+  .steps, .steps tbody, .steps tr, .steps th, .steps td { display: block; width: auto; }
+  .steps th:first-child { width: auto; }
+  .steps thead { display: none; }
+  .steps tr { padding: 18px 0; border-top: 1px solid var(--line); }
+  .steps th, .steps td, .steps tbody tr:last-child > * { padding: 0; border: 0; }
+  .steps td { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 10px; font-size: 1.2rem; white-space: nowrap; }
+  .steps td::before { content: attr(data-group); font: 400 .9rem/1.35 var(--body); letter-spacing: 0; color: var(--dim); white-space: normal; }
+  .steps .say { display: block; white-space: normal; }
+  .steps .say::before { content: none; }
+}
