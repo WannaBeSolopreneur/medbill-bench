@@ -41,3 +41,16 @@ Thumbs.db
 
 # Saved CMS manual copy (contains HCPCS/CPT descriptor tables)
 data/raw_v3fix/cms_manual_ch4/
+
+# Site: the 3D model for the landing page is committed (overrides models/ above)
+!site/models/
+
+# Site scratch, previews and copy edit drafts
+copy-edit*/
+site/previews/*/
+site/v2-preview*
+site/v2-3d-lab*
+site/preview-story/
+site/story-preview.html
+site/trap1-preview.html
+site/hayden-3d-mockup.html
