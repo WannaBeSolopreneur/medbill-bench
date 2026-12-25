@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedBill Bench | Fight unfair US medical bills</title>
+<meta name="description" content="An open-source benchmark for AI that audits US medical bills. The goal is a small model on your phone, backed by real CMS Medicare tables, with no health data sent to the cloud.">
+<meta name="theme-color" content="#0b1518">
+<meta property="og:title" content="MedBill Bench">
+<meta property="og:description" content="Fight unfair US medical bills with 100% open-source, on-device AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1518'/%3E%3Cpath d='M9 6h14v20H9z' fill='%23eef4f2'/%3E%3Cpath d='M5 17h22' stroke='%2334d6b4' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/leaderboard.css">
+<link rel="stylesheet" href="css/traps.css">
+<link rel="stylesheet" href="css/method.css">
+<script>document.documentElement.className = "js"</script>
+<script defer src="js/leaderboard.fallback.js"></script>
+<script defer src="js/util.js"></script>
+<script defer src="js/hero-scene.js"></script>
+<script defer src="js/leaderboard.js"></script>
+<script defer src="js/trap-data.js"></script>
+<script defer src="js/traps.js"></script>
+<script defer src="js/method.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top"><i class="brand-mark" aria-hidden="true"></i>MedBill Bench</a>
+  <nav aria-label="Main">
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#traps">Bill traps</a>
+    <a href="#method">How it works</a>
+    <a href="#start">Quick start</a>
+  </nav>
+  <a class="btn btn-small" href="https://github.com/WannaBeSolopreneur/medbill-bench">GitHub</a>
+</header>
+
+<main id="main">
+
+<!-- 1. Hero -->
+<section class="hero film" id="top">
+  <div class="hero-copy">
+    <h1>Fight unfair US medical bills.</h1>
+    <p class="lede">With 100% open-source, on-device AI. Private health data stays on your phone, backed by real US CMS Medicare tables.</p>
+    <p class="hero-sub">MedBill Bench is the open test that shows if it works.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="#leaderboard">Explore Leaderboard</a>
+      <a class="btn" href="#traps">Inspect a Bill Trap</a>
+      <a class="btn btn-text" href="https://github.com/WannaBeSolopreneur/medbill-bench">GitHub Repo</a>
+    </div>
+    <ul class="pills">
+      <li><b>4.5M+</b><span>NCCI edits</span></li>
+      <li><b>5,435</b><span>US hospitals</span></li>
+      <li class="is-goal"><b>100%</b><span>on-device <em>goal</em></span></li>
+      <li class="is-goal"><b>0</b><span>data sent to the cloud <em>goal</em></span></li>
+    </ul>
+  </div>
+
+  <div class="scanner" id="scanner">
+    <div class="scanner-gl" id="scanner-gl" role="img" aria-label="A 3D hospital bill. A light sweeps down it and marks five traps: a duplicate, an unbundled code, an extreme markup, a No Surprises Act problem and missed charity care."></div>
+    <div class="scanner-tags" id="scanner-tags" aria-hidden="true"></div>
+
+    <div class="static-bill" id="static-bill">
+      <div class="sb-head"><b>Itemized statement</b><span>Synthetic</span></div>
+      <ol>
+        <li><code>70450</code><span>CT scan of the head without contrast dye</span><b>$429.02</b></li>
+        <li class="bad"><code>70450</code><span>CT scan of the head without contrast dye</span><b>$429.02</b><em>Duplicate</em></li>
+        <li><code>73562 RT</code><span>X-ray of the knee, 3 pictures</span><b>$367.86</b></li>
+        <li class="bad"><code>73560 59 RT</code><span>X-ray of the knee, 1 or 2 pictures</span><b>$287.42</b><em>Unbundled NCCI</em></li>
+        <li class="bad"><code>29881 RT</code><span>Knee scope with trimming of one meniscus</span><b>$18,415.87</b><em>Extreme Markup</em></li>
+        <li class="bad"><code>99222</code><span>Hospital care, first day, level 2</span><b>$422.60</b><em>No Surprises Act</em></li>
+        <li class="bad"><code>Income</code><span>Household of 3, $41,500</span><b>151.90% FPL</b><em>IRS 501(r) Charity Care</em></li>
+      </ol>
+    </div>
+
+    <div class="scanner-foot">
+      <span>Rows come from 4 synthetic test bills.</span>
+      <button type="button" id="scan-toggle" hidden>Pause scan</button>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Leaderboard -->
+<section class="paper section" id="leaderboard">
+  <div class="wrap">
+    <div class="head">
+      <h2>CMS tools beat guessing.</h2>
+      <p>Every top model caught more traps once it could look up the real CMS tables. Next question: can a phone-sized model do it too?</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Benchmark versions" id="lb-tabs">
+      <button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="true"><b>v2 Hard Mode</b><span>40 cases</span></button>
+      <button role="tab" id="tab-v3" aria-controls="panel-v3" aria-selected="false" tabindex="-1"><b>v3 Harness-Breaker</b><span>30 cases</span></button>
+      <button role="tab" id="tab-dispute" aria-controls="panel-dispute" aria-selected="false" tabindex="-1"><b>Dispute Coach</b><span>20 scenarios</span></button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-v2" aria-labelledby="tab-v2" tabindex="0"></div>
+    <div class="panel" role="tabpanel" id="panel-v3" aria-labelledby="tab-v3" tabindex="0" hidden></div>
+    <div class="panel" role="tabpanel" id="panel-dispute" aria-labelledby="tab-dispute" tabindex="0" hidden></div>
+    <noscript><p class="note">Turn on JavaScript to see the charts. The same numbers are in <a href="data/leaderboard.json">data/leaderboard.json</a>.</p></noscript>
+  </div>
+</section>
+
+<!-- 3. Trap explorer -->
+<section class="film section" id="traps">
+  <div class="wrap">
+    <div class="head">
+      <h2>Inspect a bill trap.</h2>
+      <p>Pick one. See the bill, the CMS check, and the letter that fights back.</p>
+    </div>
+    <div class="trap-tabs" role="tablist" aria-label="Bill traps" id="trap-tabs"></div>
+    <div class="trap-stage" role="tabpanel" id="trap-stage" tabindex="0"></div>
+    <p class="note">All bills and patients are synthetic. No hospital sent these bills. Letters are short parts of our answer key, not model output.</p>
+  </div>
+</section>
+
+<!-- 4. Method -->
+<section class="paper section" id="method">
+  <div class="wrap">
+    <div class="head">
+      <h2>Real tables in. Checked answers out.</h2>
+    </div>
+    <div class="story" id="story">
+      <div class="story-steps">
+        <article class="step" data-step="0">
+          <h3>Real US CMS tables</h3>
+          <p>Public Medicare files, loaded into one local database.</p>
+          <div class="step-visual v-tables" aria-label="CMS table sizes">
+            <div class="drawer d1"><b data-count="ncci_ptp">4,513,791</b><span>NCCI code pair edits</span></div>
+            <div class="drawer d2"><b data-count="mue">30,500</b><span>MUE unit limits</span></div>
+            <div class="drawer d3"><b data-count="pfs_rvu">19,696</b><span>2027 doctor fee rows (PFS RVU), 109 GPCI areas</span></div>
+            <div class="drawer d4"><b data-count="opps">19,278</b><span>hospital rate rows (OPPS Addendum B)</span></div>
+            <div class="drawer d5"><b data-count="hospitals">5,435</b><span>hospitals, 2,952 nonprofit</span></div>
+          </div>
+        </article>
+        <article class="step" data-step="1">
+          <h3>A local harness that does not guess</h3>
+          <p>Plain code looks up the facts. Same question, same answer, every time.</p>
+          <div class="step-visual v-harness" aria-label="Example lookup">
+            <div class="q"><code>73562</code><i>+</i><code>73560</code></div>
+            <div class="pipe" aria-hidden="true"></div>
+            <div class="box"><b>CMS harness</b><span>runs on your machine</span></div>
+            <div class="pipe" aria-hidden="true"></div>
+            <div class="a"><b>Edit found</b><span>73560 is part of 73562. Modifier 59 needs a separate site or session.</span></div>
+          </div>
+        </article>
+        <article class="step" data-step="2">
+          <h3>Messy bills, like the real thing</h3>
+          <p>Synthetic patients. Several papers per case. Some bills are clean on purpose.</p>
+          <div class="step-visual v-docs" aria-label="Four kinds of papers">
+            <div class="doc k1"><b>UB-04</b><span>Hospital bill</span><i></i><i></i><i></i><i></i></div>
+            <div class="doc k2"><b>CMS-1500</b><span>Doctor bill</span><i></i><i></i><i></i></div>
+            <div class="doc k3"><b>EOB</b><span>What the insurer says</span><i></i><i></i><i></i><i></i></div>
+            <div class="doc k4"><b>GFE</b><span>Good Faith Estimate</span><i></i><i></i><i></i></div>
+          </div>
+        </article>
+        <article class="step" data-step="3">
+          <h3>A strict grader, then a rebuttal coach</h3>
+          <p>No AI judge. The finding must name the right trap, paper and line. Then the letter gets graded too.</p>
+          <div class="step-visual v-grade" aria-label="What the grader checks">
+            <ul>
+              <li>Right trap</li>
+              <li>Right paper</li>
+              <li>Right line</li>
+              <li>No false alarm on clean bills</li>
+              <li>Letter uses real numbers only</li>
+              <li>Next step fits the case</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="story-stage" id="story-stage" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Mission and start -->
+<section class="film section" id="start">
+  <div class="wrap start-grid">
+    <div class="mission">
+      <h2>Your bill. Your phone. Nobody else.</h2>
+      <p class="lede">Our goal: prove that a small model with a CMS lookup harness can match or beat big cloud models that work without tools.</p>
+      <div class="versus">
+        <div class="vs-side vs-phone">
+          <i class="phone" aria-hidden="true"></i>
+          <b>Phone-sized model and CMS harness</b>
+          <span class="tag-next">Small model plus CMS tools</span>
+        </div>
+        <span class="vs">vs</span>
+        <div class="vs-side vs-cloud">
+          <i class="cloud" aria-hidden="true"></i>
+          <b>Frontier cloud model, no tools</b>
+          <span id="cloud-range">0.9219 to 0.9612 F1 on v2</span>
+        </div>
+      </div>
+    </div>
+    <div class="quick">
+      <div class="term">
+        <div class="term-bar"><span>Quick start</span><button type="button" id="copy-cmds">Copy</button></div>
+<pre id="cmds" tabindex="0"><span class="c"># get the code</span>
+git clone https://github.com/WannaBeSolopreneur/medbill-bench
+cd medbill-bench
+
+<span class="c"># build the CMS database from public files</span>
+python3 scripts/build_cms_db.py
+
+<span class="c"># preview the runs, nothing is sent</span>
+python3 scripts/run_v3_openrouter_eval.py --dry-run
+python3 scripts/run_dispute_openrouter_eval.py --dry-run</pre>
+      </div>
+      <a class="btn btn-main" href="https://github.com/WannaBeSolopreneur/medbill-bench">Open the GitHub Repo</a>
+      <p class="note">The AMA owns CPT text. We ship the database builder, not AMA text. Code labels on this page are our own words.</p>
+    </div>
+  </div>
+  <footer class="foot wrap">
+    <span>MedBill Bench</span>
+    <span>This is a benchmark, not legal advice.</span>
+  </footer>
+</section>
+</main>
+<div class="tip" id="tip" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+.hero { position: relative; min-height: min(100svh, 980px); overflow: hidden; display: grid; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); align-items: center; padding: 64px 0 0 max(24px, calc((100vw - 1320px) / 2)); background: radial-gradient(60% 70% at 74% 48%, #17363a 0%, #0f2125 45%, #0b1518 100%); }
+.hero-copy { position: relative; z-index: 3; padding: 32px 0; }
+.hero h1 { font-weight: 750; font-size: clamp(2.9rem, 6.1vw, 5.7rem); line-height: .95; letter-spacing: -.045em; }
+.hero .lede { margin-top: 26px; max-width: 33ch; }
+.hero-sub { margin-top: 10px; color: var(--dim); }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; max-width: 560px; }
+.pills li { display: flex; align-items: baseline; gap: 8px; padding: 9px 15px; border-radius: 99px; background: rgb(255 255 255 / .06); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .09); font-size: .9rem; color: var(--dim); }
+.pills b { color: var(--ink); font: 700 1.05rem var(--display); }
+.pills em { font-style: normal; color: var(--check); font-weight: 600; margin-left: 3px; }
+.pills .is-goal { background: none; box-shadow: none; border: 1px dashed #3c6661; }
+
+.scanner { position: relative; align-self: stretch; min-height: 640px; }
+.scanner-gl { position: absolute; inset: 0; display: none; }
+.scanner-gl canvas { display: block; width: 100%; height: 100%; }
+.has-gl .scanner-gl { display: block; }
+.has-gl .static-bill { display: none; }
+.scanner-tags { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.scan-tag { position: absolute; left: 0; top: 0; display: flex; align-items: center; opacity: 0; transition: opacity .35s; will-change: transform; }
+.scan-tag.on { opacity: 1; }
+.scan-tag i { width: 26px; height: 1.5px; background: var(--bad); flex: none; }
+.scan-tag div { padding: 7px 12px 8px; border-radius: 9px; background: rgb(48 20 21 / .82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: inset 0 0 0 1px rgb(255 106 92 / .6), 0 6px 26px rgb(255 80 66 / .2); line-height: 1.25; white-space: nowrap; }
+.scan-tag b { display: block; font-size: .9rem; }
+.scan-tag span { font: 400 .74rem var(--mono); color: #ffc9c3; }
+.scanner-foot { position: absolute; left: 24px; right: max(24px, calc((100vw - 1320px) / 2)); bottom: 18px; display: flex; align-items: center; justify-content: flex-end; gap: 16px; font-size: .82rem; color: var(--dim); }
+.scanner-foot button { min-height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: rgb(11 21 24 / .6); }
+
+@media (min-width: 901px) { .scanner-gl, .scanner-tags { left: -170px; } }
+
+.static-bill { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%) rotate(-1.5deg); width: min(520px, 92%); padding: 24px; background: var(--sheet); color: var(--sheet-ink); border-radius: 4px; box-shadow: 0 30px 90px rgb(0 0 0 / .5), 0 0 80px rgb(52 214 180 / .12); font-family: var(--mono); font-size: .78rem; line-height: 1.35; }
+.sb-head { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 2px solid var(--sheet-ink); }
+.static-bill li { display: grid; grid-template-columns: 92px 1fr auto; gap: 2px 10px; padding: 9px 8px; border-bottom: 1px solid #d3dedb; }
+.static-bill .bad { background: #fbe6e3; box-shadow: inset 3px 0 0 #cb2f2a; }
+.static-bill em { grid-column: 2 / -1; font-style: normal; font-weight: 600; color: #a8231f; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); padding: 64px 18px 0; min-height: 0; background: radial-gradient(90% 40% at 50% 72%, #17363a 0%, #0f2125 55%, #0b1518 100%); }
+  .hero-copy { padding: 44px 0 0; }
+  .hero .lede { max-width: 44ch; margin-top: 18px; }
+  .cta { margin-top: 24px; }
+  .pills { margin-top: 26px; gap: 8px; }
+  .pills li { padding: 6px 12px; font-size: .82rem; }
+  .scanner { min-height: 520px; margin: 0 -18px; }
+  .scanner-foot { left: 18px; right: 18px; justify-content: space-between; }
+}
+@media (max-width: 560px) {
+  .cta .btn { padding: 0 16px; }
+  .scan-tag i { width: 9px; }
+  .scan-tag div { padding: 4px 8px 5px; border-radius: 7px; }
+  .scan-tag b { font-size: .74rem; }
+  .scan-tag span { display: none; }
+  .static-bill { padding: 14px; font-size: .7rem; }
+  .static-bill li { grid-template-columns: 78px 1fr auto; padding: 6px; }
+  .scanner:not(.has-gl) { min-height: 620px; }
+}
