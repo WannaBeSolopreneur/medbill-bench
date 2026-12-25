@@ -22,8 +22,12 @@
   xray.querySelector('.d').insertAdjacentHTML('beforeend', '<i class="tag" id="codeTag">Ask for the code</i>');
   bill.querySelector('header').insertAdjacentHTML('beforeend', '<i class="tag" id="hint">Tap any row</i>');
   bal.querySelector('.bl').innerHTML = '<span>Balance due</span><i class="tag" id="sawTag">What the AI saw</i>';
-  const balBadge = bal.querySelector('.badge'), total = bal.querySelector('b'), balLabel = bal.querySelector('.bl span');
+  const total = bal.querySelector('b');
   const badges = [...rows, bal, bill.querySelector('.help')].map((r) => r.querySelector('.badge'));
+
+  /* page one shows totals only. This cover lies over the rows and the sums until the itemized bill arrives */
+  lines.insertAdjacentHTML('beforebegin', `<div class="cover" id="cover"><p class="t">Billing summary</p><p class="w">Emergency visit, ${D.cases[ID].date}</p><dl><div><dt>Hospital charges</dt><dd>$1,998.61</dd></div><div><dt>Insurer paid</dt><dd>-$582.36</dd></div></dl></div>`);
+  const cover = $('cover');
 
   /* parts of the bill that open and close. Rows never do, because they must stay tappable. */
   const wrap = (el) => { const f = document.createElement('div'); f.className = 'fold'; el.replaceWith(f); f.appendChild(el); return f; };
@@ -31,7 +35,6 @@
   const MODELS = [['opus', 'Claude Opus 5.6', 'with lookup tools'], ['ministral', 'Ministral 3B', 'with lookup tools'], ['gemma', 'Gemma 3 12B', 'from memory']];
   bal.insertAdjacentHTML('afterend', `
     <div class="fold" id="overFold"><p class="after"><i class="tag red">$1,066.83 above the share</i><b>$349.42</b></p></div>
-    <div class="fold" id="saveFold"><p class="after"><i class="tag green">Save $1,066.83</i><span>if corrected</span></p></div>
     <div class="fold" id="modelFold"><div class="models">
       <div class="pick" role="group" aria-label="Choose a model to see its saved result on this bill">${MODELS.map(([k, name, setup]) => {
         const m = D.models[k], ok = m.state === 'ok';
@@ -39,14 +42,22 @@
       }).join('')}</div>
       <button type="button" class="detail-btn" data-doc="model" aria-haspopup="dialog"><span id="mMore"></span><svg class="go" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.5 1.5L6.5 7l-5 5.5"/></svg></button>
     </div></div>`);
-  folds.over = $('overFold'); folds.save = $('saveFold'); folds.models = $('modelFold');
+  folds.over = $('overFold'); folds.models = $('modelFold');
   function setFold(name, k) { // k: 0 closed, 1 open
     const f = folds[name];
-    f.style.height = k >= 1 ? '' : k * foldH[name] + 'px';
-    f.style.opacity = k;
-    f.style.visibility = k < 0.02 ? 'hidden' : '';
-    return k * foldH[name];
+    /* the room opens first, then the content fades in, and the other way round on closing. So no line is ever cut in half */
+    const room = Math.min(1, k / 0.55), seen = clamp((k - 0.55) / 0.45);
+    f.style.height = k >= 1 ? '' : room * foldH[name] + 'px';
+    f.style.opacity = seen;
+    f.style.visibility = seen < 0.02 ? 'hidden' : '';
+    return room * foldH[name];
   }
+  /* last beat: four small bills, dealt from one stack */
+  const fan = $('fan');
+  fan.querySelector('.hand').innerHTML = ['MBB3-008', 'MBB3-012', 'MBB3-005', 'MBB3-009'].map((id) => { const c = D.cases[id];
+    return `<button type="button" class="mini" data-goto="${id}"><i>Synthetic sample bill</i><b>${c.tab[0]}</b><span>${c.tab[1]}</span><em><span>Balance</span>${money(c.balance.amt)}</em></button>`; }).join('');
+  const minis = [...fan.querySelectorAll('.mini')], TILT = [-2.2, 1.6, 1.4, -1.8];
+  fan.addEventListener('click', (e) => { const b = e.target.closest('[data-goto]'); if (b) V2Bill.goTo(b.dataset.goto); });
   const ticks = [...$('visit').querySelectorAll('.got .tick')];
 
   /* one line per beat: the headings of the beats, repeated on the strip above the paper on phones */
@@ -99,54 +110,53 @@
     rows.forEach((r, i) => r.classList.toggle('flag', !!m && m.flags.includes(i)));
     bal.classList.toggle('miss', !!m && m.state === 'miss');
     bal.classList.toggle('saw', !!m);
-    /* the corrected balance is a different row: it turns green and opens its own explanation */
-    const fixed = next === 'fixed';
-    balLabel.textContent = fixed ? 'Correct balance' : 'Balance due';
-    bal.dataset.line = fixed ? 'fixed' : 'balance';
-    balBadge.textContent = fixed ? 'OK' : 'Issue';
-    [bal, balBadge].forEach((e) => { e.classList.toggle('is-ok', fixed); e.classList.toggle('is-issue', !fixed); });
   }
 
-  /* camera keyframes. Between plateaus the values are eased.
-     beat: which scene to show (0 room, 1 reading the bill, 2 phone, 3 resolved), fractions blend two of them.
+  /* camera keyframes. Between plateaus the values are eased. A repeated time is a hard cut, hidden by the dip to dark.
+     beat: which desk camera to use at home after the ER (0 room, 1 reading the bill, 2 phone, 3 looking up), fractions blend two of them.
+     Before the ER and in it scene3d.js has its own cameras, so there only the framing counts.
      span: metres across the stage, ax and ay: where the target sits on the stage (ay in small-viewport heights).
      On phones the paper stands on the bottom edge and the scene gets the space above it. There, fit is the metres
      seen from the top of the screen to the strip, and at is where the target sits in that space (0 top, 1 strip). */
   const K = (beat, span, ax, ay, o) => ({ beat, span, ax, ay, cool: 0, f0: 0.34, f1: 0.82, ...o });
   const F = (beat, fit, at, o) => ({ beat, fit, at, cool: 0, ...o });
-  const hero = { f0: 0.86, f1: 1.05, open: 1 };
+  const hero = { f0: 0.74, f1: 1 };
   const small = [
-    [0, K(0, 1.12, 0.48, 0.75, hero)],
-    [0.08, K(0, 1.12, 0.48, 0.75, hero)],
-    [0.95, F(0, 1.02, 0.58, { open: 0 })],
-    [1.88, F(0, 1.02, 0.58)],
-    [2.2, F(1, 1.02, 0.58)],
-    [2.95, F(1, 1.02, 0.58)],
-    [3.4, F(1, 0.98, 0.58)],
-    [3.95, F(1, 0.98, 0.58)],
-    [4.35, F(1, 1.02, 0.58, { cool: 1 })],
-    [4.95, F(1, 1.02, 0.58, { cool: 1 })],
-    [5.3, F(2, 1.02, 0.6, { cool: 0.55 })],
-    [5.95, F(2, 1.02, 0.6, { cool: 0.55 })],
-    [6.4, F(3, 1.02, 0.6)],
-    [7, F(3, 1.02, 0.6)]
+    [0, K(0, 0.8, 0.5, 0.7, hero)],
+    [0.08, K(0, 0.8, 0.5, 0.7, hero)],
+    [0.95, F(0, 0.88, 0.5)],
+    [2, F(0, 0.88, 0.5)],
+    [2, F(0, 1.06, 0.53)],
+    [3, F(0, 1.06, 0.53)],
+    [3, F(0, 1.02, 0.58)],
+    [3.95, F(0, 1.02, 0.58)],
+    [4.3, F(1, 1.02, 0.58)],
+    [4.95, F(1, 0.98, 0.58)],
+    [5.35, F(1, 1.02, 0.58, { cool: 1 })],
+    [5.95, F(1, 1.02, 0.58, { cool: 1 })],
+    [6.3, F(2, 1.02, 0.6, { cool: 0.55 })],
+    [6.95, F(2, 1.02, 0.6, { cool: 0.55 })],
+    [7.4, F(3, 1.1, 0.6)],
+    [8, F(3, 1.16, 0.6)]
   ];
   const L = (beat, span, o) => K(beat, span, 0.47, 0.5, { f0: 0.72, f1: 1, ...o });
   const large = [
-    [0, L(0, 2.1, { ax: 0.73, ay: 0.64, open: 1 })],
-    [0.08, L(0, 2.1, { ax: 0.73, ay: 0.64, open: 1 })],
-    [0.95, L(0, 2.8, { open: 0 })],
-    [1.95, L(0, 2.8)],
-    [2.3, L(1, 2.7)],
-    [2.95, L(1, 2.7)],
-    [3.4, L(1, 2.4)],
-    [3.95, L(1, 2.4)],
-    [4.35, L(1, 2.7, { cool: 1 })],
-    [4.95, L(1, 2.7, { cool: 1 })],
-    [5.3, L(2, 2.8, { cool: 0.55 })],
-    [5.95, L(2, 2.8, { cool: 0.55 })],
-    [6.4, L(3, 2.8)],
-    [7, L(3, 2.8)]
+    [0, L(0, 1.85, { ax: 0.745, ay: 0.5 })],
+    [0.08, L(0, 1.85, { ax: 0.745, ay: 0.5 })],
+    [0.95, L(0, 1.75, { ax: 0.55, ay: 0.5 })],
+    [2, L(0, 1.75, { ax: 0.55, ay: 0.5 })],
+    [2, L(0, 2.1, { ax: 0.42 })],
+    [3, L(0, 2.1, { ax: 0.42 })],
+    [3, L(0, 2.5)],
+    [3.95, L(0, 2.5)],
+    [4.3, L(1, 2.6)],
+    [4.95, L(1, 2.4)],
+    [5.35, L(1, 2.7, { cool: 1 })],
+    [5.95, L(1, 2.7, { cool: 1 })],
+    [6.3, L(2, 2.8, { cool: 0.55 })],
+    [6.95, L(2, 2.8, { cool: 0.55 })],
+    [7.4, L(3, 2.7)],
+    [8, L(3, 2.95)]
   ];
   /* turns one phone key into stage units for the space that is free right now */
   function settleKey(k, free) {
@@ -155,14 +165,14 @@
     if (k.fit === undefined) return { ...k, span: k.span * Math.max(1, w / svh / (390 / 844)) };
     /* the room is only so wide. When the space is too low for the whole view, the head stays in and the desk is cut. */
     const span = Math.min(3.4, k.fit * w / Math.max(free, 40));
-    return { beat: k.beat, span, ax: 0.5, ay: k.at * k.fit * w / span / svh, cool: k.cool, f0: (free - 40) / svh, f1: (free + stripH) / svh, open: k.open || 0 };
+    return { beat: k.beat, span, ax: 0.5, ay: k.at * k.fit * w / span / svh, cool: k.cool, f0: (free - 40) / svh, f1: (free + stripH) / svh };
   }
   function sample(keys, t, free) {
     let i = 0;
     while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
     let [a, A] = keys[i], [b, B] = keys[i + 1];
     if (free !== undefined) { A = settleKey(A, free); B = settleKey(B, free); }
-    const k = ramp(t, a, b), out = {};
+    const k = b > a ? ramp(t, a, b) : 1, out = {};
     for (const n in A) out[n] = mix(A[n], B[n], k);
     return out;
   }
@@ -175,7 +185,7 @@
   const inset = document.createElement('div'); // the gap under the paper on phones, clear of the home bar
   inset.style.cssText = 'position:absolute;top:0;height:max(10px, env(safe-area-inset-bottom, 0px));width:0;visibility:hidden';
   document.body.appendChild(inset);
-  let vh = 1, svh = 1, stageH = 1, stops = [], visitH = 1, baseH = 1, stripH = 0, under = 10, floor = 0;
+  let vh = 1, svh = 1, stageH = 1, stops = [], visitH = 1, fanH = 1, baseH = 1, stripH = 0, under = 10, floor = 0;
   function measure() {
     measurePage(); measurePapers(); V2Scene.resize();
   }
@@ -190,10 +200,11 @@
   function measurePapers() { // with every folding part open
     under = inset.offsetHeight;
     for (const n in folds) { folds[n].style.height = ''; foldH[n] = folds[n].offsetHeight; }
-    visitH = $('visit').offsetHeight; stripH = strip.offsetHeight;
+    visitH = $('visit').offsetHeight; fanH = fan.offsetHeight; stripH = strip.offsetHeight;
     baseH = bill.offsetHeight - Object.values(foldH).reduce((a, b) => a + b, 0);
     /* the slips cover the rows and stop just above the balance */
     const balTop = bal.offsetTop;
+    /* the cover ends above the rule of the balance */ cover.style.top = lines.offsetTop + 'px'; cover.style.height = folds.sums.offsetTop + foldH.sums - lines.offsetTop + 'px';
     [$('eob'), $('share'), $('act')].forEach((s) => { s.style.top = Math.max(2, balTop - 9 - s.offsetHeight) + 'px'; });
     /* the line that joins the same amount on both papers */
     const at = (el) => { let x = 0, y = 0; for (let e = el; e && e !== $('desk'); e = e.offsetParent) { x += e.offsetLeft; y += e.offsetTop; } return [x + el.offsetWidth / 2, y, el.offsetHeight]; };
@@ -205,7 +216,7 @@
     const s = scrollY + vh;
     if (s <= stops[0]) return 0;
     for (let i = 0; i < stops.length - 1; i++) if (s < stops[i + 1]) return i + (s - stops[i]) / (stops[i + 1] - stops[i]);
-    return 7;
+    return beats.length + 1;
   }
 
   const place = (el, on, x, y, r, o = 1) => {
@@ -220,86 +231,107 @@
   function draw(t) {
     const big = wide.matches, off = svh * 0.9;
 
-    /* visit notes. They are fully gone at 1.95, before any part of the bill shows at 1.96. */
-    const vIn = ramp(t, big ? 0.35 : 0.55, 1.02), vOut = ramp(t, 1.88, 1.95);
-    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, -0.7, vIn) : mix(4, 0, vIn), 1 - vOut);
-    ticks.forEach((k, i) => pop(k, ramp(t, 1.12 + i * 0.12, 1.2 + i * 0.12)));
-    pop($('writeTag'), ramp(t, 1.48, 1.56));
+    /* the strip comes in with sentence one and stands alone on the bottom edge. No paper shows before the ER. */
+    const sIn = ramp(t, 0.55, 1.02);
 
-    /* the bill, with every row already open */
-    const bIn = ramp(t, 1.96, 2.14), close = ramp(t, 3.05, 3.4) * (1 - ramp(t, 4, 4.2));
+    /* visit notes. They rise behind the dip to dark and are fully gone at 2.93, before any part of the bill shows. */
+    const vIn = big ? ramp(t, 2.06, 2.34) : t > 2 ? 1 : 0, vOut = ramp(t, 2.87, 2.93);
+    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, -0.7, vIn) : 0, (big ? 1 : ramp(t, 2, 2.05)) * (1 - vOut));
+    const wrap = ramp(t, 2.26, 2.64); // the splint goes on, and its tick follows
+    [ramp(t, 2.24, 2.32), ramp(t, 2.36, 2.44), ramp(t, 2.62, 2.7)].forEach((k, i) => pop(ticks[i], k));
+    pop($('writeTag'), ramp(t, 2.7, 2.78));
+
+    /* the bill. In beat 3 the cover shows totals only, in beat 4 the cover lifts off the rows. */
+    const gone = ramp(t, 6.93, 6.99), bIn = ramp(t, 3.04, 3.28), close = ramp(t, 4.5, 4.75) * (1 - ramp(t, 5, 5.2));
     /* on phones it fades in where it stands, attached under the strip, right after the notes are gone */
-    const shown = big ? bIn : ramp(t, 1.95, 1.99);
-    if (big) place(bill, bIn, 0, (1 - bIn) * off, mix(-4, 0.4, bIn)); else place(bill, shown, 0, 0, 0, shown);
-    badges.forEach((b, i) => pop(b, ramp(t, 2.14 + i * 0.05, 2.22 + i * 0.05)));
-    pop($('codeTag'), ramp(t, 2.48, 2.56) * (1 - ramp(t, 3.02, 3.1)));
-    pop($('hint'), ramp(t, 2.56, 2.64) * (1 - ramp(t, 3.02, 3.1)));
+    const shown = (big ? 1 : ramp(t, 2.985, 3.03)) * (1 - gone);
+    place(bill, big ? bIn : shown, 0, big ? (1 - bIn) * off : 0, big ? mix(-4, 0.4, bIn) : 0, shown);
+    const lift = ramp(t, 4.01, 4.07);
+    cover.style.opacity = 1 - lift; cover.style.visibility = lift > 0.98 ? 'hidden' : '';
+    /* one paper at a time: the rows come back only after the cover or a slip has faded, so two texts never mix */
+    const rowsOn = ramp(t, 4.06, 4.13) - ramp(t, 4.9, 5) * (1 - ramp(t, 5.1, 5.17)) - ramp(t, 5.57, 5.62) * (1 - ramp(t, 6.05, 6.12));
+    lines.style.opacity = rowsOn;
+    badges.forEach((b, i) => pop(b, i < rows.length ? ramp(t, 4.12 + i * 0.04, 4.19 + i * 0.04) : ramp(t, 3.2 + i * 0.02, 3.28 + i * 0.02)));
+    pop($('codeTag'), ramp(t, 4.3, 4.37) * (1 - ramp(t, 4.46, 4.52)));
+    pop($('hint'), ramp(t, 4.2, 4.27) * (1 - ramp(t, 4.46, 4.52)));
 
     /* parts under the balance. Short screens give the totals and the help notice's room to the models. */
-    const ai = ramp(t, 5.1, 5.24) * (1 - ramp(t, 5.96, 6.06)), tight = !big || svh < 780;
+    const ai = ramp(t, 6.1, 6.28), rest = 1 - ramp(t, 6.08, 6.21), tight = !big || svh < 780;
     let h = baseH;
-    h += setFold('sums', tight ? 1 - ai : 1); h += setFold('help', tight ? 1 - ai : 1);
+    h += setFold('sums', tight ? rest : 1); h += setFold('help', tight ? rest : 1);
     h += setFold('models', ai);
-    h += setFold('over', ramp(t, 4.6, 4.72) * (1 - ramp(t, 4.98, 5.08)));
-    h += setFold('save', ramp(t, 6.4, 6.52));
+    h += setFold('over', ramp(t, 5.44, 5.54) * (1 - ramp(t, 5.98, 6.1)));
 
     /* phones: the paper stands on the bottom edge with the strip on top of it. Spare height goes to the scene.
-       The strip reaches the bill's height while the notes fade, so the bill never starts below the screen edge. */
+       Paper heights change only while the paper itself is faded out, so the strip never comes off it. */
     let free;
     if (!big) {
-      const H = mix(visitH, h, ramp(t, 1.88, 1.96)), fit = Math.min(1, (floor - under - 4) / (h + stripH)), top = Math.round(floor - under - H * fit);
+      const H = t < 2.5 ? mix(0, visitH, ramp(t, 2, 2.16)) : t < 5 ? mix(visitH, h, ramp(t, 2.92, 2.99)) : mix(h, fanH, ramp(t, 6.95, 7.06));
+      const fit = Math.min(1, (floor - under - 4) / (Math.max(H, 1) + stripH)), top = Math.round(floor - under - H * fit);
       $('desk').style.height = H + 'px';
       $('desk').style.transform = `translateY(${top}px)` + (fit < 1 ? ` scale(${fit})` : '');
       free = top - stripH * fit;
-      strip.style.visibility = vIn > 0.001 ? 'visible' : 'hidden';
-      strip.style.transform = `translateY(${(1 - vIn) * off}px)`;
-      const now = Math.min(5, Math.max(0, Math.floor(t + 0.02) - 1));
-      says.forEach((p, i) => { p.style.opacity = (i === Math.min(5, Math.max(0, Math.floor(t + 0.01) - 1))) ? 1 : 0; });
+      strip.style.visibility = sIn > 0.001 ? 'visible' : 'hidden';
+      strip.style.transform = `translateY(${(1 - sIn) * off}px)`;
+      strip.classList.toggle('alone', t <= 2 || t >= 6.99);
+      const now = Math.min(beats.length, Math.max(1, Math.floor(t + 0.01))) - 1;
+      says.forEach((p, i) => { p.style.opacity = i === now ? 1 : 0; });
       dots.forEach((d, i) => d.classList.toggle('on', i === now));
     } else {
       $('desk').style.height = '';
       $('desk').style.transform = `scale(${1 + close * 0.03})`;
     }
 
+    /* page one: the total lights up on its own */
+    const alone = ramp(t, 3.34, 3.48) * (1 - ramp(t, 4, 4.08));
+
     /* the insurer statement slides over the rows, and the same amount lights up on both papers */
-    const eob = ramp(t, 3.1, 3.38), eobOut = ramp(t, 4.02, 4.18), out = 1 - ramp(t, 4, 4.1);
+    const eob = ramp(t, 4.52, 4.7), eobOut = ramp(t, 5.02, 5.1), out = 1 - ramp(t, 5, 5.08);
     place($('eob'), eob, (1 - eob) * innerWidth, -eobOut * 26, mix(4, 0, eob), 1 - eobOut);
-    lit($('oon'), ramp(t, 3.42, 3.54)); lit($('eobDue'), ramp(t, 3.54, 3.64));
-    lit(bal, ramp(t, 3.6, 3.7) * out);
-    const joined = ramp(t, 3.68, 3.82);
+    lit($('oon'), ramp(t, 4.7, 4.77)); lit($('eobDue'), ramp(t, 4.76, 4.82));
+    lit(bal, Math.max(alone, ramp(t, 4.79, 4.85) * out));
+    const joined = ramp(t, 4.82, 4.9);
     join.style.opacity = joined > 0 ? out : 0;
     join.firstChild.style.strokeDashoffset = 1 - joined;
     join.children[1].style.opacity = joined > 0 ? 1 : 0; join.children[2].style.opacity = joined >= 0.98 ? 1 : 0;
 
     /* the in-network share. The billed amount is struck and the lawful share appears under it. */
-    const share = ramp(t, 4.16, 4.4), shareOut = ramp(t, 4.98, 5.1);
-    place($('share'), share, 0, (1 - share) * svh * 0.6 - shareOut * 26, mix(5, 0, share), ramp(t, 4.14, 4.2) * (1 - shareOut));
-    total.style.setProperty('--strike', ramp(t, 4.5, 4.62) * (1 - ramp(t, 4.98, 5.06)));
+    const share = ramp(t, 5.16, 5.34), shareOut = ramp(t, 5.62, 5.7);
+    place($('share'), share, 0, (1 - share) * svh * 0.6 - shareOut * 26, mix(5, 0, share), ramp(t, 5.16, 5.2) * (1 - shareOut));
+    total.style.setProperty('--strike', ramp(t, 5.36, 5.46) * (1 - ramp(t, 5.98, 6.06)));
+
+    /* the dispute steps follow, while the struck balance and the share stay in sight under them */
+    const act = ramp(t, 5.7, 5.84), actOut = ramp(t, 6, 6.08);
+    place($('act'), act, 0, (1 - act) * svh * 0.6 - actOut * 26, mix(5, 0, act), ramp(t, 5.68, 5.74) * (1 - actOut));
 
     /* model marks */
-    setMode(t >= 5.1 && t < 6.05 ? 'ai-' + model : t >= 6.3 ? 'fixed' : 'none');
+    setMode(t >= 6.1 && t < 7 ? 'ai-' + model : 'none');
 
-    /* the corrected balance and what to do */
-    const amount = money(mix(due, D.corrected, ramp(t, 6.24, 6.42)));
-    if (total.textContent !== amount) total.textContent = amount;
-    const act = ramp(t, 6.3, 6.54);
-    place($('act'), act, 0, (1 - act) * svh * 0.6, mix(5, 0, act), ramp(t, 6.28, 6.34));
+    /* four sample bills fan out from one stack */
+    const deal = ramp(t, 7.1, 7.32), fanIn = ramp(t, 7.02, 7.1);
+    place(fan, fanIn, 0, 0, 0, fanIn);
+    minis.forEach((m, i) => { m.style.transform = `translate(${(1 - deal) * (i % 2 ? -52 : 52)}%, ${(1 - deal) * (i > 1 ? -52 : 52)}%) rotate(${mix((i - 1.5) * 3, TILT[i], deal)}deg)`; });
+    if (fan.inert !== fanIn < 0.5) fan.inert = fanIn < 0.5;
 
     /* lines under another paper, or on a bill that is not there yet, cannot be tapped or reached by keyboard.
-       The rows wake up as soon as the bill can be read: half faded in on phones, first rows on screen on wide screens */
-    /* a slip can land in the middle of a row. Hide any row it cuts through, so only whole rows stay visible above it. */
-    const slipOn = [[$('eob'), eob > 0.02 && eobOut < 0.98], [$('share'), share > 0.02 && shareOut < 0.98], [$('act'), act > 0.02]];
+       The rows wake up as soon as they are half faded in. After that each whole row in sight stays tappable:
+       a slip that covers a row puts it to sleep, and a row that the slip cuts through is hidden. */
+    const slipOn = [[$('eob'), eob > 0.02 && eobOut < 0.98], [$('share'), share > 0.02 && shareOut < 0.98], [$('act'), act > 0.02 && actOut < 0.98]];
     const billBox = bill.getBoundingClientRect();
     const cuts = slipOn.filter(([, on]) => on).map(([s]) => s.getBoundingClientRect()).filter((b) => b.height > 0 && b.bottom > billBox.top && b.top < billBox.bottom && b.right > billBox.left && b.left < billBox.right);
     rows.forEach((r) => {
-      const rb = r.getBoundingClientRect();
-      const cut = cuts.some((b) => rb.bottom > b.top + 1 && rb.top < b.top - 1 && rb.bottom > b.top);
+      const rb = r.getBoundingClientRect(), over = cuts.some((b) => rb.bottom > b.top + 1 && rb.top < b.bottom - 1), cut = over && cuts.some((b) => rb.top < b.top - 1 && rb.bottom > b.top + 1);
       r.style.visibility = cut ? 'hidden' : '';
+      if (r.inert !== over) r.inert = over;
     });
-    const covered = (eob > 0.3 && eobOut < 0.7) || (share > 0.3 && shareOut < 0.7) || act > 0.3 || shown < (big ? 0.15 : 0.5);
+    /* the totals lie under every slip, so they never show as a cut line of text below one */
+    folds.sums.firstChild.style.visibility = cuts.length || rowsOn < 0.5 ? 'hidden' : '';
+    const covered = rowsOn < 0.5 || shown < 0.5;
     if (lines.inert !== covered) lines.inert = covered;
+    const asleep = shown < 0.5 || (big && bIn < 0.15);
+    if (bill.inert !== asleep) bill.inert = asleep;
     /* an open explainer closes when the beat changes. The change counts a little early,
-       before the rows wake up at the start of beat 2, so a row tapped there stays open as the scroll comes to rest */
+       before the rows wake up at the start of a beat, so a row tapped there stays open as the scroll comes to rest */
     const beatNow = Math.floor(t + 0.03);
     if (V2Bill.openIn($('desk')) && beatNow !== openBeat) V2Bill.close();
     openBeat = beatNow;
@@ -313,6 +345,15 @@
     stage.style.setProperty('--glow', s.ay * 100 + '%');
     stage.style.setProperty('--side', 1 - ramp(t, 0.1, 0.7));
     $('cool').style.opacity = s.cool * 0.16;
+    /* the sets change at 2 and 3 behind a short dip to dark. With reduced motion they just change. */
+    const dip = (at) => ramp(t, at - 0.07, at - 0.015) * (1 - ramp(t, at + 0.02, at + 0.1));
+    $('dip').style.opacity = calm.matches ? 0 : Math.max(dip(2), dip(3));
+    const hurt = ramp(t, 1.45, 1.76), up = ramp(t, 7.05, 7.35);
+    Object.assign(s, {
+      set: t < 2 ? 0 : t < 3 ? 1 : 2, hurt, splint: wrap, up,
+      smile: t < 2 ? 1 - ramp(t, 1.42, 1.56) : up * 0.7,
+      wince: t < 2 ? ramp(t, 1.52, 1.72) : t < 3 ? 0.3 * (1 - ramp(t, 2.5, 2.7)) : 0
+    });
     V2Scene.set(s);
   }
 
@@ -328,8 +369,10 @@
   }
 
   let T = null, last = 0, raf = 0, visible = true;
-  /* with reduced motion each beat jumps to its finished state instead of moving with the scroll */
-  const settle = (t) => (t < 0.6 ? 0 : t < 2.12 ? 1.85 : Math.min(7, Math.floor(t - 0.12) + 0.93));
+  /* with reduced motion each beat jumps to finished states instead of moving with the scroll.
+     Beats that tell two things have two stills: smiling then hurt, the rows then the statement, the share then the steps */
+  const STILLS = [[0, 0], [0.6, 1.3], [1.5, 1.95], [2.02, 2.86], [3.02, 3.9], [4.02, 4.44], [4.55, 4.96], [5.02, 5.56], [5.66, 5.95], [6.02, 6.9], [7.02, 7.95]];
+  const settle = (t) => STILLS.reduce((at, [from, still]) => (t >= from ? still : at), 0);
   function frame(now) {
     raf = 0;
     const want = calm.matches ? settle(timeline()) : timeline();
