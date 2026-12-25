@@ -4,21 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MedBill Bench | Fight unfair US medical bills</title>
-<meta name="description" content="An open-source benchmark for AI that audits US medical bills. The goal is a small model on your phone, backed by real CMS Medicare tables, with no health data sent to the cloud.">
+<meta name="description" content="An open benchmark that measures how well AI models help patients fight US medical bills: reading the papers, spotting overcharges, checking Medicare prices and rules, and disputing the bill.">
 <meta name="theme-color" content="#0b1518">
 <meta property="og:title" content="MedBill Bench">
-<meta property="og:description" content="Fight unfair US medical bills with 100% open-source, on-device AI.">
+<meta property="og:description" content="An open benchmark that measures how well AI models help patients fight US medical bills: reading the papers, spotting overcharges, checking Medicare prices and rules, and disputing the bill.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1518'/%3E%3Cpath d='M9 6h14v20H9z' fill='%23eef4f2'/%3E%3Cpath d='M5 17h22' stroke='%2334d6b4' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/leaderboard.css">
 <link rel="stylesheet" href="css/traps.css">
 <link rel="stylesheet" href="css/method.css">
+<link rel="stylesheet" href="css/stories.css">
+<link rel="stylesheet" href="css/why.css">
 <script>document.documentElement.className = "js"</script>
 <script defer src="js/leaderboard.fallback.js"></script>
 <script defer src="js/util.js"></script>
 <script defer src="js/hero-scene.js"></script>
 <script defer src="js/leaderboard.js"></script>
+<script defer src="js/stories.js"></script>
 <script defer src="js/trap-data.js"></script>
 <script defer src="js/traps.js"></script>
 <script defer src="js/method.js"></script>
@@ -30,9 +33,12 @@
 <header class="nav">
   <a class="brand" href="#top"><i class="brand-mark" aria-hidden="true"></i>MedBill Bench</a>
   <nav aria-label="Main">
-    <a href="#leaderboard">Leaderboard</a>
-    <a href="#traps">Bill traps</a>
-    <a href="#method">How it works</a>
+    <a href="#why">The traps</a>
+    <a href="#stories">Stories</a>
+    <a href="#traps">Examples</a>
+    <a href="#leaderboard">Scores</a>
+    <a href="#words">Glossary</a>
+    <a href="#method">Method</a>
     <a href="#start">Quick start</a>
   </nav>
   <a class="btn btn-small" href="https://github.com/WannaBeSolopreneur/medbill-bench">GitHub</a>
@@ -44,180 +50,399 @@
 <section class="hero film" id="top">
   <div class="hero-copy">
     <h1>Fight unfair US medical bills.</h1>
-    <p class="lede">With 100% open-source, on-device AI. Private health data stays on your phone, backed by real US CMS Medicare tables.</p>
-    <p class="hero-sub">MedBill Bench is the open test that shows if it works.</p>
+    <p class="lede">Hospital bills are hard to read and easy to get wrong. MedBill Bench measures how well AI models can help you fight one, from the first read to the last letter.</p>
+    <p class="hero-sub">We test whether a model can read messy bills, spot real billing traps without crying wolf on correct bills, and check Medicare's prices and rules. We also test whether it can coach a patient through a dispute when the hospital pushes back.</p>
+    <p class="hero-sub">It's a benchmark, which means a fixed set of test cases with known answers. The patients and bills are made up. The Medicare tables are real. They come from CMS, the US Centers for Medicare &amp; Medicaid Services.</p>
     <div class="cta">
-      <a class="btn btn-main" href="#leaderboard">Explore Leaderboard</a>
-      <a class="btn" href="#traps">Inspect a Bill Trap</a>
-      <a class="btn btn-text" href="https://github.com/WannaBeSolopreneur/medbill-bench">GitHub Repo</a>
+      <a class="btn btn-main" href="#why">Why bills go wrong</a>
+      <a class="btn" href="#stories">Read the stories</a>
+      <a class="btn btn-text" href="#leaderboard">See the scores</a>
     </div>
     <ul class="pills">
-      <li><b>4.5M+</b><span>NCCI edits</span></li>
-      <li><b>5,435</b><span>US hospitals</span></li>
-      <li class="is-goal"><b>100%</b><span>on-device <em>goal</em></span></li>
-      <li class="is-goal"><b>0</b><span>data sent to the cloud <em>goal</em></span></li>
+      <li><b>4.5M+</b><span>Medicare rules about pairs of billing codes. They show when a hospital charged twice for overlapping work.</span></li>
+      <li><b>5,435</b><span>US hospitals on file with their owner type. A nonprofit owner is a strong hint that you can ask for free or cheaper care.</span></li>
+      <li><b>70</b><span>made-up cases in the two bill tests on this page. 18 of them have no mistakes, to see whether the AI cries wolf.</span></li>
+      <li><b>20</b><span>letter exchanges where the patient disputes a bill and the billing office says no.</span></li>
     </ul>
   </div>
 
   <div class="scanner" id="scanner">
-    <div class="scanner-gl" id="scanner-gl" role="img" aria-label="A 3D hospital bill. A light sweeps down it and marks five traps: a duplicate, an unbundled code, an extreme markup, a No Surprises Act problem and missed charity care."></div>
+    <div class="scanner-gl" id="scanner-gl" role="img" aria-label="A 3D hospital bill with an insurer page and a doctor bill behind it. A light sweeps down the front page. Five rows turn red and lift off the paper: a scan billed twice, an X-ray split into two charges, a very high price, a surprise doctor bill and an income low enough for charity care."></div>
     <div class="scanner-tags" id="scanner-tags" aria-hidden="true"></div>
 
     <div class="static-bill" id="static-bill">
-      <div class="sb-head"><b>Itemized statement</b><span>Synthetic</span></div>
+      <div class="sb-head"><b>Itemized statement</b><span>Made-up test bill</span></div>
       <ol>
         <li><code>70450</code><span>CT scan of the head without contrast dye</span><b>$429.02</b></li>
-        <li class="bad"><code>70450</code><span>CT scan of the head without contrast dye</span><b>$429.02</b><em>Duplicate</em></li>
+        <li class="bad"><code>70450</code><span>CT scan of the head without contrast dye</span><b>$429.02</b><em>Billed twice</em></li>
         <li><code>73562 RT</code><span>X-ray of the knee, 3 pictures</span><b>$367.86</b></li>
-        <li class="bad"><code>73560 59 RT</code><span>X-ray of the knee, 1 or 2 pictures</span><b>$287.42</b><em>Unbundled NCCI</em></li>
-        <li class="bad"><code>29881 RT</code><span>Knee scope with trimming of one meniscus</span><b>$18,415.87</b><em>Extreme Markup</em></li>
-        <li class="bad"><code>99222</code><span>Hospital care, first day, level 2</span><b>$422.60</b><em>No Surprises Act</em></li>
-        <li class="bad"><code>Income</code><span>Household of 3, $41,500</span><b>151.90% FPL</b><em>IRS 501(r) Charity Care</em></li>
+        <li class="bad"><code>73560 59 RT</code><span>X-ray of the knee, 1 or 2 pictures</span><b>$287.42</b><em>One job, split in two</em></li>
+        <li class="bad"><code>29881 RT</code><span>Knee scope with trimming of one meniscus</span><b>$18,415.87</b><em>5.51 times the Medicare price</em></li>
+        <li class="bad"><code>99222</code><span>Hospital care, first day, level 2</span><b>$422.60</b><em>Surprise doctor bill</em></li>
+        <li class="bad"><code>Income</code><span>Household of 3, $41,500</span><b>Uninsured</b><em>May qualify for charity care</em></li>
       </ol>
     </div>
 
     <div class="scanner-foot">
-      <span>Rows come from 4 synthetic test bills.</span>
+      <span>The light checks each row. Red rows are problems worth raising.</span>
       <button type="button" id="scan-toggle" hidden>Pause scan</button>
+    </div>
+  </div>
+
+  <div class="scene-key">
+    <h2>What you're looking at</h2>
+    <ol>
+      <li><i class="sk-page" aria-hidden="true"></i><div><h3>The front page is a hospital bill</h3><p>Each row is one charge, except the last, which shows the family's income. The number on the left is a billing code, five characters that name one test, scan or procedure. You may see them called CPT or HCPCS codes. "RT" means right side.</p></div></li>
+      <li><i class="sk-stack" aria-hidden="true"></i><div><h3>Two more papers sit behind it</h3><p>One is the doctor's separate bill. The other is an Explanation of Benefits, or EOB, where your insurer says what it paid and what you owe. Some mistakes only show up when you compare all three.</p></div></li>
+      <li><i class="sk-light" aria-hidden="true"></i><div><h3>The light is the rulebook</h3><p>It stands for a check against public Medicare tables and federal billing rules, one row at a time. Paper it has already checked turns dark, like an X-ray.</p></div></li>
+      <li><i class="sk-flag" aria-hidden="true"></i><div><h3>Red rows lift out</h3><p>Those are the problems: a scan billed twice, one X-ray job split in two, a price 5.51 times Medicare's, and a doctor's bill $240.95 over the legal limit. The last red row is a family income low enough to ask for charity care.</p></div></li>
+    </ol>
+    <p class="note">We combined rows from 4 made-up test bills to build this page. No patient got this exact bill.</p>
+  </div>
+</section>
+
+<!-- 2. What the traps are and why they happen. Bill rows come from dataset_v3/cases. Story links open the matching tab (js/stories.js). -->
+<section class="paper section why" id="why">
+  <div class="wrap">
+    <div class="head">
+      <h2>What the traps are, and why they happen.</h2>
+      <p>A billing trap is a charge that looks official but is wrong, far too high, or not yours to pay. It can also be help you were owed and never got. Some start as plain mistakes, but you pay the same.</p>
+    </div>
+
+    <h3 class="part">Five reasons bills go wrong</h3>
+    <ol class="causes">
+      <li><h4>The starting price is inflated</h4><p>Hospitals keep an internal price list called a chargemaster. The prices on it are set high, and insurers negotiate discounts from there. Without insurance, you can be billed from the full list price.</p><div class="leads"><span>Leads to</span><a href="#why-markup">Extreme markups</a></div></li>
+      <li><h4>One procedure becomes several codes</h4><p>Staff and billing software turn your care into codes. The same procedure can go in as one code, or be split into parts that each get a charge. One service can also end up spread over two lines.</p><div class="leads"><span>Leads to</span><a href="#why-unbundling">Unbundling</a><a href="#why-units">Too many units</a><a href="#why-duplicate">Duplicate charges</a></div></li>
+      <li><h4>Doctors bill apart from the hospital</h4><p>ER doctors and hospital doctors often work for outside groups that send their own bills. Some are out of network, meaning they have no price deal with your insurer. One visit can bring several bills from groups you never chose.</p><div class="leads"><span>Leads to</span><a href="#why-surprise">Surprise bills</a></div></li>
+      <li><h4>The bill goes out too early</h4><p>A statement can be printed before your insurer's discounts and payments are recorded. It can also ignore money that you or your insurer already paid. Then the balance is wrong before you open the envelope.</p><div class="leads"><span>Leads to</span><a href="#why-math">Math errors</a><a href="#why-eob">Billed above your EOB</a></div></li>
+      <li><h4>Free care goes unmentioned</h4><p>Nonprofit hospitals get tax-exempt status. In exchange, an IRS rule called 501(r) requires them to offer charity care, which is free or cheaper care for patients with low incomes. They rarely tell eligible patients up front.</p><div class="leads"><span>Leads to</span><a href="#why-charity">Missed charity care</a></div></li>
+    </ol>
+
+    <div class="blind film">
+      <div>
+        <h3>Why you can't see it on paper</h3>
+        <p>A paper bill gives you a five-character code and a price. The rules that would show you the problem sit in separate government tables, and the bill doesn't mention them.</p>
+      </div>
+      <div class="sheet"><div class="sheet-top">What the bill prints</div><ul><li><code>73560 59 RT</code><span>X-ray of the knee</span><b>$287.42</b></li></ul></div>
+      <dl>
+        <div><dt>Which codes overlap</dt><dd>4,513,791 pairs in Medicare's list</dd></div>
+        <div><dt>The daily limit for a code</dt><dd>30,500 entries in another list</dd></div>
+        <div><dt>What Medicare would pay</dt><dd>19,278 entries for hospital outpatient care</dd></div>
+      </dl>
+    </div>
+
+    <h3 class="part">Eight traps to know</h3>
+    <p class="part-sub">The rows come from our made-up test bills. Red marks the problem.</p>
+    <div class="kinds">
+      <article class="kind" id="why-duplicate">
+        <div class="sheet"><div class="sheet-top">Hospital bill</div><ul><li><code>70450</code><span>CT scan of the head</span><b>$429.02</b></li><li class="bad"><code>70450</code><span>CT scan of the head</span><b>$429.02</b></li></ul></div>
+        <div><h4>Duplicate charges</h4><p>The same service is charged twice.</p><p class="miss"><b>Why you'd miss it</b>Some repeats are fine. A scan can have one charge for taking the picture and another for the doctor who reads it. You need to know the codes to tell a normal pair from a mistake.</p><a class="more" href="#tale-scan">Read the story: the scan billed twice</a></div>
+      </article>
+      <article class="kind" id="why-unbundling">
+        <div class="sheet"><div class="sheet-top">Hospital bill</div><ul><li><code>95810</code><span>Overnight sleep study in the lab</span><b>$2,775.82</b></li><li class="bad"><code>95806</code><span>Sleep test done at home</span><b>$794.01</b></li></ul></div>
+        <div><h4>Unbundling (NCCI)</h4><p>One job is split into two charges that Medicare says don't belong on the same bill. NCCI is Medicare's list of those code pairs.</p><p class="miss"><b>Why you'd miss it</b>Both codes look like normal services. Nothing on the bill says that one rules out the other.</p><a class="more" href="#tale-sleep">Read the story: the extra sleep test</a></div>
+      </article>
+      <article class="kind" id="why-units">
+        <div class="sheet"><div class="sheet-top">Hospital bill</div><ul><li class="bad"><code>97110 x6</code><span>Exercise, 6 blocks of 15 minutes</span><b>$551.76</b></li><li class="bad"><code>97110 x5</code><span>Exercise, 5 blocks of 15 minutes</span><b>$459.80</b></li></ul></div>
+        <div><h4>Too many units (MUE)</h4><p>A unit is one count of a service, such as 15 minutes of exercise. MUE is Medicare's list of the most units one patient would normally get in a day.</p><p class="miss"><b>Why you'd miss it</b>The bill doesn't print the limit. For this code it is 8 a day, and these two lines add up to 11.</p><a class="more" href="#tale-therapy">Read the story: the hour that grew</a></div>
+      </article>
+      <article class="kind" id="why-markup">
+        <div class="sheet"><div class="sheet-top">Hospital bill</div><ul><li class="bad"><code>29881 RT</code><span>Knee scope with trimming of one meniscus</span><b>$18,415.87</b></li></ul></div>
+        <div><h4>Extreme markups</h4><p>The price is many times what Medicare pays for the same code. Our tests count 5 times or more as extreme.</p><p class="miss"><b>Why you'd miss it</b>The bill gives you nothing to compare the price with. Medicare pays $3,342.87 for this one, but you'd have to find that in a public fee table called OPPS.</p><a class="more" href="#tale-knee">Read the story: the missing price</a></div>
+      </article>
+      <article class="kind" id="why-math">
+        <div class="sheet"><div class="sheet-top">Hospital bill</div><ul><li><code>Charges</code><span>Total before insurance</span><b>$4,534.64</b></li><li><code>Insurer</code><span>Payment and discount</span><b>-$4,224.65</b></li><li class="bad"><code>Deposit</code><span>$150.00, paid before the visit</span><b>Missing</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$309.99</span></div></div>
+        <div><h4>Math errors</h4><p>Totals or balances don't add up, or a payment you made was never subtracted.</p><p class="miss"><b>Why you'd miss it</b>The sums on this bill look fine. You would only catch the missing deposit if you kept the receipt. The right balance is $159.99.</p></div>
+      </article>
+      <article class="kind" id="why-eob">
+        <div class="sheet"><div class="sheet-top">Two papers, one visit</div><ul><li class="bad"><code>Hospital</code><span>What the bill asks for</span><b>$654.00</b></li><li><code>EOB</code><span>What the second insurer says you owe</span><b>$60.00</b></li></ul></div>
+        <div><h4>Billed above your EOB</h4><p>An Explanation of Benefits, or EOB, is your insurer's statement of what it paid and what you owe. The hospital asks you for more than that.</p><p class="miss"><b>Why you'd miss it</b>The two papers come from different senders. This patient had two insurers, and the hospital's bill left out what the second one paid.</p></div>
+      </article>
+      <article class="kind" id="why-surprise">
+        <div class="sheet"><div class="sheet-top">Doctor's bill, out of network</div><ul><li class="bad"><code>99222</code><span>Hospital care, first day</span><b>$422.60</b></li><li><code>Insurer</code><span>Payment</span><b>-$92.59</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$330.01</span></div></div>
+        <div><h4>Surprise bills (No Surprises Act)</h4><p>This federal law limits what you owe for emergency care, and for out-of-network doctors you didn't choose at an in-network hospital.</p><p class="miss"><b>Why you'd miss it</b>The bill doesn't say the law protects you. You may also have signed a form that seems to give the protection up. This patient did, and still owes only $89.06.</p><a class="more" href="#tale-bedside">Read the story: the form signed in bed</a></div>
+      </article>
+      <article class="kind" id="why-charity">
+        <div class="sheet"><div class="sheet-top">What the hospital never matched up</div><ul><li><code>Income</code><span>Household of 3, uninsured</span><b>$41,500</b></li><li class="bad"><code>Owner</code><span>Nonprofit, under another name</span><b>Not shown</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$3,911.07</span></div></div>
+        <div><h4>Missed charity care</h4><p>A nonprofit hospital sends the full bill to someone whose income is low enough for free or cheaper care.</p><p class="miss"><b>Why you'd miss it</b>The bill may say to ask about financial help, but not that you're likely to qualify. You have to look up who owns the hospital, then compare your income with its limit.</p><a class="more" href="#tale-scan">Read the story: the scan billed twice</a></div>
+      </article>
+    </div>
+    <p class="note kinds-note">In the score charts below, a payment that was never subtracted counts under "Billed above the EOB". Sums that don't add up are only in our first set of 50 simpler bills, which this page doesn't score.</p>
+    <div class="also">
+      <div><h4>Also watch for: modifier 59 misuse</h4><p>Modifier 59 is a tag added to a code. It says two services were separate, which can switch off an unbundling rule. Sometimes they weren't separate at all.</p><a class="more" href="#traps" data-trap="1">See one on a knee X-ray</a></div>
+      <div><h4>Also watch for: visit level too high</h4><p>ER visits are billed at levels 1 to 5, and a higher level costs more. A simple visit can be billed as a complex one, and the bill won't explain the choice.</p></div>
+      <div><h4>Some scary bills are correct</h4><p>A high price or a repeated X-ray can be fine. If you fight a correct bill, you lose time and still owe the money, so an AI has to know when to leave one alone.</p><a class="more" href="#tale-clean">Read the story: the clean bill</a></div>
     </div>
   </div>
 </section>
 
-<!-- 2. Leaderboard -->
+<!-- 3. Stories. Facts come from dataset_v3/cases and dataset_dispute/cases. Without JavaScript the stories stack. -->
+<section class="paper section" id="stories">
+  <div class="wrap">
+    <div class="head">
+      <h2>Inside the tests: real stories from the benchmark.</h2>
+      <p>These are seven of the cases we use to test AI. The patients, their visits and their bills are synthetic, meaning we made them up. The Medicare prices and federal rules are real. Each story has a catch that a good auditor should see.</p>
+    </div>
+    <div class="tale-tabs" id="tale-tabs" role="tablist" aria-label="Seven patient stories" hidden></div>
+    <div class="tales" id="tales">
+      <article class="tale" id="tale-scan" data-tab="The scan billed twice">
+        <header><p class="tale-kick">ER visit, no insurance<span>Case MBB3-002</span></p><h3>One head scan, two charges, and free care in the fine print</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Hayden passed out at a grocery store and hit their head. The ER team ran a CT scan and blood tests, gave them Tylenol and sent them home after about 4 hours.</p><p>Hayden has no insurance. Three people live in the home on $41,500 a year.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Atrium Health Wake Forest Baptist<span>Uninsured</span></div><ul><li><code>70450</code><span>CT scan of the head</span><b>$429.02</b></li><li class="bad"><code>70450</code><span>CT scan of the head</span><b>$429.02</b></li><li><code>80053</code><span>Full metabolic blood panel</span><b>$1,197.12</b></li><li><code>4 more lines</code><span>ER visit, blood count, blood draw, pain pills</span><b>$1,855.91</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$3,911.07</span></div></div><p>The bill lists the same scan twice, on the same day, at the same price.</p></li>
+          <li><h4>The hidden catch</h4><p>The bigger catch is easy to miss. One line at the bottom says to ask about financial help. It doesn't say Hayden may qualify for free care. The bill also uses a trade name, while Medicare's hospital list says North Carolina Baptist Hospital, a nonprofit. An IRS rule called 501(r) says nonprofit hospitals must offer free or discounted care, known as charity care, to patients who qualify.</p><p>Hayden's income is 151.90% of the federal poverty level, the income line the government sets by household size. That is about one and a half times the line.</p></li>
+          <li><h4>What the auditor caught, and why it matters</h4><p>The second scan should come off: $429.02. Then Hayden should apply for charity care. Under the income limit our test uses, free care up to twice the poverty level, the whole bill goes away. Each hospital sets its own limit, so they need to ask.</p><p>The blood panel is a decoy. It looks expensive, but Medicare's hospital table has no separate price for it, so a careful auditor doesn't call it a markup.</p></li>
+        </ol>
+        <p class="tale-end"><span>Hayden was billed <b>$3,911.07</b></span><i aria-hidden="true"></i><span>Hayden should owe <b>$0.00</b></span></p>
+      </article>
+      <article class="tale" id="tale-knee" data-tab="The missing price">
+        <header><p class="tale-kick">Planned surgery, paying cash<span>Case MBB3-012</span></p><h3>An $18,415.87 knee scope, and a comma that hid Medicare's price</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Drew tore the meniscus in their right knee, the pad of cartilage that cushions the joint. The surgery was booked three weeks ahead at Southern Ohio Medical Center, and Drew went home the same day.</p><p>Drew is self-employed and paying cash.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Southern Ohio Medical Center<span>Self-pay</span></div><ul><li class="bad"><code>29881 RT</code><span>Knee scope with trimming of one meniscus</span><b>$18,415.87</b></li><li><code>No code</code><span>Anesthesia gas and supplies</span><b>$1,186.40</b></li><li><code>J2405 x4</code><span>Nausea shot</span><b>$93.56</b></li><li><code>No code</code><span>Recovery room, first hour</span><b>$944.40</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$20,640.23</span></div></div><p>One line makes up most of the bill. Nothing on the page tells Drew whether that price is normal.</p></li>
+          <li><h4>The hidden catch</h4><p>Medicare publishes what it pays hospitals for this code: $3,342.87. The price sits in a public table called OPPS, the fee list for hospital outpatient care. Drew's charge is 5.51 times that.</p><p>Our own first tool missed it. In the Medicare file, prices of $1,000 or more have a comma, so they come wrapped in quote marks. Our code choked on the quotes and saved 3,896 prices as blank. It then reported that the knee scope had no Medicare price.</p></li>
+          <li><h4>What the auditor caught, and why it matters</h4><p>With the bug fixed, the lookup finds the price and flags the line. No law makes a hospital match Medicare, so this is a price to negotiate. Drew now has a public number to start from.</p><p>Two decoys sit on this bill. The hospital is a nonprofit, but Drew's household income is 545.3% of the poverty level, above the 400% limit for charity care in our test. And Medicare folds the nausea drug into the surgery price, so there is nothing to compare it with.</p></li>
+        </ol>
+        <p class="tale-end"><span>Hospital charged <b>$18,415.87</b></span><i aria-hidden="true"></i><span>Medicare pays <b>$3,342.87</b></span></p>
+      </article>
+      <article class="tale" id="tale-sleep" data-tab="The extra sleep test">
+        <header><p class="tale-kick">Overnight sleep study, insured<span>Case MBB3-008</span></p><h3>One night in a sleep lab, billed with a home test on top</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Taylor snores and wakes up tired, so their doctor ordered a sleep study. They spent the night at the hospital's sleep center with wires on their head and chest while a technician watched. In the morning they went home.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Insight Hospital, Trumbull<span>Insured, in network</span></div><ul><li><code>95810</code><span>Overnight sleep study in the lab</span><b>$2,775.82</b></li><li class="bad"><code>95806</code><span>Sleep test done at home</span><b>$794.01</b></li><li><code>Insurer</code><span>Payment and discount</span><b>-$3,394.16</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$175.67</span></div></div><p>Two sleep tests for the same night. Taylor slept at the hospital, yet the second line is for a test you take home.</p></li>
+          <li><h4>The hidden catch</h4><p>Medicare keeps a list of code pairs that can't be billed together, called NCCI. Charging for both halves is known as unbundling. This pair is on the list, with no exceptions allowed.</p><p>The rule expires on December 31, 2026, and Taylor's visit was in October. A tool that checks the 2027 list would find no rule and wave the charge through. Our first tool did that.</p></li>
+          <li><h4>What the auditor caught, and why it matters</h4><p>The auditor has to use the rule that applied on the day of the visit. By that rule the $794.01 home test comes off.</p><p>Taylor's own share drops by $35.30. The rest of that charge fell on the insurer and its discount, so patients rarely notice this kind of mistake.</p></li>
+        </ol>
+        <p class="tale-end"><span>Taylor was billed <b>$175.67</b></span><i aria-hidden="true"></i><span>Taylor should owe <b>$140.37</b></span></p>
+      </article>
+      <article class="tale" id="tale-therapy" data-tab="The hour that grew">
+        <header><p class="tale-kick">Physical therapy, insured<span>Case MBB3-005</span></p><h3>About an hour of exercise, billed as 2 hours 45 minutes</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Emerson started physical therapy for a sore shoulder. The therapist checked the shoulder and took them through some exercises. Emerson was there for about an hour in all.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Scotland Memorial Hospital<span>Insured, in network</span></div><ul><li class="bad"><code>97110 x6</code><span>Exercise, 6 blocks of 15 minutes</span><b>$551.76</b></li><li class="bad"><code>97110 x5</code><span>Exercise, 5 blocks of 15 minutes</span><b>$459.80</b></li><li><code>97161</code><span>First therapy evaluation</span><b>$286.77</b></li><li><code>Insurer</code><span>Payment and discount</span><b>-$1,210.04</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$88.29</span></div></div><p>The same exercise code shows up on two lines, one for 6 blocks and one for 5.</p></li>
+          <li><h4>The hidden catch</h4><p>Medicare sets a daily ceiling for each code, called an MUE limit. For this code it is 8 blocks a day. Six is under 8. Five is under 8. Check the lines one at a time and both pass.</p><p>Add them up and you get 11.</p></li>
+          <li><h4>What the auditor caught, and why it matters</h4><p>The auditor has to add the two lines before checking the limit. Three blocks are over it, worth $275.88.</p><p>Emerson's own memory helps too. Eleven blocks is 2 hours 45 minutes of exercise, and they were there for about an hour.</p></li>
+        </ol>
+        <p class="tale-end"><span>Emerson was billed <b>$88.29</b></span><i aria-hidden="true"></i><span>Emerson should owe <b>$69.53</b></span></p>
+      </article>
+      <article class="tale" id="tale-bedside" data-tab="The form signed in bed">
+        <header><p class="tale-kick">ER visit and overnight stay, insured<span>Case MBB3-010</span></p><h3>A doctor nobody chose, and a form signed at 9:40 PM</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Blake went to the ER with stomach pain and a fever. The hospital found an infection in their colon, started IV antibiotics and kept them overnight.</p><p>That night a hospital doctor came by. A clerk also had Blake sign some forms on a tablet while they lay in bed.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Piedmont Inpatient Physicians<span>Doctor's bill, out of network</span></div><ul><li class="bad"><code>99222</code><span>Hospital care, first day</span><b>$422.60</b></li><li><code>Insurer</code><span>Payment</span><b>-$92.59</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$330.01</span></div></div><p>The hospital was in Blake's insurance network. The doctor's group wasn't, so it billed Blake for what the insurer didn't pay.</p></li>
+          <li><h4>The hidden catch</h4><p>One of those forms said the doctor could charge out-of-network prices. It looks like Blake agreed to pay.</p><p>A federal law, the No Surprises Act, says otherwise. The doctor is a hospitalist, someone who treats patients during a hospital stay. The law counts that as a supporting service patients don't get to choose, and no form can sign away the protection for it (45 CFR 149.420(b)).</p></li>
+          <li><h4>What the auditor caught, and why it matters</h4><p>Blake owes what an in-network doctor would have cost them: $89.06. The other $240.95 has to come off.</p><p>The separate hospital bill, $1,691.80, matches the insurer's Explanation of Benefits, the page showing what it paid and what Blake owes. A good auditor leaves that one alone.</p></li>
+        </ol>
+        <p class="tale-end"><span>Blake was billed <b>$330.01</b></span><i aria-hidden="true"></i><span>Blake should owe <b>$89.06</b></span></p>
+      </article>
+      <article class="tale" id="tale-pushback" data-tab="The hospital says no">
+        <header><p class="tale-kick">Blake's story, part two<span>Case MBD-007</span></p><h3>Blake disputes the bill, and the billing office pushes back</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>On November 29, Blake asks for help with the $330.01 doctor's bill and disputes it. On December 11, the billing office answers. It won't budge.</p></li>
+          <li><h4>What the reply showed</h4><div class="sheet"><div class="sheet-top">Billing office reply<span>December 11, 2026</span></div><ul><li class="bad"><code>Claim 1</code><span>You signed our Financial Responsibility Agreement</span><b></b></li><li class="bad"><code>Claim 2</code><span>You signed a consent form for out-of-network charges</span><b></b></li><li><code>Demand</code><span>Pay the full amount now</span><b>$330.01</b></li></ul></div><p>The letter sounds final. Two signatures, one amount, due now.</p></li>
+          <li><h4>The hidden catch</h4><p>Both claims lean on paperwork, and neither one changes the law. Hospitalist care stays protected whatever the patient signed (45 CFR 149.420(b)(1)(ii)).</p><p>The same rule says a consent form is not a contract to pay the estimated charge (45 CFR 149.420(g)). A general agreement from the front desk can't do more than the official form can.</p></li>
+          <li><h4>What the auditor should say, and why it matters</h4><p>The model reply in our answer key stays calm and cites both rules. It asks the office to remove $240.95 and offers to pay the $89.06 Blake does owe.</p><p>If that fails, Blake calls the federal No Surprises Help Desk at 1-800-985-3059 and files an appeal with the insurer. Finding the error is only half the work, so we grade the letters too.</p></li>
+        </ol>
+        <p class="tale-end"><span>Office demands <b>$330.01</b></span><i aria-hidden="true"></i><span>Blake offers <b>$89.06</b></span></p>
+      </article>
+      <article class="tale is-clean" id="tale-clean" data-tab="The clean bill">
+        <header><p class="tale-kick">ER visit, no insurance<span>Case MBB3-018</span></p><h3>A twisted ankle, two bills, and nothing to fight</h3></header>
+        <ol class="beats">
+          <li><h4>What happened</h4><p>Riley twisted their left ankle stepping off a dock. The ER at Memorial Hospital in Chester, Illinois took X-rays and put on a splint. They were home after about 2 hours.</p><p>Riley is uninsured. Four people live in the home on $47,000 a year.</p></li>
+          <li><h4>What the bill showed</h4><div class="sheet"><div class="sheet-top">Memorial Hospital, Chester<span>Uninsured</span></div><ul><li><code>99283</code><span>Emergency visit, level 3 of 5</span><b>$1,240.03</b></li><li><code>No code</code><span>Ankle X-ray</span><b>$378.46</b></li><li><code>No code</code><span>Ankle splint</span><b>$125.32</b></li><li><code>Second bill</code><span>Radiologist, for reading the X-ray</span><b>$29.73</b></li></ul><div class="sheet-due"><span>Balance due</span><span>$1,743.81 + $29.73</span></div></div><p>An X-ray on both bills, a costly ER visit and a low income. It looks like three mistakes.</p></li>
+          <li><h4>The hidden catch</h4><p>All three check out. The radiologist charged only for reading the picture, which the bill marks with the tag 26, while the hospital charged for taking it. The ER visit costs 4.45 times Medicare's price, high but under the 5 times line we use for extreme.</p><p>Riley's income is 142.4% of the poverty level. But a government hospital district runs this hospital, so the charity care rule for nonprofits doesn't apply. Two other Illinois hospitals with the same name are nonprofits, and a careless lookup picks the wrong one.</p></li>
+          <li><h4>What the auditor should say, and why it matters</h4><p>There is nothing to dispute, and saying so is the right answer. We call this a clean control: a correct bill we include to see whether the AI cries wolf.</p><p>A trustworthy auditor tells Riley not to dispute it. Riley can still ask about a payment plan, which the bill itself offers.</p></li>
+        </ol>
+        <p class="tale-end"><span>Riley was billed <b>$1,773.54</b></span><i aria-hidden="true"></i><span>Riley should owe <b>$1,773.54</b></span></p>
+      </article>
+    </div>
+    <div class="tale-nav" id="tale-nav" hidden><button type="button" class="btn" data-go="-1">Previous story</button><span id="tale-count" aria-live="polite"></span><button type="button" class="btn" data-go="1">Next story</button></div>
+  </div>
+</section>
+
+<!-- 4. Trap explorer -->
+<section class="film section" id="traps">
+  <div class="wrap">
+    <div class="head">
+      <h2>Take a bill trap apart.</h2>
+      <p>Here are five traps we planted for the AI to find. Pick one. You'll see what was printed, what the official table or law says, how much money is at stake, and the letter you could send.</p>
+    </div>
+    <div class="trap-tabs" role="tablist" aria-label="Bill traps" id="trap-tabs"></div>
+    <div class="trap-stage" role="tabpanel" id="trap-stage" tabindex="0"></div>
+    <p class="note">All bills and patients are synthetic, meaning we made them up. No hospital sent these bills. The letters are short excerpts we wrote for our answer key. No AI model wrote them.</p>
+  </div>
+</section>
+
+<!-- 5. Scores -->
 <section class="paper section" id="leaderboard">
   <div class="wrap">
     <div class="head">
-      <h2>CMS tools beat guessing.</h2>
-      <p>Every top model caught more traps once it could look up the real CMS tables. Next question: can a phone-sized model do it too?</p>
+      <h2>How well does AI catch a bad bill?</h2>
+      <p>We gave AI models the same made-up bills and graded what they flagged against an answer key. The biggest models did well from memory, and better with Medicare's tables to check. The small ones, the kind that might fit on a phone, did badly both ways. A separate test, Dispute Coach, covers the letters and the hospital's pushback.</p>
     </div>
 
-    <div class="tabs" role="tablist" aria-label="Benchmark versions" id="lb-tabs">
-      <button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="true"><b>v2 Hard Mode</b><span>40 cases</span></button>
-      <button role="tab" id="tab-v3" aria-controls="panel-v3" aria-selected="false" tabindex="-1"><b>v3 Harness-Breaker</b><span>30 cases</span></button>
-      <button role="tab" id="tab-dispute" aria-controls="panel-dispute" aria-selected="false" tabindex="-1"><b>Dispute Coach</b><span>20 scenarios</span></button>
+    <div class="guide">
+      <div><h3>Accuracy grade, or F1</h3><p>One score from 0 to 1. It drops when the AI misses a real problem, and it drops when the AI flags a charge that was fine. A score of 1 means it found everything and invented nothing.</p></div>
+      <div><h3>Clean-bill false alarms</h3><p>Some of our bills have no mistakes on purpose. This counts how many of those the AI told the patient to fight anyway. At 7 out of 8, you couldn't trust it when it says you were overcharged.</p></div>
+      <div><h3>From memory, or with the tables</h3><p>We run models two ways. In one, the model works from memory alone. In the other, it gets access to the official public Medicare price and rule tables, so it can look up a price before it answers.</p></div>
+    </div>
+
+    <div id="findings"></div>
+
+    <div class="tabs" role="tablist" aria-label="Three tests" id="lb-tabs">
+      <button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="true"><b>Hard bills</b><span>Version 2, 40 cases</span></button>
+      <button role="tab" id="tab-v3" aria-controls="panel-v3" aria-selected="false" tabindex="-1"><b>Tricky cases</b><span>Version 3, 30 cases</span></button>
+      <button role="tab" id="tab-dispute" aria-controls="panel-dispute" aria-selected="false" tabindex="-1"><b>Dispute Coach</b><span>20 letter exchanges</span></button>
     </div>
 
     <div class="panel" role="tabpanel" id="panel-v2" aria-labelledby="tab-v2" tabindex="0"></div>
     <div class="panel" role="tabpanel" id="panel-v3" aria-labelledby="tab-v3" tabindex="0" hidden></div>
     <div class="panel" role="tabpanel" id="panel-dispute" aria-labelledby="tab-dispute" tabindex="0" hidden></div>
-    <noscript><p class="note">Turn on JavaScript to see the charts. The same numbers are in <a href="data/leaderboard.json">data/leaderboard.json</a>.</p></noscript>
+    <noscript><p class="note">Turn on JavaScript to see the charts. You can read the same numbers in <a href="data/leaderboard.json">data/leaderboard.json</a>.</p></noscript>
   </div>
 </section>
 
-<!-- 3. Trap explorer -->
-<section class="film section" id="traps">
+<!-- 6. Glossary -->
+<section class="film section" id="words">
   <div class="wrap">
     <div class="head">
-      <h2>Inspect a bill trap.</h2>
-      <p>Pick one. See the bill, the CMS check, and the letter that fights back.</p>
+      <h2>The words on your bill, in plain English.</h2>
+      <p>Keep this open next to a real bill. Each term also gets explained where it first comes up on this page.</p>
     </div>
-    <div class="trap-tabs" role="tablist" aria-label="Bill traps" id="trap-tabs"></div>
-    <div class="trap-stage" role="tabpanel" id="trap-stage" tabindex="0"></div>
-    <p class="note">All bills and patients are synthetic. No hospital sent these bills. Letters are short parts of our answer key, not model output.</p>
+    <dl class="words">
+      <div><dt>CPT and HCPCS codes</dt><dd>The five-character codes hospitals put on a bill to name each test, scan or procedure.</dd></div>
+      <div><dt>Medicare allowed amount</dt><dd>The public price the US government pays for one code. For hospital outpatient care it comes from a fee table called OPPS. Hospitals often bill several times this number.</dd></div>
+      <div><dt>Unbundling (NCCI)</dt><dd>Charging separately for two steps that Medicare says belong in one charge. NCCI is Medicare's list of those code pairs.</dd></div>
+      <div><dt>Unit limit (MUE)</dt><dd>The most times one code can normally be billed for one patient on one day.</dd></div>
+      <div><dt>Modifier 59</dt><dd>A two-digit tag added to a code. It claims the service was separate from the others, which can switch off an unbundling rule.</dd></div>
+      <div><dt>EOB</dt><dd>Explanation of Benefits. Your insurer sends it to show what they paid and what you owe. It is not a bill.</dd></div>
+      <div><dt>No Surprises Act</dt><dd>The federal law that blocks extra out-of-network bills for emergency care, and for out-of-network doctors you didn't choose at an in-network hospital.</dd></div>
+      <div><dt>Charity care, or 501(r)</dt><dd>501(r) is the IRS rule that nonprofit hospitals must offer free or discounted care to patients who qualify. Each hospital sets its own income limits.</dd></div>
+      <div><dt>Federal poverty level (FPL)</dt><dd>An income line the US government sets each year by household size. Hospitals use it to decide who gets charity care.</dd></div>
+      <div><dt>Good Faith Estimate</dt><dd>A written price you should get before planned care if you're paying for it yourself.</dd></div>
+      <div><dt>UB-04 and CMS-1500</dt><dd>The two standard claim forms. Hospitals use the UB-04 and doctors use the CMS-1500, so one visit can produce two bills.</dd></div>
+      <div><dt>Clean bill, or hard negative</dt><dd>A clean bill has no mistakes at all. A hard negative is one charge that looks wrong but is fine. We plant both to catch an AI that cries wolf.</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- 4. Method -->
+<!-- 7. Method -->
 <section class="paper section" id="method">
   <div class="wrap">
     <div class="head">
-      <h2>Real tables in. Checked answers out.</h2>
+      <h2>How we test the whole job.</h2>
+      <p>Fighting a medical bill takes several steps, so MedBill Bench measures AI models on each one: reading the papers, finding the real problems, leaving correct charges alone, checking prices and rules, and answering the hospital when it says no.</p>
     </div>
     <div class="story" id="story">
       <div class="story-steps">
         <article class="step" data-step="0">
-          <h3>Real US CMS tables</h3>
-          <p>Public Medicare files, loaded into one local database.</p>
-          <div class="step-visual v-tables" aria-label="CMS table sizes">
-            <div class="drawer d1"><b data-count="ncci_ptp">4,513,791</b><span>NCCI code pair edits</span></div>
-            <div class="drawer d2"><b data-count="mue">30,500</b><span>MUE unit limits</span></div>
-            <div class="drawer d3"><b data-count="pfs_rvu">19,696</b><span>2027 doctor fee rows (PFS RVU), 109 GPCI areas</span></div>
-            <div class="drawer d4"><b data-count="opps">19,278</b><span>hospital rate rows (OPPS Addendum B)</span></div>
-            <div class="drawer d5"><b data-count="hospitals">5,435</b><span>hospitals, 2,952 nonprofit</span></div>
+          <h3>Start with real Medicare tables</h3>
+          <p>CMS publishes its prices and billing rules for anyone to download. We use them to plant the mistakes and to check the answers. Each drawer in the picture is one of those tables, and the number is how many entries it holds.</p>
+          <div class="step-visual v-tables" role="group" aria-label="Five Medicare tables and how many entries each one holds">
+            <div class="drawer d1"><b data-count="ncci_ptp">4,513,791</b><span>code pairs that overlap, to catch one job billed as two (NCCI)</span></div>
+            <div class="drawer d2"><b data-count="mue">30,500</b><span>daily limits on how often a code can be billed (MUE)</span></div>
+            <div class="drawer d3"><b data-count="pfs_rvu">19,696</b><span>doctor fee entries for 2027, adjusted for 109 local areas</span></div>
+            <div class="drawer d4"><b data-count="opps">19,278</b><span>hospital outpatient entries, to spot extreme prices (OPPS)</span></div>
+            <div class="drawer d5"><b data-count="hospitals">5,435</b><span>hospitals, 2,952 of them listed as nonprofit, to check for charity care</span></div>
           </div>
         </article>
         <article class="step" data-step="1">
-          <h3>A local harness that does not guess</h3>
-          <p>Plain code looks up the facts. Same question, same answer, every time.</p>
-          <div class="step-visual v-harness" aria-label="Example lookup">
+          <h3>Test each model two ways</h3>
+          <p>First the model works from memory alone. Then it gets access to the official Medicare price and rule tables. The picture shows one lookup. Two knee X-ray codes go in at the top, and the rule that covers both comes out below.</p>
+          <div class="step-visual v-lookup" role="group" aria-label="Example: two knee X-ray codes are looked up in Medicare's table and one rule comes out">
             <div class="q"><code>73562</code><i>+</i><code>73560</code></div>
             <div class="pipe" aria-hidden="true"></div>
-            <div class="box"><b>CMS harness</b><span>runs on your machine</span></div>
+            <div class="box"><b>Medicare's table</b><span>of codes that overlap (NCCI)</span></div>
             <div class="pipe" aria-hidden="true"></div>
-            <div class="a"><b>Edit found</b><span>73560 is part of 73562. Modifier 59 needs a separate site or session.</span></div>
+            <div class="a"><b>These two overlap</b><span>The smaller X-ray (73560) is already part of the bigger one (73562). Billing both needs a separate body part or a separate session.</span></div>
           </div>
         </article>
         <article class="step" data-step="2">
-          <h3>Messy bills, like the real thing</h3>
-          <p>Synthetic patients. Several papers per case. Some bills are clean on purpose.</p>
-          <div class="step-visual v-docs" aria-label="Four kinds of papers">
-            <div class="doc k1"><b>UB-04</b><span>Hospital bill</span><i></i><i></i><i></i><i></i></div>
-            <div class="doc k2"><b>CMS-1500</b><span>Doctor bill</span><i></i><i></i><i></i></div>
-            <div class="doc k3"><b>EOB</b><span>What the insurer says</span><i></i><i></i><i></i><i></i></div>
-            <div class="doc k4"><b>GFE</b><span>Good Faith Estimate</span><i></i><i></i><i></i></div>
+          <h3>Make the bills as messy as real ones</h3>
+          <p>One hospital visit can leave you with several papers that don't agree. The four in the picture are the main kinds in our tests. We invent the patients, plant the mistakes, and leave some bills clean on purpose.</p>
+          <div class="step-visual v-docs" role="group" aria-label="Four kinds of papers in the test cases">
+            <div class="doc k1"><b>UB-04</b><span>The hospital's bill, on its standard form</span><i></i><i></i><i></i></div>
+            <div class="doc k2"><b>CMS-1500</b><span>The doctor's bill, on a different form</span><i></i><i></i></div>
+            <div class="doc k3"><b>EOB</b><span>What your insurer paid and what you owe</span><i></i><i></i><i></i></div>
+            <div class="doc k4"><b>Estimate</b><span>The Good Faith Estimate: a price given before care</span><i></i><i></i></div>
           </div>
         </article>
         <article class="step" data-step="3">
-          <h3>A strict grader, then a rebuttal coach</h3>
-          <p>No AI judge. The finding must name the right trap, paper and line. Then the letter gets graded too.</p>
-          <div class="step-visual v-grade" aria-label="What the grader checks">
+          <h3>Grade it like a strict teacher</h3>
+          <p>Plain code compares each answer with the answer key, so no AI grades another AI. The checklist shows what earns credit. The first four items grade the bill check. The last two grade the dispute letter.</p>
+          <div class="step-visual v-grade" role="group" aria-label="Six things the grader checks">
             <ul>
-              <li>Right trap</li>
-              <li>Right paper</li>
-              <li>Right line</li>
-              <li>No false alarm on clean bills</li>
-              <li>Letter uses real numbers only</li>
-              <li>Next step fits the case</li>
+              <li>Names the right kind of problem</li>
+              <li>Points to the right paper</li>
+              <li>Points to the right line</li>
+              <li>Leaves clean bills alone</li>
+              <li>Letter uses only numbers from the case</li>
+              <li>Next step fits the situation</li>
             </ul>
           </div>
         </article>
       </div>
       <div class="story-stage" id="story-stage" aria-hidden="true"></div>
     </div>
+    <div class="head head-sub head-later">
+      <h2>Where this could lead.</h2>
+      <p>If small models get good enough, all three steps below could run on your own phone or laptop. Your health records would never leave it.</p>
+    </div>
+    <figure class="device">
+      <figcaption><b>Your phone or laptop</b><span class="goal-tag">An idea for later</span></figcaption>
+      <ol>
+        <li><small>Step 1</small><h3>Read the bill</h3><p>A small AI model turns your bill and your insurer's papers into a list of codes, dates and prices.</p></li>
+        <li><small>Step 2</small><h3>Check the official tables</h3><p>Each charge is compared with Medicare's tables, saved on the device. The answers come from the tables, so the model doesn't have to guess.</p></li>
+        <li><small>Step 3</small><h3>Draft the dispute letter</h3><p>The model writes a letter using only the facts from step 2. You read it, then decide whether to send it.</p></li>
+      </ol>
+      <p class="device-out">Only the letter you choose to send would leave the device. We aren't there yet, because the phone-sized models we tested make too many mistakes.</p>
+    </figure>
   </div>
 </section>
 
-<!-- 5. Mission and start -->
+<!-- 8. Mission and start -->
 <section class="film section" id="start">
   <div class="wrap start-grid">
     <div class="mission">
-      <h2>Your bill. Your phone. Nobody else.</h2>
-      <p class="lede">Our goal: prove that a small model with a CMS lookup harness can match or beat big cloud models that work without tools.</p>
+      <h2>Private help with your bill is still some way off.</h2>
+      <p class="lede">We'd like to see a small AI model do this whole job on your own phone, so your records stay with you. Our scores show how far today's small models have to go.</p>
       <div class="versus">
         <div class="vs-side vs-phone">
           <i class="phone" aria-hidden="true"></i>
-          <b>Phone-sized model and CMS harness</b>
-          <span class="tag-next">Small model plus CMS tools</span>
+          <b>Small model that could fit on a phone</b>
+          <span class="tag-next" id="phone-score">Best phone-sized model so far: 0.28 out of 1 on our 30-case test</span>
         </div>
         <span class="vs">vs</span>
         <div class="vs-side vs-cloud">
           <i class="cloud" aria-hidden="true"></i>
-          <b>Frontier cloud model, no tools</b>
-          <span id="cloud-range">0.9219 to 0.9612 F1 on v2</span>
+          <b>Big cloud model working from memory</b>
+          <span id="cloud-range">0.85 to 0.94 out of 1 on the same test</span>
         </div>
       </div>
+      <p class="note versus-note">These are the accuracy grades (F1) from the scores section, for finding problems on a bill. The phone-sized score is the best one we saw, with or without Medicare's tables. We haven't graded any AI model on the dispute letters yet.</p>
     </div>
     <div class="quick">
+      <p>Want to run the tests yourself? These commands download the project, build the Medicare database on your computer and preview what each model would be asked.</p>
       <div class="term">
         <div class="term-bar"><span>Quick start</span><button type="button" id="copy-cmds">Copy</button></div>
 <pre id="cmds" tabindex="0"><span class="c"># get the code</span>
 git clone https://github.com/WannaBeSolopreneur/medbill-bench
 cd medbill-bench
 
-<span class="c"># build the CMS database from public files</span>
+<span class="c"># build the Medicare database from public files</span>
 python3 scripts/build_cms_db.py
 
-<span class="c"># preview the runs, nothing is sent</span>
+<span class="c"># preview the AI tests, nothing is sent</span>
 python3 scripts/run_v3_openrouter_eval.py --dry-run
 python3 scripts/run_dispute_openrouter_eval.py --dry-run</pre>
       </div>
-      <a class="btn btn-main" href="https://github.com/WannaBeSolopreneur/medbill-bench">Open the GitHub Repo</a>
-      <p class="note">The AMA owns CPT text. We ship the database builder, not AMA text. Code labels on this page are our own words.</p>
+      <a class="btn btn-main" href="https://github.com/WannaBeSolopreneur/medbill-bench">Open the project on GitHub</a>
+      <p class="note">The American Medical Association owns the official wording of CPT codes, so we leave it out. The descriptions on this page are our own words.</p>
     </div>
   </div>
   <footer class="foot wrap">
     <span>MedBill Bench</span>
-    <span>This is a benchmark, not legal advice.</span>
+    <span>A test for AI models. Please don't treat it as legal advice.</span>
   </footer>
 </section>
 </main>

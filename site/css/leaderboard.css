@@ -36,7 +36,7 @@
 .js .bars:not(.in) .bar span { left: 8px; }
 
 .dumb { display: grid; gap: 2px; }
-.dumb-row { display: grid; grid-template-columns: 170px minmax(0, 1fr) 122px; gap: 16px; align-items: center; min-height: 34px; font-size: .93rem; }
+.dumb-row { display: grid; grid-template-columns: 300px minmax(0, 1fr) 122px; gap: 16px; align-items: center; min-height: 34px; padding: 7px 0; font-size: .93rem; }
 .dumb-line { position: relative; height: 18px; margin: 0 8px; }
 .dumb-line::before { content: ""; position: absolute; inset: 8.5px 0 auto; height: 1px; background: #dde6e3; }
 .dumb-line u { position: absolute; top: 7.5px; height: 3px; background: #b5d9d1; transition: left .5s var(--ease), width .5s var(--ease); }
@@ -122,7 +122,8 @@ th { font-weight: 600; color: var(--dim); }
   .seg { width: 100%; }
   .seg button { flex: 1; padding: 6px 6px; font-size: .84rem; line-height: 1.15; }
   .controls .grok { margin-left: 0; }
-  .dumb-row { grid-template-columns: 118px minmax(0, 1fr) 84px; gap: 6px; font-size: .84rem; }
+  .dumb-row { grid-template-columns: minmax(0, 1fr) 92px; gap: 6px; font-size: .9rem; }
+  .dumb-row > span { grid-column: 1 / -1; }
   .dumb-row code { font-size: .72rem; }
   .tactics, .turns { grid-template-columns: minmax(0, 1fr); }
   .cell { font-size: .6rem; }

@@ -2,6 +2,7 @@
   "use strict";
   const M = window.MBB;
   M.tooltips();
+  M.stories();
   M.traps();
   M.scanner();
   M.data().then((d) => { M.leaderboard(d); M.method(d.cms); });
