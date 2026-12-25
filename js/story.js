@@ -287,6 +287,15 @@
 
     /* lines under another paper, or on a bill that is not there yet, cannot be tapped or reached by keyboard.
        The rows wake up as soon as the bill can be read: half faded in on phones, first rows on screen on wide screens */
+    /* a slip can land in the middle of a row. Hide any row it cuts through, so only whole rows stay visible above it. */
+    const slipOn = [[$('eob'), eob > 0.02 && eobOut < 0.98], [$('share'), share > 0.02 && shareOut < 0.98], [$('act'), act > 0.02]];
+    const billBox = bill.getBoundingClientRect();
+    const cuts = slipOn.filter(([, on]) => on).map(([s]) => s.getBoundingClientRect()).filter((b) => b.height > 0 && b.bottom > billBox.top && b.top < billBox.bottom && b.right > billBox.left && b.left < billBox.right);
+    rows.forEach((r) => {
+      const rb = r.getBoundingClientRect();
+      const cut = cuts.some((b) => rb.bottom > b.top + 1 && rb.top < b.top - 1 && rb.bottom > b.top);
+      r.style.visibility = cut ? 'hidden' : '';
+    });
     const covered = (eob > 0.3 && eobOut < 0.7) || (share > 0.3 && shareOut < 0.7) || act > 0.3 || shown < (big ? 0.15 : 0.5);
     if (lines.inert !== covered) lines.inert = covered;
     /* an open explainer closes when the beat changes. The change counts a little early,
