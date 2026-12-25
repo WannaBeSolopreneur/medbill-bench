@@ -1,7 +1,7 @@
 /* The three leaderboard tabs. All numbers come from data/leaderboard.json. */
 (function () {
   "use strict";
-  const { el, esc, showIn, tabs } = window.MBB;
+  const { el, esc, showIn, tabs, count } = window.MBB;
   const f4 = (x) => x.toFixed(4), f2 = (x) => x.toFixed(2);
   const pct = (x) => (x * 100).toFixed(1).replace(".0", "") + "%";
 
@@ -14,7 +14,7 @@
     modifier_59_abuse: ["Modifier 59 misuse", "A tag claims two services were separate when they weren't."],
     duplicate_charge: ["Duplicate charge", "The same service is billed twice."],
     split_bill_duplicate: ["Billed on two bills", "The hospital and the doctor both charge for the same work."],
-    eob_balance_billing: ["Billed above the EOB", "The bill asks for more than the insurer's statement says you owe."],
+    eob_balance_billing: ["Billed above the EOB", "The bill asks for more than you owe under your insurer's statement, or ignores a payment."],
     eob_oop_max_violation: ["Over the yearly maximum", "You're charged beyond your plan's yearly spending limit."],
     nsa_violation: ["Surprise bill", "A bill breaks the No Surprises Act, the federal limit on out-of-network and estimate surprises."],
     charity_care_eligible: ["Charity care missed", "A low-income patient at a nonprofit hospital isn't getting the discount."],
@@ -26,26 +26,78 @@
   };
   const KIND = { naked: ["k-naked", "From memory alone"], tools: ["k-tools", "With Medicare's tables"], tools_v3: ["k-tools", "With Medicare's tables"], tools_v2: ["k-toolsold", "With our first table lookups"], baseline: ["k-base", "Fixed rules, no AI"] };
 
-  const explain = (title, ...paras) => `<div class="explain"><h4>${title}</h4>${paras.map((p) => `<p>${p}</p>`).join("")}</div>`;
+  const explain = (text) => `<p class="explain">${text}</p>`;
   const range = (rows, mode) => { const v = rows.filter((r) => r.headline && r.mode === mode).map((r) => r.f1); return [Math.min(...v), Math.max(...v)]; };
-  const BIG = ["Claude Opus 5.6", "GPT-6.3 Astra", "Gemini 4 Argon"], PHONE = ["Ministral 3B", "Gemma 3 4B"];
+  const BIG = ["Claude Opus 5.6", "GPT-6.3 Astra", "Gemini 4 Argon"], PHONE = ["Ministral 3B", "Gemma 3 4B", "Gemma 3 12B"];
 
   const legend = (modes) => '<div class="legend">' + modes.map((m) => `<span><i class="${KIND[m][0]}"></i>${KIND[m][1]}</span>`).join("") + "</div>";
 
-  /* Grouped horizontal bars, one group per model. */
-  function bars(rows, key) {
-    const m = METRICS[key], max = m.max || rows[0].clean_total;
-    const ticks = m.ticks || [0, max / 2, max];
-    const groups = new Map();
-    rows.forEach((r) => groups.set(r.model, (groups.get(r.model) || []).concat(r)));
-    const order = Object.keys(KIND);
-    const box = el(`<div class="bars"><div class="axis" aria-hidden="true">${ticks.map((t) => `<span style="left:${t / max * 100}%"><em>${m.tick(t)}</em></span>`).join("")}</div></div>`);
-    groups.forEach((rs, name) => {
-      rs.sort((a, b) => order.indexOf(a.mode) - order.indexOf(b.mode));
-      box.append(el(`<div class="bar-row"><b>${esc(name)}</b><div class="bar-pair">${rs.map((r) =>
-        `<div class="bar" tabindex="0" role="img" aria-label="${esc(name)}, ${KIND[r.mode][1]}, ${m.name} ${m.show(r)}" style="--v:${m.get(r) / max}" data-tip="${esc(name)}, ${KIND[r.mode][1]}|${m.name}: ${m.show(r)}|Found ${r.tp} of ${r.tp + r.fn} planted problems|Raised ${r.fp} false ${r.fp === 1 ? "alarm" : "alarms"} in total"><i class="${KIND[r.mode][0]}"></i><span>${m.show(r)}</span></div>`).join("")}</div></div>`));
+  const VIEWS = { naked: "From memory alone", tools: "With Medicare's tables", both: "Compare side-by-side" };
+
+  /* One chart that stays on the page. Changing the view or the measure moves the same bars, numbers and dots.
+     Lane A shows the picked mode. Lane B opens under it for the side-by-side view. */
+  function chart(rows, total) {
+    const models = [...new Set(rows.filter((r) => r.mode !== "baseline").map((r) => r.model))], base = rows.find((r) => r.mode === "baseline");
+    const box = el('<div class="bars chart"><div class="axis" aria-hidden="true"></div></div>');
+    const lane = (c) => `<div class="lane ${c}" role="img" tabindex="0"><div class="track"><i></i><span></span></div><div class="dots" aria-hidden="true">${"<u></u>".repeat(total)}<small></small></div></div>`;
+    const make = (name) => { const n = el(`<div class="bar-row"><b>${esc(name)}</b><div class="lanes">${lane("a")}${lane("b")}<p class="no-run"></p></div></div>`); box.append(n); return n; };
+    const nodes = models.map((m) => [m, make(m)]);
+    const baseNode = base && make(base.model);
+
+    function fill(node, r, key) {
+      const off = !r;
+      node.classList.toggle("off", off);
+      if (off) { node.removeAttribute("data-tip"); return; }
+      const m = METRICS[key], max = m.max || total, v = m.get(r), span = node.querySelector(".track span"), was = node._v === undefined || node._k !== key ? 0 : node._v;
+      node.style.setProperty("--v", v / max);
+      node.querySelector("i").className = KIND[r.mode][0];
+      count(span, was, v, (x) => (x === v ? m.show(r) : key === "f1" ? f4(x) : key === "exact" ? pct(x) : Math.round(x) + " of " + total), 900);
+      node._v = v; node._k = key;
+      node.querySelectorAll("u").forEach((u, i) => { u.style.setProperty("--i", i); u.classList.toggle("hit", r.clean_fp !== null && i < r.clean_fp); });
+      node.querySelector("small").textContent = `${r.clean_fp} of ${total}`;
+      node.setAttribute("aria-label", `${r.model}, ${KIND[r.mode][1]}, ${m.name} ${m.show(r)}, false alarms on ${r.clean_fp} of ${total} correct bills`);
+      node.dataset.tip = `${r.model}, ${KIND[r.mode][1]}|${m.name}: ${m.show(r)}|Found ${r.tp} of ${r.tp + r.fn} planted problems|Raised ${r.fp} false ${r.fp === 1 ? "alarm" : "alarms"} in total, on ${r.clean_fp} of ${total} correct bills`;
+    }
+    function update(view, key, hide) {
+      const m = METRICS[key], max = m.max || total, ticks = m.ticks || [0, total / 2, total];
+      box.querySelector(".axis").innerHTML = ticks.map((t) => `<span style="left:${t / max * 100}%"><em>${m.tick(t)}</em></span>`).join("");
+      nodes.forEach(([name, n]) => {
+        const get = (tools) => rows.find((r) => r.model === name && (r.mode === "naked") !== tools);
+        const mem = get(false), tab = get(true), a = view === "tools" ? tab : view === "naked" ? mem : mem || tab, b = view === "both" && mem ? tab : null;
+        n.hidden = !!hide && hide(name);
+        fill(n.querySelector(".a"), a, key);
+        fill(n.querySelector(".b"), b, key);
+        n.querySelector(".no-run").textContent = a ? "" : "Not run this way";
+      });
+      if (baseNode) { fill(baseNode.querySelector(".a"), base, key); fill(baseNode.querySelector(".b"), null, key); }
+    }
+    showIn(box);
+    return { box, update };
+  }
+
+  /* View switch, measure switch, legend and chart, shared by both bill tests. say(view) gives the one-line reading. */
+  function board(rows, total, metrics, say, extra) {
+    let view = "both", key = "f1", hide = null;
+    const seg = (label, items, attr) => `<div class="seg" role="group" aria-label="${label}">${items.map(([k, t]) => `<button type="button" data-${attr}="${k}">${t}</button>`).join("")}</div>`;
+    const node = el(`<div><div class="controls">${seg("How the AI worked", Object.entries(VIEWS), "view")}</div><p class="explain" aria-live="polite"></p>
+      <div class="controls minor">${seg("What to measure", metrics.map((k) => [k, METRICS[k].name]), "k")}${legend(["naked", "tools", "baseline"])}${extra || ""}</div>
+      <div class="dots-head" aria-hidden="true"><span>False alarms on ${total} correct bills</span></div></div>`);
+    const c = chart(rows, total);
+    node.append(c.box);
+    function draw() {
+      node.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
+      node.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === key));
+      node.querySelector(".explain").textContent = say(view);
+      c.update(view, key, hide);
+    }
+    node.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-view],[data-k]");
+      if (!b || !b.matches("button")) return;
+      if (b.dataset.view) view = b.dataset.view; else key = b.dataset.k;
+      draw();
     });
-    return box;
+    draw();
+    return { node, filter: (fn) => { hide = fn; draw(); } };
   }
 
   function table(rows) {
@@ -54,34 +106,27 @@
   }
 
   function v2(panel, d) {
-    let key = "f1", grok = false, model = null;
+    let grok = false, model = null;
     const nk = range(d.rows, "naked"), tl = range(d.rows, "tools");
-    const main = el(`<div class="card">
-      <h3>${d.n_cases} made-up cases, ${d.traps} planted problems</h3><p>Some cases hide more than one problem. And ${d.clean_controls} of the ${d.n_cases} have none at all, to see whether the AI cries wolf.</p>
-      ${explain("What this chart is showing", "Each bar grades one AI model. Orange bars worked from memory alone. Green bars had access to Medicare's official price and rule tables. The gray bar is a short list of fixed rules with no AI, for comparison.",
-        `Compare orange with green for the same model. From memory, the big cloud models scored ${f2(nk[0])} to ${f2(nk[1])}. With the tables they reached ${f2(tl[0])} to ${f2(tl[1])}. For a patient, that means fewer missed overcharges and fewer pointless fights.`)}
-      <p class="hint"></p>
-      <div class="controls"><div class="seg" role="group" aria-label="What to measure">${Object.entries(METRICS).map(([k, m]) => `<button type="button" data-k="${k}">${m.name}</button>`).join("")}</div>
-      ${legend(["naked", "tools", "baseline"])}<label class="grok"><input type="checkbox">Add Grok 4.7</label></div>
-      <div class="plot"></div><div class="tbl"></div></div>`);
-    const types = el(`<div class="card"><h3>Which problems are hard to catch from memory?</h3><p>Pick a model to see its grade for each kind of billing problem.</p>
-      ${explain("What this chart is showing", "Each row is one kind of problem. The orange dot is the grade from memory and the green dot is the grade with Medicare's tables, from 0 on the left to 1 on the right. A long line between them means the tables made a big difference. One dot means the grade didn't change.",
-        "Extreme markup has the widest gaps. An AI can't tell you a price is five times too high unless it knows the normal price.")}
-      <div class="controls"><div class="seg" role="group" aria-label="Model"></div>${legend(["naked", "tools"])}</div><div class="dumb"></div></div>`);
-    panel.append(main, types);
     const rows = () => d.rows.filter((r) => r.headline || grok);
     const names = () => [...new Set(rows().filter((r) => r.mode !== "baseline").map((r) => r.model))];
-
-    function draw() {
-      main.querySelector(".hint").textContent = METRICS[key].hint;
-      main.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === key));
-      const b = bars(rows(), key);
-      main.querySelector(".plot").replaceChildren(b);
-      showIn(b);
-      const t = main.querySelector(".tbl"), open = t.querySelector("details") && t.querySelector("details").open;
-      t.innerHTML = table(rows());
-      t.firstElementChild.open = !!open;
-    }
+    const off = d.rows.filter((r) => !r.headline).map((r) => r.model);
+    const main = el(`<div class="card"><h3>${d.n_cases} made-up cases, ${d.traps} planted problems</h3><p>${d.clean_controls} of the ${d.n_cases} have no mistakes at all.</p></div>`);
+    const say = {
+      naked: `From memory, the big cloud models score ${f2(nk[0])} to ${f2(nk[1])}.`,
+      tools: `With the tables, they reach ${f2(tl[0])} to ${f2(tl[1])}.`,
+      both: `Orange is from memory (${f2(nk[0])} to ${f2(nk[1])}). Green is with the tables (${f2(tl[0])} to ${f2(tl[1])}).`,
+    };
+    const b = board(d.rows, d.clean_controls, ["f1", "exact", "clean"], (v) => say[v], '<label class="grok"><input type="checkbox">Add Grok 4.7</label>');
+    const tbl = el('<div class="tbl"></div>');
+    const drawTable = () => { const t = tbl.querySelector("details"), open = t && t.open; tbl.innerHTML = table(rows()); tbl.firstElementChild.open = !!open; };
+    main.append(b.node, tbl);
+    b.filter((n) => !grok && off.includes(n));
+    drawTable();
+    const types = el(`<div class="card"><h3>Which problems are hard to catch from memory?</h3>
+      ${explain("Orange dot: grade from memory. Green dot: grade with the tables. A long line means the tables helped a lot, and one dot means no change.")}
+      <div class="controls"><div class="seg" role="group" aria-label="Model"></div>${legend(["naked", "tools"])}</div><div class="dumb"></div></div>`);
+    panel.append(main, types);
     function drawTypes() {
       if (!names().includes(model)) model = names()[0];
       types.querySelector(".seg").innerHTML = names().map((n) => `<button type="button" data-m="${esc(n)}" aria-pressed="${n === model}">${esc(n)}</button>`).join("");
@@ -99,10 +144,9 @@
         r.children[2].innerHTML = x === y ? `<b>${f2(y)}</b>` : `${f2(x)} to <b>${f2(y)}</b>`;
       });
     }
-    main.addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) { key = b.dataset.k; draw(); } });
-    main.querySelector("input").addEventListener("change", (e) => { grok = e.target.checked; draw(); drawTypes(); });
+    main.querySelector("input").addEventListener("change", (e) => { grok = e.target.checked; b.filter((n) => !grok && off.includes(n)); drawTable(); drawTypes(); });
     types.addEventListener("click", (e) => { const b = e.target.closest("[data-m]"); if (b) { model = b.dataset.m; drawTypes(); types.querySelector('[aria-pressed="true"]').focus(); } });
-    draw(); drawTypes();
+    drawTypes();
   }
 
   function v3(panel, d, cms) {
@@ -119,9 +163,8 @@
     const side = (title, x, after) => `<div class="probe-side"><h4>${title}</h4>
       <div class="cells" role="img" aria-label="${title}: ${x.wrong} of ${n} cases with a wrong or unclear lookup, ${x.changes_answer} of ${n} where it would change the advice">${p.cases.map((c, i) => cell(c, i, after)).join("")}</div>
       <div class="big"><div><b>${x.wrong}<small> / ${n}</small></b>cases with a wrong or unclear lookup</div><div><b>${x.changes_answer}<small> / ${n}</small></b>cases where it would change the advice</div></div></div>`;
-    const probe = el(`<div class="card"><h3>Checking our own table lookups</h3><p>A model that trusts a wrong lookup gives bad advice with confidence. We wrote these ${n} cases to find mistakes in how our code reads the tables, so our bugs would not skew the scores above.</p>
-      ${explain("What these squares are showing", `Each square is one test case. We ran the same lookups twice, before our fixes on the left and after them on the right. No AI was involved.`,
-        `Solid red means the wrong lookup would have changed what the patient was told, such as missing a real overcharge. That happened in ${p.before.changes_answer} of ${n} cases. After the fix it happened in ${p.after.changes_answer}.`)}
+    const probe = el(`<div class="card"><h3>Did our lookups give wrong answers?</h3>
+      ${explain(`Each square is one test case. Solid red means a wrong lookup would have changed the advice. Our fixes took that from ${p.before.changes_answer} of ${n} cases to ${p.after.changes_answer}.`)}
       <div class="two">${side("Before the fixes", p.before, false)}${side("After the fixes", p.after, true)}</div>
       <div class="cell-key"><span><i class="cell flip"></i>Wrong, and changes the advice</span><span><i class="cell wrong"></i>Wrong or unclear only</span><span><i class="cell"></i>No wrong lookup</span></div></div>`);
     probe.querySelectorAll(".cells").forEach(showIn);
@@ -129,19 +172,18 @@
     /* Plainer names for the three versions in the data. */
     const stage = (label) => ({ "Old tools": "First version", "Fixed lookups": "Lookups fixed", "Fixed lookups and new tools": "Lookups fixed, more added" })[label] || label;
     const fm = d.failure_modes;
-    const stairs = el(`<div class="card"><h3>An early reference point, with no AI</h3><p>This rule checker follows a fixed list of rules and looks up each answer. It gives us a rough idea of how much the public government tables can catch alone.</p>
-      ${explain("What this chart is showing", `Each bar is one version of the checker, graded from 0 to 1. Taller is better. As we fixed our lookups and added more, the grade rose from ${f2(d.naive[0].f1)} to ${f2(rc.f1)}.`,
-        `That last version found ${rc.tp} of the ${traps} planted problems and raised no false alarms. Most of the ones it missed were visits billed at too high a level, which takes judgment to spot.`)}
+    const stairs = el(`<div class="card"><h3>What fixed rules catch with no AI</h3>
+      ${explain(`As we fixed the lookups, the grade rose from ${f2(d.naive[0].f1)} to ${f2(rc.f1)}. The last version found ${rc.tp} of ${traps} problems with no false alarms.`)}
       <div class="stairs">${d.naive.map((s, i) => `<div class="stair" style="--v:${s.f1};--i:${i}" data-tip="${esc(stage(s.label))}|Accuracy grade: ${f4(s.f1)} out of 1|${pct(s.precision)} of its flags were right|It found ${pct(s.recall)} of the problems"><b>${f4(s.f1)}</b></div>`).join("")}</div>
       <div class="stair-names">${d.naive.map((s) => `<span>${esc(stage(s.label))}</span>`).join("")}</div>
-      <p class="note">One caution: the person who wrote the rules had already seen these cases. Expect a lower grade on bills it has never met.</p></div>`);
+      <p class="note">The author of the rules had already seen these cases. Expect a lower grade on new bills.</p></div>`);
     showIn(stairs.querySelector(".stairs"));
     const parts = [[fm.tool_defects, "bugs in our code", "#cb2f2a"], [fm.missing_tools, "lookups we hadn't built yet", "#c26a14"], [fm.reasoning_gaps, "judgment call that code can't make", "#46585c"]];
-    const modes = el(`<div class="card"><h3>${fm.total} ways a lookup could mislead a model</h3><p>We searched our first version for weak spots before scoring any model on these cases.</p>
-      ${explain("What this bar is showing", "The whole bar is every weakness we found, split by cause. Most were plain bugs. The rest were lookups we needed to add, plus one call that needs human-style judgment.")}
+    const modes = el(`<div class="card"><h3>${fm.total} ways a lookup could mislead a model</h3>
+      ${explain("Every weak spot we found in our first version, split by cause.")}
       <div class="modes-bar" aria-hidden="true">${parts.map(([k, , c]) => `<div style="--n:${k};--c:${c}"></div>`).join("")}</div>
       <div class="modes-key">${parts.map(([k, t, c]) => `<div style="--c:${c}"><i></i><b>${k}</b>${t}</div>`).join("")}</div>
-      <p class="bug"><b>${cms.opps_restored.toLocaleString("en-US")}</b>Medicare hospital prices went missing because of one bug. Any price of $1,000 or more has a comma in it, and our code couldn't read those. Expensive procedures looked as if they had no Medicare price, so big markups went unseen. All of them are back.</p></div>`);
+      <p class="bug"><b>${cms.opps_restored.toLocaleString("en-US")}</b>Medicare prices vanished because of one bug. Our code couldn't read the comma in prices of $1,000 or more. All of them are back.</p></div>`);
     const two = el('<div class="two"></div>');
     two.append(stairs, modes);
 
@@ -149,32 +191,23 @@
     const best = (name) => Math.max(...rows.filter((r) => r.model === name).map((r) => r.f1));
     const low = (name) => Math.min(...rows.filter((r) => r.model === name).map((r) => r.f1));
     rows.sort((a, b) => best(b.model) - best(a.model) || low(b.model) - low(a.model));
-    const box = el(`<div class="card"><h3>Can a small AI do this job yet?</h3><p>We wrote these ${n} cases to be easy to get wrong. They hide ${traps} planted problems, and ${d.clean_controls} of the cases are clean.</p></div>`);
+    const box = el(`<div class="card"><h3>Can a small AI do this job yet?</h3><p>${n} cases built to be easy to get wrong, with ${traps} planted problems. ${d.clean_controls} have no mistakes.</p></div>`);
     if (rows.length) {
-      const get = (m, mode) => rows.find((r) => r.model === m && r.mode === mode);
-      const opus = get("Claude Opus 5.6", "naked"), gpt = get("GPT-6.3 Astra", "naked"), gem = get("Gemini 4 Argon", "naked"), tiny = get("Ministral 3B", "tools_v3");
-      if (opus && gpt && gem && tiny) box.append(el(explain("What this chart is showing",
-        "The first three models are big ones that run in the cloud. Gemma and Ministral are smaller. The number in their names is their size in billions of learned values, so 3B and 4B are small enough to aim for a phone. The gray bar is an early reference point with no AI. It shows how much the public government tables can catch alone.",
-        `With Medicare's tables, all three big models got a perfect 1. From memory they scored ${f2(gem.f1)} to ${f2(opus.f1)}, and told patients to fight ${gpt.clean_fp} to ${gem.clean_fp} of the ${d.clean_controls} clean bills.`,
-        `The phone-sized models did poorly even with the tables. Ministral 3B scored ${f2(tiny.f1)} and raised false alarms on ${tiny.clean_fp} of ${tiny.clean_total} clean bills. No phone-sized model we tested can do this job yet.`,
-        `Treat the gray bar (${f2(rc.f1)}) with care. The person who wrote its rules had already seen these cases, so expect a lower grade on new bills.`)));
-      const seg = el(`<div class="controls"><div class="seg" role="group" aria-label="What to measure">${["f1", "clean"].map((k) => `<button type="button" data-k="${k}">${METRICS[k].name}</button>`).join("")}</div></div>`);
-      const hint = el('<p class="hint"></p>'), plot = el('<div class="plot"></div>');
-      seg.append(el(legend([...new Set(rows.map((r) => r.mode)), "baseline"].sort((a, b) => Object.keys(KIND).indexOf(a) - Object.keys(KIND).indexOf(b)))));
-      const draw = (key) => {
-        seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === key));
-        hint.textContent = METRICS[key].hint;
-        const b = bars(key === "clean" && rc.clean_fp === null ? rows : rows.concat(rc), key);
-        plot.replaceChildren(b);
-        showIn(b);
+      const big = rows.filter((r) => BIG.includes(r.model)), mem = big.filter((r) => r.mode === "naked"), tab = big.filter((r) => r.mode !== "naked"), tiny = rows.find((r) => r.model === "Ministral 3B" && r.mode !== "naked");
+      const lohi = (rs, get, show) => { const v = rs.map(get), a = show(Math.min(...v)), b = show(Math.max(...v)); return a === b ? a : a + " to " + b; };
+      const small = tiny ? ` Ministral 3B still raises false alarms on ${tiny.clean_fp} of ${tiny.clean_total} correct bills.` : "";
+      const say = {
+        naked: `From memory, big cloud models score ${lohi(mem, (r) => r.f1, f2)} but wrongly fight ${lohi(mem, (r) => r.clean_fp, String)} of ${d.clean_controls} correct bills.`,
+        tools: `With the tables, all ${tab.length} big cloud models score ${lohi(tab, (r) => r.f1, f4)} with ${lohi(tab, (r) => r.clean_fp, String)} false alarms.${small}`,
+        both: `Orange is from memory, green is with the tables. Big cloud models rise to ${lohi(tab, (r) => r.f1, f4)}.${small}`,
       };
-      seg.addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) draw(b.dataset.k); });
-      box.append(seg, hint, plot, el(table(rows)));
-      draw("f1");
-      box.append(el(`<p class="note">Gemma 3 4B has no green bar because it has no way to look things up. We ran Gemma 4 26B only with the tables. Every run here finished all ${n} cases.</p>`));
+      box.append(board(rc.clean_fp === null ? rows : rows.concat(rc), d.clean_controls, ["f1", "clean"], (v) => say[v]).node);
+      box.append(el(`<p class="note">The number in a small model's name is its size in billions of learned values. Gemma 3 4B can't look things up, and we ran Gemma 4 26B only with the tables. The author of the rule checker had seen these cases, so expect less from it on new bills.</p>`), el(table(rows)));
     }
     if (d.models.status !== "finished") box.append(el(`<div class="live"><i class="pulse"></i><div><b>More AI models are being tested now</b><p>${rows.length ? "They will show up here when their runs finish." : "Scores will show up here when the runs finish."}</p></div></div>`));
-    panel.append(box, el('<div class="aside"><h3>How we checked the tables</h3><p>The rest of this tab is about our own code. No AI model took part in these checks.</p></div>'), probe, two);
+    const code = el('<details class="aside"><summary><b>How we checked our own table lookups</b><span>No AI took part in these checks</span></summary><div class="aside-in"></div></details>');
+    code.lastElementChild.append(probe, two);
+    panel.append(box, code);
   }
 
   /* Hospital claims are quoted from docs/dispute_track_design.md. */
@@ -191,15 +224,14 @@
 
   function dispute(panel, d) {
     const s = (n, one) => n + " " + one + (n === 1 ? "" : "s");
-    panel.append(el(`<div class="card"><h3>Finding the error is half the job</h3><p>Then you have to get it fixed. Dispute Coach is the part of the benchmark that measures this step. It tests whether an AI can help a patient write the letter, and answer when the hospital refuses.</p>
-      ${explain("What these four boxes are showing", `They follow one test from left to right. We run ${d.scenarios} of these exchanges, each built from a different made-up case. In ${d.clean_controls} of them the bill is correct, so the best help is to say kindly that there is nothing to dispute.`)}
+    panel.append(el(`<div class="card"><h3>Finding the error is half the job</h3>
+      ${explain(`Then you have to get it fixed. We run ${d.scenarios} letter exchanges like this one. In ${d.clean_controls} the bill is correct, so the right help is to say so.`)}
       <ol class="turns"><li><small>Round 1</small><b>The patient asks</b>Here is my bill. Is it fair?</li><li class="us"><small>Round 1</small><b>The AI writes a letter</b>It also says what to attach and what to say on the phone.</li><li class="no"><small>Round 2</small><b>The hospital says no</b>It uses one of the 8 excuses below.</li><li class="us"><small>Round 2</small><b>The AI answers back</b>A firm reply, plus who to call if that fails.</li></ol></div>`));
-    panel.append(el(`<div class="card"><h3>Eight ways a hospital says no</h3><p>We wrote these replies to sound like common billing office excuses.</p>${explain("What these cards are showing", "The quote is the hospital's excuse. Under it is how a patient can answer. The gray bar grades a basic form letter, the same text sent to everyone, from 0 to 1. A short bar means a generic letter falls flat and the patient needs help that fits their case.")}</div>`));
+    panel.append(el(`<div class="card"><h3>Eight ways a hospital says no</h3>${explain("The quote is the excuse, and the answer is under it. The gray bar grades a generic form letter from 0 to 1.")}</div>`));
     panel.append(el(`<div class="tactics">${d.tactics.map((t) => `<article class="tactic"><q>${TACTICS[t.id][0]}</q><p>${TACTICS[t.id][1]}</p><footer><span>${s(t.scenarios, "test")}${t.clean ? ", " + t.clean + " where the hospital is right" : ""}</span><div class="mini"><i style="--v:${t.form_letter_f1}"></i></div><span>Form letter grade <b>${f2(t.form_letter_f1)}</b></span></footer></article>`).join("")}</div>`));
     const line = (n, v, k) => `<div class="bar-row"><b>${esc(n)}</b><div class="bar-pair"><div class="bar" style="--v:${v}"><i class="${k}"></i><span>${f4(v)}</span></div></div></div>`;
-    const card = el(`<div class="card"><h3>What a form letter gets you</h3><p>The bar any AI has to beat, graded from 0 to 1 with the same F1 score.</p>
-      ${explain("What this chart is showing", "The green bar is our own answer key. It scores 1 because it is the answer key, which only proves the grader works. The gray bars are the form letter. The second one takes away easy points, such as copying the account number correctly.",
-        `The form letter also disputed ${d.clean_controls - d.form_letter_clean_left_alone} of the ${d.clean_controls} correct bills, sending patients into fights they would lose.`)}
+    const card = el(`<div class="card"><h3>What a form letter gets you</h3>
+      ${explain(`The bar any AI has to beat, from 0 to 1. Our answer key scores 1 by design. The form letter also disputed ${d.clean_controls - d.form_letter_clean_left_alone} of the ${d.clean_controls} correct bills.`)}
       <div class="bars"><div class="axis" aria-hidden="true">${[0, 0.25, 0.5, 0.75, 1].map((t) => `<span style="left:${t * 100}%"><em>${f2(t)}</em></span>`).join("")}</div>
       ${line("Answer key", d.answer_key_f1, "k-tools")}${line("Form letter", d.form_letter_f1, "k-base")}${line("Form letter, without the easy points", d.form_letter_f1_without_basics, "k-base")}
       ${d.models.filter((m) => m.headline).map((m) => line(m.model + ", " + m.mode_label, m.f1, KIND[m.mode][0])).join("")}</div></div>`);
@@ -208,37 +240,14 @@
     showIn(card.querySelector(".bars"));
   }
 
-  /* One row per step of the job. Counts come from the 30-case test, the only test on this page that small models took. */
-  function findings(d) {
-    const rows = d.v3.models.rows, of = (names, tools) => rows.filter((r) => names.includes(r.model) && (tools === undefined || (r.mode === "naked") !== tools));
-    const groups = [["Big cloud models, from memory", of(BIG, false)], ["Big cloud models, with the tables", of(BIG, true)], ["Phone-sized models, both ways", of(PHONE)]];
-    if (groups.some((g) => !g[1].length)) return null;
-    const span = (rs, get, show) => { const v = rs.map(get), a = show(Math.min(...v)), b = show(Math.max(...v)); return a === b ? a : a + " to " + b; };
-    const traps = rows[0].tp + rows[0].fn, clean = d.v3.clean_controls;
-    const steps = [
-      ["Spot the real problems", `Planted problems found, out of ${traps}. More is better.`, (rs) => span(rs, (r) => r.tp, String)],
-      ["Leave correct bills alone", `Clean bills wrongly disputed, out of ${clean}. Fewer is better.`, (rs) => span(rs, (r) => r.clean_fp, String)],
-      ["Check the price", "Grade for extreme markups, from 0 to 1. Higher is better.", (rs) => span(rs, (r) => r.per_type.extreme_markup, f2)],
-    ];
-    const wide = (h, p) => `<tr><th scope="row"><b>${h}</b></th><td class="say" colspan="3">${p}</td></tr>`;
-    return el(`<div class="steps-card card"><h3>Where AI does well, and where it still fails</h3><p>Each row is one step of fighting a bill. The numbers come from our ${d.v3.n_cases} tricky cases.</p>
-      <table class="steps"><thead><tr><th scope="col">Step</th>${groups.map((g) => `<th scope="col">${g[0]}</th>`).join("")}</tr></thead><tbody>
-      ${wide("Read messy bills", "Every case is a stack of papers that may not agree. Reading has no grade of its own. A misread line shows up below as a missed problem or a false alarm.")}
-      ${steps.map(([h, p, get]) => `<tr><th scope="row"><b>${h}</b><small>${p}</small></th>${groups.map((g, i) => `<td class="g${i}" data-group="${g[0]}">${get(g[1])}</td>`).join("")}</tr>`).join("")}
-      ${d.dispute.models.length ? wide("Dispute it and answer pushback", "Dispute Coach grades this step. See its tab below.") : wide("Dispute it and answer pushback", `Dispute Coach covers this step with ${d.dispute.scenarios} letter exchanges. No AI model has been graded on it yet.`)}
-      </tbody></table></div>`);
-  }
-
   window.MBB.leaderboard = function (d) {
     const get = (id) => document.getElementById(id);
-    const found = findings(d);
-    if (found) get("findings").replaceChildren(found);
     v2(get("panel-v2"), d.v2);
     v3(get("panel-v3"), d.v3, d.cms);
     dispute(get("panel-dispute"), d.dispute);
     tabs(get("lb-tabs"), (b) => document.querySelectorAll("#leaderboard .panel").forEach((p) => { p.hidden = p.id !== b.getAttribute("aria-controls"); }));
     const big = d.v3.models.rows.filter((r) => r.mode === "naked" && BIG.includes(r.model)).map((r) => r.f1), small = d.v3.models.rows.filter((r) => PHONE.includes(r.model)).map((r) => r.f1);
     if (big.length) get("cloud-range").textContent = f2(Math.min(...big)) + " to " + f2(Math.max(...big)) + " out of 1 on the same test";
-    if (small.length) get("phone-score").textContent = "Best phone-sized model so far: " + f2(Math.max(...small)) + " out of 1 on our " + d.v3.n_cases + "-case test";
+    if (small.length) get("phone-score").textContent = "Best so far: " + f2(Math.max(...small)) + " out of 1 on our " + d.v3.n_cases + "-case test";
   };
 })();

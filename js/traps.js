@@ -14,14 +14,13 @@
     ${t.calls.map(([n, a, r]) => `<div class="call"><b>${n}</b><span>${esc(a)}</span>${esc(r)}</div>`).join("")}<p class="fine">${esc(t.fine)}</p></section>`;
 
   function letters(t) {
-    const col = el('<section class="col"><h3>The letter you could send</h3><div class="turn-seg" role="group" aria-label="Which letter"><button type="button" data-t="ask">First letter</button><button type="button" data-t="reply">If they say no</button></div><div class="turn"></div><button type="button" class="copy">Copy this text</button></section>');
+    const col = el('<section class="col"><h3>The letter you could send</h3><div class="turn-seg" role="group" aria-label="Which letter"><button type="button" data-t="ask">First letter</button><button type="button" data-t="reply">If they say no</button></div><div class="turn"></div><button type="button" class="copy">Copy the letter</button></section>');
     let turn = t.start || "ask";
     function draw() {
-      const l = t[turn];
+      const l = t[turn], was = col.querySelector("details.letter"), open = was && was.open;
       col.querySelectorAll("[data-t]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.t === turn));
       col.querySelector(".turn").innerHTML = (turn === "reply" ? `<div class="denial"><small>${t.bill.by === "doctor" ? "Billing office" : "Hospital"} reply</small>${esc(t.denial)}</div>` : "") +
-        `<div class="letter"><b>${esc(l.subject)}</b>${l.body.map((p) => `<p>${esc(p)}</p>`).join("")}</div>` +
-        `<p class="plain"><b>In plain words:</b> ${esc(t.say[turn])}</p>` +
+        `<p class="plain">${esc(t.say[turn])}</p><details class="letter"${open ? " open" : ""}><summary>${esc(l.subject)}</summary>${l.body.map((p) => `<p>${esc(p)}</p>`).join("")}</details>` +
         (turn === "reply" ? `<div class="next"><b>Next step</b> ${esc(t.next)}</div>` : "");
     }
     col.addEventListener("click", (e) => {

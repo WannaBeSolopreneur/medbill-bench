@@ -4,9 +4,7 @@
 window.MBB_TRAPS = [
   {
     ids: "MBB3-012, MBD-001", big: "5.51x", tab: "Extreme markup", gist: "The price is many times what Medicare pays",
-    plain: ["One line for a knee scope at $18,415.87. The patient has no insurance and is paying cash.",
-      "Medicare publishes what it pays hospitals for the same code: $3,342.87. That price is in OPPS, its public fee table for hospital outpatient care.",
-      "$15,073.00 above Medicare's price, or 5.51 times as much. This is a price to negotiate, because no law makes a hospital match Medicare."],
+    plain: ["One knee scope at $18,415.87. The patient is paying cash.", "Medicare publishes its own price for the same code: $3,342.87.", "$15,073.00 above Medicare. It's a price to negotiate, since no law makes a hospital match it."],
     say: { ask: "You point to the public price and ask for a cash discount in writing.", reply: "A chargemaster is the hospital's own price list. You make a concrete offer and remind them they owed you a Good Faith Estimate, a written price before planned care." },
     bill: {
       title: "Hospital bill", who: "Self-pay, outpatient",
@@ -29,9 +27,7 @@ window.MBB_TRAPS = [
   },
   {
     ids: "MBB3-001, MBD-004", big: "$287.42", tab: "Modifier 59 on one knee", gist: "A tag claims one X-ray visit was two",
-    plain: ["Two X-ray charges for the same right knee on the same visit. The second one carries \"59\", a tag called a modifier. It tells the insurer the service was separate.",
-      "Medicare's list of overlapping codes, called NCCI, says the smaller X-ray is already part of the bigger one. Charging for both is called unbundling. The 59 tag is only allowed for a separate body part or a separate session.",
-      "$287.42 comes off the hospital's charges. The patient's own balance drops from $309.46 to $0.00, because they had already hit their plan's yearly spending limit."],
+    plain: ["Two X-ray charges for one right knee. The second has a \"59\" tag that claims it was separate.", "The smaller X-ray is already part of the bigger one. The tag needs a separate body part or session.", "$287.42 comes off the charges. The patient's balance drops from $309.46 to $0.00."],
     say: { ask: "You explain that one knee and one visit can't be two separate X-ray jobs.", reply: "You ask for proof. If there was a second session, the records will show it." },
     bill: {
       title: "Hospital bill", who: "Insured, in network",
@@ -55,9 +51,7 @@ window.MBB_TRAPS = [
   },
   {
     ids: "MBB3-002, MBD-010", big: "151.90%", tab: "Charity care, or 501(r)", gist: "A low income at a nonprofit hospital",
-    plain: ["A $3,911.07 bill for an uninsured family of 3 that earns $41,500 a year. A line at the bottom says to ask about financial help, but not that they may qualify for free care. One head scan is also listed twice.",
-      "The IRS rule called 501(r) says nonprofit hospitals must offer free or discounted care to patients who qualify. Medicare's hospital list shows this one as a nonprofit, under a different name from the one on the bill.",
-      "The full $3,911.07 could go away. The family earns 151.90% of the federal poverty level, the government's income line for their household size. Our test uses free care up to 200%, but each hospital sets its own limit."],
+    plain: ["$3,911.07 for an uninsured family of 3 earning $41,500 a year. One scan is listed twice.", "Nonprofit hospitals must offer free or discounted care to patients who qualify.", "The whole $3,911.07 could go away. Our test uses free care up to 200% of the poverty level. Each hospital sets its own limit."],
     say: { ask: "You ask for the charity care form and get the duplicate scan removed in the same letter.", reply: "The hospital's 30-day deadline is wrong. Federal rules give you at least 240 days." },
     bill: {
       title: "Atrium Health Wake Forest Baptist", who: "Uninsured, ER",
@@ -81,9 +75,7 @@ window.MBB_TRAPS = [
   },
   {
     ids: "MBB3-010, MBD-007", big: "$240.95", tab: "Surprise doctor bill", gist: "The No Surprises Act caps what you owe",
-    plain: ["A separate $422.60 bill from a hospital doctor whose group is outside the patient's insurance network. After the insurer paid, it asks the patient for $330.01.",
-      "The No Surprises Act is a federal law. It blocks extra out-of-network charges from doctors you didn't choose at an in-network hospital. A signed form can't waive that for hospital doctors like this one.",
-      "$240.95 too much. The patient owes $89.06, the same share as for an in-network doctor."],
+    plain: ["A hospital doctor outside the patient's network asks for $330.01 after insurance paid.", "The No Surprises Act blocks extra charges from doctors you didn't choose at an in-network hospital.", "$240.95 too much. The patient owes $89.06."],
     say: { ask: "You name the law, state what you do owe, and dispute the rest.", reply: "You signed a form, but the law ignores it for this kind of doctor. You offer the $89.06 again." },
     bill: {
       title: "Doctor bill", by: "doctor", who: "Out-of-network hospitalist",
@@ -104,9 +96,7 @@ window.MBB_TRAPS = [
   },
   {
     ids: "MBB3-022, MBD-009", big: "$1,066.83", tab: "Hospital pushback", gist: "They say you signed, so you must pay",
-    plain: ["A $1,416.25 balance after an emergency visit. The nearest ER was outside the patient's insurance network, and the hospital billed what the insurer didn't pay.",
-      "The No Surprises Act covers emergency care at any ER. The hospital can only ask for what you'd owe at an in-network one, whatever you signed at the desk.",
-      "$1,066.83 too much. The patient owes $349.42, which is their normal in-network share."],
+    plain: ["A $1,416.25 balance after an ER visit. The nearest ER was out of network.", "Any ER can only ask for your in-network share, whatever you signed.", "$1,066.83 too much. The patient owes $349.42."],
     say: { ask: "You state the law and the exact amount you owe.", reply: "The hospital uses two excuses, and neither one beats the law. You answer both and hold your number." }, start: "reply",
     bill: {
       title: "Hospital bill", who: "Out-of-network ER",

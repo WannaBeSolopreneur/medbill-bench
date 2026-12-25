@@ -21,7 +21,9 @@
 .scan-tag b { display: block; font-size: .9rem; }
 .scan-tag span { font: 400 .74rem var(--mono); color: #ffc9c3; }
 .scanner-foot { position: absolute; left: 24px; right: max(24px, calc((100vw - 1320px) / 2)); bottom: 18px; display: flex; align-items: center; justify-content: flex-end; gap: 16px; font-size: .82rem; color: var(--dim); }
-.scanner-foot button { min-height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: rgb(11 21 24 / .6); }
+/* The bill can drift behind this line, so it needs its own backing. */
+.scanner-foot span { padding: 7px 12px; border-radius: 8px; background: rgb(11 21 24 / .92); }
+.scanner-foot button { flex: none; white-space: nowrap; min-height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: rgb(11 21 24 / .6); }
 
 @media (min-width: 901px) { .scanner-gl, .scanner-tags { left: -170px; } }
 
