@@ -1,7 +1,7 @@
 .story { display: grid; }
 .story-steps { display: grid; gap: 64px; }
 .step h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
-.step p { margin-top: 10px; color: var(--dim); font-size: 1.06rem; max-width: 40ch; }
+.step p { margin-top: 10px; color: var(--dim); font-size: 1.08rem; max-width: 40ch; }
 .step-visual { margin-top: 24px; }
 .story-stage { display: none; }
 
@@ -10,7 +10,7 @@
   .story:not(.sticky) .step-visual { grid-column: 2; grid-row: 1 / 9; }
   .story.sticky { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; }
   .sticky .story-steps { gap: 0; }
-  .sticky .step { min-height: 72vh; display: flex; flex-direction: column; justify-content: center; opacity: .32; transition: opacity .4s; }
+  .sticky .step { min-height: 54vh; display: flex; flex-direction: column; justify-content: center; opacity: .32; transition: opacity .4s; }
   .sticky .step.now { opacity: 1; }
   .sticky .story-stage { display: block; position: sticky; top: calc(50vh - 236px); height: 500px; border-radius: 22px; background: #dbe5e2; overflow: hidden; }
   .sticky .step-visual { position: absolute; inset: 0; margin: 0; display: grid; place-content: center; padding: 36px; opacity: 0; transform: translateY(40px); transition: opacity .5s var(--ease), transform .6s var(--ease); }

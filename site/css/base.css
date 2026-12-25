@@ -65,8 +65,22 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav nav a { text-decoration: none; font-size: .95rem; color: #bccccc; padding: 8px 0; }
 .nav nav a:hover { color: #fff; }
 
-.tip { position: fixed; z-index: 40; left: 0; top: 0; max-width: 260px; padding: 9px 12px; border-radius: 8px; background: #17262a; color: #eef4f2; font-size: .84rem; line-height: 1.45; pointer-events: none; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
+/* Inline glossary terms and their tooltip */
+.gl { display: inline; padding: 0; border: 0; border-radius: 0; background: none; font: inherit; color: inherit; text-align: inherit; line-height: inherit; white-space: normal; text-decoration: underline dotted 2px; text-underline-offset: 4px; cursor: help; }
+.gl:hover, .gl:focus-visible { color: var(--check); }
+.gl.q { text-decoration: none; margin-left: 6px; padding: 2px 9px; border: 1px dotted var(--dim); border-radius: 99px; font: 600 .74rem/1.4 var(--body); letter-spacing: 0; color: var(--dim); vertical-align: 2px; white-space: nowrap; }
+.tip { position: fixed; z-index: 40; left: 0; top: 0; max-width: min(300px, 100vw - 16px); padding: 11px 14px; border-radius: 10px; background: #17262a; color: #eef4f2; font-size: .88rem; line-height: 1.45; box-shadow: 0 0 0 1px rgb(255 255 255 / .16), 0 8px 24px rgb(0 0 0 / .3); }
 .tip b { display: block; }
+
+/* Glossary drawer */
+.slim { padding: 28px 0; }
+.drawer-box > summary { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; padding: 18px 56px 18px 22px; border-radius: 14px; background: var(--panel); cursor: pointer; list-style: none; }
+.drawer-box > summary::-webkit-details-marker { display: none; }
+.drawer-box > summary b { font: 650 1.25rem var(--display); }
+.drawer-box > summary span { color: var(--dim); font-size: .95rem; }
+.drawer-box > summary::after, .aside > summary::after { content: "+"; position: absolute; right: 22px; top: calc(50% - .5em); font: 400 1.7rem/1 var(--display); color: var(--check); transition: transform .3s var(--ease); }
+.drawer-box[open] > summary::after, .aside[open] > summary::after { transform: rotate(45deg); }
+.drawer-box .words { padding: 28px 22px 12px; }
 
 .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .js .reveal.in { opacity: 1; transform: none; }

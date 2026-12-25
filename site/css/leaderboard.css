@@ -8,7 +8,8 @@
 .panel:focus-visible { outline-offset: 10px; }
 .card { background: var(--panel); border-radius: 16px; padding: clamp(18px, 2.6vw, 32px); min-width: 0; }
 .card > h3 { margin-bottom: 6px; }
-.card > h3 + p { color: var(--dim); font-size: .95rem; margin-bottom: 20px; max-width: 62ch; }
+.card > h3 + .explain { max-width: 900px; margin: 12px 0 22px; color: var(--ink); }
+.card > h3 + p:not(.explain) { color: var(--dim); font-size: .95rem; margin-bottom: 20px; max-width: 62ch; }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
 
 .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-bottom: 26px; }
@@ -127,4 +128,38 @@ th { font-weight: 600; color: var(--dim); }
   .dumb-row code { font-size: .72rem; }
   .tactics, .turns { grid-template-columns: minmax(0, 1fr); }
   .cell { font-size: .6rem; }
+}
+
+/* One chart, three views. Lane B folds away unless the view is side-by-side. */
+.chart { --dots: 218px; }
+.chart .axis { right: calc(var(--dots) + 74px); }
+.chart .bar-row { transition: opacity .3s; }
+.lanes { display: grid; min-width: 0; }
+.lane { display: grid; grid-template-columns: minmax(0, 1fr) var(--dots); align-items: center; height: 24px; overflow: visible; border-radius: 4px; transition: height .5s var(--ease), opacity .35s, visibility .35s; }
+.lane.off { height: 0; opacity: 0; visibility: hidden; }
+.track { position: relative; height: 18px; margin-right: 74px; }
+.track i { position: absolute; inset: 0 auto 0 0; width: calc(var(--v, 0) * 100%); min-width: 2px; border-radius: 0 4px 4px 0; transition: width .9s var(--ease), background-color .5s; }
+.track span { position: absolute; left: calc(var(--v, 0) * 100% + 8px); top: 50%; transform: translateY(-50%); font: 600 .84rem var(--mono); white-space: nowrap; transition: left .9s var(--ease); }
+.js .chart:not(.in) .track i { width: 0; }
+.js .chart:not(.in) .track span { left: 8px; }
+.dots { display: flex; align-items: center; gap: 4px; }
+.dots u { width: 13px; height: 13px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px #9db3af; transition: background .3s, box-shadow .3s, transform .4s var(--ease); transition-delay: calc(var(--i) * 55ms); }
+.dots u.hit { background: var(--bad); box-shadow: none; transform: scale(1.12); }
+.dots small { margin-left: 6px; font: 600 .76rem var(--mono); color: var(--dim); white-space: nowrap; }
+.dots-head { display: flex; justify-content: flex-end; margin-bottom: 8px; font-size: .84rem; color: var(--dim); }
+.dots-head span { width: 218px; }
+.no-run { font-size: .88rem; color: var(--dim); }
+.no-run:empty { display: none; }
+.controls.minor { gap: 10px 22px; margin: 16px 0 14px; }
+.controls.minor .seg button { min-height: 32px; font-size: .84rem; }
+.card .controls + .explain { margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  .chart { --dots: 0px; }
+  .chart .axis { right: 74px; }
+  .lane { grid-template-columns: minmax(0, 1fr); height: 44px; align-content: center; gap: 3px; }
+  .dots u { width: 11px; height: 11px; }
+  .dots-head { justify-content: flex-start; }
+  .dots-head span { width: auto; }
+  .chart .axis em { background: #fff; }
 }
