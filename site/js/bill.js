@@ -39,14 +39,22 @@ window.V2Bill = (() => {
   document.body.appendChild(box);
   let from = null, modal = false;
 
+  const X = '<button type="button" class="x" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>';
+  const docs = {}; // longer texts opened by a [data-doc] button. Each returns { tone, kicker, title, body }
   function fill(btn) {
+    if (btn.dataset.doc) {
+      const d = docs[btn.dataset.doc]();
+      box.dataset.tone = d.tone;
+      box.innerHTML = `<div class="sheet-in"><header><div><p>${d.kicker}</p><h3 id="sheetTitle" tabindex="-1">${d.title}</h3></div>${X}</header><div class="parts" tabindex="0" role="group" aria-label="${d.title}">${d.body}</div></div>`;
+      return;
+    }
     const id = btn.dataset.case, key = btn.dataset.line, c = cases[id];
     const l = c[key] || c.lines[key];
     const where = { balance: 'Total', fixed: 'Total', extra: 'Doctor bill', help: 'Bottom of the bill' }[key] || `Line ${l.n}`;
     box.dataset.tone = tone(l);
     box.innerHTML = `<div class="sheet-in">
       <header><div><p>${[where, l.code, `Case ${id}`].filter(Boolean).join('<i></i>')}</p><h3 id="sheetTitle" tabindex="-1">${l.name}${l.amt === undefined ? '' : ` <b>${money(l.amt)}</b>`}</h3></div>
-        <button type="button" class="x" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></header>
+        ${X}</header>
       <div class="parts" tabindex="0" role="group" aria-label="About this line">
         <section><h4>What this line means</h4><p>${nb(l.mean)}</p></section>
         <section><h4>Status</h4><p class="stats">${badge(l)}${l.status.map((s) => `<span class="stat ${s}"><svg viewBox="0 0 16 16" aria-hidden="true">${STATUS[s][1]}</svg>${STATUS[s][0]}</span>`).join('')}</p></section>
@@ -87,14 +95,14 @@ window.V2Bill = (() => {
     if (e.target === box || e.target.closest('.x')) close();
   });
   document.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-line]');
+    const btn = e.target.closest('[data-line], [data-doc]');
     if (btn) open(btn);
     else if (box.open && !modal && !box.contains(e.target) && e.target.isConnected) close();
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.open && !modal) close(); });
   wide.addEventListener('change', close);
 
-  const api = { render, extra, close, money, goTo() {}, openIn: (el) => box.open && el.contains(from) };
+  const api = { render, extra, close, money, docs, goTo() {}, openIn: (el) => box.open && el.contains(from) };
   return api;
 })();
 
