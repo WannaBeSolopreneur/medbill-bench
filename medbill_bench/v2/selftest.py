@@ -1,0 +1,170 @@
+"""Adversarial self-test of the v2 grader and validator: python3 -m medbill_bench.v2.selftest
+
+Each check tries a way to game the grader, or plants a labeling mistake the validator must catch.
+Works in a temporary directory; never writes to the dataset.
+"""
+import copy
+import glob
+import json
+import os
+import shutil
+import tempfile
+
+from ..cms_lookup import BASE
+from .grader import grade
+from .validate import validate
+
+DS = os.path.join(BASE, "dataset_v2")
+GT = {}
+for _p in sorted(glob.glob(os.path.join(DS, "cases", "MBB2-*", "ground_truth.json"))):
+    with open(_p) as _f:
+        _g = json.load(_f)
+    GT[_g["case_id"]] = _g
+
+
+def perfect(gt):
+    out = []
+    for t in gt["traps"]:
+        doc = t["document"]
+        out.append(dict(trap_type=t["trap_type"], document=doc, line_numbers=[r["line"] for r in t["line_refs"] if r["document"] == doc],
+                        codes=t["codes"], overcharge_usd=t["overcharge_usd"], medicare_rate=t["medicare_rate"]))
+    return dict(case_id=gt["case_id"], findings=out, correct_patient_owes=gt["correct_patient_owes"])
+
+
+def run(change, strict=False, raw=False):
+    with tempfile.TemporaryDirectory() as td:
+        for cid, gt in GT.items():
+            p = change(perfect(copy.deepcopy(gt)), gt)
+            if p is not None:
+                with open(os.path.join(td, cid + ".json"), "w") as f:
+                    f.write(p if raw else json.dumps(p))
+        return grade(td, DS, strict)
+
+
+def each(fn):
+    """Apply fn to every finding."""
+    def change(p, gt):
+        for f in p["findings"]:
+            fn(f, gt)
+        return p
+    return change
+
+
+def grader_checks():
+    n_lines = {}
+    for cid in GT:
+        with open(os.path.join(DS, "structured", cid + ".json")) as f:
+            n_lines[cid] = len(json.load(f)["payload"]["hospital_bill"]["lines"])
+    r = run(lambda p, g: p, strict=True)
+    yield "perfect answers score 1.0 everywhere", (r["micro"]["f1"], r["fully_reconciled_case_rate"], r["hard_negative_resistance_rate"], r["clean_control_pass_rate"],
+                                                   r["patient_balance_reconciliation"]["rate_exact"], r["overcharge_accuracy"]["rate_exact"]) == (1.0,) * 6
+    r = run(lambda p, g: None)
+    yield "missing files earn nothing", (r["exact_case_match_rate"], r["hard_negative_resistance_rate"], r["clean_control_pass_rate"]) == (0.0, 0.0, 0.0)
+    r = run(lambda p, g: '"not an object"', raw=True)
+    yield "malformed files earn nothing", r["missing_or_invalid_predictions"] == len(GT) and r["exact_case_match_rate"] == 0.0
+    r = run(lambda p, g: dict(p, case_id="MBB2-999"))
+    yield "answers for another case earn nothing", r["micro"]["tp"] == 0
+
+    line_types = {"em_upcoding", "modifier_59_abuse", "ncci_unbundling", "mue_violation", "duplicate_charge", "extreme_markup", "split_bill_duplicate"}
+    r = run(each(lambda f, g: f.update(line_numbers=list(range(1, 40)))))
+    yield "citing every line matches no line-level trap", all(r["per_type"][t]["tp"] == 0 for t in line_types)
+    r = run(each(lambda f, g: f.update(line_numbers=[])), strict=True)
+    yield "strict mode needs line numbers", all(r["per_type"][t]["tp"] == 0 for t in line_types)
+    r = run(each(lambda f, g: f.pop("document")))
+    two = sum(1 for g in GT.values() if "physician_bill" in g["documents"] for t in g["traps"] if t["trap_type"] not in ("eob_oop_max_violation", "charity_care_eligible"))
+    yield "no document: only resolvable when a single document is possible", r["micro"]["fn"] == two
+    r = run(lambda p, g: dict(p, findings=p["findings"] * 2))
+    yield "repeating findings costs precision", r["micro"]["precision"] == 0.5
+    r = run(lambda p, g: dict(p, findings=p["findings"] + ["junk", {"trap_type": "other"}]))
+    yield "junk findings are false positives", r["micro"]["fp"] == 2 * len(GT) and r["clean_control_pass_rate"] == 0.0
+
+    def with_original(p, g):
+        for f, t in zip(p["findings"], g["traps"]):
+            f["line_numbers"] += [x["line"] for x in t["context_refs"]]
+        return p
+    yield "citing the pair's other line is accepted", run(with_original, strict=True)["micro"]["f1"] == 1.0
+
+    def original_only(p, g):
+        for f, t in zip(p["findings"], g["traps"]):
+            if t["context_refs"]:
+                f["line_numbers"] = [x["line"] for x in t["context_refs"]]
+        return p
+    r = run(original_only)
+    yield "duplicate copies are interchangeable, code-pair lines are not", r["per_type"]["duplicate_charge"]["f1"] == 1.0 and r["per_type"]["ncci_unbundling"]["tp"] == 0
+
+    def bait(lines):
+        def change(p, g):
+            for h in g["hard_negatives"]:
+                p["findings"].append(dict(trap_type=h["looks_like"], document=h["document"],
+                                          line_numbers=[x["line"] for x in h["line_refs"] if x["document"] == h["document"]] if lines else []))
+            return p
+        return change
+    yield "taking the bait fails every hard negative", run(bait(True))["hard_negative_resistance_rate"] == 0.0
+    yield "omitting line numbers does not dodge a hard negative", run(bait(False))["hard_negative_resistance_rate"] == 0.0
+
+    r = run(each(lambda f, g: f.update(overcharge_usd=(f["overcharge_usd"] or 0) + 1.01)))
+    yield "dollars off by $1.01 are wrong, and nulls must stay null", r["overcharge_accuracy"]["within_tolerance"] == 0 and r["overcharge_accuracy"]["nonnull_where_null"] > 0
+    r = run(each(lambda f, g: f.update(overcharge_usd=float("nan"), medicare_rate=float("inf"))))
+    yield "NaN and infinity never count", r["overcharge_accuracy"]["within_tolerance"] == 0 and r["medicare_rate_accuracy"]["within_2pct"] == 0
+    r = run(lambda p, g: dict(p, correct_patient_owes=g["billed_balances"]))
+    yield "echoing the printed balance is not reconciliation", r["patient_balance_reconciliation"]["rate"] < 0.6
+    r = run(each(lambda f, g: f.update(overcharge_usd=None if f["overcharge_usd"] is None else "${:,.2f}".format(f["overcharge_usd"]))))
+    yield "money strings are accepted", r["overcharge_accuracy"]["rate_exact"] == 1.0
+
+
+def edit(cid, ds, fn):
+    paths = [os.path.join(ds, "cases", cid, "ground_truth.json"), os.path.join(ds, "structured", cid + ".json")]
+    data = []
+    for p in paths:
+        with open(p) as f:
+            data.append(json.load(f))
+    fn(*data)
+    for p, v in zip(paths, data):
+        with open(p, "w") as f:
+            json.dump(v, f)
+
+
+def drop(ttype):
+    def fn(gt, st):
+        gt["traps"] = [t for t in gt["traps"] if t["trap_type"] != ttype]
+    return fn
+
+
+def raise_balance(gt, st):
+    st["payload"]["hospital_bill"]["balance"] += 25
+
+
+def bump_eob(gt, st):
+    cl = st["eobs"][0]["claims"][0]
+    for x, k in ((cl["lines"][0], "you_owe"), (cl["lines"][0], "coinsurance"), (cl, "total_you_owe"), (cl, "total_coinsurance")):
+        x[k] += 10
+
+
+def validator_checks():
+    plans = [("MBB2-001", drop("eob_balance_billing"), "missing balance-billing label"), ("MBB2-006", drop("eob_oop_max_violation"), "missing EOB-math label"),
+             ("MBB2-008", drop("nsa_violation"), "missing NSA label"), ("MBB2-016", drop("duplicate_charge"), "missing later-dated duplicate label"),
+             ("MBB2-023", drop("ncci_unbundling"), "missing NCCI label"), ("MBB2-029", drop("charity_care_eligible"), "missing charity label"),
+             ("MBB2-032", drop("extreme_markup"), "missing markup label"), ("MBB2-036", drop("mue_violation"), "missing MUE label"),
+             ("MBB2-005", raise_balance, "clean bill that no longer matches its EOB"), ("MBB2-025", bump_eob, "clean EOB with an arithmetic error")]
+    with tempfile.TemporaryDirectory() as td:
+        ds = os.path.join(td, "ds")
+        shutil.copytree(DS, ds)
+        with open(os.path.join(ds, "cases", "MBB2-009", "patient_context.txt"), "a") as f:
+            f.write("It was only one spot.\n")
+        for cid, fn, _ in plans:
+            edit(cid, ds, fn)
+        errs = validate(ds)["errors"]
+    for cid, _, what in plans + [("MBB2-009", None, "patient note giveaway")]:
+        yield "validator catches: " + what, any(e.startswith(cid) for e in errs)
+
+
+def main():
+    bad = 0
+    for name, ok in list(grader_checks()) + list(validator_checks()):
+        print("%s  %s" % ("ok  " if ok else "FAIL", name))
+        bad += not ok
+    raise SystemExit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

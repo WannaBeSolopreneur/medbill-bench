@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11,
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "CT head/brain without contrast (CDM 204914 / CPT 70450) was billed twice, with a duplicate late posting on 11/03/2026 (line 011) after the patient was discharged on 11/02/2026."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "Riverside Methodist Hospital is a non-profit 501(r) facility and the uninsured patient's household income of $22,000 (1-person household) is below 200% of the 2026 FPL ($31,920), qualifying for 100% free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

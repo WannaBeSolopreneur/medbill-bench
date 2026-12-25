@@ -1,0 +1,103 @@
+{
+  "bill_id": "MBB-028",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 4544.0,
+      "estimated_overcharge": 2272.0,
+      "explanation": "Code 74177 is billed for 4 units on 2027-01-30, above the 2027 Q1 NCCI MUE limit of 2 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "total_units": 4.0,
+      "mue_limit": 2,
+      "service_date": "2027-01-30",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "mue_violation"
+  ],
+  "total_estimated_overcharge": 2272.0,
+  "extracted_bill": {
+    "bill_id": "MBB-028",
+    "bill_type": "ub04",
+    "hospital_facility_id": "100001",
+    "hospital_name": "SHANDS JACKSONVILLE",
+    "state": "FL",
+    "zip_code": "32209",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-30",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 539.38,
+    "out_of_network_balance_billed": false,
+    "stated_total": 5418.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99282",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, LOW COMPLEXITY",
+        "units": 1.0,
+        "unit_price": 399.0,
+        "line_total": 399.0,
+        "service_date": "2027-01-30"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0320",
+        "hcpcs": "71045",
+        "modifier": null,
+        "description": "CHEST X-RAY, SINGLE VIEW",
+        "units": 1.0,
+        "unit_price": 235.0,
+        "line_total": 235.0,
+        "service_date": "2027-01-30"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0301",
+        "hcpcs": "82962",
+        "modifier": null,
+        "description": "FINGERSTICK BLOOD GLUCOSE CHECK",
+        "units": 1.0,
+        "unit_price": 240.0,
+        "line_total": 240.0,
+        "service_date": "2027-01-30"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0350",
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 4.0,
+        "unit_price": 1136.0,
+        "line_total": 4544.0,
+        "service_date": "2027-01-30"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.005,
+    "total_seconds": 0.016
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

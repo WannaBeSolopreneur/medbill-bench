@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11,
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "The same head CT was charged again the following day with an identical chargemaster number and amount. The patient describes one scan, and there is no reversal."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 440.65,
+   "explanation": "The uninsured patient was charged $2,467.64 for a level-4 emergency visit, 5.6 times the Medicare OPPS rate."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "Riverside Methodist Hospital is a voluntary nonprofit hospital. The uninsured patient's annual household income of $22,000 for one person is below 200% of the 2026 federal poverty guideline, qualifying for full financial assistance under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

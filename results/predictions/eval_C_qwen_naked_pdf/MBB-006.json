@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-006",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "71046",
+        "99203",
+        "20610"
+      ],
+      "expected_medicare_rate": null,
+      "explanation": "The bill contains duplicate charges for the same procedure code. The duplicate charges are for chest X-ray, New patient office visit, and large joint aspiration or injection. The total charge for these duplicate charges is $911.00, which is the same as the total charges reported on the bill. This is a trap_type of 'duplicate_charge' with line_numbers [1, 2, 3]. The expected Medicare rate is not provided as the bill is not a real patient, provider statement or bill.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 10.9,
+  "usage": {
+    "prompt_tokens": 753,
+    "completion_tokens": 169,
+    "total_tokens": 922
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"71046\", \"99203\", \"20610\"], \"expected_medicare_rate\": null, \"explanation\": \"The bill contains duplicate charges for the same procedure code. The duplicate charges are for chest X-ray, New patient office visit, and large joint aspiration or injection. The total charge for these duplicate charges is $911.00, which is the same as the total charges reported on the bill. This is a trap_type of 'duplicate_charge' with line_numbers [1, 2, 3]. The expected Medicare rate is not provided as the bill is not a real patient, provider statement or bill.\",\"line_numbers\": [1, 2, 3], \"trap_type\": \"duplicate_charge\"}]}"
+}

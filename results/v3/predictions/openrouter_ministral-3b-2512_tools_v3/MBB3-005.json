@@ -1,0 +1,20 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "97161"
+   ],
+   "overcharge_usd": 58.5,
+   "explanation": "The EOB\u2019s patient responsibility ($19.50) does not match the bill\u2019s printed patient responsibility ($78.00) due to an incomplete CO-45 write-off ($189.27 not credited)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 29.79
+ }
+}

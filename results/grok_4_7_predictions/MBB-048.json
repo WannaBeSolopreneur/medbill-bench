@@ -1,0 +1,69 @@
+{
+  "bill_id": "MBB-048",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "99284",
+        "12002"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "99284",
+        "12001"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12001 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 152.23,
+      "explanation": "Line 2 85025 billed $160.00 (1 unit(s)), 20.59x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        3,
+        4
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "explanation": "12002 and 12001 billed together without a bypass modifier."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "UH Regional Hospitals is a University Hospitals nonprofit facility subject to IRS 501(r); patient is self-pay/uninsured."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay GFE $1,215.58 vs stated total $2,413.00; difference $1,197.42 >= $400.",
+      "stated_total": 2413.0,
+      "good_faith_estimate": 1215.58,
+      "difference": 1197.42
+    }
+  ]
+}

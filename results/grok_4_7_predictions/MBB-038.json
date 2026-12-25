@@ -1,0 +1,89 @@
+{
+  "bill_id": "MBB-038",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 billed on lines 1 and 4 on 02/18/2027 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 77.23,
+      "explanation": "Line 1 85025 billed $85.00 (1 unit(s)), 10.94x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 118.0,
+      "billed_amount": 1002.0,
+      "estimated_overcharge": 884.0,
+      "explanation": "Line 2 70450 billed $1002.00 (1 unit(s)), 8.49x the Medicare OPPS facility allowed amount of $118.00 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 77.23,
+      "explanation": "Line 4 85025 billed $85.00 (1 unit(s)), 10.94x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 8.83,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 56.17,
+      "explanation": "Line 5 36415 billed $65.00 (1 unit(s)), 7.36x the Medicare OPPS facility allowed amount of $8.83 per unit."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Sum of line totals $85+$1,002+$733+$85+$65 = $1,970.00, but stated total charges are $2,045.25 (off by $75.25).",
+      "sum_line_totals": 1970.0,
+      "stated_total": 2045.25
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Lake Health Beachwood (University Hospitals) is a nonprofit hospital subject to IRS 501(r); patient responsibility $1,648.59 (>= $1,000)."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Out-of-network emergency visit; patient is balance billed $1,648.59, prohibited by the No Surprises Act.",
+      "balance_billed": 1648.59
+    }
+  ]
+}

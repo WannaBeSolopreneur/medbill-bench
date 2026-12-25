@@ -1,0 +1,53 @@
+ Cignal Health                                                                                                                                                 THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Riley Mockford                             Member ID:              KW924720459                                 Group #:        210742
+ Plan:                   Cignal LocalPlus EPO 1500                  Plan type:              EPO                                         Statement date: 11/14/2026
+
+ Claim # 45553019350              |   Provider: TUCSON MEDICAL CENTER               |    In-network     |    Patient: Riley Mockford
+Service dt     Service                     Code           Billed      Discount      Allowed      Not cov.    Deductible        Copay     Coins.   Plan paid   You owe     See notes
+10/22/2026     Pharmacy                                    98.89         65.27           33.62        0.00         0.00          0.00      6.72      26.90       6.72     CO-45 PR-2
+10/22/2026     Pharmacy                                    42.53         28.07           14.46        0.00         0.00          0.00      2.89      11.57       2.89     CO-45 PR-2
+10/22/2026     Laboratory                  36415           80.20         52.93           27.27        0.00         0.00          0.00      5.45      21.82       5.45     CO-45 PR-2
+10/22/2026     Laboratory                  84484         119.36          78.78           40.58        0.00         0.00          0.00      8.12      32.46       8.12     CO-45 PR-2
+10/22/2026     Laboratory                  84484         119.36          78.78           40.58        0.00         0.00          0.00      8.12      32.46       8.12     CO-45 PR-2
+10/22/2026     Laboratory                  80053         284.75         187.93           96.82        0.00         0.00          0.00     19.36      77.46      19.36     CO-45 PR-2
+10/22/2026     Laboratory                  85025         141.51          93.40           48.11        0.00         0.00          0.00      9.62      38.49       9.62     CO-45 PR-2
+10/22/2026     CT scan                     71275         629.91         361.11          268.80        0.00         0.00          0.00     53.76     215.04      53.76     CO-45 PR-2
+10/22/2026     Emergency room              99285        2,140.76      1,228.11          912.65        0.00         0.00        250.00      0.00     662.65     250.00     CO-45 PR-3
+10/22/2026     Heart test (EKG)            93005         226.69         136.28           90.41        0.00         0.00          0.00     18.08      72.33      18.08     CO-45 PR-2
+10/22/2026     Observation / treatment     G0378        1,217.86        803.79          414.07        0.00         0.00          0.00     82.81     331.26      82.81     CO-45 PR-2
+
+
+Claim totals                                           5,101.82      3,114.45      1,987.37           0.00        0.00     250.00       214.93    1,522.44     464.93
+ What you owe this provider for this claim:                          $464.93
+
+ Claim # 95521518871              |   Provider: Saguaro Emergency Medicine Group                 |   Out-of-network        |    Patient: Riley Mockford
+Service dt     Service                     Code           Billed      Discount      Allowed      Not cov.    Deductible        Copay     Coins.   Plan paid   You owe     See notes
+10/22/2026     Doctor visit                99285         450.09         194.88          255.21        0.00         0.00          0.00     51.04     204.17      51.04     CO-45 PR-2
+10/22/2026     Medical service             93010           20.02          7.69           12.33        0.00         0.00          0.00      2.47        9.86      2.47     CO-45 PR-2
+
+
+Claim totals                                             470.11        202.57       267.54            0.00        0.00          0.00     53.51      214.03      53.51
+ What you owe this provider for this claim:                            $53.51
+ Cost sharing for this claim was calculated under the federal No Surprises Act.
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement             Met after this statement
+ Deductible                                     $1,500.00                       $1,500.00                            $1,500.00
+ Out-of-pocket maximum                          $5,000.00                       $2,100.00                            $2,618.44
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

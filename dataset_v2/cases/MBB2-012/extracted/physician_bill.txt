@@ -1,0 +1,29 @@
+Saguaro Emergency Medicine Group
+646 Medical Pkwy Ste 211, Tucson, AZ 85712 TIN 22-0307902 NPI 1767421684
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             KW924720459                                      2 PATIENT               Riley Mockford
+3 DOB                     12/12/1978                                       11c PLAN                Cignal LocalPlus EPO 1500
+32 SERVICE FACILITY       TUCSON MEDICAL CENTER                            33 BILLING PROVIDER     Saguaro Emergency Medicine Group
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P9770853
+STATEMENT DATE            11/20/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS   J NPI         F CHARGES
+
+1       10/22/2026       23      99285-25           ER VISIT LEVEL 5                                  1    1684             $450.09
+2       10/22/2026       23      93010              EKG READ + REPORT ONLY                            1    1684              $20.02
+
+28 TOTAL CHARGE                                                                                                           $470.11
+    11/17/2026       INSURANCE PAYMENT - CIGNAL HEALTH                                                                     -$214.03
+    11/17/2026       CONTRACTUAL ADJ - CIGNAL HEALTH                                                                       -$202.57
+
+
+AMOUNT YOU OWE                                                                                                            $53.51
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                  Page 1
+

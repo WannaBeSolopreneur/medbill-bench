@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-004",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Riverside Methodist Hospital, Patient Financial Services",
+   "subject": "Dispute of line 3, second X-ray of the same knee",
+   "body": "To: Riverside Methodist Hospital, Patient Financial Services\nAccount number: 682126788\nPatient: Skyler Placeholt\nStatement date: 11/15/2026\n\nI dispute line 3 of my bill for October 9, 2026. It is code 73560 with modifiers 59 and RT, a second X-ray charge of $287.42.\n\nLine 2 already bills code 73562 with RT, an X-ray of the same right knee in the same visit. The national NCCI edits bundle 73560 into 73562. Modifier 59 is only for a separate site or a separate session. I hurt one knee and had one visit.\n\nPlease remove line 3 and send my insurer a corrected claim.\n\nPlease also hold the $309.46 balance. My EOB shows that my $5,000 out-of-pocket maximum was already met before this visit, so I am asking my plan to reprocess the claim. I believe I owe $0.\n\nSincerely,\nSkyler Placeholt\n4416 Maple St, Columbus, OH 43214"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/15/2026",
+    "Explanation of Benefits (EOB)"
+   ],
+   "send_to": "Riverside Methodist Hospital, Patient Financial Services. Phone (614) 566-5000. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "You have two separate problems. The hospital owns the extra X-ray charge. Your insurer owns the out-of-pocket maximum mistake.",
+    "Call Cignal Health at 1-877-555-0190 and ask them to reprocess the claim, because your EOB shows the out-of-pocket maximum of $5,000 was met before this visit.",
+    "Have both papers in front of you: the EOB of November 6, 2026 and the hospital bill.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I am calling about a balance of $309.46. Line 3 is a second X-ray of the same knee with modifier 59. Please open a coding review and hold the account while my plan reprocesses the claim."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Riverside Methodist Hospital, Patient Financial Services",
+   "subject": "Rebuttal: modifier 59 does not fit line 3",
+   "body": "To: Riverside Methodist Hospital, Patient Financial Services\nAccount number: 682126788\nPatient: Skyler Placeholt\nStatement date: 11/15/2026\n\nA coder's sign-off does not change what the bill shows. Modifier 59 is only correct when the second service was at a separate site or in a separate session.\n\nLines 2 and 3 are both marked RT, the same right knee, on the same date and in the same ER visit. The NCCI edit for 73562 and 73560 therefore applies, and code 73560 at $287.42 should not be billed on its own.\n\nIf you still disagree, please send me the records that show a separate X-ray session or site: the order, the time stamps and the radiology report. Please also send this to your compliance department for a written answer.\n\nThe $309.46 is not settled either. My plan applied it after my $5,000 maximum was met, and I am appealing. Please keep the account on hold until the appeal is decided.\n\nSincerely,\nSkyler Placeholt\n4416 Maple St, Columbus, OH 43214"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "insurer_appeal",
+   "also": [
+    "three_way_call",
+    "coding_compliance_review"
+   ],
+   "how": "File a written appeal with Cignal Health. Say that the EOB shows the $5,000 out-of-pocket maximum was already met, so the $309.46 cost share should be $0, and that line 3 is a bundled X-ray. The EOB gives you 180 days to appeal. You can also ask the plan for a three-way call with the hospital at 1-877-555-0190."
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "bill_id": "MBB-025",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "explanation": "CPT 93000 is billed on two lines on 02/08/2027 for 2 total units. The Medicare practitioner MUE for 93000 is 1 unit per date of service, so the combined units exceed the MUE. Modifier 77 can support a repeat-procedure (and prevents a duplicate_charge finding) but does not increase the MUE unit limit."
+    }
+  ]
+}

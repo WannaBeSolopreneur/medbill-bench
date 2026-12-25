@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Teleradiology billed global 70450 for the same head CT the hospital already billed, with no modifier 26 (professional component only)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "OON radiology at an in-network ER billed $196.77 (50% OON coinsurance plus the amount above the $179.78 allowed) instead of in-network 30% coinsurance ($53.93)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

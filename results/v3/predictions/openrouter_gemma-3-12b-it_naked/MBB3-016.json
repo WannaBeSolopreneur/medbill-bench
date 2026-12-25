@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "codes": [
+    "12002",
+    "113.71",
+    "99283"
+   ],
+   "overcharge_usd": 202.2,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $265.64, but the EOB indicates a patient responsibility of $265.64. The hospital bill does not reflect the Aetrium Health contractual adjustment of -$977.41 and insurance payment of -$619.80."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1",
+    "2"
+   ],
+   "codes": [
+    "99283",
+    "12002"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a patient balance of $63.41, but the EOB indicates a patient responsibility of $63.41. The physician bill does not reflect the Aetrium Health contractual adjustment of -$128.29 and insurance payment of -$147.95."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

@@ -1,0 +1,18 @@
+SAMARITANHOSPITAL   ITEMIZED STATEMENT
+801EastWheeler Road,MosesLake,WA98837   UB-04 detail
+PatientAccounts（509)765-5606
+Patient:   Reese Specimen   Account #:   PAT-990287
+Servicedate:02/17/2027   Statementdate:03/28/2027
+Payer:   PlaceholderBenefitsInc   Status:   Insurance:in network
+REV   DATE   HCPCS   MOD   DESCRIPTION   QTY   UNIT CHARGE   TOTAL
+0450   02/17/202799284   Emergencydepartmentvisit，uppermoderate   1   1,382.00   1,382.00
+0450   02/17/202712002   Simpleskinwoundrepair,2.6to7.5cm   1   499.00   499.00
+0305   02/17/202785025   Completebloodcountwithdifferential   1   190.00   190.00
+Total charges   $2,071.00
+Insurance pending/adjustments   see EOB
+Estimated patientresponsibility   $356.37
+Amount due from patient   $356.37
+Questions aboutthisstatement?CallPatientFinancialServices.
+Pleasedetachandreturnthebottomportionwithyourpayment.
+REMITTANCE   AccountPAT-990287   Amount enclosed:
+SYNTHETICTESTBILLgeneratedbyMedBillBenchforbenchmarking.Notareal patient,providerstatementorbill.

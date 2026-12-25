@@ -1,0 +1,39 @@
+BAYLOR UNIVERSITY MEDICAL CENTER
+3500 Gaston Ave, Dallas, TX 75246             Tel (214) 820-8082
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 24-4140510   FL6 STMT COVERS PERIOD 10/16/2026 THRU 10/16/2026   FL3a PAT CNTL # 255095231
+FL57 CCN 450021   FL56 NPI 1002078495   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Dakota Demoray                                                    Statement date:   11/16/2026
+Address:             1776 Birch St, Dallas, TX 75246                                   Account #:        255095231
+Date of birth:       05/25/1991                                                        Service dates:    10/16/2026 - 10/16/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/11/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0250    CEFAZOLIN 2G IV                                                         10/16/2026   1           138.09      0.00
+02     0272    ARTHROSCOPY SHAVER BLADE                                                10/16/2026   1           281.64      0.00
+03     0360    KNEE ARTHROSCOPY MENISCUS TRIM                           29881-LT       10/16/2026   1        15,714.63      0.00
+04     0370    ANESTHESIA GAS + SUPPLIES                                               10/16/2026   1         1,164.56      0.00
+05     0710    RECOVERY RM 1ST HR                                                      10/16/2026   1           939.63      0.00
+06     0710    RECOVERY RM 1ST HR                                                      10/16/2026   1           939.63      0.00
+
+       0001    TOTAL CHARGES                                                                                 19,178.18      0.00
+
+TOTAL CHARGES                                                                                              19,178.18
+PAYMENTS AND ADJUSTMENTS
+     11/10/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                           5,216.47-
+     11/10/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                            12,657.61-
+
+
+PATIENT BALANCE DUE                                                                                       $1,304.10
+
+Questions about this bill? Call Patient Financial Services at (214) 820-8082, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

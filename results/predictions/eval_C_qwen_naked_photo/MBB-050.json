@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-050",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "expected_medicare_rate": 440.0,
+      "explanation": "The CPT code 99214 is for an established office visit, which is typically bundled with other services under Medicare NCCI edits. The CPT code 97110 is for therapeutic exercise, which is also typically bundled with other services under Medicare NCCI edits. However, the bill shows two separate lines for these codes without a modifier that allows it. This is a NCCI unbundling violation.",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "trap_type": "ncci_unbundling"
+    }
+  ],
+  "llm_seconds": 9.21,
+  "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 153,
+    "total_tokens": 864
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99214\", \"97110\"], \"expected_medicare_rate\": 440.00, \"explanation\": \"The CPT code 99214 is for an established office visit, which is typically bundled with other services under Medicare NCCI edits. The CPT code 97110 is for therapeutic exercise, which is also typically bundled with other services under Medicare NCCI edits. However, the bill shows two separate lines for these codes without a modifier that allows it. This is a NCCI unbundling violation.\",\"line_numbers\": [1, 2] ,\"trap_type\": \"ncci_unbundling\"}]}"
+}

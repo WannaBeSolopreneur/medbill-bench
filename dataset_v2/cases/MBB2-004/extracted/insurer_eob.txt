@@ -1,0 +1,45 @@
+ Aetrium Health                                                                                                                                                          THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Logan Fictora                              Member ID:              MB867539665                                        Group #:        455322
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                                Statement date: 11/03/2026
+
+ Claim # 20853803852           |   Provider: RIVERSIDE METHODIST HOSPITAL                            |   In-network      |    Patient: Logan Fictora
+Date           Service                     Code           Billed   Mbr savings     Mbr rate          Not payable     Deductible       Copay     Coins.   Plan share   Your share   Remarks
+10/20/2026     Recovery room                             635.24         419.26          215.98               0.00            0.00      0.00      64.79       151.19        64.79   CO-45 PR-2
+10/20/2026     Pathology lab               88305         211.83         118.66           93.17               0.00            0.00      0.00      27.95        65.22        27.95   CO-45 PR-2
+10/20/2026     GI procedure                45380        4,333.21      2,859.92     1,473.29                  0.00            0.00      0.00     441.99     1,031.30       441.99   CO-45 PR-2
+10/20/2026     GI procedure                45378        3,008.11      1,345.43     1,662.68                  0.00            0.00      0.00     498.80     1,163.88       498.80   CO-45 PR-2
+10/20/2026     Pharmacy                                    90.71         59.87           30.84               0.00            0.00      0.00       9.25        21.59         9.25   CO-45 PR-2
+
+
+Claim totals                                           8,279.10      4,803.14      3,475.96                  0.00            0.00      0.00   1,042.78    2,433.18     1,042.78
+ What you owe this provider for this claim:                        $1,042.78
+
+ Claim # 22667495386           |   Provider: Summit Anesthesia Partners LLC                      |       Out-of-network         |   Patient: Logan Fictora
+Date           Service                     Code           Billed   Mbr savings     Mbr rate          Not payable     Deductible       Copay     Coins.   Plan share   Your share   Remarks
+10/20/2026     Anesthesia                  00811        2,289.91          0.00          778.57            1,511.34           0.00      0.00     389.29       389.28     1,900.63   PR-45 PR-2
+
+
+Claim totals                                           2,289.91           0.00      778.57               1,511.34            0.00      0.00     389.29       389.28    1,900.63
+ What you owe this provider for this claim:                        $1,900.63
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                    Met after this statement
+ Deductible                                    $3,000.00                        $3,000.00                                   $3,000.00
+ Out-of-pocket maximum                         $8,000.00                        $3,400.00                                   $4,442.78
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                           Page 1
+

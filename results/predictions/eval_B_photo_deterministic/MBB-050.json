@@ -1,0 +1,98 @@
+{
+  "bill_id": "MBB-050",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 420.0,
+      "estimated_overcharge": 0.0,
+      "explanation": "Line 1 shows a total of $420.00, but 1 units x $440.00 = $440.00, a difference of $-20.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 440.0,
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 526.0,
+      "estimated_overcharge": null,
+      "explanation": "BAYLOR SCOTT & WHITE HOSPITAL BRENHAM (CMS facility 670343) is listed by CMS as Voluntary non-profit - Private, and the patient is uninsured or self-pay. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "670343",
+      "patient_balance": 526.0,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible",
+    "math_error"
+  ],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-050",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "670343",
+    "hospital_name": "BAYLOR SCOTT & WHITE HOSPITAL BRENHAM",
+    "state": "TX",
+    "zip_code": "77833",
+    "locality_name": null,
+    "pfs_setting": "nonfacility",
+    "service_date": "2027-03-12",
+    "patient_insurance_status": "uninsured_self_pay",
+    "good_faith_estimate": null,
+    "patient_responsibility": 526.0,
+    "out_of_network_balance_billed": false,
+    "stated_total": 526.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99214",
+        "modifier": null,
+        "description": "ESTABLISHEDOFFICEVISIT,MODERATELEVEL",
+        "units": 1.0,
+        "unit_price": 440.0,
+        "line_total": 420.0,
+        "service_date": "2027-03-12"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "97110",
+        "modifier": null,
+        "description": "THERAPEUTIC EXERCISE,EACH15MINUTES",
+        "units": 2.0,
+        "unit_price": 53.0,
+        "line_total": 106.0,
+        "service_date": "2027-03-12"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 3.189,
+    "parse_audit_seconds": 0.012,
+    "total_seconds": 3.201
+  },
+  "extraction_meta": {
+    "deskew_angle_deg": 3.17,
+    "ocr_boxes": 36,
+    "mean_conf": 0.9847,
+    "extractor": "rapidocr-onnxruntime (CPU) with deskew"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "bill_id": "MBB-005",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-005",
+    "bill_type": "ub04",
+    "hospital_facility_id": "360055",
+    "hospital_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+    "state": "OH",
+    "zip_code": "44482",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-02",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 299.2,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1194.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "29125",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 245.0,
+        "line_total": 245.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 719.0,
+        "line_total": 719.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0320",
+        "hcpcs": "73610",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 230.0,
+        "line_total": 230.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier XU not printed on the bill",
+        "line 2: dropped modifier 76 not printed on the bill",
+        "line 3: dropped modifier 77 not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "ub04",
+    "good_faith_estimate": null,
+    "hospital_name": "Insight Hospital And Medical Center Trumbull",
+    "line_items": [
+      {
+        "hcpcs": "29125",
+        "line_total": 245.0,
+        "modifier": "XU",
+        "revenue_code": "0450",
+        "unit_price": 245.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "99283",
+        "line_total": 719.0,
+        "modifier": "76",
+        "revenue_code": "0450",
+        "unit_price": 719.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "73610",
+        "line_total": 230.0,
+        "modifier": "77",
+        "revenue_code": "0320",
+        "unit_price": 230.0,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "01/02/2027",
+    "state": "OH",
+    "stated_total": 1194.0,
+    "zip_code": "44482"
+  },
+  "llm_seconds": 17.57,
+  "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 291,
+    "total_tokens": 1126
+  },
+  "used_parser_fallback": false
+}

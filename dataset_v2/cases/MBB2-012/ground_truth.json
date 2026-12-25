@@ -1,0 +1,101 @@
+{
+  "case_id": "MBB2-012",
+  "title": "CLEAN: legit Level 5 chest pain, OON doctor billed the NSA amount",
+  "is_clean_control": true,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030006",
+    "name": "TUCSON MEDICAL CENTER",
+    "state": "AZ",
+    "county": "PIMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-012-H1",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 9
+        },
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "Level 5 is supported: chest pain workup with CT angiogram, repeat cardiac labs, IV nitroglycerin and overnight observation.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-012-H2",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 10
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "Hospital billed the EKG tracing and the doctor billed only the read. Proper split.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-012-H3",
+      "looks_like": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        },
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "Two troponin lines are two blood tests hours apart (two draws; the second carries repeat-test modifier 91).",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-012-H4",
+      "looks_like": "nsa_violation",
+      "line_refs": [],
+      "description": "The ER doctor is out of network, but the plan applied in-network cost sharing and the doctor billed exactly that amount.",
+      "document": "physician_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 464.93,
+    "physician_bill": 53.51
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 464.93,
+    "physician_bill": 53.51
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

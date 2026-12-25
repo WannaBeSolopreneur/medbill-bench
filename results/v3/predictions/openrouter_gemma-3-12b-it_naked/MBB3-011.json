@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    3
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "PT Exercise Each 15 Min (97110) billed at 4 units and 3 units, exceeding the MUE of 2 units for a CPT code 97110."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a charge of $366.00 for 97110, but the EOB shows the patient owes $95.21 for the entire claim."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 95.21
+ }
+}

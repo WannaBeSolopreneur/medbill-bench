@@ -1,0 +1,28 @@
+{
+ "case_id": "MBB2-028",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 118.47,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "J2405"
+   ],
+   "overcharge_usd": 85.72,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

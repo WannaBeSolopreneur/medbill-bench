@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73560-59-RT",
+    "73562-RT"
+   ],
+   "overcharge_usd": 287.42,
+   "medicare_rate": null,
+   "explanation": "CPT 73560 (1-2 views knee X-ray) is a column-2 NCCI component of 73562 (3 views knee X-ray). Modifier 59 was appended on line 3 to bypass the edit even though both X-ray codes are for the right knee (RT) during a single ER visit."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "73562",
+    "73560",
+    "99283"
+   ],
+   "overcharge_usd": 309.46,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the $5,000.00 individual out-of-pocket maximum was already met before this statement, yet it still assesses $250.00 in copay and $59.46 in coinsurance ($309.46 total) to the patient."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

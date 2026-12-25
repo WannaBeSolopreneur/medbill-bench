@@ -1,0 +1,152 @@
+{
+ "payload": {
+  "case_id": "MBB3-028",
+  "hospital": {
+   "facility_id": "440008",
+   "facility_name": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+   "address": "200 W CHURCH ST",
+   "city": "LEXINGTON",
+   "state": "TN",
+   "zip_code": "38351",
+   "county": "HENDERSON",
+   "telephone": "(731) 968-1801",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "Not Available",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Drew Specimen",
+   "dob": "04/06/1980",
+   "address": "7669 Maple St, Lexington, TN 38351",
+   "member_id": "KW235495740",
+   "group": "692133"
+  },
+  "account": "946546067",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "65-4819548",
+  "hospital_npi": "1021407091",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-25",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 33.89,
+     "amount": 33.89,
+     "show_code": true,
+     "cdm": "811076"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-25",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 168.2,
+     "amount": 168.2,
+     "show_code": true,
+     "cdm": "403796"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-25",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 964.79,
+     "amount": 964.79,
+     "show_code": true,
+     "cdm": "895911"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-25",
+     "rev": "0730",
+     "code": "93005",
+     "mods": [],
+     "desc": "EKG TRACING ONLY",
+     "units": 1,
+     "unit_price": 245.17,
+     "amount": 245.17,
+     "show_code": true,
+     "cdm": "772396"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-24",
+   "due_date": "2026-12-19",
+   "show_fap_line": true,
+   "from": "2026-10-25",
+   "through": "2026-10-25",
+   "total_charges": 1412.05,
+   "balance": 1412.05
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Lexington PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1642668974",
+   "tin": "23-5083610",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-25",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 234.86,
+     "amount": 234.86,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-25",
+     "code": "93000",
+     "mods": [
+      "26"
+     ],
+     "desc": "EKG READ",
+     "units": 1,
+     "unit_price": 52.81,
+     "amount": 52.81,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "address": "969 Medical Pkwy Ste 366, Lexington, TN 38351",
+   "account": "P5589602",
+   "total_charges": 287.67,
+   "balance": 287.67
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

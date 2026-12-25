@@ -1,0 +1,35 @@
+{
+  "bill_id": "MBB-010",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "71045",
+        "12002",
+        "12001",
+        "82962",
+        "99282",
+        "80053"
+      ],
+      "expected_medicare_rate": 110.0,
+      "explanation": "The bill contains multiple charges for the same procedure codes without a repeat modifier. The total charges are $3,698.00, but the expected Medicare rate for a single charge is $110.00.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 10.95,
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 148,
+    "total_tokens": 1134
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"71045\", \"12002\", \"12001\", \"82962\", \"99282\", \"80053\"], \"expected_medicare_rate\": 110.00, \"explanation\": \"The bill contains multiple charges for the same procedure codes without a repeat modifier. The total charges are $3,698.00, but the expected Medicare rate for a single charge is $110.00.\", \"line_numbers\": [1, 2, 3, 4, 5, 6], \"trap_type\": \"duplicate_charge\"}]}"
+}

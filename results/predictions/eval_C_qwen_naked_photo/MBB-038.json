@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-038",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "0305",
+        "0350",
+        "0450",
+        "0305",
+        "0300"
+      ],
+      "expected_medicare_rate": null,
+      "explanation": "Duplicate charge for 'Completebloodcountwithdifferential' on two lines.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 7.0,
+  "usage": {
+    "prompt_tokens": 888,
+    "completion_tokens": 97,
+    "total_tokens": 985
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"0305\", \"0350\", \"0450\", \"0305\", \"0300\"], \"expected_medicare_rate\": null, \"explanation\": \"Duplicate charge for 'Completebloodcountwithdifferential' on two lines.\" ,\"line_numbers\": [1, 2, 3, 4, 5] ,\"trap_type\": \"duplicate_charge\"}]}"
+}

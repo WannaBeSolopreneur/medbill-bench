@@ -1,0 +1,21 @@
+{
+  "bill_id": "MBB-007",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "93010"
+      ],
+      "explanation": "CPT 93010 billed with 7 units on 02/10/2027; Practitioner MUE for ECG interpretation is 2."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Doctors Hospital (Baptist Health South Florida) is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 356.43,
+   "explanation": "Self-pay CT 74177 billed at $1,959.87, about 5.5x the OPPS Addendum B rate of $356.43."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    4
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null,
+   "explanation": "Self-pay facility bill $2,386.37 is $457.33 above its own Good Faith Estimate of $1,929.04 (CT and contrast above the estimate), meeting the $400 No Surprises Act threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04,
+  "physician_bill": null
+ }
+}

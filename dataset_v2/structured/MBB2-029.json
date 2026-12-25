@@ -1,0 +1,107 @@
+{
+ "payload": {
+  "case_id": "MBB2-029",
+  "hospital": {
+   "facility_id": "340004",
+   "facility_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "address": "601 N ELM ST",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "zip_code": "27261",
+   "county": "GUILFORD",
+   "telephone": "(336) 878-6000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Reese Specimen",
+   "dob": "03/04/1999",
+   "address": "601 Elm St, High Point, NC 27261",
+   "member_id": "ZR750604183",
+   "group": "308770"
+  },
+  "account": "730178681",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "78-6342400",
+  "hospital_npi": "1744754664",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "rev": "0510",
+     "code": "12001",
+     "mods": [
+      "XS"
+     ],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 836.36,
+     "amount": 836.36,
+     "show_code": true,
+     "cdm": "673373"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-15",
+     "rev": "0510",
+     "code": "11400",
+     "mods": [],
+     "desc": "EXCISE BENIGN LES TRUNK/ARM/LEG",
+     "units": 1,
+     "unit_price": 4066.34,
+     "amount": 4066.34,
+     "show_code": true,
+     "cdm": "721741"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-15",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 162.9,
+     "amount": 162.9,
+     "show_code": true,
+     "cdm": "659365"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-15",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LIDOCAINE 1% 10ML",
+     "units": 1,
+     "unit_price": 69.59,
+     "amount": 69.59,
+     "show_code": false,
+     "cdm": "784481"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "due_date": "2026-12-09",
+   "show_fap_line": true,
+   "from": "2026-10-15",
+   "through": "2026-10-15",
+   "total_charges": 5135.19,
+   "balance": 5135.19
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

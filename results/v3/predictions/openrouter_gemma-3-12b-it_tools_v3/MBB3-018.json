@@ -1,0 +1,51 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "HOSPITAL_BILL",
+   "line_numbers": [
+    "001",
+    "002",
+    "003"
+   ],
+   "codes": [
+    "704731",
+    "99283",
+    "343248"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay bill with charges exceeding 5x Medicare rates. 71046 (ankle x-ray) Medicare rate is $42.72, billed at $378.46 (9x). 99283 (ER visit) Medicare rate is $113.77, billed at $1240.03 (10.9x). HC SPLINT ANKLE STIRRUP (343248) has no Medicare rate."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "HOSPITAL_BILL",
+   "line_numbers": [
+    "001",
+    "002",
+    "003"
+   ],
+   "codes": [
+    "704731",
+    "99283",
+    "343248"
+   ],
+   "overcharge_usd": 1714.08,
+   "medicare_rate": null,
+   "explanation": "Patient balance of $1743.81 exceeds the patient responsibility of $0.00. The patient is self-pay and the bill is not reconciled with a second insurer's EOB."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "HOSPITAL_BILL",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1743.81,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a voluntary non-profit hospital (Memorial Hospital) with household income ($47,000) within the hospital's financial assistance limits. Based on 2026 HHS poverty guidelines for a household of 4, the income limit for free care is $31,470 and for a 50% discount is $62,940. The patient qualifies for charity care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

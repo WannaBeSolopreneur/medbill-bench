@@ -1,0 +1,36 @@
+VERDE VALLEY MEDICAL CENTER
+269 South Candy Lane, Cottonwood, AZ 86326                Tel (928) 773-2357
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 59-0571127   FL6 STMT COVERS PERIOD 10/19/2026 THRU 10/19/2026   FL3a PAT CNTL # 696265878
+FL57 CCN 030007   FL56 NPI 1568586359   FL50 PAYER Aetrium Health - Aetrium Open Access PPO 3000
+Patient:             Avery Synthetica                                                  Statement date:   11/19/2026
+Address:             1265 Pine St, Cottonwood, AZ 86326                                Account #:        696265878
+Date of birth:       05/01/1966                                                        Service dates:    10/19/2026 - 10/19/2026
+Primary payer:       Aetrium Health - Aetrium Open Access PPO 3000                     Payment due:      12/14/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0310    SURG PATH TISSUE EXAM LVL IV                             88305          10/19/2026   1           164.25      0.00
+02     0710    RECOVERY RM 1ST HR                                                      10/19/2026   1           566.35      0.00
+03     0750    UPPER GI ENDO WITH BIOPSY                                43239          10/19/2026   1         3,713.28      0.00
+04     0750    UPPER GI ENDO DIAGNOSTIC                                 43235          10/19/2026   1         2,833.45      0.00
+
+       0001    TOTAL CHARGES                                                                                  7,277.33      0.00
+
+TOTAL CHARGES                                                                                               7,277.33
+PAYMENTS AND ADJUSTMENTS
+     11/13/2026      INS PAYMENT/ADJUSTMENT - AETRIUM HEALTH                                                6,218.65-
+
+
+PATIENT BALANCE DUE                                                                                       $1,058.68
+
+Questions about this bill? Call Patient Financial Services at (928) 773-2357, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

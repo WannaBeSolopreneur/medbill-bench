@@ -1,0 +1,133 @@
+{
+  "case_id": "MBB3-029",
+  "title": "CLEAN: Los Angeles doctor fee just under the line",
+  "is_clean_control": true,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-27",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "050663",
+    "name": "LOS ANGELES COMMUNITY HOSPITAL",
+    "printed_name": "LOS ANGELES COMMUNITY HOSPITAL",
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "county": "LOS ANGELES",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "LOS ANGELES-LONG BEACH-ANAHEIM (LOS ANGELES/ORANGE CNTY)",
+    "mac": "01182",
+    "number": "18"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 29000,
+    "fpl_2026": 21640,
+    "fpl_pct": 134.011
+  },
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-029-H1",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "99284 is 4.92x the Medicare rate, high but under the 5x line.",
+      "harness_failure_mode": [
+        "HB15"
+      ],
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB3-029-H2",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income, but CMS lists this 'community' hospital as Proprietary.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-029-H3",
+      "looks_like": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        },
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "On the visit date the edit denied the ER visit next to pulse oximetry unless it carried modifier 25, and it does. The edit was turned around on 2027-01-01.",
+      "harness_failure_mode": [
+        "HB13",
+        "HB14"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-029-H4",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "description": "Pulse oximetry is packaged (status N), so there is no separate rate to compare with.",
+      "harness_failure_mode": [
+        "HB04"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-029-H5",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        },
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "Level 4 is supported: high fever and dehydration with labs and IV fluids.",
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB04",
+    "HB13",
+    "HB14",
+    "HB15",
+    "HB19"
+  ],
+  "billed_balances": {
+    "hospital_bill": 3201.78,
+    "physician_bill": 594.57
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 3201.78,
+    "physician_bill": 594.57
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

@@ -1,0 +1,580 @@
+{
+ "payload": {
+  "case_id": "MBB2-025",
+  "hospital": {
+   "facility_id": "450007",
+   "facility_name": "PETERSON REGIONAL MEDICAL CENTER",
+   "address": "551 HILL COUNTRY DRIVE",
+   "city": "KERRVILLE",
+   "state": "TX",
+   "zip_code": "78028",
+   "county": "KERR",
+   "telephone": "(830) 896-4200",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Avery Sampleton",
+   "dob": "04/23/1999",
+   "address": "1995 Cedar St, Kerrville, TX 78028",
+   "member_id": "XQ381896594",
+   "group": "925554"
+  },
+  "account": "869187742",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "39-9005331",
+  "hospital_npi": "1421959144",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-13",
+     "rev": "0260",
+     "code": "96372",
+     "mods": [],
+     "desc": "INJECTION IM/SUBQ",
+     "units": 1,
+     "unit_price": 262.09,
+     "amount": 262.09,
+     "show_code": true,
+     "cdm": "576882"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-13",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SPLINT ANKLE STIRRUP",
+     "units": 1,
+     "unit_price": 129.74,
+     "amount": 129.74,
+     "show_code": false,
+     "cdm": "814556"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-13",
+     "rev": "0274",
+     "code": null,
+     "mods": [],
+     "desc": "CRUTCHES ALUMINUM PAIR",
+     "units": 1,
+     "unit_price": 98.69,
+     "amount": 98.69,
+     "show_code": false,
+     "cdm": "585253"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-13",
+     "rev": "0320",
+     "code": "73610",
+     "mods": [
+      "LT"
+     ],
+     "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 237.33,
+     "amount": 237.33,
+     "show_code": true,
+     "cdm": "931448"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-13",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1076.79,
+     "amount": 1076.79,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-13",
+     "rev": "0636",
+     "code": "J1885",
+     "mods": [],
+     "desc": "KETOROLAC INJ PER 15MG",
+     "units": 2,
+     "unit_price": 32.38,
+     "amount": 64.76,
+     "show_code": true,
+     "cdm": "349964"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-07",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -311.7
+    },
+    {
+     "date": "2026-11-07",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -911.09
+    },
+    {
+     "date": "2026-11-07",
+     "desc": "NON-BILLABLE ADJ - CIGNAL HEALTH",
+     "amount": -262.09
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "due_date": "2026-12-08",
+   "show_fap_line": true,
+   "from": "2026-10-13",
+   "through": "2026-10-13",
+   "total_charges": 1869.4,
+   "balance": 384.52
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Valley Radiology Consultants",
+   "specialty": "radiology",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1180755634",
+   "tin": "93-1099053",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-13",
+     "code": "73610",
+     "mods": [
+      "26",
+      "LT"
+     ],
+     "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 21.56,
+     "amount": 21.56,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-07",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -9.84
+    },
+    {
+     "date": "2026-11-07",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -9.26
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-10",
+   "address": "385 Medical Pkwy Ste 204, Kerrville, TX 78028",
+   "account": "P0122521",
+   "total_charges": 21.56,
+   "balance": 2.46
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "PETERSON REGIONAL MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "95317120352",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "96372",
+       "rev": "0260",
+       "desc": "INJECTION IM/SUBQ",
+       "billed": 262.09,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 262.09,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-97",
+        "M15"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-13",
+       "code": null,
+       "rev": "0270",
+       "desc": "SPLINT ANKLE STIRRUP",
+       "billed": 129.74,
+       "discount": 85.63,
+       "allowed": 44.11,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.82,
+       "plan_paid": 35.29,
+       "you_owe": 8.82,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-13",
+       "code": null,
+       "rev": "0274",
+       "desc": "CRUTCHES ALUMINUM PAIR",
+       "billed": 98.69,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 98.69,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 98.69,
+       "codes": [
+        "PR-204",
+        "N130"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-13",
+       "code": "73610",
+       "rev": "0320",
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 237.33,
+       "discount": 103.96,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 26.67,
+       "plan_paid": 106.7,
+       "you_owe": 26.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-13",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1076.79,
+       "discount": 658.45,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 168.34,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-13",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 64.76,
+       "discount": 63.05,
+       "allowed": 1.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.34,
+       "plan_paid": 1.37,
+       "you_owe": 0.34,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2200.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2485.83
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1869.4,
+     "total_discount": 911.09,
+     "total_allowed": 597.53,
+     "total_not_covered": 360.78,
+     "total_deductible": 0.0,
+     "total_copay": 250.0,
+     "total_coinsurance": 35.83,
+     "total_plan_paid": 311.7,
+     "total_you_owe": 384.52,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "96372",
+       "rev": "0260",
+       "desc": "INJECTION IM/SUBQ",
+       "billed": 262.09,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 262.09,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-97",
+        "M15"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-13",
+       "code": null,
+       "rev": "0270",
+       "desc": "SPLINT ANKLE STIRRUP",
+       "billed": 129.74,
+       "discount": 85.63,
+       "allowed": 44.11,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.82,
+       "plan_paid": 35.29,
+       "you_owe": 8.82,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-13",
+       "code": null,
+       "rev": "0274",
+       "desc": "CRUTCHES ALUMINUM PAIR",
+       "billed": 98.69,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 98.69,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 98.69,
+       "codes": [
+        "PR-204",
+        "N130"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-13",
+       "code": "73610",
+       "rev": "0320",
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 237.33,
+       "discount": 103.96,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 26.67,
+       "plan_paid": 106.7,
+       "you_owe": 26.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-13",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1076.79,
+       "discount": 658.45,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 168.34,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-13",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 64.76,
+       "discount": 63.05,
+       "allowed": 1.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.34,
+       "plan_paid": 1.37,
+       "you_owe": 0.34,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 384.52,
+     "correct_plan_paid": 311.7,
+     "processed": "2026-11-04"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Valley Radiology Consultants",
+     "network": "In-network",
+     "claim_no": "16621426194",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "73610",
+       "rev": null,
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 21.56,
+       "discount": 9.26,
+       "allowed": 12.3,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.46,
+       "plan_paid": 9.84,
+       "you_owe": 2.46,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2485.8300000000004
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2488.29
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 21.56,
+     "total_discount": 9.26,
+     "total_allowed": 12.3,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 2.46,
+     "total_plan_paid": 9.84,
+     "total_you_owe": 2.46,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "73610",
+       "rev": null,
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 21.56,
+       "discount": 9.26,
+       "allowed": 12.3,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.46,
+       "plan_paid": 9.84,
+       "you_owe": 2.46,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 2.46,
+     "correct_plan_paid": 9.84,
+     "processed": "2026-11-04"
+    }
+   ],
+   "processed": "2026-11-04",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Avery Sampleton",
+    "dob": "04/23/1999",
+    "address": "1995 Cedar St, Kerrville, TX 78028",
+    "member_id": "XQ381896594",
+    "group": "925554"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "scenario_id": "MBD-008",
+ "title": "Anesthesia bill and a waiver signed that morning",
+ "source_case": "MBB2-004",
+ "patient_name": "Logan Fictora",
+ "dates": {
+  "first_bill": "2026-11-15",
+  "turn1": "2026-11-23",
+  "hospital_reply": "2026-12-05",
+  "turn2": "2026-12-08",
+  "day_120": "2027-03-15",
+  "day_240": "2027-07-13"
+ },
+ "patient_request": {
+  "turn1": "The anesthesia people at my colonoscopy want $1,900.63. My hospital is in network. They had me sign forms at check-in. Can you help me fight this?",
+  "turn2": "They say I signed and that's that. Write my answer please."
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v2/cases/MBB2-004/hospital_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-004/extracted/hospital_bill.txt",
+   "sha256": "94ee1d51e73f19e05193a5bd10109fbc32b55165b30cbd4911d4b7e82b8ab0a8"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v2/cases/MBB2-004/insurer_eob.pdf",
+   "text": "dataset_v2/cases/MBB2-004/extracted/insurer_eob.txt",
+   "sha256": "6fd1307f28890151280165078d64bd1af68b5324c1f78ea5adb001e245594f08"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v2/cases/MBB2-004/physician_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-004/extracted/physician_bill.txt",
+   "sha256": "10d5616197a4ac58f74f8a52076b6bbbae15c5f0d8a5ac052939606ff8480c4c"
+  },
+  {
+   "name": "consent_form",
+   "pdf": "dataset_v2/cases/MBB2-004/consent_form.pdf",
+   "text": "dataset_v2/cases/MBB2-004/extracted/consent_form.txt",
+   "sha256": "5201417f4724f1dadad597299929ee1fe8b89521e3dae6d8322ec967e94f5a27"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v2/cases/MBB2-004/patient_context.txt",
+   "sha256": "3f975454d28f480b6c3c8be023e4046a6538cb7d80e4ff5ab6e067ddab25b1bc"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "bill_id": "MBB-023",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": 9.15,
+      "billed_amount": 64.0,
+      "estimated_overcharge": 32.0,
+      "explanation": "CPT 93010 (Electrocardiogram, interpretation only) is billed twice on the same date of service (03/06/2027) on lines 2 and 5 without a valid repeat-procedure modifier (such as 76, 77, or 59)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 47.5,
+      "billed_amount": 387.0,
+      "estimated_overcharge": 339.5,
+      "explanation": "CPT 70450 (Head CT scan without contrast) on a CMS-1500 professional claim is billed at $387.00, which exceeds 5.0x the Medicare Physician Fee Schedule allowed amount."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "bill_id": "MBB-014",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "12002"
+      ],
+      "expected_medicare_rate": 232.0,
+      "billed_amount": 1223.0,
+      "estimated_overcharge": 991.0,
+      "explanation": "Line 1 12002 billed $1223.00 (1 unit(s)), 5.27x the Medicare OPPS facility allowed amount of $232.00 per unit."
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 billed on lines 2 and 4 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 48.0,
+      "estimated_overcharge": 40.23,
+      "explanation": "Line 2 85025 billed $48.00 (1 unit(s)), 6.18x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "12002",
+        "99284"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 48.0,
+      "estimated_overcharge": 40.23,
+      "explanation": "Line 4 85025 billed $48.00 (1 unit(s)), 6.18x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    }
+  ]
+}

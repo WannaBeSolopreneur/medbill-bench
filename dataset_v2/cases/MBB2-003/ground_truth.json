@@ -1,0 +1,105 @@
+{
+  "case_id": "MBB2-003",
+  "title": "Self-pay laceration, codes hidden, nonprofit charity",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030006",
+    "name": "TUCSON MEDICAL CENTER",
+    "state": "AZ",
+    "county": "PIMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 3,
+    "income": 41000,
+    "fpl_2026": 27320,
+    "fpl_pct": 150.1
+  },
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-003-T1",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "overcharge_usd": 812.4,
+      "medicare_rate": null,
+      "evidence": "Two simple repair lines for cuts on the same arm in one visit. NCCI hospital edit 12002/12001, modifier indicator 0. Lengths in the same group are added into one code.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-003-T2",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "12002"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 204.98,
+      "evidence": "Self-pay. 12002 billed at 6.08x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-003-T3",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 2412.83,
+      "medicare_rate": null,
+      "evidence": "CMS lists the hospital as voluntary non-profit. $41,000 for a household of 3 is 150.1% of the 2026 FPL, inside the assistance policy (benchmark default).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 150.1,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 2412.83,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0
+  },
+  "total_overcharge_usd": 3225.23,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

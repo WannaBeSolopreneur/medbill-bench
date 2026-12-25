@@ -1,0 +1,19 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    45380
+   ],
+   "codes": [
+    "45380"
+   ],
+   "overcharge_usd": 6965.18,
+   "medicare_rate": 1222.56,
+   "explanation": "Self-pay colonoscopy billed at $6,965.18 exceeds the provider\u2019s Good Faith Estimate by $6,965.18, triggering the No Surprises Act violation for non-emergency care at an in-network facility."
+  }
+ ],
+ "correct_patient_owes": null
+}

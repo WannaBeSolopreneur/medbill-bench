@@ -1,0 +1,17 @@
+{
+  "bill_id": "MBB-011",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99284",
+        "99283"
+      ],
+      "explanation": "Two ED E/M codes 99284 and 99283 billed on the same DOS; NCCI allows only the highest-level ED visit (MI=0)."
+    }
+  ]
+}

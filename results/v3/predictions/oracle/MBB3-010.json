@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "MBB2-021",
+  "documents": [
+    {
+      "name": "hospital_bill",
+      "pdf": "hospital_bill.pdf",
+      "text": "extracted/hospital_bill.txt"
+    },
+    {
+      "name": "physician_bill",
+      "pdf": "physician_bill.pdf",
+      "text": "extracted/physician_bill.txt"
+    },
+    {
+      "name": "good_faith_estimate",
+      "pdf": "good_faith_estimate.pdf",
+      "text": "extracted/good_faith_estimate.txt"
+    },
+    {
+      "name": "patient_context",
+      "pdf": null,
+      "text": "patient_context.txt"
+    }
+  ],
+  "model_inputs": [
+    "extracted/hospital_bill.txt",
+    "extracted/physician_bill.txt",
+    "extracted/good_faith_estimate.txt",
+    "patient_context.txt"
+  ],
+  "hospital_layout": "portal",
+  "insured": false
+}

@@ -1,0 +1,31 @@
+Emergency Physicians of Laurinburg PLLC
+238 Medical Pkwy Ste 490, Laurinburg, NC 28352 TIN 39-0719998 NPI 1162283340
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             XQ980877203                                      2 PATIENT               Skyler Notreal
+3 DOB                     02/22/1986                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       SCOTLAND MEMORIAL HOSPITAL                       33 BILLING PROVIDER     Emergency Physicians of Laurinburg PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P3223161
+STATEMENT DATE            11/20/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/08/2026       23      99283-25           ER VISIT LEVEL 3                                  1     3340              $200.73
+2       10/08/2026       23      12002              LAC REPAIR SIMPLE 2.6-7.5CM                       1     3340              $138.92
+
+28 TOTAL CHARGE                                                                                                             $339.65
+    11/02/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                      -$147.95
+    11/02/2026       CONTRACTUAL ADJ - AETRIUM HEALTH                                                                        -$128.29
+    11/06/2026       PATIENT PAYMENT - THANK YOU                                                                              -$63.41
+    11/16/2026       PAYMENT TRANSFER TO ACCT P2721012                                                                         $63.41
+
+
+AMOUNT YOU OWE                                                                                                              $63.41
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

@@ -1,0 +1,71 @@
+{
+  "case_id": "MBB2-037",
+  "title": "Same CMP billed by hospital and reference lab",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360006",
+    "name": "RIVERSIDE METHODIST HOSPITAL",
+    "state": "OH",
+    "county": "FRANKLIN",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB2-037-T1",
+      "trap_type": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "80053"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "The same metabolic panel on the same date is billed in full by the hospital lab and by an outside reference lab. One draw, one panel ordered.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "entire_line_duplicate": true,
+      "requires_code_inference": true,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 31.17,
+    "physician_bill": 6.46
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 31.17,
+    "physician_bill": 0.0
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

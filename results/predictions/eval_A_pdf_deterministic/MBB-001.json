@@ -1,0 +1,111 @@
+{
+  "bill_id": "MBB-001",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1422.0,
+      "estimated_overcharge": 711.0,
+      "explanation": "Code 74177 appears on 2 lines (1, 2) for the same date of service 2027-01-19 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $711.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-01-19",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "99285"
+      ],
+      "expected_medicare_rate": 173.35,
+      "billed_amount": 1026.0,
+      "estimated_overcharge": 852.65,
+      "explanation": "Line 3 bills $1,026.00 for 1 unit(s) of 99285, which is $1,026.00 per unit. The Medicare allowed amount is $173.35 per unit (2027 Medicare PFS RVU27A (Jan 2027)), so the charge is 5.92x Medicare.",
+      "rule_reference": "2027 Medicare PFS RVU27A (Jan 2027), status A, facility PE RVUs, PFS modifier '', locality NATIONAL, GPCI work 1.0 / PE 1.0 / MP 1.0, CF 33.4002",
+      "billed_per_unit": 1026.0,
+      "markup_multiple": 5.92,
+      "medicare_rate_source": "2027 Medicare PFS RVU27A (Jan 2027)",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 1563.65,
+  "extracted_bill": {
+    "bill_id": "MBB-001",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "670128",
+    "hospital_name": "BAYLOR SCOTT & WHITE MEDICAL CENTER PFLUGERVILLE",
+    "state": "TX",
+    "zip_code": "78660",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-01-19",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 164.31,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2448.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 711.0,
+        "line_total": 711.0,
+        "service_date": "2027-01-19"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 711.0,
+        "line_total": 711.0,
+        "service_date": "2027-01-19"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, HIGH LEVEL",
+        "units": 1.0,
+        "unit_price": 1026.0,
+        "line_total": 1026.0,
+        "service_date": "2027-01-19"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.013,
+    "parse_audit_seconds": 0.019,
+    "total_seconds": 0.032
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

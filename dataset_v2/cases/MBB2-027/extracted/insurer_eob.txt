@@ -1,0 +1,43 @@
+ Aetrium Health                                                                                                                                                      THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Skyler Testwood                            Member ID:                MB096196147                                  Group #:        731883
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:                PPO                                          Statement date: 11/13/2026
+
+ Claim # 39907961826            |   Provider: HIGH POINT REGIONAL HEALTH SYSTEM                           |   In-network       |   Patient: Skyler Testwood
+Date           Service                     Code           Billed   Mbr savings     Mbr rate        Not payable   Deductible        Copay    Coins.   Plan share   Your share   Remarks
+10/23/2026     CT scan                     70450         398.78         211.86          186.92            0.00          0.00        0.00     56.08      130.84         56.08   CO-45 PR-2
+10/23/2026     Pharmacy                                    24.03         15.86              8.17          0.00          0.00        0.00      2.45         5.72         2.45   CO-45 PR-2
+10/23/2026     Emergency room              99284        1,465.32        719.29          746.03            0.00          0.00        0.00    223.81      522.22        223.81   CO-45 PR-2
+
+
+Claim totals                                           1,888.13        947.01       941.12               0.00           0.00        0.00    282.34      658.78       282.34
+ What you owe this provider for this claim:                          $282.34
+
+ Claim # 94417597676            |   Provider: Precision Teleradiology LLC               |    Out-of-network         |   Patient: Skyler Testwood
+Date           Service                     Code           Billed   Mbr savings     Mbr rate        Not payable   Deductible        Copay    Coins.   Plan share   Your share   Remarks
+10/23/2026     Radiology                   70450         286.66           0.00          179.78          106.88          0.00        0.00     89.89        89.89       196.77   PR-45 PR-2
+
+
+Claim totals                                             286.66           0.00      179.78             106.88           0.00        0.00     89.89       89.89       196.77
+ What you owe this provider for this claim:                          $196.77
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                 Met after this statement
+ Deductible                                    $3,000.00                        $3,000.00                                $3,000.00
+ Out-of-pocket maximum                         $8,000.00                        $3,300.00                                $3,582.34
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                       Page 1
+

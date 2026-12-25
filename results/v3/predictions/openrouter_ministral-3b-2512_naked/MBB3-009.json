@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    6
+   ],
+   "codes": [
+    "99283-25",
+    "12011"
+   ],
+   "overcharge_usd": 1000.0,
+   "explanation": "Emergency Medicine Level 3 (99283-25) and LAC Repair (12011) billed at an in-network facility, but the ER visit level (99283) exceeds the in-network cost-sharing cap for an ER visit (typically $0\u2013$200 for Level 3 in Illinois). The LAC Repair (12011) is an ancillary service that should have in-network cost-sharing, but the bill shows a balance billed amount exceeding in-network allowable charges."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    6
+   ],
+   "overcharge_usd": 1000.0,
+   "explanation": "The hospital bill does not credit the patient for any insurer payments (none shown) or waivers, so the balance billed ($2316.13) is the full amount. The ER visit (99283-25) and LAC repair (12011) are billed at an in-network facility but exceed in-network cost-sharing caps, violating the No Surprises Act."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "explanation": "Patient notes Level 3 ER visit (99283), but the physician bill shows Level 4 (99284-25). This is a one-level discrepancy but is clearly upcoding given the patient\u2019s description."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

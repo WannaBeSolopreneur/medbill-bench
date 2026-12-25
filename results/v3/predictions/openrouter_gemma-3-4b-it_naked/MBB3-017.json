@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "codes": [],
+   "overcharge_usd": 1333.38,
+   "medicare_rate": null,
+   "explanation": "The hospital charges are significantly higher than Medicare rates for similar services. Given the patient is self-pay and uninsured, the markup is excessive. Harris Regional Hospital is a for-profit facility."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "5"
+   ],
+   "codes": [],
+   "overcharge_usd": 1847.88,
+   "medicare_rate": null,
+   "explanation": "The ER visit level 4 charge is significantly higher than what would be expected for a 3-hour visit.  The patient is uninsured and this is an emergency visit, triggering No Surprises Act protections."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1847.88
+ }
+}

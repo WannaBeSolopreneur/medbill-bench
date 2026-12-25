@@ -1,0 +1,110 @@
+{
+  "case_id": "MBB2-035",
+  "title": "Dizziness Level 5 + EKG 93000 split + deductible over-applied",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030007",
+    "name": "VERDE VALLEY MEDICAL CENTER",
+    "state": "AZ",
+    "county": "YAVAPAI",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-035-T1",
+      "trap_type": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "99285"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Lightheaded after skipping lunch: EKG, finger-stick sugar and juice, home in about an hour.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "supported_codes": [
+        "99281",
+        "99282",
+        "99283"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-035-T2",
+      "trap_type": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        },
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "93000",
+        "93005"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Hospital billed the EKG tracing (93005). The ER doctor billed the complete EKG (93000), which includes the tracing again, instead of the read only (93010).",
+      "document": "physician_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-035-T3",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 420.0,
+      "medicare_rate": null,
+      "evidence": "The EOB shows $300 of the $3,000 deductible left before these claims, but the hospital claim applied more than that.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "deductible_over_applied",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 985.27,
+    "physician_bill": 43.33
+  },
+  "correct_patient_owes": {
+    "hospital_bill": null,
+    "physician_bill": null
+  },
+  "total_overcharge_usd": 420.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

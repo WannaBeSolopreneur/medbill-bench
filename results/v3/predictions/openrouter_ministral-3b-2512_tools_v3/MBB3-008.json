@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806"
+   ],
+   "overcharge_usd": 794.01,
+   "explanation": "Line 2 (95806) is unbundled from line 1 (95810) despite an NCCI PTP edit (95810-95806) with indicator 0, which cannot be bypassed with any modifier."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "95810",
+    "95806"
+   ],
+   "overcharge_usd": 175.67,
+   "explanation": "The hospital bill\u2019s patient balance ($175.67) exceeds the latest EOB\u2019s patient responsibility ($175.67 after CO-45 write-offs), but the EOB\u2019s patient responsibility already accounts for the CO-45 write-offs on both lines. The discrepancy is due to the unbundled line 2 being billed separately, which the EOB does not reflect."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

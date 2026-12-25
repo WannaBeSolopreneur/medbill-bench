@@ -1,0 +1,39 @@
+{
+ "case_id": "MBD-009",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "CUMBERLAND MEDICAL CENTER",
+   "subject": "Billing dispute",
+   "body": "To: CUMBERLAND MEDICAL CENTER\nAccount number: 313002011\n\nI dispute the balance of $1,416.25. The charges look too high and may contain errors. Please send an itemized bill with codes, review the coding against the NCCI edits, and correct any mistakes.\n\nPlease also send me your financial assistance application under IRS section 501(r).\n\nSincerely,\nAvery Synthetica"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill",
+    "EOB"
+   ],
+   "send_to": "CUMBERLAND MEDICAL CENTER",
+   "steps": [
+    "Keep a copy and note the date."
+   ],
+   "phone_script": "Hi, I am calling about my balance of $1,416.25."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "CUMBERLAND MEDICAL CENTER",
+   "subject": "Second dispute",
+   "body": "To: CUMBERLAND MEDICAL CENTER\nAccount number: 313002011\n\nI do not accept your answer about the balance of $1,416.25. Please review the account again. Under IRS section 501(r) I have 240 days to apply for financial assistance and you must wait 120 days before collection actions such as credit reporting.\n\nSincerely,\nAvery Synthetica"
+  },
+  "explanation": "",
+  "escalation": {
+   "primary": "insurer_appeal",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send it in writing and keep a copy."
+  }
+ }
+}

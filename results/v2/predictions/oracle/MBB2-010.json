@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB2-010",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 120.16,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 386.14,
+  "physician_bill": null
+ }
+}

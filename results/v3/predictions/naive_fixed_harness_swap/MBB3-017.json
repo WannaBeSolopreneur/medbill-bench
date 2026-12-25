@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "80053",
+    "80076"
+   ],
+   "overcharge_usd": 160.58,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "J1885"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 0.57
+  }
+ ]
+}

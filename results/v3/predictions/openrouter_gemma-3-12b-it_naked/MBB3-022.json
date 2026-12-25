@@ -1,0 +1,122 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003",
+    "004"
+   ],
+   "codes": [
+    "29125-LT",
+    "99284-25",
+    "73110",
+    "unlisted"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $1,416.25, but the EOB indicates the patient's responsibility is $1,416.25. No overcharge."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient has met their out-of-pocket maximum. No OOP violation."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "002"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The EOB indicates an ER visit at level 99284. The patient's note states a simple fall, which would likely be a 99283. This is a one-level upcoding."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No duplicate charges found."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No modifier 59 abuse found."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No NCCI unbundling found."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No MUE violation found."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No duplicate charges found."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is insured, so extreme markup does not apply."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is in-network, so No Surprises Act violation does not apply."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is insured, so charity care eligibility does not apply."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1416.25,
+  "physician_bill": null
+ }
+}

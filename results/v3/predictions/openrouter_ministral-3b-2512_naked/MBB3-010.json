@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Piedmont Inpatient Physicians PA (hospitalist) is out-of-network at an in-network facility. The patient signed a valid consent form (Good Faith Estimate $422.60 matches the billed charge), but the hospital bill shows the ER visit level (99284) as in-network, which is incorrect for an OON hospitalist visit. The physician bill itself is not a surprise billing violation because the patient signed the required consent."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": 459.97,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $1,691.80, but the latest EOB (Prairie BlueCross) says the patient owes $350.00 for the ER visit (99284) after insurance payments. The discrepancy is due to a CO-45 write-off not posted (insurance paid $459.97, but the EOB shows $459.97 paid and $350.00 owed). The hospital bill incorrectly credits the patient for $459.97 instead of the correct $350.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1341.8,
+  "physician_bill": null
+ }
+}

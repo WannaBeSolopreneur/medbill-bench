@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "Diagnostic upper GI endoscopy (43235) is an NCCI column-2 code to upper GI endoscopy with biopsy (43239), modifier indicator 0, so the two can never be billed together. Both were billed for the same date. Line 4 should be removed, along with its $486.48 patient coinsurance."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed the surgical pathology exam 88305 (line 1), and the pathology group billed the same 88305 globally with no modifier 26 for a hospital outpatient (POS 22). The pathologist should bill only the professional component (88305-26)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "medicare_rate": null,
+   "explanation": "Line 6 duplicates the identical head CT on line 5. The patient reports only one CT scan, and no reversal or credit appears."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "Atrium Health Wake Forest Baptist is a voluntary nonprofit hospital. The uninsured patient's household income of $41,500 for three people is below 200% of the 2026 federal poverty guideline, qualifying for full financial assistance under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

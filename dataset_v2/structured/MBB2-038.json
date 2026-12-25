@@ -1,0 +1,508 @@
+{
+ "payload": {
+  "case_id": "MBB2-038",
+  "hospital": {
+   "facility_id": "440007",
+   "facility_name": "UNITY MEDICAL CENTER",
+   "address": "481 INTERSTATE DRIVE",
+   "city": "MANCHESTER",
+   "state": "TN",
+   "zip_code": "37355",
+   "county": "COFFEE",
+   "telephone": "(931) 728-6354",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Morgan Demoray",
+   "dob": "09/18/1971",
+   "address": "9004 Oak St, Manchester, TN 37355",
+   "member_id": "ZR498198158",
+   "group": "585351"
+  },
+  "account": "618479467",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "70-0570979",
+  "hospital_npi": "1984785999",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-22",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1254.0,
+     "amount": 1254.0,
+     "show_code": false,
+     "cdm": "747650"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-22",
+     "rev": "0636",
+     "code": "J1885",
+     "mods": [],
+     "desc": "KETOROLAC INJ PER 15MG",
+     "units": 2,
+     "unit_price": 31.29,
+     "amount": 62.58,
+     "show_code": false,
+     "cdm": "349964"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-22",
+     "rev": "0300",
+     "code": "81003",
+     "mods": [],
+     "desc": "URINALYSIS AUTO NO SCOPE",
+     "units": 1,
+     "unit_price": 53.12,
+     "amount": 53.12,
+     "show_code": false,
+     "cdm": "249093"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-22",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 649.41,
+     "amount": 649.41,
+     "show_code": false,
+     "cdm": "687858"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-15",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -944.69
+    },
+    {
+     "date": "2026-11-15",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -969.45
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-21",
+   "due_date": "2026-12-16",
+   "show_fap_line": true,
+   "from": "2026-10-22",
+   "through": "2026-10-22",
+   "total_charges": 2019.11,
+   "balance": 104.97
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Apex Emergency Medicine Partners",
+   "specialty": "emergency medicine",
+   "network": "out-of-network",
+   "pos": "23",
+   "npi": "1269915340",
+   "tin": "85-7900323",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-22",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 365.1,
+     "amount": 365.1,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-22",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 112.52,
+     "amount": 112.52,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-15",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -209.66
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-18",
+   "address": "471 Medical Pkwy Ste 197, Manchester, TN 37355",
+   "account": "P3148493",
+   "total_charges": 477.62,
+   "balance": 267.96
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "UNITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "56680393041",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1254.0,
+       "discount": 571.92,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 62.58,
+       "discount": 60.76,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 53.12,
+       "discount": 35.06,
+       "allowed": 18.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.81,
+       "plan_paid": 16.25,
+       "you_owe": 1.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-22",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 649.41,
+       "discount": 301.71,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4500.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4604.97
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2019.11,
+     "total_discount": 969.45,
+     "total_allowed": 1049.66,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 104.97,
+     "total_plan_paid": 944.69,
+     "total_you_owe": 104.97,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1254.0,
+       "discount": 571.92,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 62.58,
+       "discount": 60.76,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 53.12,
+       "discount": 35.06,
+       "allowed": 18.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.81,
+       "plan_paid": 16.25,
+       "you_owe": 1.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-22",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 649.41,
+       "discount": 301.71,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 104.97,
+     "correct_plan_paid": 944.69,
+     "processed": "2026-11-12"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Apex Emergency Medicine Partners",
+     "network": "Out-of-network",
+     "claim_no": "47382163816",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99284",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 365.1,
+       "discount": 185.69,
+       "allowed": 179.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 17.94,
+       "plan_paid": 161.47,
+       "you_owe": 17.94,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "96374",
+       "rev": null,
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 112.52,
+       "discount": 58.98,
+       "allowed": 53.54,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.35,
+       "plan_paid": 48.19,
+       "you_owe": 5.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4604.970000000001
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4628.26
+     },
+     "nsa_note": true,
+     "oon": true,
+     "total_billed": 477.62,
+     "total_discount": 244.67,
+     "total_allowed": 232.95,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 23.29,
+     "total_plan_paid": 209.66,
+     "total_you_owe": 23.29,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99284",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 365.1,
+       "discount": 185.69,
+       "allowed": 179.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 17.94,
+       "plan_paid": 161.47,
+       "you_owe": 17.94,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "96374",
+       "rev": null,
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 112.52,
+       "discount": 58.98,
+       "allowed": 53.54,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.35,
+       "plan_paid": 48.19,
+       "you_owe": 5.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 23.29,
+     "correct_plan_paid": 209.66,
+     "processed": "2026-11-12"
+    }
+   ],
+   "processed": "2026-11-12",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Morgan Demoray",
+    "dob": "09/18/1971",
+    "address": "9004 Oak St, Manchester, TN 37355",
+    "member_id": "ZR498198158",
+    "group": "585351"
+   }
+  }
+ ]
+}

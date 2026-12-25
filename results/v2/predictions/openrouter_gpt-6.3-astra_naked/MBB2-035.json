@@ -1,0 +1,49 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed a level-5 emergency visit despite a brief evaluation for lightheadedness involving only an EKG, finger-stick glucose test and orange juice. The documented resources and patient account do not support this level, and the physician billed level 3."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed global EKG code 93000, including the tracing already billed by the hospital under 93005. The physician should have billed interpretation and report only using 93010."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "Only $300 of the $3,000 deductible remained, but the insurer applied $900. With 30% coinsurance after the correct deductible, combined patient responsibility is $608.60 rather than $1,028.60, an overcharge of $420.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

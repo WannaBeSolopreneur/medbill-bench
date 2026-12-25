@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "43235"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "43235 is the NCCI column-2 code to 43239 (modifier indicator 0, no bypass allowed) and was billed the same day for a single endoscopy with biopsy."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital already billed 88305 for the tissue exam; Granite Pathology billed 88305 globally instead of professional component 88305-26."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

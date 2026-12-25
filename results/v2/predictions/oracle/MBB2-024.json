@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73610",
+    "73600"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37
+ }
+}

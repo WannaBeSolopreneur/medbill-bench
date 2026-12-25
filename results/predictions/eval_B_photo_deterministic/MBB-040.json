@@ -1,0 +1,90 @@
+{
+  "bill_id": "MBB-040",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1854.0,
+      "estimated_overcharge": null,
+      "explanation": "SAINT ANTHONY MEDICAL CENTER (CMS facility 140233) is listed by CMS as Voluntary non-profit - Church, and the patient balance is $1,197.26, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "140233",
+      "patient_balance": 1197.26,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible"
+  ],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-040",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "140233",
+    "hospital_name": "SAINT ANTHONY MEDICAL CENTER",
+    "state": "IL",
+    "zip_code": "61108",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-02-08",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1197.26,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1854.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": "EMERGENCYDEPARTMENTVISIT,HIGHLEVEL",
+        "units": 1.0,
+        "unit_price": 431.0,
+        "line_total": 431.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMENANDPELVISCTSCANWITHCONTRAST",
+        "units": 2.0,
+        "unit_price": 582.0,
+        "line_total": 1164.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": "HEADCTSCANWITHOUTCONTRAST",
+        "units": 1.0,
+        "unit_price": 259.0,
+        "line_total": 259.0,
+        "service_date": "2027-02-08"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 2.466,
+    "parse_audit_seconds": 0.004,
+    "total_seconds": 2.47
+  },
+  "extraction_meta": {
+    "deskew_angle_deg": 0.79,
+    "ocr_boxes": 47,
+    "mean_conf": 0.9832,
+    "extractor": "rapidocr-onnxruntime (CPU) with deskew"
+  }
+}

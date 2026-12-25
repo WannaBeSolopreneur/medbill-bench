@@ -1,0 +1,57 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "CPT 12001 is billed at 2 units on one date, but the hospital outpatient MUE is 1 per day. The patient describes one cut on the left shin. Excess is 1 unit x $702.73."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2574.79,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured, with a household of 4 and income of $65,000, which is 197% of the 2026 FPL ($33,000). CMS lists the hospital as voluntary non-profit. Income at or below 200% FPL qualifies for free care under the default limits, so the full printed balance is forgiven."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The doctor billed a level 4 ER visit for a simple shin cut that was examined, cleaned and stitched in about 1.5 hours. No labs, imaging or medications are billed, and the hospital coded the same visit as level 3 (99283)."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 116.4,
+   "explanation": "The self-pay charge of $630.71 is about 5.4x the 2027 Medicare PFS facility rate of $116.40 (Rest of Texas locality)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

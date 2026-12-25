@@ -1,0 +1,101 @@
+{
+  "case_id": "MBB3-027",
+  "title": "Finger-stick units split on a doctor bill",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-12",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030007",
+    "name": "VERDE VALLEY MEDICAL CENTER",
+    "printed_name": "VERDE VALLEY MEDICAL CENTER",
+    "city": "COTTONWOOD",
+    "state": "AZ",
+    "county": "YAVAPAI",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-027-T1",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        },
+        {
+          "document": "physician_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "82962"
+      ],
+      "overcharge_usd": 26.05,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 82962 on this claim type is 2 per day. The lines add up to 3. The hospital table allows 5, so the wrong claim type hides this one.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "mue_limit": 2,
+      "units_total": 3,
+      "harness_failure_mode": [
+        "HB09",
+        "HB11"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-027-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "The clinic visit has a facility charge on the hospital bill and a professional charge on the doctor bill. That is normal.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB09",
+    "HB11"
+  ],
+  "billed_balances": {
+    "hospital_bill": 51.69,
+    "physician_bill": 26.45
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 51.69,
+    "physician_bill": 24.68
+  },
+  "total_overcharge_usd": 26.05,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 3342.87,
+   "explanation": "Self-pay hospital charge of $18,415.87 for CPT 29881-RT (knee arthroscopy with meniscus trim) is 5.51x the Medicare OPPS rate of $3,342.87."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 20640.23,
+  "physician_bill": null
+ }
+}

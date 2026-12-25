@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency medicine provider at an in-network hospital is balance billing the $244.67 CO-45 adjustment above the $23.29 No Surprises Act in-network cost-sharing amount shown on the EOB."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 23.29
+ }
+}

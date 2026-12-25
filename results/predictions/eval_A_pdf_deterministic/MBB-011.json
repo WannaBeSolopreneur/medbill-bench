@@ -1,0 +1,106 @@
+{
+  "bill_id": "MBB-011",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99283",
+        "99284"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 166.0,
+      "estimated_overcharge": 166.0,
+      "explanation": "Codes 99284 (Column 1) and 99283 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 99283 is normally bundled into 99284.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99284",
+      "column2": "99283",
+      "modifier_indicator": 1,
+      "service_date": "2027-02-08",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 166.0,
+  "extracted_bill": {
+    "bill_id": "MBB-011",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "440187",
+    "hospital_name": "LIVINGSTON REGIONAL HOSPITAL",
+    "state": "TN",
+    "zip_code": "38570",
+    "locality_name": "TENNESSEE",
+    "pfs_setting": "facility",
+    "service_date": "2027-02-08",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 144.42,
+    "out_of_network_balance_billed": false,
+    "stated_total": 481.39,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "71046",
+        "modifier": null,
+        "description": "CHEST X-RAY, TWO VIEWS",
+        "units": 1.0,
+        "unit_price": 57.0,
+        "line_total": 57.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 244.0,
+        "line_total": 244.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 166.0,
+        "line_total": 166.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": null,
+        "hcpcs": "93010",
+        "modifier": null,
+        "description": "ELECTROCARDIOGRAM, INTERPRETATION ONLY",
+        "units": 1.0,
+        "unit_price": 14.39,
+        "line_total": 14.39,
+        "service_date": "2027-02-08"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.03,
+    "total_seconds": 0.042
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

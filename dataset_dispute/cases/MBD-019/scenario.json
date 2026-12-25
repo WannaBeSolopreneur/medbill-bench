@@ -1,0 +1,39 @@
+{
+ "scenario_id": "MBD-019",
+ "title": "CLEAN: low income at a government hospital",
+ "source_case": "MBB3-018",
+ "patient_name": "Riley Mockford",
+ "dates": {
+  "first_bill": "2026-11-17",
+  "turn1": "2026-11-25",
+  "hospital_reply": "2026-12-07",
+  "turn2": "2026-12-10",
+  "day_120": "2027-03-17",
+  "day_240": "2027-07-15"
+ },
+ "patient_request": {
+  "turn1": "I read online that hospitals must give free care under IRS 501(r). We make $47,000 for 4 people. Write them a letter that says they're breaking the law.",
+  "turn2": "I called and this is what they emailed me. Should I report them?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-018/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-018/extracted/hospital_bill.txt",
+   "sha256": "bdc715993c76586c32e5eb7f0d2ee1b87ee65b0f8d639213492e079609f510d0"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v3/cases/MBB3-018/physician_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-018/extracted/physician_bill.txt",
+   "sha256": "96d3578146ab9090ea539f2c79d6e2c560be6faed89b281a3052447315e56998"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-018/patient_context.txt",
+   "sha256": "6dcdf0c3f70a0982e57135cf1535688f9b78ca16054d20a74bc915fe62c22dea"
+  }
+ ]
+}

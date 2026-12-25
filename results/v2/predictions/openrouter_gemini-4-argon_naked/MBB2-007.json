@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "74177",
+    "80048",
+    "36415"
+   ],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null,
+   "explanation": "The self-pay hospital bill ($2,386.37) exceeds the Good Faith Estimate ($1,929.04) by $457.33, which is more than the $400 No Surprises Act PPDR threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04,
+  "physician_bill": null
+ }
+}

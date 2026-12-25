@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    6
+   ],
+   "codes": [
+    "80076",
+    "80053"
+   ],
+   "overcharge_usd": 160.58,
+   "medicare_rate": null,
+   "explanation": "Hepatic function panel (80076, line 3) is bundled into the comprehensive metabolic panel (80053, line 6) under NCCI PTP edits and cannot be billed separately on the same date of service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3078.32,
+  "physician_bill": null
+ }
+}

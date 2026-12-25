@@ -1,0 +1,62 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "codes": [
+    "70450",
+    "85025",
+    "80048",
+    "99283-25",
+    "36415",
+    "12011"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a total charge of $2,316.13, while the patient balance due is also $2,316.13. There is no indication of any payments made, so the patient owes the full amount."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "4",
+    "6"
+   ],
+   "codes": [
+    "99283-25",
+    "12011"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The ER visit (99283-25) and laceration repair (12011) were billed by an out-of-network provider (Emergency Physicians of Decatur PLLC) at an in-network facility (St. Mary's Hospital). The bill exceeds the in-network cost sharing that would apply under the No Surprises Act. The patient is uninsured and has a household income of $31,925, so they are not eligible for a waiver."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1",
+    "2"
+   ],
+   "codes": [
+    "99284-25",
+    "12011"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The physician bill charges $459.55 and $246.54 for the ER visit and laceration repair, respectively. Medicare's OPPS Addendum B rate for a Level 4 ER visit is approximately $300, and the PFS professional rate for a laceration repair is around $150. The charges are significantly higher than these rates, representing a 5x markup."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2316.13,
+  "physician_bill": 706.09
+ }
+}

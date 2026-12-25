@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306-TC"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Baylor University Medical Center performed the echocardiogram in its outpatient imaging department and billed the facility/technical component under CPT 93306, so Trinity Heart Imaging Associates may only bill the professional interpretation (93306-26 on line 2) and should not also bill the technical component (93306-TC on line 1)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": 25.67
+ }
+}

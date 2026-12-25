@@ -1,0 +1,112 @@
+{
+  "bill_id": "MBB-030",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 264.0,
+      "explanation": "Code 93000 is billed for 5 units on 2027-02-10, above the 2027 Q1 NCCI MUE limit of 3 units (practitioner table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, practitioner table",
+      "total_units": 5.0,
+      "mue_limit": 3,
+      "service_date": "2027-02-10",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": 14.04,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 589.8,
+      "explanation": "Line 3 bills $660.00 for 5 unit(s) of 93000, which is $132.00 per unit. The Medicare allowed amount is $14.04 per unit (2027 Medicare PFS RVU27A (Jan 2027)), so the charge is 9.40x Medicare.",
+      "rule_reference": "2027 Medicare PFS RVU27A (Jan 2027), status A, nonfacility PE RVUs, PFS modifier '', locality TENNESSEE, GPCI work 1.0 / PE 0.922 / MP 0.529, CF 33.4002",
+      "billed_per_unit": 132.0,
+      "markup_multiple": 9.4,
+      "medicare_rate_source": "2027 Medicare PFS RVU27A (Jan 2027)",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup",
+    "mue_violation"
+  ],
+  "total_estimated_overcharge": 853.8,
+  "extracted_bill": {
+    "bill_id": "MBB-030",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "440120",
+    "hospital_name": "PHYSICIANS REGIONAL MEDICAL CENTER",
+    "state": "TN",
+    "zip_code": "37849",
+    "locality_name": "TENNESSEE",
+    "pfs_setting": "nonfacility",
+    "service_date": "2027-02-10",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 283.5,
+    "out_of_network_balance_billed": false,
+    "stated_total": 945.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "71046",
+        "modifier": null,
+        "description": "CHEST X-RAY, TWO VIEWS",
+        "units": 1.0,
+        "unit_price": 108.0,
+        "line_total": 108.0,
+        "service_date": "2027-02-10"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "99203",
+        "modifier": null,
+        "description": "NEW PATIENT OFFICE VISIT, LOW COMPLEXITY",
+        "units": 1.0,
+        "unit_price": 177.0,
+        "line_total": 177.0,
+        "service_date": "2027-02-10"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "93000",
+        "modifier": null,
+        "description": "ELECTROCARDIOGRAM WITH INTERPRETATION",
+        "units": 5.0,
+        "unit_price": 132.0,
+        "line_total": 660.0,
+        "service_date": "2027-02-10"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.011,
+    "parse_audit_seconds": 0.018,
+    "total_seconds": 0.029
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

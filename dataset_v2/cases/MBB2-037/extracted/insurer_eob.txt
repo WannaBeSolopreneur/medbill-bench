@@ -1,0 +1,42 @@
+ Prairie BlueCross Mutual                                                                                                                                      THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Jordan Demoray                             Member ID:             KW794961833                                Group #:        484438
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:             PPO                                        Statement date: 11/01/2026
+
+ Claim # 12877734269            |   Provider: RIVERSIDE METHODIST HOSPITAL                      |   In-network     |    Patient: Jordan Demoray
+Svc date       Service                     Code           Billed     Plan disc.     Allowed         Not cov.   Deductible     Copay    Coins.     Plan paid   You owe   Remarks
+10/12/2026     Laboratory                  80053         279.92         184.75          95.17           0.00           0.00    0.00     19.03        76.14      19.03   CO-45 PR-2
+10/12/2026     Laboratory                  36415           39.92         26.35          13.57           0.00           0.00    0.00      2.71        10.86       2.71   CO-45 PR-2
+10/12/2026     Laboratory                  85025         138.73          91.56          47.17           0.00           0.00    0.00      9.43        37.74       9.43   CO-45 PR-2
+
+
+Claim totals                                             458.57        302.66       155.91             0.00            0.00    0.00    31.17        124.74      31.17
+ What you owe this provider for this claim:                            $31.17
+
+ Claim # 52372794437            |   Provider: Keystone Reference Laboratories                   |   In-network     |    Patient: Jordan Demoray
+Svc date       Service                     Code           Billed     Plan disc.     Allowed         Not cov.   Deductible     Copay    Coins.     Plan paid   You owe   Remarks
+10/12/2026     Laboratory                  80053           95.02         62.71          32.31           0.00           0.00    0.00      6.46        25.85       6.46   CO-45 PR-2
+
+
+Claim totals                                              95.02          62.71          32.31          0.00            0.00    0.00     6.46         25.85       6.46
+ What you owe this provider for this claim:                              $6.46
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement               Met after this statement
+ Deductible                                    $2,500.00                        $2,500.00                              $2,500.00
+ Out-of-pocket maximum                         $6,500.00                        $3,300.00                              $3,337.63
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                Page 1
+

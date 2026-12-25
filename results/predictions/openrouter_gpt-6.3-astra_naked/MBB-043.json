@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "expected_medicare_rate": 0.0,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "The comprehensive metabolic panel (80053) includes all components of the basic metabolic panel (80048). Billing both panels on the same date without an applicable NCCI bypass modifier constitutes unbundling. The additional $65.00 charge for 80048 should be removed."
+    }
+  ]
+}

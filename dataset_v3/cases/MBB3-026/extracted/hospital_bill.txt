@@ -1,0 +1,28 @@
+THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS
+2001 N Oregon St, El Paso, TX 79902              Tel (915) 577-6011
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Dakota Sampleton                                                  Statement date:   11/14/2026
+Address:             8673 Maple St, El Paso, TX 79902                                  Account #:        127598936
+Date of birth:       10/12/1984                                                        Service dates:    10/15/2026 - 10/15/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/09/2026
+
+LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001   10/15/2026      900126         0611    HC MRI - BRAIN                                               1            1,411.55
+002   10/15/2026      951679         0250    HC SEDATIVE ORAL                                             1               86.56
+
+TOTAL CHARGES                                                                                                        1,498.11
+
+
+PATIENT BALANCE DUE                                                                                                $1,498.11
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (915) 577-6011, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

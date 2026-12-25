@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-016",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 8.2,
+      "billed_amount": 55.0,
+      "estimated_overcharge": 46.8,
+      "explanation": "Hospital ED professional 96360 is paid at the MPFS facility rate (~$8.20, Rest of Florida GPCI); $55.00 is 6.71x Medicare."
+    }
+  ]
+}

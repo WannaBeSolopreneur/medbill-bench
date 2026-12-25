@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "The initial IV push (inferred code 96374) is billed with 2 units on one date. The outpatient hospital MUE is 1. One excess unit at $1,593.22 / 2 = $796.61."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "Self-pay ER level 4 visit billed at $2,203.59 against an OPPS rate of $426.30, about 5.17x Medicare."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "CMS lists the hospital as voluntary non-profit. Household of 3 with $67,500 income is 247.1% of the 2026 FPL ($27,320), under the hospital's stated 250% limit for free care, so the full printed balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

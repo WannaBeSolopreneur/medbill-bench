@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-017",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1046.34,
+   "medicare_rate": null,
+   "explanation": "In-network deductible left before this statement was $200 ($2,500 limit, $2,300 already met; progress after this statement is $2,500). The hospital claim still assigns $1,507.92 deductible and $858.32 coinsurance ($2,366.24). On allowed $5,799.52 the correct share is $200 deductible plus 20% of $5,599.52 = $1,319.90, matching the $1,319.90 in-network OOP increase. Overcharge $1,046.34. The out-of-network claim is unchanged under plan terms and is not counted here."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1642.99,
+   "medicare_rate": null,
+   "explanation": "Ridgeview Surgical Assist PC is an out-of-network assistant surgeon (modifier 80, ancillary) at in-network Cumberland Medical Center. Notice-and-consent cannot waive NSA protections for an assistant surgeon. The bill collects the EOB balance of $1,819.17, including PR-45 above the $880.92 allowed amount and 40% out-of-network coinsurance. In-network cost sharing is 20% of $880.92 = $176.18 (deductible already met). Overcharge $1,642.99."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1319.9,
+  "physician_bill": 176.18
+ }
+}

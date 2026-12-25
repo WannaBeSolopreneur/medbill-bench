@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "24",
+    "24"
+   ],
+   "codes": [
+    "99284",
+    "71046"
+   ],
+   "overcharge_usd": 13.34,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a patient responsibility of $671.56 for the ER visit and chest x-ray. The bill shows $671.56. The EOB does not reflect the patient's out-of-pocket maximum or coinsurance. The patient's total charges are $671.56, and the EOB shows the patient owes $671.56. The patient's out-of-pocket maximum is not known."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    "24"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The physician bill for the ER visit (99284) was billed to an uninsured patient at an in-network facility. The bill is $627.85. The patient's in-network cost sharing is not reflected on the EOB. The bill exceeds the patient's out-of-pocket maximum, which is not known."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": 671.56
+ }
+}

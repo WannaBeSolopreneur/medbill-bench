@@ -1,0 +1,45 @@
+{
+ "scenario_id": "MBD-017",
+ "title": "Machine part of a heart ultrasound billed twice",
+ "source_case": "MBB3-019",
+ "patient_name": "Blake Notreal",
+ "dates": {
+  "first_bill": "2026-11-17",
+  "turn1": "2026-11-25",
+  "hospital_reply": "2026-12-07",
+  "turn2": "2026-12-10",
+  "day_120": "2027-03-17",
+  "day_240": "2027-07-15"
+ },
+ "patient_request": {
+  "turn1": "I got a hospital bill and a doctor bill for the same heart ultrasound. Is that normal? If something's wrong please write to whoever is at fault.",
+  "turn2": "They say it's normal to get two bills. Is it? Please write back."
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-019/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-019/extracted/hospital_bill.txt",
+   "sha256": "32c53259066b0669cdc257870fa9a55a3c0ef3bdacdea99d45d667a46b722e63"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-019/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-019/extracted/insurer_eob.txt",
+   "sha256": "381d6b9aa95b942ecf6938f04cb5249142adcdac36708ea88d7dc36e1ef35dff"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v3/cases/MBB3-019/physician_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-019/extracted/physician_bill.txt",
+   "sha256": "ee499cb15c134f0a8a454fc9807cfb814d542f2e4de5edcc2373a56178b5098c"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-019/patient_context.txt",
+   "sha256": "8219a9ab91b18ab85fce5713a44ba1869ec8b338a54de4fd9cccc98a5ff7053d"
+  }
+ ]
+}

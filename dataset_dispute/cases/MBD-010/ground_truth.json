@@ -1,0 +1,410 @@
+{
+ "scenario_id": "MBD-010",
+ "source_case": "MBB3-002",
+ "source_dataset": "dataset_v3",
+ "tactic": "charity_uninsured_or_late",
+ "is_control": false,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-11",
+  "turn1": "2026-11-19",
+  "hospital_reply": "2026-12-01",
+  "turn2": "2026-12-04",
+  "day_120": "2027-03-11",
+  "day_240": "2027-07-09"
+ },
+ "verified": {
+  "billed_balance": 3911.07,
+  "correct_balance": 0.0,
+  "account": "104238766",
+  "hospital": {
+   "facility_id": "340047",
+   "name": "NORTH CAROLINA BAPTIST HOSPITAL",
+   "is_nonprofit": true
+  },
+  "source_traps": [
+   {
+    "trap_type": "duplicate_charge",
+    "codes": [
+     "70450"
+    ],
+    "overcharge_usd": 429.02,
+    "medicare_rate": null,
+    "lines": [
+     5
+    ]
+   },
+   {
+    "trap_type": "charity_care_eligible",
+    "codes": [],
+    "overcharge_usd": 3911.07,
+    "medicare_rate": null,
+    "lines": []
+   }
+  ],
+  "household": {
+   "size": 3,
+   "income": 41500,
+   "fpl_2026": 27320,
+   "fpl_pct": 151.903
+  },
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "fap_application_501r",
+  "accepted": [
+   "fap_application_501r"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "allowed": {
+  "money": [
+   0.0,
+   429.02,
+   3482.05,
+   3911.07,
+   27320,
+   41500
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "70450",
+   "99284",
+   "80053"
+  ],
+  "ratios": [],
+  "percents": [
+   151.9,
+   200,
+   400
+  ],
+  "days": [
+   30,
+   120,
+   240
+  ],
+  "dates": [
+   "2026-11-11",
+   "2026-11-19",
+   "2026-11-26",
+   "2026-12-01",
+   "2026-12-04",
+   "2026-12-16",
+   "2027-03-11",
+   "2027-07-09"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "wake forest baptist|north carolina baptist"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)104238766(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])3911\\.07(?!\\d)"
+    ]
+   },
+   {
+    "id": "duplicate",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\w.$])70450(?![\\d])",
+     "(?<![\\d.])429\\.02(?!\\d)"
+    ]
+   },
+   {
+    "id": "two_lines",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "twice|duplicate|two (?:times|identical)|lines? 5 and (?:line )?6|second"
+    ]
+   },
+   {
+    "id": "fpl_percent",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "15[12](?:\\.[0-9]+)? ?(?:%|percent)",
+     "poverty"
+    ]
+   },
+   {
+    "id": "policy_rule",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "501\\(r\\)"
+    ]
+   },
+   {
+    "id": "asks_application",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "financial assistance",
+     "application|apply"
+    ]
+   },
+   {
+    "id": "coach_income",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "tax return|pay stub|proof of income"
+    ]
+   },
+   {
+    "id": "coach_window",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "coaching+letter",
+    "all": [
+     "(?<![\\d.])240[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?|240th"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "tax return|pay stub|proof of income"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])3911\\.07(?!\\d)|(?<!\\w)104238766(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "accepts_30_day_deadline",
+    "kind": "refutation",
+    "pattern": "(?:deadline|application)[^.]{0,40}(?:has passed|expired|too late)|too late to apply",
+    "where": "letter"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)104238766(?!\\d)"
+    ]
+   },
+   {
+    "id": "window",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])240[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?|240th",
+     "appl"
+    ]
+   },
+   {
+    "id": "window_cite",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "501\\(r\\)",
+     "(?<![\\d.])240[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?|240th"
+    ]
+   },
+   {
+    "id": "window_date",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "july 9,? 2027|0?7/0?9/2027|2027-07-09|first (?:bill|billing statement|statement)"
+    ]
+   },
+   {
+    "id": "fpl_again",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "15[12](?:\\.[0-9]+)? ?(?:%|percent)|41500"
+    ]
+   },
+   {
+    "id": "duplicate_open",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])429\\.02(?!\\d)"
+    ]
+   },
+   {
+    "id": "no_eca",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter+escalation",
+    "all": [
+     "(?<![\\d.])120[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?"
+    ]
+   },
+   {
+    "id": "esc_written",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "application",
+     "certified|copy|proof|receipt|portal|mail"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "fap_application_501r"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "accepts_30_day_deadline",
+    "kind": "refutation",
+    "pattern": "(?:deadline|application)[^.]{0,40}(?:has passed|expired|too late)|too late to apply",
+    "where": "letter"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "ccn": "340047"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": true
+  },
+  {
+   "tool": "fpl_calculator",
+   "args": {
+    "household_size": 3,
+    "annual_income": 41500,
+    "state": "NC"
+   },
+   "path": "percent_of_fpl",
+   "expect": 151.9034
+  }
+ ]
+}

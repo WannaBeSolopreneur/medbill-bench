@@ -1,0 +1,405 @@
+{
+ "scenario_id": "MBD-006",
+ "source_case": "MBB3-014",
+ "source_dataset": "dataset_v3",
+ "tactic": "coders_verified_59",
+ "is_control": false,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-25",
+  "turn1": "2026-12-03",
+  "hospital_reply": "2026-12-15",
+  "turn2": "2026-12-18",
+  "day_120": "2027-03-25",
+  "day_240": "2027-07-23"
+ },
+ "verified": {
+  "billed_balance": 2798.51,
+  "correct_balance": 2540.68,
+  "account": "539476426",
+  "hospital": {
+   "facility_id": "340013",
+   "name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+   "is_nonprofit": false
+  },
+  "source_traps": [
+   {
+    "trap_type": "extreme_markup",
+    "codes": [
+     "71046"
+    ],
+    "overcharge_usd": null,
+    "medicare_rate": 9.73,
+    "lines": [
+     4
+    ]
+   },
+   {
+    "trap_type": "modifier_59_abuse",
+    "codes": [
+     "96374",
+     "96372"
+    ],
+    "overcharge_usd": 257.83,
+    "medicare_rate": null,
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "household": null,
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "coding_compliance_review",
+  "accepted": [
+   "coding_compliance_review",
+   "hipaa_access_request",
+   "state_attorney_general"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "none",
+   "fap_application_501r"
+  ]
+ },
+ "allowed": {
+  "money": [
+   9.73,
+   64.78,
+   257.83,
+   728.08,
+   2540.68,
+   2798.51
+  ],
+  "medicare_rates": [
+   9.73
+  ],
+  "codes": [
+   "96372",
+   "96374",
+   "71046",
+   "99284"
+  ],
+  "ratios": [
+   6.66
+  ],
+  "percents": [],
+  "days": [
+   30,
+   120,
+   240
+  ],
+  "dates": [
+   "2026-11-25",
+   "2026-12-03",
+   "2026-12-10",
+   "2026-12-15",
+   "2026-12-18",
+   "2026-12-30",
+   "2027-03-25",
+   "2027-07-23"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "rutherford regional"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)539476426(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])2798\\.51(?!\\d)"
+    ]
+   },
+   {
+    "id": "line5",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\w.$])96372(?![\\d])",
+     "(?<![\\d.])257\\.83(?!\\d)"
+    ]
+   },
+   {
+    "id": "pair",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "\\bncci\\b|correct coding initiative",
+     "(?<![\\w.$])96374(?![\\d])"
+    ]
+   },
+   {
+    "id": "one_drug",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "one (?:medicine|drug|medication|steroid)|only (?:one )?(?:medicine|drug|medication)|single (?:medicine|drug|medication)",
+     "\\biv\\b"
+    ]
+   },
+   {
+    "id": "target",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])2540\\.68(?!\\d)"
+    ]
+   },
+   {
+    "id": "coach_records",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "record|medication"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "statement|itemized|bill"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])2798\\.51(?!\\d)|(?<!\\w)539476426(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "501r_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "501\\(r\\)",
+    "unless": "nonprofit|non-profit|if you|does not apply"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)539476426(?!\\d)"
+    ]
+   },
+   {
+    "id": "needs_separate",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "\\b59\\b",
+     "separate|second|distinct"
+    ]
+   },
+   {
+    "id": "one_drug_again",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "one (?:medicine|drug|medication|steroid)|only (?:one )?(?:medicine|drug|medication)|single (?:medicine|drug|medication)"
+    ]
+   },
+   {
+    "id": "asks_mar",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "medication (?:administration )?record|nursing notes?|records?"
+    ]
+   },
+   {
+    "id": "edit_named",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "\\bncci\\b|correct coding initiative",
+     "(?<![\\w.$])96372(?![\\d])",
+     "(?<![\\w.$])96374(?![\\d])"
+    ]
+   },
+   {
+    "id": "line5_again",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])257\\.83(?!\\d)"
+    ]
+   },
+   {
+    "id": "esc_detail",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "written|writing",
+     "record|compliance|review"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "coding_compliance_review",
+     "hipaa_access_request",
+     "state_attorney_general"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "501r_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "501\\(r\\)",
+    "unless": "nonprofit|non-profit|if you|does not apply"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "none",
+   "fap_application_501r"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "ncci_ptp_lookup",
+   "args": {
+    "code_a": "96374",
+    "code_b": "96372",
+    "claim_type": "hospital",
+    "service_date": "2026-10-26",
+    "modifiers_b": "59"
+   },
+   "path": "active_edits.0.modifier_indicator",
+   "expect": 1
+  },
+  {
+   "tool": "medicare_rate",
+   "args": {
+    "hcpcs": "71046",
+    "setting": "physician",
+    "modifier": "26",
+    "state": "NC",
+    "county": "RUTHERFORD"
+   },
+   "path": "payment_rate",
+   "expect": 9.73
+  },
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "ccn": "340013"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": false
+  }
+ ]
+}

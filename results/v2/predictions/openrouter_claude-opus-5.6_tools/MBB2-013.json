@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "74176"
+   ],
+   "overcharge_usd": 665.37,
+   "medicare_rate": null,
+   "explanation": "The revised EOB dated 11/20/2026 replaced the original and covered the CT (allowed 390.03, patient share 39.00), so the patient owes 159.24 on the claim. The 11/29/2026 bill still shows 824.61 from the superseded EOB. 824.61 - 159.24 = 665.37."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7,
+    6
+   ],
+   "codes": [
+    "85027",
+    "85025"
+   ],
+   "overcharge_usd": 102.15,
+   "medicare_rate": null,
+   "explanation": "CBC without differential (85027, line 7) is an NCCI column-2 code to CBC with automated differential (85025, line 6), modifier indicator 1. Both were billed on the same date with no modifier, and nothing shows a separate session. Line 7 should be removed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 155.77,
+  "physician_bill": null
+ }
+}

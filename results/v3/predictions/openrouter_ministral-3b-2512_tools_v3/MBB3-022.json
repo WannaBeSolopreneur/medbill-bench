@@ -1,0 +1,56 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29125-LT"
+   ],
+   "overcharge_usd": 153.96,
+   "medicare_rate": 135.93,
+   "explanation": "The hospital billed $491.84 for a forearm splint, but the EOB shows the allowed amount is $237.88 and the patient\u2019s share is $118.94. The overcharge is $153.96."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": 370.54,
+   "medicare_rate": 426.3,
+   "explanation": "The hospital billed $1,195.56 for an ER visit level 4 with modifier 25, but the EOB shows the allowed amount is $746.03 and the patient\u2019s share is $373.01. The overcharge is $370.54."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73110"
+   ],
+   "overcharge_usd": 59.17,
+   "medicare_rate": 88.91,
+   "explanation": "The hospital billed $236.97 for a wrist X-ray, but the EOB shows the allowed amount is $155.59 and the patient\u2019s share is $77.79. The overcharge is $59.18."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "explanation": "The patient is uninsured/self-pay, and the hospital is not identified as a voluntary non-profit in CMS data. The income cutoff for free care is 200% FPL ($31,920/year for a single person), which the patient does not meet."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

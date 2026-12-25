@@ -1,0 +1,37 @@
+ATRIUM HEALTH WAKE FOREST BAPTIST
+Medical Center Boulevard, Winston-Salem, NC 27157                  Tel (336) 716-2011
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 55-8090476   FL6 STMT COVERS PERIOD 10/12/2026 THRU 10/12/2026             FL3a PAT CNTL # 104238766
+FL57 CCN 340047   FL56 NPI 1359995305   FL50 PAYER SELF-PAY / UNINSURED
+Patient:             Hayden Demoray                                                     Statement date:    11/11/2026
+Address:             893 Elm St, Winston-Salem, NC 27157                                Account #:         104238766
+Date of birth:       07/04/1990                                                         Service dates:     10/12/2026 - 10/12/2026
+Primary payer:       SELF-PAY / UNINSURED                                               Payment due:       12/06/2026
+
+LN   FL42      FL43 DESCRIPTION                                         FL44 HCPCS      FL45 DATE
+                                                                                                FL46 UN     FL47 TOT CHG   FL48 NC
+
+01   0250      ACETAMINOPHEN 500MG X2                                                   10/12/2026   1             27.59      0.00
+02   0300      VENIPUNCTURE                                             36415           10/12/2026   1             42.49      0.00
+03   0301      COMPREHENSIVE METABOLIC PNL                              80053           10/12/2026   1          1,197.12      0.00
+04   0305      CBC W/ AUTO DIFF                                         85025           10/12/2026   1            170.11      0.00
+05   0351      CT HEAD/BRAIN NO CONTRAST                                70450           10/12/2026   1            429.02      0.00
+06   0351      CT HEAD/BRAIN NO CONTRAST                                70450           10/12/2026   1            429.02      0.00
+07   0450      ER VISIT LEVEL 4                                         99284           10/12/2026   1          1,615.72      0.00
+
+     0001      TOTAL CHARGES                                                                                    3,911.07      0.00
+
+TOTAL CHARGES                                                                                                  3,911.07
+
+
+PATIENT BALANCE DUE                                                                                         $3,911.07
+
+Questions about this bill? Call Patient Financial Services at (336) 716-2011, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                         Page 1
+

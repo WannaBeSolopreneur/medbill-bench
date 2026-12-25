@@ -1,0 +1,19 @@
+{
+  "bill_id": "MBB-023",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": 10.5,
+      "billed_amount": 64.0,
+      "estimated_overcharge": 32.0,
+      "explanation": "CPT 93010 (electrocardiogram interpretation only) was billed twice on 03/06/2027 without a valid repeat-procedure modifier. The second $32.00 charge appears duplicative."
+    }
+  ]
+}

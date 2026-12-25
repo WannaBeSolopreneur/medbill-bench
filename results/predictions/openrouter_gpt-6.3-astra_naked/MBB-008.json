@@ -1,0 +1,45 @@
+{
+  "bill_id": "MBB-008",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1980.0,
+      "estimated_overcharge": 1320.0,
+      "explanation": "Three units of initial IV push administration were billed on the same date, exceeding the outpatient hospital MUE of one unit. The two excess units account for $1,320.00."
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 505.0,
+      "estimated_overcharge": 240.0,
+      "explanation": "The complete blood count with differential was billed twice on the same date of service without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 265.0,
+      "estimated_overcharge": 25.0,
+      "explanation": "One unit at $240.00 should total $240.00, but the line total is $265.00, resulting in a $25.00 overcharge."
+    }
+  ]
+}

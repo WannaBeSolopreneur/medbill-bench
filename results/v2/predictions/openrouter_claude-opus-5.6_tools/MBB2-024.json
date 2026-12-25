@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null,
+   "explanation": "The EOB denied the injection (96372, $245.47) as CO-97/M15, a contractual obligation the patient does not owe. The hospital never wrote it off, so it bills $498.52 when the EOB patient responsibility is $253.05."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "73600",
+    "73610"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null,
+   "explanation": "The 2-view ankle X-ray (73600) is a column-2 code to the complete ankle X-ray (73610), NCCI modifier indicator 1. Modifier 59 was used to bypass the edit, but both lines are the same right ankle, same date and same visit, with no separate site or session documented. The charge on line 3 should be removed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37,
+  "physician_bill": null
+ }
+}

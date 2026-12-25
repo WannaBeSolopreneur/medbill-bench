@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "99284",
+    "94760"
+   ],
+   "overcharge_usd": 75.42
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "medicare_rate": 116.7,
+   "overcharge_usd": null
+  }
+ ]
+}

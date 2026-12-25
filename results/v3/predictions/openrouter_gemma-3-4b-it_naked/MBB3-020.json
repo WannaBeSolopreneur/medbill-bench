@@ -1,0 +1,117 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 654.0,
+   "medicare_rate": null,
+   "explanation": "The patient balance due of $654.00 matches the total billed amount, and the EOBs show that the primary insurer paid $459.97, and the secondary insurer paid $594.00.  The patient owes $60.00 after the secondary insurer's payment."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows that the patient has met their deductible and coinsurance, and the copay for the ER visit is $350.00, not the full amount of the deductible and coinsurance."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "No modifier 59 is present on any of the billed lines.  The charges are for standard services and do not appear to be subject to modifier abuse."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "No NCCI PTP pairs are present in the EOBs. The codes are standard and do not appear to be unbundled."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The charges are within acceptable ranges for a hospital bill. The patient is covered by a PPO plan, so the markup is not a concern."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "3"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The ER visit is an ancillary service. The hospital is in-network, and the patient has insurance coverage. No NSA violation exists."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 60.0,
+  "physician_bill": null
+ }
+}

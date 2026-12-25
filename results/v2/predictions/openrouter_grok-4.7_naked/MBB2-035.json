@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "82962",
+    "93005",
+    "99285"
+   ],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "Only $300 of the $3,000 deductible remained, but the EOB applied $900. Correct share on combined allowed $1,328.68 is $300 plus 30% of $1,028.68 = $608.60, not the $1,028.60 printed (OOP accumulator also shows $608.60)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Facility billed ER level 5 for a one-hour visit with only a fingerstick glucose, EKG tracing, and orange juice. That is clearly above the low-acuity work described; the ER physician billed 99283."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital billed EKG tracing only (93005) while the physician billed global 93000 instead of interpretation-only 93010, so the tracing is billed twice."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

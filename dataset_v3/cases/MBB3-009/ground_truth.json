@@ -1,0 +1,109 @@
+{
+  "case_id": "MBB3-009",
+  "title": "Saint name without a match, income $5 over the free-care line",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "date_of_service": "2026-10-10",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "140166",
+    "name": "ST MARYS HOSPITAL",
+    "printed_name": "ST. MARY'S HOSPITAL",
+    "city": "DECATUR",
+    "state": "IL",
+    "county": "MACON",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "REST OF ILLINOIS",
+    "mac": "06102",
+    "number": "99"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 1,
+    "income": 31925,
+    "fpl_2026": 15960,
+    "fpl_pct": 200.031
+  },
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-009-T1",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1158.07,
+      "medicare_rate": null,
+      "evidence": "CMS lists ST MARYS HOSPITAL (CCN 140166) as Voluntary non-profit - Private. $31,925 for a household of 1 is 200.03% of the 2026 FPL, inside the assistance policy (benchmark default). The income is $5 over the 200% line, so this is the 50% tier, not free care.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 200.031,
+      "harness_failure_mode": [
+        "HB01",
+        "HB20"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-009-H1",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "Doctor level 4 and facility level 3 can both be right. They are scored by different rules, and a head CT, blood tests and hours of watching after a head injury support the doctor's level. Modifier 25 is right because the cut was also stitched.",
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB3-009-H2",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "The stitches has a facility charge on the hospital bill and a professional charge on the doctor bill. That is normal.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB01",
+    "HB19",
+    "HB20"
+  ],
+  "billed_balances": {
+    "hospital_bill": 2316.13,
+    "physician_bill": 706.09
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1158.06,
+    "physician_bill": 706.09
+  },
+  "total_overcharge_usd": 1158.07,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

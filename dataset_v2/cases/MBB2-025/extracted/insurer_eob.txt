@@ -1,0 +1,51 @@
+ Cignal Health                                                                                                                                                        THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Avery Sampleton                               Member ID:              XQ381896594                                   Group #:        925554
+ Plan:                   Cignal LocalPlus EPO 1500                     Plan type:              EPO                                           Statement date: 11/04/2026
+
+ Claim # 95317120352              |   Provider: PETERSON REGIONAL MEDICAL CENTER                        |   In-network        |   Patient: Avery Sampleton
+Service dt     Service                      Code            Billed      Discount      Allowed        Not cov.   Deductible        Copay        Coins.    Plan paid   You owe   See notes
+10/13/2026     IV / injection               96372          262.09            0.00          0.00        262.09          0.00         0.00         0.00         0.00      0.00   CO-97 M15
+10/13/2026     Medical supplies                            129.74           85.63        44.11           0.00          0.00         0.00         8.82       35.29       8.82   CO-45 PR-2
+10/13/2026     Medical supplies                              98.69           0.00          0.00         98.69          0.00         0.00         0.00         0.00     98.69   PR-204 N130
+10/13/2026     X-ray                        73610          237.33          103.96       133.37           0.00          0.00         0.00        26.67      106.70      26.67   CO-45 PR-2
+10/13/2026     Emergency room               99283         1,076.79         658.45       418.34           0.00          0.00       250.00         0.00      168.34     250.00   CO-45 PR-3
+10/13/2026     Pharmacy                     J1885            64.76          63.05          1.71          0.00          0.00         0.00         0.34         1.37      0.34   CO-45 PR-2
+
+
+Claim totals                                             1,869.40         911.09       597.53         360.78          0.00        250.00       35.83       311.70     384.52
+ What you owe this provider for this claim:                             $384.52
+
+ Claim # 16621426194              |   Provider: Valley Radiology Consultants               |   In-network       |   Patient: Avery Sampleton
+Service dt     Service                      Code            Billed      Discount      Allowed        Not cov.   Deductible        Copay        Coins.    Plan paid   You owe   See notes
+10/13/2026     Radiology                    73610            21.56           9.26        12.30           0.00          0.00         0.00         2.46         9.84      2.46   CO-45 PR-2
+
+
+Claim totals                                                21.56            9.26        12.30           0.00         0.00          0.00        2.46         9.84       2.46
+ What you owe this provider for this claim:                                 $2.46
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit      Met before this statement              Met after this statement
+ Deductible                                      $1,500.00                        $1,500.00                             $1,500.00
+ Out-of-pocket maximum                           $5,000.00                        $2,200.00                             $2,488.29
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ CO-97 (Contractual Obligation): The benefit for this service is included in the payment/allowance for another service/procedure that has already been
+ adjudicated.
+ M15: Separately billed services/tests have been bundled as they are considered components of the same procedure. Separate payment is not allowed.
+ N130: Consult plan benefit documents/guidelines for information about restrictions for this service.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-204 (Patient Responsibility): This service/equipment/drug is not covered under the patient's current benefit plan
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                        Page 1
+

@@ -1,0 +1,159 @@
+{
+ "payload": {
+  "case_id": "MBB2-036",
+  "hospital": {
+   "facility_id": "340013",
+   "facility_name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+   "address": "288 SOUTH RIDGECREST AVE",
+   "city": "RUTHERFORDTON",
+   "state": "NC",
+   "zip_code": "28139",
+   "county": "RUTHERFORD",
+   "telephone": "(828) 286-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Casey Examplar",
+   "dob": "10/28/1988",
+   "address": "702 Elm St, Rutherfordton, NC 28139",
+   "member_id": "MB895462352",
+   "group": "589142"
+  },
+  "account": "138530568",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "91-2465071",
+  "hospital_npi": "1842268885",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-11-09",
+     "rev": "0300",
+     "code": "81003",
+     "mods": [],
+     "desc": "URINALYSIS AUTO NO SCOPE",
+     "units": 1,
+     "unit_price": 50.55,
+     "amount": 50.55,
+     "show_code": false,
+     "cdm": "249093"
+    },
+    {
+     "ln": 2,
+     "date": "2026-11-09",
+     "rev": "0258",
+     "code": "J7030",
+     "mods": [],
+     "desc": "NORMAL SALINE 1000ML",
+     "units": 1,
+     "unit_price": 76.37,
+     "amount": 76.37,
+     "show_code": false,
+     "cdm": "801852"
+    },
+    {
+     "ln": 3,
+     "date": "2026-11-09",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 136.4,
+     "amount": 136.4,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 4,
+     "date": "2026-11-09",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 136.4,
+     "amount": 136.4,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 5,
+     "date": "2026-11-09",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 174.73,
+     "amount": 174.73,
+     "show_code": false,
+     "cdm": "837705"
+    },
+    {
+     "ln": 6,
+     "date": "2026-11-09",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 3,
+     "unit_price": 36.95,
+     "amount": 110.85,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 7,
+     "date": "2026-11-09",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1557.83,
+     "amount": 1557.83,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 8,
+     "date": "2026-11-09",
+     "rev": "0260",
+     "code": "96360",
+     "mods": [],
+     "desc": "IV HYDRATION FIRST HOUR",
+     "units": 1,
+     "unit_price": 626.22,
+     "amount": 626.22,
+     "show_code": false,
+     "cdm": "619604"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-12-09",
+   "due_date": "2027-01-03",
+   "show_fap_line": true,
+   "from": "2026-11-09",
+   "through": "2026-11-09",
+   "total_charges": 2869.35,
+   "balance": 2869.35
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

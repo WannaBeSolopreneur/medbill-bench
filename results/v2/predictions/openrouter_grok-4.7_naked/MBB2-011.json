@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "96374 (IV push, single or initial) has an outpatient-hospital MUE of 1 per date; 2 units were billed for one encounter. Excess unit charge is $796.61."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at Southern Ohio Medical Center, a voluntary nonprofit subject to 501(r). Household of 3 with income $67,500 is within 250% of the 2026 FPL; hospital policy gives free care up to 250% FPL, so the $3,109.06 balance is forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

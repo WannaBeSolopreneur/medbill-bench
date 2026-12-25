@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-025",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99204",
+        "93000",
+        "93000 77"
+      ],
+      "expected_medicare_rate": 566.0,
+      "explanation": "Multiple charges for the same service (99204) on the same date of service without a modifier.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 6.74,
+  "usage": {
+    "prompt_tokens": 796,
+    "completion_tokens": 96,
+    "total_tokens": 892
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99204\", \"93000\", \"93000 77\"], \"expected_medicare_rate\": 566.0, \"explanation\": \"Multiple charges for the same service (99204) on the same date of service without a modifier.\", \"line_numbers\": [1, 2, 3], \"trap_type\": \"duplicate_charge\"}]}"
+}

@@ -1,0 +1,11 @@
+{
+  "bill_id": "MBB-040",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Saint Anthony Medical Center (OSF HealthCare) is a nonprofit hospital subject to IRS 501(r); insured patient responsibility is $1,197.26 (>= $1,000)."
+    }
+  ]
+}

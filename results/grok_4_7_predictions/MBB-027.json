@@ -1,0 +1,21 @@
+{
+  "bill_id": "MBB-027",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "93010"
+      ],
+      "explanation": "CPT 93010 billed with 6 units; Practitioner MUE is 2."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Christus Spohn Hospital Beeville is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

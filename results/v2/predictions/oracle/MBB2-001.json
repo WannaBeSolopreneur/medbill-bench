@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

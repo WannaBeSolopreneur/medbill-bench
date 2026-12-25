@@ -1,0 +1,54 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed a Level 5 ER visit (99285) for mild lightheadedness after skipping lunch treated with a finger-stick glucose test, an EKG, and orange juice over about an hour, while the ER physician billed a Level 3 visit (99283)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed the global EKG code (93000, tracing and interpretation) even though the hospital separately billed the EKG technical tracing component (93005); the physician should have billed only the interpretation and report (93010)."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "82962",
+    "93005",
+    "99285"
+   ],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "The patient had already met $2,700.00 of the $3,000.00 annual deductible ($300.00 remaining), but the EOB applied $900.00 in deductible to the hospital claim instead of $300.00 plus 30% coinsurance on the remaining $884.23 allowed amount ($565.27 total instead of $985.27, an overcharge of $420.00)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

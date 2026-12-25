@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null,
+   "explanation": "CO-97/M15 denial of 96372 ($245.47, patient share $0) was never written off; only the CO-45 savings were posted, so the bill balance $498.52 exceeds the EOB patient responsibility of $253.05 by $245.47."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "73600",
+    "73610"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null,
+   "explanation": "NCCI PTP pair 73610 (column 1) / 73600 (column 2), modifier indicator 1. Modifier 59 on 73600 does not bypass it: both lines are RT, one ankle, one session, and the patient describes a single X-ray."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37,
+  "physician_bill": null
+ }
+}

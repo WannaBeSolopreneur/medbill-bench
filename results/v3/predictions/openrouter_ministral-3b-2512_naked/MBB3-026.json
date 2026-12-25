@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "72142 (MRI brain, no contrast)"
+   ],
+   "overcharge_usd": 444.45,
+   "explanation": "Hospital billed $1,411.55 for MRI (72142) vs. GFE\u2019s $957.00. The facility is in-network, but the provider (radiology) is out-of-network for this emergency care (headaches) under the No Surprises Act, so the patient should only pay in-network cost sharing ($957.00)."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "72142 (MRI), 77605 (sedative)"
+   ],
+   "overcharge_usd": 444.45,
+   "explanation": "Patient balance ($1,498.11) exceeds GFE total ($1,043.56) by $454.55, but the hospital\u2019s actual charges exceed the GFE by $444.45 (MRI: $1,411.55 vs. $957.00; sedative: $86.56 vs. $86.56). The patient should only owe the GFE total ($1,043.56) after charity care eligibility is applied."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0
+ }
+}

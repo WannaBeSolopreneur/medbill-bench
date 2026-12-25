@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-034",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "96372",
+    "96374"
+   ],
+   "overcharge_usd": 206.92,
+   "medicare_rate": null,
+   "explanation": "96372 is a column-2 code to 96374 (NCCI modifier indicator 1) and was billed with XU to bypass the edit. The patient describes one nausea medicine given through the IV, and ondansetron is the only drug billed. Nothing supports a separate IM/subcutaneous injection, so the $206.92 charge on line 1 should be removed, along with its $22.07 coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 332.51,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "medicare_rate": null,
+   "explanation": "CT head without contrast (70450) is billed twice on the same date (lines 05 and 06) at the same price with no reversal. The patient describes only one head CT."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and was treated at a voluntary non-profit hospital covered by IRS 501(r). Household of 3 with income of about $41,500 is about 152% of the 2026 poverty guideline ($27,320), below the default 200% free-care limit ($54,640). The full printed balance qualifies for free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

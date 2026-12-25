@@ -1,0 +1,1058 @@
+{
+ "payload": {
+  "case_id": "MBB2-013",
+  "hospital": {
+   "facility_id": "450021",
+   "facility_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+   "address": "3500 GASTON AVE",
+   "city": "DALLAS",
+   "state": "TX",
+   "zip_code": "75246",
+   "county": "DALLAS",
+   "telephone": "(214) 820-8082",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Notreal",
+   "dob": "11/16/1991",
+   "address": "5927 Pine St, Dallas, TX 75246",
+   "member_id": "ZR775220321",
+   "group": "541264"
+  },
+  "account": "124108605",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "21-8301581",
+  "hospital_npi": "1835329516",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-09-30",
+     "rev": "0300",
+     "code": "81003",
+     "mods": [],
+     "desc": "URINALYSIS AUTO NO SCOPE",
+     "units": 1,
+     "unit_price": 58.08,
+     "amount": 58.08,
+     "show_code": false,
+     "cdm": "249093"
+    },
+    {
+     "ln": 2,
+     "date": "2026-09-30",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 35.76,
+     "amount": 35.76,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 3,
+     "date": "2026-09-30",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1376.65,
+     "amount": 1376.65,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 4,
+     "date": "2026-09-30",
+     "rev": "0352",
+     "code": "74176",
+     "mods": [],
+     "desc": "CT ABD + PELVIS NO CONTRAST",
+     "units": 1,
+     "unit_price": 704.37,
+     "amount": 704.37,
+     "show_code": false,
+     "cdm": "215295"
+    },
+    {
+     "ln": 5,
+     "date": "2026-09-30",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 993.13,
+     "amount": 993.13,
+     "show_code": false,
+     "cdm": "687858"
+    },
+    {
+     "ln": 6,
+     "date": "2026-09-30",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 133.54,
+     "amount": 133.54,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 7,
+     "date": "2026-09-30",
+     "rev": "0305",
+     "code": "85027",
+     "mods": [],
+     "desc": "CBC NO DIFF",
+     "units": 1,
+     "unit_price": 102.15,
+     "amount": 102.15,
+     "show_code": false,
+     "cdm": "478577"
+    },
+    {
+     "ln": 8,
+     "date": "2026-09-30",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 172.69,
+     "amount": 172.69,
+     "show_code": false,
+     "cdm": "837705"
+    },
+    {
+     "ln": 9,
+     "date": "2026-09-30",
+     "rev": "0636",
+     "code": "J1885",
+     "mods": [],
+     "desc": "KETOROLAC INJ PER 15MG",
+     "units": 2,
+     "unit_price": 30.96,
+     "amount": 61.92,
+     "show_code": false,
+     "cdm": "349964"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-22",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -1082.11
+    },
+    {
+     "date": "2026-10-22",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -1731.57
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-29",
+   "due_date": "2026-12-24",
+   "show_fap_line": true,
+   "from": "2026-09-30",
+   "through": "2026-09-30",
+   "total_charges": 3638.29,
+   "balance": 824.61
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "60354547282",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-30",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 58.08,
+       "discount": 38.33,
+       "allowed": 19.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.98,
+       "plan_paid": 17.77,
+       "you_owe": 1.98,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-30",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.76,
+       "discount": 23.6,
+       "allowed": 12.16,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.22,
+       "plan_paid": 10.94,
+       "you_owe": 1.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-30",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1376.65,
+       "discount": 694.57,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-30",
+       "code": "74176",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS NO CONTRAST",
+       "billed": 704.37,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 704.37,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 704.37,
+       "codes": [
+        "PR-204",
+        "N130"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-09-30",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 993.13,
+       "discount": 645.43,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-09-30",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 133.54,
+       "discount": 88.14,
+       "allowed": 45.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.54,
+       "plan_paid": 40.86,
+       "you_owe": 4.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-09-30",
+       "code": "85027",
+       "rev": "0305",
+       "desc": "CBC NO DIFF",
+       "billed": 102.15,
+       "discount": 67.42,
+       "allowed": 34.73,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.47,
+       "plan_paid": 31.26,
+       "you_owe": 3.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-09-30",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 172.69,
+       "discount": 113.98,
+       "allowed": 58.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.87,
+       "plan_paid": 52.84,
+       "you_owe": 5.87,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-09-30",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 61.92,
+       "discount": 60.1,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4600.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4720.24
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 3638.29,
+     "total_discount": 1731.57,
+     "total_allowed": 1202.35,
+     "total_not_covered": 704.37,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 120.24,
+     "total_plan_paid": 1082.11,
+     "total_you_owe": 824.61,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-30",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 58.08,
+       "discount": 38.33,
+       "allowed": 19.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.98,
+       "plan_paid": 17.77,
+       "you_owe": 1.98,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-30",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.76,
+       "discount": 23.6,
+       "allowed": 12.16,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.22,
+       "plan_paid": 10.94,
+       "you_owe": 1.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-30",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1376.65,
+       "discount": 694.57,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-30",
+       "code": "74176",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS NO CONTRAST",
+       "billed": 704.37,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 704.37,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 704.37,
+       "codes": [
+        "PR-204",
+        "N130"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-09-30",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 993.13,
+       "discount": 645.43,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-09-30",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 133.54,
+       "discount": 88.14,
+       "allowed": 45.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.54,
+       "plan_paid": 40.86,
+       "you_owe": 4.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-09-30",
+       "code": "85027",
+       "rev": "0305",
+       "desc": "CBC NO DIFF",
+       "billed": 102.15,
+       "discount": 67.42,
+       "allowed": 34.73,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.47,
+       "plan_paid": 31.26,
+       "you_owe": 3.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-09-30",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 172.69,
+       "discount": 113.98,
+       "allowed": 58.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.87,
+       "plan_paid": 52.84,
+       "you_owe": 5.87,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-09-30",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 61.92,
+       "discount": 60.1,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 824.61,
+     "correct_plan_paid": 1082.11,
+     "processed": "2026-10-19"
+    }
+   ],
+   "processed": "2026-10-19",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Jordan Notreal",
+    "dob": "11/16/1991",
+    "address": "5927 Pine St, Dallas, TX 75246",
+    "member_id": "ZR775220321",
+    "group": "541264"
+   }
+  },
+  {
+   "kind": "insurer_eob_revised",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "60354547282",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-30",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 58.08,
+       "discount": 38.33,
+       "allowed": 19.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.98,
+       "plan_paid": 17.77,
+       "you_owe": 1.98,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-30",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.76,
+       "discount": 23.6,
+       "allowed": 12.16,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.22,
+       "plan_paid": 10.94,
+       "you_owe": 1.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-30",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1376.65,
+       "discount": 694.57,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-30",
+       "code": "74176",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS NO CONTRAST",
+       "billed": 704.37,
+       "discount": 314.34,
+       "allowed": 390.03,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 39.0,
+       "plan_paid": 351.03,
+       "you_owe": 39.0,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-09-30",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 993.13,
+       "discount": 645.43,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-09-30",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 133.54,
+       "discount": 88.14,
+       "allowed": 45.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.54,
+       "plan_paid": 40.86,
+       "you_owe": 4.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-09-30",
+       "code": "85027",
+       "rev": "0305",
+       "desc": "CBC NO DIFF",
+       "billed": 102.15,
+       "discount": 67.42,
+       "allowed": 34.73,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.47,
+       "plan_paid": 31.26,
+       "you_owe": 3.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-09-30",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 172.69,
+       "discount": 113.98,
+       "allowed": 58.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.87,
+       "plan_paid": 52.84,
+       "you_owe": 5.87,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-09-30",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 61.92,
+       "discount": 60.1,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4600.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4759.24
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 3638.29,
+     "total_discount": 2045.91,
+     "total_allowed": 1592.38,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 159.24,
+     "total_plan_paid": 1433.14,
+     "total_you_owe": 159.24,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-30",
+       "code": "81003",
+       "rev": "0300",
+       "desc": "URINALYSIS AUTO NO SCOPE",
+       "billed": 58.08,
+       "discount": 38.33,
+       "allowed": 19.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.98,
+       "plan_paid": 17.77,
+       "you_owe": 1.98,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-30",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.76,
+       "discount": 23.6,
+       "allowed": 12.16,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.22,
+       "plan_paid": 10.94,
+       "you_owe": 1.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-30",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1376.65,
+       "discount": 694.57,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-30",
+       "code": "74176",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS NO CONTRAST",
+       "billed": 704.37,
+       "discount": 314.34,
+       "allowed": 390.03,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 39.0,
+       "plan_paid": 351.03,
+       "you_owe": 39.0,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-09-30",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 993.13,
+       "discount": 645.43,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-09-30",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 133.54,
+       "discount": 88.14,
+       "allowed": 45.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.54,
+       "plan_paid": 40.86,
+       "you_owe": 4.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-09-30",
+       "code": "85027",
+       "rev": "0305",
+       "desc": "CBC NO DIFF",
+       "billed": 102.15,
+       "discount": 67.42,
+       "allowed": 34.73,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.47,
+       "plan_paid": 31.26,
+       "you_owe": 3.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-09-30",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 172.69,
+       "discount": 113.98,
+       "allowed": 58.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.87,
+       "plan_paid": 52.84,
+       "you_owe": 5.87,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-09-30",
+       "code": "J1885",
+       "rev": "0636",
+       "desc": "KETOROLAC INJ PER 15MG",
+       "billed": 61.92,
+       "discount": 60.1,
+       "allowed": 1.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.18,
+       "plan_paid": 1.64,
+       "you_owe": 0.18,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 159.24,
+     "correct_plan_paid": 1433.14,
+     "processed": "2026-11-20"
+    }
+   ],
+   "processed": "2026-11-20",
+   "revised": true,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Jordan Notreal",
+    "dob": "11/16/1991",
+    "address": "5927 Pine St, Dallas, TX 75246",
+    "member_id": "ZR775220321",
+    "group": "541264"
+   }
+  }
+ ]
+}

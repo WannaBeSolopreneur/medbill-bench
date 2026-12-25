@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 26.05,
+   "medicare_rate": null,
+   "explanation": "Three glucose fingerstick units were billed on the same date, exceeding the practitioner MUE of two units. The patient also confirms only two fingersticks were performed. One excess unit was charged at $26.05."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 51.69,
+  "physician_bill": 24.68
+ }
+}

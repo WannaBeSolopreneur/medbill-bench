@@ -1,0 +1,10 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "overcharge_usd": 2412.83
+  }
+ ]
+}

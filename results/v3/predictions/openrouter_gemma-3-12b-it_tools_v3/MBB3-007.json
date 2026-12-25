@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "0250",
+    "45380",
+    "0310",
+    "0636",
+    "0710"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay bill with charges exceeding 5x Medicare rates for some lines. Requires further investigation of Medicare rates for each code."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 5920.4,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a voluntary non-profit hospital (Methodist Hospital) with household income within financial assistance limits. Annual income of $39,000 is below 200% FPL for a household of 3 ($44,220)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

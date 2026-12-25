@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-012",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 40.1,
+   "medicare_rate": null,
+   "explanation": "Two units of venipuncture were billed on the same date, exceeding the CMS outpatient-hospital MUE of one unit. The excess unit was charged at $40.10."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 462.21,
+  "physician_bill": 53.51
+ }
+}

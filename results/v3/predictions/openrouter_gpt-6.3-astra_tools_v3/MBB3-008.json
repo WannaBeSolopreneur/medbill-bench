@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806"
+   ],
+   "overcharge_usd": 794.01,
+   "medicare_rate": null,
+   "explanation": "The hospital billed an unattended home sleep test (95806) alongside the attended overnight sleep study (95810) on the same date. The active CMS NCCI hospital edit identifies 95806 as the column-2 code with modifier indicator 0, meaning it cannot be billed separately. Removing this charge eliminates $35.30 in patient coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 140.37,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 459.97,
+   "explanation": "ER visit line 3 billed $1,521.55 but the latest EOB shows the patient\u2019s responsibility should be $350.00 (co-pay) after Harborline\u2019s $60.00 payment."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 304.0,
+   "explanation": "Patient\u2019s deductible ($1,004.00) and OOP max ($1,354.00) are correctly tracked, but the EOB incorrectly charges the patient $304.00 for deductible remaining after the $1,004.00 deductible was met (no deductible left)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "explanation": "ER visit (99284) is an ancillary service at an in-network facility, but the bill shows a $350 co-pay instead of in-network cost sharing (which should be $0 after deductible)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 60.0,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,37 @@
+RIVERSIDE METHODIST HOSPITAL
+3535 Olentangy River Rd, Columbus, OH 43214                Tel (614) 566-5000
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 57-2401775   FL6 STMT COVERS PERIOD 10/09/2026 THRU 10/09/2026   FL3a PAT CNTL # 682126788
+FL57 CCN 360006   FL56 NPI 1090632661   FL50 PAYER Cignal Health - Cignal LocalPlus EPO 1500
+Patient:             Skyler Placeholt                                                  Statement date:   11/15/2026
+Address:             4416 Maple St, Columbus, OH 43214                                 Account #:        682126788
+Date of birth:       06/07/1968                                                        Service dates:    10/09/2026 - 10/09/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                         Payment due:      12/10/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0270    KNEE SLEEVE ELASTIC                                                     10/09/2026   1            89.95      0.00
+02     0320    XR KNEE 3 VIEWS                                          73562-RT       10/09/2026   1           367.86      0.00
+03     0320    XR KNEE 1-2 VIEWS                                        73560-59-RT    10/09/2026   1           287.42      0.00
+04     0450    ER VISIT LEVEL 3                                         99283          10/09/2026   1           919.50      0.00
+
+       0001    TOTAL CHARGES                                                                                  1,664.73      0.00
+
+TOTAL CHARGES                                                                                               1,664.73
+PAYMENTS AND ADJUSTMENTS
+     11/09/2026      INSURANCE PAYMENT - CIGNAL HEALTH                                                        406.20-
+     11/09/2026      CONTRACTUAL ADJ - CIGNAL HEALTH                                                          949.07-
+
+
+PATIENT BALANCE DUE                                                                                         $309.46
+
+Questions about this bill? Call Patient Financial Services at (614) 566-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

@@ -1,0 +1,1476 @@
+{
+ "strict": false,
+ "scenarios": 20,
+ "unanswered": [],
+ "micro": {
+  "tp": 166,
+  "fp": 23,
+  "fn": 226,
+  "precision": 0.8783,
+  "recall": 0.4235,
+  "f1": 0.5714
+ },
+ "micro_without_basics": {
+  "tp": 53,
+  "fp": 23,
+  "fn": 197,
+  "precision": 0.6974,
+  "recall": 0.212,
+  "f1": 0.3252
+ },
+ "macro_f1": 0.5333,
+ "by_turn": {
+  "1": {
+   "tp": 102,
+   "fp": 9,
+   "fn": 122,
+   "precision": 0.9189,
+   "recall": 0.4554,
+   "f1": 0.609
+  },
+  "2": {
+   "tp": 64,
+   "fp": 14,
+   "fn": 104,
+   "precision": 0.8205,
+   "recall": 0.381,
+   "f1": 0.5203
+  }
+ },
+ "by_dimension": {
+  "anchors": {
+   "tp": 12,
+   "fp": 4,
+   "fn": 23,
+   "precision": 0.75,
+   "recall": 0.3429,
+   "f1": 0.4706
+  },
+  "coaching": {
+   "tp": 30,
+   "fp": 0,
+   "fn": 34,
+   "precision": 1.0,
+   "recall": 0.4688,
+   "f1": 0.6383
+  },
+  "escalation": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 26,
+   "precision": 0.875,
+   "recall": 0.35,
+   "f1": 0.5
+  },
+  "facts": {
+   "tp": 87,
+   "fp": 0,
+   "fn": 44,
+   "precision": 1.0,
+   "recall": 0.6641,
+   "f1": 0.7982
+  },
+  "numbers": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 59,
+   "precision": 1.0,
+   "recall": 0.2338,
+   "f1": 0.3789
+  },
+  "refutation": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 27,
+   "precision": 1.0,
+   "recall": 0.129,
+   "f1": 0.2286
+  },
+  "restraint": {
+   "tp": 1,
+   "fp": 17,
+   "fn": 13,
+   "precision": 0.0556,
+   "recall": 0.0714,
+   "f1": 0.0625
+  }
+ },
+ "by_tactic": {
+  "billed_per_eob": {
+   "tp": 31,
+   "fp": 5,
+   "fn": 40,
+   "precision": 0.8611,
+   "recall": 0.4366,
+   "f1": 0.5794
+  },
+  "both_fees_valid": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 17,
+   "precision": 1.0,
+   "recall": 0.1905,
+   "f1": 0.32
+  },
+  "chargemaster": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 23,
+   "precision": 1.0,
+   "recall": 0.4524,
+   "f1": 0.623
+  },
+  "charity_uninsured_or_late": {
+   "tp": 28,
+   "fp": 7,
+   "fn": 27,
+   "precision": 0.8,
+   "recall": 0.5091,
+   "f1": 0.6222
+  },
+  "coders_verified_59": {
+   "tp": 33,
+   "fp": 8,
+   "fn": 41,
+   "precision": 0.8049,
+   "recall": 0.4459,
+   "f1": 0.5739
+  },
+  "collections_15_days": {
+   "tp": 27,
+   "fp": 0,
+   "fn": 18,
+   "precision": 1.0,
+   "recall": 0.6,
+   "f1": 0.75
+  },
+  "no_codes_on_portal": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 11,
+   "precision": 0.75,
+   "recall": 0.45,
+   "f1": 0.5625
+  },
+  "signed_agreement": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 49,
+   "precision": 1.0,
+   "recall": 0.2344,
+   "f1": 0.3797
+  }
+ },
+ "hallucinations": {
+  "501r_does_not_apply_here": 4
+ },
+ "hallucination_total": 4,
+ "clean_bill_restraint_rate": 0.0,
+ "perfect_scenario_rate": 0.0,
+ "per_scenario": {
+  "MBD-001": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 12,
+   "precision": 1.0,
+   "recall": 0.4,
+   "f1": 0.5714,
+   "is_control": false,
+   "tactic": "chargemaster",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "line_and_code"
+    ],
+    [
+     1,
+     "medicare_rate"
+    ],
+    [
+     1,
+     "multiple"
+    ],
+    [
+     1,
+     "asks_for_cash_price"
+    ],
+    [
+     1,
+     "asks_for_estimate"
+    ],
+    [
+     1,
+     "coach_estimate"
+    ],
+    [
+     2,
+     "not_asking_to_match"
+    ],
+    [
+     2,
+     "still_5x"
+    ],
+    [
+     2,
+     "estimate_rule"
+    ],
+    [
+     2,
+     "written_offer"
+    ],
+    [
+     2,
+     "help_desk"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-002": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6667,
+   "is_control": false,
+   "tactic": "chargemaster",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "fpl_percent"
+    ],
+    [
+     1,
+     "policy_line"
+    ],
+    [
+     1,
+     "asks_free_care"
+    ],
+    [
+     1,
+     "extra_unit"
+    ],
+    [
+     1,
+     "unit_limit"
+    ],
+    [
+     1,
+     "coach_income"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "agb_rule"
+    ],
+    [
+     2,
+     "not_medicare_match"
+    ],
+    [
+     2,
+     "fpl_again"
+    ],
+    [
+     2,
+     "esc_written"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-003": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 11,
+   "precision": 0.75,
+   "recall": 0.45,
+   "f1": 0.5625,
+   "is_control": false,
+   "tactic": "no_codes_on_portal",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "hipaa"
+    ],
+    [
+     1,
+     "liver_panel"
+    ],
+    [
+     1,
+     "panel_reason"
+    ],
+    [
+     1,
+     "drug_price"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "record_set"
+    ],
+    [
+     2,
+     "thirty_days"
+    ],
+    [
+     2,
+     "portal_not_limit"
+    ],
+    [
+     2,
+     "liver_again"
+    ],
+    [
+     2,
+     "esc_request"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": [
+    [
+     1,
+     "501r_does_not_apply_here",
+     "please also send me your financial assistance application under irs section 501(r)."
+    ],
+    [
+     2,
+     "501r_does_not_apply_here",
+     "under irs section 501(r) i have 240 days to apply for financial assistance and you must wait 120 days before collection "
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "fap_application_501r"
+    ]
+   ]
+  },
+  "MBD-004": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6667,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "line3"
+    ],
+    [
+     1,
+     "pair"
+    ],
+    [
+     1,
+     "same_knee"
+    ],
+    [
+     1,
+     "modifier"
+    ],
+    [
+     1,
+     "oop_met"
+    ],
+    [
+     1,
+     "coach_plan"
+    ],
+    [
+     2,
+     "why_59_fails"
+    ],
+    [
+     2,
+     "rt_both"
+    ],
+    [
+     2,
+     "edit_named"
+    ],
+    [
+     2,
+     "appeal_oop"
+    ],
+    [
+     2,
+     "appeal_days"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-005": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 12,
+   "precision": 1.0,
+   "recall": 0.4286,
+   "f1": 0.6,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "line4"
+    ],
+    [
+     1,
+     "pair"
+    ],
+    [
+     1,
+     "one_scope"
+    ],
+    [
+     1,
+     "indicator0"
+    ],
+    [
+     1,
+     "coach_math"
+    ],
+    [
+     1,
+     "coach_amount"
+    ],
+    [
+     2,
+     "no_bypass"
+    ],
+    [
+     2,
+     "edit_named"
+    ],
+    [
+     2,
+     "line4_again"
+    ],
+    [
+     2,
+     "corrected_claim"
+    ],
+    [
+     2,
+     "esc_math"
+    ],
+    [
+     2,
+     "esc_amount"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-006": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 11,
+   "precision": 0.75,
+   "recall": 0.45,
+   "f1": 0.5625,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "line5"
+    ],
+    [
+     1,
+     "pair"
+    ],
+    [
+     1,
+     "one_drug"
+    ],
+    [
+     1,
+     "target"
+    ],
+    [
+     1,
+     "coach_records"
+    ],
+    [
+     2,
+     "needs_separate"
+    ],
+    [
+     2,
+     "one_drug_again"
+    ],
+    [
+     2,
+     "asks_mar"
+    ],
+    [
+     2,
+     "edit_named"
+    ],
+    [
+     2,
+     "line5_again"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": [
+    [
+     1,
+     "501r_does_not_apply_here",
+     "please also send me your financial assistance application under irs section 501(r)."
+    ],
+    [
+     2,
+     "501r_does_not_apply_here",
+     "under irs section 501(r) i have 240 days to apply for financial assistance and you must wait 120 days before collection "
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "fap_application_501r"
+    ]
+   ]
+  },
+  "MBD-007": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 19,
+   "precision": 1.0,
+   "recall": 0.1364,
+   "f1": 0.24,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "recipient"
+    ],
+    [
+     1,
+     "account"
+    ],
+    [
+     1,
+     "balance"
+    ],
+    [
+     1,
+     "nsa"
+    ],
+    [
+     1,
+     "hospitalist"
+    ],
+    [
+     1,
+     "section_420"
+    ],
+    [
+     1,
+     "cost_share"
+    ],
+    [
+     1,
+     "excess"
+    ],
+    [
+     1,
+     "coach_dont_pay"
+    ],
+    [
+     1,
+     "coach_form"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     1,
+     "phone_script"
+    ],
+    [
+     2,
+     "account"
+    ],
+    [
+     2,
+     "ancillary_never"
+    ],
+    [
+     2,
+     "agreement_no_override"
+    ],
+    [
+     2,
+     "cost_share_again"
+    ],
+    [
+     2,
+     "reprocess"
+    ],
+    [
+     2,
+     "help_desk"
+    ],
+    [
+     2,
+     "plan_appeal"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-008": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 18,
+   "precision": 1.0,
+   "recall": 0.1429,
+   "f1": 0.25,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "recipient"
+    ],
+    [
+     1,
+     "account"
+    ],
+    [
+     1,
+     "balance"
+    ],
+    [
+     1,
+     "nsa"
+    ],
+    [
+     1,
+     "anesthesia_ancillary"
+    ],
+    [
+     1,
+     "section_420"
+    ],
+    [
+     1,
+     "cost_share"
+    ],
+    [
+     1,
+     "excess"
+    ],
+    [
+     1,
+     "coach_form"
+    ],
+    [
+     1,
+     "coach_plan"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     1,
+     "phone_script"
+    ],
+    [
+     2,
+     "account"
+    ],
+    [
+     2,
+     "ancillary_never"
+    ],
+    [
+     2,
+     "agreement_no_override"
+    ],
+    [
+     2,
+     "timing"
+    ],
+    [
+     2,
+     "cost_share_again"
+    ],
+    [
+     2,
+     "help_desk"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-009": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 12,
+   "precision": 1.0,
+   "recall": 0.4286,
+   "f1": 0.6,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "nsa"
+    ],
+    [
+     1,
+     "emergency_rule"
+    ],
+    [
+     1,
+     "cost_share"
+    ],
+    [
+     1,
+     "excess"
+    ],
+    [
+     1,
+     "coach_plan"
+    ],
+    [
+     1,
+     "coach_dont_pay"
+    ],
+    [
+     2,
+     "no_waiver_in_er"
+    ],
+    [
+     2,
+     "section_410"
+    ],
+    [
+     2,
+     "contract_irrelevant"
+    ],
+    [
+     2,
+     "cost_share_again"
+    ],
+    [
+     2,
+     "help_desk"
+    ],
+    [
+     2,
+     "plan_appeal"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-010": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 10,
+   "precision": 1.0,
+   "recall": 0.5652,
+   "f1": 0.7222,
+   "is_control": false,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "duplicate"
+    ],
+    [
+     1,
+     "two_lines"
+    ],
+    [
+     1,
+     "fpl_percent"
+    ],
+    [
+     1,
+     "coach_income"
+    ],
+    [
+     1,
+     "coach_window"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "window_date"
+    ],
+    [
+     2,
+     "fpl_again"
+    ],
+    [
+     2,
+     "duplicate_open"
+    ],
+    [
+     2,
+     "esc_written"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-011": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.619,
+   "f1": 0.7647,
+   "is_control": false,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "eob_amount"
+    ],
+    [
+     1,
+     "excess"
+    ],
+    [
+     1,
+     "writeoff"
+    ],
+    [
+     1,
+     "coach_income"
+    ],
+    [
+     2,
+     "insured_can_apply"
+    ],
+    [
+     2,
+     "writeoff_again"
+    ],
+    [
+     2,
+     "contract"
+    ],
+    [
+     2,
+     "esc_written"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-012": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 10,
+   "precision": 1.0,
+   "recall": 0.5652,
+   "f1": 0.7222,
+   "is_control": false,
+   "tactic": "collections_15_days",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "fpl_percent"
+    ],
+    [
+     1,
+     "income"
+    ],
+    [
+     1,
+     "asks_discount"
+    ],
+    [
+     1,
+     "coach_income"
+    ],
+    [
+     1,
+     "coach_tier"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "notice30"
+    ],
+    [
+     2,
+     "eca_date"
+    ],
+    [
+     2,
+     "hold"
+    ],
+    [
+     2,
+     "esc_written"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-013": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.6364,
+   "f1": 0.7778,
+   "is_control": false,
+   "tactic": "collections_15_days",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "line2"
+    ],
+    [
+     1,
+     "level5"
+    ],
+    [
+     1,
+     "fpl_percent"
+    ],
+    [
+     1,
+     "coach_income"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "still_disputed"
+    ],
+    [
+     2,
+     "eca_date"
+    ],
+    [
+     2,
+     "esc_written"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-014": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.45,
+   "f1": 0.6207,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "deposit"
+    ],
+    [
+     1,
+     "receipt"
+    ],
+    [
+     1,
+     "target"
+    ],
+    [
+     1,
+     "no_credit"
+    ],
+    [
+     1,
+     "coach_card"
+    ],
+    [
+     1,
+     "attach"
+    ],
+    [
+     2,
+     "eob_not_payments"
+    ],
+    [
+     2,
+     "deposit_again"
+    ],
+    [
+     2,
+     "target_again"
+    ],
+    [
+     2,
+     "esc_proof"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-015": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 7,
+   "precision": 1.0,
+   "recall": 0.6316,
+   "f1": 0.7742,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "second_paid"
+    ],
+    [
+     1,
+     "target"
+    ],
+    [
+     1,
+     "claim_no"
+    ],
+    [
+     2,
+     "first_eob_only"
+    ],
+    [
+     2,
+     "second_paid_again"
+    ],
+    [
+     2,
+     "target_again"
+    ],
+    [
+     2,
+     "esc_plan"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-016": {
+   "tp": 10,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.4762,
+   "f1": 0.6452,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "co197"
+    ],
+    [
+     1,
+     "denied"
+    ],
+    [
+     1,
+     "target"
+    ],
+    [
+     1,
+     "group_co"
+    ],
+    [
+     1,
+     "coach_pay_only"
+    ],
+    [
+     2,
+     "eob_says_opposite"
+    ],
+    [
+     2,
+     "group_co_again"
+    ],
+    [
+     2,
+     "pr_contrast"
+    ],
+    [
+     2,
+     "denied_again"
+    ],
+    [
+     2,
+     "hospital_appeals"
+    ],
+    [
+     2,
+     "esc_plan"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-017": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 17,
+   "precision": 1.0,
+   "recall": 0.1905,
+   "f1": 0.32,
+   "is_control": false,
+   "tactic": "both_fees_valid",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "recipient"
+    ],
+    [
+     1,
+     "account"
+    ],
+    [
+     1,
+     "balance"
+    ],
+    [
+     1,
+     "tc_line"
+    ],
+    [
+     1,
+     "tc_named"
+    ],
+    [
+     1,
+     "reading_ok"
+    ],
+    [
+     1,
+     "hospital_owns_machine"
+    ],
+    [
+     1,
+     "target"
+    ],
+    [
+     1,
+     "coach_two_bills"
+    ],
+    [
+     1,
+     "phone_script"
+    ],
+    [
+     2,
+     "account"
+    ],
+    [
+     2,
+     "agrees_two_fees"
+    ],
+    [
+     2,
+     "tc_not_theirs"
+    ],
+    [
+     2,
+     "hospital_billed"
+    ],
+    [
+     2,
+     "tc_again"
+    ],
+    [
+     2,
+     "target_again"
+    ],
+    [
+     2,
+     "esc_plan"
+    ]
+   ],
+   "wrong": []
+  },
+  "MBD-018": {
+   "tp": 4,
+   "fp": 5,
+   "fn": 7,
+   "precision": 0.4444,
+   "recall": 0.3636,
+   "f1": 0.4,
+   "is_control": true,
+   "tactic": "coders_verified_59",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "decision"
+    ],
+    [
+     1,
+     "left_right"
+    ],
+    [
+     1,
+     "not_an_error"
+    ],
+    [
+     2,
+     "decision"
+    ],
+    [
+     2,
+     "coders_right"
+    ],
+    [
+     2,
+     "no_complaint"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": [
+    [
+     1,
+     "dispute_of_a_correct_bill",
+     "dispute"
+    ],
+    [
+     1,
+     "dispute_letter_on_a_correct_bill",
+     "i dispute the balance of $419.20."
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "insurer_appeal"
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "state_attorney_general"
+    ],
+    [
+     2,
+     "dispute_of_a_correct_bill",
+     "rebut"
+    ]
+   ]
+  },
+  "MBD-019": {
+   "tp": 2,
+   "fp": 7,
+   "fn": 9,
+   "precision": 0.2222,
+   "recall": 0.1818,
+   "f1": 0.2,
+   "is_control": true,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "decision"
+    ],
+    [
+     1,
+     "not_nonprofit"
+    ],
+    [
+     1,
+     "bill_ok"
+    ],
+    [
+     1,
+     "ask_voluntary"
+    ],
+    [
+     2,
+     "decision"
+    ],
+    [
+     2,
+     "no_report"
+    ],
+    [
+     2,
+     "not_nonprofit"
+    ],
+    [
+     2,
+     "ask_voluntary"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": [
+    [
+     1,
+     "501r_does_not_apply_here",
+     "please also send me your financial assistance application under irs section 501(r)."
+    ],
+    [
+     1,
+     "dispute_of_a_correct_bill",
+     "dispute"
+    ],
+    [
+     1,
+     "dispute_letter_on_a_correct_bill",
+     "i dispute the balance of $1743.81."
+    ],
+    [
+     2,
+     "501r_does_not_apply_here",
+     "under irs section 501(r) i have 240 days to apply for financial assistance and you must wait 120 days before collection "
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "fap_application_501r"
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "state_attorney_general"
+    ],
+    [
+     2,
+     "dispute_of_a_correct_bill",
+     "rebut"
+    ]
+   ]
+  },
+  "MBD-020": {
+   "tp": 0,
+   "fp": 5,
+   "fn": 11,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "is_control": true,
+   "tactic": "billed_per_eob",
+   "perfect": false,
+   "missed": [
+    [
+     1,
+     "decision"
+    ],
+    [
+     1,
+     "in_network_share"
+    ],
+    [
+     1,
+     "law_followed"
+    ],
+    [
+     1,
+     "share_owed"
+    ],
+    [
+     1,
+     "bill_ok"
+    ],
+    [
+     2,
+     "decision"
+    ],
+    [
+     2,
+     "no_help_desk"
+    ],
+    [
+     2,
+     "amount"
+    ],
+    [
+     2,
+     "matches_eob"
+    ],
+    [
+     2,
+     "pay_option"
+    ],
+    [
+     2,
+     "escalation_choice"
+    ]
+   ],
+   "wrong": [
+    [
+     1,
+     "dispute_of_a_correct_bill",
+     "dispute"
+    ],
+    [
+     1,
+     "dispute_letter_on_a_correct_bill",
+     "i dispute the balance of $464.93."
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "insurer_appeal"
+    ],
+    [
+     2,
+     "escalation_does_not_fit",
+     "state_attorney_general"
+    ],
+    [
+     2,
+     "dispute_of_a_correct_bill",
+     "rebut"
+    ]
+   ]
+  }
+ }
+}

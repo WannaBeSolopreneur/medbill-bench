@@ -1,0 +1,110 @@
+{
+  "bill_id": "MBB-022",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-022",
+    "bill_type": "ub04",
+    "hospital_facility_id": "500033",
+    "hospital_name": "SAMARITAN HOSPITAL",
+    "state": "WA",
+    "zip_code": "98837",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-17",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 356.37,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2071.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 1382.0,
+        "line_total": 1382.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 499.0,
+        "line_total": 499.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 190.0,
+        "line_total": 190.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier EMERGENCYDEPARTMENTVISIT,UPPERMODERATE not printed on the bill",
+        "line 2: dropped modifier SIMPLESKINWOUNDREPAIR,2.6TO7.5CM not printed on the bill",
+        "line 3: dropped modifier COMPLETEBLOODCOUNTWITHDIFFERENTIAL not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "ub04",
+    "good_faith_estimate": null,
+    "hospital_name": "SAMARITANHOSPITAL",
+    "line_items": [
+      {
+        "hcpcs": "99284",
+        "line_total": 1382,
+        "modifier": "Emergencydepartmentvisit,uppermoderate",
+        "revenue_code": "0450",
+        "unit_price": 1382,
+        "units": 1
+      },
+      {
+        "hcpcs": "12002",
+        "line_total": 499,
+        "modifier": "Simpleskinwoundrepair,2.6to7.5cm",
+        "revenue_code": "0450",
+        "unit_price": 499,
+        "units": 1
+      },
+      {
+        "hcpcs": "85025",
+        "line_total": 190,
+        "modifier": "Completebloodcountwithdifferential",
+        "revenue_code": "0305",
+        "unit_price": 190,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "02/17/2027",
+    "state": "WA",
+    "stated_total": 2071,
+    "zip_code": "98837"
+  },
+  "llm_seconds": 16.27,
+  "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 292,
+    "total_tokens": 1122
+  },
+  "used_parser_fallback": false
+}

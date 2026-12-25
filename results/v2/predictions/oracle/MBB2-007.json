@@ -1,0 +1,28 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 356.43
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04
+ }
+}

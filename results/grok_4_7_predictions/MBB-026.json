@@ -1,0 +1,30 @@
+{
+  "bill_id": "MBB-026",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "12002",
+        "99283"
+      ],
+      "explanation": "ED visit 99283 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99283"
+      ],
+      "explanation": "Line 2 units*unit_price = 1*$158.00 = $158.00, but line total is $168.00 (off by $10.00).",
+      "units": 1,
+      "unit_price": 158.0,
+      "line_total": 168.0
+    }
+  ]
+}

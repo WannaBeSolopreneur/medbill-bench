@@ -1,0 +1,27 @@
+Precision Teleradiology LLC
+121 Medical Pkwy Ste 432, High Point, NC 27261 TIN 20-9919702 NPI 1382212024
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB096196147                                      2 PATIENT               Skyler Testwood
+3 DOB                     08/18/1971                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       HIGH POINT REGIONAL HEALTH SYSTEM                33 BILLING PROVIDER     Precision Teleradiology LLC
+SPECIALTY                 Radiology                                        26 PATIENT ACCT         P4232716
+STATEMENT DATE            11/19/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS   J NPI         F CHARGES
+
+1       10/23/2026       23      70450              CT HEAD/BRAIN NO CONTRAST                         1    2024             $286.66
+
+28 TOTAL CHARGE                                                                                                           $286.66
+    11/16/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                      -$89.89
+
+
+AMOUNT YOU OWE                                                                                                          $196.77
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed the head CT on line 1, and the radiologist billed the same CT globally without modifier 26. The radiologist should bill only the professional interpretation."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "The out-of-network radiologist provided protected emergency ancillary services at an in-network hospital. The deductible was met, so in-network cost sharing is 30% of $179.78, or $53.93. The $196.77 balance exceeds that amount by $142.84."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11,
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "CT head (CDM 204914, $479.56) is charged again on 11/03 with no credit; the account is a single 11/02 visit and the later date is a late posting of the same service."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "codes": [
+    "99284",
+    "70450"
+   ],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "Self-pay patient at voluntary nonprofit Riverside Methodist (501(r)); household of 1 with income about $22,000 is under 200% of the 2026 FPL, so the default policy forgives the full printed balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

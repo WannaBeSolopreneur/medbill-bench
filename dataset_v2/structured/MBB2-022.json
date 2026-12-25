@@ -1,0 +1,123 @@
+{
+ "payload": {
+  "case_id": "MBB2-022",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Logan Synthetica",
+   "dob": "02/27/1994",
+   "address": "4962 Oak St, Crossville, TN 38555",
+   "member_id": "XQ633731558",
+   "group": "043907"
+  },
+  "account": "270818310",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "23-6573946",
+  "hospital_npi": "1098632535",
+  "setting_label": "Outpatient imaging",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-20",
+     "rev": "0402",
+     "code": "76856",
+     "mods": [],
+     "desc": "US PELVIS COMPLETE",
+     "units": 1,
+     "unit_price": 512.42,
+     "amount": 512.42,
+     "show_code": false,
+     "cdm": "884602"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-20",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 33.93,
+     "amount": 33.93,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-20",
+     "rev": "0301",
+     "code": "84703",
+     "mods": [],
+     "desc": "HCG QUAL SERUM",
+     "units": 1,
+     "unit_price": 90.38,
+     "amount": 90.38,
+     "show_code": false,
+     "cdm": "980392"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-20",
+   "through": "2026-10-20",
+   "total_charges": 636.73,
+   "balance": 636.73
+  },
+  "physician_bill": null,
+  "good_faith_estimate": {
+   "issued": "2026-10-12",
+   "scheduled": "2026-10-20",
+   "blocks": [
+    {
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "provider_type": "facility",
+     "items": [
+      [
+       "76856",
+       "Pelvic ultrasound",
+       1,
+       172.0
+      ],
+      [
+       "84703",
+       "Pregnancy blood test",
+       1,
+       90.38
+      ],
+      [
+       "36415",
+       "Blood draw",
+       1,
+       33.93
+      ]
+     ],
+     "total": 296.31
+    }
+   ],
+   "diagnosis": "Pelvic pain"
+  },
+  "consent_form": null
+ },
+ "eobs": []
+}

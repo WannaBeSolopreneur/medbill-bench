@@ -1,0 +1,53 @@
+{
+  "bill_id": "MBB-002",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 48.0,
+      "estimated_overcharge": 40.23,
+      "explanation": "Line 2 85025 billed $48.00 (1 unit(s)), 6.18x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "85027"
+      ],
+      "expected_medicare_rate": 6.27,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 78.73,
+      "explanation": "Line 3 85027 billed $85.00 (1 unit(s)), 13.56x the Medicare OPPS facility allowed amount of $6.27 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "81003"
+      ],
+      "expected_medicare_rate": 2.19,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 132.81,
+      "explanation": "Line 4 81003 billed $135.00 (1 unit(s)), 61.64x the Medicare OPPS facility allowed amount of $2.19 per unit."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay patient received a Good Faith Estimate of $250.49; stated total $1,455.00 exceeds the GFE by $1,204.51 (>= $400), PPDR-eligible under the No Surprises Act.",
+      "stated_total": 1455.0,
+      "good_faith_estimate": 250.49,
+      "difference": 1204.51
+    }
+  ]
+}

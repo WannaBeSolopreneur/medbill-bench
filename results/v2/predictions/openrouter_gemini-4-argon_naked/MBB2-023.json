@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "Diagnostic upper GI endoscopy (43235) is a component of upper GI endoscopy with biopsy (43239) under NCCI PTP edits and cannot be separately billed for the same session."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Granite Pathology Group billed surgical pathology (88305) globally in an outpatient hospital setting (POS 22) without modifier 26, duplicating the technical component already billed by the hospital."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

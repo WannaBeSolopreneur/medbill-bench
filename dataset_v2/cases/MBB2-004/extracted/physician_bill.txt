@@ -1,0 +1,27 @@
+Summit Anesthesia Partners LLC
+479 Medical Pkwy Ste 149, Columbus, OH 43214 TIN 44-8362112 NPI 1696373372
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB867539665                                      2 PATIENT               Logan Fictora
+3 DOB                     06/07/1980                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       RIVERSIDE METHODIST HOSPITAL                     33 BILLING PROVIDER     Summit Anesthesia Partners LLC
+SPECIALTY                 Anesthesiology                                   26 PATIENT ACCT         P3264621
+STATEMENT DATE            11/15/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/20/2026       22      00811              ANESTHESIA LOWER GI ENDOSCOPY 41 MIN              1     3372            $2,289.91
+
+28 TOTAL CHARGE                                                                                                          $2,289.91
+    11/06/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                      -$389.28
+
+
+AMOUNT YOU OWE                                                                                                         $1,900.63
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                Page 1
+

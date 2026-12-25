@@ -1,0 +1,16 @@
+{
+  "bill_id": "MBB-023",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "93010"
+      ],
+      "explanation": "CPT 93010 billed on lines 2 and 5 on 03/06/2027 without a valid repeat-procedure modifier."
+    }
+  ]
+}

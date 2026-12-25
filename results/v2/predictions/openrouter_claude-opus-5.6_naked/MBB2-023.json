@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "Diagnostic upper endoscopy (43235) is included in upper endoscopy with biopsy (43239) done in the same session. Both were billed on the same date with no modifier, and the patient describes only one scope, so line 4 should be removed."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already bills 88305 for the biopsy specimen (line 01), and the pathology group bills the same 88305 globally at place of service 22 without modifier 26. The pathologist should bill only the professional component (88305-26)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

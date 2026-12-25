@@ -1,0 +1,41 @@
+ Prairie BlueCross Mutual                                                                                                                                              THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Jordan Sampleton                           Member ID:              XQ736400609                                        Group #:        588438
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                                Statement date: 11/06/2026
+
+ Claim # 98262366142               |   Provider: SOUTHERN OHIO MEDICAL CENTER                        |   In-network          |   Patient: Jordan Sampleton
+Svc date       Service                      Code          Billed     Plan disc.     Allowed              Not cov.   Deductible        Copay     Coins.   Plan paid    You owe   Remarks
+10/15/2026     Outpatient clinic            G0463        565.78         307.34          258.44               0.00            0.00      0.00      51.69       206.75     51.69   CO-45 PR-2
+
+
+Claim totals                                             565.78        307.34       258.44                  0.00             0.00      0.00     51.69        206.75     51.69
+ What you owe this provider for this claim:                            $51.69
+
+ Claim # 77803163805               |   Provider: Lakeside Dermatology Associates                 |       In-network      |       Patient: Jordan Sampleton
+Svc date       Service                      Code          Billed     Plan disc.     Allowed              Not cov.   Deductible        Copay     Coins.   Plan paid    You owe   Remarks
+10/15/2026     Surgery / procedure          17000        129.52          44.74           84.78               0.00            0.00      0.00      16.96        67.82     16.96   CO-45 PR-2
+10/15/2026     Surgery / procedure          11102          86.99         31.59           55.40               0.00            0.00      0.00      11.08        44.32     11.08   CO-45 PR-2
+
+
+Claim totals                                             216.51          76.33      140.18                  0.00             0.00      0.00     28.04        112.14     28.04
+ What you owe this provider for this claim:                            $28.04
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit    Met before this statement                    Met after this statement
+ Deductible                                      $2,500.00                      $2,500.00                                   $2,500.00
+ Out-of-pocket maximum                           $6,500.00                      $4,200.00                                   $4,279.73
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                        Page 1
+

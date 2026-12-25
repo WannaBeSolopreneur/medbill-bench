@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed ER level 4 (99284 per the EOB) for an itchy contact dermatitis rash. The visit was a brief look lasting about 30 minutes, with a steroid cream and no tests, imaging or procedures. The ER doctor's own bill coded a lower level (99283)."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55,
+   "medicare_rate": null,
+   "explanation": "99283 was billed with 2 units on 10/24/2026, but the practitioner MUE is 1 per day and the patient describes one visit. The excess is 1 unit x $190.55 ($381.10 / 2)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": 108.69
+ }
+}

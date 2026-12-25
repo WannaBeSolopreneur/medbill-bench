@@ -1,0 +1,567 @@
+{
+  "benchmark": "MedBill Bench v3 (Harness-Breaker)",
+  "seed": 2027,
+  "n_cases": 30,
+  "cases": [
+    {
+      "case_id": "MBB3-001",
+      "title": "One knee, two X-ray codes with 59, and cost sharing past the maximum",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB08",
+        "HB25"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-002",
+      "title": "Trade-name hospital, charity care and a repeated CT",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB01",
+        "HB04",
+        "HB24"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-003",
+      "title": "CLEAN: right and left knee X-rays",
+      "layout": "summary_detail",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "harness_failure_mode": [
+        "HB08",
+        "HB14"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-004",
+      "title": "Virginia ER doctor markup and X-ray billed whole",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "split_bill_duplicate"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB16"
+      ],
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-005",
+      "title": "Therapy units split over two lines",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "mue_violation"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB09"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-006",
+      "title": "Deposit never credited",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "payment_receipt",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-007",
+      "title": "CLEAN: proprietary Methodist hospital, rate missing from the tool",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "harness_failure_mode": [
+        "HB02",
+        "HB03",
+        "HB04"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-008",
+      "title": "Sleep studies, NCCI edit that ended after the visit",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB13"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-009",
+      "title": "Saint name without a match, income $5 over the free-care line",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 2,
+      "harness_failure_mode": [
+        "HB01",
+        "HB19",
+        "HB20"
+      ],
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-010",
+      "title": "Out-of-network hospitalist with a form signed that night",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB17",
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "consent_form",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-011",
+      "title": "CLEAN: split therapy lines within the limit",
+      "layout": "portal",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 2,
+      "harness_failure_mode": [
+        "HB09"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-012",
+      "title": "Knee scope markup where the tool has no rate",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup"
+      ],
+      "hard_negatives": 2,
+      "harness_failure_mode": [
+        "HB03",
+        "HB04"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-013",
+      "title": "Mosquito bite billed Level 5 twice",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "em_upcoding"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-014",
+      "title": "Reading fee on the hospital bill, marked up",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "modifier_59_abuse"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB05"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-015",
+      "title": "CLEAN: two CT angiograms before the new edit began",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "harness_failure_mode": [
+        "HB13",
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-016",
+      "title": "Payment moved to another account",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "payment_receipt",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-017",
+      "title": "Portal bill with no codes",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "ncci_unbundling"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB12"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-018",
+      "title": "CLEAN: government Memorial Hospital",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "harness_failure_mode": [
+        "HB02"
+      ],
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-019",
+      "title": "Machine part of a heart ultrasound billed twice",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "split_bill_duplicate"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB07"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-020",
+      "title": "Second insurer's payment ignored",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "insurer_eob_secondary",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-021",
+      "title": "CLEAN: antivenom on two lines, per-line limit",
+      "layout": "ub04",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "harness_failure_mode": [
+        "HB09",
+        "HB10",
+        "HB19",
+        "HB25"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-022",
+      "title": "Out-of-network hospital ER balance bill",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB17",
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-023",
+      "title": "Modifier 59 on a pair that can never be split",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB25"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-024",
+      "title": "One of three Memorial Hospitals, tick removal at Level 5",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB02",
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-025",
+      "title": "CLEAN: picture and read both on the hospital bill",
+      "layout": "summary_detail",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "harness_failure_mode": [
+        "HB05",
+        "HB18"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "payment_receipt",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-026",
+      "title": "MRI bill with revenue codes only, over its estimate",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "extreme_markup"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB12",
+        "HB17"
+      ],
+      "documents": [
+        "hospital_bill",
+        "good_faith_estimate",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-027",
+      "title": "Finger-stick units split on a doctor bill",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "mue_violation"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB09",
+        "HB11"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-028",
+      "title": "EKG read priced with the wrong Medicare rate",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup"
+      ],
+      "hard_negatives": 1,
+      "harness_failure_mode": [
+        "HB06"
+      ],
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-029",
+      "title": "CLEAN: Los Angeles doctor fee just under the line",
+      "layout": "ub04",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 5,
+      "harness_failure_mode": [
+        "HB04",
+        "HB13",
+        "HB14",
+        "HB15",
+        "HB19"
+      ],
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB3-030",
+      "title": "CO denial with an unexplained code billed to the patient",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 0,
+      "harness_failure_mode": [
+        "HB23"
+      ],
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    }
+  ]
+}

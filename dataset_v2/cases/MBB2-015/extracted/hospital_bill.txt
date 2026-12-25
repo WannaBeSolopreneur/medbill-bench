@@ -1,0 +1,38 @@
+Insight Hospital And Medical Center Trumbull
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $186.66                                   11/30/2026                        375336401                 11/05/2026
+    Guarantor: Casey Specimen       Coverage on file: UnitedChoice Health - UnitedChoice HDHP 4000
+
+
+Visit details
+Outpatient imaging visit | 10/06/2026 - 10/06/2026 | Warren, OH
+
+#     Date            Description                                                                          Qty               Amount
+1     10/06/2026      Venipuncture                                                                           1                $41.62
+2     10/06/2026      Comprehensive Metabolic PNL                                                            1               $300.00
+3     10/06/2026      CBC W/ Auto Diff                                                                       1               $145.73
+4     10/06/2026      US Abdomen Complete                                                                    1               $713.64
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $1,200.99
+Payments, adjustments and credits
+    10/29/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                 -$149.94
+    10/29/2026       CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                                   -$864.39
+
+
+PATIENT BALANCE DUE                                                                                                        $186.66
+
+Questions about this bill? Call Patient Financial Services at (330) 841-9011, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                             Page 1
+

@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A brief 15-minute ER visit for simple tick removal with tweezers and an antiseptic wipe, with no diagnostic tests or medications, does not support an ER Level 5 (99285) charge."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "Memorial Hospital in Carthage, IL is a non-profit 501(r) facility. For a family of 4, a household income of $58,000 is below 200% of the 2026 Federal Poverty Level ($66,000), qualifying the uninsured patient for 100% free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

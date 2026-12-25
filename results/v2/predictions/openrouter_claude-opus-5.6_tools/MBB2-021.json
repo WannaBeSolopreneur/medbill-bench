@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 930.83,
+   "medicare_rate": null,
+   "explanation": "Hospital billed 3 units of major joint injection (20610) on 10/09/2026. The outpatient hospital MUE is 2 per day, so there is 1 excess unit at $930.83. The patient describes one injection in one knee, and the estimate listed 1 unit."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital bill of $2,933.55 is $1,861.66 above the hospital's own Good Faith Estimate of $1,071.89, which exceeds the $400 dispute threshold. The excess comes from line 1 being billed at 3 units instead of 1."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 36.65,
+   "explanation": "Self-pay charge of $204.93 is about 5.6x the 2027 Medicare PFS facility rate of $36.65 for the North Carolina locality."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

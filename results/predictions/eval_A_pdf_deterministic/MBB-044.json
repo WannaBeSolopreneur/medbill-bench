@@ -1,0 +1,109 @@
+{
+  "bill_id": "MBB-044",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "high",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 217.31,
+      "billed_amount": 2576.0,
+      "estimated_overcharge": 2358.69,
+      "explanation": "Line 4 bills $2,576.00 for 1 unit(s) of 96360, which is $2,576.00 per unit. The Medicare allowed amount is $217.31 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 11.85x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5693",
+      "billed_per_unit": 2576.0,
+      "markup_multiple": 11.85,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 2358.69,
+  "extracted_bill": {
+    "bill_id": "MBB-044",
+    "bill_type": "ub04",
+    "hospital_facility_id": "110191",
+    "hospital_name": "PIEDMONT HENRY HOSPITAL",
+    "state": "GA",
+    "zip_code": "30281",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-24",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 285.02,
+    "out_of_network_balance_billed": false,
+    "stated_total": 4064.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 828.0,
+        "line_total": 828.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 310.0,
+        "line_total": 310.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0307",
+        "hcpcs": "81003",
+        "modifier": null,
+        "description": "URINALYSIS, AUTOMATED DIPSTICK ONLY",
+        "units": 1.0,
+        "unit_price": 110.0,
+        "line_total": 110.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": "96360",
+        "modifier": null,
+        "description": "IV FLUID INFUSION, FIRST HOUR",
+        "units": 1.0,
+        "unit_price": 2576.0,
+        "line_total": 2576.0
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": "85027",
+        "modifier": "59",
+        "description": "COMPLETE BLOOD COUNT WITHOUT DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 240.0,
+        "line_total": 240.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.032,
+    "total_seconds": 0.044
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "bill_id": "MBB-022",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-022",
+    "bill_type": "ub04",
+    "hospital_facility_id": "500033",
+    "hospital_name": "SAMARITAN HOSPITAL",
+    "state": "WA",
+    "zip_code": "98837",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-17",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 356.37,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2071.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 1382.0,
+        "line_total": 1382.0,
+        "service_date": "2027-02-17"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifier": null,
+        "description": "SIMPLE SKIN WOUND REPAIR, 2.6 TO 7.5 CM",
+        "units": 1.0,
+        "unit_price": 499.0,
+        "line_total": 499.0,
+        "service_date": "2027-02-17"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 190.0,
+        "line_total": 190.0,
+        "service_date": "2027-02-17"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.017,
+    "total_seconds": 0.028
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

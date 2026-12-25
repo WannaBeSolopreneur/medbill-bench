@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-022",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99284",
+        "12002",
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "explanation": "Multiple HCPCS codes billed for the same service date without a modifier.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 10.23,
+  "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 79,
+    "total_tokens": 931
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99284\", \"12002\", \"85025\"], \"expected_medicare_rate\": null, \"explanation\": \"Multiple HCPCS codes billed for the same service date without a modifier.\", \"line_numbers\": [1, 2, 3], \"trap_type\": \"duplicate_charge\"}]}"
+}

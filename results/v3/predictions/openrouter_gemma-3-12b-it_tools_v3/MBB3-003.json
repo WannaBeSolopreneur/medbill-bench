@@ -1,0 +1,60 @@
+{
+ "case_id": "MBB3-003",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "73560-LT"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $419.20, but the EOB indicates the patient owes $33.79 for this line. The bill does not credit the CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "73562-RT"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $419.20, but the EOB indicates the patient owes $33.79 for this line. The bill does not credit the CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $419.20, but the EOB indicates the patient owes $350.00 for this line. The bill does not credit the CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "1"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $419.20, but the EOB indicates the patient owes $1.62 for this line. The bill does not credit the CO-45 write-off."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 10.61
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-026",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "80048",
+    "80053"
+   ],
+   "overcharge_usd": 165.54,
+   "medicare_rate": null,
+   "explanation": "Basic metabolic panel (80048, column 2) is billed with comprehensive metabolic panel (80053) on the same date. Active hospital NCCI PTP edit, modifier indicator 0, so 80048 is never separately payable."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 106.81,
+   "explanation": "Self-pay CT head/brain without contrast billed at $627.08 versus OPPS Addendum B rate $106.81 per unit (about 5.9x Medicare)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2935.84,
+  "physician_bill": null
+ }
+}

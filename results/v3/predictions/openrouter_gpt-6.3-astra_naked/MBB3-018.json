@@ -1,0 +1,25 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "73610",
+    "99283"
+   ],
+   "overcharge_usd": 1743.81,
+   "medicare_rate": null,
+   "explanation": "Memorial Hospital is a voluntary nonprofit hospital. The uninsured patient's household income of $47,000 for four people is below 200% of the 2026 federal poverty guideline, qualifying for full financial assistance under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 29.73
+ }
+}

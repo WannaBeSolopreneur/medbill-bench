@@ -1,0 +1,23 @@
+{
+  "bill_id": "MBB-046",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1634.0,
+      "estimated_overcharge": 1212.69,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "nsa_gfe_violation"
+  ],
+  "total_estimated_overcharge": 1212.69
+}

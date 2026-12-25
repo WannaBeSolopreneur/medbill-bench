@@ -1,0 +1,52 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "73610",
+    "99285"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "Insurance payment of $971.31 was posted, but the $1,643.75 CO-45 contractual write-off was not. Balance due $2,035.09 exceeds the EOB patient responsibility of $391.34 by $1,643.75."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    2
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "Elastic bandage 4in is charged twice on 10/03/2026 (LN 02 and LN 03) with no credit or reversal; the patient describes a single Ace wrap."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "99285 is a high-severity ER visit for an immediate threat to life or function. The visit was about an hour for a possible ankle fracture treated with an X-ray, a bandage, and ibuprofen."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

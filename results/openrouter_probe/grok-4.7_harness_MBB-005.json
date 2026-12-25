@@ -1,0 +1,61 @@
+{
+  "id": "gen-1798098037-UmpHcPCPKhlu9YrAcptU",
+  "object": "chat.completion",
+  "created": 1798098037,
+  "model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": "{\"bill_type\":\"ub04\",\"hospital_name\":\"Insight Hospital And Medical Center Trumbull\",\"state\":\"OH\",\"zip_code\":\"44482\",\"service_date\":\"2027-01-02\",\"patient_insurance_status\":\"insured_in_network\",\"good_faith_estimate\":null,\"patient_responsibility\":299.20,\"out_of_network_balance_billed\":false,\"stated_total\":1194.00,\"line_items\":[{\"line_number\":1,\"revenue_code\":\"0450\",\"hcpcs\":\"29125\",\"modifier\":null,\"units\":1,\"unit_price\":245.00,\"line_total\":245.00},{\"line_number\":2,\"revenue_code\":\"0450\",\"hcpcs\":\"99283\",\"modifier\":null,\"units\":1,\"unit_price\":719.00,\"line_total\":719.00},{\"line_number\":3,\"revenue_code\":\"0320\",\"hcpcs\":\"73610\",\"modifier\":null,\"units\":1,\"unit_price\":230.00,\"line_total\":230.00}]}",
+        "refusal": null,
+        "reasoning": "I need to extract structured data from the provided medical bill text and return a single JSON object with specific fields.\n\nThe bill is a UB-04 itemized hospital statement. The hospital is Insight Hospital And Medical Center Trumbull in Ohio. The service date is 2027-01-02. The payer is Example Health Plan PPO, so the patient status is insured_in_network. The estimated patient responsibility is $299.20. No good faith estimate was printed.\n\nThe total charges are $1,194.00. Three line items were identified: HCPCS 29125 at $245.00, HCPCS 99283 at $719.00, and HCPCS 73610 at $230.00. All modifiers are null.\n\nI am finalizing the JSON structure. Numeric values will be numbers without dollar signs or commas. I am also deciding whether to preserve leading zeros in the 4-digit revenue codes.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.summary",
+            "summary": "I need to extract structured data from the provided medical bill text and return a single JSON object with specific fields.\n\nThe bill is a UB-04 itemized hospital statement. The hospital is Insight Hospital And Medical Center Trumbull in Ohio. The service date is 2027-01-02. The payer is Example Health Plan PPO, so the patient status is insured_in_network. The estimated patient responsibility is $299.20. No good faith estimate was printed.\n\nThe total charges are $1,194.00. Three line items were identified: HCPCS 29125 at $245.00, HCPCS 99283 at $719.00, and HCPCS 73610 at $230.00. All modifiers are null.\n\nI am finalizing the JSON structure. Numeric values will be numbers without dollar signs or commas. I am also deciding whether to preserve leading zeros in the 4-digit revenue codes.",
+            "format": "unknown",
+            "index": 0
+          },
+          {
+            "type": "reasoning.encrypted",
+            "data": "aSTY9Pco/hGl1E1i7d5qZDrJBTf1ZZZjIrgYMJhGaPGuJ8MNW2n36DM3Pi7MdV+FhznjZO7/IUucM1t9EsxxiheIHK90h+bSCcXmCsnWDRlNbvIb+FOg7VgMqfnCEWB5JrDvqSxv5rzppP1T8732pZUb3IRqtl6bQjDABjOjD0NcIU0IUZ1BvNDKe/c4j+gWYvkFk2HupUjr9Pen0TMysnNZNgB2hyO9XxSk9tDddS/Jj2qhfEvN3IWrAIn9s2wqVEhGy4u+GaCqV8afo1yZz3vFkUAjsKP+DAYOTMNgSiMsgi4JyXv0cMD57dBXjIFVT/pdr7ZOc5IMytOBNDqwSZuJN+yWiAPeYjv0IfEgFoaYuysJAnRo+3lk9Mss+dlAPvOTNRAp/7H9UshGQnfvKFxhnBMPRWVdfHXC8mYEJyrhZUjwf9eDbk5HGdue0sCj0YbAjAGqB2+PvHxwHMb5PEZFIQMKpgWygT+G9seBPktRaV4HxVks8Vf5zyXrhsUs8NoAo2gyz2aXhqrGV0/G80nZBd4KX0Bs/wN+H/B0xqoJvjKyNsZbaHyMAKF8BB9oW9fzkNiM0iBWtsVPPqErukbTfE8jh++ZuLkT8XLhTkLUjjsdIK29cMNxTr9l6oaurPuc0HozmT51/v9TqajoSY9UqzCCzOqfWmX+l2s1ExHCIb4f5iv+I3Ajj9ZXYhjSt66eYY3I/9faCqWq4ohJIMXHmh6s/jfv42QJFt9GasJQdvCiFckR8C/YhhsJTuAxfnDCZGxQj/PRHBavx/wul3E9IMtjjCyq5eymJNv/Br9SUoiR0VNdSrTP9IVnzb1i7F90SBNJttOxZHMcu5l1OEtEqK86+j8Eg7dmZLQQOwDCv/hStG/+WeYpChhNhXgaFLqQSH5QcX4WVzW/PF8Wp2O5kRHysvAhVphStD+vobKlRGx0VZeUxQTVDhCGrCOsb+EEvFckzhJ2EYrskhXI+NnEkqe8b2tE6F0g2L+AUs0FENvswtxQm3GISMfagSnIGlVNcIAjU4u7tB/VCyiH9zOytO9y3w3IL6X24iWPPPvF/21DKlKd08XQtD5He91YdNWfelXS+fgD3iWfl5D3ScMihK2uMfl1t5vzPluxjUa/A3PVNsPKj3xoLFUISf9rQ96sS0NYu+VWmOIaWsdLMbPJwcRVK2MD9ODGvGXr0ZzzP/Cahg6agfG/Im5+AxZXPKdFGikIyQ8FPO4o3jU1XXanx8ZDn6KKoA4Uvesyq2O1TvxcWMc5DdUUnt17bUi3F/mUNKQolHV+VXuTCbfdmiC+b8G+04Sjtwv8kTn0G2vhxR93PVzde05HiC3rVybbHMjK6jsolvsJd5tnNjqcKtKB+6cc35xCkIWmE+MtRD/pw0+06LRLBMpWr/4zHrfY2xvSwqntIcK1mCk6Tqk9E82Ab0sEzfXkD4v9r/1NsSvWBrQivmobdhEsRkTN8HLBhFaLU7UYhLiQ2Y1yzVboM5QTGbvw8Lf4Dqn0.eyJlbmRwb2ludF9zbHVnIjoieC1haS9ncm9rLTQuNy0yMDI2MDkxNnx4YWkifQ",
+            "format": "xai-responses-v1",
+            "id": "rs_fbe05906-1065-981e-bfd9-652acdc2b68a",
+            "index": 1
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2116,
+    "completion_tokens": 858,
+    "total_tokens": 2974,
+    "cost": 0.007652,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.007652,
+      "upstream_inference_prompt_cost": 0.002504,
+      "upstream_inference_completions_cost": 0.005148
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 614,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

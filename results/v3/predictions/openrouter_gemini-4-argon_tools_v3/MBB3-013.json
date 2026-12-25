@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A brief 10-minute ER visit for an uncomplicated mosquito bite treated only with an anti-itch cream packet is a minor/low-acuity problem and does not support a Level 5 emergency department facility charge (99285)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A 10-minute evaluation of a simple mosquito bite requiring only a packet of anti-itch cream involves straightforward medical decision-making and does not meet the high-severity requirements for a Level 5 ER physician visit (99285)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

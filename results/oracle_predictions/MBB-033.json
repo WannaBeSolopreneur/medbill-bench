@@ -1,0 +1,51 @@
+{
+  "bill_id": "MBB-033",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "96360",
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 119.0,
+      "estimated_overcharge": 119.0,
+      "explanation": "Codes 99283 (Column 1) and 96360 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 96360 is normally bundled into 99283.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99283",
+      "column2": "96360",
+      "modifier_indicator": 1,
+      "service_date": "2027-02-23",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 22.02,
+      "estimated_overcharge": 5.5,
+      "explanation": "Line 3 shows a total of $22.02, but 1 units x $16.52 = $16.52, a difference of $5.50.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 16.52,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "math_error",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 124.5
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB3-015",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    8
+   ],
+   "codes": [
+    "99285-25"
+   ],
+   "overcharge_usd": 1792.74,
+   "medicare_rate": 163.68,
+   "explanation": "The bill charges $1945.88 for ER Level 5 (99285-25), but the EOB shows the insurer paid $1156.02 allowed and the patient owes $806.02 (350 copay + 456 coinsurance). The EOB\u2019s $806.02 is the correct patient responsibility."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "G0378"
+   ],
+   "overcharge_usd": 1020.0,
+   "medicare_rate": null,
+   "explanation": "The bill charges 16 units of G0378 (observation per hour) on 10/16/2026, but the CMS MUE limit is 72 units per date. The excess units are not justified by clinical records."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0
+ }
+}

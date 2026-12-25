@@ -1,0 +1,8 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [],
+ "correct_patient_owes": {
+  "hospital_bill": 134.31,
+  "physician_bill": null
+ }
+}

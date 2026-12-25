@@ -1,0 +1,517 @@
+{
+ "payload": {
+  "case_id": "MBB2-035",
+  "hospital": {
+   "facility_id": "030007",
+   "facility_name": "VERDE VALLEY MEDICAL CENTER",
+   "address": "269 SOUTH CANDY LANE",
+   "city": "COTTONWOOD",
+   "state": "AZ",
+   "zip_code": "86326",
+   "county": "YAVAPAI",
+   "telephone": "(928) 773-2357",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Hayden Fictora",
+   "dob": "01/20/1965",
+   "address": "4916 Pine St, Cottonwood, AZ 86326",
+   "member_id": "XQ124721887",
+   "group": "807034"
+  },
+  "account": "657949237",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "24-1120941",
+  "hospital_npi": "1974778131",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-24",
+     "rev": "0300",
+     "code": "82962",
+     "mods": [],
+     "desc": "GLUCOSE FINGERSTICK",
+     "units": 1,
+     "unit_price": 32.02,
+     "amount": 32.02,
+     "show_code": true,
+     "cdm": "280194"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-24",
+     "rev": "0730",
+     "code": "93005",
+     "mods": [],
+     "desc": "EKG TRACING ONLY",
+     "units": 1,
+     "unit_price": 192.87,
+     "amount": 192.87,
+     "show_code": true,
+     "cdm": "520747"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-24",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ORANGE JUICE 4OZ",
+     "units": 1,
+     "unit_price": 9.17,
+     "amount": 9.17,
+     "show_code": false,
+     "cdm": "227032"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-24",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 1900.31,
+     "amount": 1900.31,
+     "show_code": true,
+     "cdm": "998438"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-18",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -198.96
+    },
+    {
+     "date": "2026-11-18",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -950.14
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-24",
+   "due_date": "2026-12-19",
+   "show_fap_line": true,
+   "from": "2026-10-24",
+   "through": "2026-10-24",
+   "total_charges": 2134.37,
+   "balance": 985.27
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Cottonwood PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1234379789",
+   "tin": "17-1307051",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-24",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 191.92,
+     "amount": 191.92,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-24",
+     "code": "93000",
+     "mods": [],
+     "desc": "EKG COMPLETE W/ READ",
+     "units": 1,
+     "unit_price": 45.99,
+     "amount": 45.99,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-18",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -101.12
+    },
+    {
+     "date": "2026-11-18",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -93.46
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-21",
+   "address": "334 Medical Pkwy Ste 190, Cottonwood, AZ 86326",
+   "account": "P0834280",
+   "total_charges": 237.91,
+   "balance": 43.33
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "VERDE VALLEY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "94528444190",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "82962",
+       "rev": "0300",
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 32.02,
+       "discount": 21.13,
+       "allowed": 10.89,
+       "not_covered": 0.0,
+       "deductible": 10.89,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 10.89,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 192.87,
+       "discount": 87.4,
+       "allowed": 105.47,
+       "not_covered": 0.0,
+       "deductible": 105.47,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 105.47,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-24",
+       "code": null,
+       "rev": "0250",
+       "desc": "ORANGE JUICE 4OZ",
+       "billed": 9.17,
+       "discount": 6.05,
+       "allowed": 3.12,
+       "not_covered": 0.0,
+       "deductible": 3.12,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 3.12,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-24",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1900.31,
+       "discount": 835.56,
+       "allowed": 1064.75,
+       "not_covered": 0.0,
+       "deductible": 780.52,
+       "copay": 0.0,
+       "coinsurance": 85.27,
+       "plan_paid": 198.96,
+       "you_owe": 865.79,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2700.0,
+      "oop_met": 2700.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3685.27
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2134.37,
+     "total_discount": 950.14,
+     "total_allowed": 1184.23,
+     "total_not_covered": 0.0,
+     "total_deductible": 900.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 85.27,
+     "total_plan_paid": 198.96,
+     "total_you_owe": 985.27,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "82962",
+       "rev": "0300",
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 32.02,
+       "discount": 21.13,
+       "allowed": 10.89,
+       "not_covered": 0.0,
+       "deductible": 10.89,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 10.89,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 192.87,
+       "discount": 87.4,
+       "allowed": 105.47,
+       "not_covered": 0.0,
+       "deductible": 105.47,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 105.47,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-24",
+       "code": null,
+       "rev": "0250",
+       "desc": "ORANGE JUICE 4OZ",
+       "billed": 9.17,
+       "discount": 6.05,
+       "allowed": 3.12,
+       "not_covered": 0.0,
+       "deductible": 3.12,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 3.12,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-24",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1900.31,
+       "discount": 835.56,
+       "allowed": 1064.75,
+       "not_covered": 0.0,
+       "deductible": 180.52,
+       "copay": 0.0,
+       "coinsurance": 265.27,
+       "plan_paid": 618.96,
+       "you_owe": 445.79,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 565.27,
+     "correct_plan_paid": 618.96,
+     "processed": "2026-11-15"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Cottonwood PLLC",
+     "network": "In-network",
+     "claim_no": "31796879815",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 191.92,
+       "discount": 73.04,
+       "allowed": 118.88,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.66,
+       "plan_paid": 83.22,
+       "you_owe": 35.66,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "93000",
+       "rev": null,
+       "desc": "EKG COMPLETE W/ READ",
+       "billed": 45.99,
+       "discount": 20.42,
+       "allowed": 25.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.67,
+       "plan_paid": 17.9,
+       "you_owe": 7.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3265.27
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3308.6
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 237.91,
+     "total_discount": 93.46,
+     "total_allowed": 144.45,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 43.33,
+     "total_plan_paid": 101.12,
+     "total_you_owe": 43.33,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 191.92,
+       "discount": 73.04,
+       "allowed": 118.88,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.66,
+       "plan_paid": 83.22,
+       "you_owe": 35.66,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "93000",
+       "rev": null,
+       "desc": "EKG COMPLETE W/ READ",
+       "billed": 45.99,
+       "discount": 20.42,
+       "allowed": 25.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.67,
+       "plan_paid": 17.9,
+       "you_owe": 7.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 43.33,
+     "correct_plan_paid": 101.12,
+     "processed": "2026-11-15"
+    }
+   ],
+   "processed": "2026-11-15",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Hayden Fictora",
+    "dob": "01/20/1965",
+    "address": "4916 Pine St, Cottonwood, AZ 86326",
+    "member_id": "XQ124721887",
+    "group": "807034"
+   }
+  }
+ ]
+}

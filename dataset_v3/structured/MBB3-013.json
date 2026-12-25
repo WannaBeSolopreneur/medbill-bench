@@ -1,0 +1,350 @@
+{
+ "payload": {
+  "case_id": "MBB3-013",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Avery Sampleton",
+   "dob": "08/22/1981",
+   "address": "2559 Oak St, Tucson, AZ 85712",
+   "member_id": "MB467145260",
+   "group": "262381"
+  },
+  "account": "102361653",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "70-7303784",
+  "hospital_npi": "1927264268",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-17",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 2121.41,
+     "amount": 2121.41,
+     "show_code": false,
+     "cdm": "589500"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-17",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ANTI-ITCH CREAM PACKET",
+     "units": 1,
+     "unit_price": 18.99,
+     "amount": 18.99,
+     "show_code": false,
+     "cdm": "423691"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-16",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -881.95
+    },
+    {
+     "date": "2026-11-16",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -1160.45
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "due_date": "2026-12-17",
+   "show_fap_line": true,
+   "from": "2026-10-17",
+   "through": "2026-10-17",
+   "total_charges": 2140.4,
+   "balance": 98.0
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Tucson PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1471341966",
+   "tin": "53-6932269",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-17",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 432.1,
+     "amount": 432.1,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-16",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -245.0
+    },
+    {
+     "date": "2026-11-16",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -159.88
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "address": "753 Medical Pkwy Ste 457, Tucson, AZ 85712",
+   "account": "P0977985",
+   "total_charges": 432.1,
+   "balance": 27.22
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "TUCSON MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "83245129111",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-17",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2121.41,
+       "discount": 1147.92,
+       "allowed": 973.49,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 97.35,
+       "plan_paid": 876.14,
+       "you_owe": 97.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-17",
+       "code": null,
+       "rev": "0250",
+       "desc": "ANTI-ITCH CREAM PACKET",
+       "billed": 18.99,
+       "discount": 12.53,
+       "allowed": 6.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.65,
+       "plan_paid": 5.81,
+       "you_owe": 0.65,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4400.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4498.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2140.4,
+     "total_discount": 1160.45,
+     "total_allowed": 979.95,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 98.0,
+     "total_plan_paid": 881.95,
+     "total_you_owe": 98.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-17",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2121.41,
+       "discount": 1147.92,
+       "allowed": 973.49,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 97.35,
+       "plan_paid": 876.14,
+       "you_owe": 97.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-17",
+       "code": null,
+       "rev": "0250",
+       "desc": "ANTI-ITCH CREAM PACKET",
+       "billed": 18.99,
+       "discount": 12.53,
+       "allowed": 6.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.65,
+       "plan_paid": 5.81,
+       "you_owe": 0.65,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 98.0,
+     "correct_plan_paid": 881.95,
+     "processed": "2026-11-13"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Tucson PLLC",
+     "network": "In-network",
+     "claim_no": "62315144723",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-17",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 432.1,
+       "discount": 159.88,
+       "allowed": 272.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.22,
+       "plan_paid": 245.0,
+       "you_owe": 27.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4498.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4525.22
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 432.1,
+     "total_discount": 159.88,
+     "total_allowed": 272.22,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 27.22,
+     "total_plan_paid": 245.0,
+     "total_you_owe": 27.22,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-17",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 432.1,
+       "discount": 159.88,
+       "allowed": 272.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.22,
+       "plan_paid": 245.0,
+       "you_owe": 27.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 27.22,
+     "correct_plan_paid": 245.0,
+     "processed": "2026-11-13"
+    }
+   ],
+   "processed": "2026-11-13",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Avery Sampleton",
+    "dob": "08/22/1981",
+    "address": "2559 Oak St, Tucson, AZ 85712",
+    "member_id": "MB467145260",
+    "group": "262381"
+   }
+  }
+ ]
+}

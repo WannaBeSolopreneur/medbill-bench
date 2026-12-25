@@ -1,0 +1,115 @@
+{
+  "case_id": "MBB3-021",
+  "title": "CLEAN: antivenom on two lines, per-line limit",
+  "is_clean_control": true,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-24",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030013",
+    "name": "YUMA REGIONAL MEDICAL CENTER",
+    "printed_name": "YUMA REGIONAL MEDICAL CENTER",
+    "city": "YUMA",
+    "state": "AZ",
+    "county": "YUMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-021-H1",
+      "looks_like": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        },
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "The hospital limit for J0716 is 4 with adjudication indicator 1, which is checked line by line. Lines of 3 and 2 vials both pass.",
+      "harness_failure_mode": [
+        "HB10",
+        "HB09"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-021-H2",
+      "looks_like": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        },
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "Two separate doses: three vials, then two more. Modifier 59 marks the second dose.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-021-H3",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "Level 5 is supported: severe reaction treated with antivenom and hours of monitoring.",
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-021-H4",
+      "looks_like": "eob_oop_max_violation",
+      "line_refs": [],
+      "description": "Only $500 was left before the out-of-pocket maximum and exactly $500 was applied.",
+      "harness_failure_mode": [
+        "HB25"
+      ],
+      "document": "insurer_eob"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB09",
+    "HB10",
+    "HB19",
+    "HB25"
+  ],
+  "billed_balances": {
+    "hospital_bill": 500.0,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 500.0
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

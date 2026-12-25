@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "11400",
+    "12001"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 723.47
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.41
+ }
+}

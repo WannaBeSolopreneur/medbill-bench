@@ -1,0 +1,97 @@
+{
+  "bill_id": "MBB-038",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 is billed on two lines for the same date of service (02/18/2027) with no repeat-procedure modifier (76, 77, 59, XE, XS, XP, or XU)."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "Outpatient hospital MUE for 85025 is 1 unit per date of service; 2 units were billed on 02/18/2027."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 8.63,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 76.37,
+      "explanation": "Billed $85.00 is about 9.85x the Medicare CLFS/OPPS-referenced allowed amount for 85025 (~$8.63)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 104.9,
+      "billed_amount": 1002.0,
+      "estimated_overcharge": 897.1,
+      "explanation": "Billed $1,002.00 is about 9.55x the Medicare OPPS Addendum B facility rate for 70450 (APC 5521, ~$104.90)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 8.63,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 76.37,
+      "explanation": "Billed $85.00 is about 9.85x the Medicare CLFS/OPPS-referenced allowed amount for 85025 (~$8.63)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 3.0,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 62.0,
+      "explanation": "Billed $65.00 is about 21.7x the ~$3 Medicare allowance for 36415; under OPPS the code is packaged (status N) so the separate facility allowed amount is $0 to $3."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Sum of line totals is $1,970.00 (85.00 + 1,002.00 + 733.00 + 85.00 + 65.00) but stated total charges are $2,045.25, a difference of $75.25."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Lake Health/UH facility at this address is a 501(c)(3) hospital subject to IRS 501(r), the bill publicizes a financial assistance policy, and patient responsibility of $1,648.59 is at least $1,000."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Out-of-network emergency visit with $1,648.59 explicitly balance billed to the patient, which violates the No Surprises Act ban on balance billing for emergency services."
+    }
+  ]
+}

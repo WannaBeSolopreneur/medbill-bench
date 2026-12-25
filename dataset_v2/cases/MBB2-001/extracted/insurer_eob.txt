@@ -1,0 +1,37 @@
+ Prairie BlueCross Mutual                                                                                                                                       THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Casey Specimen                             Member ID:              MB841140765                                  Group #:        600381
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                          Statement date: 10/29/2026
+
+ Claim # 68286354700              |   Provider: BAYLOR UNIVERSITY MEDICAL CENTER                    |    In-network         |   Patient: Casey Specimen
+Svc date       Service                     Code           Billed     Plan disc.     Allowed      Not cov.      Deductible       Copay     Coins.   Plan paid   You owe   Remarks
+10/03/2026     Pharmacy                                    21.58         14.24            7.34          0.00         0.00         0.00      1.47        5.87      1.47   CO-45 PR-2
+10/03/2026     Medical supplies                            44.66         29.48           15.18          0.00         0.00         0.00      3.04      12.14       3.04   CO-45 PR-2
+10/03/2026     Medical supplies                            44.66         29.48           15.18          0.00         0.00         0.00      3.04      12.14       3.04   CO-45 PR-2
+10/03/2026     X-ray                       73610         368.63         199.70          168.93          0.00         0.00         0.00     33.79     135.14      33.79   CO-45 PR-2
+10/03/2026     Emergency room              99285        2,526.87      1,370.85     1,156.02             0.00         0.00       350.00      0.00     806.02     350.00   CO-45 PR-3
+
+
+Claim totals                                           3,006.40      1,643.75      1,362.65             0.00        0.00        350.00     41.34     971.31     391.34
+ What you owe this provider for this claim:                          $391.34
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement             Met after this statement
+ Deductible                                     $2,500.00                       $2,500.00                            $2,500.00
+ Out-of-pocket maximum                          $6,500.00                       $3,120.00                            $3,511.34
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                 Page 1
+

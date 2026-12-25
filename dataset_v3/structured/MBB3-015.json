@@ -1,0 +1,569 @@
+{
+ "payload": {
+  "case_id": "MBB3-015",
+  "hospital": {
+   "facility_id": "440007",
+   "facility_name": "UNITY MEDICAL CENTER",
+   "address": "481 INTERSTATE DRIVE",
+   "city": "MANCHESTER",
+   "state": "TN",
+   "zip_code": "37355",
+   "county": "COFFEE",
+   "telephone": "(931) 728-6354",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Parker Mockford",
+   "dob": "09/12/1979",
+   "address": "4439 Pine St, Manchester, TN 37355",
+   "member_id": "MB691182347",
+   "group": "805352"
+  },
+  "account": "369970821",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "59-7293142",
+  "hospital_npi": "1765821429",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-16",
+     "rev": "0350",
+     "code": "70498",
+     "mods": [],
+     "desc": "CT ANGIO NECK",
+     "units": 1,
+     "unit_price": 624.8,
+     "amount": 624.8,
+     "show_code": false,
+     "cdm": "216712"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-16",
+     "rev": "0762",
+     "code": "G0378",
+     "mods": [],
+     "desc": "OBSERVATION PER HOUR",
+     "units": 16,
+     "unit_price": 85.94,
+     "amount": 1375.04,
+     "show_code": true,
+     "cdm": "247399"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-16",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 135.42,
+     "amount": 135.42,
+     "show_code": false,
+     "cdm": "209620"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-16",
+     "rev": "0730",
+     "code": "93005",
+     "mods": [],
+     "desc": "EKG TRACING ONLY",
+     "units": 1,
+     "unit_price": 250.86,
+     "amount": 250.86,
+     "show_code": false,
+     "cdm": "772396"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-16",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 36.06,
+     "amount": 36.06,
+     "show_code": false,
+     "cdm": "811076"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-16",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 282.48,
+     "amount": 282.48,
+     "show_code": false,
+     "cdm": "458125"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-16",
+     "rev": "0350",
+     "code": "70496",
+     "mods": [],
+     "desc": "CT ANGIO HEAD",
+     "units": 1,
+     "unit_price": 596.77,
+     "amount": 596.77,
+     "show_code": false,
+     "cdm": "246710"
+    },
+    {
+     "ln": 8,
+     "date": "2026-10-16",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 1945.88,
+     "amount": 1945.88,
+     "show_code": true,
+     "cdm": "589500"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-21",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -1939.87
+    },
+    {
+     "date": "2026-11-21",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -2673.97
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-27",
+   "due_date": "2026-12-22",
+   "show_fap_line": true,
+   "from": "2026-10-16",
+   "through": "2026-10-17",
+   "total_charges": 5247.31,
+   "balance": 633.47
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "UNITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "59084860471",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": "70498",
+       "rev": "0350",
+       "desc": "CT ANGIO NECK",
+       "billed": 624.8,
+       "discount": 284.32,
+       "allowed": 340.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.1,
+       "plan_paid": 272.38,
+       "you_owe": 68.1,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-16",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1375.04,
+       "discount": 907.53,
+       "allowed": 467.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 93.5,
+       "plan_paid": 374.01,
+       "you_owe": 93.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-16",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 135.42,
+       "discount": 89.38,
+       "allowed": 46.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.21,
+       "plan_paid": 36.83,
+       "you_owe": 9.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-16",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 250.86,
+       "discount": 136.35,
+       "allowed": 114.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 22.9,
+       "plan_paid": 91.61,
+       "you_owe": 22.9,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-16",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 36.06,
+       "discount": 23.8,
+       "allowed": 12.26,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.45,
+       "plan_paid": 9.81,
+       "you_owe": 2.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-16",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 282.48,
+       "discount": 186.44,
+       "allowed": 96.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.21,
+       "plan_paid": 76.83,
+       "you_owe": 19.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-16",
+       "code": "70496",
+       "rev": "0350",
+       "desc": "CT ANGIO HEAD",
+       "billed": 596.77,
+       "discount": 256.29,
+       "allowed": 340.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.1,
+       "plan_paid": 272.38,
+       "you_owe": 68.1,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-16",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1945.88,
+       "discount": 789.86,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 4100.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4733.47
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 5247.31,
+     "total_discount": 2673.97,
+     "total_allowed": 2573.34,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 283.47,
+     "total_plan_paid": 1939.87,
+     "total_you_owe": 633.47,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": "70498",
+       "rev": "0350",
+       "desc": "CT ANGIO NECK",
+       "billed": 624.8,
+       "discount": 284.32,
+       "allowed": 340.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.1,
+       "plan_paid": 272.38,
+       "you_owe": 68.1,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-16",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1375.04,
+       "discount": 907.53,
+       "allowed": 467.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 93.5,
+       "plan_paid": 374.01,
+       "you_owe": 93.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-16",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 135.42,
+       "discount": 89.38,
+       "allowed": 46.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.21,
+       "plan_paid": 36.83,
+       "you_owe": 9.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-16",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 250.86,
+       "discount": 136.35,
+       "allowed": 114.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 22.9,
+       "plan_paid": 91.61,
+       "you_owe": 22.9,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-16",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 36.06,
+       "discount": 23.8,
+       "allowed": 12.26,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.45,
+       "plan_paid": 9.81,
+       "you_owe": 2.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-16",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 282.48,
+       "discount": 186.44,
+       "allowed": 96.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.21,
+       "plan_paid": 76.83,
+       "you_owe": 19.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-16",
+       "code": "70496",
+       "rev": "0350",
+       "desc": "CT ANGIO HEAD",
+       "billed": 596.77,
+       "discount": 256.29,
+       "allowed": 340.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.1,
+       "plan_paid": 272.38,
+       "you_owe": 68.1,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-16",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1945.88,
+       "discount": 789.86,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 633.47,
+     "correct_plan_paid": 1939.87,
+     "processed": "2026-11-18"
+    }
+   ],
+   "processed": "2026-11-18",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Parker Mockford",
+    "dob": "09/12/1979",
+    "address": "4439 Pine St, Manchester, TN 37355",
+    "member_id": "MB691182347",
+    "group": "805352"
+   }
+  }
+ ]
+}

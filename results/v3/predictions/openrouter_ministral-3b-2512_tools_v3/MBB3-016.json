@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "12002",
+    "99283"
+   ],
+   "overcharge_usd": 63.41,
+   "explanation": "The hospital bill shows $265.64 owed, but the patient paid $63.41 directly to the physician. The EOB correctly credits the physician\u2019s patient share ($63.41) to the hospital\u2019s patient responsibility, leaving $202.23 owed. The bill does not subtract this payment."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "explanation": "Scotland Memorial Hospital is a voluntary non-profit (IRS 501(r)) proxy. With an annual income of $0, the patient qualifies for free care at or below 200% FPL. The hospital\u2019s financial assistance policy likely offers free care at or below 200% FPL."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 202.23,
+  "physician_bill": null
+ }
+}

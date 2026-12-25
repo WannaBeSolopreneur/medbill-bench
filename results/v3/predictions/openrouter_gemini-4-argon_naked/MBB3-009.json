@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2316.13,
+   "medicare_rate": null,
+   "explanation": "Patient is uninsured with a household size of 1 and income of $31,925, which is exactly 200% of the 2026 HHS Federal Poverty Level ($15,960 for 1 person). St. Mary's Hospital (Decatur, IL) is a 501(r) non-profit hospital, making the patient eligible for 100% free care (at or below 200% FPL)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 706.09
+ }
+}

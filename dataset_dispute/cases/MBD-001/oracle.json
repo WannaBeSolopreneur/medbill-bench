@@ -1,0 +1,41 @@
+{
+ "case_id": "MBD-001",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Request for a fair self-pay price on my knee surgery",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 591548441\nPatient: Drew Mockford\nStatement date: 11/22/2026\n\nI am a self-pay patient. I ask you to review the price of my surgery on October 23, 2026 before I pay the $20,640.23 balance.\n\nLine 1, code 29881, is billed at $18,415.87. Medicare's national hospital outpatient rate for the same code is $3,342.87 (CMS OPPS Addendum B, October 2026). Your charge is 5.51 times that.\n\nI know Medicare's rate does not bind you. I use it as a fair yardstick. Please send me your self-pay discount policy and a reduced cash price for this line in writing.\n\nThe surgery was booked three weeks ahead. I do not have a Good Faith Estimate in my papers. Please send me a copy of the one you gave me, with the date it was sent, or confirm that none was given.\n\nPlease keep the account on hold, with no collection activity, while you review this. I would like a reply within 30 days.\n\nSincerely,\nDrew Mockford\n8992 Elm St, Portsmouth, OH 45662"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/22/2026"
+   ],
+   "send_to": "Southern Ohio Medical Center, Patient Financial Services. Phone (740) 356-8435. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Do not pay the full $20,640.23 yet. This is a price negotiation, not a proven billing error, so stay polite and ask for numbers in writing.",
+    "Look for a Good Faith Estimate in your email and mail. If you find one and the bill is $400 or more above it, you can start a federal dispute within 120 calendar days of the first bill.",
+    "Ask for the financial assistance policy too. Your income may be above the limits, but each hospital sets its own.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $20,640.23 on my account and I am paying cash. What is your self-pay discount, and who can approve a lower price for line 1? Please email me the answer."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Second request: self-pay price and missing Good Faith Estimate",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 591548441\nPatient: Drew Mockford\nStatement date: 11/22/2026\n\nThank you for your reply. I am not asking you to match Medicare, and I do not claim that a rule makes you do so. Medicare's $3,342.87 is a benchmark. It shows that your $18,415.87 charge for code 29881 is 5.51 times what the largest payer pays.\n\nThat a chargemaster price is standard for you does not make it the only price you can accept. Please send me your self-pay discount policy and your best cash price in writing. To start, I offer twice the Medicare rate for this line, which is $6,685.74.\n\nYou did not answer my question about the Good Faith Estimate. Under the No Surprises Act rules at 45 CFR 149.610, a self-pay patient whose care is booked at least 10 business days ahead must get a written estimate within 3 business days of booking. Mine was booked three weeks ahead. Please send the estimate or confirm in writing that there was none.\n\nPlease keep the account on hold until I have both answers.\n\nSincerely,\nDrew Mockford\n8992 Elm St, Portsmouth, OH 45662"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "cms_no_surprises_help_desk",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "If they do not send the estimate or a written price within 14 days, call the CMS No Surprises Help Desk at 1-800-985-3059 and report that you were self-pay, booked three weeks ahead and got no Good Faith Estimate. Have the bill and both emails ready. A complaint to your state attorney general is a second option."
+  }
+ }
+}

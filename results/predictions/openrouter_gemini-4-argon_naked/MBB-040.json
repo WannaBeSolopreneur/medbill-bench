@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-040",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": 291.0,
+      "billed_amount": 1164.0,
+      "estimated_overcharge": 582.0,
+      "explanation": "CPT 74177 (CT abdomen and pelvis with contrast) has a Medicare NCCI Medically Unlikely Edit (MUE) limit of 1 unit per date of service, but 2 units were billed."
+    }
+  ]
+}

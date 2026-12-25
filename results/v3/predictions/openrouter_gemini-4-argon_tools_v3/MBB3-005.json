@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 275.88,
+   "medicare_rate": null,
+   "explanation": "CPT 97110 (therapeutic exercise, each 15 minutes) is billed for 6 units on line 1 and 5 units on line 2 on 10/06/2026, totaling 11 units. The CMS outpatient hospital MUE limit for 97110 is 8 units per date of service (MAI 3), resulting in 3 excess units at $91.96 per unit ($275.88)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 69.53,
+  "physician_bill": null
+ }
+}

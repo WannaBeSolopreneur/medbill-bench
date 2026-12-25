@@ -1,0 +1,176 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+   ],
+   "codes": [
+    "99284-25",
+    "1",
+    "205.24",
+    "1",
+    "80053",
+    "1"
+   ],
+   "overcharge_usd": 350.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a CO-45 write-off of $350.00 for the ER visit, which was not previously posted to the patient balance. The patient owes $1,691.80 after the insurance payment."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "codes": [
+    "99284",
+    "205.24",
+    "80053",
+    "74177",
+    "36415",
+    "G0378"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB charges the patient coinsurance and copays that exceed the in-network cost sharing allowed by the plan, despite the patient having met their out-of-pocket maximum. The patient owes $330.01."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bill charges a Level 4 ER visit (99284-25), which is higher than the patient describes as a simple stomach pain and fever. A more detailed explanation of the patient's symptoms is needed to confirm this."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "002",
+    "003"
+   ],
+   "codes": [
+    "205.24",
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bill and the physician bill both charge for the same piperacillin-tazo IV bag (205.24) and comprehensive metabolic panel (80053). This is a duplicate charge."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "004",
+    "006"
+   ],
+   "codes": [
+    "74177",
+    "G0378"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Both the CT scan (74177) and observation/treatment (G0378) lines have modifier 59 applied, indicating a single site/service. This is likely an abuse of the modifier to bypass NCCI edits."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "004",
+    "006"
+   ],
+   "codes": [
+    "74177",
+    "G0378"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The CT scan (74177) and observation/treatment (G0378) lines are billed together without a valid bypass (modifier 59). Indicator 1 should not be bypassed without a valid modifier."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "003",
+    "006"
+   ],
+   "codes": [
+    "80053",
+    "G0378"
+   ],
+   "overcharge_usd": 89.85,
+   "medicare_rate": null,
+   "explanation": "The comprehensive metabolic panel (80053) and observation/treatment (G0378) have units exceeding the CMS MUE limits. The excess units are 89.85."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "002"
+   ],
+   "codes": [
+    "205.24"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The piperacillin-tazo IV bag (205.24) is billed twice on the hospital bill."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The ER visit charge of $1,401.21 is 5x or more of the Medicare rate, considering the patient is uninsured. This is a high markup."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill charges for a hospitalist visit (99222) at an in-network facility, but the EOB indicates the provider is out-of-network. This violates the No Surprises Act."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit. Based on the 2026 HHS poverty guidelines, the patient is eligible for charity care. The amount forgiven is $1,691.80."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 330.01
+ }
+}

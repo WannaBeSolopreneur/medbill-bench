@@ -1,0 +1,55 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "Line 006 bills 2 units of initial IV push (CPT 96374), which has a CMS outpatient hospital MUE limit of 1 unit per day (a second IV push drug should be billed with add-on code 96375); 1 excess unit at $796.61/unit is an overcharge of $796.61."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "Line 004 (CPT 99284, ER Visit Level 4) is billed at $2,203.59 on a self-pay bill, which is 5.17x the Medicare OPPS Addendum B rate of $426.30."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "Southern Ohio Medical Center is a voluntary non-profit hospital (501(r)), and the uninsured patient's household income of $67,500 for a family of 3 is 247.1% of the 2026 FPL ($27,320), qualifying for 100% free care under the hospital's policy (free care up to 250% FPL), forgiving the entire $3,109.06 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

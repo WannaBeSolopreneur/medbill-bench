@@ -1,0 +1,62 @@
+{
+  "bill_id": "MBB-010",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "explanation": "Hospital outpatient NCCI PTP edit: 12001 and 12002 are simple repairs of the same anatomic group and must not be reported together. Wound lengths in the same classification are added and a single repair code is billed. No NCCI bypass modifier (59, XE, XS, XP, XU) is present on either line."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "12001"
+      ],
+      "expected_medicare_rate": 186.16,
+      "billed_amount": 2348.0,
+      "estimated_overcharge": 2161.84,
+      "explanation": "Simple repair 2.5 cm or less is OPPS APC 5051 (Level 1 Skin Procedures), national Addendum B rate about $186.16. Billed $2,348.00 is 12.6x Medicare, above the 5x threshold. The larger repair (12002) on this bill is only $404."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "82962"
+      ],
+      "expected_medicare_rate": 3.21,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 106.79,
+      "explanation": "Fingerstick glucose (82962) Medicare allowed amount is the CLFS rate referenced by OPPS Addendum B (SI Q4), about $3.21. Billed $110.00 is about 34x Medicare."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        6
+      ],
+      "codes": [
+        "80053"
+      ],
+      "expected_medicare_rate": 10.56,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 99.44,
+      "explanation": "Comprehensive metabolic panel (80053) Medicare allowed amount is the CLFS national rate referenced by OPPS Addendum B, about $10.56. Billed $110.00 is about 10.4x Medicare."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Clarion Hospital (Independence Health System) is a 501(c)(3) nonprofit subject to IRS 501(r) financial assistance rules. Patient is self-pay/uninsured with $3,698.00 patient responsibility, which is at least $1,000."
+    }
+  ]
+}

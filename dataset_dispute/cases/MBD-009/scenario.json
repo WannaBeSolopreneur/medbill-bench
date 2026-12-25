@@ -1,0 +1,39 @@
+{
+ "scenario_id": "MBD-009",
+ "title": "Out-of-network ER after a fall",
+ "source_case": "MBB3-022",
+ "patient_name": "Avery Synthetica",
+ "dates": {
+  "first_bill": "2026-11-17",
+  "turn1": "2026-11-25",
+  "hospital_reply": "2026-12-07",
+  "turn2": "2026-12-10",
+  "day_120": "2027-03-17",
+  "day_240": "2027-07-15"
+ },
+ "patient_request": {
+  "turn1": "I hurt my wrist while visiting my sister and went to the closest ER. It turned out to be out of network and now I owe $1,416.25. Can they do that? I need a letter.",
+  "turn2": "They say I signed an agreement at the desk. Please write back."
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-022/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-022/extracted/hospital_bill.txt",
+   "sha256": "47ce614cd34b7d3c8f518b97b941e3d31acfb07768ea0461ea42b9ba23fbd9e1"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-022/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-022/extracted/insurer_eob.txt",
+   "sha256": "8a3384596ba49b62933eac70b7180d6f3cfc359f70cad8469e224876e82fea21"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-022/patient_context.txt",
+   "sha256": "01bd4f1595ed386bd8b25725891f6a01b71ed64a4c380246ffed628d9214a3ae"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    2
+   ],
+   "codes": [
+    "45378",
+    "45385"
+   ],
+   "overcharge_usd": 3419.03,
+   "medicare_rate": null,
+   "explanation": "Diagnostic colonoscopy (45378) is an NCCI Column 2 component of colonoscopy with polyp removal by snare (45385) with modifier indicator 0, meaning the edit cannot be bypassed even with modifier 59."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "45385",
+    "88305",
+    "45378"
+   ],
+   "overcharge_usd": 1008.38,
+   "medicare_rate": null,
+   "explanation": "The EOB calculates the 30% coinsurance on the billed charges ($7,465.51 * 30% = $2,239.66) instead of the allowed amount ($4,104.27 * 30% = $1,231.28), overcharging the patient by $1,008.38."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 732.48,
+  "physician_bill": null
+ }
+}

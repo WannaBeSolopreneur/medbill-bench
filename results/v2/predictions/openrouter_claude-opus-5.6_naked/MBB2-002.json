@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed ER level 4 (99284) for a 30-minute visit for simple contact dermatitis. The patient describes only a brief look and a steroid cream, and the bill shows no tests, imaging or procedures. This supports a low-level visit (about 99282, at most 99283). The ER doctor billed only 99283."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55,
+   "medicare_rate": null,
+   "explanation": "99283 was billed with 2 units for a single ER visit. The practitioner MUE is 1 per date, so 1 unit is excess: $381.10 / 2 = $190.55."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": 108.69
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "Only $300 of the $3,000 deductible remained ($2,700 already met), but the EOB applied $900 on the hospital claim. Recomputed patient share on the EOB allowed amounts is $608.60 versus $1,028.60 printed; the OOP accumulator after ($3,308.60) matches $608.60."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "ER level 5 (99285) for lightheadedness after a skipped meal, a finger-stick glucose, an EKG, orange juice, and discharge in about an hour. The physician billed 99283 for the same visit."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital billed EKG tracing only (93005). The physician billed global 93000 (tracing plus interpretation) instead of interpretation-only 93010."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

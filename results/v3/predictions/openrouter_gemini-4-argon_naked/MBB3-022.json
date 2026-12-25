@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "Under the No Surprises Act, emergency services at an out-of-network hospital must be billed at in-network cost-sharing rates (30% coinsurance after the already-met deductible = $349.42 on the $1,164.74 allowed amount) with no balance billing, rather than $1,416.25."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

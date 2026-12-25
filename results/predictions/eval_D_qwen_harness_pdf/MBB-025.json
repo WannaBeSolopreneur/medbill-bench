@@ -1,0 +1,131 @@
+{
+  "bill_id": "MBB-025",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 52.0,
+      "estimated_overcharge": 26.0,
+      "explanation": "Code 93000 appears on 2 lines (2, 3) for the same date of service 2027-03-12 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $26.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-03-12",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge"
+  ],
+  "total_estimated_overcharge": 26.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-025",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "140294",
+    "hospital_name": "DEACONESS ILLINOIS CROSSROADS",
+    "state": "IL",
+    "zip_code": "62864",
+    "locality_name": null,
+    "pfs_setting": "nonfacility",
+    "service_date": "2027-03-12",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 185.4,
+    "out_of_network_balance_billed": false,
+    "stated_total": 618.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99204",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 566.0,
+        "line_total": 566.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "93000",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 26.0,
+        "line_total": 26.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "93000",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 26.0,
+        "line_total": 26.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier NEW PATIENT OFFICE VISIT, MODERATE LEVEL not printed on the bill",
+        "line 2: dropped modifier ELECTROCARDIOGRAM WITH INTERPRETATION not printed on the bill",
+        "line 3: dropped modifier ELECTROCARDIOGRAM WITH INTERPRETATION not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "cms1500",
+    "good_faith_estimate": null,
+    "hospital_name": "Deaconess Illinois Crossroads",
+    "line_items": [
+      {
+        "hcpcs": "99204",
+        "line_total": 566,
+        "modifier": "New patient office visit, moderate level",
+        "revenue_code": null,
+        "unit_price": 566,
+        "units": 1
+      },
+      {
+        "hcpcs": "93000",
+        "line_total": 26,
+        "modifier": "Electrocardiogram with interpretation",
+        "revenue_code": null,
+        "unit_price": 26,
+        "units": 1
+      },
+      {
+        "hcpcs": "93000",
+        "line_total": 26,
+        "modifier": "Electrocardiogram with interpretation",
+        "revenue_code": null,
+        "unit_price": 26,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "03/12/2027",
+    "state": "IL",
+    "stated_total": 618,
+    "zip_code": "62864"
+  },
+  "llm_seconds": 14.03,
+  "usage": {
+    "prompt_tokens": 778,
+    "completion_tokens": 258,
+    "total_tokens": 1036
+  },
+  "used_parser_fallback": false
+}

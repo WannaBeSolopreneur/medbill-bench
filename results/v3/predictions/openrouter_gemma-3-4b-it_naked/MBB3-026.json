@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002"
+   ],
+   "codes": [
+    "70551",
+    "0250"
+   ],
+   "overcharge_usd": 450.0,
+   "medicare_rate": null,
+   "explanation": "MRI charge of $1,411.55 is 5x the Medicare rate for a brain MRI. The Good Faith Estimate is $1,043.56."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002"
+   ],
+   "codes": [
+    "70551",
+    "0250"
+   ],
+   "overcharge_usd": 458.55,
+   "medicare_rate": null,
+   "explanation": "The bill is $1,498.11, while the Good Faith Estimate is $1,043.56. This is a significant overcharge for an uninsured patient."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56
+ }
+}

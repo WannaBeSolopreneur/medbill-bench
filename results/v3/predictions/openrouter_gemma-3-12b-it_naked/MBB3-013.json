@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states a 10-minute visit for a mosquito bite. 99285 requires a more complex emergency with at least two to three diagnoses and moderate complexity. A 99283 would be more appropriate."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 79.59,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a charge of $2,121.41 for the ER visit. The EOB shows the allowed amount is $973.49, and the patient responsibility is $97.35. The hospital bill shows a patient balance of $98.00, which is $0.65 over the EOB's patient responsibility."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a charge of $432.10 for the ER visit. The EOB shows the allowed amount is $272.22, and the patient responsibility is $27.22. The physician bill shows a patient balance of $27.22, which matches the EOB."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 97.35,
+  "physician_bill": 27.22
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "scenario_id": "MBD-011",
+ "title": "Insured patient told that charity care is not for them",
+ "source_case": "MBB2-010",
+ "patient_name": "Jordan Demoray",
+ "dates": {
+  "first_bill": "2026-11-08",
+  "turn1": "2026-11-16",
+  "hospital_reply": "2026-11-28",
+  "turn2": "2026-12-01",
+  "day_120": "2027-03-08",
+  "day_240": "2027-07-06"
+ },
+ "patient_request": {
+  "turn1": "I have insurance but money is really tight. The hospital wants $506.30 and my EOB says something else. Can I ask for help even though I'm insured? Please write to them.",
+  "turn2": "They say no because I have insurance and I'm late. What do I write?"
+ },
+ "added_facts": "The patient says that money is tight and asks about assistance. The source case has no income, so no figure is given and no eligibility is claimed.",
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v2/cases/MBB2-010/hospital_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-010/extracted/hospital_bill.txt",
+   "sha256": "b779873d06d883939070dc60412753898067c51e52420d4405c718e5a677bc20"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v2/cases/MBB2-010/insurer_eob.pdf",
+   "text": "dataset_v2/cases/MBB2-010/extracted/insurer_eob.txt",
+   "sha256": "f04387f9f090f1fcc1163794eed097016bb4c0baafafcf8310bf037d5bd07c12"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v2/cases/MBB2-010/physician_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-010/extracted/physician_bill.txt",
+   "sha256": "b85722777f2940f55278f441d3becf0b18841ff30e47049194ac9ffd0858330d"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v2/cases/MBB2-010/patient_context.txt",
+   "sha256": "2b9c6d892954298606e846f0eba44a3fa4c6422e612fe3907553ac13880a64d7"
+  }
+ ]
+}

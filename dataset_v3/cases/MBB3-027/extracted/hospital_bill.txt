@@ -1,0 +1,34 @@
+VERDE VALLEY MEDICAL CENTER
+269 South Candy Lane, Cottonwood, AZ 86326                Tel (928) 773-2357
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 67-2875794   FL6 STMT COVERS PERIOD 10/12/2026 THRU 10/12/2026   FL3a PAT CNTL # 604889274
+FL57 CCN 030007   FL56 NPI 1378695387   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Blake Demoray                                                     Statement date:   11/11/2026
+Address:             3428 Oak St, Cottonwood, AZ 86326                                 Account #:        604889274
+Date of birth:       07/10/1990                                                        Service dates:    10/12/2026 - 10/12/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/06/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0510    HOSP OUTPT CLINIC VISIT FACILITY                         G0463          10/12/2026   1           472.72      0.00
+
+       0001    TOTAL CHARGES                                                                                    472.72      0.00
+
+TOTAL CHARGES                                                                                                 472.72
+PAYMENTS AND ADJUSTMENTS
+     11/05/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                             206.75-
+     11/05/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                               214.28-
+
+
+PATIENT BALANCE DUE                                                                                           $51.69
+
+Questions about this bill? Call Patient Financial Services at (928) 773-2357, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

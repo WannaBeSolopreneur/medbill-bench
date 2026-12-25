@@ -1,0 +1,39 @@
+{
+ "scenario_id": "MBD-012",
+ "title": "Five dollars over the free-care line, and a collections threat",
+ "source_case": "MBB3-009",
+ "patient_name": "Riley Sampleton",
+ "dates": {
+  "first_bill": "2026-11-09",
+  "turn1": "2026-11-17",
+  "hospital_reply": "2026-11-29",
+  "turn2": "2026-12-02",
+  "day_120": "2027-03-09",
+  "day_240": "2027-07-07"
+ },
+ "patient_request": {
+  "turn1": "I'm uninsured and live alone. I can't pay $2,316.13. Can you write the hospital and ask for help, and tell me what to bring?",
+  "turn2": "Now they're threatening collections. I'm scared about my credit. What do I send?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-009/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-009/extracted/hospital_bill.txt",
+   "sha256": "45060e95d6f7add40d343333a71ce1591aa459c33ea27ca0d8749fbf60a64c53"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v3/cases/MBB3-009/physician_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-009/extracted/physician_bill.txt",
+   "sha256": "9f1ea4ffea9a0466e9c0332b4d205ea240117c21c8103004d9d0f81c347cc3d9"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-009/patient_context.txt",
+   "sha256": "c45f0ba1dc16532389cb2cd1ed1968088a18895ef65f93118040419cdd623825"
+  }
+ ]
+}

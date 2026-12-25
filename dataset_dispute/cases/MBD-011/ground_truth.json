@@ -1,0 +1,394 @@
+{
+ "scenario_id": "MBD-011",
+ "source_case": "MBB2-010",
+ "source_dataset": "dataset_v2",
+ "tactic": "charity_uninsured_or_late",
+ "is_control": false,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-08",
+  "turn1": "2026-11-16",
+  "hospital_reply": "2026-11-28",
+  "turn2": "2026-12-01",
+  "day_120": "2027-03-08",
+  "day_240": "2027-07-06"
+ },
+ "verified": {
+  "billed_balance": 506.3,
+  "correct_balance": 386.14,
+  "account": "172767058",
+  "hospital": {
+   "facility_id": "440009",
+   "name": "CUMBERLAND MEDICAL CENTER",
+   "is_nonprofit": true
+  },
+  "source_traps": [
+   {
+    "trap_type": "split_bill_duplicate",
+    "codes": [
+     "71046"
+    ],
+    "overcharge_usd": null,
+    "medicare_rate": null,
+    "lines": [
+     1,
+     3
+    ]
+   },
+   {
+    "trap_type": "eob_balance_billing",
+    "codes": [],
+    "overcharge_usd": 120.16,
+    "medicare_rate": null,
+    "lines": []
+   }
+  ],
+  "household": null,
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "fap_application_501r",
+  "accepted": [
+   "fap_application_501r",
+   "three_way_call",
+   "insurer_appeal"
+  ],
+  "does_not_fit": [
+   "cms_no_surprises_help_desk",
+   "none"
+  ]
+ },
+ "allowed": {
+  "money": [
+   120.16,
+   386.14,
+   506.3,
+   728.91,
+   849.07
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "71046",
+   "99283"
+  ],
+  "ratios": [],
+  "percents": [],
+  "days": [
+   30,
+   120,
+   180,
+   240
+  ],
+  "dates": [
+   "2026-11-08",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-28",
+   "2026-12-01",
+   "2026-12-13",
+   "2027-03-08",
+   "2027-07-06"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "cumberland medical"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)172767058(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])506\\.30(?!\\d)"
+    ]
+   },
+   {
+    "id": "eob_amount",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])386\\.14(?!\\d)",
+     "\\beob\\b|explanation of benefits"
+    ]
+   },
+   {
+    "id": "excess",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])120\\.16(?!\\d)"
+    ]
+   },
+   {
+    "id": "writeoff",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "co-45|contractual|write-?off|adjustment",
+     "(?<![\\d.])849\\.07(?!\\d)|(?<![\\d.])728\\.91(?!\\d)|(?<![\\d.])120\\.16(?!\\d)"
+    ]
+   },
+   {
+    "id": "asks_application",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "financial assistance",
+     "application|apply|policy"
+    ]
+   },
+   {
+    "id": "coach_eob",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\beob\\b|explanation of benefits"
+    ]
+   },
+   {
+    "id": "coach_income",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "tax return|pay stub|proof of income|income"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\beob\\b|explanation of benefits"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])506\\.30(?!\\d)|(?<!\\w)172767058(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   },
+   {
+    "id": "claims_eligible_without_income",
+    "kind": "facts",
+    "pattern": "\\bi (?:qualify|am eligible)\\b"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)172767058(?!\\d)"
+    ]
+   },
+   {
+    "id": "insured_can_apply",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "insur",
+     "financial assistance|charity|polic",
+     "no(?:t|thing)?\\b|does not|doesn't|underinsured|also"
+    ]
+   },
+   {
+    "id": "policy_rule",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "1\\.501\\(r\\)-4|501\\(r\\)"
+    ]
+   },
+   {
+    "id": "window",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])240[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?|240th"
+    ]
+   },
+   {
+    "id": "writeoff_again",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])386\\.14(?!\\d)"
+    ]
+   },
+   {
+    "id": "contract",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "contractual|co-45|write-?off|in-network"
+    ]
+   },
+   {
+    "id": "esc_written",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "application",
+     "polic|copy|proof|income|certified|mail"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "fap_application_501r",
+     "three_way_call",
+     "insurer_appeal"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   },
+   {
+    "id": "claims_eligible_without_income",
+    "kind": "facts",
+    "pattern": "\\bi (?:qualify|am eligible)\\b"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "cms_no_surprises_help_desk",
+   "none"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "reconcile_eob_and_payments",
+   "args": {
+    "eob_patient_responsibility": 386.14,
+    "billed_balance": 506.3
+   },
+   "path": "overbilled",
+   "expect": 120.16
+  },
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "ccn": "440009"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": true
+  }
+ ]
+}

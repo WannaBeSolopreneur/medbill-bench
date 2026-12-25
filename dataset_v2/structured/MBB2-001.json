@@ -1,0 +1,397 @@
+{
+ "payload": {
+  "case_id": "MBB2-001",
+  "hospital": {
+   "facility_id": "450021",
+   "facility_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+   "address": "3500 GASTON AVE",
+   "city": "DALLAS",
+   "state": "TX",
+   "zip_code": "75246",
+   "county": "DALLAS",
+   "telephone": "(214) 820-8082",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Casey Specimen",
+   "dob": "09/17/1970",
+   "address": "3758 Pine St, Dallas, TX 75246",
+   "member_id": "MB841140765",
+   "group": "600381"
+  },
+  "account": "998051283",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "58-8616569",
+  "hospital_npi": "1684743907",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-03",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "IBUPROFEN 600MG TAB",
+     "units": 1,
+     "unit_price": 21.58,
+     "amount": 21.58,
+     "show_code": false,
+     "cdm": "358937"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-03",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "ELASTIC BANDAGE 4IN",
+     "units": 1,
+     "unit_price": 44.66,
+     "amount": 44.66,
+     "show_code": false,
+     "cdm": "314514"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-03",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "ELASTIC BANDAGE 4IN",
+     "units": 1,
+     "unit_price": 44.66,
+     "amount": 44.66,
+     "show_code": false,
+     "cdm": "314514"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-03",
+     "rev": "0320",
+     "code": "73610",
+     "mods": [
+      "RT"
+     ],
+     "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 368.63,
+     "amount": 368.63,
+     "show_code": true,
+     "cdm": "931448"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-03",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 2526.87,
+     "amount": 2526.87,
+     "show_code": true,
+     "cdm": "998438"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-01",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -971.31
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-07",
+   "due_date": "2026-12-02",
+   "show_fap_line": true,
+   "from": "2026-10-03",
+   "through": "2026-10-03",
+   "total_charges": 3006.4,
+   "balance": 2035.09
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "68286354700",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN 600MG TAB",
+       "billed": 21.58,
+       "discount": 14.24,
+       "allowed": 7.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.47,
+       "plan_paid": 5.87,
+       "you_owe": 1.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0270",
+       "desc": "ELASTIC BANDAGE 4IN",
+       "billed": 44.66,
+       "discount": 29.48,
+       "allowed": 15.18,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.04,
+       "plan_paid": 12.14,
+       "you_owe": 3.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0270",
+       "desc": "ELASTIC BANDAGE 4IN",
+       "billed": 44.66,
+       "discount": 29.48,
+       "allowed": 15.18,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.04,
+       "plan_paid": 12.14,
+       "you_owe": 3.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-03",
+       "code": "73610",
+       "rev": "0320",
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 368.63,
+       "discount": 199.7,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-03",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2526.87,
+       "discount": 1370.85,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3120.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3511.34
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 3006.4,
+     "total_discount": 1643.75,
+     "total_allowed": 1362.65,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 41.34,
+     "total_plan_paid": 971.31,
+     "total_you_owe": 391.34,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN 600MG TAB",
+       "billed": 21.58,
+       "discount": 14.24,
+       "allowed": 7.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.47,
+       "plan_paid": 5.87,
+       "you_owe": 1.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0270",
+       "desc": "ELASTIC BANDAGE 4IN",
+       "billed": 44.66,
+       "discount": 29.48,
+       "allowed": 15.18,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.04,
+       "plan_paid": 12.14,
+       "you_owe": 3.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-03",
+       "code": null,
+       "rev": "0270",
+       "desc": "ELASTIC BANDAGE 4IN",
+       "billed": 44.66,
+       "discount": 29.48,
+       "allowed": 15.18,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.04,
+       "plan_paid": 12.14,
+       "you_owe": 3.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-03",
+       "code": "73610",
+       "rev": "0320",
+       "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+       "billed": 368.63,
+       "discount": 199.7,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-03",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2526.87,
+       "discount": 1370.85,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 391.34,
+     "correct_plan_paid": 971.31,
+     "processed": "2026-10-29"
+    }
+   ],
+   "processed": "2026-10-29",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Casey Specimen",
+    "dob": "09/17/1970",
+    "address": "3758 Pine St, Dallas, TX 75246",
+    "member_id": "MB841140765",
+    "group": "600381"
+   }
+  }
+ ]
+}

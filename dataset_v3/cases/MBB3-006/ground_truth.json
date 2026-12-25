@@ -1,0 +1,68 @@
+{
+  "case_id": "MBB3-006",
+  "title": "Deposit never credited",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "date_of_service": "2026-10-22",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "payment_receipt",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030006",
+    "name": "TUCSON MEDICAL CENTER",
+    "printed_name": "TUCSON MEDICAL CENTER",
+    "city": "TUCSON",
+    "state": "AZ",
+    "county": "PIMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-006-T1",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 150.0,
+      "medicare_rate": null,
+      "evidence": "The receipt shows a $150 deposit on this account. The statement lists no patient payment.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "deposit_not_credited",
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB18"
+  ],
+  "billed_balances": {
+    "hospital_bill": 309.99,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 159.99
+  },
+  "total_overcharge_usd": 150.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

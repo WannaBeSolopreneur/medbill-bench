@@ -1,0 +1,103 @@
+{
+  "case_id": "MBB2-039",
+  "title": "Self-pay shave + biopsy 59 same spot + duplicate path",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340008",
+    "name": "SCOTLAND MEMORIAL HOSPITAL",
+    "state": "NC",
+    "county": "SCOTLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 1,
+    "income": 66200,
+    "fpl_2026": 15960,
+    "fpl_pct": 414.8
+  },
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-039-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "11300",
+        "11102"
+      ],
+      "overcharge_usd": 1123.36,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 11300/11102, modifier indicator 1. The spot that was shaved off is the specimen, so a separate biopsy with 59 is not supported.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-039-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "codes": [
+        "88305"
+      ],
+      "overcharge_usd": 238.7,
+      "medicare_rate": null,
+      "evidence": "Tissue exam posted twice (the second dated three days later) for one specimen, no reversal.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-039-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Nonprofit, but income is 414.8% of the 2026 FPL, above 400%.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 2947.89,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1585.83
+  },
+  "total_overcharge_usd": 1362.06,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

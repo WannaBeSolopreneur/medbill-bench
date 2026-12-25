@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 3300.0,
+   "explanation": "Self-pay bill. Knee arthroscopy with meniscectomy (29881, OPPS APC 5113) is billed at $18,415.87. The Medicare OPPS rate is roughly $3,300 (approximate, recalled from memory and not looked up), so the charge is about 5.6x Medicare, above the 5x threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 20640.23,
+  "physician_bill": null
+ }
+}

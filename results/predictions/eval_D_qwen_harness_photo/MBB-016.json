@@ -1,0 +1,109 @@
+{
+  "bill_id": "MBB-016",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-016",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "100080",
+    "hospital_name": "HCA FLORIDA JFK HOSPITAL",
+    "state": "FL",
+    "zip_code": "33462",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-03-04",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 101.34,
+    "out_of_network_balance_billed": false,
+    "stated_total": 337.81,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 263.0,
+        "line_total": 263.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "93010",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 19.81,
+        "line_total": 19.81
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "96360",
+        "modifier": "XE",
+        "description": null,
+        "units": 1.0,
+        "unit_price": 55.0,
+        "line_total": 55.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier 59 not printed on the bill",
+        "line 2: dropped modifier 76 not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "cms1500",
+    "good_faith_estimate": null,
+    "hospital_name": "HcaFloridaJfkHospital",
+    "line_items": [
+      {
+        "hcpcs": "99283",
+        "line_total": 263.0,
+        "modifier": "59",
+        "revenue_code": null,
+        "unit_price": 263.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "93010",
+        "line_total": 19.81,
+        "modifier": "76",
+        "revenue_code": null,
+        "unit_price": 19.81,
+        "units": 1
+      },
+      {
+        "hcpcs": "96360",
+        "line_total": 55.0,
+        "modifier": "XE",
+        "revenue_code": null,
+        "unit_price": 55.0,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "2027-03-04",
+    "state": "FL",
+    "stated_total": 337.81,
+    "zip_code": "33462"
+  },
+  "llm_seconds": 14.12,
+  "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 263,
+    "total_tokens": 1050
+  },
+  "used_parser_fallback": false
+}

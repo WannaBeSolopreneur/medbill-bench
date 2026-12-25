@@ -1,0 +1,53 @@
+{
+  "bill_id": "MBB-029",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 127.23,
+      "explanation": "Billed about 17.4x the estimated Medicare rate of $7.77 for a CBC with differential."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "81003"
+      ],
+      "expected_medicare_rate": 2.25,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 132.75,
+      "explanation": "Billed about 60x the estimated Medicare rate of $2.25 for an automated dipstick urinalysis."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 205.0,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1452.0,
+      "explanation": "Billed about 8.1x the estimated Medicare OPPS facility rate of roughly $205 for first-hour IV hydration."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1313.85,
+      "estimated_overcharge": 1313.85,
+      "explanation": "The patient was balance billed $1,313.85 for an out-of-network emergency department visit. The No Surprises Act prohibits balance billing for emergency services; the patient owes only in-network cost sharing."
+    }
+  ]
+}

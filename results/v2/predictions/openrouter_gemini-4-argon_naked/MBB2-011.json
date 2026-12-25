@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "Line 6 bills 2 units of initial IV push (CPT 96374) on the same date of service, exceeding the CMS MUE limit of 1 unit per day/encounter (additional IV pushes of a different drug should be billed with add-on code 96375)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "Southern Ohio Medical Center is a non-profit 501(r) hospital. Under the 2026 HHS poverty guidelines, 250% FPL for a household of 3 ($27,320) is $68,300. The patient's household income of $67,500 is below 250% FPL, qualifying for 100% free care on the $3,109.06 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

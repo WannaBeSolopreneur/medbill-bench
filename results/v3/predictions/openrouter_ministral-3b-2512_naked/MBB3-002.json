@@ -1,0 +1,28 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "explanation": "Duplicate CT Head/Brain (No Contrast) billed twice (LN 5 and LN 6)"
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": null,
+   "codes": null,
+   "overcharge_usd": null,
+   "explanation": "Patient qualifies for charity care (household income $41,500 < 200% FPL for Wake Forest Baptist)"
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1741.02
+ }
+}

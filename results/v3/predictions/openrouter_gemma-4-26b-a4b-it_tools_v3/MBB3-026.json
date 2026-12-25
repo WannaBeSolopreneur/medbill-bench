@@ -1,0 +1,20 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "HOSPITAL_BILL",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": 454.55,
+   "explanation": "The billed charge for the MRI ($1,411.55) is $454.55 above the Good Faith Estimate ($957.00) provided for the service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56
+ }
+}

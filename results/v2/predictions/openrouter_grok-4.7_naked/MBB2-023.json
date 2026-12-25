@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "43235 is the column-2 code of an NCCI PTP pair with 43239 (modifier indicator 0). Diagnostic EGD is included in same-day EGD with biopsy and was billed with no bypass modifier."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital and Granite Pathology both billed 88305 in full. The pathologist should have billed only the professional component with modifier 26, not the global code."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

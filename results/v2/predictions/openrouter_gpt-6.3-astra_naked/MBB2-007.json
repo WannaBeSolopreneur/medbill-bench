@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 356.34,
+   "explanation": "The self-pay CT charge of $1,959.87 is 5.5 times the Medicare OPPS rate of $356.34."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    4
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null,
+   "explanation": "The facility billed $2,386.37 against its Good Faith Estimate of $1,929.04, exceeding the estimate by $457.33 and meeting the $400 dispute threshold. The increases were for the CT and contrast agent."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04,
+  "physician_bill": null
+ }
+}

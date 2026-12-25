@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12002"
+   ],
+   "overcharge_usd": 910.99,
+   "explanation": "The hospital bills for the laceration repair (12002), but the physician also bills for the same procedure (12002). The hospital should only bill the facility component (TC), and the physician should bill the professional component (26)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 838.15,
+   "explanation": "The hospital bills for the ER visit (99283), but the physician also bills for the same service (99283). The hospital should only bill the facility component (TC), and the physician should bill the professional component (26)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 265.64,
+  "physician_bill": 0.0
+ }
+}

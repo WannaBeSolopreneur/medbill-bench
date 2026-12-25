@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-006",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "0710",
+    "64483-LT",
+    "0250"
+   ],
+   "overcharge_usd": 309.99,
+   "explanation": "The hospital bills the patient $309.99 more than the latest EOB shows ($309.99 vs. $309.99 patient responsibility after insurance payments, but the EOB\u2019s patient responsibility is based on a CO-45 write-off not reflected in the bill. The pharmacy line (LN 3) is a CO-45 write-off not posted in the bill, and the recovery room (LN 1) and surgery (LN 2) lines exceed the allowed amounts by contractual adjustments not reflected in the bill\u2019s patient balance."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "0710"
+   ],
+   "overcharge_usd": 306.82,
+   "explanation": "The recovery room charge (LN 1) is billed at $464.88, but the EOB shows a CO-45 write-off of $306.82, implying the allowed amount was $158.06. The bill should only charge the patient the patient responsibility ($31.61) after insurance, not the full billed amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.61
+ }
+}

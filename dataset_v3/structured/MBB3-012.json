@@ -1,0 +1,109 @@
+{
+ "payload": {
+  "case_id": "MBB3-012",
+  "hospital": {
+   "facility_id": "360008",
+   "facility_name": "SOUTHERN OHIO MEDICAL CENTER",
+   "address": "1805 27TH STREET",
+   "city": "PORTSMOUTH",
+   "state": "OH",
+   "zip_code": "45662",
+   "county": "SCIOTO",
+   "telephone": "(740) 356-8435",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Other",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Drew Mockford",
+   "dob": "06/21/1982",
+   "address": "8992 Elm St, Portsmouth, OH 45662",
+   "member_id": "ZR358136464",
+   "group": "450885"
+  },
+  "account": "591548441",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "91-0990489",
+  "hospital_npi": "1195691640",
+  "setting_label": "Outpatient surgery",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-23",
+     "rev": "0360",
+     "code": "29881",
+     "mods": [
+      "RT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 18415.87,
+     "amount": 18415.87,
+     "show_code": true,
+     "cdm": "609308"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-23",
+     "rev": "0370",
+     "code": null,
+     "mods": [],
+     "desc": "ANESTHESIA GAS + SUPPLIES",
+     "units": 1,
+     "unit_price": 1186.4,
+     "amount": 1186.4,
+     "show_code": false,
+     "cdm": "624049"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-23",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 23.39,
+     "amount": 93.56,
+     "show_code": true,
+     "cdm": "209814"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-23",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 944.4,
+     "amount": 944.4,
+     "show_code": false,
+     "cdm": "816889"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "due_date": "2026-12-17",
+   "show_fap_line": true,
+   "from": "2026-10-23",
+   "through": "2026-10-23",
+   "total_charges": 20640.23,
+   "balance": 20640.23
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

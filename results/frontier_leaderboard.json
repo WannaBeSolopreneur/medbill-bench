@@ -1,0 +1,1021 @@
+{
+  "status": "complete",
+  "subset": "15-bill balanced subset (bills with phone photos): 11 trap bills + 4 clean controls, 22 planted traps",
+  "subset_bill_ids": [
+    "MBB-005",
+    "MBB-006",
+    "MBB-008",
+    "MBB-010",
+    "MBB-016",
+    "MBB-022",
+    "MBB-023",
+    "MBB-025",
+    "MBB-029",
+    "MBB-035",
+    "MBB-038",
+    "MBB-039",
+    "MBB-040",
+    "MBB-043",
+    "MBB-050"
+  ],
+  "input": "PDF text from pdftotext -layout only. No bills_json or ground_truth read during inference. No tools or web search.",
+  "modes": {
+    "naked": "model audits from model knowledge with the exact SCHEMA.md trap definitions",
+    "harness": "model extracts structured bill JSON, light coercion + CMS hospital table lookup, then deterministic auditor.py against cms_reference.db and nsa_501r_rules.json. No deterministic parser repair or fallback."
+  },
+  "spend": {
+    "saved_run_cost_usd": 3.92574,
+    "account_balance_delta_usd": 5.26104,
+    "lost_to_first_attempt_usd": 1.3353,
+    "note": "The first launch hit a SQLite thread error in the harness step after the API had answered, so those paid harness responses were lost and re-called. Account usage went from $49.7803 to $55.0413."
+  },
+  "leaderboard": [
+    {
+      "model": "anthropic/claude-opus-5.6 (OpenRouter)",
+      "mode": "naked",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 22,
+      "fp": 8,
+      "fn": 0,
+      "precision": 0.7333,
+      "recall": 1.0,
+      "f1": 0.8462,
+      "bills_exact_match": 11,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 0.3333,
+      "medicare_rate": "1/3",
+      "avg_latency_seconds": 9.49,
+      "cost_usd": 0.413748,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5455
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_claude-opus-5.6_naked.json",
+      "prompt_tokens": 32507,
+      "completion_tokens": 14186,
+      "reasoning_tokens": 9026,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "anthropic/claude-opus-5.6 (OpenRouter)",
+      "mode": "harness",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "bills_exact_match": 15,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 3.58,
+      "cost_usd": 0.195608,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_claude-opus-5.6_harness.json",
+      "prompt_tokens": 19367,
+      "completion_tokens": 5907,
+      "reasoning_tokens": 168,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "openai/gpt-6.3-astra (OpenRouter)",
+      "mode": "naked",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 20,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.9091,
+      "recall": 0.9091,
+      "f1": 0.9091,
+      "bills_exact_match": 11,
+      "clean_fpr": 0.25,
+      "clean_flagged": "1/4",
+      "medicare_rate_accuracy": 0.0,
+      "medicare_rate": "0/3",
+      "avg_latency_seconds": 8.81,
+      "cost_usd": 0.397136,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_gpt-6.3-astra_naked.json",
+      "prompt_tokens": 20622,
+      "completion_tokens": 5079,
+      "reasoning_tokens": 2343,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "openai/gpt-6.3-astra (OpenRouter)",
+      "mode": "harness",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "bills_exact_match": 15,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 5.41,
+      "cost_usd": 0.322976,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_gpt-6.3-astra_harness.json",
+      "prompt_tokens": 12432,
+      "completion_tokens": 5588,
+      "reasoning_tokens": 26,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "google/gemini-4-argon (OpenRouter)",
+      "mode": "naked",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 17,
+      "fp": 6,
+      "fn": 5,
+      "precision": 0.7391,
+      "recall": 0.7727,
+      "f1": 0.7556,
+      "bills_exact_match": 9,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 0.3333,
+      "medicare_rate": "1/3",
+      "avg_latency_seconds": 15.08,
+      "cost_usd": 0.368932,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.4,
+          "recall": 0.6667,
+          "f1": 0.5
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "extreme_markup": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.6667,
+          "recall": 0.4,
+          "f1": 0.5
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_gemini-4-argon_naked.json",
+      "prompt_tokens": 23733,
+      "completion_tokens": 13700,
+      "reasoning_tokens": 9845,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "google/gemini-4-argon (OpenRouter)",
+      "mode": "harness",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "bills_exact_match": 15,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 9.29,
+      "cost_usd": 0.225152,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_gemini-4-argon_harness.json",
+      "prompt_tokens": 14823,
+      "completion_tokens": 8293,
+      "reasoning_tokens": 1007,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "x-ai/grok-4.7 (OpenRouter)",
+      "mode": "naked",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 20,
+      "fp": 24,
+      "fn": 2,
+      "precision": 0.4545,
+      "recall": 0.9091,
+      "f1": 0.6061,
+      "bills_exact_match": 2,
+      "clean_fpr": 1.0,
+      "clean_flagged": "4/4",
+      "medicare_rate_accuracy": 0.3333,
+      "medicare_rate": "1/3",
+      "avg_latency_seconds": 387.03,
+      "cost_usd": 1.884912,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.15,
+          "recall": 1.0,
+          "f1": 0.2609
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6667
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_grok-4.7_naked.json",
+      "prompt_tokens": 40209,
+      "completion_tokens": 306541,
+      "reasoning_tokens": 301988,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "x-ai/grok-4.7 (OpenRouter)",
+      "mode": "harness",
+      "input": "PDF text (pdftotext -layout)",
+      "bills": 15,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "bills_exact_match": 15,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 10.32,
+      "cost_usd": 0.117276,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "results/eval_openrouter_grok-4.7_harness.json",
+      "prompt_tokens": 31629,
+      "completion_tokens": 15307,
+      "reasoning_tokens": 10967,
+      "json_parse_errors": 0,
+      "api_errors": 0,
+      "retries": 0
+    },
+    {
+      "model": "Grok 4.7 Cloud Agent (blind repo, model knowledge only)",
+      "mode": "naked",
+      "input": "PDF (agent read PDFs itself)",
+      "bills": 15,
+      "tp": 21,
+      "fp": 22,
+      "fn": 1,
+      "precision": 0.4884,
+      "recall": 0.9545,
+      "f1": 0.6462,
+      "bills_exact_match": 4,
+      "clean_fpr": 0.5,
+      "clean_flagged": "2/4",
+      "medicare_rate_accuracy": 0.0,
+      "medicare_rate": "0/3",
+      "avg_latency_seconds": null,
+      "cost_usd": 0.0,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.2,
+          "recall": 0.6667,
+          "f1": 0.3077
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 13,
+          "fn": 0,
+          "precision": 0.1875,
+          "recall": 1.0,
+          "f1": 0.3158
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "/tmp/slice_grok.json",
+      "note": "Same 15 bills graded from the earlier 50-bill Cloud Agent run. Full 50-bill F1 was 0.6432."
+    },
+    {
+      "model": "Qwen2.5-1.5B local (CPU)",
+      "mode": "naked",
+      "input": "PDF text",
+      "bills": 15,
+      "tp": 0,
+      "fp": 13,
+      "fn": 22,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "bills_exact_match": 0,
+      "clean_fpr": 1.0,
+      "clean_flagged": "4/4",
+      "medicare_rate_accuracy": 0.0,
+      "medicare_rate": "0/3",
+      "avg_latency_seconds": 21.93,
+      "cost_usd": 0.0,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ncci_unbundling": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "mue_violation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "extreme_markup": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "math_error": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "charity_care_eligible": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "eval_file": "/tmp/slice_qn.json"
+    },
+    {
+      "model": "Qwen2.5-1.5B local (CPU) + CMS harness",
+      "mode": "harness",
+      "input": "PDF text",
+      "bills": 15,
+      "tp": 20,
+      "fp": 4,
+      "fn": 2,
+      "precision": 0.8333,
+      "recall": 0.9091,
+      "f1": 0.8696,
+      "bills_exact_match": 12,
+      "clean_fpr": 0.25,
+      "clean_flagged": "1/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 20.5,
+      "cost_usd": 0.0,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.4,
+          "recall": 0.6667,
+          "f1": 0.5
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "/tmp/slice_qh.json",
+      "note": "Qwen harness normalization cross-checks lines against the deterministic text parser."
+    },
+    {
+      "model": "pdftotext + deterministic parser + CMS harness",
+      "mode": "harness",
+      "input": "PDF text",
+      "bills": 15,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "bills_exact_match": 15,
+      "clean_fpr": 0.0,
+      "clean_flagged": "0/4",
+      "medicare_rate_accuracy": 1.0,
+      "medicare_rate": "3/3",
+      "avg_latency_seconds": 0.033,
+      "cost_usd": 0.0,
+      "per_trap_type": {
+        "duplicate_charge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ncci_unbundling": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mue_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "extreme_markup": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "math_error": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "charity_care_eligible": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "nsa_gfe_violation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "eval_file": "/tmp/slice_detA.json",
+      "note": "Parser is tuned to the synthetic layouts."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "bill_id": "MBB-040",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1854.0,
+      "estimated_overcharge": null,
+      "explanation": "SAINT ANTHONY MEDICAL CENTER (CMS facility 140233) is listed by CMS as Voluntary non-profit - Church, and the patient balance is $1,197.26, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "140233",
+      "patient_balance": 1197.26,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible"
+  ],
+  "total_estimated_overcharge": 0.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-040",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "140233",
+    "hospital_name": "SAINT ANTHONY MEDICAL CENTER",
+    "state": "IL",
+    "zip_code": "61108",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-03-08",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1197.26,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1854.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 431.0,
+        "line_total": 431.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": null,
+        "units": 2.0,
+        "unit_price": 582.0,
+        "line_total": 1164.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 259.0,
+        "line_total": 259.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier XU not printed on the bill",
+        "line 2: dropped modifier XE not printed on the bill",
+        "line 3: dropped modifier XU not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "cms1500",
+    "good_faith_estimate": null,
+    "hospital_name": "Emergency Physicians of Saint Anthony Medical Center",
+    "line_items": [
+      {
+        "hcpcs": "99285",
+        "line_total": 431.0,
+        "modifier": "XU",
+        "revenue_code": null,
+        "unit_price": 431.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "74177",
+        "line_total": 1164.0,
+        "modifier": "XE",
+        "revenue_code": null,
+        "unit_price": 582.0,
+        "units": 2
+      },
+      {
+        "hcpcs": "70450",
+        "line_total": 259.0,
+        "modifier": "XU",
+        "revenue_code": null,
+        "unit_price": 259.0,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "03/08/2027",
+    "state": "IL",
+    "stated_total": 1854.0,
+    "zip_code": "61108"
+  },
+  "llm_seconds": 14.63,
+  "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 269,
+    "total_tokens": 1055
+  },
+  "used_parser_fallback": false
+}

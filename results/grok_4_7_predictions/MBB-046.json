@@ -1,0 +1,44 @@
+{
+  "bill_id": "MBB-046",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 152.23,
+      "explanation": "Line 2 85025 billed $160.00 (1 unit(s)), 20.59x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "81003"
+      ],
+      "expected_medicare_rate": 2.19,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 132.81,
+      "explanation": "Line 3 81003 billed $135.00 (1 unit(s)), 61.64x the Medicare OPPS facility allowed amount of $2.19 per unit."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Exceptional Community Hospital Lubbock is identified as a community nonprofit hospital subject to IRS 501(r); patient responsibility $1,212.69 (>= $1,000)."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Out-of-network emergency visit; patient is balance billed $1,212.69, prohibited by the No Surprises Act.",
+      "balance_billed": 1212.69
+    }
+  ]
+}

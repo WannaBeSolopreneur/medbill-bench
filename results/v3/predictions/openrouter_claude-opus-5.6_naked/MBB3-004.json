@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already bills the chest X-ray (71046, hospital line 03). The ER physician group bills the same X-ray globally, with no modifier 26, although only a professional read could be billed separately at POS 23."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 112.0,
+   "explanation": "The self-pay charge of $627.85 for 99284 is about 5.6x the Medicare PFS facility rate for Virginia. The rate of about $112 is an estimate from memory, not looked up."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

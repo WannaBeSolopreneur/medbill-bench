@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-019",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "87880"
+   ],
+   "overcharge_usd": 67.17,
+   "medicare_rate": null,
+   "explanation": "The hospital billed three rapid strep tests, exceeding the CMS outpatient hospital MUE of two units per day. One excess unit was charged at $67.17."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a level 5 emergency visit, but the reported earache and fever evaluation, throat swab, oral medications and discharge within an hour do not support high-complexity medical decision-making."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 261.36,
+  "physician_bill": null
+ }
+}

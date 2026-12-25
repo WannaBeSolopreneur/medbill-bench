@@ -1,0 +1,66 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were seen for an asthma attack and left after 3 hours, which is consistent with an ER visit level 4 (99284). However, given the brief visit and uncomplicated nature of the asthma attack, a level 3 (99283) would be more appropriate."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": 64.78,
+   "medicare_rate": null,
+   "explanation": "The chest X-ray (71046) was billed separately as a read (71046-26) and as part of the ER visit. The read should not be billed separately."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "99284",
+    "1",
+    "71046",
+    "71046-26",
+    "96372-59",
+    "96374"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is self-pay/uninsured. The ER visit is billed at $1,327.33, Methylprednisolone IV Dose at $58.64, Chest X-ray at $361.85, Chest X-ray read at $64.78, Injection IM/SUBQ at $257.83, and IV Push Single/Initial Drug at $728.08.  These charges appear to be significantly above Medicare rates.  A detailed review of the OPPS rates would be needed to confirm, but the overall balance is concerning."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2798.51,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit (CMS lists Rutherford Regional Medical Center as 501(r)). Assuming the patient's income is within the hospital's financial assistance limits (free care at or below 200% FPL), the patient may be eligible for charity care, potentially reducing or eliminating the $2,798.51 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1769.03
+ }
+}

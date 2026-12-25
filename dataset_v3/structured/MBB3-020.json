@@ -1,0 +1,361 @@
+{
+ "payload": {
+  "case_id": "MBB3-020",
+  "hospital": {
+   "facility_id": "450007",
+   "facility_name": "PETERSON REGIONAL MEDICAL CENTER",
+   "address": "551 HILL COUNTRY DRIVE",
+   "city": "KERRVILLE",
+   "state": "TX",
+   "zip_code": "78028",
+   "county": "KERR",
+   "telephone": "(830) 896-4200",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Morgan Testwood",
+   "dob": "11/23/1982",
+   "address": "5931 Elm St, Kerrville, TX 78028",
+   "member_id": "ZR291854924",
+   "group": "651513"
+  },
+  "account": "493389209",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "89-7306774",
+  "hospital_npi": "1031852826",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-05",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 260.75,
+     "amount": 260.75,
+     "show_code": true,
+     "cdm": "458125"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-05",
+     "rev": "0402",
+     "code": "76705",
+     "mods": [],
+     "desc": "US ABDOMEN LIMITED",
+     "units": 1,
+     "unit_price": 325.58,
+     "amount": 325.58,
+     "show_code": true,
+     "cdm": "235455"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-05",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1521.55,
+     "amount": 1521.55,
+     "show_code": true,
+     "cdm": "509129"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-05",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 36.46,
+     "amount": 36.46,
+     "show_code": true,
+     "cdm": "811076"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-31",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -459.97
+    },
+    {
+     "date": "2026-10-31",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -1030.37
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-05",
+   "through": "2026-10-05",
+   "total_charges": 2144.34,
+   "balance": 654.0
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": {
+   "payer": "Harborline Supplemental Benefits",
+   "plan": "Harborline Spouse Plan B",
+   "member_id": "HB50066804",
+   "processed": "2026-11-10",
+   "primary": "Prairie BlueCross Mutual",
+   "claim_no": "H840615936",
+   "doc": "hospital_bill",
+   "billed": 2144.34,
+   "primary_allowed": 1113.97,
+   "primary_paid": 459.97,
+   "primary_patient": 654.0,
+   "paid": 594.0,
+   "patient": 60.0
+  }
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "PETERSON REGIONAL MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "60982497769",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-05",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 260.75,
+       "discount": 172.09,
+       "allowed": 88.66,
+       "not_covered": 0.0,
+       "deductible": 88.66,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 88.66,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-05",
+       "code": "76705",
+       "rev": "0402",
+       "desc": "US ABDOMEN LIMITED",
+       "billed": 325.58,
+       "discount": 122.64,
+       "allowed": 202.94,
+       "not_covered": 0.0,
+       "deductible": 202.94,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 202.94,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-05",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1521.55,
+       "discount": 711.58,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-05",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 36.46,
+       "discount": 24.06,
+       "allowed": 12.4,
+       "not_covered": 0.0,
+       "deductible": 12.4,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.4,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 700.0,
+      "oop_met": 700.0
+     },
+     "ytd_after": {
+      "ded_met": 1004.0,
+      "oop_met": 1354.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2144.34,
+     "total_discount": 1030.37,
+     "total_allowed": 1113.97,
+     "total_not_covered": 0.0,
+     "total_deductible": 304.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 459.97,
+     "total_you_owe": 654.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-05",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 260.75,
+       "discount": 172.09,
+       "allowed": 88.66,
+       "not_covered": 0.0,
+       "deductible": 88.66,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 88.66,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-05",
+       "code": "76705",
+       "rev": "0402",
+       "desc": "US ABDOMEN LIMITED",
+       "billed": 325.58,
+       "discount": 122.64,
+       "allowed": 202.94,
+       "not_covered": 0.0,
+       "deductible": 202.94,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 202.94,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-05",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1521.55,
+       "discount": 711.58,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-05",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 36.46,
+       "discount": 24.06,
+       "allowed": 12.4,
+       "not_covered": 0.0,
+       "deductible": 12.4,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.4,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 654.0,
+     "correct_plan_paid": 459.97,
+     "processed": "2026-10-28"
+    }
+   ],
+   "processed": "2026-10-28",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Morgan Testwood",
+    "dob": "11/23/1982",
+    "address": "5931 Elm St, Kerrville, TX 78028",
+    "member_id": "ZR291854924",
+    "group": "651513"
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "10",
+    "11"
+   ],
+   "codes": [
+    "99283",
+    "87804",
+    "38.14",
+    "71046"
+   ],
+   "overcharge_usd": 209.31,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient owes $209.31, but the hospital bill is $1,385.05. The patient has paid $75 and the insurance has paid $488.37 and $687.37. The balance due should be $134.31."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "10",
+    "11"
+   ],
+   "codes": [
+    "99283",
+    "87804",
+    "38.14",
+    "71046"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient's coinsurance is 146.42 on the ER visit, lab, pharmacy and x-ray. The patient's coinsurance should be calculated based on the allowed amount after the deductible, not the billed amount. The EOB shows the patient has met their deductible."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "4",
+    "5"
+   ],
+   "codes": [
+    "71046-26",
+    "71046"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The X-ray codes (71046) have a modifier 26, indicating a read. The bill should only show the professional component of the read, not the technical component. The bill should be split into two lines: one for the professional component (71046) and one for the technical component (71046-26)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The ER visit (99283) was billed to an in-network facility. The bill should be compared to the in-network cost sharing on the EOB to ensure the bill does not exceed that amount. The EOB shows the patient's cost sharing for this service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 134.31,
+  "physician_bill": null
+ }
+}

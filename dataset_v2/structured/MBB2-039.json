@@ -1,0 +1,120 @@
+{
+ "payload": {
+  "case_id": "MBB2-039",
+  "hospital": {
+   "facility_id": "340008",
+   "facility_name": "SCOTLAND MEMORIAL HOSPITAL",
+   "address": "500 LAUCHWOOD DR",
+   "city": "LAURINBURG",
+   "state": "NC",
+   "zip_code": "28352",
+   "county": "SCOTLAND",
+   "telephone": "(910) 291-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Reese Testwood",
+   "dob": "05/15/1989",
+   "address": "1793 Elm St, Laurinburg, NC 28352",
+   "member_id": "KW132656491",
+   "group": "270983"
+  },
+  "account": "709642412",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "35-9063463",
+  "hospital_npi": "1012166632",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-23",
+     "rev": "0510",
+     "code": "11300",
+     "mods": [],
+     "desc": "SHAVE SKIN LESION TRUNK/ARM/LEG",
+     "units": 1,
+     "unit_price": 1278.69,
+     "amount": 1278.69,
+     "show_code": true,
+     "cdm": "639143"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-23",
+     "rev": "0510",
+     "code": "11102",
+     "mods": [
+      "59"
+     ],
+     "desc": "SKIN BX TANGENTIAL 1ST LESION",
+     "units": 1,
+     "unit_price": 1123.36,
+     "amount": 1123.36,
+     "show_code": true,
+     "cdm": "371742"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-23",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LIDOCAINE 1% 10ML",
+     "units": 1,
+     "unit_price": 68.44,
+     "amount": 68.44,
+     "show_code": false,
+     "cdm": "784481"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-23",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 238.7,
+     "amount": 238.7,
+     "show_code": true,
+     "cdm": "659365"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-26",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 238.7,
+     "amount": 238.7,
+     "show_code": true,
+     "cdm": "659365"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "due_date": "2026-12-17",
+   "show_fap_line": true,
+   "from": "2026-10-23",
+   "through": "2026-10-23",
+   "total_charges": 2947.89,
+   "balance": 2947.89
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

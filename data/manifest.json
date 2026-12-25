@@ -1,0 +1,228 @@
+{
+  "project": "MedBill Bench",
+  "artifact": "data/cms_reference.db",
+  "built_at": "2026-12-24T17:11:13-06:00",
+  "db_sha256": "d07cca1de4f9c2c9e852d990c0da65989e93116a5aefa6c41f00d61064881bc4",
+  "db_bytes": 696446976,
+  "licensing": {
+    "rule": "AMA owns CPT descriptive text. No CPT descriptions, short descriptors, or edit rationales are stored in cms_reference.db.",
+    "ncci_ptp_clickwrap": "CMS links the full NCCI PTP files and OPPS Addendum B through an AMA CPT end user clickwrap that limits use to CMS programs, internal organizational use, and bars commercial use, derivative works and transfer. The files were downloaded from their direct public cms.gov URLs. Review AMA licensing before redistributing NCCI PTP or OPPS data in an open-source release."
+  },
+  "sources": {
+    "pfs_rvu27a": {
+      "file": "rvu27a-updated-12-17-2026.zip",
+      "url": "https://www.cms.gov/files/zip/rvu27a-updated-12-17-2026.zip",
+      "landing_page": "https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files/rvu27a",
+      "dataset": "Medicare Physician Fee Schedule Relative Value File RVU27A (January 2027 release, released 12/17/2026)",
+      "effective": "CY 2027, January 2027 release",
+      "sha256": "7e6f24001f3c96e71db07073796121f74be303a4b8abad227313d7f8a70c87bb",
+      "bytes": 4091108,
+      "loaded_into_db": true
+    },
+    "opps_addendum_b": {
+      "file": "October-2026-OPPS-Addendum-B.zip",
+      "url": "https://www.cms.gov/files/zip/October-2026-OPPS-Addendum-B.zip",
+      "landing_page": "https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b",
+      "dataset": "OPPS Addendum B, October 2026 (updated 10/15/2026)",
+      "effective": "CY 2026 Q4 (October 2026 update). January 2027 Addendum B was not posted on cms.gov as of 2026-12-24 (404).",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/apps/ama/license.asp). The zip itself was fetched from its direct public URL.",
+      "sha256": "2fc507a1fa6715eb2c702049a18912a33017003606550f61345ae1b48b00bf5b",
+      "bytes": 1389933,
+      "loaded_into_db": true
+    },
+    "mue_practitioner": {
+      "file": "medicare-ncci-q1-2027-practitioner-services-mue-table.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-services-mue-table.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-medically-unlikely-edits-mues",
+      "dataset": "NCCI MUE Practitioner Services, effective 01-01-2027 (R1)",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "sha256": "dae4b7a1c31c9932bfb49f60fffdd8f823f65735b8b92f4561aad5e68476fcc9",
+      "bytes": 409866,
+      "loaded_into_db": true
+    },
+    "mue_outpatient_hospital": {
+      "file": "medicare-ncci-q1-2027-facility-outpatient-hospital-services-mue-table.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-facility-outpatient-hospital-services-mue-table.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-medically-unlikely-edits-mues",
+      "dataset": "NCCI MUE Outpatient Hospital Services, effective 01-01-2027 (R1)",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "sha256": "bd0b790581eace654995a0db9bd3f534236ec3b1736cf8d0079dd1f3aadd00d3",
+      "bytes": 415367,
+      "loaded_into_db": true
+    },
+    "hospital_general_info": {
+      "file": "Hospital_General_Information.csv",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+      "dataset": "CMS Provider Data Catalog, Hospital General Information (xubh-q36u)",
+      "effective": "Released 2026-11-12, last modified 2026-10-26",
+      "access_note": "data.cms.gov returned HTTP 403 to curl from the build box but served the file to Python requests.",
+      "sha256": "ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559",
+      "bytes": 1461350,
+      "loaded_into_db": true
+    },
+    "ptp_practitioner_1": {
+      "file": "medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f1.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f1.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Practitioner, v33.0 r0, 1",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "87e0e6af5deff55cd7b6eb54d4c1e8e0c9a21d381d0d2eb66bfcb6813e41ffe3",
+      "bytes": 20203826,
+      "loaded_into_db": true
+    },
+    "ptp_practitioner_2": {
+      "file": "medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f2.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f2.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Practitioner, v33.0 r0, 2",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "a1f660174121ac659b0418f572fd14034f5f656e4e2451dec011bf970a688566",
+      "bytes": 19183815,
+      "loaded_into_db": true
+    },
+    "ptp_practitioner_3": {
+      "file": "medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f3.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f3.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Practitioner, v33.0 r0, 3",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "e0710c82170c28d363987216a8716fafef008b262b741b4df8fb4bfe005d538e",
+      "bytes": 19222531,
+      "loaded_into_db": true
+    },
+    "ptp_practitioner_4": {
+      "file": "medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f4.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-ptp-edits-ccipra-v330r0-f4.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Practitioner, v33.0 r0, 4",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "5d4740595fb731b26c1aea3ff921ee940396c8a4858df04e40faf44110454e62",
+      "bytes": 17907618,
+      "loaded_into_db": true
+    },
+    "ptp_hospital_outpatient_1": {
+      "file": "medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f1.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f1.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Hospital Outpatient, v33.0 r0, 1",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "fe917b48b47d8b1254e132fc7cd9cafc9c32fe7fe7ada9a0c51e0f09698f2473",
+      "bytes": 13915677,
+      "loaded_into_db": true
+    },
+    "ptp_hospital_outpatient_2": {
+      "file": "medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f2.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f2.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Hospital Outpatient, v33.0 r0, 2",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "ee5292c2f4bafec0e170f09529b678ef656e5b4eec6652adf2f9fb735033abca",
+      "bytes": 13786095,
+      "loaded_into_db": true
+    },
+    "ptp_hospital_outpatient_3": {
+      "file": "medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f3.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f3.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Hospital Outpatient, v33.0 r0, 3",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "1b824e24925787ca8c477da850b9d4ba839bb21c66a803ad4aa5119f7260b3ff",
+      "bytes": 13810172,
+      "loaded_into_db": true
+    },
+    "ptp_hospital_outpatient_4": {
+      "file": "medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f4.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-hospital-ptp-edits-ccioph-v330r0-f4.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP edits, Hospital Outpatient, v33.0 r0, 4",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "access_note": "The cms.gov page links this file through the AMA CPT clickwrap (/license/ama?file=...). The zip itself was fetched from its direct public URL without submitting the clickwrap form.",
+      "sha256": "7e563fe2d7ce2c702d6103daafd77daa4f71a73f52e1598cf34d81b977e36039",
+      "bytes": 13092940,
+      "loaded_into_db": true
+    },
+    "ptp_practitioner_q1_2027_changes": {
+      "file": "medicare-ncci-q1-2027-practitioner-ptp-quarterly-additions-deletions-revisions.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-practitioner-ptp-quarterly-additions-deletions-revisions.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP quarterly additions, deletions and revisions, Practitioner, 2027 Q1 (supplementary, not loaded)",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "sha256": "9ebd9d8e957558afd5f615fa1c1eb0f68cbff2f09e3bc9f6819d5164d9953edb",
+      "bytes": 252266,
+      "loaded_into_db": false
+    },
+    "ptp_hospital_outpatient_q1_2027_changes": {
+      "file": "medicare-ncci-q1-2027-hospital-outpatient-ptp-quarterly-additions-deletions-revisions.zip",
+      "url": "https://www.cms.gov/files/zip/medicare-ncci-q1-2027-hospital-outpatient-ptp-quarterly-additions-deletions-revisions.zip",
+      "landing_page": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits",
+      "dataset": "NCCI PTP quarterly additions, deletions and revisions, Hospital Outpatient, 2027 Q1 (supplementary, not loaded)",
+      "effective": "2027 Q1, effective 2027-01-01",
+      "sha256": "12f4e7717944e3976761db4c15735b7058ac745f697f9018e18c4a491fa96435",
+      "bytes": 219745,
+      "loaded_into_db": false
+    }
+  },
+  "tables": {
+    "pfs_rvu": {
+      "rows": 19696
+    },
+    "conversion_factors": {
+      "rows": 2
+    },
+    "gpci": {
+      "rows": 109
+    },
+    "locality_counties": {
+      "rows": 110
+    },
+    "opps_addendum_b": {
+      "rows": 19278
+    },
+    "ncci_ptp": {
+      "rows": 4513791
+    },
+    "ncci_mue": {
+      "rows": 30500
+    },
+    "hospitals": {
+      "rows": 5435
+    },
+    "sources": {
+      "rows": 15
+    }
+  },
+  "table_breakdown": {
+    "ncci_ptp:hospital_outpatient": {
+      "rows": 1871935,
+      "active_2027q1": 1401233
+    },
+    "ncci_ptp:practitioner": {
+      "rows": 2641856,
+      "active_2027q1": 1727946
+    },
+    "ncci_mue:outpatient_hospital": {
+      "rows": 15225,
+      "active_2027q1": 15225
+    },
+    "ncci_mue:practitioner": {
+      "rows": 15275,
+      "active_2027q1": 15275
+    }
+  },
+  "derived_counts": {
+    "hospitals_nonprofit": 2952,
+    "opps_rates_1000_or_more": 3896
+  },
+  "conversion_factors_2027": {
+    "standard_non_qp": 33.4002,
+    "qualifying_apm_participant_qp": 33.5691
+  }
+}

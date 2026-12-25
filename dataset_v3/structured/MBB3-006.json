@@ -1,0 +1,305 @@
+{
+ "payload": {
+  "case_id": "MBB3-006",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jamie Examplar",
+   "dob": "02/21/1989",
+   "address": "6521 Birch St, Tucson, AZ 85712",
+   "member_id": "KW811142582",
+   "group": "640699"
+  },
+  "account": "783801771",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "54-2004375",
+  "hospital_npi": "1203770261",
+  "setting_label": "Outpatient surgery",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-22",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 464.88,
+     "amount": 464.88,
+     "show_code": false,
+     "cdm": "816889"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-22",
+     "rev": "0360",
+     "code": "64483",
+     "mods": [
+      "LT"
+     ],
+     "desc": "SPINE STEROID INJ LUMBAR 1 LVL",
+     "units": 1,
+     "unit_price": 3962.51,
+     "amount": 3962.51,
+     "show_code": true,
+     "cdm": "389252"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-22",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "STEROID MEDICINE FOR INJECTION",
+     "units": 1,
+     "unit_price": 107.25,
+     "amount": 107.25,
+     "show_code": false,
+     "cdm": "301463"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-14",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -1239.99
+    },
+    {
+     "date": "2026-11-14",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -2984.66
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-21",
+   "due_date": "2026-12-16",
+   "show_fap_line": true,
+   "from": "2026-10-22",
+   "through": "2026-10-22",
+   "total_charges": 4534.64,
+   "balance": 309.99
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [
+   {
+    "doc": "hospital_bill",
+    "amount": 150.0,
+    "date": "2026-10-14",
+    "purpose": "Deposit for procedure on 10/22/2026",
+    "method": "VISA ending 4417",
+    "payee": "TUCSON MEDICAL CENTER",
+    "account": "783801771",
+    "number": "R6969517"
+   }
+  ],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "TUCSON MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "61728399808",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 464.88,
+       "discount": 306.82,
+       "allowed": 158.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 31.61,
+       "plan_paid": 126.45,
+       "you_owe": 31.61,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "64483",
+       "rev": "0360",
+       "desc": "SPINE STEROID INJ LUMBAR 1 LVL",
+       "billed": 3962.51,
+       "discount": 2607.06,
+       "allowed": 1355.45,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 271.09,
+       "plan_paid": 1084.36,
+       "you_owe": 271.09,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "STEROID MEDICINE FOR INJECTION",
+       "billed": 107.25,
+       "discount": 70.78,
+       "allowed": 36.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.29,
+       "plan_paid": 29.18,
+       "you_owe": 7.29,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 1900.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2209.99
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 4534.64,
+     "total_discount": 2984.66,
+     "total_allowed": 1549.98,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 309.99,
+     "total_plan_paid": 1239.99,
+     "total_you_owe": 309.99,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 464.88,
+       "discount": 306.82,
+       "allowed": 158.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 31.61,
+       "plan_paid": 126.45,
+       "you_owe": 31.61,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "64483",
+       "rev": "0360",
+       "desc": "SPINE STEROID INJ LUMBAR 1 LVL",
+       "billed": 3962.51,
+       "discount": 2607.06,
+       "allowed": 1355.45,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 271.09,
+       "plan_paid": 1084.36,
+       "you_owe": 271.09,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "STEROID MEDICINE FOR INJECTION",
+       "billed": 107.25,
+       "discount": 70.78,
+       "allowed": 36.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.29,
+       "plan_paid": 29.18,
+       "you_owe": 7.29,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 309.99,
+     "correct_plan_paid": 1239.99,
+     "processed": "2026-11-11"
+    }
+   ],
+   "processed": "2026-11-11",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Jamie Examplar",
+    "dob": "02/21/1989",
+    "address": "6521 Birch St, Tucson, AZ 85712",
+    "member_id": "KW811142582",
+    "group": "640699"
+   }
+  }
+ ]
+}

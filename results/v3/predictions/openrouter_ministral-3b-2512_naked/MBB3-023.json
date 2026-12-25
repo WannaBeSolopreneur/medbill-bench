@@ -1,0 +1,51 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "0710",
+    "45385",
+    "88305",
+    "45378-59"
+   ],
+   "overcharge_usd": 2239.66,
+   "explanation": "The hospital bill's patient balance ($2,239.66) exceeds the latest EOB's patient responsibility ($2,239.66) as printed, but the EOB shows CO-45 write-offs (no adjustments credited) and no secondary insurer payment. The actual patient share should be zero after Aetrium's payment ($1,864.61) and contractual adjustment ($3,361.24), but the bill retains the full $2,239.66 balance."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "overcharge_usd": 184.36,
+   "explanation": "The EOB incorrectly charges the patient $184.36 for recovery room (LN 1) after deductible ($3,000) and OOP max ($8,000) are already met. The patient should owe $0 for this line."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill|physician_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378-59"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The colonoscopy diagnostic code (45378) with modifier 59 is likely upcoded from a lower E&M level (e.g., 45378 alone is a lower procedure code than 45385 for polyp removal). The patient\u2019s description of a diagnostic-only procedure does not justify a snare removal procedure."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

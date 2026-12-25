@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital line 3 already bills the chest X-ray. The physician billed the same test globally without modifier 26, duplicating the technical component. The physician should bill only the professional interpretation."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 114.5,
+   "explanation": "The uninsured patient's $627.85 physician ER visit charge is 5.48 times the 2027 Medicare facility rate of $114.50 for Spotsylvania County, Virginia."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

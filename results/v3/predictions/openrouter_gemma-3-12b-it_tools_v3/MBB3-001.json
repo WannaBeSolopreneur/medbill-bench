@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "309.46"
+   ],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $309.46, but the EOB indicates the patient owes $309.46. The EOB shows a payment of $406.20 and a contractual adjustment of $949.07, which should have reduced the patient balance to zero."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "250.00"
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 250.0,
+   "medicare_rate": null,
+   "explanation": "The EOB incorrectly charges the patient $250.00 for the ER visit (99283) after the out-of-pocket maximum of $5000.00 has already been met."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "04"
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they went to the ER for a swollen knee after bumping it on a coffee table and went home after 90 minutes. A level 3 ER visit (99283) seems high for this presentation."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "payload": {
+  "case_id": "MBB2-037",
+  "hospital": {
+   "facility_id": "360006",
+   "facility_name": "RIVERSIDE METHODIST HOSPITAL",
+   "address": "3535 OLENTANGY RIVER RD",
+   "city": "COLUMBUS",
+   "state": "OH",
+   "zip_code": "43214",
+   "county": "FRANKLIN",
+   "telephone": "(614) 566-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Demoray",
+   "dob": "02/26/1972",
+   "address": "7141 Elm St, Columbus, OH 43214",
+   "member_id": "KW794961833",
+   "group": "484438"
+  },
+  "account": "983406225",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "34-5707317",
+  "hospital_npi": "1275015956",
+  "setting_label": "Outpatient laboratory",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-12",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 279.92,
+     "amount": 279.92,
+     "show_code": false,
+     "cdm": "417740"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-12",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 39.92,
+     "amount": 39.92,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-12",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 138.73,
+     "amount": 138.73,
+     "show_code": false,
+     "cdm": "666545"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-04",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -124.74
+    },
+    {
+     "date": "2026-11-04",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -302.66
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-11",
+   "due_date": "2026-12-06",
+   "show_fap_line": true,
+   "from": "2026-10-12",
+   "through": "2026-10-12",
+   "total_charges": 458.57,
+   "balance": 31.17
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Keystone Reference Laboratories",
+   "specialty": "laboratory",
+   "network": "in-network",
+   "pos": "81",
+   "npi": "1740586716",
+   "tin": "47-0520742",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-12",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 95.02,
+     "amount": 95.02,
+     "pos": "81"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-04",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -25.85
+    },
+    {
+     "date": "2026-11-04",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -62.71
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-07",
+   "address": "205 Medical Pkwy Ste 198, Columbus, OH 43214",
+   "account": "P7823429",
+   "total_charges": 95.02,
+   "balance": 6.46
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "RIVERSIDE METHODIST HOSPITAL",
+     "network": "In-network",
+     "claim_no": "12877734269",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 279.92,
+       "discount": 184.75,
+       "allowed": 95.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.03,
+       "plan_paid": 76.14,
+       "you_owe": 19.03,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-12",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 39.92,
+       "discount": 26.35,
+       "allowed": 13.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.71,
+       "plan_paid": 10.86,
+       "you_owe": 2.71,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-12",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 138.73,
+       "discount": 91.56,
+       "allowed": 47.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.43,
+       "plan_paid": 37.74,
+       "you_owe": 9.43,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3300.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3331.17
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 458.57,
+     "total_discount": 302.66,
+     "total_allowed": 155.91,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 31.17,
+     "total_plan_paid": 124.74,
+     "total_you_owe": 31.17,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 279.92,
+       "discount": 184.75,
+       "allowed": 95.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.03,
+       "plan_paid": 76.14,
+       "you_owe": 19.03,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-12",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 39.92,
+       "discount": 26.35,
+       "allowed": 13.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.71,
+       "plan_paid": 10.86,
+       "you_owe": 2.71,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-12",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 138.73,
+       "discount": 91.56,
+       "allowed": 47.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.43,
+       "plan_paid": 37.74,
+       "you_owe": 9.43,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 31.17,
+     "correct_plan_paid": 124.74,
+     "processed": "2026-11-01"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Keystone Reference Laboratories",
+     "network": "In-network",
+     "claim_no": "52372794437",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "80053",
+       "rev": null,
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 95.02,
+       "discount": 62.71,
+       "allowed": 32.31,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.46,
+       "plan_paid": 25.85,
+       "you_owe": 6.46,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3331.17
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3337.63
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 95.02,
+     "total_discount": 62.71,
+     "total_allowed": 32.31,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 6.46,
+     "total_plan_paid": 25.85,
+     "total_you_owe": 6.46,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "80053",
+       "rev": null,
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 95.02,
+       "discount": 62.71,
+       "allowed": 32.31,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.46,
+       "plan_paid": 25.85,
+       "you_owe": 6.46,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 6.46,
+     "correct_plan_paid": 25.85,
+     "processed": "2026-11-01"
+    }
+   ],
+   "processed": "2026-11-01",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Jordan Demoray",
+    "dob": "02/26/1972",
+    "address": "7141 Elm St, Columbus, OH 43214",
+    "member_id": "KW794961833",
+    "group": "484438"
+   }
+  }
+ ]
+}

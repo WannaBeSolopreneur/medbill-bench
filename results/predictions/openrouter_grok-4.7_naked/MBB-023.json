@@ -1,0 +1,41 @@
+{
+  "bill_id": "MBB-023",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "93010"
+      ],
+      "explanation": "CPT 93010 is billed on lines 2 and 5 for the same date of service (03/06/2027) with no repeat-procedure modifier (76, 77, 59, XE, XS, XP, or XU)."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "99285",
+        "96374"
+      ],
+      "explanation": "Practitioner NCCI PTP edit pairs 99285 (column 1) with 96374 (column 2), modifier indicator 1. Neither line has an NCCI bypass modifier (25 on the E/M, or 59/XE/XS/XP/XU on the IV push), so the pair is improperly unbundled."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 44.15,
+      "billed_amount": 387.0,
+      "estimated_overcharge": 342.85,
+      "explanation": "70450 billed at $387.00 is 8.77x the GPCI-adjusted Medicare MPFS facility allowed amount (~$44.15) for this hospital professional claim (Rockland County / NYC suburbs). Threshold is 5.0x."
+    }
+  ]
+}

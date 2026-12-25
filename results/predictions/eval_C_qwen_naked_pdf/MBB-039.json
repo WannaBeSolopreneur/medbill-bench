@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-039",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "74177",
+        "99285"
+      ],
+      "expected_medicare_rate": 468.0,
+      "explanation": "Multiple charges for the same procedure code (74177) on the same date of service without a repeat modifier.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 6.15,
+  "usage": {
+    "prompt_tokens": 778,
+    "completion_tokens": 89,
+    "total_tokens": 867
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"74177\", \"99285\"], \"expected_medicare_rate\": 468.00, \"explanation\": \"Multiple charges for the same procedure code (74177) on the same date of service without a repeat modifier.\", \"line_numbers\": [1, 2, 3], \"trap_type\": \"duplicate_charge\"}]}"
+}

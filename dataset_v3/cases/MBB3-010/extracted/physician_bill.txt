@@ -1,0 +1,27 @@
+Piedmont Inpatient Physicians PA
+257 Medical Pkwy Ste 170, High Point, NC 27261 TIN 14-0240566 NPI 1004727153
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             KW955193684                                      2 PATIENT               Blake Synthetica
+3 DOB                     07/11/1981                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       HIGH POINT REGIONAL HEALTH SYSTEM                33 BILLING PROVIDER     Piedmont Inpatient Physicians PA
+SPECIALTY                 Hospitalist                                      26 PATIENT ACCT         P4613338
+STATEMENT DATE            11/21/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/21/2026       22      99222              HOSPITAL CARE FIRST DAY LVL 2                     1     7153               $422.60
+
+28 TOTAL CHARGE                                                                                                              $422.60
+    11/17/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                              -$92.59
+
+
+AMOUNT YOU OWE                                                                                                            $330.01
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                  Page 1
+

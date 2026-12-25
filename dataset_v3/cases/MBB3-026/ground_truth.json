@@ -1,0 +1,89 @@
+{
+  "case_id": "MBB3-026",
+  "title": "MRI bill with revenue codes only, over its estimate",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-15",
+  "documents": [
+    "hospital_bill",
+    "good_faith_estimate",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450002",
+    "name": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+    "printed_name": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+    "city": "EL PASO",
+    "state": "TX",
+    "county": "EL PASO",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": "self_pay",
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB3-026-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 454.55,
+      "medicare_rate": null,
+      "evidence": "Self-pay. The facility billed $454.55 more than its own Good Faith Estimate (threshold $400 per provider).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "gfe_overrun",
+      "harness_failure_mode": [
+        "HB17"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB3-026-T2",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "70551"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 243.77,
+      "evidence": "Self-pay. 70551 billed at 5.79x the OPPS Addendum B rate. The bill shows only a revenue code and a department name. The Good Faith Estimate gives the code.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "medicare_rate_basis": "opps payment_rate",
+      "harness_failure_mode": [
+        "HB12"
+      ],
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB12",
+    "HB17"
+  ],
+  "billed_balances": {
+    "hospital_bill": 1498.11,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1043.56
+  },
+  "total_overcharge_usd": 454.55,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

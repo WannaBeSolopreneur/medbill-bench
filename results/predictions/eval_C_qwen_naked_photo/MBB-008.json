@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-008",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "96374",
+        "36415",
+        "99284",
+        "85025",
+        "70450"
+      ],
+      "expected_medicare_rate": 570.0,
+      "explanation": "The total charges are $4,103.00, but the expected Medicare rate for the total charges is $22,215.00. The difference is $18,112.00. The total charges are more than the expected Medicare rate by $18,112.00. This is an extreme markup.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "trap_type": "extreme_markup"
+    }
+  ],
+  "llm_seconds": 12.68,
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 168,
+    "total_tokens": 1134
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"96374\", \"36415\", \"99284\", \"85025\", \"70450\"], \"expected_medicare_rate\": 570.0, \"explanation\": \"The total charges are $4,103.00, but the expected Medicare rate for the total charges is $22,215.00. The difference is $18,112.00. The total charges are more than the expected Medicare rate by $18,112.00. This is an extreme markup.\", \"line_numbers\": [1, 2, 3, 4, 5], \"trap_type\": \"extreme_markup\"}]}"
+}

@@ -1,0 +1,27 @@
+Emergency Physicians of Decatur PLLC
+424 Medical Pkwy Ste 230, Decatur, IL 62521 TIN 11-2998065 NPI 1964192976
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                                         2 PATIENT               Riley Sampleton
+3 DOB                     09/01/1999                                       11c PLAN                SELF-PAY / UNINSURED
+32 SERVICE FACILITY       ST. MARY'S HOSPITAL                              33 BILLING PROVIDER     Emergency Physicians of Decatur PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P7984967
+STATEMENT DATE            11/05/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/10/2026       23      99284-25           ER VISIT LEVEL 4                                  1     2976             $459.55
+2       10/10/2026       23      12011              LAC REPAIR FACE SIMPLE TO 2.5CM                   1     2976             $246.54
+
+28 TOTAL CHARGE                                                                                                             $706.09
+
+
+AMOUNT YOU OWE                                                                                                            $706.09
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

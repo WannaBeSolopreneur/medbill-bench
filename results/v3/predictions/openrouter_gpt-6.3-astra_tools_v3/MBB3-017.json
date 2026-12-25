@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    6
+   ],
+   "codes": [
+    "80076",
+    "80053"
+   ],
+   "overcharge_usd": 160.58,
+   "medicare_rate": null,
+   "explanation": "The liver blood panel (80076) was billed separately from the comprehensive metabolic panel (80053). The applicable CMS NCCI edit has modifier indicator 0, so the $160.58 liver panel charge cannot be billed separately."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "J1885"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 0.57,
+   "explanation": "Ketorolac was billed at $40.78 per 15 mg unit, approximately 71.54 times the Medicare outpatient rate of $0.57 per unit, exceeding the 5x threshold for uninsured patients."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3078.32,
+  "physician_bill": null
+ }
+}

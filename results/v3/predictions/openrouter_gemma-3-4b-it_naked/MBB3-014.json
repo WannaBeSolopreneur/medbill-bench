@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the ER visit is being billed at a higher rate than would be expected for an uninsured patient.  The patient's statement indicates an asthma attack, which should be covered under the No Surprises Act.  The bill should be reviewed to ensure the patient's cost-sharing is appropriately calculated."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [],
+   "overcharge_usd": 1333.0,
+   "medicare_rate": null,
+   "explanation": "The charge for the ER visit (Level 4) is 5x the Medicare rate.  The Medicare OPPS addendum B rate for an ER Level 4 visit is approximately $266.65.  This is a significant markup."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2798.51
+ }
+}

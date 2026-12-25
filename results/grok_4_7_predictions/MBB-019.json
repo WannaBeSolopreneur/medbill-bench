@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-019",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "AdventHealth Zephyrhills is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay GFE $50.00 vs stated total $563.00; difference $513.00 >= $400.",
+      "stated_total": 563.0,
+      "good_faith_estimate": 50.0,
+      "difference": 513.0
+    }
+  ]
+}

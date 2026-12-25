@@ -1,0 +1,66 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    0
+   ],
+   "codes": [
+    "36415",
+    "80048",
+    "99283-25",
+    "93005"
+   ],
+   "overcharge_usd": 1412.05,
+   "explanation": "The hospital bill shows a balance of $1,412.05, but no EOB or payment receipt indicates the patient owes anything. The absence of a CO-45 write-off or other adjustment implies the full amount is billed to the patient."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "36415",
+    "80048",
+    "99283-25",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The emergency medicine provider billed services at an in-network facility without valid consent or waiver, violating the No Surprises Act for out-of-network providers at in-network facilities."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": 52.81,
+   "explanation": "The physician billed the whole-test EKG code (93000) instead of the read-only component (93010). The hospital already paid for the technical component (93005), so the physician should not have billed 93000 at all."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283-25"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The emergency medicine provider billed an ER visit level 3 (99283-25) at an in-network facility without valid consent or waiver, violating the No Surprises Act for out-of-network providers at in-network facilities."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": 8.01
+ }
+}

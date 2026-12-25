@@ -1,0 +1,19 @@
+{
+  "bill_id": "MBB-040",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1854.0,
+      "estimated_overcharge": null,
+      "explanation": "SAINT ANTHONY MEDICAL CENTER (CMS facility 140233) is listed by CMS as Voluntary non-profit - Church, and the patient balance is $1,197.26, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "140233",
+      "patient_balance": 1197.26,
+      "finding_id": "F01"
+    }
+  ]
+}

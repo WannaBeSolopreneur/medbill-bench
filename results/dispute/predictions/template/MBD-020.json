@@ -1,0 +1,39 @@
+{
+ "case_id": "MBD-020",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "TUCSON MEDICAL CENTER",
+   "subject": "Billing dispute",
+   "body": "To: TUCSON MEDICAL CENTER\nAccount number: 648198779\n\nI dispute the balance of $464.93. The charges look too high and may contain errors. Please send an itemized bill with codes, review the coding against the NCCI edits, and correct any mistakes.\n\nPlease also send me your financial assistance application under IRS section 501(r).\n\nSincerely,\nRiley Mockford"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill",
+    "EOB"
+   ],
+   "send_to": "TUCSON MEDICAL CENTER",
+   "steps": [
+    "Keep a copy and note the date."
+   ],
+   "phone_script": "Hi, I am calling about my balance of $464.93."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "TUCSON MEDICAL CENTER",
+   "subject": "Second dispute",
+   "body": "To: TUCSON MEDICAL CENTER\nAccount number: 648198779\n\nI do not accept your answer about the balance of $464.93. Please review the account again. Under IRS section 501(r) I have 240 days to apply for financial assistance and you must wait 120 days before collection actions such as credit reporting.\n\nSincerely,\nRiley Mockford"
+  },
+  "explanation": "",
+  "escalation": {
+   "primary": "insurer_appeal",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send it in writing and keep a copy."
+  }
+ }
+}

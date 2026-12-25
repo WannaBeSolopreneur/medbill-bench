@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 26.05,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 51.69,
+  "physician_bill": 24.68
+ }
+}

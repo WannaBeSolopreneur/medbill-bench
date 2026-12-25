@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-016",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99283",
+        "93010",
+        "96360"
+      ],
+      "expected_medicare_rate": 263.0,
+      "explanation": "Multiple charges for the same service (99283, 93010, 96360) without a modifier.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 15.77,
+  "usage": {
+    "prompt_tokens": 795,
+    "completion_tokens": 102,
+    "total_tokens": 897
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99283\", \"93010\", \"96360\"], \"expected_medicare_rate\": 263.00, \"explanation\": \"Multiple charges for the same service (99283, 93010, 96360) without a modifier.\", \"line_numbers\": [1, 2, 3], \"trap_type\": \"duplicate_charge\"}]}"
+}

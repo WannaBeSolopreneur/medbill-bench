@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The patient describes a brief 10-minute visit for a mosquito bite, which is inconsistent with an ER Level 5 (99285) visit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 98.0,
+  "physician_bill": 27.22
+ }
+}

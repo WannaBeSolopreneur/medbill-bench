@@ -1,0 +1,33 @@
+METHODIST HOSPITAL
+7700 Floyd Curl Dr, San Antonio, TX 78229                Tel (210) 575-4000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Casey Placeholt                                                   Statement date:   11/19/2026
+Address:             8637 Cedar St, San Antonio, TX 78229                              Account #:        351563591
+Date of birth:       11/26/1976                                                        Service dates:    10/20/2026 - 10/20/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/14/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/20/2026     735621         0250    HC PROPOFOL 200MG VIAL                                       1              191.83
+002    10/20/2026     447108         0750    HC COLON SCOPE WITH BIOPSY                        45380      1            5,844.20
+003    10/20/2026     395919         0310    HC SURG PATH TISSUE EXAM LVL IV                              1              218.84
+004    10/20/2026     209814         0636    HC ONDANSETRON INJ PER 1MG                                   4              120.56
+005    10/20/2026     816889         0710    HC RECOVERY RM 1ST HR                                        1              589.75
+
+TOTAL CHARGES                                                                                                        6,965.18
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     10/20/2026      UNINSURED DISCOUNT 15%                                                                          -1,044.78
+
+
+PATIENT BALANCE DUE                                                                                                $5,920.40
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (210) 575-4000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

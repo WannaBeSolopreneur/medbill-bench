@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 8.01
+  }
+ ]
+}

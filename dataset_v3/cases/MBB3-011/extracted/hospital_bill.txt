@@ -1,0 +1,37 @@
+Cumberland Medical Center
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $95.21                                    12/11/2026                        973990247                 11/16/2026
+    Guarantor: Emerson Mockford       Coverage on file: Aetrium Health - Aetrium Open Access PPO 3000
+
+
+Visit details
+Hospital outpatient clinic visit | 10/14/2026 - 10/14/2026 | Crossville, TN
+
+#     Date            Description                                                                          Qty             Amount
+1     10/14/2026      PT Exercise Each 15 Min                                                                4             $366.00
+2     10/14/2026      PT First Evaluation Low                                                                1             $292.92
+3     10/14/2026      PT Exercise Each 15 Min                                                                3             $274.50
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $933.42
+Payments, adjustments and credits
+    11/10/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                    -$222.15
+    11/10/2026       CONTRACTUAL ADJ - AETRIUM HEALTH                                                                      -$616.06
+
+
+PATIENT BALANCE DUE                                                                                                        $95.21
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                           Page 1
+

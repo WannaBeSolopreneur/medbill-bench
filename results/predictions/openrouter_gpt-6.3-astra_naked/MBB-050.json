@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-050",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 420.0,
+      "estimated_overcharge": -20.0,
+      "explanation": "One unit at $440.00 should produce a line total of $440.00, but the stated line total is $420.00, resulting in a $20.00 undercharge."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 526.0,
+      "estimated_overcharge": 526.0,
+      "explanation": "Baylor Scott & White Hospital Brenham is a nonprofit hospital subject to IRS Section 501(r) financial assistance requirements. The patient is uninsured and self-pay, warranting financial assistance screening regardless of the balance. Coverage of these professional charges depends on the hospital's applicable financial assistance policy."
+    }
+  ]
+}

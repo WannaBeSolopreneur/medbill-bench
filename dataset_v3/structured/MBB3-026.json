@@ -1,0 +1,106 @@
+{
+ "payload": {
+  "case_id": "MBB3-026",
+  "hospital": {
+   "facility_id": "450002",
+   "facility_name": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+   "address": "2001 N OREGON ST",
+   "city": "EL PASO",
+   "state": "TX",
+   "zip_code": "79902",
+   "county": "EL PASO",
+   "telephone": "(915) 577-6011",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Dakota Sampleton",
+   "dob": "10/12/1984",
+   "address": "8673 Maple St, El Paso, TX 79902",
+   "member_id": "XQ609197582",
+   "group": "834760"
+  },
+  "account": "127598936",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "63-3924566",
+  "hospital_npi": "1507759326",
+  "setting_label": "Outpatient imaging",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "rev": "0611",
+     "code": "70551",
+     "mods": [],
+     "desc": "MRI - BRAIN",
+     "units": 1,
+     "unit_price": 1411.55,
+     "amount": 1411.55,
+     "show_code": false,
+     "cdm": "900126"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-15",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "SEDATIVE ORAL",
+     "units": 1,
+     "unit_price": 86.56,
+     "amount": 86.56,
+     "show_code": false,
+     "cdm": "951679"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "due_date": "2026-12-09",
+   "show_fap_line": true,
+   "from": "2026-10-15",
+   "through": "2026-10-15",
+   "total_charges": 1498.11,
+   "balance": 1498.11
+  },
+  "physician_bill": null,
+  "good_faith_estimate": {
+   "issued": "2026-10-05",
+   "scheduled": "2026-10-15",
+   "blocks": [
+    {
+     "provider": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+     "provider_type": "facility",
+     "items": [
+      [
+       "70551",
+       "MRI of the brain, no contrast",
+       1,
+       957.0
+      ],
+      [
+       "",
+       "Medicine to help you relax",
+       1,
+       86.56
+      ]
+     ],
+     "total": 1043.56
+    }
+   ],
+   "diagnosis": "Headaches"
+  },
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

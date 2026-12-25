@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 114.5
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null
+  }
+ ]
+}

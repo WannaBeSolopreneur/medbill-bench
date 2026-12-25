@@ -1,0 +1,41 @@
+{
+  "bill_id": "MBB-029",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "extreme_markup",
+    "nsa_gfe_violation"
+  ],
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 217.31,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1439.69,
+      "explanation": "Line 4 bills $1,657.00 for 1 unit(s) of 96360, which is $1,657.00 per unit. The Medicare allowed amount is $217.31 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 7.63x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5693",
+      "markup_multiple": 7.63
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2350.0,
+      "estimated_overcharge": 1313.85,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

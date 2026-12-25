@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "70450",
+    "85025",
+    "80048",
+    "99283",
+    "36415",
+    "12011"
+   ],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null,
+   "explanation": "St. Mary's Hospital is a voluntary nonprofit hospital. The uninsured patient's $31,925 household income is just above 200% of the 2026 single-person poverty guideline ($31,920) but below 400% ($63,840), qualifying for a 50% discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.06,
+  "physician_bill": 706.09
+ }
+}

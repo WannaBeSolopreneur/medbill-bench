@@ -1,0 +1,58 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "Lac Repair Simple 2.6-7.5CM (12002), ER Visit Level 3 (99283), Suture Tray (113.71)"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill\u2019s patient balance ($265.64) matches the latest EOB\u2019s patient responsibility ($265.64) after all adjustments, so no overbilling is detected."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "No violation detected\u2014deductible ($3,000) and OOP max ($8,000) are correctly tracked, and the EOB\u2019s patient share ($265.64) aligns with allowed amounts after deductible."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "Lac Repair Simple 2.6-7.5CM (12002), ER Visit Level 3 (99283)"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The patient describes an **in-network** ER visit, but the hospital bill includes a **LAC REPAIR** (12002) and **ER VISIT LEVEL 3** (99283) under the same date. The EOB confirms these are in-network, so no NSA violation exists. The patient\u2019s prior receipt confirms payment for the doctor\u2019s services, not the hospital\u2019s."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "Lac Repair Simple 2.6-7.5CM (12002), ER Visit Level 3 (99283)"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bills **LAC REPAIR (12002)** and **ER VISIT LEVEL 3 (99283)** separately, but the EOB shows these are **globally billed** by the emergency physician (99283-25 + 12002) with a **contracted adjustment** ($138.92 + $200.73 = $339.65). The hospital\u2019s lines **1 and 2** are redundant and should be dropped."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

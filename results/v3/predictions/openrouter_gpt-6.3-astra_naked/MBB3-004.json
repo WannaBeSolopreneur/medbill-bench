@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already billed for the two-view chest X-ray on line 3. The physician billed the same service globally without modifier 26, duplicating the technical component. Only the professional interpretation should be billed separately."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "bill_id": "MBB-045",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "84484"
+      ],
+      "expected_medicare_rate": 12.47,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 147.53,
+      "explanation": "Line 4 84484 billed $160.00 (1 unit(s)), 12.83x the Medicare OPPS facility allowed amount of $12.47 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "96375"
+      ],
+      "expected_medicare_rate": 42.0,
+      "billed_amount": 275.0,
+      "estimated_overcharge": 233.0,
+      "explanation": "Line 5 96375 billed $275.00 (1 unit(s)), 6.55x the Medicare OPPS facility allowed amount of $42.00 per unit."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "HonorHealth Scottsdale Shea Medical Center is a nonprofit hospital subject to IRS 501(r); patient responsibility $1,548.60 (>= $1,000)."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Out-of-network emergency visit; patient is balance billed $1,548.60, prohibited by the No Surprises Act.",
+      "balance_billed": 1548.6
+    }
+  ]
+}

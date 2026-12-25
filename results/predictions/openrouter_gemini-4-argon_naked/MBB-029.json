@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-029",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 218.5,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1438.5,
+      "explanation": "IV fluid infusion first hour (96360) is billed at $1,657.00, which is more than 7.5x the Medicare OPPS facility rate."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1313.85,
+      "estimated_overcharge": 1313.85,
+      "explanation": "Patient is balance billed $1,313.85 for an out-of-network emergency department visit in violation of the federal No Surprises Act."
+    }
+  ]
+}

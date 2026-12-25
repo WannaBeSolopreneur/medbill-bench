@@ -1,0 +1,41 @@
+ Cignal Health                                                                                                                                                   THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Blake Notreal                              Member ID:              MB669309519                                  Group #:        352760
+ Plan:                   Cignal LocalPlus EPO 1500                  Plan type:              EPO                                          Statement date: 11/18/2026
+
+ Claim # 40087917259               |   Provider: RIVERSIDE METHODIST HOSPITAL                    |   In-network     |     Patient: Blake Notreal
+Service dt     Service                      Code          Billed      Discount      Allowed          Not cov.   Deductible      Copay      Coins.   Plan paid   You owe   See notes
+10/28/2026     Outpatient clinic            11102       1,273.66        650.68          622.98           0.00            0.00     0.00     124.60     498.38     124.60   CO-45 PR-2
+
+
+Claim totals                                           1,273.66        650.68       622.98              0.00             0.00    0.00     124.60      498.38     124.60
+ What you owe this provider for this claim:                          $124.60
+
+ Claim # 90591510462               |   Provider: Lakeside Dermatology Associates                 |   In-network      |     Patient: Blake Notreal
+Service dt     Service                      Code          Billed      Discount      Allowed          Not cov.   Deductible      Copay      Coins.   Plan paid   You owe   See notes
+10/28/2026     Surgery / procedure          17000        131.40          64.47           66.93           0.00            0.00     0.00      13.39      53.54      13.39   CO-45 PR-2
+10/28/2026     Surgery / procedure          11102          79.27         35.53           43.74           0.00            0.00     0.00       8.75      34.99       8.75   CO-45 PR-2
+
+
+Claim totals                                             210.67        100.00       110.67              0.00             0.00    0.00      22.14       88.53      22.14
+ What you owe this provider for this claim:                            $22.14
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit    Met before this statement                Met after this statement
+ Deductible                                      $1,500.00                      $1,500.00                               $1,500.00
+ Out-of-pocket maximum                           $5,000.00                      $5,000.00                               $5,000.00
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

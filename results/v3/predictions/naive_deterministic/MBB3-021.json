@@ -1,0 +1,16 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "J0716"
+   ],
+   "overcharge_usd": 5747.08
+  }
+ ]
+}

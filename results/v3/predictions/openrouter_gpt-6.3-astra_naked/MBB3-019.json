@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306-TC"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already billed for the technical component of the echocardiogram performed by its technician. The physician's additional 93306-TC charge duplicates that service. Only the professional interpretation on line 2 (93306-26) should remain."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": 25.67
+ }
+}

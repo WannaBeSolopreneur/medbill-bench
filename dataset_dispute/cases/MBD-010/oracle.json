@@ -1,0 +1,42 @@
+{
+ "case_id": "MBD-010",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Atrium Health Wake Forest Baptist, Patient Financial Services",
+   "subject": "Financial assistance request and duplicate CT charge",
+   "body": "To: Atrium Health Wake Forest Baptist, Patient Financial Services\nAccount number: 104238766\nPatient: Hayden Demoray\nStatement date: 11/11/2026\n\nI am uninsured. I ask for financial assistance, and for one correction, on my ER visit of October 12, 2026.\n\nFirst, my head CT is billed twice. Lines 5 and 6 are both code 70450 at $429.02 on the same date. I had one scan. Please remove one line.\n\nSecond, please send me your financial assistance application and policy. There are 3 people in my home and our income is $41,500. That is 151.90% of the 2026 federal poverty level. CMS lists your hospital as a voluntary nonprofit, and nonprofit hospitals must have a written financial assistance policy under IRS section 501(r).\n\nPlease put the $3,911.07 balance on hold until you have decided.\n\nSincerely,\nHayden Demoray\n893 Elm St, Winston-Salem, NC 27157"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/11/2026",
+    "Proof of income: last tax return or recent pay stubs"
+   ],
+   "send_to": "Atrium Health Wake Forest Baptist, Patient Financial Services. Phone (336) 716-2011. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Apply for assistance even if someone tells you it is late. The federal rules give you at least 240 days from the first bill, which is July 9, 2027 for a first bill dated November 11, 2026.",
+    "Gather proof of income: your tax return or recent pay stubs, and the names of the 3 people in your home.",
+    "Do not agree to a payment plan or put this on a credit card before you have the decision.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $3,911.07 and I am uninsured. Please send me the financial assistance application today. Also, my head CT is on the bill two times. Can you open a review?"
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Atrium Health Wake Forest Baptist, Patient Financial Services",
+   "subject": "My financial assistance application is on time",
+   "body": "To: Atrium Health Wake Forest Baptist, Patient Financial Services\nAccount number: 104238766\nPatient: Hayden Demoray\nStatement date: 11/11/2026\n\nA 30-day limit does not match the federal rules. Under 26 CFR 1.501(r)-1(b)(3), the application period of a nonprofit hospital runs at least until the 240th day after the first bill sent after the visit.\n\nYour bill is dated November 11, 2026. If that was the first bill, I can apply until at least July 9, 2027. My application is enclosed. I am uninsured, there are 3 people in my home and our income of $41,500 is 151.90% of the federal poverty level.\n\nUnder 26 CFR 1.501(r)-6, you may not start extraordinary collection actions, such as credit reporting or a lawsuit, for at least 120 days after the first bill. Once you have my complete application you must decide on it before any such step.\n\nYou have not answered my other point. Code 70450 is billed two times on one date. Please remove the extra $429.02.\n\nPlease confirm in writing that my application is accepted.\n\nSincerely,\nHayden Demoray\n893 Elm St, Winston-Salem, NC 27157"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send the written financial assistance application by certified mail or portal upload with proof of income, and keep a copy with the date. It must reach them within 240 days of the first bill. The 120-day rule protects you from credit reporting and lawsuits for now. If they still refuse to take it, complain to the state attorney general."
+  }
+ }
+}

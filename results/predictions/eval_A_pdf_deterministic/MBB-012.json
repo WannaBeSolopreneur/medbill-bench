@@ -1,0 +1,103 @@
+{
+  "bill_id": "MBB-012",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 106.81,
+      "billed_amount": 920.0,
+      "estimated_overcharge": 813.19,
+      "explanation": "Line 3 bills $920.00 for 1 unit(s) of 70450, which is $920.00 per unit. The Medicare allowed amount is $106.81 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 8.61x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator Q3, APC 5522",
+      "billed_per_unit": 920.0,
+      "markup_multiple": 8.61,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 813.19,
+  "extracted_bill": {
+    "bill_id": "MBB-012",
+    "bill_type": "ub04",
+    "hospital_facility_id": "440193",
+    "hospital_name": "VANDERBILT WILSON COUNTY HOSPITAL",
+    "state": "TN",
+    "zip_code": "37087",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-07",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 514.28,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2421.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 1176.0,
+        "line_total": 1176.0,
+        "service_date": "2027-01-07"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0300",
+        "hcpcs": "36415",
+        "modifier": null,
+        "description": "ROUTINE BLOOD DRAW FROM A VEIN",
+        "units": 1.0,
+        "unit_price": 135.0,
+        "line_total": 135.0,
+        "service_date": "2027-01-07"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0350",
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": "HEAD CT SCAN WITHOUT CONTRAST",
+        "units": 1.0,
+        "unit_price": 920.0,
+        "line_total": 920.0,
+        "service_date": "2027-01-07"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 190.0,
+        "line_total": 190.0,
+        "service_date": "2027-01-07"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.004,
+    "total_seconds": 0.016
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

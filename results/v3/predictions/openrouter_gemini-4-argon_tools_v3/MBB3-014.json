@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "96372-59",
+    "96374"
+   ],
+   "overcharge_usd": 257.83,
+   "medicare_rate": null,
+   "explanation": "CPT 96372 (IM/subQ injection) is a column-2 NCCI bundle into CPT 96374 (IV push) with modifier indicator 1. Only a single IV steroid dose (methylprednisolone) is billed and described by the patient, with no separate IM/subQ injection, making modifier 59 on line 5 improper."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 9.73,
+   "explanation": "Line 4 bills the professional reading of a 2-view chest X-ray (71046-26) to a self-pay patient at $64.78, which is 6.66x the North Carolina Medicare PFS rate of $9.73."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2540.68,
+  "physician_bill": null
+ }
+}

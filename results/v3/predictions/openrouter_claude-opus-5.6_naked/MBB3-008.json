@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806",
+    "95810"
+   ],
+   "overcharge_usd": 794.01,
+   "medicare_rate": null,
+   "explanation": "The unattended home sleep test (95806) is billed on the same date as the attended in-lab polysomnography (95810). The two codes are an NCCI pair and no bypass modifier is on the bill. The patient describes only one overnight study, attended by a technician at the sleep center, so 95806 should not be billed separately. Removing it also removes its $35.30 coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 140.37,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "codes": [
+    "12002",
+    "99283"
+   ],
+   "overcharge_usd": 265.64,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a balance due of $265.64, but the hospital bill is $1,862.85. The EOB includes insurance payments of $619.80 and a contractual adjustment of $977.41, which should reduce the patient's responsibility. The patient paid $63.41, and the receipt shows a balance of $265.64. The EOB shows the patient owes $265.64, but the patient paid $63.41, and the balance should be $202.23."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "codes": [
+    "12002",
+    "99283"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient's coinsurance is 107.62 for the ER visit and 34.77 for the doctor visit. The EOB indicates the patient has met their deductible and coinsurance. The patient's out-of-pocket maximum is $8,000. The EOB shows the patient has paid $619.80 and $147.95, and the patient owes $265.64. The EOB shows the patient has met their out-of-pocket maximum."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "codes": [],
+   "overcharge_usd": 1862.85,
+   "medicare_rate": null,
+   "explanation": "The hospital bill is for $1,862.85. The EOB shows the patient owes $265.64 after insurance payments and contractual adjustments. The patient paid $63.41. The EOB indicates the hospital is in-network. The patient is not an uninsured patient, so the No Surprises Act does not apply."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 202.23,
+  "physician_bill": 63.41
+ }
+}

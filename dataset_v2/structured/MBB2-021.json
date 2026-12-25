@@ -1,0 +1,168 @@
+{
+ "payload": {
+  "case_id": "MBB2-021",
+  "hospital": {
+   "facility_id": "340016",
+   "facility_name": "HARRIS REGIONAL HOSPITAL",
+   "address": "68 HOSPITAL RD",
+   "city": "SYLVA",
+   "state": "NC",
+   "zip_code": "28779",
+   "county": "JACKSON",
+   "telephone": "(828) 586-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Kendall Testwood",
+   "dob": "11/21/1981",
+   "address": "4804 Birch St, Sylva, NC 28779",
+   "member_id": "KW427673333",
+   "group": "009984"
+  },
+  "account": "869929784",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "54-9161994",
+  "hospital_npi": "1886859932",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-09",
+     "rev": "0761",
+     "code": "20610",
+     "mods": [
+      "RT"
+     ],
+     "desc": "ASPIRATE/INJECT MAJOR JOINT",
+     "units": 3,
+     "unit_price": 930.83,
+     "amount": 2792.49,
+     "show_code": false,
+     "cdm": "646423"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-09",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "INJECTION TRAY STERILE",
+     "units": 1,
+     "unit_price": 45.16,
+     "amount": 45.16,
+     "show_code": false,
+     "cdm": "547054"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-09",
+     "rev": "0636",
+     "code": null,
+     "mods": [],
+     "desc": "TRIAMCINOLONE 40MG INJ",
+     "units": 1,
+     "unit_price": 95.9,
+     "amount": 95.9,
+     "show_code": false,
+     "cdm": "414085"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-08",
+   "due_date": "2026-12-03",
+   "show_fap_line": true,
+   "from": "2026-10-09",
+   "through": "2026-10-09",
+   "total_charges": 2933.55,
+   "balance": 2933.55
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Carolina Joint & Spine Clinic",
+   "specialty": "orthopedic surgery",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1489644350",
+   "tin": "58-9949525",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-09",
+     "code": "20610",
+     "mods": [
+      "RT"
+     ],
+     "desc": "ASPIRATE/INJECT MAJOR JOINT",
+     "units": 1,
+     "unit_price": 204.93,
+     "amount": 204.93,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-04",
+   "address": "149 Medical Pkwy Ste 457, Sylva, NC 28779",
+   "account": "P9398492",
+   "total_charges": 204.93,
+   "balance": 204.93
+  },
+  "good_faith_estimate": {
+   "issued": "2026-10-01",
+   "scheduled": "2026-10-09",
+   "blocks": [
+    {
+     "provider": "Carolina Joint & Spine Clinic",
+     "provider_type": "co-provider",
+     "items": [
+      [
+       "20610",
+       "Knee joint injection, physician",
+       1,
+       120.0
+      ]
+     ],
+     "total": 120.0
+    },
+    {
+     "provider": "HARRIS REGIONAL HOSPITAL",
+     "provider_type": "facility",
+     "items": [
+      [
+       "20610",
+       "Knee joint injection, facility",
+       1,
+       930.83
+      ],
+      [
+       "",
+       "Steroid medicine",
+       1,
+       95.9
+      ],
+      [
+       "",
+       "Injection supplies",
+       1,
+       45.16
+      ]
+     ],
+     "total": 1071.89
+    }
+   ],
+   "diagnosis": "Right knee osteoarthritis"
+  },
+  "consent_form": null
+ },
+ "eobs": []
+}

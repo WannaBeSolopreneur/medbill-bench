@@ -1,0 +1,40 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378"
+   ],
+   "overcharge_usd": 3419.03,
+   "medicare_rate": null,
+   "explanation": "Diagnostic colonoscopy 45378 is column 2 to polyp snare removal 45385 on the same date. The NCCI edit has modifier indicator 0, so modifier 59 cannot override it and line 4 should not be billed."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "45385",
+    "88305",
+    "45378"
+   ],
+   "overcharge_usd": 1008.39,
+   "medicare_rate": null,
+   "explanation": "The EOB took the 30% coinsurance from billed charges instead of the allowed amounts. Recomputed on the allowed amounts, the patient share is $1,231.27, not the printed $2,239.66."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 732.47,
+  "physician_bill": null
+ }
+}

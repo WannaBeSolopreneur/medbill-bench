@@ -1,0 +1,23 @@
+{
+  "bill_id": "MBB-050",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "billed_amount": 420.0,
+      "explanation": "Line 1: 1 unit \u00d7 $440.00 fee = $440.00, but the line amount is $420.00 (off by $20.00). Line 2 and the stated total of $526.00 match the printed line amounts."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "billed_amount": 526.0,
+      "explanation": "Facility is Baylor Scott & White Hospital Brenham, a nonprofit hospital subject to IRS Section 501(r) FAP rules, and the patient is self-pay/uninsured with $526.00 patient responsibility."
+    }
+  ]
+}

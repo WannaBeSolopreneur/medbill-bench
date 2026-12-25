@@ -1,0 +1,401 @@
+{
+ "payload": {
+  "case_id": "MBB3-027",
+  "hospital": {
+   "facility_id": "030007",
+   "facility_name": "VERDE VALLEY MEDICAL CENTER",
+   "address": "269 SOUTH CANDY LANE",
+   "city": "COTTONWOOD",
+   "state": "AZ",
+   "zip_code": "86326",
+   "county": "YAVAPAI",
+   "telephone": "(928) 773-2357",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Blake Demoray",
+   "dob": "07/10/1990",
+   "address": "3428 Oak St, Cottonwood, AZ 86326",
+   "member_id": "MB788880729",
+   "group": "046093"
+  },
+  "account": "604889274",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "67-2875794",
+  "hospital_npi": "1378695387",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-12",
+     "rev": "0510",
+     "code": "G0463",
+     "mods": [],
+     "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+     "units": 1,
+     "unit_price": 472.72,
+     "amount": 472.72,
+     "show_code": true,
+     "cdm": "340456"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-05",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -206.75
+    },
+    {
+     "date": "2026-11-05",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -214.28
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-11",
+   "due_date": "2026-12-06",
+   "show_fap_line": true,
+   "from": "2026-10-12",
+   "through": "2026-10-12",
+   "total_charges": 472.72,
+   "balance": 51.69
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Copper Basin Internal Medicine",
+   "specialty": "internal medicine",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1591985556",
+   "tin": "65-3357833",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-12",
+     "code": "99213",
+     "mods": [],
+     "desc": "OFFICE VISIT EST PT LVL 3",
+     "units": 1,
+     "unit_price": 160.19,
+     "amount": 160.19,
+     "pos": "22"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-12",
+     "code": "82962",
+     "mods": [],
+     "desc": "GLUCOSE FINGERSTICK",
+     "units": 2,
+     "unit_price": 26.05,
+     "amount": 52.1,
+     "pos": "22"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-12",
+     "code": "82962",
+     "mods": [],
+     "desc": "GLUCOSE FINGERSTICK",
+     "units": 1,
+     "unit_price": 26.05,
+     "amount": 26.05,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-05",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -105.8
+    },
+    {
+     "date": "2026-11-05",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -106.09
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-09",
+   "address": "698 Medical Pkwy Ste 229, Cottonwood, AZ 86326",
+   "account": "P1451332",
+   "total_charges": 238.34,
+   "balance": 26.45
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "VERDE VALLEY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "55195134315",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 472.72,
+       "discount": 214.28,
+       "allowed": 258.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.69,
+       "plan_paid": 206.75,
+       "you_owe": 51.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3100.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3151.69
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 472.72,
+     "total_discount": 214.28,
+     "total_allowed": 258.44,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 51.69,
+     "total_plan_paid": 206.75,
+     "total_you_owe": 51.69,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 472.72,
+       "discount": 214.28,
+       "allowed": 258.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.69,
+       "plan_paid": 206.75,
+       "you_owe": 51.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 51.69,
+     "correct_plan_paid": 206.75,
+     "processed": "2026-11-02"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Copper Basin Internal Medicine",
+     "network": "In-network",
+     "claim_no": "53662118262",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "99213",
+       "rev": null,
+       "desc": "OFFICE VISIT EST PT LVL 3",
+       "billed": 160.19,
+       "discount": 54.51,
+       "allowed": 105.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 21.14,
+       "plan_paid": 84.54,
+       "you_owe": 21.14,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-12",
+       "code": "82962",
+       "rev": null,
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 52.1,
+       "discount": 34.39,
+       "allowed": 17.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.54,
+       "plan_paid": 14.17,
+       "you_owe": 3.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-12",
+       "code": "82962",
+       "rev": null,
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 26.05,
+       "discount": 17.19,
+       "allowed": 8.86,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.77,
+       "plan_paid": 7.09,
+       "you_owe": 1.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3151.69
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3178.14
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 238.34,
+     "total_discount": 106.09,
+     "total_allowed": 132.25,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 26.45,
+     "total_plan_paid": 105.8,
+     "total_you_owe": 26.45,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-12",
+       "code": "99213",
+       "rev": null,
+       "desc": "OFFICE VISIT EST PT LVL 3",
+       "billed": 160.19,
+       "discount": 54.51,
+       "allowed": 105.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 21.14,
+       "plan_paid": 84.54,
+       "you_owe": 21.14,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-12",
+       "code": "82962",
+       "rev": null,
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 52.1,
+       "discount": 34.39,
+       "allowed": 17.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.54,
+       "plan_paid": 14.17,
+       "you_owe": 3.54,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-12",
+       "code": "82962",
+       "rev": null,
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 26.05,
+       "discount": 17.19,
+       "allowed": 8.86,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.77,
+       "plan_paid": 7.09,
+       "you_owe": 1.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 26.45,
+     "correct_plan_paid": 105.8,
+     "processed": "2026-11-02"
+    }
+   ],
+   "processed": "2026-11-02",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Blake Demoray",
+    "dob": "07/10/1990",
+    "address": "3428 Oak St, Cottonwood, AZ 86326",
+    "member_id": "MB788880729",
+    "group": "046093"
+   }
+  }
+ ]
+}

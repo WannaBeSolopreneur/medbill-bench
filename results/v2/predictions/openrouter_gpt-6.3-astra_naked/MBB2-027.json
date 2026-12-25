@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed for the head CT, and the radiologist billed the same CPT 70450 globally without modifier 26. The radiologist should bill only the professional interpretation."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "The out-of-network radiologist provided emergency ancillary services at an in-network hospital. The No Surprises Act limits patient responsibility to in-network coinsurance of 30% of $179.78, or $53.93, rather than the $196.77 billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

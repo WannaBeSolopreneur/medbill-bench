@@ -1,0 +1,26 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "10/06/2026",
+    "10/06/2026",
+    "10/06/2026"
+   ],
+   "codes": [
+    "97110",
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": 88.29,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient owes $88.29, but the total charges are $1298.33. The patient's out-of-pocket maximum is $5000 and has been met. The EOB shows a coinsurance of $37.52, $31.27 and $19.50, respectively, which is less than the allowed amount. The patient's total coinsurance is $88.29, which is less than the amount owed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 88.29,
+  "physician_bill": null
+ }
+}

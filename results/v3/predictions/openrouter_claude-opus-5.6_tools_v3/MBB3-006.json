@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-006",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 150.0,
+   "medicare_rate": null,
+   "explanation": "The EOB sets patient responsibility at $309.99, and the bill asks for the full $309.99. The $150.00 deposit paid 10/14/2026 (receipt R6969517, same account 783801771, for the 10/22/2026 procedure) is not credited on the bill. The correct balance is $309.99 - $150.00 = $159.99."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 159.99,
+  "physician_bill": null
+ }
+}

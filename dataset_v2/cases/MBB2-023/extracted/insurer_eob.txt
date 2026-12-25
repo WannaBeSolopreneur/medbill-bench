@@ -1,0 +1,43 @@
+ Aetrium Health                                                                                                                                                     THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Avery Synthetica                           Member ID:              XQ786450177                                  Group #:        898107
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                          Statement date: 11/10/2026
+
+ Claim # 82275963392           |   Provider: VERDE VALLEY MEDICAL CENTER                         |    In-network      |   Patient: Avery Synthetica
+Date           Service                     Code           Billed   Mbr savings        Mbr rate       Not payable   Deductible    Copay     Coins.   Plan share   Your share   Remarks
+10/19/2026     Pathology lab               88305         164.25          71.08           93.17              0.00          0.00    0.00      27.95        65.22        27.95   CO-45 PR-2
+10/19/2026     Recovery room                             566.35         373.79          192.56              0.00          0.00    0.00      57.77       134.79        57.77   CO-45 PR-2
+10/19/2026     GI procedure                43239        3,713.28      2,091.68        1,621.60              0.00          0.00    0.00     486.48     1,135.12       486.48   CO-45 PR-2
+10/19/2026     GI procedure                43235        2,833.45      1,211.85        1,621.60              0.00          0.00    0.00     486.48     1,135.12       486.48   CO-45 PR-2
+
+
+Claim totals                                           7,277.33      3,748.40      3,528.93                0.00           0.00    0.00   1,058.68     2,470.25    1,058.68
+ What you owe this provider for this claim:                        $1,058.68
+
+ Claim # 84060625197           |   Provider: Granite Pathology Group              |     In-network          |   Patient: Avery Synthetica
+Date           Service                     Code           Billed   Mbr savings        Mbr rate       Not payable   Deductible    Copay     Coins.   Plan share   Your share   Remarks
+10/19/2026     Laboratory                  88305         192.99          75.58          117.41              0.00          0.00    0.00      35.22        82.19        35.22   CO-45 PR-2
+
+
+Claim totals                                             192.99          75.58         117.41              0.00           0.00    0.00     35.22        82.19        35.22
+ What you owe this provider for this claim:                            $35.22
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                   Met after this statement
+ Deductible                                    $3,000.00                        $3,000.00                                  $3,000.00
+ Out-of-pocket maximum                         $8,000.00                        $3,900.00                                  $4,993.90
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                      Page 1
+

@@ -1,0 +1,28 @@
+Emergency Physicians of Tucson PLLC
+753 Medical Pkwy Ste 457, Tucson, AZ 85712 TIN 53-6932269 NPI 1471341966
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB467145260                                      2 PATIENT               Avery Sampleton
+3 DOB                     08/22/1981                                       11c PLAN                UnitedChoice HDHP 4000
+32 SERVICE FACILITY       TUCSON MEDICAL CENTER                            33 BILLING PROVIDER     Emergency Physicians of Tucson PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P0977985
+STATEMENT DATE            11/20/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/17/2026       23      99285              ER VISIT LEVEL 5                                  1     1966             $432.10
+
+28 TOTAL CHARGE                                                                                                            $432.10
+    11/16/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                 -$245.00
+    11/16/2026       CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                                   -$159.88
+
+
+AMOUNT YOU OWE                                                                                                             $27.22
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

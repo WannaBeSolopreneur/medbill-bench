@@ -1,0 +1,57 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "12002"
+   ],
+   "overcharge_usd": 812.4,
+   "medicare_rate": null,
+   "explanation": "Simple laceration repairs on the hand and forearm fall into the same CPT anatomical group (extremities including hands) and must be summed into a single code; CMS NCCI has a column-1/column-2 edit bundling 12001 (line 002) into 12002 (line 003) with modifier indicator 0 (never billable together)."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "12002"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 204.98,
+   "explanation": "Self-pay line 003 (CPT 12002, simple laceration repair 2.6-7.5 cm) is billed at $1,245.72, which is 6.08x the Medicare OPPS Addendum B rate of $204.98."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "12001",
+    "12002",
+    "99283",
+    "90714"
+   ],
+   "overcharge_usd": 2412.83,
+   "medicare_rate": null,
+   "explanation": "Tucson Medical Center is a voluntary non-profit hospital subject to IRS 501(r), and the uninsured patient's household income of $41,000 for a family of 3 is 150.1% of the 2026 FPL ($27,320), qualifying for 100% free care (at or below 200% FPL) on the $2,412.83 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "0710"
+   ],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Line 6 duplicates the first-hour recovery room charge on line 5 for the same surgery and date, with no offsetting credit or reversal. Removing it reduces patient coinsurance by $63.89."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "The out-of-network anesthesiologist provided protected ancillary services at an in-network hospital. The No Surprises Act limits patient responsibility to in-network cost sharing. With the deductible already met, 20% of the $885.06 allowed amount is $177.01, rather than the $2,072.08 billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

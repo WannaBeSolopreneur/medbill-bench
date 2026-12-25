@@ -1,0 +1,176 @@
+{
+ "payload": {
+  "case_id": "MBB3-009",
+  "hospital": {
+   "facility_id": "140166",
+   "facility_name": "ST. MARY'S HOSPITAL",
+   "address": "1800 E LAKE SHORE DR",
+   "city": "DECATUR",
+   "state": "IL",
+   "zip_code": "62521",
+   "county": "MACON",
+   "telephone": "(217) 464-2966",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "1",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Riley Sampleton",
+   "dob": "09/01/1999",
+   "address": "1818 Oak St, Decatur, IL 62521",
+   "member_id": "KW580183881",
+   "group": "817749"
+  },
+  "account": "587884555",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "88-9002918",
+  "hospital_npi": "1652168237",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-10",
+     "rev": "0351",
+     "code": "70450",
+     "mods": [],
+     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "units": 1,
+     "unit_price": 403.51,
+     "amount": 403.51,
+     "show_code": true,
+     "cdm": "587590"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-10",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 129.7,
+     "amount": 129.7,
+     "show_code": true,
+     "cdm": "209620"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-10",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 161.97,
+     "amount": 161.97,
+     "show_code": true,
+     "cdm": "403796"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-10",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 877.5,
+     "amount": 877.5,
+     "show_code": true,
+     "cdm": "895911"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-10",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 34.38,
+     "amount": 34.38,
+     "show_code": true,
+     "cdm": "811076"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-10",
+     "rev": "0450",
+     "code": "12011",
+     "mods": [],
+     "desc": "LAC REPAIR FACE SIMPLE TO 2.5CM",
+     "units": 1,
+     "unit_price": 709.07,
+     "amount": 709.07,
+     "show_code": true,
+     "cdm": "908697"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-09",
+   "due_date": "2026-12-04",
+   "show_fap_line": true,
+   "from": "2026-10-10",
+   "through": "2026-10-10",
+   "total_charges": 2316.13,
+   "balance": 2316.13
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Decatur PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1964192976",
+   "tin": "11-2998065",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-10",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 459.55,
+     "amount": 459.55,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-10",
+     "code": "12011",
+     "mods": [],
+     "desc": "LAC REPAIR FACE SIMPLE TO 2.5CM",
+     "units": 1,
+     "unit_price": 246.54,
+     "amount": 246.54,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-05",
+   "address": "424 Medical Pkwy Ste 230, Decatur, IL 62521",
+   "account": "P7984967",
+   "total_charges": 706.09,
+   "balance": 706.09
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

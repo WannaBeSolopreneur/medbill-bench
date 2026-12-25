@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed ER level 5 (99285 per the EOB) for an itchy mosquito bite. The patient describes a brief look and a packet of anti-itch cream, and the bill shows no tests, procedures, IV or monitoring. This fits a level 1-2 visit (99281-99282)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The doctor billed 99285, which requires high-complexity medical decision making. The patient describes about 10 minutes for a normal mosquito bite, with no workup and only anti-itch cream. This fits straightforward or low complexity (99281-99282, at most 99283)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

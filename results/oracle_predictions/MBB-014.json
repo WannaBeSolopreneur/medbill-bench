@@ -1,0 +1,48 @@
+{
+  "bill_id": "MBB-014",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 96.0,
+      "estimated_overcharge": 48.0,
+      "explanation": "Code 85025 appears on 2 lines (2, 4) for the same date of service 2027-03-04 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $48.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-03-04",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "12002"
+      ],
+      "expected_medicare_rate": 204.98,
+      "billed_amount": 1223.0,
+      "estimated_overcharge": 1018.02,
+      "explanation": "Line 1 bills $1,223.00 for 1 unit(s) of 12002, which is $1,223.00 per unit. The Medicare allowed amount is $204.98 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 5.97x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator Q1, APC 5051",
+      "billed_per_unit": 1223.0,
+      "markup_multiple": 5.97,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 1066.02
+}

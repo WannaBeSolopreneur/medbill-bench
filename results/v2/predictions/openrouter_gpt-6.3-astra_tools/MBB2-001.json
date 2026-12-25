@@ -1,0 +1,52 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "CO-45"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "The in-network hospital bills $2,035.09 instead of the EOB patient responsibility of $391.34. The hospital failed to apply the $1,643.75 contractual adjustment."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "0270"
+   ],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "Line 3 duplicates the identical $44.66 elastic bandage charge on line 2. The patient describes one ankle wrap, and no reversal or credit appears."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The highest-level ER visit charge is inconsistent with the described uncomplicated ankle injury, single X-ray, elastic bandage, oral ibuprofen and discharge after approximately one hour."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "002",
+    "003",
+    "004",
+    "005"
+   ],
+   "codes": [
+    "45380",
+    "218.84",
+    "120.56",
+    "589.75"
+   ],
+   "overcharge_usd": 5920.4,
+   "medicare_rate": null,
+   "explanation": "The charges are 5x or more of the Medicare rate. Patient income is $39,000/year."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "002",
+    "003",
+    "004",
+    "005"
+   ],
+   "codes": [
+    "45380",
+    "218.84",
+    "120.56",
+    "589.75"
+   ],
+   "overcharge_usd": 5920.4,
+   "medicare_rate": null,
+   "explanation": "Self-pay bill is $400 above the Good Faith Estimate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 5920.4
+ }
+}

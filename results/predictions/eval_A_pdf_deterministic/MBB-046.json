@@ -1,0 +1,97 @@
+{
+  "bill_id": "MBB-046",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1634.0,
+      "estimated_overcharge": 1212.69,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "nsa_gfe_violation"
+  ],
+  "total_estimated_overcharge": 1212.69,
+  "extracted_bill": {
+    "bill_id": "MBB-046",
+    "bill_type": "ub04",
+    "hospital_facility_id": "670327",
+    "hospital_name": "EXCEPTIONAL COMMUNITY HOSPITAL LUBBOCK",
+    "state": "TX",
+    "zip_code": "79424",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-26",
+    "patient_insurance_status": "insured_out_of_network_er",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1212.69,
+    "out_of_network_balance_billed": true,
+    "stated_total": 1634.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 641.0,
+        "line_total": 641.0,
+        "service_date": "2027-02-26"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 160.0,
+        "line_total": 160.0,
+        "service_date": "2027-02-26"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0307",
+        "hcpcs": "81003",
+        "modifier": null,
+        "description": "URINALYSIS, AUTOMATED DIPSTICK ONLY",
+        "units": 1.0,
+        "unit_price": 135.0,
+        "line_total": 135.0,
+        "service_date": "2027-02-26"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": "96360",
+        "modifier": null,
+        "description": "IV FLUID INFUSION, FIRST HOUR",
+        "units": 1.0,
+        "unit_price": 698.0,
+        "line_total": 698.0,
+        "service_date": "2027-02-26"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.013,
+    "parse_audit_seconds": 0.024,
+    "total_seconds": 0.037
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

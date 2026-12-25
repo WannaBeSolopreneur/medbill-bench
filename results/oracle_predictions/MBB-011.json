@@ -1,0 +1,32 @@
+{
+  "bill_id": "MBB-011",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99283",
+        "99284"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 166.0,
+      "estimated_overcharge": 166.0,
+      "explanation": "Codes 99284 (Column 1) and 99283 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 99283 is normally bundled into 99284.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99284",
+      "column2": "99283",
+      "modifier_indicator": 1,
+      "service_date": "2027-02-08",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 166.0
+}

@@ -1,0 +1,17 @@
+{
+  "bill_id": "MBB-005",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "29125",
+        "99283"
+      ],
+      "explanation": "Hospital Outpatient NCCI PTP edit pairs 29125 (000-day global minor procedure, column 1) with 99283 (column 2), modifier indicator 1. Neither line has modifier 25 or any other NCCI bypass modifier, so the ED visit is not separately reportable with the splint application."
+    }
+  ]
+}

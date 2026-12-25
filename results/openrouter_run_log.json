@@ -1,0 +1,654 @@
+[
+  {
+    "model": "anthropic/claude-opus-5.6",
+    "mode": "naked",
+    "bills": 15,
+    "prompt_tokens": 32507,
+    "completion_tokens": 14186,
+    "reasoning_tokens": 9026,
+    "cost_usd": 0.413748,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 9.49,
+    "wall_seconds": 8.6,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "anthropic/claude-opus-5.6",
+    "mode": "harness",
+    "bills": 15,
+    "prompt_tokens": 19367,
+    "completion_tokens": 5907,
+    "reasoning_tokens": 168,
+    "cost_usd": 0.195608,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 3.58,
+    "wall_seconds": 8.3,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-005",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-006",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-010",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-6.3-astra",
+    "mode": "naked",
+    "bills": 15,
+    "prompt_tokens": 20622,
+    "completion_tokens": 5079,
+    "reasoning_tokens": 2343,
+    "cost_usd": 0.397136,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 8.81,
+    "wall_seconds": 7.3,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-6.3-astra",
+    "mode": "harness",
+    "bills": 15,
+    "prompt_tokens": 12432,
+    "completion_tokens": 5588,
+    "reasoning_tokens": 26,
+    "cost_usd": 0.322976,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 5.41,
+    "wall_seconds": 18.7,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-005",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-006",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-008",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-010",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-016",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-023",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-025",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-038",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-039",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "google/gemini-4-argon",
+    "mode": "naked",
+    "bills": 15,
+    "prompt_tokens": 23733,
+    "completion_tokens": 13700,
+    "reasoning_tokens": 9845,
+    "cost_usd": 0.368932,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 15.08,
+    "wall_seconds": 36.2,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-023",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-025",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-038",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-039",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "google/gemini-4-argon",
+    "mode": "harness",
+    "bills": 15,
+    "prompt_tokens": 14823,
+    "completion_tokens": 8293,
+    "reasoning_tokens": 1007,
+    "cost_usd": 0.225152,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 9.29,
+    "wall_seconds": 31.7,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-005",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-006",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-008",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-010",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-016",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-023",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-025",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-038",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-039",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "mode": "naked",
+    "bills": 15,
+    "prompt_tokens": 40209,
+    "completion_tokens": 306541,
+    "reasoning_tokens": 301988,
+    "cost_usd": 1.884912,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 387.03,
+    "wall_seconds": 1271.7,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-005",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-006",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-008",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-010",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-016",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-023",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-025",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-038",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-039",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "mode": "harness",
+    "bills": 15,
+    "prompt_tokens": 31629,
+    "completion_tokens": 15307,
+    "reasoning_tokens": 10967,
+    "cost_usd": 0.117276,
+    "rerun_extra_cost_usd": 0.0,
+    "rerun_extra_calls": 0,
+    "avg_latency_seconds": 10.32,
+    "wall_seconds": 45.0,
+    "json_parse_errors": 0,
+    "api_errors": 0,
+    "retries": 0,
+    "truncated": 0,
+    "missing_predictions": [],
+    "call_log": [
+      {
+        "round": 0,
+        "bill_id": "MBB-005",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-006",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-008",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-010",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-016",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-022",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-023",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-025",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-029",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-035",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-038",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-039",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-040",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-043",
+        "error": null,
+        "parse_ok": true
+      },
+      {
+        "round": 0,
+        "bill_id": "MBB-050",
+        "error": null,
+        "parse_ok": true
+      }
+    ]
+  }
+]

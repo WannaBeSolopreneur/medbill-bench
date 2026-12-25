@@ -1,0 +1,44 @@
+{
+  "bill_id": "MBB-012",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 8.83,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 126.17,
+      "explanation": "Line 2 36415 billed $135.00 (1 unit(s)), 15.29x the Medicare OPPS facility allowed amount of $8.83 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 118.0,
+      "billed_amount": 920.0,
+      "estimated_overcharge": 802.0,
+      "explanation": "Line 3 70450 billed $920.00 (1 unit(s)), 7.80x the Medicare OPPS facility allowed amount of $118.00 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 182.23,
+      "explanation": "Line 4 85025 billed $190.00 (1 unit(s)), 24.45x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    }
+  ]
+}

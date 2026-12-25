@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-004",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378"
+   ],
+   "overcharge_usd": 3008.11,
+   "medicare_rate": null,
+   "explanation": "Diagnostic colonoscopy (45378) is included in colon scope with biopsy (45380) under NCCI edits. The patient describes a single colonoscopy with biopsies, so the diagnostic procedure cannot be billed separately."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "00811"
+   ],
+   "overcharge_usd": 1667.06,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology at an in-network hospital is protected by the No Surprises Act. Anesthesiology cannot qualify for a consent waiver. The correct in-network coinsurance is 30% of $778.57, or $233.57, rather than the $1,900.63 billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 543.98,
+  "physician_bill": 233.57
+ }
+}

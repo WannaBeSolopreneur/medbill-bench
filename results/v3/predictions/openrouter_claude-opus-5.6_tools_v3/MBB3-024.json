@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The bill charges ER level 5, the highest level. The patient describes a 15-minute visit where a tick was removed with tweezers and the skin was wiped. The bill shows no tests, drugs, imaging or monitoring, so a low-level visit is what the documents support."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured, and CMS lists Memorial Hospital (CCN 141305) as voluntary non-profit. Income of $58,000 for a family of 4 is 175.76% of the 2026 poverty guideline ($33,000). That is below the default 200% free-care limit ($66,000), so the full $2,097.09 balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

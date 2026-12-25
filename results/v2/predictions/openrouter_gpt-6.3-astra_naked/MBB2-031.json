@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-031",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "99283",
+    "12001"
+   ],
+   "overcharge_usd": 1596.26,
+   "medicare_rate": null,
+   "explanation": "The hospital bills the full $2,032.68 despite the revised EOB dated 11/21/2026 establishing patient responsibility of $436.42. The hospital failed to post the $525.58 insurance payment and $1,070.68 contractual adjustment."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a level-5 emergency visit requiring high-complexity medical decision-making. The patient describes an uncomplicated fingertip cut treated with local anesthetic and three stitches, and the bills show no additional testing, serious complications or high-risk management supporting that level."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 436.42,
+  "physician_bill": null
+ }
+}

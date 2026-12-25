@@ -1,0 +1,144 @@
+{
+ "payload": {
+  "case_id": "MBB2-020",
+  "hospital": {
+   "facility_id": "440008",
+   "facility_name": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+   "address": "200 W CHURCH ST",
+   "city": "LEXINGTON",
+   "state": "TN",
+   "zip_code": "38351",
+   "county": "HENDERSON",
+   "telephone": "(731) 968-1801",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "Not Available",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Avery Placeholt",
+   "dob": "04/22/1995",
+   "address": "3585 Maple St, Lexington, TN 38351",
+   "member_id": "ZR575377032",
+   "group": "912677"
+  },
+  "account": "796785698",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "34-7178919",
+  "hospital_npi": "1032751084",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "rev": "0320",
+     "code": "73110",
+     "mods": [
+      "RT"
+     ],
+     "desc": "XR WRIST COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 393.64,
+     "amount": 393.64,
+     "show_code": false,
+     "cdm": "540462"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-19",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SPLINT WRIST PREFAB",
+     "units": 1,
+     "unit_price": 143.65,
+     "amount": 143.65,
+     "show_code": false,
+     "cdm": "973271"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-19",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1332.26,
+     "amount": 1332.26,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-19",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "IBUPROFEN 800MG TAB",
+     "units": 1,
+     "unit_price": 21.2,
+     "amount": 21.2,
+     "show_code": false,
+     "cdm": "327663"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-19",
+     "desc": "UNINSURED DISCOUNT 20%",
+     "amount": -378.15
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-18",
+   "due_date": "2026-12-13",
+   "show_fap_line": true,
+   "from": "2026-10-19",
+   "through": "2026-10-19",
+   "total_charges": 1890.75,
+   "balance": 1512.6
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Volunteer Radiology PC",
+   "specialty": "radiology",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1793551778",
+   "tin": "35-1943688",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "code": "73110",
+     "mods": [
+      "26",
+      "RT"
+     ],
+     "desc": "XR WRIST COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 36.97,
+     "amount": 36.97,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "address": "874 Medical Pkwy Ste 140, Lexington, TN 38351",
+   "account": "P5938050",
+   "total_charges": 36.97,
+   "balance": 36.97
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

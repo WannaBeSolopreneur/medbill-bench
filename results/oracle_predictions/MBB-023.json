@@ -1,0 +1,51 @@
+{
+  "bill_id": "MBB-023",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 64.0,
+      "estimated_overcharge": 32.0,
+      "explanation": "Code 93010 appears on 2 lines (2, 5) for the same date of service 2027-03-06 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $32.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-03-06",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "96374",
+        "99285"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 78.0,
+      "estimated_overcharge": 78.0,
+      "explanation": "Codes 99285 (Column 1) and 96374 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 96374 is normally bundled into 99285.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99285",
+      "column2": "96374",
+      "modifier_indicator": 1,
+      "service_date": "2027-03-06",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 110.0
+}

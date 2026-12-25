@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-006",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "11102",
+    "17000"
+   ],
+   "overcharge_usd": 146.74,
+   "medicare_rate": null,
+   "explanation": "The $5,000 in-network out-of-pocket maximum was already met before this statement. The EOB incorrectly assigns $124.60 in hospital coinsurance and $22.14 in physician coinsurance. Both claims should have zero patient responsibility."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "17000",
+    "11102"
+   ],
+   "overcharge_usd": 131.4,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 was used on lesion destruction (17000) to bypass the NCCI edit with tangential biopsy (11102). The patient describes biopsy and freezing of the same lesion during the same encounter, so distinct procedural services are not supported."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

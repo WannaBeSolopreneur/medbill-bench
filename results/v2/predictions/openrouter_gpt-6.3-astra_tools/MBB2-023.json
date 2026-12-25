@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "Diagnostic endoscopy (43235) is included in endoscopy with biopsy (43239). The CMS hospital NCCI edit has modifier indicator 0, prohibiting separate billing. Removing line 4 eliminates $486.48 in patient coinsurance."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Granite Pathology Group billed global pathology code 88305 without modifier 26, while the hospital also billed 88305 on line 1 for the same biopsy. The physician should bill only the professional interpretation using modifier 26."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

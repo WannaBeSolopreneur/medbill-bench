@@ -1,0 +1,48 @@
+ Prairie BlueCross Mutual                                                                                                                                             THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Blake Synthetica                           Member ID:              KW955193684                                        Group #:        199329
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                                Statement date: 11/14/2026
+
+ Claim # 59127997293             |   Provider: HIGH POINT REGIONAL HEALTH SYSTEM                        |   In-network           |    Patient: Blake Synthetica
+Svc date       Service                     Code           Billed     Plan disc.     Allowed          Not cov.   Deductible            Copay     Coins.   Plan paid   You owe    Remarks
+10/21/2026     Emergency room              99284        1,401.21        591.24          809.97           0.00         0.00           350.00       0.00     459.97      350.00   CO-45 PR-3
+10/21/2026     Pharmacy                                  205.24         135.46           69.78           0.00        69.78             0.00       0.00        0.00      69.78   CO-45 PR-1
+10/21/2026     Laboratory                  80053         264.26         174.41           89.85           0.00        89.85             0.00       0.00        0.00      89.85   CO-45 PR-1
+10/21/2026     CT scan                     74177        1,202.49        525.27          677.22           0.00       677.22             0.00       0.00        0.00     677.22   CO-45 PR-1
+10/21/2026     Laboratory                  36415           35.63         23.52           12.11           0.00        12.11             0.00       0.00        0.00      12.11   CO-45 PR-1
+10/21/2026     Observation / treatment     G0378        1,449.54        956.70          492.84           0.00       492.84             0.00       0.00        0.00     492.84   CO-45 PR-1
+
+
+Claim totals                                           4,558.37      2,406.60      2,151.77             0.00     1,341.80            350.00       0.00     459.97    1,691.80
+ What you owe this provider for this claim:                        $1,691.80
+
+ Claim # 48037209595             |   Provider: Piedmont Inpatient Physicians PA                  |   Out-of-network          |       Patient: Blake Synthetica
+Svc date       Service                     Code           Billed     Plan disc.     Allowed          Not cov.   Deductible            Copay     Coins.   Plan paid   You owe    Remarks
+10/21/2026     Doctor visit                99222         422.60           0.00          212.52        210.08         58.20             0.00      61.73      92.59      330.01   PR-45 PR-1 PR-2
+
+
+Claim totals                                             422.60           0.00      212.52            210.08        58.20              0.00      61.73      92.59     330.01
+ What you owe this provider for this claim:                          $330.01
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                Met after this statement
+ Deductible                                    $2,500.00                        $1,100.00                               $2,500.00
+ Out-of-pocket maximum                         $6,500.00                        $1,100.00                               $2,850.00
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-1 (Patient Responsibility): Deductible Amount
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                             Page 1
+

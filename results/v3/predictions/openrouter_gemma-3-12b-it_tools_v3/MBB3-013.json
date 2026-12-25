@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 69.75,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $98.00, but the EOB indicates the patient owes only $97.35 after the CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 4.88,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a patient balance of $27.22, but the EOB indicates the patient owes only $27.22 after the CO-45 write-off."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states the doctor looked at the bite and gave cream for 10 minutes. 99285 is appropriate for a brief ER visit, but the patient's description suggests a lower level would be more appropriate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 28.25,
+  "physician_bill": 27.22
+ }
+}

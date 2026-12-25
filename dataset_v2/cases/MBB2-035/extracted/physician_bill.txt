@@ -1,0 +1,29 @@
+Emergency Physicians of Cottonwood PLLC
+334 Medical Pkwy Ste 190, Cottonwood, AZ 86326 TIN 17-1307051 NPI 1234379789
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             XQ124721887                                      2 PATIENT               Hayden Fictora
+3 DOB                     01/20/1965                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       VERDE VALLEY MEDICAL CENTER                      33 BILLING PROVIDER     Emergency Physicians of Cottonwood PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P0834280
+STATEMENT DATE            11/21/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/24/2026       23      99283-25           ER VISIT LEVEL 3                                  1    9789              $191.92
+2       10/24/2026       23      93000              EKG COMPLETE W/ READ                              1    9789               $45.99
+
+28 TOTAL CHARGE                                                                                                            $237.91
+    11/18/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                     -$101.12
+    11/18/2026       CONTRACTUAL ADJ - AETRIUM HEALTH                                                                        -$93.46
+
+
+AMOUNT YOU OWE                                                                                                             $43.33
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                Page 1
+

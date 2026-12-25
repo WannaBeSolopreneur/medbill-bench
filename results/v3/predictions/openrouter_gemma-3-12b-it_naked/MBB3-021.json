@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were watched for about 8 hours, which suggests a level 4 or 5 ER visit. Billed as 99285 (Level 5), which is appropriate."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "96365",
+    "36415",
+    "80048",
+    "99285-25",
+    "J0716-59",
+    "J0716"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $500.00, but the EOB indicates the patient owes $500.00. No overbilling."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 500.0
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ },
+ "_timeout": true,
+ "_note": "No answer within hard 180s wall-clock limit on final single attempt; saved as empty timeout prediction."
+}

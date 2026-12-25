@@ -1,0 +1,55 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "12001",
+    "11400"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "12001-XS bypasses the hospital NCCI pair (11400 column 1, 12001 column 2, modifier indicator 1). The patient had one mole excised from the upper back and closed with stitches at the same site and session, so XS is not justified. Simple repair is included in the excision."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 723.47,
+   "explanation": "Self-pay bill. 11400 is billed at $4,066.34 versus the OPPS Addendum B rate of $723.47 per unit (about 5.6x Medicare)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "12001",
+    "11400",
+    "88305"
+   ],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at High Point Regional Health System, a CMS voluntary non-profit (501(r)). Household of 5 with income $109,000 is 281.8% of the 2026 FPL ($38,680), within the 400% FPL 50% discount band. Policy forgives half of the $5,135.19 printed balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

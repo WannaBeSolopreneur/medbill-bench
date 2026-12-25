@@ -1,0 +1,11 @@
+{
+  "bill_id": "MBB-035",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Wellmont Holston Valley Medical Center is a nonprofit hospital subject to IRS 501(r) financial assistance rules, and the in-network patient's stated out-of-pocket balance is $1,064.48, which is at least $1,000."
+    }
+  ]
+}

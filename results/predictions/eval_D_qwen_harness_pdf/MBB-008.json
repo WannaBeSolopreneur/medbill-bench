@@ -1,0 +1,241 @@
+{
+  "bill_id": "MBB-008",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 505.0,
+      "estimated_overcharge": 240.0,
+      "explanation": "Code 85025 appears on 2 lines (4, 5) for the same date of service 2027-02-16 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $240.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-02-16",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 1320.0,
+      "explanation": "Code 96374 is billed for 3 units on 2027-02-16, above the 2027 Q1 NCCI MUE limit of 1 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "total_units": 3.0,
+      "mue_limit": 1,
+      "service_date": "2027-02-16",
+      "finding_id": "F02"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 4103.0,
+      "estimated_overcharge": 1320.0,
+      "explanation": "The bill states a total of $4,103.00, but the line totals add up to $2,783.00, a difference of $1,320.00.",
+      "rule_reference": "Arithmetic check: stated_total must equal the sum of line totals",
+      "math_scope": "bill_total",
+      "expected_amount": 2783.0,
+      "finding_id": "F03"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 0.0,
+      "explanation": "Line 1 shows a total of $660.00, but 3 units x $660.00 = $1,980.00, a difference of $-1,320.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 1980.0,
+      "finding_id": "F04"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "math_error",
+    "mue_violation"
+  ],
+  "total_estimated_overcharge": 2880.0,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-008",
+    "bill_type": "ub04",
+    "hospital_facility_id": "060124",
+    "hospital_name": "ORTHOCOLORADO HOSP AT ST ANTHONY MED CAMPUS",
+    "state": "CO",
+    "zip_code": "80228",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-16",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 307.38,
+    "out_of_network_balance_billed": false,
+    "stated_total": 4103.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0260",
+        "hcpcs": "96374",
+        "modifier": null,
+        "description": null,
+        "units": 3.0,
+        "unit_price": 660.0,
+        "line_total": 660.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0300",
+        "hcpcs": "36415",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 310.0,
+        "line_total": 310.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 962.0,
+        "line_total": 962.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 265.0,
+        "line_total": 265.0
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 240.0,
+        "line_total": 240.0
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0350",
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 346.0,
+        "line_total": 346.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier XU not printed on the bill",
+        "line 2: dropped modifier XU not printed on the bill",
+        "line 3: dropped modifier XU not printed on the bill",
+        "line 4: dropped modifier XU not printed on the bill",
+        "line 5: dropped modifier XU not printed on the bill",
+        "line 6: dropped modifier XU not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "ub04",
+    "good_faith_estimate": null,
+    "hospital_name": "Orthocolorado Hosp At St Anthony Med Campus",
+    "line_items": [
+      {
+        "hcpcs": "96374",
+        "line_total": 660,
+        "modifier": "XU",
+        "revenue_code": "0260",
+        "unit_price": 660,
+        "units": 3
+      },
+      {
+        "hcpcs": "36415",
+        "line_total": 310,
+        "modifier": "XU",
+        "revenue_code": "0300",
+        "unit_price": 310,
+        "units": 1
+      },
+      {
+        "hcpcs": "99284",
+        "line_total": 962,
+        "modifier": "XU",
+        "revenue_code": "0450",
+        "unit_price": 962,
+        "units": 1
+      },
+      {
+        "hcpcs": "85025",
+        "line_total": 265,
+        "modifier": "XU",
+        "revenue_code": "0305",
+        "unit_price": 265,
+        "units": 1
+      },
+      {
+        "hcpcs": "85025",
+        "line_total": 240,
+        "modifier": "XU",
+        "revenue_code": "0305",
+        "unit_price": 240,
+        "units": 1
+      },
+      {
+        "hcpcs": "70450",
+        "line_total": 346,
+        "modifier": "XU",
+        "revenue_code": "0350",
+        "unit_price": 346,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_in_network",
+    "patient_responsibility": null,
+    "service_date": "02/16/2027",
+    "state": "CO",
+    "stated_total": 4103,
+    "zip_code": "80228"
+  },
+  "llm_seconds": 42.96,
+  "usage": {
+    "prompt_tokens": 956,
+    "completion_tokens": 422,
+    "total_tokens": 1378
+  },
+  "used_parser_fallback": false
+}

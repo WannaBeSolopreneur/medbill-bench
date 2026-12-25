@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital is proprietary (not voluntary nonprofit), so charity care eligibility does not apply."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0
+ }
+}

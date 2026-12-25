@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "07",
+    "0303"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 1133.0,
+   "medicare_rate": null,
+   "explanation": "ER visit level 4 charge of $1615.72 is 5x the Medicare rate for a Level 4 ER visit. The patient's income is $41,500 for a household of 3, which is below the poverty line. This is an extreme markup."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "0301"
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "Comprehensive Metabolic Panel (80053) is billed separately from the CBC. This is an unbundled service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2780.07,
+  "physician_bill": null
+ }
+}

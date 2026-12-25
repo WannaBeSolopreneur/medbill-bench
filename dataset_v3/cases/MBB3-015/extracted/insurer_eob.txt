@@ -1,0 +1,40 @@
+ Prairie BlueCross Mutual                                                                                                                                    THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Parker Mockford                            Member ID:              MB691182347                               Group #:        805352
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                       Statement date: 11/18/2026
+
+ Claim # 59084860471              |   Provider: UNITY MEDICAL CENTER              |    In-network    |     Patient: Parker Mockford
+Svc date       Service                     Code           Billed     Plan disc.       Allowed    Not cov.       Deductible   Copay     Coins.   Plan paid   You owe   Remarks
+10/16/2026     CT scan                     70498         624.80         284.32          340.48           0.00         0.00     0.00     68.10     272.38      68.10   CO-45 PR-2
+10/16/2026     Observation / treatment     G0378        1,375.04        907.53          467.51           0.00         0.00     0.00     93.50     374.01      93.50   CO-45 PR-2
+10/16/2026     Laboratory                  85025         135.42          89.38           46.04           0.00         0.00     0.00      9.21      36.83       9.21   CO-45 PR-2
+10/16/2026     Heart test (EKG)            93005         250.86         136.35          114.51           0.00         0.00     0.00     22.90      91.61      22.90   CO-45 PR-2
+10/16/2026     Laboratory                  36415           36.06         23.80           12.26           0.00         0.00     0.00      2.45        9.81      2.45   CO-45 PR-2
+10/16/2026     Laboratory                  80053         282.48         186.44           96.04           0.00         0.00     0.00     19.21      76.83      19.21   CO-45 PR-2
+10/16/2026     CT scan                     70496         596.77         256.29          340.48           0.00         0.00     0.00     68.10     272.38      68.10   CO-45 PR-2
+10/16/2026     Emergency room              99285        1,945.88        789.86        1,156.02           0.00         0.00   350.00      0.00     806.02     350.00   CO-45 PR-3
+
+
+Claim totals                                           5,247.31      2,673.97         2,573.34       0.00            0.00    350.00   283.47    1,939.87     633.47
+ What you owe this provider for this claim:                          $633.47
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement             Met after this statement
+ Deductible                                     $2,500.00                       $2,500.00                            $2,500.00
+ Out-of-pocket maximum                          $6,500.00                       $4,100.00                            $4,733.47
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                              Page 1
+

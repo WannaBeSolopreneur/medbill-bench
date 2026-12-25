@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "Emergency care at an out-of-network hospital may only be billed at in-network cost sharing under the No Surprises Act. The deductible is met, so the patient owes 30% of the $1,164.74 allowed amount, or $349.42. The hospital billed $1,416.25, which includes 50% out-of-network coinsurance plus $833.87 above the allowed amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

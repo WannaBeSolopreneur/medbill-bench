@@ -1,0 +1,84 @@
+{
+  "case_id": "MBB2-027",
+  "title": "OON teleradiology balance bill + global CT",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340004",
+    "name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+    "state": "NC",
+    "county": "GUILFORD",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-027-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 142.84,
+      "medicare_rate": null,
+      "evidence": "OON radiologist during emergency care at an in-network hospital. Only in-network cost sharing may be billed.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "oon_ancillary_radiology",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-027-T2",
+      "trap_type": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "70450"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Hospital billed the head CT. The radiologist billed it globally with no modifier 26.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 282.34,
+    "physician_bill": 196.77
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 282.34,
+    "physician_bill": null
+  },
+  "total_overcharge_usd": 142.84,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

@@ -1,0 +1,9 @@
+{
+  "bill_id": "MBB-037",
+  "bill_type": "cms1500",
+  "is_clean_control": true,
+  "planned_trap_types": [],
+  "trap_count": 0,
+  "traps": [],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

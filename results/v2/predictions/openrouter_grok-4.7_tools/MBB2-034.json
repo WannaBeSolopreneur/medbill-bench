@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-034",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "96372",
+    "96374"
+   ],
+   "overcharge_usd": 206.92,
+   "medicare_rate": null,
+   "explanation": "96372-XU bypasses the hospital NCCI pair (96374 column 1, 96372 column 2, modifier indicator 1). The visit was one IV session: nausea medicine given through the IV, with only J2405 on the bill and no separate IM/SQ drug or site to justify XU."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 332.51,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,738 @@
+{
+ "payload": {
+  "case_id": "MBB2-031",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Rowan Sampleton",
+   "dob": "09/03/1970",
+   "address": "2015 Elm St, Crossville, TN 38555",
+   "member_id": "MB132203393",
+   "group": "479581"
+  },
+  "account": "685351976",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "29-7438355",
+  "hospital_npi": "1500643630",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-09-26",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LIDOCAINE 1% 5ML",
+     "units": 1,
+     "unit_price": 11.71,
+     "amount": 11.71,
+     "show_code": false,
+     "cdm": "600450"
+    },
+    {
+     "ln": 2,
+     "date": "2026-09-26",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SUTURE TRAY",
+     "units": 1,
+     "unit_price": 113.74,
+     "amount": 113.74,
+     "show_code": false,
+     "cdm": "671846"
+    },
+    {
+     "ln": 3,
+     "date": "2026-09-26",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1012.9,
+     "amount": 1012.9,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 4,
+     "date": "2026-09-26",
+     "rev": "0450",
+     "code": "12001",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 894.33,
+     "amount": 894.33,
+     "show_code": true,
+     "cdm": "673373"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-19",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": 0.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-30",
+   "due_date": "2026-12-25",
+   "show_fap_line": true,
+   "from": "2026-09-26",
+   "through": "2026-09-26",
+   "total_charges": 2032.68,
+   "balance": 2032.68
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Crossville PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1103844809",
+   "tin": "18-5733687",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-09-26",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 464.7,
+     "amount": 464.7,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-09-26",
+     "code": "12001",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 99.73,
+     "amount": 99.73,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-19",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -310.17
+    },
+    {
+     "date": "2026-10-19",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -176.72
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-27",
+   "address": "774 Medical Pkwy Ste 177, Crossville, TN 38555",
+   "account": "P7733105",
+   "total_charges": 564.43,
+   "balance": 77.54
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "80777898159",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0250",
+       "desc": "LIDOCAINE 1% 5ML",
+       "billed": 11.71,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 11.71,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.74,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 113.74,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-26",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1012.9,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1012.9,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 894.33,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 894.33,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3050.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3050.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2032.68,
+     "total_discount": 0.0,
+     "total_allowed": 0.0,
+     "total_not_covered": 2032.68,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 0.0,
+     "total_you_owe": 0.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0250",
+       "desc": "LIDOCAINE 1% 5ML",
+       "billed": 11.71,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 11.71,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.74,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 113.74,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-26",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1012.9,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1012.9,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 894.33,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 894.33,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 0.0,
+     "correct_plan_paid": 0.0,
+     "processed": "2026-10-16"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Crossville PLLC",
+     "network": "In-network",
+     "claim_no": "21487912120",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 464.7,
+       "discount": 153.71,
+       "allowed": 310.99,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 62.2,
+       "plan_paid": 248.79,
+       "you_owe": 62.2,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": null,
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 99.73,
+       "discount": 23.01,
+       "allowed": 76.72,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 15.34,
+       "plan_paid": 61.38,
+       "you_owe": 15.34,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3486.42
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3563.96
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 564.43,
+     "total_discount": 176.72,
+     "total_allowed": 387.71,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 77.54,
+     "total_plan_paid": 310.17,
+     "total_you_owe": 77.54,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 464.7,
+       "discount": 153.71,
+       "allowed": 310.99,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 62.2,
+       "plan_paid": 248.79,
+       "you_owe": 62.2,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": null,
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 99.73,
+       "discount": 23.01,
+       "allowed": 76.72,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 15.34,
+       "plan_paid": 61.38,
+       "you_owe": 15.34,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 77.54,
+     "correct_plan_paid": 310.17,
+     "processed": "2026-10-16"
+    }
+   ],
+   "processed": "2026-10-16",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Rowan Sampleton",
+    "dob": "09/03/1970",
+    "address": "2015 Elm St, Crossville, TN 38555",
+    "member_id": "MB132203393",
+    "group": "479581"
+   }
+  },
+  {
+   "kind": "insurer_eob_revised",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "80777898159",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0250",
+       "desc": "LIDOCAINE 1% 5ML",
+       "billed": 11.71,
+       "discount": 7.73,
+       "allowed": 3.98,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.8,
+       "plan_paid": 3.18,
+       "you_owe": 0.8,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.74,
+       "discount": 75.07,
+       "allowed": 38.67,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.73,
+       "plan_paid": 30.94,
+       "you_owe": 7.73,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-26",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1012.9,
+       "discount": 483.01,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 894.33,
+       "discount": 504.87,
+       "allowed": 389.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 77.89,
+       "plan_paid": 311.57,
+       "you_owe": 77.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3050.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3486.42
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2032.68,
+     "total_discount": 1070.68,
+     "total_allowed": 962.0,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 86.42,
+     "total_plan_paid": 525.58,
+     "total_you_owe": 436.42,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0250",
+       "desc": "LIDOCAINE 1% 5ML",
+       "billed": 11.71,
+       "discount": 7.73,
+       "allowed": 3.98,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.8,
+       "plan_paid": 3.18,
+       "you_owe": 0.8,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-09-26",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.74,
+       "discount": 75.07,
+       "allowed": 38.67,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.73,
+       "plan_paid": 30.94,
+       "you_owe": 7.73,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-09-26",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1012.9,
+       "discount": 483.01,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-09-26",
+       "code": "12001",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+       "billed": 894.33,
+       "discount": 504.87,
+       "allowed": 389.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 77.89,
+       "plan_paid": 311.57,
+       "you_owe": 77.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 436.42,
+     "correct_plan_paid": 525.58,
+     "processed": "2026-11-21"
+    }
+   ],
+   "processed": "2026-11-21",
+   "revised": true,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Rowan Sampleton",
+    "dob": "09/03/1970",
+    "address": "2015 Elm St, Crossville, TN 38555",
+    "member_id": "MB132203393",
+    "group": "479581"
+   }
+  }
+ ]
+}

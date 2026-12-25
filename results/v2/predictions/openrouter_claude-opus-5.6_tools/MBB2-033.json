@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "0710"
+   ],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Recovery room first hour is billed twice on the same date for the same amount (lines 5 and 6), with no reversal. A single surgery has only one first hour of recovery. The patient's share of the extra line is $63.89."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology at an in-network hospital is an ancillary service under the No Surprises Act, so balance billing is banned and cannot be waived. In-network cost sharing is 20% of the $885.06 allowed amount, or $177.01, with the deductible already met. The bill asks for $2,072.08."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

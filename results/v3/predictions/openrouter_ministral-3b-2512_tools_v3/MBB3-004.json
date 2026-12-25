@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Emergency Medicine visit billed as out-of-network when the facility is in-network and the patient is self-pay. No Surprises Act does not apply to non-emergency visits."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 332.51,
+   "medicare_rate": null,
+   "explanation": "X-ray chest 2 views billed as 1 unit when the MUE limit is 3 units for this date and claim type."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1994.77,
+  "physician_bill": null
+ }
+}

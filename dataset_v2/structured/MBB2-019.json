@@ -1,0 +1,458 @@
+{
+ "payload": {
+  "case_id": "MBB2-019",
+  "hospital": {
+   "facility_id": "340008",
+   "facility_name": "SCOTLAND MEMORIAL HOSPITAL",
+   "address": "500 LAUCHWOOD DR",
+   "city": "LAURINBURG",
+   "state": "NC",
+   "zip_code": "28352",
+   "county": "SCOTLAND",
+   "telephone": "(910) 291-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Avery Sampleton",
+   "dob": "04/17/2020",
+   "address": "6881 Birch St, Laurinburg, NC 28352",
+   "member_id": "MB979661154",
+   "group": "572596"
+  },
+  "account": "140352315",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "94-7266749",
+  "hospital_npi": "1214142429",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-25",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "IBUPROFEN SUSP PEDS DOSE",
+     "units": 1,
+     "unit_price": 14.5,
+     "amount": 14.5,
+     "show_code": false,
+     "cdm": "493692"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-25",
+     "rev": "0306",
+     "code": "87880",
+     "mods": [],
+     "desc": "STREP A RAPID ANTIGEN",
+     "units": 3,
+     "unit_price": 67.17,
+     "amount": 201.51,
+     "show_code": false,
+     "cdm": "361032"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-25",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "AMOXICILLIN SUSP DOSE",
+     "units": 1,
+     "unit_price": 18.29,
+     "amount": 18.29,
+     "show_code": false,
+     "cdm": "820318"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-25",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 848.36,
+     "amount": 848.36,
+     "show_code": false,
+     "cdm": "515992"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-19",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -232.07
+    },
+    {
+     "date": "2026-11-19",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -584.66
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-25",
+   "due_date": "2026-12-20",
+   "show_fap_line": true,
+   "from": "2026-10-25",
+   "through": "2026-10-25",
+   "total_charges": 1082.66,
+   "balance": 265.93
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Laurinburg PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1545716386",
+   "tin": "15-7899339",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-25",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 438.1,
+     "amount": 438.1,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-19",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -198.6
+    },
+    {
+     "date": "2026-11-19",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -189.85
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "address": "107 Medical Pkwy Ste 129, Laurinburg, NC 28352",
+   "account": "P1588064",
+   "total_charges": 438.1,
+   "balance": 49.65
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "SCOTLAND MEMORIAL HOSPITAL",
+     "network": "In-network",
+     "claim_no": "19293494961",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-25",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN SUSP PEDS DOSE",
+       "billed": 14.5,
+       "discount": 9.57,
+       "allowed": 4.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.99,
+       "plan_paid": 3.94,
+       "you_owe": 0.99,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-25",
+       "code": "87880",
+       "rev": "0306",
+       "desc": "STREP A RAPID ANTIGEN",
+       "billed": 201.51,
+       "discount": 133.0,
+       "allowed": 68.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 13.7,
+       "plan_paid": 54.81,
+       "you_owe": 13.7,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-25",
+       "code": null,
+       "rev": "0250",
+       "desc": "AMOXICILLIN SUSP DOSE",
+       "billed": 18.29,
+       "discount": 12.07,
+       "allowed": 6.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.24,
+       "plan_paid": 4.98,
+       "you_owe": 1.24,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-25",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 848.36,
+       "discount": 430.02,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 168.34,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 1980.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2245.93
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1082.66,
+     "total_discount": 584.66,
+     "total_allowed": 498.0,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 250.0,
+     "total_coinsurance": 15.93,
+     "total_plan_paid": 232.07,
+     "total_you_owe": 265.93,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-25",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN SUSP PEDS DOSE",
+       "billed": 14.5,
+       "discount": 9.57,
+       "allowed": 4.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.99,
+       "plan_paid": 3.94,
+       "you_owe": 0.99,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-25",
+       "code": "87880",
+       "rev": "0306",
+       "desc": "STREP A RAPID ANTIGEN",
+       "billed": 201.51,
+       "discount": 133.0,
+       "allowed": 68.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 13.7,
+       "plan_paid": 54.81,
+       "you_owe": 13.7,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-25",
+       "code": null,
+       "rev": "0250",
+       "desc": "AMOXICILLIN SUSP DOSE",
+       "billed": 18.29,
+       "discount": 12.07,
+       "allowed": 6.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.24,
+       "plan_paid": 4.98,
+       "you_owe": 1.24,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-25",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 848.36,
+       "discount": 430.02,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 168.34,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 265.93,
+     "correct_plan_paid": 232.07,
+     "processed": "2026-11-16"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Laurinburg PLLC",
+     "network": "In-network",
+     "claim_no": "44681745585",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-25",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 438.1,
+       "discount": 189.85,
+       "allowed": 248.25,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 49.65,
+       "plan_paid": 198.6,
+       "you_owe": 49.65,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2245.9300000000003
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2295.58
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 438.1,
+     "total_discount": 189.85,
+     "total_allowed": 248.25,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 49.65,
+     "total_plan_paid": 198.6,
+     "total_you_owe": 49.65,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-25",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 438.1,
+       "discount": 189.85,
+       "allowed": 248.25,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 49.65,
+       "plan_paid": 198.6,
+       "you_owe": 49.65,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 49.65,
+     "correct_plan_paid": 198.6,
+     "processed": "2026-11-16"
+    }
+   ],
+   "processed": "2026-11-16",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Avery Sampleton",
+    "dob": "04/17/2020",
+    "address": "6881 Birch St, Laurinburg, NC 28352",
+    "member_id": "MB979661154",
+    "group": "572596"
+   }
+  }
+ ]
+}

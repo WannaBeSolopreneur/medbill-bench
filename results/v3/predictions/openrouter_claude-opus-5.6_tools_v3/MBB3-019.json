@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306-TC"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already billed the technical part of this echocardiogram (93306, hospital line 01): its technician did the scan in its imaging department. The doctor group billed the technical component again with 93306-TC. In a hospital outpatient setting (POS 22) it may bill only the reading, 93306-26 (line 2). Line 1 should be removed, along with its $47.40 patient share."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": 25.67
+ }
+}

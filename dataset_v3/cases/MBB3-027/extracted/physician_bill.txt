@@ -1,0 +1,30 @@
+Copper Basin Internal Medicine
+698 Medical Pkwy Ste 229, Cottonwood, AZ 86326 TIN 65-3357833 NPI 1591985556
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB788880729                                      2 PATIENT               Blake Demoray
+3 DOB                     07/10/1990                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       VERDE VALLEY MEDICAL CENTER                      33 BILLING PROVIDER     Copper Basin Internal Medicine
+SPECIALTY                 Internal Medicine                                26 PATIENT ACCT         P1451332
+STATEMENT DATE            11/09/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/12/2026       22      99213              OFFICE VISIT EST PT LVL 3                         1     5556               $160.19
+2       10/12/2026       22      82962              GLUCOSE FINGERSTICK                               2     5556                $52.10
+3       10/12/2026       22      82962              GLUCOSE FINGERSTICK                               1     5556                $26.05
+
+28 TOTAL CHARGE                                                                                                              $238.34
+    11/05/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                             -$105.80
+    11/05/2026       CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                               -$106.09
+
+
+AMOUNT YOU OWE                                                                                                              $26.45
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

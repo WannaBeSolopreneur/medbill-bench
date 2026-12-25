@@ -1,0 +1,38 @@
+HIGH POINT REGIONAL HEALTH SYSTEM
+601 N Elm St, High Point, NC 27261             Tel (336) 878-6000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Jordan Specimen                                                   Statement date:   11/23/2026
+Address:             8160 Birch St, High Point, NC 27261                               Account #:        878911235
+Date of birth:       11/19/1984                                                        Service dates:    10/01/2026 - 10/01/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/18/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/01/2026     417740         0301    HC COMPREHENSIVE METABOLIC PNL                               1              283.88
+002    10/01/2026     611066         0352    HC CT ABD + PELVIS WITH CONTRAST                             1            1,551.18
+003    10/01/2026     468161         0300    HC VENIPUNCTURE                                              1               37.70
+004    10/01/2026     666545         0305    HC CBC W/ AUTO DIFF                                          1              145.62
+005    10/01/2026     801852         0258    HC NORMAL SALINE 1000ML                                      1               76.04
+006    10/01/2026     611066         0352    HC CT ABD + PELVIS WITH CONTRAST                             1            1,551.18
+007    10/01/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,925.43
+008    10/01/2026     611066         0352    HC VOID CT ABD + PELVIS WITH CONTRAS                        -1           -1,551.18
+
+TOTAL CHARGES                                                                                                        4,019.85
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/17/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                      -459.97
+     11/17/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                      -2,347.96
+     11/19/2026      PATIENT PAYMENT - THANK YOU                                                                       -150.00
+
+
+PATIENT BALANCE DUE                                                                                                $1,061.92
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (336) 878-6000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

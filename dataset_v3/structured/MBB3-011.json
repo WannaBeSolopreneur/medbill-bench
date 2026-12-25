@@ -1,0 +1,292 @@
+{
+ "payload": {
+  "case_id": "MBB3-011",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Emerson Mockford",
+   "dob": "12/11/1981",
+   "address": "9592 Birch St, Crossville, TN 38555",
+   "member_id": "XQ397814355",
+   "group": "583382"
+  },
+  "account": "973990247",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "82-1406176",
+  "hospital_npi": "1526021819",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "rev": "0420",
+     "code": "97110",
+     "mods": [],
+     "desc": "PT EXERCISE EACH 15 MIN",
+     "units": 4,
+     "unit_price": 91.5,
+     "amount": 366.0,
+     "show_code": false,
+     "cdm": "831935"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-14",
+     "rev": "0424",
+     "code": "97161",
+     "mods": [],
+     "desc": "PT FIRST EVALUATION LOW",
+     "units": 1,
+     "unit_price": 292.92,
+     "amount": 292.92,
+     "show_code": false,
+     "cdm": "308341"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-14",
+     "rev": "0420",
+     "code": "97110",
+     "mods": [],
+     "desc": "PT EXERCISE EACH 15 MIN",
+     "units": 3,
+     "unit_price": 91.5,
+     "amount": 274.5,
+     "show_code": false,
+     "cdm": "831935"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-10",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -222.15
+    },
+    {
+     "date": "2026-11-10",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -616.06
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-16",
+   "due_date": "2026-12-11",
+   "show_fap_line": true,
+   "from": "2026-10-14",
+   "through": "2026-10-14",
+   "total_charges": 933.42,
+   "balance": 95.21
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "90950042883",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 366.0,
+       "discount": 241.56,
+       "allowed": 124.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 37.33,
+       "plan_paid": 87.11,
+       "you_owe": 37.33,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "97161",
+       "rev": "0424",
+       "desc": "PT FIRST EVALUATION LOW",
+       "billed": 292.92,
+       "discount": 193.33,
+       "allowed": 99.59,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 29.88,
+       "plan_paid": 69.71,
+       "you_owe": 29.88,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 274.5,
+       "discount": 181.17,
+       "allowed": 93.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 28.0,
+       "plan_paid": 65.33,
+       "you_owe": 28.0,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3800.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3895.21
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 933.42,
+     "total_discount": 616.06,
+     "total_allowed": 317.36,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 95.21,
+     "total_plan_paid": 222.15,
+     "total_you_owe": 95.21,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 366.0,
+       "discount": 241.56,
+       "allowed": 124.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 37.33,
+       "plan_paid": 87.11,
+       "you_owe": 37.33,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "97161",
+       "rev": "0424",
+       "desc": "PT FIRST EVALUATION LOW",
+       "billed": 292.92,
+       "discount": 193.33,
+       "allowed": 99.59,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 29.88,
+       "plan_paid": 69.71,
+       "you_owe": 29.88,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 274.5,
+       "discount": 181.17,
+       "allowed": 93.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 28.0,
+       "plan_paid": 65.33,
+       "you_owe": 28.0,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 95.21,
+     "correct_plan_paid": 222.15,
+     "processed": "2026-11-07"
+    }
+   ],
+   "processed": "2026-11-07",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Emerson Mockford",
+    "dob": "12/11/1981",
+    "address": "9592 Birch St, Crossville, TN 38555",
+    "member_id": "XQ397814355",
+    "group": "583382"
+   }
+  }
+ ]
+}

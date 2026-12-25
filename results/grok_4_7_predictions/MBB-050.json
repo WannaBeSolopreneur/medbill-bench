@@ -1,0 +1,36 @@
+{
+  "bill_id": "MBB-050",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "explanation": "Line 1 units*unit_price = 1*$440.00 = $440.00, but line total is $420.00 (off by $20.00).",
+      "units": 1,
+      "unit_price": 440.0,
+      "line_total": 420.0
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "explanation": "E/M 99214 and therapeutic exercise 97110 same DOS without modifier 25."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Baylor Scott & White Hospital Brenham is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "bill_id": "MBB-016",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-016",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "100080",
+    "hospital_name": "HCA FLORIDA JFK HOSPITAL",
+    "state": "FL",
+    "zip_code": "33462",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-03-04",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 101.34,
+    "out_of_network_balance_billed": false,
+    "stated_total": 337.81,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 263.0,
+        "line_total": 263.0,
+        "service_date": "2027-03-04"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "93010",
+        "modifier": null,
+        "description": "ELECTROCARDIOGRAM, INTERPRETATION ONLY",
+        "units": 1.0,
+        "unit_price": 19.81,
+        "line_total": 19.81,
+        "service_date": "2027-03-04"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "96360",
+        "modifier": "XE",
+        "description": "IV FLUID INFUSION, FIRST HOUR",
+        "units": 1.0,
+        "unit_price": 55.0,
+        "line_total": 55.0,
+        "service_date": "2027-03-04"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.033,
+    "total_seconds": 0.044
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

@@ -1,0 +1,895 @@
+{
+ "payload": {
+  "case_id": "MBB2-012",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Riley Mockford",
+   "dob": "12/12/1978",
+   "address": "9301 Maple St, Tucson, AZ 85712",
+   "member_id": "KW924720459",
+   "group": "210742"
+  },
+  "account": "648198779",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "27-6519825",
+  "hospital_npi": "1202612020",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-22",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "NITROGLYCERIN IV DRIP",
+     "units": 1,
+     "unit_price": 98.89,
+     "amount": 98.89,
+     "show_code": false,
+     "cdm": "804916"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-22",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ASPIRIN 81MG CHEW X4",
+     "units": 1,
+     "unit_price": 42.53,
+     "amount": 42.53,
+     "show_code": false,
+     "cdm": "339195"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-22",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 2,
+     "unit_price": 40.1,
+     "amount": 80.2,
+     "show_code": true,
+     "cdm": "468161"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-22",
+     "rev": "0301",
+     "code": "84484",
+     "mods": [
+      "91"
+     ],
+     "desc": "TROPONIN QUANT",
+     "units": 1,
+     "unit_price": 119.36,
+     "amount": 119.36,
+     "show_code": true,
+     "cdm": "463551"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-22",
+     "rev": "0301",
+     "code": "84484",
+     "mods": [],
+     "desc": "TROPONIN QUANT",
+     "units": 1,
+     "unit_price": 119.36,
+     "amount": 119.36,
+     "show_code": true,
+     "cdm": "463551"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-22",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 284.75,
+     "amount": 284.75,
+     "show_code": true,
+     "cdm": "417740"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-22",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 141.51,
+     "amount": 141.51,
+     "show_code": true,
+     "cdm": "666545"
+    },
+    {
+     "ln": 8,
+     "date": "2026-10-22",
+     "rev": "0350",
+     "code": "71275",
+     "mods": [],
+     "desc": "CT ANGIO CHEST W/WO CONTRAST",
+     "units": 1,
+     "unit_price": 629.91,
+     "amount": 629.91,
+     "show_code": true,
+     "cdm": "988264"
+    },
+    {
+     "ln": 9,
+     "date": "2026-10-22",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 2140.76,
+     "amount": 2140.76,
+     "show_code": true,
+     "cdm": "998438"
+    },
+    {
+     "ln": 10,
+     "date": "2026-10-22",
+     "rev": "0730",
+     "code": "93005",
+     "mods": [],
+     "desc": "EKG TRACING ONLY",
+     "units": 1,
+     "unit_price": 226.69,
+     "amount": 226.69,
+     "show_code": true,
+     "cdm": "520747"
+    },
+    {
+     "ln": 11,
+     "date": "2026-10-22",
+     "rev": "0762",
+     "code": "G0378",
+     "mods": [],
+     "desc": "OBSERVATION PER HOUR",
+     "units": 14,
+     "unit_price": 86.99,
+     "amount": 1217.86,
+     "show_code": true,
+     "cdm": "618082"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-17",
+     "desc": "INS PAYMENT/ADJUSTMENT - CIGNAL HEALTH",
+     "amount": -4636.89
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-23",
+   "due_date": "2026-12-18",
+   "show_fap_line": true,
+   "from": "2026-10-22",
+   "through": "2026-10-23",
+   "total_charges": 5101.82,
+   "balance": 464.93
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Saguaro Emergency Medicine Group",
+   "specialty": "emergency medicine",
+   "network": "out-of-network",
+   "pos": "23",
+   "npi": "1767421684",
+   "tin": "22-0307902",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-22",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 450.09,
+     "amount": 450.09,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-22",
+     "code": "93010",
+     "mods": [],
+     "desc": "EKG READ + REPORT ONLY",
+     "units": 1,
+     "unit_price": 20.02,
+     "amount": 20.02,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-17",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -214.03
+    },
+    {
+     "date": "2026-11-17",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -202.57
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "address": "646 Medical Pkwy Ste 211, Tucson, AZ 85712",
+   "account": "P9770853",
+   "total_charges": 470.11,
+   "balance": 53.51
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "TUCSON MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "45553019350",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "NITROGLYCERIN IV DRIP",
+       "billed": 98.89,
+       "discount": 65.27,
+       "allowed": 33.62,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.72,
+       "plan_paid": 26.9,
+       "you_owe": 6.72,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "ASPIRIN 81MG CHEW X4",
+       "billed": 42.53,
+       "discount": 28.07,
+       "allowed": 14.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.89,
+       "plan_paid": 11.57,
+       "you_owe": 2.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 80.2,
+       "discount": 52.93,
+       "allowed": 27.27,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.45,
+       "plan_paid": 21.82,
+       "you_owe": 5.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-22",
+       "code": "84484",
+       "rev": "0301",
+       "desc": "TROPONIN QUANT",
+       "billed": 119.36,
+       "discount": 78.78,
+       "allowed": 40.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.12,
+       "plan_paid": 32.46,
+       "you_owe": 8.12,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-22",
+       "code": "84484",
+       "rev": "0301",
+       "desc": "TROPONIN QUANT",
+       "billed": 119.36,
+       "discount": 78.78,
+       "allowed": 40.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.12,
+       "plan_paid": 32.46,
+       "you_owe": 8.12,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-22",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 284.75,
+       "discount": 187.93,
+       "allowed": 96.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.36,
+       "plan_paid": 77.46,
+       "you_owe": 19.36,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-22",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 141.51,
+       "discount": 93.4,
+       "allowed": 48.11,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.62,
+       "plan_paid": 38.49,
+       "you_owe": 9.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-22",
+       "code": "71275",
+       "rev": "0350",
+       "desc": "CT ANGIO CHEST W/WO CONTRAST",
+       "billed": 629.91,
+       "discount": 361.11,
+       "allowed": 268.8,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 53.76,
+       "plan_paid": 215.04,
+       "you_owe": 53.76,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-10-22",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2140.76,
+       "discount": 1228.11,
+       "allowed": 912.65,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 662.65,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 10,
+       "date": "2026-10-22",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 226.69,
+       "discount": 136.28,
+       "allowed": 90.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 18.08,
+       "plan_paid": 72.33,
+       "you_owe": 18.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 11,
+       "date": "2026-10-22",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1217.86,
+       "discount": 803.79,
+       "allowed": 414.07,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.81,
+       "plan_paid": 331.26,
+       "you_owe": 82.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2100.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2564.93
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 5101.82,
+     "total_discount": 3114.45,
+     "total_allowed": 1987.37,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 250.0,
+     "total_coinsurance": 214.93,
+     "total_plan_paid": 1522.44,
+     "total_you_owe": 464.93,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "NITROGLYCERIN IV DRIP",
+       "billed": 98.89,
+       "discount": 65.27,
+       "allowed": 33.62,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.72,
+       "plan_paid": 26.9,
+       "you_owe": 6.72,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": null,
+       "rev": "0250",
+       "desc": "ASPIRIN 81MG CHEW X4",
+       "billed": 42.53,
+       "discount": 28.07,
+       "allowed": 14.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.89,
+       "plan_paid": 11.57,
+       "you_owe": 2.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-22",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 80.2,
+       "discount": 52.93,
+       "allowed": 27.27,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.45,
+       "plan_paid": 21.82,
+       "you_owe": 5.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-22",
+       "code": "84484",
+       "rev": "0301",
+       "desc": "TROPONIN QUANT",
+       "billed": 119.36,
+       "discount": 78.78,
+       "allowed": 40.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.12,
+       "plan_paid": 32.46,
+       "you_owe": 8.12,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-22",
+       "code": "84484",
+       "rev": "0301",
+       "desc": "TROPONIN QUANT",
+       "billed": 119.36,
+       "discount": 78.78,
+       "allowed": 40.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 8.12,
+       "plan_paid": 32.46,
+       "you_owe": 8.12,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-22",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 284.75,
+       "discount": 187.93,
+       "allowed": 96.82,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.36,
+       "plan_paid": 77.46,
+       "you_owe": 19.36,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-22",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 141.51,
+       "discount": 93.4,
+       "allowed": 48.11,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.62,
+       "plan_paid": 38.49,
+       "you_owe": 9.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-22",
+       "code": "71275",
+       "rev": "0350",
+       "desc": "CT ANGIO CHEST W/WO CONTRAST",
+       "billed": 629.91,
+       "discount": 361.11,
+       "allowed": 268.8,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 53.76,
+       "plan_paid": 215.04,
+       "you_owe": 53.76,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-10-22",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 2140.76,
+       "discount": 1228.11,
+       "allowed": 912.65,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 662.65,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 10,
+       "date": "2026-10-22",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 226.69,
+       "discount": 136.28,
+       "allowed": 90.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 18.08,
+       "plan_paid": 72.33,
+       "you_owe": 18.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 11,
+       "date": "2026-10-22",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1217.86,
+       "discount": 803.79,
+       "allowed": 414.07,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.81,
+       "plan_paid": 331.26,
+       "you_owe": 82.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 464.93,
+     "correct_plan_paid": 1522.44,
+     "processed": "2026-11-14"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Saguaro Emergency Medicine Group",
+     "network": "Out-of-network",
+     "claim_no": "95521518871",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 450.09,
+       "discount": 194.88,
+       "allowed": 255.21,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.04,
+       "plan_paid": 204.17,
+       "you_owe": 51.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "93010",
+       "rev": null,
+       "desc": "EKG READ + REPORT ONLY",
+       "billed": 20.02,
+       "discount": 7.69,
+       "allowed": 12.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.47,
+       "plan_paid": 9.86,
+       "you_owe": 2.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2564.9299999999994
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2618.44
+     },
+     "nsa_note": true,
+     "oon": true,
+     "total_billed": 470.11,
+     "total_discount": 202.57,
+     "total_allowed": 267.54,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 53.51,
+     "total_plan_paid": 214.03,
+     "total_you_owe": 53.51,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-22",
+       "code": "99285",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 450.09,
+       "discount": 194.88,
+       "allowed": 255.21,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.04,
+       "plan_paid": 204.17,
+       "you_owe": 51.04,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-22",
+       "code": "93010",
+       "rev": null,
+       "desc": "EKG READ + REPORT ONLY",
+       "billed": 20.02,
+       "discount": 7.69,
+       "allowed": 12.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.47,
+       "plan_paid": 9.86,
+       "you_owe": 2.47,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 53.51,
+     "correct_plan_paid": 214.03,
+     "processed": "2026-11-14"
+    }
+   ],
+   "processed": "2026-11-14",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Riley Mockford",
+    "dob": "12/12/1978",
+    "address": "9301 Maple St, Tucson, AZ 85712",
+    "member_id": "KW924720459",
+    "group": "210742"
+   }
+  }
+ ]
+}

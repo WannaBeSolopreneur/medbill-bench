@@ -1,0 +1,73 @@
+{
+  "bill_id": "MBB-047",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 billed on lines 1 and 4 on 02/23/2027 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 152.23,
+      "explanation": "Line 1 85025 billed $160.00 (1 unit(s)), 20.59x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "explanation": "CPT 70450 billed with 6 units; Hospital Outpatient MUE is 2."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 152.23,
+      "explanation": "Line 4 85025 billed $160.00 (1 unit(s)), 20.59x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        6
+      ],
+      "codes": [
+        "82962"
+      ],
+      "expected_medicare_rate": 3.07,
+      "billed_amount": 85.0,
+      "estimated_overcharge": 81.93,
+      "explanation": "Line 6 82962 billed $85.00 (1 unit(s)), 27.69x the Medicare OPPS facility allowed amount of $3.07 per unit."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Sum of line totals $160+$302+$1,038+$160+$478+$85 = $2,223.00, but stated total charges are $2,173.00 (off by $50.00).",
+      "sum_line_totals": 2223.0,
+      "stated_total": 2173.0
+    }
+  ]
+}

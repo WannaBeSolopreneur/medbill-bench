@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-033",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93010"
+      ],
+      "explanation": "Line 3 units*unit_price = 1*$16.52 = $16.52, but line total is $22.02 (off by $5.50).",
+      "units": 1,
+      "unit_price": 16.52,
+      "line_total": 22.02
+    }
+  ]
+}

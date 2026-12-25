@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 594.0,
+   "medicare_rate": null,
+   "explanation": "The secondary insurer (Harborline) paid the hospital $594.00 on 11/10/2026 and its EOB says the patient owes $60.00. The 11/19/2026 hospital statement does not credit that payment and still bills $654.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 60.0,
+  "physician_bill": null
+ }
+}

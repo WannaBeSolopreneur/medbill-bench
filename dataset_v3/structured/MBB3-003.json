@@ -1,0 +1,351 @@
+{
+ "payload": {
+  "case_id": "MBB3-003",
+  "hospital": {
+   "facility_id": "450007",
+   "facility_name": "PETERSON REGIONAL MEDICAL CENTER",
+   "address": "551 HILL COUNTRY DRIVE",
+   "city": "KERRVILLE",
+   "state": "TX",
+   "zip_code": "78028",
+   "county": "KERR",
+   "telephone": "(830) 896-4200",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Quinn Demoray",
+   "dob": "01/18/1967",
+   "address": "4521 Maple St, Kerrville, TX 78028",
+   "member_id": "ZR589841193",
+   "group": "336380"
+  },
+  "account": "380860901",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "21-4475308",
+  "hospital_npi": "1752360740",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-07",
+     "rev": "0320",
+     "code": "73560",
+     "mods": [
+      "LT"
+     ],
+     "desc": "XR KNEE 1-2 VIEWS",
+     "units": 1,
+     "unit_price": 268.3,
+     "amount": 268.3,
+     "show_code": true,
+     "cdm": "378903"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-07",
+     "rev": "0320",
+     "code": "73562",
+     "mods": [
+      "RT"
+     ],
+     "desc": "XR KNEE 3 VIEWS",
+     "units": 1,
+     "unit_price": 381.09,
+     "amount": 381.09,
+     "show_code": true,
+     "cdm": "944317"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-07",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 869.02,
+     "amount": 869.02,
+     "show_code": true,
+     "cdm": "895911"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-07",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "IBUPROFEN 600MG TAB",
+     "units": 1,
+     "unit_price": 23.89,
+     "amount": 23.89,
+     "show_code": false,
+     "cdm": "974731"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-08",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -456.67
+    },
+    {
+     "date": "2026-11-08",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -666.43
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "due_date": "2026-12-09",
+   "show_fap_line": true,
+   "from": "2026-10-07",
+   "through": "2026-10-07",
+   "total_charges": 1542.3,
+   "balance": 419.2
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "PETERSON REGIONAL MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "80016700813",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-07",
+       "code": "73560",
+       "rev": "0320",
+       "desc": "XR KNEE 1-2 VIEWS",
+       "billed": 268.3,
+       "discount": 99.37,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-07",
+       "code": "73562",
+       "rev": "0320",
+       "desc": "XR KNEE 3 VIEWS",
+       "billed": 381.09,
+       "discount": 212.16,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-07",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 869.02,
+       "discount": 339.13,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-07",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN 600MG TAB",
+       "billed": 23.89,
+       "discount": 15.77,
+       "allowed": 8.12,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.62,
+       "plan_paid": 6.5,
+       "you_owe": 1.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3300.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3719.2
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1542.3,
+     "total_discount": 666.43,
+     "total_allowed": 875.87,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 69.2,
+     "total_plan_paid": 456.67,
+     "total_you_owe": 419.2,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-07",
+       "code": "73560",
+       "rev": "0320",
+       "desc": "XR KNEE 1-2 VIEWS",
+       "billed": 268.3,
+       "discount": 99.37,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-07",
+       "code": "73562",
+       "rev": "0320",
+       "desc": "XR KNEE 3 VIEWS",
+       "billed": 381.09,
+       "discount": 212.16,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-07",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 869.02,
+       "discount": 339.13,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-07",
+       "code": null,
+       "rev": "0250",
+       "desc": "IBUPROFEN 600MG TAB",
+       "billed": 23.89,
+       "discount": 15.77,
+       "allowed": 8.12,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.62,
+       "plan_paid": 6.5,
+       "you_owe": 1.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 419.2,
+     "correct_plan_paid": 456.67,
+     "processed": "2026-11-05"
+    }
+   ],
+   "processed": "2026-11-05",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Quinn Demoray",
+    "dob": "01/18/1967",
+    "address": "4521 Maple St, Kerrville, TX 78028",
+    "member_id": "ZR589841193",
+    "group": "336380"
+   }
+  }
+ ]
+}

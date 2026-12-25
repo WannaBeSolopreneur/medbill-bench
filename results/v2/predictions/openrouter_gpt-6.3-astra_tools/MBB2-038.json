@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "96374",
+    "99284"
+   ],
+   "overcharge_usd": 112.52,
+   "medicare_rate": null,
+   "explanation": "The CMS practitioner NCCI edit bundles IV push code 96374 into ER visit code 99284. Both were billed for the same encounter without a qualifying modifier."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "The out-of-network emergency physician billed $267.96 despite the EOB establishing protected in-network cost sharing of $23.29 under the No Surprises Act. The additional $244.67 is prohibited balance billing."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 17.94
+ }
+}

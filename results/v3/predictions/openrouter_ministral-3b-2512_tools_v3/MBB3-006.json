@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB3-006",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "64483-LT"
+   ],
+   "overcharge_usd": 4224.65,
+   "explanation": "The bill incorrectly charges $3,962.51 for a lumbar steroid injection (64483-LT) when the EOB shows the insurer paid $1,355.45 after a $2,607.06 contractual write-off (CO-45). The patient\u2019s share should be $271.09, not $3,962.51."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "64483-LT"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The same HCPCS code (64483) was billed twice (LT and RT) without a valid bypass modifier, violating NCCI edits. The line 2 (64483-LT) is a duplicate charge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 159.99
+ }
+}

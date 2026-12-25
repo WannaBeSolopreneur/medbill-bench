@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-026",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 168.0,
+      "estimated_overcharge": 10.0,
+      "explanation": "Line 2 shows a total of $168.00, but 1 units x $158.00 = $158.00, a difference of $10.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 158.0,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "math_error"
+  ],
+  "total_estimated_overcharge": 10.0
+}

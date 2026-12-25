@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Precision Teleradiology LLC billed global CPT 70450 without modifier 26, duplicating the technical component of the head CT already billed by the hospital."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "Out-of-network ancillary radiology provider at an in-network emergency facility billed the patient $196.77 (50% OON coinsurance plus $106.88 balance bill) instead of the 30% in-network coinsurance ($53.93) on the $179.78 allowed amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

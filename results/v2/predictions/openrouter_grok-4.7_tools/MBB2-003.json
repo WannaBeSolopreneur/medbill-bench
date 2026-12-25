@@ -1,0 +1,56 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "12002"
+   ],
+   "overcharge_usd": 812.4,
+   "medicare_rate": null,
+   "explanation": "Simple extremity repairs 12001 (LN 2, up to 2.5 cm) and 12002 (LN 3, 2.6-7.5 cm) are an active hospital NCCI pair; 12001 is column 2 with modifier indicator 0. Hand and forearm are one anatomic group, so lengths are summed and 12001 cannot be billed."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "12002"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 204.98,
+   "explanation": "Self-pay line 3 (simple repair 2.6-7.5 cm, 12002) is billed $1,245.72 versus the OPPS Addendum B rate of $204.98 per unit, about 6.1 times Medicare."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "12001",
+    "12002",
+    "99283"
+   ],
+   "overcharge_usd": 2412.83,
+   "medicare_rate": null,
+   "explanation": "Tucson Medical Center is a CMS voluntary nonprofit (501(r)). Household of 3 with income $41,000 is 150.1% of the 2026 FPL ($27,320), at or below the 200% free-care limit, so the $2,412.83 balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

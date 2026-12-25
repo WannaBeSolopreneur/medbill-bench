@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Trinity Heart Imaging Associates billed the technical component (93306-TC on line 1) in addition to the professional component (93306-26 on line 2) for a transthoracic echocardiogram performed at Baylor University Medical Center, which already billed the facility/technical charge for 93306."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": 25.67
+ }
+}

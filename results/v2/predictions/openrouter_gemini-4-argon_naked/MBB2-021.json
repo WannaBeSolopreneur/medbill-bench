@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 930.83,
+   "medicare_rate": null,
+   "explanation": "CPT 20610 (major joint aspiration/injection) is billed with 3 units on a single date of service, exceeding the CMS outpatient hospital MUE of 2 by 1 unit ($930.83/unit)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "The self-pay hospital bill of $2,933.55 exceeds Harris Regional Hospital's Good Faith Estimate of $1,071.89 by $1,861.66, which is more than the $400 No Surprises Act PPDR threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

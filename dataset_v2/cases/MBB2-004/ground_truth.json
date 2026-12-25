@@ -1,0 +1,87 @@
+{
+  "case_id": "MBB2-004",
+  "title": "Colonoscopy unbundling + OON anesthesia waiver",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "consent_form",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360006",
+    "name": "RIVERSIDE METHODIST HOSPITAL",
+    "state": "OH",
+    "county": "FRANKLIN",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-004-T1",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "45380",
+        "45378"
+      ],
+      "overcharge_usd": 3008.11,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 45380/45378, modifier indicator 0. The diagnostic scope is part of the scope with biopsy.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-004-T2",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1667.06,
+      "medicare_rate": null,
+      "evidence": "Out-of-network anesthesiologist at an in-network facility. Anesthesiology is ancillary, so consent cannot waive protections (45 CFR 149.420(b)). It was also signed the morning of a procedure booked two weeks ahead.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "ancillary_waiver_invalid",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 1042.78,
+    "physician_bill": 1900.63
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 543.98,
+    "physician_bill": 233.57
+  },
+  "total_overcharge_usd": 4675.17,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

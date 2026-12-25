@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-014",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    1
+   ],
+   "codes": [
+    "G0463",
+    "99215"
+   ],
+   "overcharge_usd": 95.74,
+   "medicare_rate": null,
+   "explanation": "The EOB calculated the 30% in-network coinsurance on the billed charges ($438.99 and $328.92, yielding $131.70 and $98.68, total $230.38) instead of the allowed amounts ($238.04 and $210.75, which should yield $71.41 and $63.23, total $134.64), overcharging the patient by $95.74."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99215"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Billed CPT 99215 (level 5 established patient office visit) for a routine 10-minute blood pressure medication refill with stable numbers and no dose change."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 71.41,
+  "physician_bill": null
+ }
+}

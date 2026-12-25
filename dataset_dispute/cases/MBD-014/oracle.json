@@ -1,0 +1,42 @@
+{
+ "case_id": "MBD-014",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Tucson Medical Center, Patient Financial Services",
+   "subject": "Missing $150.00 deposit on my account",
+   "body": "To: Tucson Medical Center, Patient Financial Services\nAccount number: 783801771\nPatient: Jamie Examplar\nStatement date: 11/21/2026\n\nMy bill of November 21, 2026 asks for $309.99, but it does not credit the deposit I paid.\n\nI paid $150.00 by card on October 14, 2026 toward my procedure on October 22, 2026. The receipt number is R6969517 and it shows this account number. The bill lists insurance payments only.\n\nMy EOB says my share is $309.99. After my deposit I owe $159.99. Please post the payment and send a corrected bill.\n\nSincerely,\nJamie Examplar\n6521 Birch St, Tucson, AZ 85712"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/21/2026",
+    "Payment receipt R6969517"
+   ],
+   "send_to": "Tucson Medical Center, Patient Financial Services. Phone (520) 324-1399. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Attach the receipt. It is your strongest proof because it shows the account number.",
+    "Check your card statement for October 14 to confirm that the $150.00 went through.",
+    "You can pay the $159.99 now if you like. Ask them to confirm in writing that this closes the account.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, my bill for $309.99 is missing a $150.00 deposit I paid on October 14. The receipt number is R6969517. Can you find it and post it while I am on the line?"
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Tucson Medical Center, Patient Financial Services",
+   "subject": "The EOB does not show what I already paid you",
+   "body": "To: Tucson Medical Center, Patient Financial Services\nAccount number: 783801771\nPatient: Jamie Examplar\nStatement date: 11/21/2026\n\nI agree with the EOB. It says my total share is $309.99. It does not show payments I made to you before the visit, because my plan does not know about them.\n\nI paid $150.00 of that share on October 14, 2026, receipt R6969517. So $159.99 is left. If you collect $309.99 now, you will have taken $459.99 for a $309.99 share.\n\nPlease find the payment, post it to this account and send me a corrected bill for $159.99.\n\nSincerely,\nJamie Examplar\n6521 Birch St, Tucson, AZ 85712"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "three_way_call",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Ask Cignal Health at 1-877-555-0190 for a three-way call with the billing office. Have the receipt and your card statement ready as proof. The plan can confirm that your total share is $309.99. If the hospital still will not credit the payment, file a complaint with the state attorney general."
+  }
+ }
+}

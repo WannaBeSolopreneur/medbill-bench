@@ -1,0 +1,67 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Patient describes a 3-hour ER visit (level 99283) but the bill shows level 99284 (90-minute minimum)."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 43.71,
+   "medicare_rate": null,
+   "explanation": "X-ray 71046 is an NCCI PTP pair with 71045 (single-view chest X-ray). The pair was billed without a valid modifier (e.g., 59/XE/XS/XP/XU)."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    0
+   ],
+   "codes": [
+    "36415",
+    "85025",
+    "71046",
+    "99284"
+   ],
+   "overcharge_usd": 2127.28,
+   "medicare_rate": null,
+   "explanation": "Self-pay bill shows $2,127.28 balance, but no prior EOBs or insurer payments exist for this claim. The patient should owe nothing (no prior payments or insurer adjustments)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    0
+   ],
+   "codes": [
+    "99284",
+    "71046",
+    "85025",
+    "36415"
+   ],
+   "overcharge_usd": 2127.28,
+   "medicare_rate": null,
+   "explanation": "Emergency Medicine (99284) and ancillary services (71046, 85025, 36415) at an in-network facility billed as self-pay without No Surprises Act protections. The hospital is in-network, but the provider (physician) is out-of-network for the ER visit. The patient should not owe the full balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-026",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "80048",
+    "80053"
+   ],
+   "overcharge_usd": 165.54,
+   "medicare_rate": null,
+   "explanation": "Basic metabolic panel (80048) is a component of comprehensive metabolic panel (80053). Active NCCI PTP pair, column-2 code 80048, billed the same day with no bypass modifier."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2935.84,
+  "physician_bill": null
+ }
+}

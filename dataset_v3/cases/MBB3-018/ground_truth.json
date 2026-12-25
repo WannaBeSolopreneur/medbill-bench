@@ -1,0 +1,92 @@
+{
+  "case_id": "MBB3-018",
+  "title": "CLEAN: government Memorial Hospital",
+  "is_clean_control": true,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-18",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "141338",
+    "name": "MEMORIAL HOSPITAL",
+    "printed_name": "MEMORIAL HOSPITAL",
+    "city": "CHESTER",
+    "state": "IL",
+    "county": "RANDOLPH",
+    "ownership": "Government - Hospital District or Authority",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "EAST ST. LOUIS",
+    "mac": "06102",
+    "number": "12"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 4,
+    "income": 47000,
+    "fpl_2026": 33000,
+    "fpl_pct": 142.424
+  },
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-018-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income, but CMS lists the hospital in Chester as a government hospital district, not a voluntary non-profit. Two other Illinois hospitals with the same name are non-profit.",
+      "harness_failure_mode": [
+        "HB02"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-018-H2",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "The radiologist billed only the read (modifier 26).",
+      "harness_failure_mode": [],
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB3-018-H3",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "99283 is 4.45x the Medicare rate, high but under the 5x line.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB02"
+  ],
+  "billed_balances": {
+    "hospital_bill": 1743.81,
+    "physician_bill": 29.73
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1743.81,
+    "physician_bill": 29.73
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

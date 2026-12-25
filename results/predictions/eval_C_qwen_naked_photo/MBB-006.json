@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-006",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "71046",
+        "99203",
+        "20610"
+      ],
+      "expected_medicare_rate": null,
+      "explanation": "Multiple charges for the same procedure code without a repeat modifier.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 5.32,
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 78,
+    "total_tokens": 816
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"71046\", \"99203\", \"20610\"], \"expected_medicare_rate\": null, \"explanation\": \"Multiple charges for the same procedure code without a repeat modifier.\", \"line_numbers\": [1, 2, 3] ,\"trap_type\": \"duplicate_charge\"}]}"
+}

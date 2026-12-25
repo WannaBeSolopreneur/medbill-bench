@@ -1,0 +1,36 @@
+SOUTHERN OHIO MEDICAL CENTER
+1805 27Th Street, Portsmouth, OH 45662               Tel (740) 356-8435
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Riley Testwood                                                    Statement date:   11/29/2026
+Address:             9191 Cedar St, Portsmouth, OH 45662                               Account #:        403135594
+Date of birth:       09/01/1998                                                        Service dates:    10/30/2026 - 10/30/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/24/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/30/2026     417740         0301    HC COMPREHENSIVE METABOLIC PNL                               1              264.21
+002    10/30/2026     574689         0636    HC ONDANSETRON INJ PER 1MG                                   4               83.76
+003    10/30/2026     468161         0300    HC VENIPUNCTURE                                              1               33.16
+004    10/30/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            2,203.59
+005    10/30/2026     482153         0250    HC METOCLOPRAMIDE 10MG INJ                                   1               71.85
+006    10/30/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                               2            1,593.22
+007    10/30/2026     644657         0270    HC IV START KIT                                              1               58.78
+008    10/30/2026     666545         0305    HC CBC W/ AUTO DIFF                                          1              132.94
+
+TOTAL CHARGES                                                                                                        4,441.51
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     10/30/2026      UNINSURED DISCOUNT 30%                                                                          -1,332.45
+
+
+PATIENT BALANCE DUE                                                                                                $3,109.06
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (740) 356-8435, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

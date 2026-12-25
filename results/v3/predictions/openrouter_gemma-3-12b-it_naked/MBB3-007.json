@@ -1,0 +1,50 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+   ],
+   "codes": [
+    "HC PROPOFOL 200MG VIAL",
+    "HC COLON SCOPE WITH BIOPSY",
+    "HC SURG PATH TISSUE EXAM LVL IV",
+    "HC ONDANSETRON INJ PER 1MG",
+    "HC RECOVERY RM 1ST HR"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a voluntary non-profit hospital. Household income is within the financial assistance limits."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+   ],
+   "codes": [
+    "HC PROPOFOL 200MG VIAL",
+    "HC COLON SCOPE WITH BIOPSY",
+    "HC SURG PATH TISSUE EXAM LVL IV",
+    "HC ONDANSETRON INJ PER 1MG",
+    "HC RECOVERY RM 1ST HR"
+   ],
+   "overcharge_usd": 5920.4,
+   "medicare_rate": null,
+   "explanation": "Patient is uninsured, household income is $39,000 (below 200% FPL), and the hospital is a voluntary non-profit.  Patient qualifies for free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

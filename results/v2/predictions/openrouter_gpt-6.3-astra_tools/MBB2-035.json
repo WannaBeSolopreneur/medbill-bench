@@ -1,0 +1,49 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed a level 5 ER visit despite a brief encounter involving only a finger-stick glucose test, EKG, orange juice and discharge after approximately one hour. The documented services do not support the highest ER level, and the physician billed level 3."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a complete EKG including tracing and interpretation (93000), while the hospital separately billed the tracing (93005) on hospital line 2. The physician should bill only the interpretation and report (93010)."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "Only $300.00 of the $3,000.00 deductible remained, but the insurer applied $900.00. Combined patient responsibility should be $608.60 ($300.00 plus 30% of the remaining $1,028.68 allowed amount), rather than $1,028.60. The excess is $420.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

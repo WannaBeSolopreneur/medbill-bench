@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "73560",
+    "73562"
+   ],
+   "overcharge_usd": 381.09,
+   "explanation": "X-ray knee views 73560 (LT) and 73562 (RT) are bundled by NCCI PTP edits unless separated by modifier 59/XE/XS/XP/XU or 25 on a visit line. Line 2 (73562) should not be billed."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    null
+   ],
+   "codes": [
+    "CO-45",
+    "PR-2",
+    "PR-3"
+   ],
+   "overcharge_usd": 419.2,
+   "explanation": "The EOB correctly shows the patient owes $0 after CO-45 write-offs ($666.43) and PR-2/PR-3 adjustments ($69.20 + $350.00). The bill incorrectly bills the patient for the $666.43 CO-45 denial and the $69.20 + $350.00 patient responsibility amounts that should already be inside the EOB."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

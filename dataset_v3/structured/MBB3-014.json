@@ -1,0 +1,139 @@
+{
+ "payload": {
+  "case_id": "MBB3-014",
+  "hospital": {
+   "facility_id": "340013",
+   "facility_name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+   "address": "288 SOUTH RIDGECREST AVE",
+   "city": "RUTHERFORDTON",
+   "state": "NC",
+   "zip_code": "28139",
+   "county": "RUTHERFORD",
+   "telephone": "(828) 286-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Blake Synthetica",
+   "dob": "08/11/1974",
+   "address": "2637 Pine St, Rutherfordton, NC 28139",
+   "member_id": "KW969588583",
+   "group": "025321"
+  },
+  "account": "539476426",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "91-8101281",
+  "hospital_npi": "1613344334",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-26",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1327.33,
+     "amount": 1327.33,
+     "show_code": true,
+     "cdm": "509129"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-26",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "METHYLPREDNISOLONE IV DOSE",
+     "units": 1,
+     "unit_price": 58.64,
+     "amount": 58.64,
+     "show_code": false,
+     "cdm": "430574"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-26",
+     "rev": "0324",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 361.85,
+     "amount": 361.85,
+     "show_code": true,
+     "cdm": "716886"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-26",
+     "rev": "0972",
+     "code": "71046",
+     "mods": [
+      "26"
+     ],
+     "desc": "XR CHEST 2 VIEWS READ",
+     "units": 1,
+     "unit_price": 64.78,
+     "amount": 64.78,
+     "show_code": true,
+     "cdm": "716886"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-26",
+     "rev": "0260",
+     "code": "96372",
+     "mods": [
+      "59"
+     ],
+     "desc": "INJECTION IM/SUBQ",
+     "units": 1,
+     "unit_price": 257.83,
+     "amount": 257.83,
+     "show_code": true,
+     "cdm": "670526"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-26",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 728.08,
+     "amount": 728.08,
+     "show_code": true,
+     "cdm": "375039"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-25",
+   "due_date": "2026-12-20",
+   "show_fap_line": true,
+   "from": "2026-10-26",
+   "through": "2026-10-26",
+   "total_charges": 2798.51,
+   "balance": 2798.51
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

@@ -1,0 +1,26 @@
+Volunteer Radiology PC
+874 Medical Pkwy Ste 140, Lexington, TN 38351 TIN 35-1943688 NPI 1793551778
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                           2 PATIENT                             Avery Placeholt
+3 DOB                     04/22/1995                         11c PLAN                              SELF-PAY / UNINSURED
+32 SERVICE FACILITY       HENDERSON COUNTY COMMUNITY HOSPITAL33 BILLING PROVIDER                   Volunteer Radiology PC
+SPECIALTY                 Radiology                          26 PATIENT ACCT                       P5938050
+STATEMENT DATE            11/14/2026                         29 PAYMENTS                           See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI           F CHARGES
+
+1       10/19/2026       23      73110-26-RT        XR WRIST COMPLETE 3+ VIEWS                        1     1778               $36.97
+
+28 TOTAL CHARGE                                                                                                               $36.97
+
+
+AMOUNT YOU OWE                                                                                                               $36.97
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                Page 1
+

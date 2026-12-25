@@ -1,0 +1,39 @@
+SOUTHERN OHIO MEDICAL CENTER
+1805 27Th Street, Portsmouth, OH 45662               Tel (740) 356-8435
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 57-1418549   FL6 STMT COVERS PERIOD 10/07/2026 THRU 10/07/2026   FL3a PAT CNTL # 147441910
+FL57 CCN 360008   FL56 NPI 1274180000   FL50 PAYER Aetrium Health - Aetrium Open Access PPO 3000
+Patient:             Parker Testwood                                                   Statement date:   11/06/2026
+Address:             5242 Maple St, Portsmouth, OH 45662                               Account #:        147441910
+Date of birth:       05/08/1997                                                        Service dates:    10/07/2026 - 10/07/2026
+Primary payer:       Aetrium Health - Aetrium Open Access PPO 3000                     Payment due:      12/01/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0260    INJECTION IM/SUBQ                                        96372          10/07/2026   1           245.47      0.00
+02     0270    SPLINT ANKLE STIRRUP                                                    10/07/2026   1           124.20      0.00
+03     0320    XR ANKLE 2 VIEWS                                         73600-59-RT    10/07/2026   1           400.66      0.00
+04     0320    XR ANKLE COMPLETE 3+ VIEWS                               73610-RT       10/07/2026   1           323.63      0.00
+05     0450    ER VISIT LEVEL 3                                         99283-25       10/07/2026   1         1,061.01      0.00
+06     0636    KETOROLAC INJ PER 15MG                                   J1885          10/07/2026   2            63.48      0.00
+
+       0001    TOTAL CHARGES                                                                                  2,218.45      0.00
+
+TOTAL CHARGES                                                                                               2,218.45
+PAYMENTS AND ADJUSTMENTS
+     10/30/2026      INSURANCE PAYMENT - AETRIUM HEALTH                                                       590.42-
+     10/30/2026      CONTRACTUAL ADJ - AETRIUM HEALTH                                                       1,129.51-
+
+
+PATIENT BALANCE DUE                                                                                         $498.52
+
+Questions about this bill? Call Patient Financial Services at (740) 356-8435, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

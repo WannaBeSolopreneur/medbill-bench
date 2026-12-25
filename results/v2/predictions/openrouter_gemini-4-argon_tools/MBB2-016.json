@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "Line 011 bills a second non-contrast head CT (CDM 204914, $479.56) with a late posting date of 11/03/2026, duplicating the single CT scan performed during the 11/02/2026 ER visit (line 001)."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "For an uninsured/self-pay patient, line 005 bills ER visit level 4 (99284) at $2,467.64, which is 5.79x the CMS OPPS Addendum B Medicare payment rate of $426.30."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "Riverside Methodist Hospital is a 501(r) non-profit hospital, and the uninsured patient's annual income of $22,000 for a household of 1 is 137.8% of the 2026 FPL ($15,960), qualifying for 100% free care (at or below 200% FPL)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": 166.49
+ }
+}

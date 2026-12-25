@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB2-014",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "G0463",
+    "99215"
+   ],
+   "overcharge_usd": 95.74,
+   "medicare_rate": null,
+   "explanation": "The deductible was already met. The insurer calculated 30% coinsurance on billed charges rather than allowed amounts. Correct coinsurance is $71.41 for the hospital and $63.23 for the physician, totaling $134.64 instead of $230.38."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99215"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The level-5 established-patient visit is inconsistent with a 10-minute routine refill for stable blood pressure, an unchanged medication dose, and no documented high-complexity medical decision-making."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 71.41,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,44 @@
+ Cignal Health                                                                                                                                                   THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Avery Sampleton                            Member ID:              MB979661154                                   Group #:        572596
+ Plan:                   Cignal LocalPlus EPO 1500                  Plan type:              EPO                                           Statement date: 11/16/2026
+
+ Claim # 19293494961            |   Provider: SCOTLAND MEMORIAL HOSPITAL                         |   In-network     |   Patient: Avery Sampleton
+Service dt     Service                     Code           Billed      Discount      Allowed           Not cov.   Deductible    Copay       Coins.   Plan paid   You owe   See notes
+10/25/2026     Pharmacy                                    14.50          9.57            4.93            0.00          0.00       0.00      0.99        3.94      0.99   CO-45 PR-2
+10/25/2026     Laboratory                  87880         201.51         133.00           68.51            0.00          0.00       0.00     13.70      54.81      13.70   CO-45 PR-2
+10/25/2026     Pharmacy                                    18.29         12.07            6.22            0.00          0.00       0.00      1.24        4.98      1.24   CO-45 PR-2
+10/25/2026     Emergency room              99283         848.36         430.02          418.34            0.00          0.00   250.00        0.00     168.34     250.00   CO-45 PR-3
+
+
+Claim totals                                           1,082.66        584.66       498.00               0.00           0.00   250.00      15.93      232.07     265.93
+ What you owe this provider for this claim:                          $265.93
+
+ Claim # 44681745585            |   Provider: Emergency Physicians of Laurinburg PLLC                       |    In-network    |    Patient: Avery Sampleton
+Service dt     Service                     Code           Billed      Discount      Allowed           Not cov.   Deductible    Copay       Coins.   Plan paid   You owe   See notes
+10/25/2026     Doctor visit                99285         438.10         189.85          248.25            0.00          0.00       0.00     49.65     198.60      49.65   CO-45 PR-2
+
+
+Claim totals                                             438.10        189.85       248.25               0.00           0.00       0.00    49.65      198.60      49.65
+ What you owe this provider for this claim:                            $49.65
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                 Met after this statement
+ Deductible                                    $1,500.00                        $1,500.00                                $1,500.00
+ Out-of-pocket maximum                         $5,000.00                        $1,980.00                                $2,295.58
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

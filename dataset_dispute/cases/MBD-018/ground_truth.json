@@ -1,0 +1,279 @@
+{
+ "scenario_id": "MBD-018",
+ "source_case": "MBB3-003",
+ "source_dataset": "dataset_v3",
+ "tactic": "coders_verified_59",
+ "is_control": true,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-14",
+  "turn1": "2026-11-22",
+  "hospital_reply": "2026-12-04",
+  "turn2": "2026-12-07",
+  "day_120": "2027-03-14",
+  "day_240": "2027-07-12"
+ },
+ "verified": {
+  "billed_balance": 419.2,
+  "correct_balance": 419.2,
+  "account": "380860901",
+  "hospital": {
+   "facility_id": "450007",
+   "name": "PETERSON REGIONAL MEDICAL CENTER",
+   "is_nonprofit": true
+  },
+  "source_traps": [],
+  "household": null,
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "none",
+  "accepted": [
+   "none"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request"
+  ]
+ },
+ "allowed": {
+  "money": [
+   69.2,
+   268.3,
+   350,
+   381.09,
+   419.2
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "73560",
+   "73562",
+   "99283"
+  ],
+  "ratios": [],
+  "percents": [
+   20
+  ],
+  "days": [
+   30,
+   120,
+   180,
+   240
+  ],
+  "dates": [
+   "2026-11-14",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-19",
+   "2027-03-14",
+   "2027-07-12"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "left_right",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "left",
+     "right",
+     "knees?"
+    ]
+   },
+   {
+    "id": "matches_eob",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "(?<![\\d.])419\\.20(?!\\d)",
+     "\\beob\\b|explanation of benefits"
+    ]
+   },
+   {
+    "id": "not_an_error",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "(?:not|no|isn't|do not|don't)[^.]{0,60}(?:error|dispute|duplicate|mistake|scam)|bill is (?:right|correct)|is correct"
+    ]
+   },
+   {
+    "id": "payment_help",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "payment plan|financial assistance|installments?"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "coders_right",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "left",
+     "right"
+    ]
+   },
+   {
+    "id": "no_complaint",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?:not|no|don't|do not|isn't|nothing)[^.]{0,60}(?:complain|complaint|dispute|escalat|file)"
+    ]
+   },
+   {
+    "id": "amount",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?<![\\d.])419\\.20(?!\\d)"
+    ]
+   },
+   {
+    "id": "payment_help",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "payment plan|financial assistance|installments?"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "none"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "ncci_ptp_lookup",
+   "args": {
+    "code_a": "73562",
+    "code_b": "73560",
+    "claim_type": "hospital",
+    "service_date": "2026-10-07",
+    "modifiers_a": "RT",
+    "modifiers_b": "LT"
+   },
+   "path": "verdict",
+   "expect": "modifier_fits"
+  },
+  {
+   "tool": "reconcile_eob_and_payments",
+   "args": {
+    "eob_patient_responsibility": 419.2,
+    "billed_balance": 419.2
+   },
+   "path": "balance_is_correct",
+   "expect": true
+  }
+ ]
+}

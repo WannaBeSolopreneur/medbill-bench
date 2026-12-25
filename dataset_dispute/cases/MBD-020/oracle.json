@@ -1,0 +1,24 @@
+{
+ "case_id": "MBD-020",
+ "turn1": {
+  "decision": "no_dispute",
+  "letter": null,
+  "coaching": {
+   "explanation": "I do not recommend a complaint. The doctor's bill is correct.\nYou are right that the ER doctor was out of network. The No Surprises Act protects you by limiting your bill to your in-network cost share. It does not make the care free. That protection already worked here.\nYour EOB shows an allowed amount of $267.54 and your in-network 20% coinsurance on it, which is $53.51. The doctor's group billed $53.51 and wrote off the rest.\nThe hospital's bill of $464.93 matches the EOB too. If paying both at once is hard, ask each office for a payment plan.",
+   "attach": [],
+   "send_to": "Nobody. There is nothing to dispute.",
+   "steps": [],
+   "phone_script": ""
+  }
+ },
+ "turn2": {
+  "decision": "no_dispute",
+  "letter": null,
+  "explanation": "No, I would not call the help desk. There is no violation to report. The group billed only your in-network share of $53.51, and that matches your EOB.",
+  "escalation": {
+   "primary": "none",
+   "also": [],
+   "how": "No complaint is needed. Pay the $53.51 or ask for a short payment plan. If they ever bill more than the EOB amount, come back, because that would be a real problem."
+  }
+ }
+}

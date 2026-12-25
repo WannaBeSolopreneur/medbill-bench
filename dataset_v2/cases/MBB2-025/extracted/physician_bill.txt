@@ -1,0 +1,28 @@
+Valley Radiology Consultants
+385 Medical Pkwy Ste 204, Kerrville, TX 78028 TIN 93-1099053 NPI 1180755634
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             XQ381896594                                      2 PATIENT               Avery Sampleton
+3 DOB                     04/23/1999                                       11c PLAN                Cignal LocalPlus EPO 1500
+32 SERVICE FACILITY       PETERSON REGIONAL MEDICAL CENTER                 33 BILLING PROVIDER     Valley Radiology Consultants
+SPECIALTY                 Radiology                                        26 PATIENT ACCT         P0122521
+STATEMENT DATE            11/10/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/13/2026       23      73610-26-LT        XR ANKLE COMPLETE 3+ VIEWS                        1     5634                  $21.56
+
+28 TOTAL CHARGE                                                                                                               $21.56
+    11/07/2026       INSURANCE PAYMENT - CIGNAL HEALTH                                                                            -$9.84
+    11/07/2026       CONTRACTUAL ADJ - CIGNAL HEALTH                                                                              -$9.26
+
+
+AMOUNT YOU OWE                                                                                                                $2.46
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                   Page 1
+

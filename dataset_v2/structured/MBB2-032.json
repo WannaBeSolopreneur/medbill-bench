@@ -1,0 +1,135 @@
+{
+ "payload": {
+  "case_id": "MBB2-032",
+  "hospital": {
+   "facility_id": "450007",
+   "facility_name": "PETERSON REGIONAL MEDICAL CENTER",
+   "address": "551 HILL COUNTRY DRIVE",
+   "city": "KERRVILLE",
+   "state": "TX",
+   "zip_code": "78028",
+   "county": "KERR",
+   "telephone": "(830) 896-4200",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Casey Synthetica",
+   "dob": "07/25/1972",
+   "address": "1593 Oak St, Kerrville, TX 78028",
+   "member_id": "MB454239569",
+   "group": "918959"
+  },
+  "account": "259296377",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "11-2376415",
+  "hospital_npi": "1646937606",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-27",
+     "rev": "0450",
+     "code": "12001",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 2,
+     "unit_price": 702.73,
+     "amount": 1405.46,
+     "show_code": true,
+     "cdm": "673373"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-27",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1058.83,
+     "amount": 1058.83,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-27",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SUTURE TRAY",
+     "units": 1,
+     "unit_price": 110.5,
+     "amount": 110.5,
+     "show_code": false,
+     "cdm": "671846"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-26",
+   "due_date": "2026-12-21",
+   "show_fap_line": true,
+   "from": "2026-10-27",
+   "through": "2026-10-27",
+   "total_charges": 2574.79,
+   "balance": 2574.79
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Kerrville PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1105809729",
+   "tin": "16-6839272",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-27",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 630.71,
+     "amount": 630.71,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-27",
+     "code": "12001",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 174.82,
+     "amount": 174.82,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "address": "285 Medical Pkwy Ste 319, Kerrville, TX 78028",
+   "account": "P1152385",
+   "total_charges": 805.53,
+   "balance": 805.53
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

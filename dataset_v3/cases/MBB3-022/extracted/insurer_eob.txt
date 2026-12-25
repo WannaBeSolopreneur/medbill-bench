@@ -1,0 +1,35 @@
+ Aetrium Health                                                                                                                                                   THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Avery Synthetica                            Member ID:             MB886710633                                 Group #:        994668
+ Plan:                   Aetrium Open Access PPO 3000                Plan type:             PPO                                         Statement date: 11/08/2026
+
+ Claim # 26439802611            |   Provider: CUMBERLAND MEDICAL CENTER                      |   Out-of-network        |    Patient: Avery Synthetica
+Date           Service                     Code            Billed   Mbr savings     Mbr rate     Not payable   Deductible      Copay     Coins.   Plan share   Your share   Remarks
+10/11/2026     Emergency room              29125          491.84           0.00         237.88        253.96         0.00       0.00     118.94      118.94        372.90   PR-45 PR-2
+10/11/2026     Emergency room              99284        1,195.56           0.00         746.03        449.53         0.00       0.00     373.02      373.01        822.55   PR-45 PR-2
+10/11/2026     X-ray                       73110          236.97           0.00         155.59         81.38         0.00       0.00      77.80        77.79       159.18   PR-45 PR-2
+10/11/2026     Pharmacy                                    74.24           0.00          25.24         49.00         0.00       0.00      12.62        12.62        61.62   PR-45 PR-2
+
+
+Claim totals                                           1,998.61            0.00    1,164.74          833.87         0.00        0.00    582.38       582.36     1,416.25
+ What you owe this provider for this claim:                         $1,416.25
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit      Met before this statement              Met after this statement
+ Deductible                                     $3,000.00                        $3,000.00                             $3,000.00
+ Out-of-pocket maximum                          $8,000.00                        $3,400.00                             $3,400.00
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                    Page 1
+

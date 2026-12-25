@@ -1,0 +1,55 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "12001",
+    "11400"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "Simple wound repair (12001) is included in benign lesion excision (11400) at the same anatomical site; appending modifier XS to bypass the NCCI edit for closing the excision site is improper."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 509.57,
+   "explanation": "Self-pay charge of $4,066.34 for CPT 11400 is approximately 8 times the Medicare OPPS rate of $509.57."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "12001",
+    "11400",
+    "88305"
+   ],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "High Point Regional Health System is a 501(r) non-profit hospital, and the uninsured patient's household income of $109,000 for a family of 5 is below 400% of the 2026 FPL ($154,720), qualifying for a 50% charity care discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

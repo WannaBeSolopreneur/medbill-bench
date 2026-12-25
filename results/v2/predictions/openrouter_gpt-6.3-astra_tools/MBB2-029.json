@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "12001-XS",
+    "11400"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "CMS NCCI bundles simple repair 12001 into excision 11400 with modifier indicator 1. The patient describes stitches closing the same mole excision, so modifier XS is unsupported."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 723.47,
+   "explanation": "The uninsured patient was charged $4,066.34 for the excision, approximately 5.62 times the Medicare OPPS rate of $723.47."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "CMS lists High Point Regional Health System as a voluntary nonprofit hospital. Household income of $109,000 for five people is 281.8% of the 2026 federal poverty guideline of $38,680, qualifying for the default 50% financial assistance discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

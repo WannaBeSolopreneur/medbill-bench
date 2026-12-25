@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "0710"
+   ],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Recovery Room 1st Hour (revenue code 0710) is billed twice on 10/16/2026 (lines 5 and 6) for $939.63 each with no reversal."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology provider at an in-network facility (Baylor University Medical Center) billed $2,072.08 including out-of-network coinsurance and balance billing, violating the No Surprises Act; patient responsibility is limited to 20% in-network coinsurance on the $885.06 allowed amount ($177.01)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

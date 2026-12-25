@@ -1,0 +1,14 @@
+{
+  "bill_id": "MBB-035",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1064.48,
+      "estimated_overcharge": null,
+      "explanation": "Wellmont Holston Valley Medical Center is a 501(c)(3) nonprofit hospital subject to IRS Section 501(r) Financial Assistance Policy (FAP) requirements, and the patient has an out-of-pocket responsibility balance of $1,064.48 (>= $1,000.00), making them eligible to apply for charity care / financial assistance."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "45378",
+    "45385",
+    "88305",
+    "45378-59"
+   ],
+   "overcharge_usd": 1864.61,
+   "explanation": "The hospital bill shows a total balance of $2,239.66, but the latest EOB says the patient owes only $2,239.66 after a $1,864.61 insurance payment. The EOB\u2019s patient responsibility ($2,239.66) includes a $3,361.24 contractual adjustment (CO-45) that the bill does not credit. The EOB\u2019s math is incorrect for lines 2 and 4 (overcharges of $528.49 and $138.17), but the EOB\u2019s total is correct after the patient\u2019s payment."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "45378",
+    "45385"
+   ],
+   "overcharge_usd": 633.34,
+   "explanation": "The EOB incorrectly charges the patient $1,170.33 (line 2) and $636.97 (line 4) for coinsurance after the deductible was met. The recomputed patient share should be $641.84 (line 2) and $498.80 (line 4), totaling $1,140.64 instead of the printed $1,807.30."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378",
+    "45385"
+   ],
+   "overcharge_usd": 3419.03,
+   "explanation": "Codes 45378 (diagnostic colonoscopy) and 45385 (polyp snare removal) are an NCCI PTP pair with indicator 0, meaning they cannot be billed together without a modifier. Line 4 (45378-59) is incorrectly billed on the same date without a valid bypass."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 375.05
+ }
+}

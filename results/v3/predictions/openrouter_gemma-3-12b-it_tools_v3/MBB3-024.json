@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "explanation": "An ER visit level 5 is unlikely for a 15-minute visit where the only service was tick removal. A 99283 or 99284 would be more appropriate."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "0270",
+    "99285"
+   ],
+   "overcharge_usd": 16.38,
+   "medicare_rate": 1.3,
+   "explanation": "The patient is self-pay/uninsured. The antiseptic wipe pack is billed at 12.6x the Medicare rate of $1.30 per unit. The ER visit is billed at 6.2x the Medicare rate of $336.00."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured/self-pay at a voluntary non-profit hospital (Memorial Hospital). The family income of $58,000 is within the hospital's financial assistance limits (below 400% FPL). The patient is eligible for a 50% discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

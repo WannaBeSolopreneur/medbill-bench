@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285 (ER Visit Level 5)"
+   ],
+   "overcharge_usd": 183.56,
+   "explanation": "Hospital bill shows $2,140.40 total charges, but the latest EOB (11/13/2026) allows $979.95 for the ER visit and pharmacy, leaving $98.00 patient responsibility. The hospital\u2019s contractual adjustment ($1,160.45) is not reflected in the EOB\u2019s patient share, so the $98.00 balance is correct after insurance payments, but the hospital\u2019s $2,140.40 is inflated by $1,160.45+$18.99+$183.56 (unnecessary pharmacy/ER visit markup)."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 525.22,
+   "explanation": "The EOB shows the deductible ($4,000) is fully met, but the out-of-pocket max ($7,000) is not yet reached. The patient\u2019s total allowed charges ($979.95) exceed the remaining OOP max ($7,000 - $4,000 = $3,000), so the EOB incorrectly charges coinsurance on the full allowed amount ($973.49) instead of only the $3,000 remaining. This would trigger a $525.22 ($973.49 - $3,000) overcharge if the claim were in-network. The ER visit is in-network, so this is a miscalculation."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The ER visit (99285) is an emergency service by an in-network hospital, but the patient\u2019s EOB shows the ER visit was billed as in-network (no NSP violation). However, the hospital\u2019s bill and EOB do not align with the patient\u2019s description of a brief ER visit for a mosquito bite. If the visit were truly in-network, the EOB\u2019s $973.49 allowed amount would be correct, but the patient\u2019s EOB shows a CO-45 (contractual adjustment) for the ER visit, implying the hospital billed above its contracted rate. This suggests the ER visit was billed as out-of-network (NSP violation), but the EOB does not reflect this. The patient\u2019s EOB shows the ER visit as in-network, so the hospital\u2019s $2,121.41 billed amount exceeds in-network cost-sharing limits (e.g., HDHP coinsurance)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

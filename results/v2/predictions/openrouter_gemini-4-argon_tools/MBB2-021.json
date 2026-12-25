@@ -1,0 +1,50 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 930.83,
+   "medicare_rate": null,
+   "explanation": "Hospital billed 3 units of major joint aspiration/injection (CPT 20610) on 10/09/2026, exceeding the CMS outpatient hospital MUE limit of 2 units per day by 1 unit ($930.83/unit)."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital bill total ($2,933.55) exceeds Harris Regional Hospital's Good Faith Estimate total ($1,071.89) by $1,861.66, which is more than the $400 No Surprises Act PPDR threshold."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 36.65,
+   "explanation": "Self-pay physician charge of $204.93 for CPT 20610 is 5.59x the 2027 Medicare PFS North Carolina facility rate of $36.65."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

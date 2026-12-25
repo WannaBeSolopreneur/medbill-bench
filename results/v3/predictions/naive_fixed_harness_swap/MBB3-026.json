@@ -1,0 +1,13 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null
+  }
+ ]
+}

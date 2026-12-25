@@ -1,0 +1,80 @@
+{
+  "bill_id": "MBB-026",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 168.0,
+      "estimated_overcharge": 10.0,
+      "explanation": "Line 2 shows a total of $168.00, but 1 units x $158.00 = $158.00, a difference of $10.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 158.0,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "math_error"
+  ],
+  "total_estimated_overcharge": 10.0,
+  "extracted_bill": {
+    "bill_id": "MBB-026",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "500033",
+    "hospital_name": "SAMARITAN HOSPITAL",
+    "state": "WA",
+    "zip_code": "98837",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-01-04",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 108.9,
+    "out_of_network_balance_billed": false,
+    "stated_total": 363.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "12002",
+        "modifier": null,
+        "description": "SIMPLE SKIN WOUND REPAIR, 2.6 TO 7.5 CM",
+        "units": 1.0,
+        "unit_price": 195.0,
+        "line_total": 195.0,
+        "service_date": "2027-01-04"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 158.0,
+        "line_total": 168.0,
+        "service_date": "2027-01-04"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.01,
+    "total_seconds": 0.022
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

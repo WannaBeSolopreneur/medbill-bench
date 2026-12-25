@@ -1,0 +1,20 @@
+TENNOVA HEALTHCARE-JEFFERSON MEMORIALHOSPITAL   ITEMIZED STATEMENT
+110 HospitalDrive,Jefferson City,TN 37760   UB-04 detail
+Patient Accounts（865)471-2500
+Patient:   RileySample   Account #:   H-577253
+Servicedate:03/06/2027   Statement date:04/06/2027
+Payer:   ExampleHealthPlanPPO   Status:   Insurance:in network
+REV   DATE   HCPCS   MOD   DESCRIPTION   QTY   UNIT CHARGE   TOTAL
+0450   03/06/202799283   Emergencydepartmentvisit,moderatelevel   1   605.00   605.00
+0320   03/06/202773610   AnkleX-ray,three ormoreviews   1   247.00   247.00
+0450   03/06/202729125   Shortarmsplintapplication   1   298.00   298.00
+0301   03/06/202780053   Comprehensive metabolicblood panel   1   110.00   110.00
+0301   03/06/202780048   Basic metabolicblood panel   1   65.00   65.00
+Total charges   $1,325.00
+Insurancepending/adjustments   see EOB
+Estimated patient responsibility   $397.50
+Amount duefrompatient   $397.50
+Questionsaboutthisstatement?CallPatientFinancialServices.
+Pleasedetachandreturnthebottomportionwithyourpayment.
+REMITTANCE AccountH-577253   Amount enclosed:
+SYNTHETICTESTBILLgeneratedbyMedBillBenchforbenchmarking.Notarealpatient,providerstatementorbill.

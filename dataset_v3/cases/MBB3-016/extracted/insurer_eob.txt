@@ -1,0 +1,43 @@
+ Aetrium Health                                                                                                                                                        THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Skyler Notreal                             Member ID:              XQ980877203                                     Group #:        674375
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                             Statement date: 10/30/2026
+
+ Claim # 85537241259              |   Provider: SCOTLAND MEMORIAL HOSPITAL                       |    In-network      |   Patient: Skyler Notreal
+Date           Service                     Code           Billed   Mbr savings     Mbr rate          Not payable   Deductible    Copay        Coins.   Plan share   Your share   Remarks
+10/08/2026     Emergency room              12002         910.99         552.27          358.72              0.00          0.00       0.00     107.62      251.10        107.62   CO-45 PR-2
+10/08/2026     Medical supplies                          113.71          75.05           38.66              0.00          0.00       0.00      11.60        27.06        11.60   CO-45 PR-2
+10/08/2026     Emergency room              99283         838.15         350.09          488.06              0.00          0.00       0.00     146.42      341.64        146.42   CO-45 PR-2
+
+
+Claim totals                                           1,862.85        977.41       885.44                 0.00           0.00       0.00    265.64       619.80       265.64
+ What you owe this provider for this claim:                          $265.64
+
+ Claim # 28380185581              |   Provider: Emergency Physicians of Laurinburg PLLC                       |    In-network    |    Patient: Skyler Notreal
+Date           Service                     Code           Billed   Mbr savings     Mbr rate          Not payable   Deductible    Copay        Coins.   Plan share   Your share   Remarks
+10/08/2026     Doctor visit                99283         200.73          84.83          115.90              0.00          0.00       0.00      34.77        81.13        34.77   CO-45 PR-2
+10/08/2026     Surgery / procedure         12002         138.92          43.46           95.46              0.00          0.00       0.00      28.64        66.82        28.64   CO-45 PR-2
+
+
+Claim totals                                             339.65        128.29       211.36                 0.00           0.00       0.00     63.41       147.95        63.41
+ What you owe this provider for this claim:                            $63.41
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement                   Met after this statement
+ Deductible                                     $3,000.00                       $3,000.00                                  $3,000.00
+ Out-of-pocket maximum                          $8,000.00                       $3,700.00                                  $4,029.05
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                         Page 1
+

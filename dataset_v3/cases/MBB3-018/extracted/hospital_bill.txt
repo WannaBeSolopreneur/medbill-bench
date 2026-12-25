@@ -1,0 +1,29 @@
+MEMORIAL HOSPITAL
+1900 State St, Chester, IL 62233             Tel (618) 826-4581
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Riley Mockford                                                    Statement date:   11/17/2026
+Address:             6529 Oak St, Chester, IL 62233                                    Account #:        337901376
+Date of birth:       10/23/1970                                                        Service dates:    10/18/2026 - 10/18/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/12/2026
+
+LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001   10/18/2026      704731         0320    HC XR ANKLE COMPLETE 3+ VIEWS                                1              378.46
+002   10/18/2026      895911         0450    HC ER VISIT LEVEL 3                               99283      1            1,240.03
+003   10/18/2026      343248         0270    HC SPLINT ANKLE STIRRUP                                      1              125.32
+
+TOTAL CHARGES                                                                                                        1,743.81
+
+
+PATIENT BALANCE DUE                                                                                                $1,743.81
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (618) 826-4581, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

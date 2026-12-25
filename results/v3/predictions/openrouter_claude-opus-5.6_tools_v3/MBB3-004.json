@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital already bills the chest X-ray (71046) in full on its line 3. The ER doctor group bills the same X-ray again without modifier 26 at place of service 23. In a hospital, a doctor may bill only the reading (71046-26)."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 114.5,
+   "explanation": "Self-pay patient charged $627.85 for 99284. The Medicare physician facility rate for this Virginia locality is $114.50, so the charge is about 5.5 times Medicare."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

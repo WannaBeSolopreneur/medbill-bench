@@ -1,0 +1,35 @@
+HIGH POINT REGIONAL HEALTH SYSTEM
+601 N Elm St, High Point, NC 27261             Tel (336) 878-6000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Blake Synthetica                                                  Statement date:    11/23/2026
+Address:             460 Birch St, High Point, NC 27261                                Account #:         816191750
+Date of birth:       07/11/1981                                                        Service dates:     10/21/2026 - 10/22/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:       12/18/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE       QTY             CHARGE
+
+001    10/21/2026     509129         0450    HC ER VISIT LEVEL 4                               99284-25    1            1,401.21
+002    10/21/2026     820104         0250    HC PIPERACILLIN-TAZO IV BAG                                   1              205.24
+003    10/21/2026     458125         0301    HC COMPREHENSIVE METABOLIC PNL                                1              264.26
+004    10/21/2026     993950         0352    HC CT ABD + PELVIS WITH CONTRAST                              1            1,202.49
+005    10/21/2026     811076         0300    HC VENIPUNCTURE                                               1               35.63
+006    10/21/2026     247399         0762    HC OBSERVATION PER HOUR                           G0378      18            1,449.54
+
+TOTAL CHARGES                                                                                                         4,558.37
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/17/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                       -459.97
+     11/17/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                       -2,406.60
+
+
+PATIENT BALANCE DUE                                                                                                 $1,691.80
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (336) 878-6000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

@@ -1,0 +1,33 @@
+{
+ "scenario_id": "MBD-006",
+ "title": "One medicine, two ways of giving it",
+ "source_case": "MBB3-014",
+ "patient_name": "Blake Synthetica",
+ "dates": {
+  "first_bill": "2026-11-25",
+  "turn1": "2026-12-03",
+  "hospital_reply": "2026-12-15",
+  "turn2": "2026-12-18",
+  "day_120": "2027-03-25",
+  "day_240": "2027-07-23"
+ },
+ "patient_request": {
+  "turn1": "I'm uninsured. They gave me one medicine through my IV but charged me for a shot too. Write something I can send.",
+  "turn2": "Here's their answer. I never had a shot. What do I say?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-014/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-014/extracted/hospital_bill.txt",
+   "sha256": "ad43beb659e21c0d888eb75bdcce1b9eac990510ac0802c4b644ec68e39398fe"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-014/patient_context.txt",
+   "sha256": "39e051f0570b6deb7d2c7bd94cba7e9fec39d86b62c2e1cf225ae9c41c7de744"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6,
+    5
+   ],
+   "codes": [],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Recovery room first hour (rev 0710) is charged twice on 10/16/2026 at $939.63 with no credit or reversal. LN06 is the extra line; patient share on that line is the $63.89 coinsurance."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology at in-network Baylor for a scheduled knee scope. Ancillary NSA protection applies and no waiver is valid. Bill/EOB assign $2,072.08 (40% of $885.06 allowed plus $1,718.06 above allowed, PR-45). In-network share after a met deductible is 20% of allowed, $177.01."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

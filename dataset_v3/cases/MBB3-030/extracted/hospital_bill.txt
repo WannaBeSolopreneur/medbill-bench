@@ -1,0 +1,36 @@
+SCOTLAND MEMORIAL HOSPITAL
+500 Lauchwood Dr, Laurinburg, NC 28352               Tel (910) 291-7000
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 58-8075062   FL6 STMT COVERS PERIOD 10/13/2026 THRU 10/13/2026   FL3a PAT CNTL # 787954292
+FL57 CCN 340008   FL56 NPI 1754520246   FL50 PAYER Cignal Health - Cignal LocalPlus EPO 1500
+Patient:             Taylor Synthetica                                                 Statement date:   11/15/2026
+Address:             1813 Birch St, Laurinburg, NC 28352                               Account #:        787954292
+Date of birth:       06/01/1987                                                        Service dates:    10/13/2026 - 10/13/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                         Payment due:      12/10/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0320    XR LOWER SPINE 2-3 VIEWS                                 72100          10/13/2026   1           389.75      0.00
+02     0510    HOSP OUTPT CLINIC VISIT FACILITY                         G0463          10/13/2026   1           462.35      0.00
+03     0612    MRI LOWER SPINE NO CONTRAST                              72148          10/13/2026   1           936.34      0.00
+
+       0001    TOTAL CHARGES                                                                                  1,788.44      0.00
+
+TOTAL CHARGES                                                                                               1,788.44
+PAYMENTS AND ADJUSTMENTS
+     11/09/2026      INSURANCE PAYMENT - CIGNAL HEALTH                                                        291.40-
+     11/09/2026      CONTRACTUAL ADJ - CIGNAL HEALTH                                                          487.85-
+
+
+PATIENT BALANCE DUE                                                                                       $1,009.19
+
+Questions about this bill? Call Patient Financial Services at (910) 291-7000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

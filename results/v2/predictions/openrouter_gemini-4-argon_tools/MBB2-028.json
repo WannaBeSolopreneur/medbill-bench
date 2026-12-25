@@ -1,0 +1,47 @@
+{
+ "case_id": "MBB2-028",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7,
+    1
+   ],
+   "codes": [
+    "J2405"
+   ],
+   "overcharge_usd": 85.72,
+   "medicare_rate": null,
+   "explanation": "Line 007 (HC ONDANSETRON INJ PER 1MG, J2405, qty 4, $85.72) is a duplicate of line 001 on the same date with no offsetting credit, and the patient received a single dose of nausea medicine."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "codes": [
+    "J2405",
+    "80048",
+    "36415",
+    "96374",
+    "99284",
+    "J7030"
+   ],
+   "overcharge_usd": 118.47,
+   "medicare_rate": null,
+   "explanation": "The patient's $7,000.00 in-network out-of-pocket maximum was already met before this statement, so the 10% coinsurance ($118.47) charged on the EOB should be $0.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

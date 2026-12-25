@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": 18415.87,
+   "medicare_rate": null,
+   "explanation": "Knee arthroscopy (29881) billed as out-of-network (self-pay) at $18,415.87, but in-network cost sharing would have been much lower (likely <$1,000 for a self-pay patient)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay patient with household income of $118,000 (below 400% of 2026 HHS poverty guidelines for a family of 2) at a voluntary non-profit hospital (Southern Ohio Medical Center is IRS 501(r))."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0
+ }
+}

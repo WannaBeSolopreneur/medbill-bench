@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

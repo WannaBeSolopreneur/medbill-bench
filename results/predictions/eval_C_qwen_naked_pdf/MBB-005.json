@@ -1,0 +1,31 @@
+{
+  "bill_id": "MBB-005",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "0450",
+        "0450",
+        "0320",
+        "73610"
+      ],
+      "expected_medicare_rate": 1194,
+      "explanation": "The bill contains duplicate charges for the same procedure code (0450) on two lines for the same date of service without a repeat modifier. The total charges for the duplicate charges are $245.00 + $230.00 = $475.00. The expected Medicare rate for the total charges is $1,194.00. The total charges do not add up to the stated total charges of $1,194.00. There is also an extreme markup of 5 times the Medicare allowed amount for the line with unit charge $245.00.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 41.55,
+  "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 208,
+    "total_tokens": 1061
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"0450\", \"0450\", \"0320\", \"73610\"], \"expected_medicare_rate\": 1194, \"explanation\": \"The bill contains duplicate charges for the same procedure code (0450) on two lines for the same date of service without a repeat modifier. The total charges for the duplicate charges are $245.00 + $230.00 = $475.00. The expected Medicare rate for the total charges is $1,194.00. The total charges do not add up to the stated total charges of $1,194.00. There is also an extreme markup of 5 times the Medicare allowed amount for the line with unit charge $245.00.\", \"line_numbers\": [1, 2, 3, 4], \"trap_type\": \"duplicate_charge\"}]}"
+}

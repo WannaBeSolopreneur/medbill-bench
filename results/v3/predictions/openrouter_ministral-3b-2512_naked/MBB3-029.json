@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 1408.1,
+   "explanation": "Emergency Medicine visit billed at an in-network rate (99284-25: $2,002.67) when the provider is out-of-network (Emergency Physicians of Los Angeles PLLC). The hospital should have applied in-network cost-sharing rules for an OON emergency provider."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "explanation": "Patient notes a 4-hour ER stay, but the bill shows a Level 4 visit (99284) with no modifier for a longer stay (e.g., 99285). The description does not justify a higher level."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

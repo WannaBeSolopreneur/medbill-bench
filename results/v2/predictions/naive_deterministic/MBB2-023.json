@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "43239",
+    "43235"
+   ],
+   "overcharge_usd": 2833.45
+  }
+ ]
+}

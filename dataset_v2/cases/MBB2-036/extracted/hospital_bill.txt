@@ -1,0 +1,34 @@
+RUTHERFORD REGIONAL MEDICAL CENTER
+288 South Ridgecrest Ave, Rutherfordton, NC 28139                  Tel (828) 286-5000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Casey Examplar                                                     Statement date:    12/09/2026
+Address:             702 Elm St, Rutherfordton, NC 28139                                Account #:         138530568
+Date of birth:       10/28/1988                                                         Service dates:     11/09/2026 - 11/09/2026
+Primary payer:       SELF-PAY / UNINSURED                                               Payment due:       01/03/2027
+
+LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                 CODE       QTY             CHARGE
+
+001   11/09/2026      249093         0300    HC URINALYSIS AUTO NO SCOPE                                    1               50.55
+002   11/09/2026      801852         0258    HC NORMAL SALINE 1000ML                                        1               76.37
+003   11/09/2026      666545         0305    HC CBC W/ AUTO DIFF                                            1              136.40
+004   11/09/2026      666545         0305    HC CBC W/ AUTO DIFF                                            1              136.40
+005   11/09/2026      837705         0301    HC BASIC METABOLIC PNL                                         1              174.73
+006   11/09/2026      468161         0300    HC VENIPUNCTURE                                                3              110.85
+007   11/09/2026      747650         0450    HC ER VISIT LEVEL 4                                99284-25    1            1,557.83
+008   11/09/2026      619604         0260    HC IV HYDRATION FIRST HOUR                                     1              626.22
+
+TOTAL CHARGES                                                                                                          2,869.35
+
+
+PATIENT BALANCE DUE                                                                                                  $2,869.35
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (828) 286-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                         Page 1
+

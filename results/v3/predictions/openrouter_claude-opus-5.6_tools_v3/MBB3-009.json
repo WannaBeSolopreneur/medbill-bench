@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured, and CMS lists St. Mary's Hospital, Decatur (CCN 140166) as voluntary non-profit. Income of $31,925 for a household of 1 is 200.03% of the 2026 FPL ($15,960). That is $5 over the 200% free-care limit ($31,920) but under the 400% limit ($63,840). The hospital's own limits are not stated, so the default policy applies: a 50% discount on the $2,316.13 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.06,
+  "physician_bill": 706.09
+ }
+}

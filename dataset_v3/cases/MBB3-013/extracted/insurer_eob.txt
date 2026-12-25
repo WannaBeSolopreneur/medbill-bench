@@ -1,0 +1,41 @@
+ UnitedChoice Health                                                                                                                                            THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                Avery Sampleton                             Member ID:              MB467145260                                 Group #:        262381
+ Plan:                  UnitedChoice HDHP 4000                      Plan type:              HDHP with HSA                               Statement date: 11/13/2026
+
+ Claim # 83245129111             |   Provider: TUCSON MEDICAL CENTER                |    In-network      |    Patient: Avery Sampleton
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.     Deductible        Copay     Coins.   Plan paid   You owe   Notes
+10/17/2026     Emergency room              99285        2,121.41      1,147.92          973.49         0.00         0.00         0.00      97.35     876.14      97.35   CO-45 PR-2
+10/17/2026     Pharmacy                                    18.99         12.53            6.46         0.00         0.00         0.00       0.65        5.81      0.65   CO-45 PR-2
+
+
+Claim totals                                           2,140.40      1,160.45       979.95             0.00        0.00          0.00     98.00      881.95      98.00
+ What you owe this provider for this claim:                            $98.00
+
+ Claim # 62315144723             |   Provider: Emergency Physicians of Tucson PLLC                 |    In-network         |   Patient: Avery Sampleton
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.     Deductible        Copay     Coins.   Plan paid   You owe   Notes
+10/17/2026     Doctor visit                99285         432.10         159.88          272.22         0.00         0.00         0.00      27.22     245.00      27.22   CO-45 PR-2
+
+
+Claim totals                                             432.10        159.88       272.22             0.00        0.00          0.00     27.22      245.00      27.22
+ What you owe this provider for this claim:                            $27.22
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement               Met after this statement
+ Deductible                                    $4,000.00                        $4,000.00                              $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $4,400.00                              $4,525.22
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                 Page 1
+

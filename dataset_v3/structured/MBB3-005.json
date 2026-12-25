@@ -1,0 +1,292 @@
+{
+ "payload": {
+  "case_id": "MBB3-005",
+  "hospital": {
+   "facility_id": "340008",
+   "facility_name": "SCOTLAND MEMORIAL HOSPITAL",
+   "address": "500 LAUCHWOOD DR",
+   "city": "LAURINBURG",
+   "state": "NC",
+   "zip_code": "28352",
+   "county": "SCOTLAND",
+   "telephone": "(910) 291-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Emerson Sampleton",
+   "dob": "08/27/1971",
+   "address": "3781 Pine St, Laurinburg, NC 28352",
+   "member_id": "XQ363382115",
+   "group": "835056"
+  },
+  "account": "197915401",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "67-3223576",
+  "hospital_npi": "1945759598",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-06",
+     "rev": "0420",
+     "code": "97110",
+     "mods": [],
+     "desc": "PT EXERCISE EACH 15 MIN",
+     "units": 6,
+     "unit_price": 91.96,
+     "amount": 551.76,
+     "show_code": true,
+     "cdm": "831935"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-06",
+     "rev": "0420",
+     "code": "97110",
+     "mods": [],
+     "desc": "PT EXERCISE EACH 15 MIN",
+     "units": 5,
+     "unit_price": 91.96,
+     "amount": 459.8,
+     "show_code": true,
+     "cdm": "831935"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-06",
+     "rev": "0424",
+     "code": "97161",
+     "mods": [],
+     "desc": "PT FIRST EVALUATION LOW",
+     "units": 1,
+     "unit_price": 286.77,
+     "amount": 286.77,
+     "show_code": true,
+     "cdm": "308341"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-07",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -353.14
+    },
+    {
+     "date": "2026-11-07",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -856.9
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "due_date": "2026-12-08",
+   "show_fap_line": true,
+   "from": "2026-10-06",
+   "through": "2026-10-06",
+   "total_charges": 1298.33,
+   "balance": 88.29
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "SCOTLAND MEMORIAL HOSPITAL",
+     "network": "In-network",
+     "claim_no": "78242355958",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-06",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 551.76,
+       "discount": 364.16,
+       "allowed": 187.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 37.52,
+       "plan_paid": 150.08,
+       "you_owe": 37.52,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-06",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 459.8,
+       "discount": 303.47,
+       "allowed": 156.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 31.27,
+       "plan_paid": 125.06,
+       "you_owe": 31.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-06",
+       "code": "97161",
+       "rev": "0424",
+       "desc": "PT FIRST EVALUATION LOW",
+       "billed": 286.77,
+       "discount": 189.27,
+       "allowed": 97.5,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.5,
+       "plan_paid": 78.0,
+       "you_owe": 19.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 2600.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2688.29
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1298.33,
+     "total_discount": 856.9,
+     "total_allowed": 441.43,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 88.29,
+     "total_plan_paid": 353.14,
+     "total_you_owe": 88.29,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-06",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 551.76,
+       "discount": 364.16,
+       "allowed": 187.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 37.52,
+       "plan_paid": 150.08,
+       "you_owe": 37.52,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-06",
+       "code": "97110",
+       "rev": "0420",
+       "desc": "PT EXERCISE EACH 15 MIN",
+       "billed": 459.8,
+       "discount": 303.47,
+       "allowed": 156.33,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 31.27,
+       "plan_paid": 125.06,
+       "you_owe": 31.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-06",
+       "code": "97161",
+       "rev": "0424",
+       "desc": "PT FIRST EVALUATION LOW",
+       "billed": 286.77,
+       "discount": 189.27,
+       "allowed": 97.5,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.5,
+       "plan_paid": 78.0,
+       "you_owe": 19.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 88.29,
+     "correct_plan_paid": 353.14,
+     "processed": "2026-11-04"
+    }
+   ],
+   "processed": "2026-11-04",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Emerson Sampleton",
+    "dob": "08/27/1971",
+    "address": "3781 Pine St, Laurinburg, NC 28352",
+    "member_id": "XQ363382115",
+    "group": "835056"
+   }
+  }
+ ]
+}

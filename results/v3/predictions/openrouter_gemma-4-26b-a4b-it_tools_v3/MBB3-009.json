@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "explanation": "Physician billed ER visit level 4 (99284), but hospital billed level 3 (99283) and patient describes a standard ER visit for a head injury and laceration; level 4 is not supported by the description."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "12011"
+   ],
+   "overcharge_usd": 246.54,
+   "explanation": "The laceration repair (12011) is billed globally by the physician, but the hospital also billed for the same service (LN 6 in hospital bill)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2316.13,
+  "physician_bill": 459.55
+ }
+}

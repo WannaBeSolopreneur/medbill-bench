@@ -1,0 +1,57 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "12001 is billed with 2 units, but the MUE is 1 per date. The code covers the total repaired length, and the patient had a single shin cut. Excess is 1 unit x $702.73."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2574.79,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit subject to IRS 501(r). Household of 4 with $65,000 income is about 197% of the 2026 FPL ($33,000), which is under the 200% default limit for free care. The full printed balance is forgiven."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed ER level 4 for a simple shin laceration that was examined, cleaned and stitched in about 1.5 hours, with no labs, imaging or drugs. The hospital itself billed level 3. The record supports 99283 at most."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 113.0,
+   "explanation": "The self-pay charge of $630.71 is more than 5x the Medicare facility rate for 99284 in this Texas locality. The rate of about $113 is an estimate from memory, not an exact fee schedule lookup."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

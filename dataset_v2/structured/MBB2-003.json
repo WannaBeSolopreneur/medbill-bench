@@ -1,0 +1,131 @@
+{
+ "payload": {
+  "case_id": "MBB2-003",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Notreal",
+   "dob": "04/25/1972",
+   "address": "900 Birch St, Tucson, AZ 85712",
+   "member_id": "XQ770203091",
+   "group": "652539"
+  },
+  "account": "763087744",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "86-7687780",
+  "hospital_npi": "1862801954",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-11",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SUTURE TRAY",
+     "units": 1,
+     "unit_price": 116.96,
+     "amount": 116.96,
+     "show_code": false,
+     "cdm": "671846"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-11",
+     "rev": "0450",
+     "code": "12001",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 812.4,
+     "amount": 812.4,
+     "show_code": false,
+     "cdm": "673373"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-11",
+     "rev": "0450",
+     "code": "12002",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+     "units": 1,
+     "unit_price": 1245.72,
+     "amount": 1245.72,
+     "show_code": false,
+     "cdm": "988382"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-11",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 900.23,
+     "amount": 900.23,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-11",
+     "rev": "0636",
+     "code": null,
+     "mods": [],
+     "desc": "TETANUS DIPHTHERIA VACCINE",
+     "units": 1,
+     "unit_price": 65.73,
+     "amount": 65.73,
+     "show_code": false,
+     "cdm": "952684"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-11",
+     "desc": "UNINSURED DISCOUNT 20%",
+     "amount": -628.21
+    },
+    {
+     "date": "2026-10-11",
+     "desc": "PATIENT PAYMENT AT REGISTRATION",
+     "amount": -100.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-10",
+   "due_date": "2026-12-05",
+   "show_fap_line": true,
+   "from": "2026-10-11",
+   "through": "2026-10-11",
+   "total_charges": 3141.04,
+   "balance": 2412.83
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

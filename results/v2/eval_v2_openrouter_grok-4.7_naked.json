@@ -1,0 +1,623 @@
+{
+  "n_cases": 40,
+  "missing_or_invalid_predictions": 0,
+  "strict": false,
+  "micro": {
+    "tp": 52,
+    "fp": 1,
+    "fn": 14,
+    "precision": 0.9811,
+    "recall": 0.7879,
+    "f1": 0.8739
+  },
+  "macro": {
+    "precision": 0.8961,
+    "recall": 0.8112,
+    "f1": 0.8458
+  },
+  "exact_case_match_rate": 0.75,
+  "fully_reconciled_case_rate": 0.675,
+  "clean_control_false_positive_rate": 0.0,
+  "clean_control_pass_rate": 1.0,
+  "hard_negative_resistance_rate": 1.0,
+  "hard_negatives": {
+    "total": 55,
+    "failed": 0,
+    "unanswered": 0,
+    "by_type": {
+      "charity_care_eligible": {
+        "total": 7,
+        "failed": 0
+      },
+      "duplicate_charge": {
+        "total": 3,
+        "failed": 0
+      },
+      "em_upcoding": {
+        "total": 6,
+        "failed": 0
+      },
+      "eob_balance_billing": {
+        "total": 5,
+        "failed": 0
+      },
+      "eob_oop_max_violation": {
+        "total": 2,
+        "failed": 0
+      },
+      "extreme_markup": {
+        "total": 13,
+        "failed": 0
+      },
+      "modifier_59_abuse": {
+        "total": 2,
+        "failed": 0
+      },
+      "mue_violation": {
+        "total": 1,
+        "failed": 0
+      },
+      "ncci_unbundling": {
+        "total": 2,
+        "failed": 0
+      },
+      "nsa_violation": {
+        "total": 4,
+        "failed": 0
+      },
+      "split_bill_duplicate": {
+        "total": 10,
+        "failed": 0
+      }
+    }
+  },
+  "overcharge_accuracy": {
+    "scored": 41,
+    "within_tolerance": 39,
+    "exact": 39,
+    "rate": 0.9512,
+    "rate_exact": 0.9512,
+    "labeled": 47,
+    "rate_all_labeled": 0.8298,
+    "nonnull_where_null": 0,
+    "mean_abs_error_usd": 2.54
+  },
+  "dollar_weighted_recall": 0.8653,
+  "medicare_rate_accuracy": {
+    "scored": 0,
+    "within_2pct": 0,
+    "exact": 0,
+    "rate_2pct": null,
+    "rate_exact": null,
+    "labeled": 8,
+    "rate_all_labeled": 0.0
+  },
+  "patient_balance_reconciliation": {
+    "scored": 53,
+    "within_1usd": 46,
+    "exact": 46,
+    "rate": 0.8679,
+    "rate_exact": 0.8679,
+    "by_coverage": {
+      "insured": {
+        "scored": 36,
+        "within_1usd": 33,
+        "rate": 0.9167
+      },
+      "self_pay": {
+        "scored": 17,
+        "within_1usd": 13,
+        "rate": 0.7647
+      }
+    }
+  },
+  "category_recall": {
+    "cms_lookup": {
+      "tp": 14,
+      "fn": 11,
+      "recall": 0.56
+    },
+    "multi_doc_reasoning": {
+      "tp": 38,
+      "fn": 3,
+      "recall": 0.9268
+    }
+  },
+  "code_inference_recall": {
+    "tp": 12,
+    "fn": 3,
+    "recall": 0.8
+  },
+  "per_type": {
+    "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+    },
+    "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "modifier_59_abuse": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75
+    },
+    "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+    },
+    "mue_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+    },
+    "duplicate_charge": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231
+    },
+    "extreme_markup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "charity_care_eligible": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+    }
+  },
+  "cases": [
+    {
+      "case_id": "MBB2-001",
+      "clean": false,
+      "answered": true,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-002",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-003",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-004",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-005",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-006",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-007",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-008",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-009",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-010",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-011",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-012",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-013",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-014",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-015",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-016",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-017",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-018",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-019",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-020",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-021",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 2,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-022",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-023",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-024",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-025",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-026",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-027",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-028",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-029",
+      "clean": false,
+      "answered": true,
+      "tp": 0,
+      "fn": 3,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-030",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-031",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-032",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 1,
+      "fp": 1,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-033",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-034",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-035",
+      "clean": false,
+      "answered": true,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    },
+    {
+      "case_id": "MBB2-036",
+      "clean": false,
+      "answered": true,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-037",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-038",
+      "clean": false,
+      "answered": true,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-039",
+      "clean": false,
+      "answered": true,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false,
+      "fully_reconciled": false
+    },
+    {
+      "case_id": "MBB2-040",
+      "clean": true,
+      "answered": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true,
+      "fully_reconciled": true
+    }
+  ]
+}

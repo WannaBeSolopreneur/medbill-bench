@@ -1,0 +1,90 @@
+{
+  "case_id": "MBB2-009",
+  "title": "CLEAN: legit XS two skin sites",
+  "is_clean_control": true,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360008",
+    "name": "SOUTHERN OHIO MEDICAL CENTER",
+    "state": "OH",
+    "county": "SCIOTO",
+    "ownership": "Voluntary non-profit - Other",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-009-H1",
+      "looks_like": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "XS is justified: the sample came from the upper back and the freezing was on the right cheek.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-009-H2",
+      "looks_like": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "NCCI pair with modifier indicator 1 and a valid separate-site modifier.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-009-H3",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "Hospital clinic facility fee plus a doctor bill is a normal split.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 51.69,
+    "physician_bill": 28.04
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 51.69,
+    "physician_bill": 28.04
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

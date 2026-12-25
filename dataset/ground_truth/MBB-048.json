@@ -1,0 +1,45 @@
+{
+  "bill_id": "MBB-048",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "ncci_unbundling",
+    "nsa_gfe_violation"
+  ],
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        3,
+        4
+      ],
+      "codes": [
+        "12001",
+        "12002"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 659.0,
+      "estimated_overcharge": 659.0,
+      "explanation": "Codes 12002 (Column 1) and 12001 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 12001 is normally bundled into 12002.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "12002",
+      "column2": "12001",
+      "modifier_indicator": 0
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2413.0,
+      "estimated_overcharge": 1197.42,
+      "explanation": "The uninsured or self-pay patient received a Good Faith Estimate of $1,215.58 but was billed $2,413.00, which is $1,197.42 more. A bill at least $400.00 above the Good Faith Estimate can be disputed through the No Surprises Act patient-provider dispute resolution process.",
+      "rule_reference": "No Surprises Act PPDR, 45 CFR 149.620. Threshold from data/nsa_501r_rules.json",
+      "nsa_basis": "gfe_exceeded"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

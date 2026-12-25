@@ -1,0 +1,42 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003"
+   ],
+   "codes": [
+    "73610",
+    "99283",
+    "99070"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay patient with household income within financial assistance limits. Hospital is voluntary non-profit."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003"
+   ],
+   "codes": [
+    "73610",
+    "99283",
+    "99070"
+   ],
+   "overcharge_usd": 1743.81,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a voluntary non-profit hospital with household income of $47,000, which is below 200% FPL ($47,600 for a family of 4)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

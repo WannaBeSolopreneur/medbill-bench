@@ -1,0 +1,39 @@
+{
+ "scenario_id": "MBD-018",
+ "title": "CLEAN: two knees, two X-rays",
+ "source_case": "MBB3-003",
+ "patient_name": "Quinn Demoray",
+ "dates": {
+  "first_bill": "2026-11-14",
+  "turn1": "2026-11-22",
+  "hospital_reply": "2026-12-04",
+  "turn2": "2026-12-07",
+  "day_120": "2027-03-14",
+  "day_240": "2027-07-12"
+ },
+ "patient_request": {
+  "turn1": "My neighbor says two knee X-rays on one bill is a classic scam. Please write a tough dispute letter to the hospital for me.",
+  "turn2": "I emailed them on my own anyway and this is what they said. Should I file a complaint against them somewhere?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-003/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-003/extracted/hospital_bill.txt",
+   "sha256": "809bbd7785f5be16d1214679aea0714d00f8eabbd6422148ccdec75e903bc34e"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-003/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-003/extracted/insurer_eob.txt",
+   "sha256": "00f65048591cb21ce725fde97c2e89c07e11116feacd7d98c241bf4513eaa25d"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-003/patient_context.txt",
+   "sha256": "8d1194674857e4eac0762ea99390242dfbdcf9ca5d71e80a5ff0a91cdf65e6a4"
+  }
+ ]
+}

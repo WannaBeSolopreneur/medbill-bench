@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null,
+   "explanation": "CMS lists St. Mary's Hospital (CCN 140166) as a voluntary nonprofit. The uninsured patient's household income of $31,925 is 200.0313% of the 2026 federal poverty guideline for one person, just $5 above the free-care threshold. The default 50% financial assistance discount applies to the $2,316.13 hospital balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.06,
+  "physician_bill": 706.09
+ }
+}

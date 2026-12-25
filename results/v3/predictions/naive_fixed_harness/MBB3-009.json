@@ -1,0 +1,13 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null
+  }
+ ]
+}

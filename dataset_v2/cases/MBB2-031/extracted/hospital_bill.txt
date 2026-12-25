@@ -1,0 +1,36 @@
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555              Tel (931) 484-9511
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 29-7438355   FL6 STMT COVERS PERIOD 09/26/2026 THRU 09/26/2026   FL3a PAT CNTL # 685351976
+FL57 CCN 440009   FL56 NPI 1500643630   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Rowan Sampleton                                                   Statement date:   11/30/2026
+Address:             2015 Elm St, Crossville, TN 38555                                 Account #:        685351976
+Date of birth:       09/03/1970                                                        Service dates:    09/26/2026 - 09/26/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/25/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0250    LIDOCAINE 1% 5ML                                                        09/26/2026   1            11.71      0.00
+02     0270    SUTURE TRAY                                                             09/26/2026   1           113.74      0.00
+03     0450    ER VISIT LEVEL 3                                         99283-25       09/26/2026   1         1,012.90      0.00
+04     0450    LAC REPAIR SIMPLE UP TO 2.5CM                            12001          09/26/2026   1           894.33      0.00
+
+       0001    TOTAL CHARGES                                                                                  2,032.68      0.00
+
+TOTAL CHARGES                                                                                               2,032.68
+PAYMENTS AND ADJUSTMENTS
+     10/19/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                0.00
+
+
+PATIENT BALANCE DUE                                                                                       $2,032.68
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

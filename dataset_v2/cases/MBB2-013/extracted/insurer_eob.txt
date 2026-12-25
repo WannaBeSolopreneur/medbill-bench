@@ -1,0 +1,42 @@
+ UnitedChoice Health                                                                                                                                               THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Jordan Notreal                             Member ID:              ZR775220321                                   Group #:        541264
+ Plan:                   UnitedChoice HDHP 4000                     Plan type:              HDHP with HSA                                 Statement date: 10/19/2026
+
+ Claim # 60354547282             |   Provider: BAYLOR UNIVERSITY MEDICAL CENTER                     |    In-network         |   Patient: Jordan Notreal
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.      Deductible       Copay      Coins.   Plan paid     You owe   Notes
+09/30/2026     Laboratory                  81003           58.08         38.33           19.75          0.00         0.00         0.00       1.98         17.77      1.98   CO-45 PR-2
+09/30/2026     Laboratory                  36415           35.76         23.60           12.16          0.00         0.00         0.00       1.22         10.94      1.22   CO-45 PR-2
+09/30/2026     Emergency room              99284        1,376.65        694.57          682.08          0.00         0.00         0.00      68.21     613.87        68.21   CO-45 PR-2
+09/30/2026     CT scan                     74176         704.37           0.00            0.00     704.37            0.00         0.00       0.00          0.00    704.37   PR-204 N130
+09/30/2026     IV / injection              96374         993.13         645.43          347.70          0.00         0.00         0.00      34.77     312.93        34.77   CO-45 PR-2
+09/30/2026     Laboratory                  85025         133.54          88.14           45.40          0.00         0.00         0.00       4.54         40.86      4.54   CO-45 PR-2
+09/30/2026     Laboratory                  85027         102.15          67.42           34.73          0.00         0.00         0.00       3.47         31.26      3.47   CO-45 PR-2
+09/30/2026     Laboratory                  80048         172.69         113.98           58.71          0.00         0.00         0.00       5.87         52.84      5.87   CO-45 PR-2
+09/30/2026     Pharmacy                    J1885           61.92         60.10            1.82          0.00         0.00         0.00       0.18          1.64      0.18   CO-45 PR-2
+
+
+Claim totals                                           3,638.29      1,731.57      1,202.35        704.37           0.00          0.00    120.24    1,082.11       824.61
+ What you owe this provider for this claim:                          $824.61
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $4,000.00                        $4,000.00                            $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $4,600.00                            $4,720.24
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ N130: Consult plan benefit documents/guidelines for information about restrictions for this service.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-204 (Patient Responsibility): This service/equipment/drug is not covered under the patient's current benefit plan
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                     Page 1
+

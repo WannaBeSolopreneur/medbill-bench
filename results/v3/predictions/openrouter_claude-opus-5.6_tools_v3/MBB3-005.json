@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 275.88,
+   "medicare_rate": null,
+   "explanation": "97110 is billed as 6 + 5 = 11 units on 10/06/2026. The CMS outpatient-hospital MUE is 8 with MAI 3, so all lines for the date are added together. That leaves 3 excess units x $91.96 = $275.88. The patient also reports being there only about an hour in all, while 11 units is about 165 minutes. The MUE table available is the one effective 2027-01-01."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 69.53,
+  "physician_bill": null
+ }
+}

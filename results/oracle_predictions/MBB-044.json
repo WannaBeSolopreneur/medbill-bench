@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-044",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "high",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 217.31,
+      "billed_amount": 2576.0,
+      "estimated_overcharge": 2358.69,
+      "explanation": "Line 4 bills $2,576.00 for 1 unit(s) of 96360, which is $2,576.00 per unit. The Medicare allowed amount is $217.31 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 11.85x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5693",
+      "billed_per_unit": 2576.0,
+      "markup_multiple": 11.85,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 2358.69
+}

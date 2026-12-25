@@ -1,0 +1,103 @@
+{
+  "case_id": "MBB2-006",
+  "title": "Derm modifier 59 one spot + OOP max met",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360006",
+    "name": "RIVERSIDE METHODIST HOSPITAL",
+    "state": "OH",
+    "county": "FRANKLIN",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-006-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "11102",
+        "17000"
+      ],
+      "overcharge_usd": 131.4,
+      "medicare_rate": null,
+      "evidence": "Practitioner NCCI edit 11102/17000, modifier indicator 1. The spot that was sampled is the spot that was frozen, so 59 has no separate site.",
+      "document": "physician_bill",
+      "context_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-006-T2",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 146.74,
+      "medicare_rate": null,
+      "evidence": "EOB shows the $5,000 out-of-pocket max met before these claims, yet coinsurance was applied.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "oop_max_already_met",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-006-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "The skin sample has a facility charge on the hospital bill and a professional charge on the doctor bill. Procedures and visits are normally billed on both sides.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 124.6,
+    "physician_bill": 22.14
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0,
+    "physician_bill": 0.0
+  },
+  "total_overcharge_usd": 278.14,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

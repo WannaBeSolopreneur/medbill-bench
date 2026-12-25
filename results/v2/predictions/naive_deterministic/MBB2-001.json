@@ -1,0 +1,14 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66
+  }
+ ]
+}

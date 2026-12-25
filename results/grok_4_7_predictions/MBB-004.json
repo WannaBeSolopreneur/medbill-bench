@@ -1,0 +1,43 @@
+{
+  "bill_id": "MBB-004",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 8.83,
+      "billed_amount": 310.0,
+      "estimated_overcharge": 301.17,
+      "explanation": "Line 2 36415 billed $310.00 (1 unit(s)), 35.11x the Medicare OPPS facility allowed amount of $8.83 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 48.0,
+      "estimated_overcharge": 40.23,
+      "explanation": "Line 3 85025 billed $48.00 (1 unit(s)), 6.18x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "99283",
+        "99284"
+      ],
+      "explanation": "Two emergency department E/M codes (99283 and 99284) on the same DOS violate NCCI; only the highest-level ED visit is payable. Modifier XE does not bypass this mutually exclusive pair (Modifier Indicator 0)."
+    }
+  ]
+}

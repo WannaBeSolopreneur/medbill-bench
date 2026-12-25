@@ -1,0 +1,49 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The patient describes a simple 15-minute procedure (tick removal with tweezers and skin wipe), which does not support a Level 5 ER visit (99285), typically reserved for high-complexity/life-threatening cases."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "0270",
+    "0450"
+   ],
+   "overcharge_usd": 2097.09,
+   "explanation": "Self-pay bill is $2,097.09 over the Good Faith Estimate (which was $0 as no GFE was provided/documented)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "0270",
+    "0450"
+   ],
+   "overcharge_usd": 2097.09,
+   "explanation": "Patient is eligible for charity care (hospital is a non-profit and patient income of $58,000 is below 200% FPL for a household of 4)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

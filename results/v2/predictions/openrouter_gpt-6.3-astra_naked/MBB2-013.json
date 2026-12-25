@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "74176"
+   ],
+   "overcharge_usd": 665.37,
+   "medicare_rate": null,
+   "explanation": "The hospital bills the original EOB balance of $824.61 despite the revised EOB reducing patient responsibility to $159.24. The CT scan was reprocessed as covered, reducing its patient responsibility from $704.37 to $39.00."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "85027"
+   ],
+   "overcharge_usd": 102.15,
+   "medicare_rate": null,
+   "explanation": "The CBC without differential (85027) is bundled into the CBC with automated differential (85025) on line 6. Both were billed on the same date without a valid bypass modifier. Removing line 7 eliminates $3.47 in patient coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 155.77,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,27 @@
+Emergency Physicians of Fredericksburg PLLC
+500 Medical Pkwy Ste 304, Fredericksburg, VA 22408 TIN 16-2549130 NPI 1591021366
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                             2 PATIENT                           Quinn Notreal
+3 DOB                     06/24/1994                           11c PLAN                            SELF-PAY / UNINSURED
+32 SERVICE FACILITY       SPOTSYLVANIA REGIONAL MEDICAL CENTER 33 BILLING PROVIDER                 Emergency Physicians of Fredericksburg PLLC
+SPECIALTY                 Emergency Medicine                   26 PATIENT ACCT                     P2739086
+STATEMENT DATE            11/14/2026                           29 PAYMENTS                         See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/19/2026       23      99284              ER VISIT LEVEL 4                                  1     1366              $627.85
+2       10/19/2026       23      71046              XR CHEST 2 VIEWS                                  1     1366               $43.71
+
+28 TOTAL CHARGE                                                                                                             $671.56
+
+
+AMOUNT YOU OWE                                                                                                            $671.56
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

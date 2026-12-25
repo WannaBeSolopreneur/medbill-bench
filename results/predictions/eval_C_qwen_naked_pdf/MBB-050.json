@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-050",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "expected_medicare_rate": 440.0,
+      "explanation": "The total charges are $526.00, but the expected Medicare rate for the first service (99214) is $440.00, which is significantly lower than the actual charges. This indicates an extreme markup on the first service. The second service (97110) has an expected Medicare rate of $53.00, which is also lower than the actual charges. This indicates an extreme markup on the second service. The total charges are $526.00, but the expected Medicare rate for the first service is $440.00, which is significantly lower than the actual charges. This indicates an extreme markup on the first service. The second service (97110) has an expected Medicare rate of $53.00, which is also lower than the actual charges. This indicates an extreme markup on the second service.",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "trap_type": "extreme_markup"
+    }
+  ],
+  "llm_seconds": 15.66,
+  "usage": {
+    "prompt_tokens": 716,
+    "completion_tokens": 252,
+    "total_tokens": 968
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99214\", \"97110\"], \"expected_medicare_rate\": 440.00, \"explanation\": \"The total charges are $526.00, but the expected Medicare rate for the first service (99214) is $440.00, which is significantly lower than the actual charges. This indicates an extreme markup on the first service. The second service (97110) has an expected Medicare rate of $53.00, which is also lower than the actual charges. This indicates an extreme markup on the second service. The total charges are $526.00, but the expected Medicare rate for the first service is $440.00, which is significantly lower than the actual charges. This indicates an extreme markup on the first service. The second service (97110) has an expected Medicare rate of $53.00, which is also lower than the actual charges. This indicates an extreme markup on the second service.\",\"line_numbers\": [1, 2] , \"trap_type\": \"extreme_markup\"}]}"
+}

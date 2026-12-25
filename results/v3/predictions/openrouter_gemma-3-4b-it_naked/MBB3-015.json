@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB3-015",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "008"
+   ],
+   "codes": [
+    "99285-25"
+   ],
+   "overcharge_usd": 350.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a $350.00 co-pay for the ER visit, while the bill shows a charge of $1,945.88. The patient's statement indicates the ER visit was covered by the insurance, but the bill is not adjusted accordingly."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "10/16/2026 CT scan",
+    "10/16/2026 Observation / treatment",
+    "10/16/2026 Laboratory",
+    "10/16/2026 Heart test (EKG)",
+    "10/16/2026 Laboratory",
+    "10/16/2026 CT scan"
+   ],
+   "codes": [
+    "70498",
+    "G0378",
+    "85025",
+    "93005",
+    "36415",
+    "70496"
+   ],
+   "overcharge_usd": 283.47,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a coinsurance of 20% on the allowed amount after the deductible, but the bill does not reflect this. The patient's statement indicates the ER visit was covered by the insurance, but the bill is not adjusted accordingly."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 633.47,
+  "physician_bill": null
+ }
+}

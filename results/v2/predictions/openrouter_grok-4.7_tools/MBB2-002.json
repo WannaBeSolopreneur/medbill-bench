@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Facility ER level 4 (99284, moderate MDM) for a 30-minute visit for an itchy rash treated only with hydrocortisone cream; no tests or procedures. That is clearly above the low-complexity care described. The ED physician billed 99283 for the same visit."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55,
+   "medicare_rate": null,
+   "explanation": "99283 billed at 2 units on 10/24/2026. Practitioner MUE is 1 per date. Excess unit charge is $381.10 / 2 = $190.55. Plan allowed $108.69 per unit, all to deductible."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": 108.69
+ }
+}

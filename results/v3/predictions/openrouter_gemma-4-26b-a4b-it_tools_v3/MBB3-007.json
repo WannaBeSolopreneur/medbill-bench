@@ -1,0 +1,26 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "45380"
+   ],
+   "overcharge_usd": 5920.4,
+   "explanation": "Patient is self-pay with household income of $39,000 (142.75% of FPL), which is below the 200% FPL threshold for free care at this hospital. The hospital is listed as proprietary, but the patient meets the criteria for financial assistance based on the provided income and household size.",
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB2-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 665.37,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "85025",
+    "85027"
+   ],
+   "overcharge_usd": 102.15,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 155.77
+ }
+}

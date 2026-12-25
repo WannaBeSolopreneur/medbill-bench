@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "medicare_rate": 116.4,
+   "overcharge_usd": null
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "overcharge_usd": 2574.79
+  }
+ ]
+}

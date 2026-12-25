@@ -1,0 +1,25 @@
+{
+ "case_id": "MBB3-006",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "464.88",
+    "64483",
+    "107.25"
+   ],
+   "overcharge_usd": 150.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $309.99, but the EOB indicates the patient owes $309.99. The receipt shows a $150.00 payment, but the bill does not credit this payment."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 159.99
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "bill_id": "MBB-013",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 130.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "Code 85025 appears on 2 lines (1, 5) for the same date of service 2027-02-04 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $65.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-02-04",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "12001",
+        "12002"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 558.0,
+      "estimated_overcharge": 558.0,
+      "explanation": "Codes 12002 (Column 1) and 12001 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 12001 is normally bundled into 12002.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "12002",
+      "column2": "12001",
+      "modifier_indicator": 0,
+      "service_date": "2027-02-04",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 623.0
+}

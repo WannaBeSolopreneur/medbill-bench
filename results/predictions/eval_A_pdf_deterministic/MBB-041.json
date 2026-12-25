@@ -1,0 +1,97 @@
+{
+  "bill_id": "MBB-041",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-041",
+    "bill_type": "ub04",
+    "hospital_facility_id": "140084",
+    "hospital_name": "VISTA MEDICAL CENTER EAST",
+    "state": "IL",
+    "zip_code": "60085",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-03-13",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 498.82,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2278.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 999.0,
+        "line_total": 999.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0260",
+        "hcpcs": "96374",
+        "modifier": null,
+        "description": "IV PUSH OF A SINGLE DRUG",
+        "units": 1.0,
+        "unit_price": 731.0,
+        "line_total": 731.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": "77",
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 65.0,
+        "line_total": 65.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 65.0,
+        "line_total": 65.0
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifier": null,
+        "description": "COMPREHENSIVE METABOLIC BLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 190.0,
+        "line_total": 190.0
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0320",
+        "hcpcs": "71046",
+        "modifier": null,
+        "description": "CHEST X-RAY, TWO VIEWS",
+        "units": 1.0,
+        "unit_price": 228.0,
+        "line_total": 228.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.037,
+    "total_seconds": 0.049
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

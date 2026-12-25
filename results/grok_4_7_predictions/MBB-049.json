@@ -1,0 +1,70 @@
+{
+  "bill_id": "MBB-049",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99284"
+      ],
+      "explanation": "CPT 99284 billed with 4 units; Hospital Outpatient MUE for an ED visit is 1."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99284",
+        "12002"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "99284",
+        "12001"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12001 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 160.0,
+      "estimated_overcharge": 152.23,
+      "explanation": "Line 3 85025 billed $160.00 (1 unit(s)), 20.59x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "explanation": "12002 and 12001 billed together without a bypass modifier."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "North Carolina Baptist Hospital is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured with $5,081.00 due."
+    }
+  ]
+}

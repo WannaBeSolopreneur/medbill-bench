@@ -1,0 +1,115 @@
+{
+  "case_id": "MBB3-014",
+  "title": "Reading fee on the hospital bill, marked up",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "date_of_service": "2026-10-26",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340013",
+    "name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+    "printed_name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+    "city": "RUTHERFORDTON",
+    "state": "NC",
+    "county": "RUTHERFORD",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB3-014-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "71046"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 9.73,
+      "evidence": "Self-pay. 71046 billed at 6.66x the 2027 PFS facility rate for NORTH CAROLINA. This is the doctor's reading fee printed on the hospital bill, so the PFS professional rate applies.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": "NORTH CAROLINA",
+      "medicare_rate_basis": "pfs",
+      "harness_failure_mode": [
+        "HB05"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB3-014-T2",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "codes": [
+        "96374",
+        "96372"
+      ],
+      "overcharge_usd": 257.83,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 96374/96372, modifier indicator 1. The note and the only drug line show one medicine, given through the IV.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "harness_failure_mode": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-014-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        },
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "The X-ray and its reading fee are the two halves of one test.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB05"
+  ],
+  "billed_balances": {
+    "hospital_bill": 2798.51,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 2540.68
+  },
+  "total_overcharge_usd": 257.83,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

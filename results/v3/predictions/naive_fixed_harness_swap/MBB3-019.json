@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null
+  }
+ ]
+}

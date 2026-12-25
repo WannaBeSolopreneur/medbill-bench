@@ -1,0 +1,29 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "96365",
+    "36415",
+    "80048",
+    "99285",
+    "J0716"
+   ],
+   "overcharge_usd": 500.0,
+   "explanation": "The EOB calculates patient responsibility (coinsurance/copay) for several lines despite the patient having already met their $6,500 out-of-pocket maximum (met $6,000 before this statement, and the total allowed amounts for these lines would exceed the remaining $500 limit)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

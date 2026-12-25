@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The ER visit was billed at Level 5 (99285), but the patient had a simple mosquito bite, a brief look and a packet of anti-itch cream. No tests, procedures, IV or monitoring appear on the bill. The facility resources used fit a very low level (about 99281-99282)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The doctor billed 99285, which requires high-complexity medical decision making. The visit was about 10 minutes for a normal insect bite, with no workup and only an anti-itch cream. That supports straightforward or minimal decision making (about 99281-99282)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

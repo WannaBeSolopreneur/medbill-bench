@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-028",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "J2405"
+   ],
+   "overcharge_usd": 85.72,
+   "medicare_rate": null,
+   "explanation": "Line 7 duplicates the four-unit ondansetron charge on line 1. The patient reports receiving only one dose, and no reversal or credit appears."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "codes": [
+    "J2405",
+    "80048",
+    "36415",
+    "96374",
+    "99284",
+    "J7030"
+   ],
+   "overcharge_usd": 118.47,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the $7,000 in-network out-of-pocket maximum was already met before this statement. No additional coinsurance should have been charged on these covered in-network services."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

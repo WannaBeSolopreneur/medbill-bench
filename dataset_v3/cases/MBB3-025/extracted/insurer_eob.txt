@@ -1,0 +1,36 @@
+ Aetrium Health                                                                                                                                               THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Skyler Placeholt                           Member ID:              XQ715329980                             Group #:        732941
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                     Statement date: 11/03/2026
+
+ Claim # 32492400389                |   Provider: ST. LUKE'S HOSPITAL        |   In-network         |   Patient: Skyler Placeholt
+Date           Service                       Code         Billed   Mbr savings     Mbr rate      Not payable   Deductible   Copay    Coins.   Plan share   Your share   Remarks
+10/14/2026     Emergency room                99283       925.52         437.46          488.06          0.00         0.00    0.00    146.42      341.64        146.42   CO-45 PR-2
+10/14/2026     Laboratory                    87804         71.50         47.19           24.31          0.00         0.00    0.00      7.29        17.02         7.29   CO-45 PR-2
+10/14/2026     Pharmacy                                    38.14         25.17           12.97          0.00         0.00    0.00      3.89         9.08         3.89   CO-45 PR-2
+10/14/2026     Doctor reading fee            71046         25.86          9.11           16.75          0.00         0.00    0.00      5.03        11.72         5.03   CO-45 PR-2
+10/14/2026     X-ray                         71046       324.03         168.44          155.59          0.00         0.00    0.00     46.68      108.91         46.68   CO-45 PR-2
+
+
+Claim totals                                           1,385.05        687.37       697.68              0.00        0.00     0.00   209.31       488.37       209.31
+ What you owe this provider for this claim:                          $209.31
+
+ Your plan year progress (in-network, individual)
+                                             Plan year limit   Met before this statement                Met after this statement
+ Deductible                                       $3,000.00                     $3,000.00                               $3,000.00
+ Out-of-pocket maximum                            $8,000.00                     $3,600.00                               $3,809.31
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                Page 1
+

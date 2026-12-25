@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    4
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null,
+   "explanation": "Self-pay facility bill is $457.33 over its own Good Faith Estimate ($2,386.37 vs $1,929.04), at least $400 above the estimate. The CT and contrast lines were billed higher than estimated."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB2-034",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372-XU",
+    "96374"
+   ],
+   "overcharge_usd": 206.92,
+   "medicare_rate": null,
+   "explanation": "CMS NCCI bundles 96372 into 96374 with modifier indicator 1. The patient describes only one medication administered through the IV, with no separate intramuscular or subcutaneous injection to justify modifier XU. Removing this charge eliminates $22.07 in patient coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 332.51,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,34 @@
+TUCSON MEDICAL CENTER
+5301 East Grant Road, Tucson, AZ 85712               Tel (520) 324-1399
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Jordan Notreal                                                    Statement date:    11/10/2026
+Address:             900 Birch St, Tucson, AZ 85712                                    Account #:         763087744
+Date of birth:       04/25/1972                                                        Service dates:     10/11/2026 - 10/11/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:       12/05/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE       QTY             CHARGE
+
+001    10/11/2026     671846         0270    HC SUTURE TRAY                                                1              116.96
+002    10/11/2026     673373         0450    HC LAC REPAIR SIMPLE UP TO 2.5CM                              1              812.40
+003    10/11/2026     988382         0450    HC LAC REPAIR SIMPLE 2.6-7.5CM                                1            1,245.72
+004    10/11/2026     515992         0450    HC ER VISIT LEVEL 3                               99283-25    1              900.23
+005    10/11/2026     952684         0636    HC TETANUS DIPHTHERIA VACCINE                                 1               65.73
+
+TOTAL CHARGES                                                                                                         3,141.04
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     10/11/2026      UNINSURED DISCOUNT 20%                                                                             -628.21
+     10/11/2026      PATIENT PAYMENT AT REGISTRATION                                                                    -100.00
+
+
+PATIENT BALANCE DUE                                                                                                 $2,412.83
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

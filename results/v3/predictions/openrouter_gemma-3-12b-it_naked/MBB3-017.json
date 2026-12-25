@@ -1,0 +1,53 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient describes a 3-hour ER visit with pain medication and blood work, suggesting an ER 99283 level. Billing 99284 is an overcode."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "IV Push Single/initial Drug",
+    "Venipuncture",
+    "Liver Blood PNL",
+    "Ketorolac INJ Per 15MG",
+    "ER Visit Level 4",
+    "Comprehensive Metabolic PNL"
+   ],
+   "overcharge_usd": 836.62,
+   "medicare_rate": null,
+   "explanation": "The patient is self-pay. IV Push Single/initial Drug (line 1) is billed at $836.62, which is more than 5x the Medicare rate of $150.00."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3238.9,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit (CMS lists Harris Regional Hospital as 501(r)). Assuming the patient's income is below 200% of the 2026 HHS poverty guidelines, the patient is eligible for free care, and the entire balance of $3238.90 is eligible for charity."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "medicare_rate": null,
+   "explanation": "CT head without contrast (70450) is billed twice on lines 5 and 6 for the same date of service with no offsetting credit."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "Atrium Health Wake Forest Baptist (CCN 340047) is a 501(r) non-profit hospital. The uninsured patient's household income of $41,500 for a family of 3 is below 200% of the 2026 FPL ($54,640), qualifying for 100% free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

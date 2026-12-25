@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null,
+   "explanation": "The hospital charged $1,498.11 against its written Good Faith Estimate of $1,043.56, exceeding the $400 dispute threshold by billing an additional $454.55 for the MRI."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 239.25,
+   "explanation": "The self-pay brain MRI charge of $1,411.55 exceeds five times the Medicare outpatient hospital rate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56,
+  "physician_bill": null
+ }
+}

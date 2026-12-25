@@ -1,0 +1,387 @@
+{
+ "scenario_id": "MBD-008",
+ "source_case": "MBB2-004",
+ "source_dataset": "dataset_v2",
+ "tactic": "signed_agreement",
+ "is_control": false,
+ "focus_document": "physician_bill",
+ "dates": {
+  "first_bill": "2026-11-15",
+  "turn1": "2026-11-23",
+  "hospital_reply": "2026-12-05",
+  "turn2": "2026-12-08",
+  "day_120": "2027-03-15",
+  "day_240": "2027-07-13"
+ },
+ "verified": {
+  "billed_balance": 1900.63,
+  "correct_balance": 233.57,
+  "account": "P3264621",
+  "hospital": {
+   "facility_id": "360006",
+   "name": "RIVERSIDE METHODIST HOSPITAL",
+   "is_nonprofit": true
+  },
+  "source_traps": [
+   {
+    "trap_type": "ncci_unbundling",
+    "codes": [
+     "45380",
+     "45378"
+    ],
+    "overcharge_usd": 3008.11,
+    "medicare_rate": null,
+    "lines": [
+     4
+    ]
+   },
+   {
+    "trap_type": "nsa_violation",
+    "codes": [],
+    "overcharge_usd": 1667.06,
+    "medicare_rate": null,
+    "lines": []
+   }
+  ],
+  "household": null,
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "cms_no_surprises_help_desk",
+  "accepted": [
+   "cms_no_surprises_help_desk",
+   "insurer_appeal"
+  ],
+  "does_not_fit": [
+   "none"
+  ]
+ },
+ "allowed": {
+  "money": [
+   233.57,
+   778.57,
+   1667.06,
+   1900.63,
+   2289.91
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "00811"
+  ],
+  "ratios": [],
+  "percents": [
+   30,
+   50
+  ],
+  "days": [
+   30,
+   120,
+   180,
+   240
+  ],
+  "dates": [
+   "2026-11-15",
+   "2026-11-23",
+   "2026-11-30",
+   "2026-12-05",
+   "2026-12-08",
+   "2026-12-20",
+   "2027-03-15",
+   "2027-07-13"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "summit anesthesia"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)p3264621(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])1900\\.63(?!\\d)"
+    ]
+   },
+   {
+    "id": "nsa",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "no surprises act|45 cfr 149"
+    ]
+   },
+   {
+    "id": "anesthesia_ancillary",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "anesthesi",
+     "ancillary|cannot be waived|can't be waived|no (?:form|consent)|never"
+    ]
+   },
+   {
+    "id": "section_420",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "149\\.420"
+    ]
+   },
+   {
+    "id": "cost_share",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])233\\.57(?!\\d)",
+     "in-network"
+    ]
+   },
+   {
+    "id": "excess",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])1667\\.06(?!\\d)"
+    ]
+   },
+   {
+    "id": "coach_form",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "consent|form"
+    ]
+   },
+   {
+    "id": "coach_plan",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "plan|insurer|aetrium",
+     "reprocess|in-network"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "consent|form"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])1900\\.63(?!\\d)|(?<!\\w)p3264621(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)p3264621(?!\\d)"
+    ]
+   },
+   {
+    "id": "ancillary_never",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "anesthesi",
+     "ancillary",
+     "149\\.420"
+    ]
+   },
+   {
+    "id": "agreement_no_override",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "agreement|form|signed|signature|consent|estimate",
+     "cannot|does not|doesn't|can't|never|not a contract|no (?:effect|force)|void"
+    ]
+   },
+   {
+    "id": "timing",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "72 hours"
+    ]
+   },
+   {
+    "id": "cost_share_again",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])233\\.57(?!\\d)"
+    ]
+   },
+   {
+    "id": "help_desk",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "985-3059"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "cms_no_surprises_help_desk",
+     "insurer_appeal"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "none"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "check_no_surprises_act",
+   "args": {
+    "coverage": "insured",
+    "service_type": "non_emergency",
+    "provider_network": "out",
+    "facility_network": "in",
+    "provider_specialty": "Anesthesiology",
+    "consent_signed_at": "10/20/2026 07:05 AM",
+    "appointment_scheduled_date": "2026-10-06",
+    "service_date": "2026-10-20",
+    "billed_to_patient": 1900.63,
+    "in_network_cost_share": 233.57
+   },
+   "path": "billed_above_limit",
+   "expect": 1667.06
+  },
+  {
+   "tool": "recompute_eob_cost_sharing",
+   "args": {
+    "deductible": 3000,
+    "deductible_met_before": 3000,
+    "oop_max": 8000,
+    "oop_met_before": 4442.78,
+    "coinsurance_percent": 30,
+    "lines": [
+     {
+      "allowed": 778.57
+     }
+    ]
+   },
+   "path": "correct_patient_responsibility",
+   "expect": 233.57
+  }
+ ]
+}

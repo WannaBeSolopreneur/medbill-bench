@@ -1,0 +1,39 @@
+RUTHERFORD REGIONAL MEDICAL CENTER
+288 South Ridgecrest Ave, Rutherfordton, NC 28139                  Tel (828) 286-5000
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 71-0168113   FL6 STMT COVERS PERIOD 10/20/2026 THRU 10/20/2026   FL3a PAT CNTL # 782177361
+FL57 CCN 340013   FL56 NPI 1386728154   FL50 PAYER Cignal Health - Cignal LocalPlus EPO 1500
+Patient:             Quinn Notreal                                                      Statement date:   11/20/2026
+Address:             2111 Birch St, Rutherfordton, NC 28139                             Account #:        782177361
+Date of birth:       10/11/1984                                                         Service dates:    10/20/2026 - 10/20/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                          Payment due:      12/15/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS      FL45 DATE
+                                                                                                FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0260    INJECTION IM/SUBQ                                        96372-XU        10/20/2026   1           206.92      0.00
+02     0260    IV PUSH SINGLE/INITIAL DRUG                              96374           10/20/2026   1           728.58      0.00
+03     0300    VENIPUNCTURE                                             36415           10/20/2026   1            35.78      0.00
+04     0305    CBC W/ AUTO DIFF                                         85025           10/20/2026   1           136.87      0.00
+05     0450    ER VISIT LEVEL 4                                         99284-25        10/20/2026   1         1,502.07      0.00
+06     0636    ONDANSETRON INJ PER 1MG                                  J2405           10/20/2026   4            82.04      0.00
+
+       0001    TOTAL CHARGES                                                                                   2,692.26      0.00
+
+TOTAL CHARGES                                                                                                2,692.26
+PAYMENTS AND ADJUSTMENTS
+     11/14/2026      INSURANCE PAYMENT - CIGNAL HEALTH                                                         807.78-
+     11/14/2026      CONTRACTUAL ADJ - CIGNAL HEALTH                                                         1,529.90-
+
+
+PATIENT BALANCE DUE                                                                                          $354.58
+
+Questions about this bill? Call Patient Financial Services at (828) 286-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

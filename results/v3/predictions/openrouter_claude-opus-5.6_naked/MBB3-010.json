@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null,
+   "explanation": "An out-of-network hospitalist at an in-network hospital is an ancillary provider, so the No Surprises Act protections cannot be waived. The consent form signed on a tablet from the hospital bed is not valid. In-network cost sharing on the $212.52 allowed amount is the $58.20 deductible plus 20% of $154.32 ($30.86), or $89.06. The bill asks for $330.01, which is $240.95 too much."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

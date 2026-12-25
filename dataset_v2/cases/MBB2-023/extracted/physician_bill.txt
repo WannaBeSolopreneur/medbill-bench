@@ -1,0 +1,28 @@
+Granite Pathology Group
+142 Medical Pkwy Ste 350, Cottonwood, AZ 86326 TIN 50-7027424 NPI 1924691975
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             XQ786450177                                      2 PATIENT               Avery Synthetica
+3 DOB                     05/01/1966                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       VERDE VALLEY MEDICAL CENTER                      33 BILLING PROVIDER     Granite Pathology Group
+SPECIALTY                 Pathology                                        26 PATIENT ACCT         P4181240
+STATEMENT DATE            11/16/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS   J NPI         F CHARGES
+
+1       10/19/2026       22      88305              SURG PATH TISSUE EXAM LVL IV                      1    1975             $192.99
+
+28 TOTAL CHARGE                                                                                                           $192.99
+    11/13/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                      -$82.19
+    11/13/2026       CONTRACTUAL ADJ - AETRIUM HEALTH                                                                        -$75.58
+
+
+AMOUNT YOU OWE                                                                                                            $35.22
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+

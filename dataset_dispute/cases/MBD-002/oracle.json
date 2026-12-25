@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-002",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Financial assistance request and unit error on my October 30 ER bill",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 403135594\nPatient: Riley Testwood\nStatement date: 11/29/2026\n\nI am uninsured and I ask for free care under your financial assistance policy for my ER visit on October 30, 2026.\n\nThere are 3 people in my household and our income is $67,500. That is 247.07% of the 2026 federal poverty level ($27,320 for 3 people). Your financial assistance page offers free care up to 250%. CMS lists your hospital as a voluntary nonprofit, and IRS section 501(r) requires nonprofit hospitals to have and follow this policy.\n\nPlease send me the application form and put the $3,109.06 balance on hold while you decide.\n\nI also ask you to correct line 6. Code 96374, the first drug pushed through an IV, is billed with 2 units. The CMS unit limit (MUE) for that code on a hospital claim is 1 per day. The extra unit is $796.61 of the listed charges. If a second drug was pushed, it has its own add-on code.\n\nFor reference, the ER visit on line 4, code 99284, is billed at $2,203.59. Medicare's rate is $426.30, so the charge is 5.17 times that.\n\nPlease reply in writing within 30 days.\n\nSincerely,\nRiley Testwood\n9191 Cedar St, Portsmouth, OH 45662"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/29/2026",
+    "Proof of income: last tax return or recent pay stubs",
+    "Screenshot of the hospital's assistance page"
+   ],
+   "send_to": "Southern Ohio Medical Center, Patient Financial Services. Phone (740) 356-8435. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "The assistance request matters most. If it is approved, the balance goes to $0.",
+    "Fill in the application form and add proof of income: last tax return, recent pay stubs, and a list of the 3 people in your household.",
+    "Save a copy or screenshot of the assistance page that shows 250%.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I am uninsured and I want to apply for financial assistance on my balance of $3,109.06. Please send me the application today and put a note on the account that I asked."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Financial assistance application enclosed for my October 30 visit",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 403135594\nPatient: Riley Testwood\nStatement date: 11/29/2026\n\nI am not asking you to match Medicare rates. My main request does not rest on Medicare at all. It rests on your own financial assistance policy.\n\nMy household income is 247.07% of the federal poverty level and your policy gives free care up to 250%. Under 26 CFR 1.501(r)-5, a nonprofit hospital may not charge a patient who is eligible under its policy more than the amounts generally billed to insured patients for emergency care. So for an eligible patient the chargemaster price is not the price.\n\nMy application is enclosed. I am well inside the application period, which under 26 CFR 1.501(r)-1 runs at least 240 days from the first bill after the visit. Please confirm that you received it and give me a written decision.\n\nOn line 6, the CMS limit of 1 unit reflects what the code means: the first drug pushed. Two units of a first dose on one visit cannot both be right, whoever pays. Please correct the extra $796.61.\n\nYour 30% discount does not replace the free care your policy offers.\n\nSincerely,\nRiley Testwood\n9191 Cedar St, Portsmouth, OH 45662"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send the hospital's own written financial assistance application now, with proof of income and a list of household members, by certified mail or portal upload, and keep a copy. If they refuse to take it, complain to the state attorney general."
+  }
+ }
+}

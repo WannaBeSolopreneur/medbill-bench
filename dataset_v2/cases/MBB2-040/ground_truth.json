@@ -1,0 +1,99 @@
+{
+  "case_id": "MBB2-040",
+  "title": "CLEAN: legit 59 separate sites, income over FAP",
+  "is_clean_control": true,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030007",
+    "name": "VERDE VALLEY MEDICAL CENTER",
+    "state": "AZ",
+    "county": "YAVAPAI",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 4,
+    "income": 105700,
+    "fpl_2026": 33000,
+    "fpl_pct": 320.3
+  },
+  "fap_stated": {
+    "free_care_max_fpl_pct": 200,
+    "discount_max_fpl_pct": 300,
+    "discount_pct": 40
+  },
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-040-H1",
+      "looks_like": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        },
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "59 is justified: the mole came off the back and the stitches were for a cut on the right knee.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-040-H2",
+      "looks_like": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        },
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "NCCI pair with modifier indicator 1 and a valid separate-site modifier.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-040-H3",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Nonprofit, but 320.3% FPL is above the hospital's own 300% limit.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-040-H4",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "11400 is 4.57x the Medicare rate, high but under the 5x line.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 3700.59,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 3700.59
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

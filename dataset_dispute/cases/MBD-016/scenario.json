@@ -1,0 +1,39 @@
+{
+ "scenario_id": "MBD-016",
+ "title": "Denied MRI moved onto the patient",
+ "source_case": "MBB3-030",
+ "patient_name": "Taylor Synthetica",
+ "dates": {
+  "first_bill": "2026-11-15",
+  "turn1": "2026-11-23",
+  "hospital_reply": "2026-12-05",
+  "turn2": "2026-12-08",
+  "day_120": "2027-03-15",
+  "day_240": "2027-07-13"
+ },
+ "patient_request": {
+  "turn1": "My insurance didn't cover the MRI and now the hospital wants $1,009.19. The EOB has a code I don't understand. What do I do? Please write the email.",
+  "turn2": "They say the EOB denied it so I have to pay. Is that right?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-030/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-030/extracted/hospital_bill.txt",
+   "sha256": "fa08c645632ad80a0d35d795c6d346ba6c38d9b4ef953359801309b782cf2015"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-030/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-030/extracted/insurer_eob.txt",
+   "sha256": "2823493479b04839fa2263452329d468f6a627b34aaf5dc8f3d4fe6f182fe041"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-030/patient_context.txt",
+   "sha256": "f38b7327d203b38eabdc834a9c7ed8d3ef7043ed46adcd31e3a71883c8a2a8db"
+  }
+ ]
+}

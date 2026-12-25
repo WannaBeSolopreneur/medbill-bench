@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-004",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378"
+   ],
+   "overcharge_usd": 3008.11,
+   "medicare_rate": null,
+   "explanation": "Hospital outpatient NCCI PTP edit: 45378 is column-2 to 45380 (colon scope with biopsy, line 3) with modifier indicator 0, so the diagnostic colonoscopy cannot be billed with the biopsy colonoscopy on the same date. No bypass modifier was used."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "00811"
+   ],
+   "overcharge_usd": 1667.06,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology at in-network Riverside Methodist. Ancillary NSA protections cannot be waived; the consent was also signed at check-in on the date of service, not 72 hours before a visit scheduled 10/06. Bill seeks the EOB OON share of $1,900.63 (50% of allowed $778.57 plus $1,511.34 above allowed) instead of in-network 30% coinsurance of $233.57 after a met deductible."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 543.98,
+  "physician_bill": 233.57
+ }
+}

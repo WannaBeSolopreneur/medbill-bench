@@ -1,0 +1,127 @@
+{
+ "payload": {
+  "case_id": "MBB3-018",
+  "hospital": {
+   "facility_id": "141338",
+   "facility_name": "MEMORIAL HOSPITAL",
+   "address": "1900 STATE ST",
+   "city": "CHESTER",
+   "state": "IL",
+   "zip_code": "62233",
+   "county": "RANDOLPH",
+   "telephone": "(618) 826-4581",
+   "hospital_type": "Critical Access Hospitals",
+   "hospital_ownership": "Government - Hospital District or Authority",
+   "emergency_services": "Yes",
+   "overall_rating": "Not Available",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Riley Mockford",
+   "dob": "10/23/1970",
+   "address": "6529 Oak St, Chester, IL 62233",
+   "member_id": "MB573635837",
+   "group": "114978"
+  },
+  "account": "337901376",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "41-3397953",
+  "hospital_npi": "1423122586",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-18",
+     "rev": "0320",
+     "code": "73610",
+     "mods": [
+      "LT"
+     ],
+     "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 378.46,
+     "amount": 378.46,
+     "show_code": false,
+     "cdm": "704731"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-18",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1240.03,
+     "amount": 1240.03,
+     "show_code": true,
+     "cdm": "895911"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-18",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SPLINT ANKLE STIRRUP",
+     "units": 1,
+     "unit_price": 125.32,
+     "amount": 125.32,
+     "show_code": false,
+     "cdm": "343248"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-17",
+   "due_date": "2026-12-12",
+   "show_fap_line": true,
+   "from": "2026-10-18",
+   "through": "2026-10-18",
+   "total_charges": 1743.81,
+   "balance": 1743.81
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "River Bluff Radiology PC",
+   "specialty": "radiology",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1517724002",
+   "tin": "55-9550239",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-18",
+     "code": "73610",
+     "mods": [
+      "26",
+      "LT"
+     ],
+     "desc": "XR ANKLE COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 29.73,
+     "amount": 29.73,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "address": "618 Medical Pkwy Ste 390, Chester, IL 62233",
+   "account": "P9215958",
+   "total_charges": 29.73,
+   "balance": 29.73
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

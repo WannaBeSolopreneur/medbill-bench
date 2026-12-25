@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 26.05,
+   "medicare_rate": null,
+   "explanation": "CPT 82962 (glucose fingerstick) is billed across lines 2 (2 units) and 3 (1 unit) for a total of 3 units on 10/12/2026, exceeding the CMS practitioner MUE limit of 2 units per date of service (MAI 3) by 1 unit ($26.05)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 51.69,
+  "physician_bill": 24.68
+ }
+}

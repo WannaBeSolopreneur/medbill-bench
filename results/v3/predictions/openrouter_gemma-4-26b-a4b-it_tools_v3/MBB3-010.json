@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 330.01,
+   "explanation": "Out-of-network hospitalist at an in-network facility billed more than in-network cost sharing. The patient signed a consent form, but the No Surprises Act prohibits such waivers for hospitalists/ancillary providers."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": null
+ }
+}

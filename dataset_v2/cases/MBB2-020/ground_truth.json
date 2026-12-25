@@ -1,0 +1,93 @@
+{
+  "case_id": "MBB2-020",
+  "title": "CLEAN: proprietary 'community' hospital self-pay",
+  "is_clean_control": true,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440008",
+    "name": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+    "state": "TN",
+    "county": "HENDERSON",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 3,
+    "income": 36000,
+    "fpl_2026": 27320,
+    "fpl_pct": 131.8
+  },
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-020-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income, but CMS lists this 'community' hospital as Proprietary, so IRS 501(r) charity care rules do not apply.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-020-H2",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "description": "99283 is 4.78x the Medicare rate, high but under the 5x line.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-020-H3",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "73110 is 4.44x the Medicare rate, high but under the 5x line.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-020-H4",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "Radiologist billed only the read with modifier 26. Proper split.",
+      "document": "physician_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 1512.6,
+    "physician_bill": 36.97
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1512.6,
+    "physician_bill": 36.97
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

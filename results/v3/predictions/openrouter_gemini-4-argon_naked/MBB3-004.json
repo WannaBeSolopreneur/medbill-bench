@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill charges globally for the chest X-ray (71046) without modifier 26, duplicating the technical component already billed on the hospital statement (line 3)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

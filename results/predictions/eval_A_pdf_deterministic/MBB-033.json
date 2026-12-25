@@ -1,0 +1,114 @@
+{
+  "bill_id": "MBB-033",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "96360",
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 119.0,
+      "estimated_overcharge": 119.0,
+      "explanation": "Codes 99283 (Column 1) and 96360 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 96360 is normally bundled into 99283.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99283",
+      "column2": "96360",
+      "modifier_indicator": 1,
+      "service_date": "2027-02-23",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 22.02,
+      "estimated_overcharge": 5.5,
+      "explanation": "Line 3 shows a total of $22.02, but 1 units x $16.52 = $16.52, a difference of $5.50.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 16.52,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "math_error",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 124.5,
+  "extracted_bill": {
+    "bill_id": "MBB-033",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "500037",
+    "hospital_name": "ASTRIA TOPPENISH HOSPITAL",
+    "state": "WA",
+    "zip_code": "98948",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-02-23",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 102.61,
+    "out_of_network_balance_billed": false,
+    "stated_total": 342.02,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "96360",
+        "modifier": null,
+        "description": "IV FLUID INFUSION, FIRST HOUR",
+        "units": 1.0,
+        "unit_price": 119.0,
+        "line_total": 119.0,
+        "service_date": "2027-02-23"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 201.0,
+        "line_total": 201.0,
+        "service_date": "2027-02-23"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "93010",
+        "modifier": null,
+        "description": "ELECTROCARDIOGRAM, INTERPRETATION ONLY",
+        "units": 1.0,
+        "unit_price": 16.52,
+        "line_total": 22.02,
+        "service_date": "2027-02-23"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.011,
+    "parse_audit_seconds": 0.032,
+    "total_seconds": 0.043
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

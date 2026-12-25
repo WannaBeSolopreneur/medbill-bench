@@ -1,0 +1,36 @@
+ UnitedChoice Health                                                                                                                                               THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Casey Specimen                             Member ID:              KW251570087                                Group #:        347887
+ Plan:                   UnitedChoice HDHP 4000                     Plan type:              HDHP with HSA                              Statement date: 10/26/2026
+
+ Claim # 85196537660             |   Provider: INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL                               |   In-network   |    Patient: Casey Specimen
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.    Deductible        Copay       Coins.     Plan paid   You owe   Notes
+10/06/2026     Laboratory                  36415           41.62         27.47           14.15        0.00        14.15         0.00           0.00        0.00     14.15   CO-45 PR-1
+10/06/2026     Laboratory                  80053         300.00         198.00          102.00        0.00       102.00         0.00           0.00        0.00    102.00   CO-45 PR-1
+10/06/2026     Laboratory                  85025         145.73          96.18           49.55        0.00        49.55         0.00           0.00        0.00     49.55   CO-45 PR-1
+10/06/2026     Imaging                     76700         713.64         542.74          170.90        0.00         4.30         0.00       16.66        149.94      20.96   CO-45 PR-1 PR-2
+
+
+Claim totals                                           1,200.99        864.39       336.60           0.00       170.00          0.00       16.66        149.94     186.66
+ What you owe this provider for this claim:                          $186.66
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $4,000.00                        $3,830.00                            $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $3,830.00                            $4,016.66
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-1 (Patient Responsibility): Deductible Amount
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                         Page 1
+

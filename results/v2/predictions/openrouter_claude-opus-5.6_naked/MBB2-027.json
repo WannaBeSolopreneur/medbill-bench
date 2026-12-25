@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "Out-of-network radiology for an ER visit at an in-network hospital. The No Surprises Act limits the patient to in-network cost sharing: 30% of the $179.78 allowed amount = $53.93 (deductible already met). The bill asks for $196.77, which includes 50% out-of-network coinsurance and $106.88 of balance billing."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The teleradiology group billed CT head 70450 globally, without modifier 26, while the hospital also billed 70450 for the same scan. The radiologist should bill only the professional component (70450-26)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

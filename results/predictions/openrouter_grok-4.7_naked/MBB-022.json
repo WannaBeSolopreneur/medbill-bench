@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-022",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 10.59,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 179.41,
+      "explanation": "CBC with differential (85025) is billed at $190.00, about 17.9x the Medicare CLFS/OPPS Addendum B rate of $10.59, exceeding the 5x threshold. ED visit 99284 ($1,382) and repair 12002 ($499) are under 5x OPPS APC rates; no duplicate, NCCI PTP, MUE, math, 501(r), or NSA issue."
+    }
+  ]
+}

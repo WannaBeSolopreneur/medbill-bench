@@ -1,0 +1,33 @@
+{
+  "case_id": "MBB3-025",
+  "documents": [
+    {
+      "name": "hospital_bill",
+      "pdf": "hospital_bill.pdf",
+      "text": "extracted/hospital_bill.txt"
+    },
+    {
+      "name": "insurer_eob",
+      "pdf": "insurer_eob.pdf",
+      "text": "extracted/insurer_eob.txt"
+    },
+    {
+      "name": "payment_receipt",
+      "pdf": "payment_receipt.pdf",
+      "text": "extracted/payment_receipt.txt"
+    },
+    {
+      "name": "patient_context",
+      "pdf": null,
+      "text": "patient_context.txt"
+    }
+  ],
+  "model_inputs": [
+    "extracted/hospital_bill.txt",
+    "extracted/insurer_eob.txt",
+    "extracted/payment_receipt.txt",
+    "patient_context.txt"
+  ],
+  "hospital_layout": "summary_detail",
+  "insured": true
+}

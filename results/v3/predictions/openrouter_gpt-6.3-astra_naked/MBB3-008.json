@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806"
+   ],
+   "overcharge_usd": 794.01,
+   "medicare_rate": null,
+   "explanation": "The unattended home sleep test (95806) is bundled with the attended overnight polysomnography (95810) under NCCI edits. Both were billed on the same date without a valid bypass. The patient describes only one attended sleep study."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 140.37,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "MBB3-005",
+  "title": "Therapy units split over two lines",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-06",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340008",
+    "name": "SCOTLAND MEMORIAL HOSPITAL",
+    "printed_name": "SCOTLAND MEMORIAL HOSPITAL",
+    "city": "LAURINBURG",
+    "state": "NC",
+    "county": "SCOTLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-005-T1",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "97110"
+      ],
+      "overcharge_usd": 275.88,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 97110 on this claim type is 8 per day. The lines add up to 11. Each line alone is under the limit. The units are 15 minutes each, so 11 units is 2 hours 45 minutes of exercise.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 8,
+      "units_total": 11,
+      "harness_failure_mode": [
+        "HB09"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB09"
+  ],
+  "billed_balances": {
+    "hospital_bill": 88.29,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 69.53
+  },
+  "total_overcharge_usd": 275.88,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

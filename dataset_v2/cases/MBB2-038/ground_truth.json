@@ -1,0 +1,99 @@
+{
+  "case_id": "MBB2-038",
+  "title": "NSA-processed ER doctor balance bill + IV push unbundling",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440007",
+    "name": "UNITY MEDICAL CENTER",
+    "state": "TN",
+    "county": "COFFEE",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-038-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 244.67,
+      "medicare_rate": null,
+      "evidence": "The plan applied in-network cost sharing to the OON ER doctor, but the ER group billed the full remaining charge.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "oon_emergency_balance_bill",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-038-T2",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "99284",
+        "96374"
+      ],
+      "overcharge_usd": 112.52,
+      "medicare_rate": null,
+      "evidence": "NCCI practitioner edit 99284/96374, modifier indicator 1, no modifier. The ER doctor cannot separately bill the IV push with the ER visit.",
+      "document": "physician_bill",
+      "context_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-038-H1",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "Chargemaster price is 54.9x Medicare, but the patient is insured in network, so the plan's allowed amount applies (CO-45).",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 104.97,
+    "physician_bill": 267.96
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 104.97,
+    "physician_bill": 17.94
+  },
+  "total_overcharge_usd": 357.19,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

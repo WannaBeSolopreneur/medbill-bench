@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "The basic metabolic panel (80048) is a component of the comprehensive metabolic panel (80053) billed on the same date. The pair is subject to an NCCI PTP bundling edit, and neither line carries a bypass modifier, so 80048 should not be separately charged. The expected rate is an estimate of the standalone Medicare lab fee for 80048."
+    }
+  ]
+}

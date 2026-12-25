@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency physician at in-network Unity Medical Center billed $267.96 after the plan payment. NSA in-network cost sharing on the EOB allowed amount is $23.29; the $244.67 write-off was never posted."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 23.29
+ }
+}

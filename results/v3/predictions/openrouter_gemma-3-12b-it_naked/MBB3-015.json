@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-015",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+   ],
+   "codes": [
+    "70498",
+    "G0378",
+    "85025",
+    "93005",
+    "36415",
+    "80053",
+    "70496",
+    "99285-25"
+   ],
+   "overcharge_usd": 633.47,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $633.47, but the EOB indicates the patient owes $633.47 after insurance payment and adjustments."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 633.47
+ }
+}

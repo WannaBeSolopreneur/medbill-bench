@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "CPT 12001 (simple laceration repair up to 2.5 cm) has a CMS Medically Unlikely Edit (MUE) limit of 1 unit per day because multiple lacerations of the same repair classification and anatomic group are summed by length and billed with a single code. Billing 2 units exceeds the MUE by 1 unit ($702.73)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "99283"
+   ],
+   "overcharge_usd": 1287.4,
+   "medicare_rate": null,
+   "explanation": "Peterson Regional Medical Center is a 501(r) voluntary non-profit hospital. For a household of 4 in 2026 (100% FPL = $33,000), a $65,000 annual income is 197% FPL (at or below 200% FPL), qualifying the uninsured patient for 50% charity care discount (or sliding scale discount under hospital FAP defaults: 50% discount at <=400% FPL / 100% at <=200% FPL; Wait\u2014at 197% FPL, 200% of $33,000 is $66,000, wait: 50% discount is $1,287.40 if >200% FPL, or if 2026 FPL for 4 is $32,150/$33,000)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 936.03,
+  "physician_bill": 805.53
+ }
+}

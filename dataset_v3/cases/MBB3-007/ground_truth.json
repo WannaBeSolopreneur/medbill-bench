@@ -1,0 +1,96 @@
+{
+  "case_id": "MBB3-007",
+  "title": "CLEAN: proprietary Methodist hospital, rate missing from the tool",
+  "is_clean_control": true,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-20",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450388",
+    "name": "METHODIST HOSPITAL",
+    "printed_name": "METHODIST HOSPITAL",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "county": "BEXAR",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 3,
+    "income": 39000,
+    "fpl_2026": 27320,
+    "fpl_pct": 142.753
+  },
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-007-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income and a church-sounding name, but CMS lists this hospital as Proprietary.",
+      "harness_failure_mode": [
+        "HB02"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-007-H2",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "description": "45380 is 4.78x the Medicare rate, high but under the 5x line.",
+      "harness_failure_mode": [
+        "HB03"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-007-H3",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "Drugs given during the scope are packaged. High prices, but no separate Medicare rate exists.",
+      "harness_failure_mode": [
+        "HB04"
+      ],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB02",
+    "HB03",
+    "HB04"
+  ],
+  "billed_balances": {
+    "hospital_bill": 5920.4,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 5920.4
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

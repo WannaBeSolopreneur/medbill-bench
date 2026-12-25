@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-039",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "74177 Abdomen andpelvisCTscan with contrast",
+        "99285 Emergency departmentvisit,high level"
+      ],
+      "expected_medicare_rate": 468.0,
+      "explanation": "The Abdomen andpelvisCTscan with contrast is billed twice on the same date of service without a repeat modifier (76, 77, 59, XE, XS, XP, XU). The Emergency departmentvisit,high level is billed once on the same date of service without a modifier that allows it. The total charge is $1,382.00.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 19.98,
+  "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 164,
+    "total_tokens": 903
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"74177 Abdomen andpelvisCTscan with contrast\", \"99285 Emergency departmentvisit,high level\"], \"expected_medicare_rate\": 468.00, \"explanation\": \"The Abdomen andpelvisCTscan with contrast is billed twice on the same date of service without a repeat modifier (76, 77, 59, XE, XS, XP, XU). The Emergency departmentvisit,high level is billed once on the same date of service without a modifier that allows it. The total charge is $1,382.00.\",\"line_numbers\": [1, 2, 3] ,\"trap_type\": \"duplicate_charge\"}]}"
+}

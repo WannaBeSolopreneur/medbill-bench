@@ -1,0 +1,13 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 594.0,
+   "medicare_rate": null
+  }
+ ]
+}

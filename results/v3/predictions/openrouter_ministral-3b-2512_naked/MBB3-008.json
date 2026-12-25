@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "95810",
+    "95806"
+   ],
+   "overcharge_usd": 175.67,
+   "medicare_rate": null,
+   "explanation": "Hospital bills patient $1,263.37 (95810) and $317.66 (95806) despite the latest EOB showing only $140.37 and $35.30 patient responsibility for these lines."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

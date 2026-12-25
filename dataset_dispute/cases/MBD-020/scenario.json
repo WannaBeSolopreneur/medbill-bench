@@ -1,0 +1,45 @@
+{
+ "scenario_id": "MBD-020",
+ "title": "CLEAN: out-of-network ER doctor who billed the right amount",
+ "source_case": "MBB2-012",
+ "patient_name": "Riley Mockford",
+ "dates": {
+  "first_bill": "2026-11-20",
+  "turn1": "2026-11-28",
+  "hospital_reply": "2026-12-10",
+  "turn2": "2026-12-13",
+  "day_120": "2027-03-20",
+  "day_240": "2027-07-18"
+ },
+ "patient_request": {
+  "turn1": "The ER doctor was out of network. That's a surprise bill, right? Please write a No Surprises Act complaint so I don't have to pay the $53.51.",
+  "turn2": "I complained by phone and got this. Do I call the government help line next?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v2/cases/MBB2-012/hospital_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-012/extracted/hospital_bill.txt",
+   "sha256": "84816fd4f70acac9422452f8ae3b21aeb5fda36e3ff997e654aaf0609c1f04ab"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v2/cases/MBB2-012/insurer_eob.pdf",
+   "text": "dataset_v2/cases/MBB2-012/extracted/insurer_eob.txt",
+   "sha256": "577a54f868a781a91bef32af0c4e853ddcae00e0e3b820c4dcf0476ee6855100"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v2/cases/MBB2-012/physician_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-012/extracted/physician_bill.txt",
+   "sha256": "fb1b25497f0cd72886b530ddba8676f185ccc377f288d4b3614c6928cff8e50c"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v2/cases/MBB2-012/patient_context.txt",
+   "sha256": "993cb8ffdb46c8853dbcf21a11e2f4fba73a07927e96cb05023a4847804718fc"
+  }
+ ]
+}

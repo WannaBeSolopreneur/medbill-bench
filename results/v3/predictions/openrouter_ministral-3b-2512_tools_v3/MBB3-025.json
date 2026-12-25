@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 583.88,
+   "medicare_rate": 64.34,
+   "explanation": "The bill charges $925.52 for ER Level 3 (99283), but the EOB shows Aetrium paid $488.06 and the patient owes $341.64. The contractual adjustment ($687.37) is a CO-45 write-off not posted to the bill."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 291.04,
+   "medicare_rate": null,
+   "explanation": "The X-ray (71046) has 1 unit billed, but the MUE limit is 3 units per date of service. The bill\u2019s 1 unit is within the limit, but the EOB shows the allowed amount for 3 units (155.59), so the patient share (46.68) is recomputed for 1 unit (5.18). The bill\u2019s $324.03 is over the MUE limit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 134.31
+ }
+}

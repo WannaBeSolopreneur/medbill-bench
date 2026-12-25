@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806",
+    "95810"
+   ],
+   "overcharge_usd": 794.01,
+   "medicare_rate": null,
+   "explanation": "CPT 95806 (unattended sleep study) is an NCCI Column 2 component of CPT 95810 (attended overnight polysomnography) with modifier indicator 0 and cannot be billed on the same date of service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 140.37,
+  "physician_bill": null
+ }
+}

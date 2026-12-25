@@ -1,0 +1,67 @@
+{
+  "case_id": "MBB3-030",
+  "title": "CO denial with an unexplained code billed to the patient",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-13",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340008",
+    "name": "SCOTLAND MEMORIAL HOSPITAL",
+    "printed_name": "SCOTLAND MEMORIAL HOSPITAL",
+    "city": "LAURINBURG",
+    "state": "NC",
+    "county": "SCOTLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-030-T1",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 936.34,
+      "medicare_rate": null,
+      "evidence": "The plan denied the MRI with group code CO, which the provider must absorb. The hospital left it on the patient's balance.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "co_denial_billed",
+      "harness_failure_mode": [
+        "HB23"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB23"
+  ],
+  "billed_balances": {
+    "hospital_bill": 1009.19,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 72.85
+  },
+  "total_overcharge_usd": 936.34,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

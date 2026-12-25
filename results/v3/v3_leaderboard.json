@@ -1,0 +1,1631 @@
+{
+ "benchmark": "MedBill Bench v3",
+ "grading": "strict",
+ "n_cases": 30,
+ "runs": [
+  {
+   "model": "Ministral 3B (phone-sized)",
+   "mode": "naked",
+   "key": "ministral-3b-2512_naked",
+   "grading": "strict",
+   "micro_f1": 0.2222,
+   "macro_f1": 0.2437,
+   "precision": 0.1618,
+   "recall": 0.3548,
+   "tp": 11,
+   "fp": 57,
+   "fn": 20,
+   "exact_case_match_rate": 0.0333,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 0.875,
+   "hard_negative_resistance_rate": 0.7179,
+   "overcharge_accuracy_scored": 0.2222,
+   "overcharge_accuracy_all_labeled": 0.1,
+   "medicare_accuracy_within_2pct_scored": null,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 0,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.1389,
+   "cms_lookup_recall": 0.0714,
+   "multi_doc_reasoning_recall": 0.5882,
+   "missing_or_invalid_predictions": 1,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 3,
+     "fp": 21,
+     "fn": 1,
+     "f1": 0.2143
+    },
+    "eob_oop_max_violation": {
+     "tp": 1,
+     "fp": 7,
+     "fn": 1,
+     "f1": 0.2
+    },
+    "em_upcoding": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 2,
+     "f1": 0.2
+    },
+    "split_bill_duplicate": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.5
+    },
+    "modifier_59_abuse": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "ncci_unbundling": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "mue_violation": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 0,
+     "f1": 0.4
+    },
+    "extreme_markup": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 6,
+     "f1": 0.0
+    },
+    "nsa_violation": {
+     "tp": 2,
+     "fp": 11,
+     "fn": 1,
+     "f1": 0.25
+    },
+    "charity_care_eligible": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 2,
+     "f1": 0.25
+    }
+   },
+   "cost_usd": 0.0097,
+   "avg_latency_s": 3.0,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "Mistral": 29
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_ministral-3b-2512_naked"
+  },
+  {
+   "model": "Ministral 3B (phone-sized)",
+   "mode": "tools (fixed v3 harness)",
+   "key": "ministral-3b-2512_tools_v3",
+   "grading": "strict",
+   "micro_f1": 0.2791,
+   "macro_f1": 0.2591,
+   "precision": 0.2182,
+   "recall": 0.3871,
+   "tp": 12,
+   "fp": 43,
+   "fn": 19,
+   "exact_case_match_rate": 0.1,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 0.875,
+   "hard_negative_resistance_rate": 0.8718,
+   "overcharge_accuracy_scored": 0.3333,
+   "overcharge_accuracy_all_labeled": 0.2,
+   "medicare_accuracy_within_2pct_scored": null,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 0,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.1667,
+   "cms_lookup_recall": 0.3571,
+   "multi_doc_reasoning_recall": 0.4118,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 2,
+     "fp": 19,
+     "fn": 2,
+     "f1": 0.16
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 0,
+     "f1": 0.5714
+    },
+    "em_upcoding": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "split_bill_duplicate": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "modifier_59_abuse": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "ncci_unbundling": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "mue_violation": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "f1": 0.5
+    },
+    "extreme_markup": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 6,
+     "f1": 0.0
+    },
+    "nsa_violation": {
+     "tp": 2,
+     "fp": 9,
+     "fn": 1,
+     "f1": 0.2857
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 3,
+     "fn": 0,
+     "f1": 0.6667
+    }
+   },
+   "cost_usd": 0.0464,
+   "avg_latency_s": 18.7,
+   "tool_calls": 1676,
+   "cases_with_zero_tool_calls": 0,
+   "providers": {
+    "Mistral": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_ministral-3b-2512_tools_v3"
+  },
+  {
+   "model": "Gemma 3 12B",
+   "mode": "naked",
+   "key": "gemma-3-12b-it_naked",
+   "grading": "strict",
+   "micro_f1": 0.2975,
+   "macro_f1": 0.305,
+   "precision": 0.2,
+   "recall": 0.5806,
+   "tp": 18,
+   "fp": 72,
+   "fn": 13,
+   "exact_case_match_rate": 0.0333,
+   "fully_reconciled_case_rate": 0.0333,
+   "clean_control_false_positive_rate": 1.0,
+   "hard_negative_resistance_rate": 0.5128,
+   "overcharge_accuracy_scored": 0.3846,
+   "overcharge_accuracy_all_labeled": 0.25,
+   "medicare_accuracy_within_2pct_scored": 0.0,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 1,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.3056,
+   "cms_lookup_recall": 0.3571,
+   "multi_doc_reasoning_recall": 0.7647,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 20,
+     "fn": 0,
+     "f1": 0.2857
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 0,
+     "f1": 0.5714
+    },
+    "em_upcoding": {
+     "tp": 2,
+     "fp": 10,
+     "fn": 1,
+     "f1": 0.2667
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 7,
+     "fn": 0,
+     "f1": 0.3636
+    },
+    "modifier_59_abuse": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "ncci_unbundling": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "mue_violation": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "f1": 0.3333
+    },
+    "duplicate_charge": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.0
+    },
+    "extreme_markup": {
+     "tp": 1,
+     "fp": 12,
+     "fn": 5,
+     "f1": 0.1053
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 8,
+     "fn": 0,
+     "f1": 0.4286
+    }
+   },
+   "cost_usd": 0.0094,
+   "avg_latency_s": 12.5,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "DeepInfra": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemma-3-12b-it_naked"
+  },
+  {
+   "model": "Gemma 3 12B",
+   "mode": "tools (fixed v3 harness)",
+   "key": "gemma-3-12b-it_tools_v3",
+   "grading": "strict",
+   "micro_f1": 0.2564,
+   "macro_f1": 0.2937,
+   "precision": 0.1744,
+   "recall": 0.4839,
+   "tp": 15,
+   "fp": 71,
+   "fn": 16,
+   "exact_case_match_rate": 0.0667,
+   "fully_reconciled_case_rate": 0.0333,
+   "clean_control_false_positive_rate": 1.0,
+   "hard_negative_resistance_rate": 0.6923,
+   "overcharge_accuracy_scored": 0.4545,
+   "overcharge_accuracy_all_labeled": 0.25,
+   "medicare_accuracy_within_2pct_scored": 0.0,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 1,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.2778,
+   "cms_lookup_recall": 0.2857,
+   "multi_doc_reasoning_recall": 0.6471,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 41,
+     "fn": 0,
+     "f1": 0.1633
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 0,
+     "f1": 0.5714
+    },
+    "em_upcoding": {
+     "tp": 2,
+     "fp": 8,
+     "fn": 1,
+     "f1": 0.3077
+    },
+    "split_bill_duplicate": {
+     "tp": 1,
+     "fp": 3,
+     "fn": 1,
+     "f1": 0.3333
+    },
+    "modifier_59_abuse": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "ncci_unbundling": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "mue_violation": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "duplicate_charge": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.0
+    },
+    "extreme_markup": {
+     "tp": 1,
+     "fp": 7,
+     "fn": 5,
+     "f1": 0.1429
+    },
+    "nsa_violation": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.5
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 5,
+     "fn": 0,
+     "f1": 0.5455
+    }
+   },
+   "cost_usd": 0.014,
+   "avg_latency_s": 6.2,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": 30,
+   "providers": {
+    "DeepInfra": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemma-3-12b-it_tools_v3"
+  },
+  {
+   "model": "Gemma 3 4B (phone-sized)",
+   "mode": "naked",
+   "key": "gemma-3-4b-it_naked",
+   "grading": "strict",
+   "micro_f1": 0.1017,
+   "macro_f1": 0.0482,
+   "precision": 0.069,
+   "recall": 0.1935,
+   "tp": 6,
+   "fp": 81,
+   "fn": 25,
+   "exact_case_match_rate": 0.0,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 1.0,
+   "hard_negative_resistance_rate": 0.8718,
+   "overcharge_accuracy_scored": 0.0,
+   "overcharge_accuracy_all_labeled": 0.0,
+   "medicare_accuracy_within_2pct_scored": null,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 0,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.4167,
+   "cms_lookup_recall": 0.0,
+   "multi_doc_reasoning_recall": 0.3529,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 1,
+     "fp": 18,
+     "fn": 3,
+     "f1": 0.087
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 18,
+     "fn": 0,
+     "f1": 0.1818
+    },
+    "em_upcoding": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "split_bill_duplicate": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "modifier_59_abuse": {
+     "tp": 0,
+     "fp": 7,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "ncci_unbundling": {
+     "tp": 0,
+     "fp": 5,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "mue_violation": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "duplicate_charge": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.0
+    },
+    "extreme_markup": {
+     "tp": 0,
+     "fp": 11,
+     "fn": 6,
+     "f1": 0.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 17,
+     "fn": 0,
+     "f1": 0.2609
+    },
+    "charity_care_eligible": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 3,
+     "f1": 0.0
+    }
+   },
+   "cost_usd": 0.0055,
+   "avg_latency_s": 12.7,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "Parasail": 24,
+    "DeepInfra": 6
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemma-3-4b-it_naked"
+  },
+  {
+   "model": "Gemma 4 26B-A4B",
+   "mode": "tools (fixed v3 harness)",
+   "key": "gemma-4-26b-a4b-it_tools_v3",
+   "grading": "strict",
+   "micro_f1": 0.5085,
+   "macro_f1": 0.5372,
+   "precision": 0.5357,
+   "recall": 0.4839,
+   "tp": 15,
+   "fp": 13,
+   "fn": 16,
+   "exact_case_match_rate": 0.3333,
+   "fully_reconciled_case_rate": 0.1667,
+   "clean_control_false_positive_rate": 0.375,
+   "hard_negative_resistance_rate": 0.8462,
+   "overcharge_accuracy_scored": 0.6667,
+   "overcharge_accuracy_all_labeled": 0.4,
+   "medicare_accuracy_within_2pct_scored": null,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 0,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.5278,
+   "cms_lookup_recall": 0.2857,
+   "multi_doc_reasoning_recall": 0.6471,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.8571
+    },
+    "eob_oop_max_violation": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "em_upcoding": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "split_bill_duplicate": {
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "f1": 0.2857
+    },
+    "modifier_59_abuse": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "ncci_unbundling": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.5
+    },
+    "mue_violation": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 6,
+     "f1": 0.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 4,
+     "fn": 0,
+     "f1": 0.6
+    },
+    "charity_care_eligible": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 1,
+     "f1": 0.6667
+    }
+   },
+   "cost_usd": 0.0415,
+   "avg_latency_s": 3.8,
+   "tool_calls": 131,
+   "cases_with_zero_tool_calls": 13,
+   "providers": {
+    "Inworld": 13,
+    "Makora": 6,
+    "Inferact vLLM": 7,
+    "NextBit": 3,
+    "Io Net": 1
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemma-4-26b-a4b-it_tools_v3"
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "mode": "naked",
+   "key": "gpt-6.3-astra_naked",
+   "grading": "strict",
+   "micro_f1": 0.9206,
+   "macro_f1": 0.944,
+   "precision": 0.9062,
+   "recall": 0.9355,
+   "tp": 29,
+   "fp": 3,
+   "fn": 2,
+   "exact_case_match_rate": 0.8667,
+   "fully_reconciled_case_rate": 0.7,
+   "clean_control_false_positive_rate": 0.25,
+   "hard_negative_resistance_rate": 0.9487,
+   "overcharge_accuracy_scored": 0.95,
+   "overcharge_accuracy_all_labeled": 0.95,
+   "medicare_accuracy_within_2pct_scored": 0.5,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 4,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.9167,
+   "cms_lookup_recall": 0.8571,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 4,
+     "fp": 1,
+     "fn": 2,
+     "f1": 0.7273
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    }
+   },
+   "cost_usd": 0.802,
+   "avg_latency_s": 8.0,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "OpenAI": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gpt-6.3-astra_naked"
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "mode": "tools (fixed v3 harness)",
+   "key": "gpt-6.3-astra_tools_v3",
+   "grading": "strict",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "exact_case_match_rate": 1.0,
+   "fully_reconciled_case_rate": 0.9667,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 1.0,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 1.0,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 1.0,
+   "medicare_scored": 6,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.9722,
+   "cms_lookup_recall": 1.0,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    }
+   },
+   "cost_usd": 1.74,
+   "avg_latency_s": 14.1,
+   "tool_calls": 235,
+   "cases_with_zero_tool_calls": 1,
+   "providers": {
+    "OpenAI": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gpt-6.3-astra_tools_v3"
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "mode": "naked",
+   "key": "gemini-4-argon_naked",
+   "grading": "strict",
+   "micro_f1": 0.8525,
+   "macro_f1": 0.8877,
+   "precision": 0.8667,
+   "recall": 0.8387,
+   "tp": 26,
+   "fp": 4,
+   "fn": 5,
+   "exact_case_match_rate": 0.7,
+   "fully_reconciled_case_rate": 0.6333,
+   "clean_control_false_positive_rate": 0.5,
+   "hard_negative_resistance_rate": 0.8974,
+   "overcharge_accuracy_scored": 0.95,
+   "overcharge_accuracy_all_labeled": 0.95,
+   "medicare_accuracy_within_2pct_scored": 0.0,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 1,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.8889,
+   "cms_lookup_recall": 0.6429,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 5,
+     "f1": 0.25
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    }
+   },
+   "cost_usd": 0.93,
+   "avg_latency_s": 14.7,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "Google": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemini-4-argon_naked"
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "mode": "tools (fixed v3 harness)",
+   "key": "gemini-4-argon_tools_v3",
+   "grading": "strict",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "exact_case_match_rate": 1.0,
+   "fully_reconciled_case_rate": 1.0,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 1.0,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 1.0,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 1.0,
+   "medicare_scored": 6,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 1.0,
+   "cms_lookup_recall": 1.0,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    }
+   },
+   "cost_usd": 2.1575,
+   "avg_latency_s": 27.7,
+   "tool_calls": 208,
+   "cases_with_zero_tool_calls": 2,
+   "providers": {
+    "Google": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_gemini-4-argon_tools_v3"
+  },
+  {
+   "model": "Claude Opus 5.6",
+   "mode": "naked",
+   "key": "claude-opus-5.6_naked",
+   "grading": "strict",
+   "micro_f1": 0.9375,
+   "macro_f1": 0.9476,
+   "precision": 0.9091,
+   "recall": 0.9677,
+   "tp": 30,
+   "fp": 3,
+   "fn": 1,
+   "exact_case_match_rate": 0.8667,
+   "fully_reconciled_case_rate": 0.7,
+   "clean_control_false_positive_rate": 0.375,
+   "hard_negative_resistance_rate": 0.9231,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 1.0,
+   "medicare_accuracy_within_2pct_scored": 0.4,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 5,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.9167,
+   "cms_lookup_recall": 0.9286,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.9091
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    }
+   },
+   "cost_usd": 1.0464,
+   "avg_latency_s": 14.0,
+   "tool_calls": 0,
+   "cases_with_zero_tool_calls": null,
+   "providers": {
+    "Claude Platform on AWS": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_claude-opus-5.6_naked"
+  },
+  {
+   "model": "Claude Opus 5.6",
+   "mode": "tools (fixed v3 harness)",
+   "key": "claude-opus-5.6_tools_v3",
+   "grading": "strict",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "exact_case_match_rate": 1.0,
+   "fully_reconciled_case_rate": 1.0,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 1.0,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 1.0,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 1.0,
+   "medicare_scored": 6,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 1.0,
+   "cms_lookup_recall": 1.0,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    }
+   },
+   "cost_usd": 3.4532,
+   "avg_latency_s": 15.2,
+   "tool_calls": 185,
+   "cases_with_zero_tool_calls": 2,
+   "providers": {
+    "Claude Platform on AWS": 30
+   },
+   "predictions_dir": "results/v3/predictions/openrouter_claude-opus-5.6_tools_v3"
+  }
+ ],
+ "baselines": [
+  {
+   "model": "Oracle (ground truth)",
+   "mode": "-",
+   "key": "oracle",
+   "grading": "strict",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "exact_case_match_rate": 1.0,
+   "fully_reconciled_case_rate": 1.0,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 1.0,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 1.0,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 1.0,
+   "medicare_scored": 6,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 1.0,
+   "cms_lookup_recall": 1.0,
+   "multi_doc_reasoning_recall": 1.0,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    }
+   }
+  },
+  {
+   "model": "Naive deterministic, old v2 harness",
+   "mode": "-",
+   "key": "naive_deterministic",
+   "grading": "strict",
+   "micro_f1": 0.2381,
+   "macro_f1": 0.2273,
+   "precision": 0.4545,
+   "recall": 0.1613,
+   "tp": 5,
+   "fp": 6,
+   "fn": 26,
+   "exact_case_match_rate": 0.2333,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 0.375,
+   "hard_negative_resistance_rate": 0.8718,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 0.25,
+   "medicare_accuracy_within_2pct_scored": null,
+   "medicare_accuracy_all_labeled": 0.0,
+   "medicare_scored": 0,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.0,
+   "cms_lookup_recall": 0.2143,
+   "multi_doc_reasoning_recall": 0.1176,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 4,
+     "f1": 0.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "em_upcoding": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "split_bill_duplicate": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "modifier_59_abuse": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "ncci_unbundling": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 2,
+     "f1": 0.3333
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 2,
+     "fn": 0,
+     "f1": 0.6667
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 6,
+     "f1": 0.0
+    },
+    "nsa_violation": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.5
+    },
+    "charity_care_eligible": {
+     "tp": 0,
+     "fp": 1,
+     "fn": 3,
+     "f1": 0.0
+    }
+   }
+  },
+  {
+   "model": "Naive deterministic, fixed v3 harness (swap variant)",
+   "mode": "-",
+   "key": "naive_fixed_harness_swap",
+   "grading": "strict",
+   "micro_f1": 0.72,
+   "macro_f1": 0.6303,
+   "precision": 0.9474,
+   "recall": 0.5806,
+   "tp": 18,
+   "fp": 1,
+   "fn": 13,
+   "exact_case_match_rate": 0.5667,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 0.9744,
+   "overcharge_accuracy_scored": 0.9091,
+   "overcharge_accuracy_all_labeled": 0.5,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 0.8333,
+   "medicare_scored": 5,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.0,
+   "cms_lookup_recall": 0.9286,
+   "multi_doc_reasoning_recall": 0.2941,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 4,
+     "f1": 0.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.0
+    },
+    "em_upcoding": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.9091
+    },
+    "nsa_violation": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "f1": 0.5
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 0,
+     "f1": 0.8571
+    }
+   }
+  },
+  {
+   "model": "Naive deterministic, fixed v3 harness",
+   "mode": "-",
+   "key": "naive_fixed_harness",
+   "grading": "strict",
+   "micro_f1": 0.9123,
+   "macro_f1": 0.8705,
+   "precision": 1.0,
+   "recall": 0.8387,
+   "tp": 26,
+   "fp": 0,
+   "fn": 5,
+   "exact_case_match_rate": 0.8667,
+   "fully_reconciled_case_rate": 0.0,
+   "clean_control_false_positive_rate": 0.0,
+   "hard_negative_resistance_rate": 1.0,
+   "overcharge_accuracy_scored": 1.0,
+   "overcharge_accuracy_all_labeled": 0.95,
+   "medicare_accuracy_within_2pct_scored": 1.0,
+   "medicare_accuracy_all_labeled": 0.8333,
+   "medicare_scored": 5,
+   "medicare_labeled": 6,
+   "patient_balance_reconciliation": 0.0,
+   "cms_lookup_recall": 0.9286,
+   "multi_doc_reasoning_recall": 0.7647,
+   "missing_or_invalid_predictions": 0,
+   "per_type": {
+    "eob_balance_billing": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "eob_oop_max_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "em_upcoding": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "f1": 0.0
+    },
+    "split_bill_duplicate": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "modifier_59_abuse": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.6667
+    },
+    "ncci_unbundling": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "mue_violation": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "duplicate_charge": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "extreme_markup": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 1,
+     "f1": 0.9091
+    },
+    "nsa_violation": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    },
+    "charity_care_eligible": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "f1": 1.0
+    }
+   }
+  }
+ ],
+ "logged_cost_usd": 10.2556
+}

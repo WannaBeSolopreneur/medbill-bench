@@ -1,0 +1,43 @@
+{
+  "bill_id": "MBB-031",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99203"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 223.5,
+      "estimated_overcharge": 5.5,
+      "explanation": "Line 2 shows a total of $223.50, but 1 units x $218.00 = $218.00, a difference of $5.50.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 218.0,
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 319.5,
+      "estimated_overcharge": null,
+      "explanation": "NOVANT HEALTH PRESBYTERIAN MEDICAL CENTER (CMS facility 340053) is listed by CMS as Voluntary non-profit - Private, and the patient is uninsured or self-pay. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "340053",
+      "patient_balance": 319.5,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible",
+    "math_error"
+  ],
+  "total_estimated_overcharge": 5.5
+}

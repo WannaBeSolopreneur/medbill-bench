@@ -1,0 +1,13 @@
+STATEMENT OF PROFESSIONAL CHARGES
+7565DannaherWay Powell,Powell,TN37849
+PATIENT HAYDEN PLACEHOLDER   ACC0UNTA-687981   DOS03/19/2027
+PAYER   DEMO INSURANCE CO   Insurance:in network
+DOS   CODE   MOD DESCRIPTION   UNITS   CHARGE   TOTAL
+03/19/2027   74177   AbdomenandpelvisCTscanwithcontrast   1   468.00   468.00
+03/19/2027   99285   Emergency departmentvisit,high level   1   446.00   446.00
+03/19/2027   74177   Abdomen andpelvisCTscan with contrast   1   468.00   468.00
+Totalcharges   $1,382.00
+Insurancepending/adjustments   seeEOB
+Estimated patientresponsibility   $414.60
+Amountduefrompatient   $414.60
+SYNTHETICTESTBILLgeneratedbyMedBill Benchforbenchmarking.Notareal patient,providerstatementorbill.

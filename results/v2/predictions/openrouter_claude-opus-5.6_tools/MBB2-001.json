@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [
+    "CO-45"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "The in-network hospital posted the $971.31 insurance payment but never posted the $1,643.75 CO-45 contractual write-off. It bills $2,035.09, while the EOB says the patient owes $391.34."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A level 5 ER visit was billed for a simple ankle injury treated with one X-ray, an elastic wrap and oral ibuprofen, with discharge in about an hour. This fits a much lower level, around 99282-99283."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    2
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "The 4-inch elastic bandage is charged twice on the same date with no reversal. The patient describes one ankle wrapped in one Ace bandage, so line 03 is the extra charge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

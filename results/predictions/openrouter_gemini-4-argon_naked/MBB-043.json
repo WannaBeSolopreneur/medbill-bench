@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "expected_medicare_rate": 10.56,
+      "billed_amount": 175.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "CPT 80048 (Basic metabolic panel) is fully encompassed within CPT 80053 (Comprehensive metabolic panel) and cannot be billed separately on the same date of service under Medicare NCCI PTP edits."
+    }
+  ]
+}

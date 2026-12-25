@@ -1,0 +1,60 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "4"
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 12.4,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a balance of $12.40 for venipuncture (36415), but the EOB shows the patient owes $12.40."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "2"
+   ],
+   "codes": [
+    "76705"
+   ],
+   "overcharge_usd": 202.94,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a balance of $202.94 for US ABDOMEN LIMITED (76705), but the EOB shows the patient owes $202.94."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "3"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 350.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a balance of $350.00 for ER VISIT LEVEL 4 (99284), but the EOB shows the patient owes $350.00."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": 88.66,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a balance of $88.66 for COMPREHENSIVE METABOLIC PNL (80053), but the EOB shows the patient owes $88.66."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 594.0
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null,
+   "explanation": "Hospital balance $498.52 exceeds the EOB patient responsibility of $253.05 by $245.47. That amount is the 96372 charge denied CO-97/M15 (bundled into another service, not patient responsibility) and never written off."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "73600",
+    "73610"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null,
+   "explanation": "73600 is the NCCI column-2 code to 73610 (modifier indicator 1). Modifier 59 was used on the same right ankle, same date and session the patient describes as one X-ray, so the bypass is not justified."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37,
+  "physician_bill": null
+ }
+}

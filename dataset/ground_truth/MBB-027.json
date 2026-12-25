@@ -1,0 +1,41 @@
+{
+  "bill_id": "MBB-027",
+  "bill_type": "cms1500",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "charity_care_eligible",
+    "mue_violation"
+  ],
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "93010"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 126.0,
+      "estimated_overcharge": 21.0,
+      "explanation": "Code 93010 is billed for 6 units on 2027-01-10, above the 2027 Q1 NCCI MUE limit of 5 units (practitioner table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, practitioner table",
+      "mue_limit": 5,
+      "total_units": 6.0
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 614.0,
+      "estimated_overcharge": null,
+      "explanation": "CHRISTUS SPOHN HOSPITAL BEEVILLE (CMS facility 450082) is listed by CMS as Voluntary non-profit - Private, and the patient is uninsured or self-pay. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership."
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

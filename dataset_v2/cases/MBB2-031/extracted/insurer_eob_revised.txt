@@ -1,0 +1,37 @@
+ Prairie BlueCross Mutual                                                                                                                                   THIS IS NOT A BILL
+ Explanation of Benefits - Revised
+
+
+ Member:                 Rowan Sampleton                            Member ID:              MB132203393                             Group #:        479581
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                     Statement date: 11/21/2026
+ This statement replaces an earlier statement for the claim below.
+
+ Claim # 80777898159              |   Provider: CUMBERLAND MEDICAL CENTER                    |   In-network     |   Patient: Rowan Sampleton
+Svc date       Service                     Code           Billed     Plan disc.     Allowed        Not cov.   Deductible   Copay     Coins.    Plan paid   You owe   Remarks
+09/26/2026     Pharmacy                                    11.71          7.73            3.98         0.00         0.00     0.00      0.80         3.18      0.80   CO-45 PR-2
+09/26/2026     Medical supplies                          113.74          75.07           38.67         0.00         0.00     0.00      7.73       30.94       7.73   CO-45 PR-2
+09/26/2026     Emergency room              99283        1,012.90        483.01          529.89         0.00         0.00   350.00      0.00      179.89     350.00   CO-45 PR-3
+09/26/2026     Emergency room              12001         894.33         504.87          389.46         0.00         0.00     0.00     77.89      311.57      77.89   CO-45 PR-2
+
+
+Claim totals                                           2,032.68      1,070.68       962.00            0.00          0.00   350.00    86.42       525.58     436.42
+ What you owe this provider for this claim:                          $436.42
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement              Met after this statement
+ Deductible                                     $2,500.00                       $2,500.00                             $2,500.00
+ Out-of-pocket maximum                          $6,500.00                       $3,050.00                             $3,486.42
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                             Page 1
+

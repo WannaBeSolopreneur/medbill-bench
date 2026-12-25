@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-036",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 136.4,
+   "medicare_rate": null,
+   "explanation": "CBC with auto diff (CDM 666545) is charged in full twice on 11/09/2026 with no credit or reversal."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 36.95,
+   "medicare_rate": null,
+   "explanation": "Venipuncture billed at 3 units; outpatient-hospital MUE for 36415 is 2, so 1 unit ($36.95) is excess."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2696.0,
+  "physician_bill": null
+ }
+}

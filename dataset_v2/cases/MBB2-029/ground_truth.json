@@ -1,0 +1,105 @@
+{
+  "case_id": "MBB2-029",
+  "title": "Self-pay mole: XS abuse, markup, 50% charity tier",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340004",
+    "name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+    "state": "NC",
+    "county": "GUILFORD",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 5,
+    "income": 109000,
+    "fpl_2026": 38680,
+    "fpl_pct": 281.8
+  },
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-029-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "11400",
+        "12001"
+      ],
+      "overcharge_usd": 836.36,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 11400/12001, modifier indicator 1. The stitches closed the place the mole came off, so XS (separate structure) is not justified.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-029-T2",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "11400"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 723.47,
+      "evidence": "Self-pay. 11400 billed at 5.62x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-029-T3",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 2567.6,
+      "medicare_rate": null,
+      "evidence": "CMS lists the hospital as voluntary non-profit. $109,000 for a household of 5 is 281.8% of the 2026 FPL, inside the assistance policy (benchmark default).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 281.8,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 5135.19,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 2149.41
+  },
+  "total_overcharge_usd": 3403.96,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

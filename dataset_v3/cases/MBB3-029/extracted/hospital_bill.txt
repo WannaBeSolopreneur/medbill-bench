@@ -1,0 +1,36 @@
+LOS ANGELES COMMUNITY HOSPITAL
+4081 E Olympic Blvd, Los Angeles, CA 90023                Tel (323) 267-0477
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 14-7094410   FL6 STMT COVERS PERIOD 10/27/2026 THRU 10/27/2026            FL3a PAT CNTL # 394148847
+FL57 CCN 050663   FL56 NPI 1085724425   FL50 PAYER SELF-PAY / UNINSURED
+Patient:             Sawyer Mockford                                                   Statement date:    11/26/2026
+Address:             506 Cedar St, Los Angeles, CA 90023                               Account #:         394148847
+Date of birth:       08/06/1974                                                        Service dates:     10/27/2026 - 10/27/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:       12/21/2026
+
+LN   FL42      FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN     FL47 TOT CHG   FL48 NC
+
+01   0260      IV HYDRATION FIRST HOUR                                  96360          10/27/2026   1            659.58      0.00
+02   0300      VENIPUNCTURE                                             36415          10/27/2026   1             38.67      0.00
+03   0301      COMPREHENSIVE METABOLIC PNL                              80053          10/27/2026   1            281.48      0.00
+04   0305      CBC W/ AUTO DIFF                                         85025          10/27/2026   1            143.96      0.00
+05   0450      ER VISIT LEVEL 4                                         99284-25       10/27/2026   1          2,002.67      0.00
+06   0460      PULSE OXIMETRY SPOT CHECK                                94760          10/27/2026   1             75.42      0.00
+
+     0001      TOTAL CHARGES                                                                                   3,201.78      0.00
+
+TOTAL CHARGES                                                                                                 3,201.78
+
+
+PATIENT BALANCE DUE                                                                                        $3,201.78
+
+Questions about this bill? Call Patient Financial Services at (323) 267-0477, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

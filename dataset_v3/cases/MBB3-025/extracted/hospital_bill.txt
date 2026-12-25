@@ -1,0 +1,52 @@
+ST. LUKE'S HOSPITAL
+1026 A Ave Ne, Cedar Rapids, IA 52402 Tel (319) 369-7211
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Skyler Placeholt                                                   Statement date:        11/13/2026
+Address:             1479 Oak St, Cedar Rapids, IA 52402                                Account #:             244860253
+Date of birth:       08/15/1985                                                         Service dates:         10/14/2026 - 10/14/2026
+Primary payer:       Aetrium Health - Aetrium Open Access PPO 3000                      Payment due:           12/08/2026
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+025X             PHARMACY                                                                                           $38.14
+030X             LABORATORY                                                                                         $71.50
+032X             RADIOLOGY - DIAGNOSTIC                                                                            $324.03
+045X             EMERGENCY ROOM                                                                                    $925.52
+097X             OTHER SERVICES                                                                                     $25.86
+TOTAL CHARGES                                                                                                  $1,385.05
+PAYMENTS AND ADJUSTMENTS
+  11/06/2026         INSURANCE PAYMENT - AETRIUM HEALTH                                                           ($488.37)
+  11/06/2026         CONTRACTUAL ADJ - AETRIUM HEALTH                                                             ($687.37)
+  11/12/2026         PATIENT PAYMENT - THANK YOU                                                                   ($75.00)
+
+
+PATIENT BALANCE DUE                                                                                             $134.31
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (319) 369-7211, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+ST. LUKE'S HOSPITAL
+1026 A Ave Ne, Cedar Rapids, IA 52402 Tel (319) 369-7211
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     10/14/2026        0450        ER VISIT LEVEL 3                                   99283      1     $925.52
+2     10/14/2026        0306        FLU RAPID TEST                                     87804      1      $71.50
+3     10/14/2026        0250        COUGH SYRUP DOSE                                              1      $38.14
+4     10/14/2026        0972        XR CHEST 2 VIEWS READ                              71046-26   1      $25.86
+5     10/14/2026        0324        XR CHEST 2 VIEWS                                   71046      1     $324.03
+                                    PAGE SUBTOTAL                                                     $1,385.05
+                                    RUNNING TOTAL OF CHARGES                                          $1,385.05
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                          Page 2
+

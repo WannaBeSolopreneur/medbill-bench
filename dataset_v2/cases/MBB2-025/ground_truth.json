@@ -1,0 +1,93 @@
+{
+  "case_id": "MBB2-025",
+  "title": "CLEAN: proper 26 split, CO-97 written off, PR-204 crutches",
+  "is_clean_control": true,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450007",
+    "name": "PETERSON REGIONAL MEDICAL CENTER",
+    "state": "TX",
+    "county": "KERR",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-025-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "Radiologist billed only the read with modifier 26. Proper split.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-025-H2",
+      "looks_like": "eob_balance_billing",
+      "line_refs": [],
+      "description": "The CO-97 injection fee was written off. The crutches were denied PR-204 (patient responsibility), so billing them matches the EOB.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-025-H3",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "Level 3 is reasonable for an ankle injury with an X-ray, injection and splint.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-025-H4",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "description": "Chargemaster price is 56.8x Medicare, but the patient is insured in network, so the plan's allowed amount applies (CO-45).",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 384.52,
+    "physician_bill": 2.46
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 384.52,
+    "physician_bill": 2.46
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

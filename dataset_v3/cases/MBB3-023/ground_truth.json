@@ -1,0 +1,94 @@
+{
+  "case_id": "MBB3-023",
+  "title": "Modifier 59 on a pair that can never be split",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "date_of_service": "2026-10-21",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360008",
+    "name": "SOUTHERN OHIO MEDICAL CENTER",
+    "printed_name": "SOUTHERN OHIO MEDICAL CENTER",
+    "city": "PORTSMOUTH",
+    "state": "OH",
+    "county": "SCIOTO",
+    "ownership": "Voluntary non-profit - Other",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB3-023-T1",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "45385",
+        "45378"
+      ],
+      "overcharge_usd": 3419.03,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 45385/45378, modifier indicator 0. Modifier 59 can never bypass it.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "harness_failure_mode": [],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB3-023-T2",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1008.39,
+      "medicare_rate": null,
+      "evidence": "The EOB takes 30% coinsurance of the billed amount instead of the allowed amount.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "coinsurance_math",
+      "harness_failure_mode": [
+        "HB25"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB25"
+  ],
+  "billed_balances": {
+    "hospital_bill": 2239.66,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 732.47
+  },
+  "total_overcharge_usd": 4427.42,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

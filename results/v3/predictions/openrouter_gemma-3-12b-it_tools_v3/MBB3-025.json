@@ -1,0 +1,73 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 134.31,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31, but the EOB indicates a patient responsibility of $209.31. The bill does not credit the $75 patient payment."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "87804"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31, but the EOB indicates a patient responsibility of $209.31. The bill does not credit the $75 patient payment."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "1"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31, but the EOB indicates a patient responsibility of $209.31. The bill does not credit the $75 patient payment."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31, but the EOB indicates a patient responsibility of $209.31. The bill does not credit the $75 patient payment."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31, but the EOB indicates a patient responsibility of $209.31. The bill does not credit the $75 patient payment."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 59.31
+ }
+}

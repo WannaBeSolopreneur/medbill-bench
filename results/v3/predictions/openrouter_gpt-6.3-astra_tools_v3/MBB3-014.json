@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5,
+    6
+   ],
+   "codes": [
+    "96372-59",
+    "96374"
+   ],
+   "overcharge_usd": 257.83,
+   "medicare_rate": null,
+   "explanation": "NCCI bundles 96372 into 96374 unless a distinct service justifies modifier 59. The patient describes only one IV steroid administration, with no separate IM or subcutaneous injection documented. The additional $257.83 injection charge is unsupported."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 9.73,
+   "explanation": "The self-pay chest X-ray interpretation charge of $64.78 is 6.66 times the 2027 Medicare physician facility rate of $9.73 for the professional component in Rutherford County, NC."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2540.68,
+  "physician_bill": null
+ }
+}

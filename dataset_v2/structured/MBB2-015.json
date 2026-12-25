@@ -1,0 +1,347 @@
+{
+ "payload": {
+  "case_id": "MBB2-015",
+  "hospital": {
+   "facility_id": "360055",
+   "facility_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+   "address": "1350 EAST MARKET STREET",
+   "city": "WARREN",
+   "state": "OH",
+   "zip_code": "44482",
+   "county": "TRUMBULL",
+   "telephone": "(330) 841-9011",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Casey Specimen",
+   "dob": "05/27/1992",
+   "address": "4419 Elm St, Warren, OH 44482",
+   "member_id": "KW251570087",
+   "group": "347887"
+  },
+  "account": "375336401",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "55-5543955",
+  "hospital_npi": "1064458211",
+  "setting_label": "Outpatient imaging",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-06",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 41.62,
+     "amount": 41.62,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-06",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 300.0,
+     "amount": 300.0,
+     "show_code": false,
+     "cdm": "417740"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-06",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 145.73,
+     "amount": 145.73,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-06",
+     "rev": "0402",
+     "code": "76700",
+     "mods": [],
+     "desc": "US ABDOMEN COMPLETE",
+     "units": 1,
+     "unit_price": 713.64,
+     "amount": 713.64,
+     "show_code": false,
+     "cdm": "638465"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-29",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -149.94
+    },
+    {
+     "date": "2026-10-29",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -864.39
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-05",
+   "due_date": "2026-11-30",
+   "show_fap_line": true,
+   "from": "2026-10-06",
+   "through": "2026-10-06",
+   "total_charges": 1200.99,
+   "balance": 186.66
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+     "network": "In-network",
+     "claim_no": "85196537660",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-06",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 41.62,
+       "discount": 27.47,
+       "allowed": 14.15,
+       "not_covered": 0.0,
+       "deductible": 14.15,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 14.15,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-06",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 300.0,
+       "discount": 198.0,
+       "allowed": 102.0,
+       "not_covered": 0.0,
+       "deductible": 102.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 102.0,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-06",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.73,
+       "discount": 96.18,
+       "allowed": 49.55,
+       "not_covered": 0.0,
+       "deductible": 49.55,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 49.55,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-06",
+       "code": "76700",
+       "rev": "0402",
+       "desc": "US ABDOMEN COMPLETE",
+       "billed": 713.64,
+       "discount": 542.74,
+       "allowed": 170.9,
+       "not_covered": 0.0,
+       "deductible": 4.3,
+       "copay": 0.0,
+       "coinsurance": 16.66,
+       "plan_paid": 149.94,
+       "you_owe": 20.96,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3830.0,
+      "oop_met": 3830.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4016.66
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1200.99,
+     "total_discount": 864.39,
+     "total_allowed": 336.6,
+     "total_not_covered": 0.0,
+     "total_deductible": 170.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 16.66,
+     "total_plan_paid": 149.94,
+     "total_you_owe": 186.66,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-06",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 41.62,
+       "discount": 27.47,
+       "allowed": 14.15,
+       "not_covered": 0.0,
+       "deductible": 14.15,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 14.15,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-06",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 300.0,
+       "discount": 198.0,
+       "allowed": 102.0,
+       "not_covered": 0.0,
+       "deductible": 102.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 102.0,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-06",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.73,
+       "discount": 96.18,
+       "allowed": 49.55,
+       "not_covered": 0.0,
+       "deductible": 49.55,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 49.55,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-06",
+       "code": "76700",
+       "rev": "0402",
+       "desc": "US ABDOMEN COMPLETE",
+       "billed": 713.64,
+       "discount": 542.74,
+       "allowed": 170.9,
+       "not_covered": 0.0,
+       "deductible": 4.3,
+       "copay": 0.0,
+       "coinsurance": 16.66,
+       "plan_paid": 149.94,
+       "you_owe": 20.96,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 186.66,
+     "correct_plan_paid": 149.94,
+     "processed": "2026-10-26"
+    }
+   ],
+   "processed": "2026-10-26",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Casey Specimen",
+    "dob": "05/27/1992",
+    "address": "4419 Elm St, Warren, OH 44482",
+    "member_id": "KW251570087",
+    "group": "347887"
+   }
+  }
+ ]
+}

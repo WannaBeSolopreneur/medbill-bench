@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-036",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 136.4,
+   "medicare_rate": null,
+   "explanation": "Line 004 bills a duplicate CBC w/ Auto Diff (CDM 666545 / CPT 85025) for $136.40 on 11/09/2026, identical to Line 003 with no offsetting credit."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 36.95,
+   "medicare_rate": null,
+   "explanation": "Line 006 bills 3 units of routine venipuncture (CPT 36415) at $36.95/unit ($110.85 total), exceeding the CMS outpatient hospital MUE limit of 2 units per day by 1 unit ($36.95)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2696.0,
+  "physician_bill": null
+ }
+}

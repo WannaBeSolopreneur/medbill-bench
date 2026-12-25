@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "CBC w/ auto diff (85025) is billed twice on the same date of service (lines 3 and 4) with no reversal."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency medicine provider at an in-network hospital balance-billed $171.53 above the $222.62 allowed amount, violating the No Surprises Act."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

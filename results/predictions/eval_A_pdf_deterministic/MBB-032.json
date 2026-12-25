@@ -1,0 +1,76 @@
+{
+  "bill_id": "MBB-032",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1427.0,
+      "estimated_overcharge": 250.0,
+      "explanation": "The bill states a total of $1,427.00, but the line totals add up to $1,177.00, a difference of $250.00.",
+      "rule_reference": "Arithmetic check: stated_total must equal the sum of line totals",
+      "math_scope": "bill_total",
+      "expected_amount": 1177.0,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "math_error"
+  ],
+  "total_estimated_overcharge": 250.0,
+  "extracted_bill": {
+    "bill_id": "MBB-032",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "100006",
+    "hospital_name": "ORLANDO HEALTH",
+    "state": "FL",
+    "zip_code": "32806",
+    "locality_name": null,
+    "pfs_setting": "facility",
+    "service_date": "2027-03-16",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 428.1,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1427.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, HIGH LEVEL",
+        "units": 1.0,
+        "unit_price": 360.0,
+        "line_total": 360.0,
+        "service_date": "2027-03-16"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 817.0,
+        "line_total": 817.0,
+        "service_date": "2027-03-16"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.011,
+    "parse_audit_seconds": 0.003,
+    "total_seconds": 0.014
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

@@ -1,0 +1,39 @@
+YUMA REGIONAL MEDICAL CENTER
+2400 South Avenue A, Yuma, AZ 85364              Tel (928) 336-7600
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 67-4844731   FL6 STMT COVERS PERIOD 10/24/2026 THRU 10/24/2026   FL3a PAT CNTL # 352641366
+FL57 CCN 030013   FL56 NPI 1823501576   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Skyler Specimen                                                   Statement date:   11/24/2026
+Address:             3953 Birch St, Yuma, AZ 85364                                     Account #:        352641366
+Date of birth:       05/22/1992                                                        Service dates:    10/24/2026 - 10/24/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/19/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0260    IV INFUSION THER 1ST HR                                  96365          10/24/2026   1           996.89      0.00
+02     0300    VENIPUNCTURE                                             36415          10/24/2026   1            34.81      0.00
+03     0301    BASIC METABOLIC PNL                                      80048          10/24/2026   1           157.97      0.00
+04     0450    ER VISIT LEVEL 5                                         99285-25       10/24/2026   1         1,707.50      0.00
+05     0636    SCORPION ANTIVENOM PER VIAL                              J0716-59       10/24/2026   2        11,494.16      0.00
+06     0636    SCORPION ANTIVENOM PER VIAL                              J0716          10/24/2026   3        17,241.24      0.00
+
+       0001    TOTAL CHARGES                                                                                 31,632.57      0.00
+
+TOTAL CHARGES                                                                                              31,632.57
+PAYMENTS AND ADJUSTMENTS
+     11/18/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                          10,904.49-
+     11/18/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                            20,228.08-
+
+
+PATIENT BALANCE DUE                                                                                         $500.00
+
+Questions about this bill? Call Patient Financial Services at (928) 336-7600, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

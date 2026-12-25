@@ -1,0 +1,88 @@
+{
+  "case_id": "MBB2-007",
+  "title": "Self-pay CT over GFE at proprietary hospital",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "good_faith_estimate",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450002",
+    "name": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+    "state": "TX",
+    "county": "EL PASO",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 39000,
+    "fpl_2026": 21640,
+    "fpl_pct": 180.2
+  },
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-007-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 457.33,
+      "medicare_rate": null,
+      "evidence": "Self-pay. The facility billed $457.33 more than its own Good Faith Estimate (threshold $400 per provider).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "gfe_overrun",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-007-T2",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "74177"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 356.43,
+      "evidence": "Self-pay. 74177 billed at 5.50x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-007-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income, but CMS lists the hospital as Proprietary, so IRS 501(r) does not apply.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 2386.37,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1929.04
+  },
+  "total_overcharge_usd": 457.33,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

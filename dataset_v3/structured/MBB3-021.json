@@ -1,0 +1,459 @@
+{
+ "payload": {
+  "case_id": "MBB3-021",
+  "hospital": {
+   "facility_id": "030013",
+   "facility_name": "YUMA REGIONAL MEDICAL CENTER",
+   "address": "2400 SOUTH AVENUE A",
+   "city": "YUMA",
+   "state": "AZ",
+   "zip_code": "85364",
+   "county": "YUMA",
+   "telephone": "(928) 336-7600",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Skyler Specimen",
+   "dob": "05/22/1992",
+   "address": "3953 Birch St, Yuma, AZ 85364",
+   "member_id": "KW242419948",
+   "group": "021929"
+  },
+  "account": "352641366",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "67-4844731",
+  "hospital_npi": "1823501576",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-24",
+     "rev": "0260",
+     "code": "96365",
+     "mods": [],
+     "desc": "IV INFUSION THER 1ST HR",
+     "units": 1,
+     "unit_price": 996.89,
+     "amount": 996.89,
+     "show_code": true,
+     "cdm": "975899"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-24",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 34.81,
+     "amount": 34.81,
+     "show_code": true,
+     "cdm": "811076"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-24",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 157.97,
+     "amount": 157.97,
+     "show_code": true,
+     "cdm": "403796"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-24",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 1707.5,
+     "amount": 1707.5,
+     "show_code": true,
+     "cdm": "589500"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-24",
+     "rev": "0636",
+     "code": "J0716",
+     "mods": [
+      "59"
+     ],
+     "desc": "SCORPION ANTIVENOM PER VIAL",
+     "units": 2,
+     "unit_price": 5747.08,
+     "amount": 11494.16,
+     "show_code": true,
+     "cdm": "829945"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-24",
+     "rev": "0636",
+     "code": "J0716",
+     "mods": [],
+     "desc": "SCORPION ANTIVENOM PER VIAL",
+     "units": 3,
+     "unit_price": 5747.08,
+     "amount": 17241.24,
+     "show_code": true,
+     "cdm": "829945"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-18",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -10904.49
+    },
+    {
+     "date": "2026-11-18",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -20228.08
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-24",
+   "due_date": "2026-12-19",
+   "show_fap_line": true,
+   "from": "2026-10-24",
+   "through": "2026-10-24",
+   "total_charges": 31632.57,
+   "balance": 500.0
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "YUMA REGIONAL MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "72667697661",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "96365",
+       "rev": "0260",
+       "desc": "IV INFUSION THER 1ST HR",
+       "billed": 996.89,
+       "discount": 584.0,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.58,
+       "plan_paid": 330.31,
+       "you_owe": 82.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 34.81,
+       "discount": 22.97,
+       "allowed": 11.84,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.37,
+       "plan_paid": 9.47,
+       "you_owe": 2.37,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-24",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 157.97,
+       "discount": 104.26,
+       "allowed": 53.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 10.74,
+       "plan_paid": 42.97,
+       "you_owe": 10.74,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-24",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1707.5,
+       "discount": 551.48,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-24",
+       "code": "J0716",
+       "rev": "0636",
+       "desc": "SCORPION ANTIVENOM PER VIAL",
+       "billed": 11494.16,
+       "discount": 7586.15,
+       "allowed": 3908.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 54.31,
+       "plan_paid": 3853.7,
+       "you_owe": 54.31,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-24",
+       "code": "J0716",
+       "rev": "0636",
+       "desc": "SCORPION ANTIVENOM PER VIAL",
+       "billed": 17241.24,
+       "discount": 11379.22,
+       "allowed": 5862.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 5862.02,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 6000.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 6500.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 31632.57,
+     "total_discount": 20228.08,
+     "total_allowed": 11404.49,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 150.0,
+     "total_plan_paid": 10904.49,
+     "total_you_owe": 500.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "96365",
+       "rev": "0260",
+       "desc": "IV INFUSION THER 1ST HR",
+       "billed": 996.89,
+       "discount": 584.0,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.58,
+       "plan_paid": 330.31,
+       "you_owe": 82.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 34.81,
+       "discount": 22.97,
+       "allowed": 11.84,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.37,
+       "plan_paid": 9.47,
+       "you_owe": 2.37,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-24",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 157.97,
+       "discount": 104.26,
+       "allowed": 53.71,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 10.74,
+       "plan_paid": 42.97,
+       "you_owe": 10.74,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-24",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1707.5,
+       "discount": 551.48,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 806.02,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-24",
+       "code": "J0716",
+       "rev": "0636",
+       "desc": "SCORPION ANTIVENOM PER VIAL",
+       "billed": 11494.16,
+       "discount": 7586.15,
+       "allowed": 3908.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 54.31,
+       "plan_paid": 3853.7,
+       "you_owe": 54.31,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-24",
+       "code": "J0716",
+       "rev": "0636",
+       "desc": "SCORPION ANTIVENOM PER VIAL",
+       "billed": 17241.24,
+       "discount": 11379.22,
+       "allowed": 5862.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 5862.02,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 500.0,
+     "correct_plan_paid": 10904.49,
+     "processed": "2026-11-15"
+    }
+   ],
+   "processed": "2026-11-15",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Skyler Specimen",
+    "dob": "05/22/1992",
+    "address": "3953 Birch St, Yuma, AZ 85364",
+    "member_id": "KW242419948",
+    "group": "021929"
+   }
+  }
+ ]
+}

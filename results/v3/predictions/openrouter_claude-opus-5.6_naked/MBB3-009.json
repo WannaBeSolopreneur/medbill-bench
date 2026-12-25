@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and St. Mary's Hospital in Decatur is a voluntary non-profit hospital subject to IRS 501(r). The 2026 poverty guideline for a household of 1 is $15,960, so 200% FPL is $31,920 and 400% is $63,840. Income of $31,925 is just above the free-care limit but within the 50% discount tier. The policy forgives 50% of the $2,316.13 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.06,
+  "physician_bill": 706.09
+ }
+}

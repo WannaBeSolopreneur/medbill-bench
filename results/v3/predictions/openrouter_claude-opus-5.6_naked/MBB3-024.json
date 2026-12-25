@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A Level 5 ER visit was billed for a 15-minute visit in which a tick was removed with tweezers and the skin was wiped. No tests, drugs, imaging or monitoring were billed. This fits a low-level visit (about 99281-99282), not 99285."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit subject to IRS 501(r). Household income of $58,000 for a family of 4 is about 176% of the 2026 poverty guideline ($33,000). That is below the default 200% FPL free-care limit, so the full balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

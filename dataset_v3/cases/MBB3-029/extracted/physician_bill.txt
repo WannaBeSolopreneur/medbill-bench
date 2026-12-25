@@ -1,0 +1,26 @@
+Emergency Physicians of Los Angeles PLLC
+367 Medical Pkwy Ste 365, Los Angeles, CA 90023 TIN 82-5055695 NPI 1977959952
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                                         2 PATIENT               Sawyer Mockford
+3 DOB                     08/06/1974                                       11c PLAN                SELF-PAY / UNINSURED
+32 SERVICE FACILITY       LOS ANGELES COMMUNITY HOSPITAL                   33 BILLING PROVIDER     Emergency Physicians of Los Angeles PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P4503834
+STATEMENT DATE            11/22/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/27/2026       23      99284              ER VISIT LEVEL 4                                  1     9952              $594.57
+
+28 TOTAL CHARGE                                                                                                             $594.57
+
+
+AMOUNT YOU OWE                                                                                                            $594.57
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

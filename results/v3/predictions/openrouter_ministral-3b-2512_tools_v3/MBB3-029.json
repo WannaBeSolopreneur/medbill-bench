@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96360"
+   ],
+   "overcharge_usd": 442.27,
+   "medicare_rate": 217.31,
+   "explanation": "IV hydration first hour billed at $659.58 vs. Medicare OPPS rate of $217.31 per unit (5x markup)"
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Emergency Medicine visit (Level 4) billed by an in-network facility to a self-pay patient. No Surprises Act does not apply to in-network providers, but the visit is an ER visit (Level 4) and should have been billed by the ER department, not the hospital\u2019s general ER line. This is a billing error, not a NSA violation."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2654.41,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,27 @@
+Emergency Physicians of Kerrville PLLC
+285 Medical Pkwy Ste 319, Kerrville, TX 78028 TIN 16-6839272 NPI 1105809729
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                                         2 PATIENT               Casey Synthetica
+3 DOB                     07/25/1972                                       11c PLAN                SELF-PAY / UNINSURED
+32 SERVICE FACILITY       PETERSON REGIONAL MEDICAL CENTER                 33 BILLING PROVIDER     Emergency Physicians of Kerrville PLLC
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P1152385
+STATEMENT DATE            11/22/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/27/2026       23      99284-25           ER VISIT LEVEL 4                                  1     9729               $630.71
+2       10/27/2026       23      12001              LAC REPAIR SIMPLE UP TO 2.5CM                     1     9729               $174.82
+
+28 TOTAL CHARGE                                                                                                              $805.53
+
+
+AMOUNT YOU OWE                                                                                                             $805.53
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                   Page 1
+

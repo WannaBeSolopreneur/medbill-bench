@@ -1,0 +1,34 @@
+UNITY MEDICAL CENTER
+481 Interstate Drive, Manchester, TN 37355                Tel (931) 728-6354
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Parker Examplar                                                   Statement date:   12/06/2026
+Address:             6874 Cedar St, Manchester, TN 37355                               Account #:        323028108
+Date of birth:       04/02/1964                                                        Service dates:    11/06/2026 - 11/06/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/31/2026
+
+LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001   11/06/2026      747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,958.76
+002   11/06/2026      837705         0301    HC BASIC METABOLIC PNL                                       1              165.54
+003   11/06/2026      204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                 1              627.08
+004   11/06/2026      417740         0301    HC COMPREHENSIVE METABOLIC PNL                               1              271.12
+005   11/06/2026      461356         0636    HC ONDANSETRON 4MG INJ                                       1               44.58
+006   11/06/2026      461356         0636    HC ONDANSETRON 4MG INJ                                       1               44.58
+007   11/06/2026      468161         0300    HC VENIPUNCTURE                                              1               34.30
+008   11/06/2026      461356         0636    HC CREDIT/REVERSAL ONDANSETRON 4MG I                        -1              -44.58
+
+TOTAL CHARGES                                                                                                        3,101.38
+
+
+PATIENT BALANCE DUE                                                                                                $3,101.38
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (931) 728-6354, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

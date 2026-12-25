@@ -1,0 +1,40 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73560"
+   ],
+   "overcharge_usd": 287.42,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 improperly bypasses the NCCI edit between 73562 and 73560. Both X-rays were of the same right knee during one session, with no documented distinct service."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "73562",
+    "73560",
+    "99283"
+   ],
+   "overcharge_usd": 309.46,
+   "medicare_rate": null,
+   "explanation": "The $5,000 in-network out-of-pocket maximum was already met before this statement. The insurer incorrectly assigned $59.46 in coinsurance and a $250.00 ER copay. Correct patient responsibility is $0.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

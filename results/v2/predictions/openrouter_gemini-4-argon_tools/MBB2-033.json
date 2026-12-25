@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "0710"
+   ],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Line 6 bills a second 'RECOVERY RM 1ST HR' (rev code 0710) for $939.63 on the same date of service as line 5 with no reversal."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "Keystone Anesthesia Group is an out-of-network ancillary provider (anesthesiology) at an in-network hospital (Baylor University Medical Center). Under the No Surprises Act, patient cost sharing is limited to the in-network rate (20% coinsurance on the $885.06 allowed amount = $177.01), rather than the $2,072.08 billed ($1,895.07 overcharge)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

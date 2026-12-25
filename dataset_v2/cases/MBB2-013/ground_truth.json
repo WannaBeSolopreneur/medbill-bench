@@ -1,0 +1,97 @@
+{
+  "case_id": "MBB2-013",
+  "title": "Revised EOB ignored + CBC unbundling",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "insurer_eob_revised",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450021",
+    "name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "state": "TX",
+    "county": "DALLAS",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "DALLAS",
+    "mac": "04412",
+    "number": "11"
+  },
+  "coverage": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-013-T1",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 665.37,
+      "medicare_rate": null,
+      "evidence": "The revised EOB covers the CT and lowers the patient amount. The hospital statement still reflects the first EOB, which denied the CT as PR-204.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-013-T2",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 7
+        }
+      ],
+      "codes": [
+        "85025",
+        "85027"
+      ],
+      "overcharge_usd": 102.15,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 85025/85027, modifier indicator 1, no modifier, one blood draw. The count without differential is included in the count with differential.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-013-H1",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 9
+        }
+      ],
+      "description": "Chargemaster price is 54.3x Medicare, but the patient is insured in network, so the plan's allowed amount applies (CO-45).",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 824.61,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 155.77
+  },
+  "total_overcharge_usd": 767.52,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

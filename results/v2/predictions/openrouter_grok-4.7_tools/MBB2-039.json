@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    1
+   ],
+   "codes": [
+    "11102",
+    "11300"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null,
+   "explanation": "11102-59 is column-2 to 11300 (modifier indicator 1). Patient had one arm lesion shaved in one session, so modifier 59 does not support a separate site or session."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5,
+    4
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null,
+   "explanation": "88305 surgical pathology is charged twice for the single specimen, with the 10/26 line a later posting and no reversing credit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83,
+  "physician_bill": null
+ }
+}

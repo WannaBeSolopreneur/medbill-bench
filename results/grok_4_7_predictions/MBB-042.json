@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-042",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Carle BroMenn Medical Center is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay GFE $669.91 vs stated total $1,129.00; difference $459.09 >= $400.",
+      "stated_total": 1129.0,
+      "good_faith_estimate": 669.91,
+      "difference": 459.09
+    }
+  ]
+}

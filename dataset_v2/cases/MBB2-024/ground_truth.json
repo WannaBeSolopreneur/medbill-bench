@@ -1,0 +1,96 @@
+{
+  "case_id": "MBB2-024",
+  "title": "Ankle X-ray 59 abuse + CO-97 billed to patient",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360008",
+    "name": "SOUTHERN OHIO MEDICAL CENTER",
+    "state": "OH",
+    "county": "SCIOTO",
+    "ownership": "Voluntary non-profit - Other",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-024-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "73610",
+        "73600"
+      ],
+      "overcharge_usd": 400.66,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 73610/73600, modifier indicator 1. Both lines are the right ankle in one visit, so 59 has no separate site or session.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-024-T2",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 245.47,
+      "medicare_rate": null,
+      "evidence": "The EOB denied the injection fee as CO-97 (contractual, bundled). CO amounts cannot be billed to the patient, but the hospital left it on the balance.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-024-H1",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "description": "Chargemaster price is 55.7x Medicare, but the patient is insured in network, so the plan's allowed amount applies (CO-45).",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 498.52,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 206.37
+  },
+  "total_overcharge_usd": 646.13,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

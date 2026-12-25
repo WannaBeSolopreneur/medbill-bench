@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null,
+   "explanation": "The hospitalist is out of network, but the care was part of an emergency visit at an in-network hospital. Hospitalist services are ancillary, so the form signed on a tablet at 9:40 PM the same day cannot waive No Surprises Act protection. In-network cost sharing on the $212.52 allowed amount is $58.20 remaining deductible plus 20% of $154.32 ($30.86), or $89.06. The bill asks for $330.01, which is $240.95 too much."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

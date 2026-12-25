@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed a Level 4 emergency visit for uncomplicated contact dermatitis treated with topical hydrocortisone. The brief examination and minimal treatment, without testing or additional procedures, do not support this level."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55,
+   "medicare_rate": null,
+   "explanation": "The physician billed two units of 99283 for one emergency visit, exceeding the practitioner MUE of one unit per date of service. The excess unit was billed at $190.55."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": 108.69
+ }
+}

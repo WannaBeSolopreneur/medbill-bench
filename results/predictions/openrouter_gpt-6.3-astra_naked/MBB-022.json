@@ -1,0 +1,20 @@
+{
+  "bill_id": "MBB-022",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99284",
+        "12002"
+      ],
+      "expected_medicare_rate": 0.0,
+      "billed_amount": 1382.0,
+      "estimated_overcharge": 1382.0,
+      "explanation": "The emergency department E/M service (99284) is billed alongside simple wound repair (12002) without modifier 25 to establish a significant, separately identifiable E/M service beyond the evaluation inherent in the repair."
+    }
+  ]
+}

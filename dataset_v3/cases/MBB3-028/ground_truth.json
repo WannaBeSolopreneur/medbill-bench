@@ -1,0 +1,90 @@
+{
+  "case_id": "MBB3-028",
+  "title": "EKG read priced with the wrong Medicare rate",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-25",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440008",
+    "name": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+    "printed_name": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+    "city": "LEXINGTON",
+    "state": "TN",
+    "county": "HENDERSON",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": "self_pay",
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-028-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "93000"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 8.01,
+      "evidence": "Self-pay. 93000 billed at 6.59x the 2027 PFS facility rate for TENNESSEE. 93000 has no modifier 26 row, so the read-only code 93010 sets the rate.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "medicare_locality": "TENNESSEE",
+      "medicare_rate_basis": "pfs",
+      "harness_failure_mode": [
+        "HB06"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-028-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        },
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "The hospital billed the tracing. The doctor's line has modifier 26, so it is the read only.",
+      "harness_failure_mode": [],
+      "document": "physician_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB06"
+  ],
+  "billed_balances": {
+    "hospital_bill": 1412.05,
+    "physician_bill": 287.67
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1412.05,
+    "physician_bill": 287.67
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

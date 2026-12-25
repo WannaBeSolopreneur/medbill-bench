@@ -1,0 +1,37 @@
+Riverside Methodist Hospital
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $31.17                                    12/06/2026                        983406225                 11/11/2026
+    Guarantor: Jordan Demoray      Coverage on file: Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+
+
+Visit details
+Outpatient laboratory visit | 10/12/2026 - 10/12/2026 | Columbus, OH
+
+#     Date            Description                                                                          Qty             Amount
+1     10/12/2026      Comprehensive Metabolic PNL                                                            1             $279.92
+2     10/12/2026      Venipuncture                                                                           1              $39.92
+3     10/12/2026      CBC W/ Auto Diff                                                                       1             $138.73
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $458.57
+Payments, adjustments and credits
+    11/04/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                          -$124.74
+    11/04/2026       CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                            -$302.66
+
+
+PATIENT BALANCE DUE                                                                                                        $31.17
+
+Questions about this bill? Call Patient Financial Services at (614) 566-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                           Page 1
+

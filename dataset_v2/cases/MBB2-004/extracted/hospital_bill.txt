@@ -1,0 +1,39 @@
+Riverside Methodist Hospital
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $1,042.78                                 12/14/2026                        989106819                 11/19/2026
+    Guarantor: Logan Fictora     Coverage on file: Aetrium Health - Aetrium Open Access PPO 3000
+
+
+Visit details
+Outpatient procedure visit | 10/20/2026 - 10/20/2026 | Columbus, OH
+
+#     Date            Description                                                                          Qty                Amount
+1     10/20/2026      Recovery RM 1ST HR                                                                     1                $635.24
+2     10/20/2026      Surg Path Tissue Exam LVL IV                                                           1                $211.83
+3     10/20/2026      Colon Scope With Biopsy                                                                1               $4,333.21
+4     10/20/2026      Colonoscopy Diagnostic                                                                 1               $3,008.11
+5     10/20/2026      Propofol 200MG Vial                                                                    1                  $90.71
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $8,279.10
+Payments, adjustments and credits
+    11/06/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                      -$2,433.18
+    11/06/2026       CONTRACTUAL ADJ - AETRIUM HEALTH                                                                        -$4,803.14
+
+
+PATIENT BALANCE DUE                                                                                                        $1,042.78
+
+Questions about this bill? Call Patient Financial Services at (614) 566-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+

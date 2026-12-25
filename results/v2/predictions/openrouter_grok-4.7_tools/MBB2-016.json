@@ -1,0 +1,60 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11,
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "Same CT head (CDM 204914, $479.56) is charged twice. Line 11 is a 11/03 late posting of the single 11/02 scan; the patient went home that afternoon and there is no reversal."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "Self-pay ER level 4 is billed at $2,467.64 versus the OPPS Addendum B rate of $426.30 per unit (about 5.8x Medicare)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "codes": [
+    "99284",
+    "70450"
+   ],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at voluntary non-profit Riverside Methodist Hospital. Household of 1 with income $22,000 is 137.8% of the 2026 FPL ($15,960), at or below 200% FPL, so the $3,735.80 printed balance qualifies for free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

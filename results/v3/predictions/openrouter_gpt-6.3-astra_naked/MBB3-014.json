@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 257.83,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 improperly separates the IM/subcutaneous injection from the IV push on line 6. The patient describes only one steroid administration through the IV, with no separate injection."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 9.53,
+   "explanation": "The $64.78 self-pay charge for the chest X-ray interpretation exceeds five times the Medicare professional-component rate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2540.68,
+  "physician_bill": null
+ }
+}

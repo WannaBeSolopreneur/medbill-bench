@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    1
+   ],
+   "codes": [
+    "11102",
+    "11300"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null,
+   "explanation": "CPT 11102 (tangential skin biopsy) is bundled into CPT 11300 (shaving of epidermal/dermal lesion) under NCCI PTP edits when performed on the same lesion. The patient had only a single raised spot on the left upper arm removed, so appending modifier 59 to bypass the edit on line 2 is improper."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5,
+    4
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null,
+   "explanation": "Surgical pathology examination (CPT 88305) is billed twice\u2014once on the visit date (10/23/2026, line 4) and again as a late posting (10/26/2026, line 5) with no reversal, even though only one skin lesion specimen was removed and sent to the lab."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83,
+  "physician_bill": null
+ }
+}

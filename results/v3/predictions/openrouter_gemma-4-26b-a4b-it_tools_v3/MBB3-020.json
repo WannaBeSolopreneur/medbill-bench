@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "80053",
+    "76705",
+    "99284",
+    "36415"
+   ],
+   "overcharge_usd": 54.0,
+   "explanation": "The hospital bill shows a patient balance due of $654.00, but after the secondary insurer (Harborline) paid $594.00 of the remaining $654.00, the patient should only owe $60.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 60.0,
+  "physician_bill": null
+ }
+}

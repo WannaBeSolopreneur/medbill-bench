@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "93005"
+   ],
+   "overcharge_usd": 245.17,
+   "explanation": "The hospital bills the full EKG tracing (93005), while the physician bills the professional component (93000-26). The hospital charge is a duplicate of the professional component/read."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1166.96,
+  "physician_bill": 287.67
+ }
+}

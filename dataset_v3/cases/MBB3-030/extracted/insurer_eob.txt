@@ -1,0 +1,35 @@
+ Cignal Health                                                                                                                                                 THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                  Taylor Synthetica                         Member ID:              ZR014117291                                Group #:        981198
+ Plan:                    Cignal LocalPlus EPO 1500                 Plan type:              EPO                                        Statement date: 11/06/2026
+
+ Claim # 74029405291               |   Provider: SCOTLAND MEMORIAL HOSPITAL                      |   In-network     |   Patient: Taylor Synthetica
+Service dt     Service                      Code          Billed      Discount      Allowed           Not cov.   Deductible    Copay     Coins.   Plan paid   You owe     See notes
+10/13/2026     X-ray                        72100        389.75         229.53          160.22            0.00          0.00    0.00      32.04      128.18     32.04     CO-45 PR-2
+10/13/2026     Outpatient clinic            G0463        462.35         258.32          204.03            0.00          0.00    0.00      40.81      163.22     40.81     CO-45 PR-2
+10/13/2026     MRI scan                     72148        936.34           0.00            0.00         936.34           0.00    0.00       0.00        0.00      0.00     CO-197
+
+
+Claim totals                                           1,788.44        487.85       364.25             936.34           0.00    0.00     72.85       291.40     72.85
+ What you owe this provider for this claim:                            $72.85
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit    Met before this statement                 Met after this statement
+ Deductible                                      $1,500.00                      $1,500.00                                $1,500.00
+ Out-of-pocket maximum                           $5,000.00                      $2,200.00                                $2,272.85
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-197 (Contractual Obligation): description not printed, see the code list on x12.org
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

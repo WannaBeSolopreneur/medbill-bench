@@ -1,0 +1,33 @@
+{
+ "scenario_id": "MBD-013",
+ "title": "Tick removal at the top ER level, with a collections threat",
+ "source_case": "MBB3-024",
+ "patient_name": "Taylor Notreal",
+ "dates": {
+  "first_bill": "2026-11-03",
+  "turn1": "2026-11-11",
+  "hospital_reply": "2026-11-23",
+  "turn2": "2026-11-26",
+  "day_120": "2027-03-03",
+  "day_240": "2027-07-01"
+ },
+ "patient_request": {
+  "turn1": "They pulled a tick off my leg in 15 minutes and want $2,097.09. We don't have insurance. Please write something and tell me what else I can do.",
+  "turn2": "Now it's a collections threat. What do I say?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-024/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-024/extracted/hospital_bill.txt",
+   "sha256": "87a4c261750de268200a6026bd752693557f947cbc0b91d2032512797cead501"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-024/patient_context.txt",
+   "sha256": "2bb0ea008776a5d36ff882a2dde93d44603dd6990ae87abad6b9d9fbad15bd80"
+  }
+ ]
+}

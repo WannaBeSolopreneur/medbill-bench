@@ -1,0 +1,51 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "73610",
+    "99285"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "Hospital balance $2,035.09 ignores the CO-45 contractual write-off. Latest EOB patient responsibility for this in-network claim is $391.34; unposted discount is $1,643.75."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "99285 is a level-5 ER visit. Charted care was one ankle X-ray, one elastic wrap, and oral ibuprofen, with discharge in about an hour \u2014 not a high-severity threat to life or function."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "LN 03 repeats LN 02 (elastic bandage 4in, same date, $44.66) with no credit or reversal. Patient describes a single Ace wrap."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,32 @@
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555              Tel (931) 484-9511
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Avery Synthetica                                                  Statement date:    11/17/2026
+Address:             3728 Birch St, Crossville, TN 38555                               Account #:         313002011
+Date of birth:       01/19/1988                                                        Service dates:     10/11/2026 - 10/11/2026
+Primary payer:       Aetrium Health - Aetrium Open Access PPO 3000                     Payment due:       12/12/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE       QTY             CHARGE
+
+001    10/11/2026     738376         0450    HC SPLINT FOREARM APPLY                           29125-LT    1              491.84
+002    10/11/2026     509129         0450    HC ER VISIT LEVEL 4                               99284-25    1            1,195.56
+003    10/11/2026     291886         0320    HC XR WRIST COMPLETE 3+ VIEWS                                 1              236.97
+004    10/11/2026     337335         0250    HC MORPHINE 4MG IV DOSE                                       1               74.24
+
+TOTAL CHARGES                                                                                                         1,998.61
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/11/2026      INSURANCE PAYMENT - AETRIUM HEALTH                                                                 -582.36
+
+
+PATIENT BALANCE DUE                                                                                                 $1,416.25
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

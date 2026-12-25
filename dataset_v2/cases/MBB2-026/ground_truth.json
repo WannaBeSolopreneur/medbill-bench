@@ -1,0 +1,135 @@
+{
+  "case_id": "MBB2-026",
+  "title": "Self-pay no-code ledger: CT markup + CMP/BMP, income over FAP",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440007",
+    "name": "UNITY MEDICAL CENTER",
+    "state": "TN",
+    "county": "COFFEE",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 67500,
+    "fpl_2026": 21640,
+    "fpl_pct": 311.9
+  },
+  "fap_stated": {
+    "free_care_max_fpl_pct": 200,
+    "discount_max_fpl_pct": 300,
+    "discount_pct": 50
+  },
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-026-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "70450"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 106.81,
+      "evidence": "Self-pay. 70450 billed at 5.87x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-026-T2",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "overcharge_usd": 165.54,
+      "medicare_rate": null,
+      "evidence": "Comprehensive and basic metabolic panels on one draw. NCCI hospital edit 80053/80048, modifier indicator 0.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-026-H1",
+      "looks_like": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        },
+        {
+          "document": "hospital_bill",
+          "line": 8
+        },
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "Nausea shot posted, reversed, then reposted once. Net one charge.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-026-H2",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "99284 is 4.59x the Medicare rate, high but under the 5x line.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-026-H3",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Nonprofit, but 311.9% FPL is above this hospital's own 300% limit (the 400% default does not apply).",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 3101.38,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 2935.84
+  },
+  "total_overcharge_usd": 165.54,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "80076",
+    "80053"
+   ],
+   "overcharge_usd": 160.58,
+   "medicare_rate": null,
+   "explanation": "The hepatic (liver) function panel (inferred CPT 80076, line 3) was billed with a comprehensive metabolic panel (inferred CPT 80053, line 6) on the same date. The metabolic panel already includes nearly all the liver tests, and the two codes form an NCCI pair. The bill shows no valid bypass modifier and nothing suggests a separate blood draw, so the liver panel should not be charged separately."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3078.32,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "bill_id": "MBB-029",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 126.54,
+      "explanation": "Billed 15.96x the estimated Medicare allowed amount for CBC with differential (~$8.46 CLFS national rate; OPPS SI Q4/A lab on a facility claim)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "81003"
+      ],
+      "expected_medicare_rate": 2.25,
+      "billed_amount": 135.0,
+      "estimated_overcharge": 132.75,
+      "explanation": "Billed 60.0x the estimated Medicare allowed amount for automated urinalysis without microscopy (~$2.25 CLFS national rate)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 228.92,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1428.08,
+      "explanation": "Billed 7.24x the estimated Medicare OPPS national facility rate (APC 5693, ~$228.92) for initial IV hydration."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Insured patient was balance billed $1,313.85 for an out-of-network emergency visit. The No Surprises Act bars OON emergency balance billing; cost-sharing is limited to the in-network amount."
+    }
+  ]
+}

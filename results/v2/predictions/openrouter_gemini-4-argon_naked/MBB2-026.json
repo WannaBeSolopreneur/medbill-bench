@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-026",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "80048",
+    "80053"
+   ],
+   "overcharge_usd": 165.54,
+   "medicare_rate": null,
+   "explanation": "Basic Metabolic Panel (CPT 80048, line 2) is a mutually exclusive component of Comprehensive Metabolic Panel (CPT 80053, line 4) under NCCI PTP edits and cannot be billed separately on the same date of service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2935.84,
+  "physician_bill": null
+ }
+}

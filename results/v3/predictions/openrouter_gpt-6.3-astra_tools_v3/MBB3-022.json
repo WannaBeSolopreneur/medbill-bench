@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "The out-of-network hospital provided emergency care protected by the No Surprises Act. The deductible was already met, so the patient owes only 30% in-network coinsurance on the $1,164.74 allowed amount, totaling $349.42. The hospital billed $1,416.25, exceeding the permitted amount by $1,066.83."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

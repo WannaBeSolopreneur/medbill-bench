@@ -1,0 +1,53 @@
+{
+ "case_id": "MBB3-011",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "codes": [
+    "97110",
+    "97161",
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": 95.21,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient owes $95.21, which matches the bill balance. The insurance paid $222.15 and a contractual adjustment of $616.06."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "codes": [
+    "97110",
+    "97161",
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the patient has met their deductible and coinsurance. The patient's share is calculated correctly."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

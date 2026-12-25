@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-026",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "80048",
+    "80053"
+   ],
+   "overcharge_usd": 165.54,
+   "medicare_rate": null,
+   "explanation": "The basic metabolic panel (80048, line 2) is a column-2 code to the comprehensive metabolic panel (80053, line 4) on the same date. The NCCI modifier indicator is 0, so the two can never be billed together. Line 2 should be removed."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 106.81,
+   "explanation": "Self-pay CT head without contrast is billed at $627.08 against an OPPS rate of $106.81, about 5.9x Medicare."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2935.84,
+  "physician_bill": null
+ }
+}

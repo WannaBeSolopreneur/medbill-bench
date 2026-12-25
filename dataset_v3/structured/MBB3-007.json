@@ -1,0 +1,126 @@
+{
+ "payload": {
+  "case_id": "MBB3-007",
+  "hospital": {
+   "facility_id": "450388",
+   "facility_name": "METHODIST HOSPITAL",
+   "address": "7700 FLOYD CURL DR",
+   "city": "SAN ANTONIO",
+   "state": "TX",
+   "zip_code": "78229",
+   "county": "BEXAR",
+   "telephone": "(210) 575-4000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Casey Placeholt",
+   "dob": "11/26/1976",
+   "address": "8637 Cedar St, San Antonio, TX 78229",
+   "member_id": "MB504929695",
+   "group": "133268"
+  },
+  "account": "351563591",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "14-7641519",
+  "hospital_npi": "1579347443",
+  "setting_label": "Outpatient procedure",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-20",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "PROPOFOL 200MG VIAL",
+     "units": 1,
+     "unit_price": 191.83,
+     "amount": 191.83,
+     "show_code": false,
+     "cdm": "735621"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-20",
+     "rev": "0750",
+     "code": "45380",
+     "mods": [],
+     "desc": "COLON SCOPE WITH BIOPSY",
+     "units": 1,
+     "unit_price": 5844.2,
+     "amount": 5844.2,
+     "show_code": true,
+     "cdm": "447108"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-20",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 218.84,
+     "amount": 218.84,
+     "show_code": false,
+     "cdm": "395919"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-20",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 30.14,
+     "amount": 120.56,
+     "show_code": false,
+     "cdm": "209814"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-20",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 589.75,
+     "amount": 589.75,
+     "show_code": false,
+     "cdm": "816889"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-10-20",
+     "desc": "UNINSURED DISCOUNT 15%",
+     "amount": -1044.78
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-20",
+   "through": "2026-10-20",
+   "total_charges": 6965.18,
+   "balance": 5920.4
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

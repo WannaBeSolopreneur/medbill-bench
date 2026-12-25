@@ -1,0 +1,61 @@
+{
+  "case_id": "MBB2-018",
+  "title": "CLEAN: valid OON surgeon consent",
+  "is_clean_control": true,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "consent_form",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440007",
+    "name": "UNITY MEDICAL CENTER",
+    "state": "TN",
+    "county": "COFFEE",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-018-H1",
+      "looks_like": "nsa_violation",
+      "line_refs": [],
+      "description": "Valid notice and consent: elective, non-ancillary OON surgeon, separate form signed 8 days ahead with an estimate. Balance billing is allowed.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-018-H2",
+      "looks_like": "eob_balance_billing",
+      "line_refs": [],
+      "description": "Doctor balance matches the EOB out-of-network amount the patient agreed to.",
+      "document": "physician_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 1663.43,
+    "physician_bill": 3628.41
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1663.43,
+    "physician_bill": 3628.41
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

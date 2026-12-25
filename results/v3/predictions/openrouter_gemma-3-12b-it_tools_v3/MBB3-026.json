@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "0611",
+    "0250"
+   ],
+   "overcharge_usd": 367.81,
+   "medicare_rate": null,
+   "explanation": "The hospital bill is for a self-pay patient. The MRI (0611) is billed at $1411.55, which is more than 5x the Medicare rate of $250.00. The sedative (0250) is billed at $86.56, which is more than 5x the Medicare rate of $17.00."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "0611",
+    "0250"
+   ],
+   "overcharge_usd": 1043.56,
+   "medicare_rate": null,
+   "explanation": "The patient is self-pay and the bill is $400 over the Good Faith Estimate of $1043.56."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56
+ }
+}

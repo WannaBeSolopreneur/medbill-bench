@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "Emergency room visit at an out-of-network hospital (Cumberland Medical Center) is protected by the federal No Surprises Act. The patient cannot be balance-billed ($833.87 PR-45) or charged out-of-network 50% coinsurance ($582.38); cost sharing is limited to the in-network 30% coinsurance on the $1,164.74 allowed amount ($349.42 total, as the $3,000 deductible was already met), resulting in a $1,066.83 overcharge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

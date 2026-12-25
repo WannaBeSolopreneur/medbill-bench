@@ -1,0 +1,128 @@
+{
+  "bill_id": "MBB-045",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "96375"
+      ],
+      "expected_medicare_rate": 47.84,
+      "billed_amount": 275.0,
+      "estimated_overcharge": 227.16,
+      "explanation": "Line 5 bills $275.00 for 1 unit(s) of 96375, which is $275.00 per unit. The Medicare allowed amount is $47.84 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 5.75x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5691",
+      "billed_per_unit": 275.0,
+      "markup_multiple": 5.75,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2714.0,
+      "estimated_overcharge": 1548.6,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup",
+    "nsa_gfe_violation"
+  ],
+  "total_estimated_overcharge": 1775.76,
+  "extracted_bill": {
+    "bill_id": "MBB-045",
+    "bill_type": "ub04",
+    "hospital_facility_id": "030087",
+    "hospital_name": "HONORHEALTH SCOTTSDALE SHEA MEDICAL CENTER",
+    "state": "AZ",
+    "zip_code": "85260",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-06",
+    "patient_insurance_status": "insured_out_of_network_er",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1548.6,
+    "out_of_network_balance_billed": true,
+    "stated_total": 2714.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, HIGH LEVEL",
+        "units": 1.0,
+        "unit_price": 1576.0,
+        "line_total": 1576.0,
+        "service_date": "2027-02-06"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0350",
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 655.0,
+        "line_total": 655.0,
+        "service_date": "2027-02-06"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifier": null,
+        "description": "COMPREHENSIVE METABOLIC BLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 48.0,
+        "line_total": 48.0,
+        "service_date": "2027-02-06"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": "84484",
+        "modifier": null,
+        "description": "TROPONIN HEART ENZYME BLOOD TEST",
+        "units": 1.0,
+        "unit_price": 160.0,
+        "line_total": 160.0,
+        "service_date": "2027-02-06"
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifier": null,
+        "description": "IV PUSH OF AN ADDITIONAL DRUG",
+        "units": 1.0,
+        "unit_price": 275.0,
+        "line_total": 275.0,
+        "service_date": "2027-02-06"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.032,
+    "total_seconds": 0.044
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

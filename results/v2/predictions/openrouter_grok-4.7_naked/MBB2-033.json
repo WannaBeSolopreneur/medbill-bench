@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-033",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [],
+   "overcharge_usd": 939.63,
+   "medicare_rate": null,
+   "explanation": "Recovery room first hour is posted twice (LN 05 and LN 06) at the same charge with no credit or reversal; LN 06 is the extra line."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "01400"
+   ],
+   "overcharge_usd": 1895.07,
+   "medicare_rate": null,
+   "explanation": "OON anesthesiologist at in-network Baylor billed $2,072.08 (40% coinsurance plus amount above the $885.06 allowed). Ancillary anesthesia cannot be balance billed; in-network share is 20% of allowed, $177.01."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1240.21,
+  "physician_bill": 177.01
+ }
+}

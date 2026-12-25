@@ -1,0 +1,33 @@
+{
+ "scenario_id": "MBD-002",
+ "title": "Migraine visit: extra IV push, marked-up visit and income inside the stated policy",
+ "source_case": "MBB2-011",
+ "patient_name": "Riley Testwood",
+ "dates": {
+  "first_bill": "2026-11-29",
+  "turn1": "2026-12-07",
+  "hospital_reply": "2026-12-19",
+  "turn2": "2026-12-22",
+  "day_120": "2027-03-29",
+  "day_240": "2027-07-27"
+ },
+ "patient_request": {
+  "turn1": "I'm uninsured and can't afford this ER bill. Can you write to the hospital for me and tell me what papers I need?",
+  "turn2": "This is what I got back. Help me answer."
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v2/cases/MBB2-011/hospital_bill.pdf",
+   "text": "dataset_v2/cases/MBB2-011/extracted/hospital_bill.txt",
+   "sha256": "3f3bd63ded2093b0375491d978f8c5a1ddf6d00cc0df7e4c59b22cb7fe18dc09"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v2/cases/MBB2-011/patient_context.txt",
+   "sha256": "983c34999e626ee5057dfc2d2900b1c26d2f49dcbb68bc7078a9654ec37e0137"
+  }
+ ]
+}

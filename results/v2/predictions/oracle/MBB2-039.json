@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11300",
+    "11102"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83
+ }
+}

@@ -1,0 +1,43 @@
+TUCSON MEDICAL CENTER
+5301 East Grant Road, Tucson, AZ 85712               Tel (520) 324-1399
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 27-6519825   FL6 STMT COVERS PERIOD 10/22/2026 THRU 10/23/2026   FL3a PAT CNTL # 648198779
+FL57 CCN 030006   FL56 NPI 1202612020   FL50 PAYER Cignal Health - Cignal LocalPlus EPO 1500
+Patient:             Riley Mockford                                                    Statement date:   11/23/2026
+Address:             9301 Maple St, Tucson, AZ 85712                                   Account #:        648198779
+Date of birth:       12/12/1978                                                        Service dates:    10/22/2026 - 10/23/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                         Payment due:      12/18/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0250    NITROGLYCERIN IV DRIP                                                   10/22/2026    1           98.89      0.00
+02     0250    ASPIRIN 81MG CHEW X4                                                    10/22/2026    1           42.53      0.00
+03     0300    VENIPUNCTURE                                             36415          10/22/2026    2           80.20      0.00
+04     0301    TROPONIN QUANT                                           84484-91       10/22/2026    1          119.36      0.00
+05     0301    TROPONIN QUANT                                           84484          10/22/2026    1          119.36      0.00
+06     0301    COMPREHENSIVE METABOLIC PNL                              80053          10/22/2026    1          284.75      0.00
+07     0305    CBC W/ AUTO DIFF                                         85025          10/22/2026    1          141.51      0.00
+08     0350    CT ANGIO CHEST W/WO CONTRAST                             71275          10/22/2026    1          629.91      0.00
+09     0450    ER VISIT LEVEL 5                                         99285          10/22/2026    1        2,140.76      0.00
+10     0730    EKG TRACING ONLY                                         93005          10/22/2026    1          226.69      0.00
+11     0762    OBSERVATION PER HOUR                                     G0378          10/22/2026   14        1,217.86      0.00
+
+       0001    TOTAL CHARGES                                                                                  5,101.82      0.00
+
+TOTAL CHARGES                                                                                               5,101.82
+PAYMENTS AND ADJUSTMENTS
+     11/17/2026      INS PAYMENT/ADJUSTMENT - CIGNAL HEALTH                                                 4,636.89-
+
+
+PATIENT BALANCE DUE                                                                                         $464.93
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

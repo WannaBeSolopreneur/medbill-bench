@@ -1,0 +1,55 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "99283",
+        "29125"
+      ],
+      "explanation": "ED visit 99283 billed with splint application 29125 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "80053"
+      ],
+      "expected_medicare_rate": 10.56,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 99.44,
+      "explanation": "Line 4 80053 billed $110.00 (1 unit(s)), 10.42x the Medicare OPPS facility allowed amount of $10.56 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "explanation": "CMP 80053 and BMP 80048 billed together without a bypass modifier; 80048 is bundled into 80053."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "80048"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 56.54,
+      "explanation": "Line 5 80048 billed $65.00 (1 unit(s)), 7.68x the Medicare OPPS facility allowed amount of $8.46 per unit."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "Two units of initial IV push were billed for one encounter, exceeding the outpatient hospital MUE of one unit. The second medication does not justify another initial IV push charge."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "Southern Ohio Medical Center is a voluntary nonprofit hospital. Household income of $67,500 for three people is approximately 247.1% of the 2026 federal poverty guideline of $27,320, qualifying for free care under the hospital's stated 250% threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

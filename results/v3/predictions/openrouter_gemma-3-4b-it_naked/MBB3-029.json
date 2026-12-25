@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 594.57,
+   "medicare_rate": null,
+   "explanation": "The ER visit was billed as Level 4, but the patient's statement indicates a 4-hour visit.  Given the patient's income ($29,000/year), they are likely eligible for financial assistance. The physician bill is out-of-network, and the patient's statement indicates they are uninsured. The bill exceeds the reasonable charge for an ER visit, and the patient's income is below the threshold for significant financial hardship.  The patient's statement does not indicate any prior notice or consent for out-of-network services."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 594.57,
+   "medicare_rate": null,
+   "explanation": "The physician bill charges $594.57. The EOB (not provided) should reflect a patient responsibility of $0, given the patient's income and the nature of the visit. The balance due on the physician bill should be adjusted to reflect this."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3201.78,
+  "physician_bill": 0.0
+ }
+}

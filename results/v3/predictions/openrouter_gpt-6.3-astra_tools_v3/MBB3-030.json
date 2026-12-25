@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "72148",
+    "CO-197"
+   ],
+   "overcharge_usd": 936.34,
+   "medicare_rate": null,
+   "explanation": "The hospital billed the patient $936.34 for an MRI denied under CO-197 for missing authorization. This is a contractual obligation the provider must absorb. The EOB assigns $0.00 patient responsibility for the MRI and $72.85 for the entire claim, but the hospital billed $1,009.19."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85,
+  "physician_bill": null
+ }
+}

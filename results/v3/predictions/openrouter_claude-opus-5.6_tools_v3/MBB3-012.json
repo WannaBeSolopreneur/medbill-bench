@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 3342.87,
+   "explanation": "Self-pay bill: 29881-RT is charged at $18,415.87, about 5.5 times the Medicare OPPS rate of $3,342.87."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 20640.23,
+  "physician_bill": null
+ }
+}

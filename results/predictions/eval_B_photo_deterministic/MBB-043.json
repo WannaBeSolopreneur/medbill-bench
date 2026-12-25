@@ -1,0 +1,120 @@
+{
+  "bill_id": "MBB-043",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80048",
+        "80053"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "Codes 80053 (Column 1) and 80048 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 80048 is normally bundled into 80053.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "80053",
+      "column2": "80048",
+      "modifier_indicator": 0,
+      "service_date": "2027-03-06",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 65.0,
+  "extracted_bill": {
+    "bill_id": "MBB-043",
+    "bill_type": "ub04",
+    "hospital_facility_id": "440056",
+    "hospital_name": "TENNOVA HEALTHCARE-JEFFERSON MEMORIAL HOSPITAL",
+    "state": "TN",
+    "zip_code": "37760",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-03-06",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 397.5,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1325.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCYDEPARTMENTVISIT,MODERATELEVEL",
+        "units": 1.0,
+        "unit_price": 605.0,
+        "line_total": 605.0,
+        "service_date": "2027-03-06"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0320",
+        "hcpcs": "73610",
+        "modifier": null,
+        "description": "ANKLEX-RAY,THREE ORMOREVIEWS",
+        "units": 1.0,
+        "unit_price": 247.0,
+        "line_total": 247.0,
+        "service_date": "2027-03-06"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "29125",
+        "modifier": null,
+        "description": "SHORTARMSPLINTAPPLICATION",
+        "units": 1.0,
+        "unit_price": 298.0,
+        "line_total": 298.0,
+        "service_date": "2027-03-06"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifier": null,
+        "description": "COMPREHENSIVE METABOLICBLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 110.0,
+        "line_total": 110.0,
+        "service_date": "2027-03-06"
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": "80048",
+        "modifier": null,
+        "description": "BASIC METABOLICBLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 65.0,
+        "line_total": 65.0,
+        "service_date": "2027-03-06"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 3.34,
+    "parse_audit_seconds": 0.007,
+    "total_seconds": 3.347
+  },
+  "extraction_meta": {
+    "deskew_angle_deg": -0.22,
+    "ocr_boxes": 66,
+    "mean_conf": 0.982,
+    "extractor": "rapidocr-onnxruntime (CPU) with deskew"
+  }
+}

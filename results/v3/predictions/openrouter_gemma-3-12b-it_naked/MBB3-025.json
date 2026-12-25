@@ -1,0 +1,47 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "5"
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 134.31,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $134.31. The EOB indicates the patient owes $209.31. The receipt shows a $75 payment. The EOB says the patient owes $209.31 - $75 = $134.31. The hospital bill is correct."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "4"
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": 25.86,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 is inappropriately used on line 4. The EOB shows a separate line for the doctor reading fee (71046) without a modifier. The hospital bill combines the X-ray and the read."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "5"
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 324.03,
+   "medicare_rate": null,
+   "explanation": "NCCI edit 0166666 (71046-71046) is in effect. The X-ray (71046) and the read (71046) are billed separately without a modifier."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

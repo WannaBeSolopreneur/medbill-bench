@@ -1,0 +1,36 @@
+Tucson Medical Center
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $98.00                                    12/17/2026                        102361653                 11/22/2026
+    Guarantor: Avery Sampleton       Coverage on file: UnitedChoice Health - UnitedChoice HDHP 4000
+
+
+Visit details
+Emergency department visit | 10/17/2026 - 10/17/2026 | Tucson, AZ
+
+#     Date            Description                                                                          Qty               Amount
+1     10/17/2026      ER Visit Level 5                                                                       1              $2,121.41
+2     10/17/2026      Anti-itch Cream Packet                                                                 1                 $18.99
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $2,140.40
+Payments, adjustments and credits
+    11/16/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                  -$881.95
+    11/16/2026       CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                                  -$1,160.45
+
+
+PATIENT BALANCE DUE                                                                                                          $98.00
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                              Page 1
+

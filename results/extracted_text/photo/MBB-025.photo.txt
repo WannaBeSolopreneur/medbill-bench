@@ -1,0 +1,17 @@
+Hospitalist Group atDeaconessIllinois CrossroadsTIENTSTATEMENT
+Professionalservicesrendered atDeaconesslllinoisCrossroads
+8DoctorsParkRd,MountVernon,IL62864（618)244-5500
+Patient:   Morgan Example   Payer:   Demo Insurance Co
+Account:   A-445115   Coverage:   Insurance:innetwork
+Statementdate03/12/2027
+DOS   CPT/HCPCS   Mod   Description   Units   Charge   Total
+02/08/2027   99204   Newpatientofficevisit,moderatelevel   1   $566.00   $566.00
+02/08/2027   93000   Electrocardiogramwithinterpretation   1   $26.00   $26.00
+02/08/2027   93000   77   Electrocardiogramwithinterpretation   1   $26.00   $26.00
+Totalcharges   $618.00
+Insurancepending/adjustments   seeEOB
+Estimatedpatientresponsibility   $185.40
+Amountduefrompatient   $185.40
+Thisstatementisforprofessional servicesonly.Hospitalfacilitychargesarebilledseparately.
+Makecheckspayabletotheproviderabove.Includeaccountnumberonpayment.
+SYNTHETICTEST BILLgeneratedbyMedBill Bench forbenchmarking.Nota real patient,provider statementorbill.

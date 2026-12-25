@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "The self-pay ER level 4 charge of $2,203.59 is 5.17 times the Medicare OPPS rate of $426.30."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "The hospital billed two initial IV pushes, exceeding the outpatient hospital MUE of one per date of service. One excess unit costs $796.61."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "CMS lists Southern Ohio Medical Center as voluntary nonprofit. Household income of $67,500 for three people is 247.1% of the 2026 federal poverty level, qualifying for free care under the hospital's stated 250% threshold. The entire printed balance qualifies for forgiveness."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

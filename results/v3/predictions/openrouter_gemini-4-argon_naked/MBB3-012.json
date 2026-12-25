@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 3069.31,
+   "explanation": "Self-pay hospital charge of $18,415.87 for CPT 29881 is 6.0x the Medicare OPPS Addendum B rate of $3,069.31."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 20640.23,
+  "physician_bill": null
+ }
+}

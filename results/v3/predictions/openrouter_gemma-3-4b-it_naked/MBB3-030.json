@@ -1,0 +1,42 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "0001"
+   ],
+   "codes": [],
+   "overcharge_usd": 1009.19,
+   "medicare_rate": null,
+   "explanation": "The patient balance due of $1,009.19 is significantly higher than the insurance payment of $487.85, indicating an error in the billing process. The patient owes $72.85 after the insurance payment and the CO-45."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "0001"
+   ],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a coinsurance of $32.04 and $40.81 on the X-ray and clinic visit, respectively. The patient's plan year maximum has been met ($2,272.85), and the coinsurance is being applied to the allowed amount. However, the patient owes $72.85, which is not consistent with the EOB's calculation."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01"
+   ],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The X-ray line (LN 01) includes a modifier 26, indicating a read performed by the doctor. The hospital bill should only show the technical component (TC) of the X-ray, not the professional component (PC) with the modifier 26."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85,
+  "physician_bill": null
+ }
+}

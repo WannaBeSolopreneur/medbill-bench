@@ -1,0 +1,88 @@
+{
+  "case_id": "MBB3-016",
+  "title": "Payment moved to another account",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "date_of_service": "2026-10-08",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "payment_receipt",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340008",
+    "name": "SCOTLAND MEMORIAL HOSPITAL",
+    "printed_name": "SCOTLAND MEMORIAL HOSPITAL",
+    "city": "LAURINBURG",
+    "state": "NC",
+    "county": "SCOTLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-016-T1",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 63.41,
+      "medicare_rate": null,
+      "evidence": "The patient paid this account in full (receipt). The group then moved the payment to a different account and billed the patient again.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "payment_moved_to_other_account",
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-016-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "The stitches has a facility charge on the hospital bill and a professional charge on the doctor bill. That is normal.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB18"
+  ],
+  "billed_balances": {
+    "hospital_bill": 265.64,
+    "physician_bill": 63.41
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 265.64,
+    "physician_bill": 0.0
+  },
+  "total_overcharge_usd": 63.41,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

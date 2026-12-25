@@ -1,0 +1,105 @@
+{
+  "case_id": "MBB2-019",
+  "title": "Strep test units + ER doctor Level 5 for earache",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340008",
+    "name": "SCOTLAND MEMORIAL HOSPITAL",
+    "state": "NC",
+    "county": "SCOTLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-019-T1",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "87880"
+      ],
+      "overcharge_usd": 67.17,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 87880 on this claim type is 2 per day; billed 3. The note describes a throat swab.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 2,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-019-T2",
+      "trap_type": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "99285"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Child with earache: throat swab, ear exam, first antibiotic dose, about an hour in total.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "supported_codes": [
+        "99281",
+        "99282",
+        "99283"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-019-H1",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "description": "Facility Level 3 is reasonable for this visit.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 265.93,
+    "physician_bill": 49.65
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 261.36,
+    "physician_bill": null
+  },
+  "total_overcharge_usd": 67.17,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

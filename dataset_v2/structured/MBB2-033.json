@@ -1,0 +1,565 @@
+{
+ "payload": {
+  "case_id": "MBB2-033",
+  "hospital": {
+   "facility_id": "450021",
+   "facility_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+   "address": "3500 GASTON AVE",
+   "city": "DALLAS",
+   "state": "TX",
+   "zip_code": "75246",
+   "county": "DALLAS",
+   "telephone": "(214) 820-8082",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Dakota Demoray",
+   "dob": "05/25/1991",
+   "address": "1776 Birch St, Dallas, TX 75246",
+   "member_id": "ZR391802863",
+   "group": "977986"
+  },
+  "account": "255095231",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "24-4140510",
+  "hospital_npi": "1002078495",
+  "setting_label": "Outpatient surgery",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-16",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "CEFAZOLIN 2G IV",
+     "units": 1,
+     "unit_price": 138.09,
+     "amount": 138.09,
+     "show_code": false,
+     "cdm": "663254"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-16",
+     "rev": "0272",
+     "code": null,
+     "mods": [],
+     "desc": "ARTHROSCOPY SHAVER BLADE",
+     "units": 1,
+     "unit_price": 281.64,
+     "amount": 281.64,
+     "show_code": false,
+     "cdm": "808461"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-16",
+     "rev": "0360",
+     "code": "29881",
+     "mods": [
+      "LT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 15714.63,
+     "amount": 15714.63,
+     "show_code": true,
+     "cdm": "926048"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-16",
+     "rev": "0370",
+     "code": null,
+     "mods": [],
+     "desc": "ANESTHESIA GAS + SUPPLIES",
+     "units": 1,
+     "unit_price": 1164.56,
+     "amount": 1164.56,
+     "show_code": false,
+     "cdm": "839854"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-16",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 939.63,
+     "amount": 939.63,
+     "show_code": false,
+     "cdm": "455807"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-16",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 939.63,
+     "amount": 939.63,
+     "show_code": false,
+     "cdm": "455807"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-10",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -5216.47
+    },
+    {
+     "date": "2026-11-10",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -12657.61
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-16",
+   "due_date": "2026-12-11",
+   "show_fap_line": true,
+   "from": "2026-10-16",
+   "through": "2026-10-16",
+   "total_charges": 19178.18,
+   "balance": 1304.1
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Keystone Anesthesia Group",
+   "specialty": "anesthesiology",
+   "network": "out-of-network",
+   "pos": "22",
+   "npi": "1660288892",
+   "tin": "84-5213942",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-16",
+     "code": "01400",
+     "mods": [],
+     "desc": "ANESTHESIA KNEE JOINT PROCEDURE 64 MIN",
+     "units": 1,
+     "unit_price": 2603.12,
+     "amount": 2603.12,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-10",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -531.04
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "address": "339 Medical Pkwy Ste 479, Dallas, TX 75246",
+   "account": "P8787096",
+   "total_charges": 2603.12,
+   "balance": 2072.08
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "59482993996",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 138.09,
+       "discount": 91.14,
+       "allowed": 46.95,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.39,
+       "plan_paid": 37.56,
+       "you_owe": 9.39,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0272",
+       "desc": "ARTHROSCOPY SHAVER BLADE",
+       "billed": 281.64,
+       "discount": 185.88,
+       "allowed": 95.76,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.15,
+       "plan_paid": 76.61,
+       "you_owe": 19.15,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-16",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 15714.63,
+       "discount": 10371.66,
+       "allowed": 5342.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1068.59,
+       "plan_paid": 4274.38,
+       "you_owe": 1068.59,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1164.56,
+       "discount": 768.61,
+       "allowed": 395.95,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 79.19,
+       "plan_paid": 316.76,
+       "you_owe": 79.19,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 939.63,
+       "discount": 620.16,
+       "allowed": 319.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 63.89,
+       "plan_paid": 255.58,
+       "you_owe": 63.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 939.63,
+       "discount": 620.16,
+       "allowed": 319.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 63.89,
+       "plan_paid": 255.58,
+       "you_owe": 63.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 2800.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4104.1
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 19178.18,
+     "total_discount": 12657.61,
+     "total_allowed": 6520.57,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 1304.1,
+     "total_plan_paid": 5216.47,
+     "total_you_owe": 1304.1,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 138.09,
+       "discount": 91.14,
+       "allowed": 46.95,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.39,
+       "plan_paid": 37.56,
+       "you_owe": 9.39,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0272",
+       "desc": "ARTHROSCOPY SHAVER BLADE",
+       "billed": 281.64,
+       "discount": 185.88,
+       "allowed": 95.76,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 19.15,
+       "plan_paid": 76.61,
+       "you_owe": 19.15,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-16",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 15714.63,
+       "discount": 10371.66,
+       "allowed": 5342.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1068.59,
+       "plan_paid": 4274.38,
+       "you_owe": 1068.59,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1164.56,
+       "discount": 768.61,
+       "allowed": 395.95,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 79.19,
+       "plan_paid": 316.76,
+       "you_owe": 79.19,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 939.63,
+       "discount": 620.16,
+       "allowed": 319.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 63.89,
+       "plan_paid": 255.58,
+       "you_owe": 63.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-16",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 939.63,
+       "discount": 620.16,
+       "allowed": 319.47,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 63.89,
+       "plan_paid": 255.58,
+       "you_owe": 63.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1304.1,
+     "correct_plan_paid": 5216.47,
+     "processed": "2026-11-07"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Keystone Anesthesia Group",
+     "network": "Out-of-network",
+     "claim_no": "84994964948",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": "01400",
+       "rev": null,
+       "desc": "ANESTHESIA KNEE JOINT PROCEDURE 64 MIN",
+       "billed": 2603.12,
+       "discount": 0.0,
+       "allowed": 885.06,
+       "not_covered": 1718.06,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 354.02,
+       "plan_paid": 531.04,
+       "you_owe": 2072.08,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 4104.1
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4104.1
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 2603.12,
+     "total_discount": 0.0,
+     "total_allowed": 885.06,
+     "total_not_covered": 1718.06,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 354.02,
+     "total_plan_paid": 531.04,
+     "total_you_owe": 2072.08,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-16",
+       "code": "01400",
+       "rev": null,
+       "desc": "ANESTHESIA KNEE JOINT PROCEDURE 64 MIN",
+       "billed": 2603.12,
+       "discount": 0.0,
+       "allowed": 885.06,
+       "not_covered": 1718.06,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 354.02,
+       "plan_paid": 531.04,
+       "you_owe": 2072.08,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 2072.08,
+     "correct_plan_paid": 531.04,
+     "processed": "2026-11-07"
+    }
+   ],
+   "processed": "2026-11-07",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Dakota Demoray",
+    "dob": "05/25/1991",
+    "address": "1776 Birch St, Dallas, TX 75246",
+    "member_id": "ZR391802863",
+    "group": "977986"
+   }
+  }
+ ]
+}

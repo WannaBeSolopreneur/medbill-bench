@@ -1,0 +1,94 @@
+{
+  "bill_id": "MBB-035",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2334.0,
+      "estimated_overcharge": null,
+      "explanation": "WELLMONT HOLSTON VALLEY MEDICAL CENTER (CMS facility 440017) is listed by CMS as Voluntary non-profit - Private, and the patient balance is $1,064.48, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "440017",
+      "patient_balance": 1064.48,
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible"
+  ],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-035",
+    "bill_type": "ub04",
+    "hospital_facility_id": "440017",
+    "hospital_name": "WELLMONT HOLSTON VALLEY MEDICAL CENTER",
+    "state": "TN",
+    "zip_code": "37662",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-28",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1064.48,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2334.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0350",
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 910.0,
+        "line_total": 910.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "29125",
+        "modifier": null,
+        "description": "SHORT ARM SPLINT APPLICATION",
+        "units": 1.0,
+        "unit_price": 449.0,
+        "line_total": 449.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0320",
+        "hcpcs": "73610",
+        "modifier": null,
+        "description": "ANKLE X-RAY, THREE OR MORE VIEWS",
+        "units": 1.0,
+        "unit_price": 227.0,
+        "line_total": 227.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 748.0,
+        "line_total": 748.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.005,
+    "total_seconds": 0.017
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

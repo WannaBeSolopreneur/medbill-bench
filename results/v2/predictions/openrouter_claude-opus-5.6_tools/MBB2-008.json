@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "CBC with auto diff (85025) is charged twice on 10/18/2026 at the same price, with no repeat-test modifier and no reversal. The patient describes a single blood draw. Line 4 repeats line 3. The patient's share of the extra line is $51.90."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "An out-of-network emergency medicine group treated the patient in the ER of an in-network hospital, so the No Surprises Act limits the patient to in-network cost sharing. The EOB's allowed amount is $222.62, all of it applied to the remaining in-network deductible. The bill asks for $394.15, so $171.53 is prohibited balance billing."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "72148"
+   ],
+   "overcharge_usd": 936.34,
+   "medicare_rate": null,
+   "explanation": "Scotland Memorial Hospital (in-network) billed the patient $1,009.19 instead of the EOB patient responsibility of $72.85, improperly passing on the $936.34 charge for the lumbar MRI (72148) denied under CO-197 (Contractual Obligation - lack of precertification/authorization), which the in-network provider must absorb."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85,
+  "physician_bill": null
+ }
+}

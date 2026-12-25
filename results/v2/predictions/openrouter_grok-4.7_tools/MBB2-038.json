@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "OON emergency physician at in-network Unity Medical Center billed $267.96 after the plan payment. NSA in-network cost sharing on the EOB allowed amount is $23.29; the $244.67 CO-45/QPA write-off was never posted."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    2,
+    1
+   ],
+   "codes": [
+    "96374",
+    "99284"
+   ],
+   "overcharge_usd": 112.52,
+   "medicare_rate": null,
+   "explanation": "Practitioner NCCI pairs 99284 (column 1) with 96374 (column 2), modifier indicator 1. Same ED encounter and one IV push, and 96374 has no 59/X modifier."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 17.94
+ }
+}

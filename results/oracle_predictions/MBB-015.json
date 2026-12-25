@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-015",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 902.0,
+      "estimated_overcharge": 451.0,
+      "explanation": "Code 99214 appears on 2 lines (1, 2) for the same date of service 2027-01-14 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $451.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-01-14",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge"
+  ],
+  "total_estimated_overcharge": 451.0
+}

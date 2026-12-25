@@ -1,0 +1,19 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "11"
+   ],
+   "codes": [],
+   "overcharge_usd": 936.34,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $1,009.19, but the EOB indicates the patient owes only $72.85. The EOB shows a CO-197 denial of $936.34, which was not credited on the bill."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85
+ }
+}

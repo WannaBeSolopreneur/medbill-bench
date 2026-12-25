@@ -1,0 +1,24 @@
+{
+  "bill_id": "MBB-031",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99203"
+      ],
+      "explanation": "Line 2 units*unit_price = 1*$218.00 = $218.00, but line total is $223.50 (off by $5.50).",
+      "units": 1,
+      "unit_price": 218.0,
+      "line_total": 223.5
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Novant Health Presbyterian Medical Center is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

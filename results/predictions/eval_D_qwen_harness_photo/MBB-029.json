@@ -1,0 +1,165 @@
+{
+  "bill_id": "MBB-029",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 217.31,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1439.69,
+      "explanation": "Line 4 bills $1,657.00 for 1 unit(s) of 96360, which is $1,657.00 per unit. The Medicare allowed amount is $217.31 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 7.63x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5693",
+      "billed_per_unit": 1657.0,
+      "markup_multiple": 7.63,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2350.0,
+      "estimated_overcharge": 1313.85,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup",
+    "nsa_gfe_violation"
+  ],
+  "total_estimated_overcharge": 2753.54,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-029",
+    "bill_type": "ub04",
+    "hospital_facility_id": "390211",
+    "hospital_name": "SHARON REGIONAL MEDICAL CENTER",
+    "state": "PA",
+    "zip_code": "16146",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-19",
+    "patient_insurance_status": "insured_out_of_network_er",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1313.85,
+    "out_of_network_balance_billed": true,
+    "stated_total": 2350.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 423.0,
+        "line_total": 423.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 135.0,
+        "line_total": 135.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0307",
+        "hcpcs": "81003",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 135.0,
+        "line_total": 135.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": "96360",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 1657.0,
+        "line_total": 1657.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier 99283 not printed on the bill",
+        "line 2: dropped modifier 85025 not printed on the bill",
+        "line 3: dropped modifier 81003 not printed on the bill",
+        "line 4: dropped modifier 96360 not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "ub04",
+    "good_faith_estimate": null,
+    "hospital_name": "Sharon Regional Medical Center",
+    "line_items": [
+      {
+        "hcpcs": "99283",
+        "line_total": 423.0,
+        "modifier": "99283",
+        "revenue_code": "0450",
+        "unit_price": 423.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "85025",
+        "line_total": 135.0,
+        "modifier": "85025",
+        "revenue_code": "0305",
+        "unit_price": 135.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "81003",
+        "line_total": 135.0,
+        "modifier": "81003",
+        "revenue_code": "0307",
+        "unit_price": 135.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "96360",
+        "line_total": 1657.0,
+        "modifier": "96360",
+        "revenue_code": "0260",
+        "unit_price": 1657.0,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_out_of_network_er",
+    "patient_responsibility": null,
+    "service_date": "02/19/2027",
+    "state": "PA",
+    "stated_total": 2350.0,
+    "zip_code": "16146"
+  },
+  "llm_seconds": 19.72,
+  "usage": {
+    "prompt_tokens": 834,
+    "completion_tokens": 353,
+    "total_tokens": 1187
+  },
+  "used_parser_fallback": false
+}

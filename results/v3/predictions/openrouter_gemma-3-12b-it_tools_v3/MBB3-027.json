@@ -1,0 +1,85 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "G0463"
+   ],
+   "overcharge_usd": 51.69,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $51.69, but the EOB indicates the patient owes $51.69 after the insurance payment and contractual adjustment. The bill does not reflect the CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "28"
+   ],
+   "codes": [],
+   "overcharge_usd": 26.45,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a patient balance of $26.45, but the EOB indicates the patient owes $26.45 after the insurance payment and contractual adjustment."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99213"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states the visit took about 30 minutes, which is consistent with a 99213 level. However, a 99214 would be more appropriate for a 30-minute visit. A one-level difference is not upcoding."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01"
+   ],
+   "codes": [
+    "G0463"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bills for the outpatient clinic visit (G0463), but the physician also bills for a similar visit (99213) on the same date."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    "2"
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 7.09,
+   "medicare_rate": null,
+   "explanation": "NCCI edit between 82962 and 82962. No modifier is present to bypass the edit."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    "3"
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 1.77,
+   "medicare_rate": null,
+   "explanation": "NCCI edit between 82962 and 82962. No modifier is present to bypass the edit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

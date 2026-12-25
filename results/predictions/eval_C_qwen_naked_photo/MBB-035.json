@@ -1,0 +1,35 @@
+{
+  "bill_id": "MBB-035",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "0350",
+        "0450",
+        "0320",
+        "0450",
+        "0450",
+        "99283"
+      ],
+      "expected_medicare_rate": 1064.48,
+      "explanation": "The bill contains multiple charges for the same procedure code (0350, 0450, 0320, 0450, 0450, 99283) on different dates without a repeat modifier. This is a duplicate charge.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 11.92,
+  "usage": {
+    "prompt_tokens": 889,
+    "completion_tokens": 158,
+    "total_tokens": 1047
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"0350\", \"0450\", \"0320\", \"0450\", \"0450\", \"99283\"], \"expected_medicare_rate\": 1064.48, \"explanation\": \"The bill contains multiple charges for the same procedure code (0350, 0450, 0320, 0450, 0450, 99283) on different dates without a repeat modifier. This is a duplicate charge.\", \"line_numbers\": [1, 2, 3, 4, 5, 6], \"trap_type\": \"duplicate_charge\"}]}"
+}

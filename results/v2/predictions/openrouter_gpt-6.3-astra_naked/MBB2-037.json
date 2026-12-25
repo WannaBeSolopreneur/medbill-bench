@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-037",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Keystone Reference Laboratories billed the same comprehensive metabolic panel (80053) already billed in full by Riverside Methodist Hospital on 10/12/2026. The patient describes only one panel and one blood draw. This laboratory code has no separately billable professional component."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.17,
+  "physician_bill": 0.0
+ }
+}

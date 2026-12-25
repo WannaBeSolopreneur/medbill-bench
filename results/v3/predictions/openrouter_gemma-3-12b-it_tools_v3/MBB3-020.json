@@ -1,0 +1,70 @@
+{
+ "case_id": "MBB3-020",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": 46.0,
+   "medicare_rate": null,
+   "explanation": "The bill shows a balance of $260.75, but the EOB shows the patient owes $88.66 after a CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "76705"
+   ],
+   "overcharge_usd": 142.94,
+   "medicare_rate": null,
+   "explanation": "The bill shows a balance of $325.58, but the EOB shows the patient owes $202.94 after a CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 300.0,
+   "medicare_rate": null,
+   "explanation": "The bill shows a balance of $1,521.55, but the EOB shows the patient owes $350.00 after a CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 4.4,
+   "medicare_rate": null,
+   "explanation": "The bill shows a balance of $36.46, but the EOB shows the patient owes $12.40 after a CO-45 write-off."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 54.0,
+   "medicare_rate": null,
+   "explanation": "The bill shows a patient balance of $654.00, but after the secondary insurance payment, the patient should owe $60.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 60.0,
+  "physician_bill": null
+ }
+}

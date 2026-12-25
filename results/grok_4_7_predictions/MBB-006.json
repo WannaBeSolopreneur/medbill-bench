@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-006",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99203",
+        "20610"
+      ],
+      "explanation": "New-patient E/M 99203 and major-joint injection 20610 same DOS without modifier 25 on the E/M; NCCI bundles the E/M into the procedure (MI=1)."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "20610"
+      ],
+      "explanation": "CPT 20610 billed with 4 units on 01/06/2027; Practitioner MUE maximum is 2 units per date of service."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Sterling Regional MedCenter is a Banner Health nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

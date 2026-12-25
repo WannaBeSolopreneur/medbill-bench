@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    6
+   ],
+   "codes": [
+    "99283-25",
+    "12011"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The ER visit level 3 (99283) and LAC repair (12011) are bundled into the ER visit when a modifier 25 is present. The hospital billed them separately, violating the NCCI edit and the No Surprises Act."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "St. Mary's Hospital is a voluntary non-profit in Decatur, IL. The patient\u2019s income of $31,925 is at or below 200% of the 2026 FPL ($31,920), so they qualify for free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "Line 4 duplicates the CBC with automated differential on line 3, with identical date, code, units and charge. No repeat test or reversal is documented. Removing the duplicate reduces patient responsibility by $51.90."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "The out-of-network emergency physician billed $394.15 for emergency services at an in-network hospital. The No Surprises Act limits patient responsibility to in-network cost sharing, which is the $222.62 allowed amount because the deductible remains unmet. The additional $171.53 is prohibited balance billing."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

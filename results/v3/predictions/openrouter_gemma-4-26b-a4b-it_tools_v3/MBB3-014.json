@@ -1,0 +1,43 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "99284",
+    "0250",
+    "71046",
+    "71046-26",
+    "96372-59",
+    "96374"
+   ],
+   "overcharge_usd": 1298.51,
+   "explanation": "Total billed charges ($2,798.51) are $1,298.51 over the provider's Good Faith Estimate ($1,500.00)."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "96372-59"
+   ],
+   "overcharge_usd": 257.83,
+   "explanation": "Modifier 59 used on 96372 to bypass NCCI edit with 96374, but patient describes a single IV administration for the steroid."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1500.0,
+  "physician_bill": null
+ }
+}

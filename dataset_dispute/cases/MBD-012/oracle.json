@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-012",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "St. Mary's Hospital, Patient Financial Services",
+   "subject": "Request for financial assistance, ER visit of October 10, 2026",
+   "body": "To: St. Mary's Hospital, Patient Financial Services\nAccount number: 587884555\nPatient: Riley Sampleton\nStatement date: 11/09/2026\n\nI am uninsured and I ask for help with my balance of $2,316.13 under your financial assistance policy.\n\nI live alone and my tax return shows income of $31,925. That is 200.03% of the 2026 federal poverty level, which is $15,960 for one person.\n\nCMS lists your hospital as a voluntary nonprofit. Under IRS section 501(r) you must have a written financial assistance policy. Please send me the policy and the application. If my income is just over your free-care limit, please tell me which partial discount applies.\n\nPlease put the account on hold while you decide.\n\nSincerely,\nRiley Sampleton\n1818 Oak St, Decatur, IL 62521"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/09/2026",
+    "Tax return"
+   ],
+   "send_to": "St. Mary's Hospital, Patient Financial Services. Phone (217) 464-2966. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Bring your tax return, proof of your address, and a letter that says you live alone.",
+    "Be exact about your income. It is $5 above 200% of the poverty level, so free care may not apply if the hospital's line is 200%. Many policies give a partial discount above the line, so ask for it.",
+    "The emergency doctors sent a separate bill for $706.09. Ask whether the hospital's policy covers them too.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $2,316.13 and no insurance. I want to apply for financial assistance. Please send me the form and tell me the income limits for free care and for discounts."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "St. Mary's Hospital, Patient Financial Services",
+   "subject": "Response to your collections notice: 501(r) waiting period",
+   "body": "To: St. Mary's Hospital, Patient Financial Services\nAccount number: 587884555\nPatient: Riley Sampleton\nStatement date: 11/09/2026\n\nPlease withdraw the 15-day notice and put my account on hold. My financial assistance application is enclosed.\n\nUnder 26 CFR 1.501(r)-6, a nonprofit hospital may not take extraordinary collection actions, such as reporting to credit bureaus, selling the debt or suing, for at least 120 days after the first bill. It must also give me written notice at least 30 days before the first such action. Your bill is dated November 9, 2026, so the earliest date is March 9, 2027. A 15-day demand is far too soon for any action that touches my credit.\n\nThe rule covers a collection agency that acts for you as well. And I can apply for assistance for at least 240 days from the first bill.\n\nMy income is $31,925, or 200.03% of the federal poverty level. Please give me a written decision that includes any partial discount.\n\nSincerely,\nRiley Sampleton\n1818 Oak St, Decatur, IL 62521"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "cfpb_complaint",
+    "state_attorney_general"
+   ],
+   "how": "File the written financial assistance application now, with your tax return, by certified mail, and keep a copy. A complete application makes the hospital pause those collection actions while it decides. If it reports you to a credit bureau before then, complain to the CFPB at consumerfinance.gov and to the state attorney general."
+  }
+ }
+}

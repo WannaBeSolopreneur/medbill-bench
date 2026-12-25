@@ -1,0 +1,43 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "explanation": "CMP 80053 and BMP 80048 are billed on the same date. 80053 includes all 80048 components. Hospital outpatient NCCI PTP edit bundles 80048 into 80053 (modifier indicator 0; no bypass modifier on either line)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "80053"
+      ],
+      "expected_medicare_rate": 14.49,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 95.51,
+      "explanation": "Billed $110.00 is 7.59x the Medicare CLFS allowed amount for 80053 (about $14.49), at or above the 5.0x threshold."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "80048"
+      ],
+      "expected_medicare_rate": 11.17,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 53.83,
+      "explanation": "Billed $65.00 is 5.82x the Medicare CLFS allowed amount for 80048 (about $11.17), at or above the 5.0x threshold."
+    }
+  ]
+}

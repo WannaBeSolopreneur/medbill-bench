@@ -1,0 +1,13 @@
+{
+  "bill_id": "MBB-032",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Sum of line totals $360.00+$817.00 = $1,177.00, but stated total charges are $1,427.00 (off by $250.00).",
+      "sum_line_totals": 1177.0,
+      "stated_total": 1427.0
+    }
+  ]
+}

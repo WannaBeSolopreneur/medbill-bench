@@ -1,0 +1,67 @@
+{
+  "bill_id": "MBB-005",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-005",
+    "bill_type": "ub04",
+    "hospital_facility_id": "360055",
+    "hospital_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+    "state": "OH",
+    "zip_code": "44482",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-02",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 299.2,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1194.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "29125",
+        "modifier": null,
+        "description": "SHORT ARM SPLINT APPLICATION",
+        "units": 1.0,
+        "unit_price": 245.0,
+        "line_total": 245.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 719.0,
+        "line_total": 719.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0320",
+        "hcpcs": "73610",
+        "modifier": null,
+        "description": "ANKLE X-RAY, THREE OR MORE VIEWS",
+        "units": 1.0,
+        "unit_price": 230.0,
+        "line_total": 230.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.013,
+    "parse_audit_seconds": 0.004,
+    "total_seconds": 0.017
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

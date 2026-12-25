@@ -1,0 +1,50 @@
+{
+  "bill_id": "MBB-038",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 170.0,
+      "estimated_overcharge": 85.0,
+      "explanation": "Complete blood count with differential was billed twice on the same date of service without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 116.0,
+      "billed_amount": 1002.0,
+      "estimated_overcharge": 886.0,
+      "explanation": "The head CT without contrast was billed at approximately 8.64 times the estimated Medicare OPPS facility rate, exceeding the 5.0x markup threshold."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2045.25,
+      "estimated_overcharge": 75.25,
+      "explanation": "The five itemized line totals sum to $1,970.00, but the stated total is $2,045.25, an overstatement of $75.25."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1648.59,
+      "estimated_overcharge": 1648.59,
+      "explanation": "The bill explicitly identifies $1,648.59 as an out-of-network balance billed to the patient for emergency services. The No Surprises Act generally prohibits such balance billing beyond applicable in-network cost sharing."
+    }
+  ]
+}

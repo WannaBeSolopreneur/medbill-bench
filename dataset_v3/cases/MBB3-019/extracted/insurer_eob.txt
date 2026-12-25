@@ -1,0 +1,41 @@
+ Prairie BlueCross Mutual                                                                                                                                               THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Blake Notreal                              Member ID:              MB020239250                                        Group #:        831925
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                                Statement date: 11/10/2026
+
+ Claim # 63264756494             |   Provider: BAYLOR UNIVERSITY MEDICAL CENTER                         |    In-network          |   Patient: Blake Notreal
+Svc date       Service                     Code           Billed     Plan disc.     Allowed           Not cov.     Deductible        Copay      Coins.   Plan paid     You owe   Remarks
+10/15/2026     Heart imaging               93306        1,878.68        818.00     1,060.68                 0.00          0.00         0.00     212.14        848.54    212.14   CO-45 PR-2
+
+
+Claim totals                                           1,878.68        818.00      1,060.68                 0.00          0.00         0.00    212.14      848.54       212.14
+ What you owe this provider for this claim:                          $212.14
+
+ Claim # 37918592161             |   Provider: Trinity Heart Imaging Associates                  |   In-network       |    Patient: Blake Notreal
+Svc date       Service                     Code           Billed     Plan disc.     Allowed           Not cov.     Deductible        Copay      Coins.   Plan paid     You owe   Remarks
+10/15/2026     Medical service             93306         329.28          92.27          237.01              0.00          0.00         0.00      47.40        189.61     47.40   CO-45 PR-2
+10/15/2026     Medical service             93306         170.01          41.65          128.36              0.00          0.00         0.00      25.67        102.69     25.67   CO-45 PR-2
+
+
+Claim totals                                             499.29        133.92       365.37                  0.00          0.00         0.00     73.07      292.30        73.07
+ What you owe this provider for this claim:                            $73.07
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                 Met after this statement
+ Deductible                                    $2,500.00                        $2,500.00                                $2,500.00
+ Out-of-pocket maximum                         $6,500.00                        $2,900.00                                $3,185.21
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                         Page 1
+

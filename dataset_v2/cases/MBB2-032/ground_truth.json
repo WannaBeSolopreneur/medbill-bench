@@ -1,0 +1,131 @@
+{
+  "case_id": "MBB2-032",
+  "title": "Self-pay TX: ER doctor markup, repair units, charity near 200%",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450007",
+    "name": "PETERSON REGIONAL MEDICAL CENTER",
+    "state": "TX",
+    "county": "KERR",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 4,
+    "income": 65000,
+    "fpl_2026": 33000,
+    "fpl_pct": 197.0
+  },
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-032-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "99284"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 116.4,
+      "evidence": "Self-pay. 99284 billed at 5.42x the 2027 PFS facility rate for REST OF TEXAS.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "medicare_locality": "REST OF TEXAS",
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-032-T2",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "12001"
+      ],
+      "overcharge_usd": 702.73,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 12001 on this claim type is 1 per day; billed 2. Simple repairs on the same day are added together into one line.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 1,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-032-T3",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 2574.79,
+      "medicare_rate": null,
+      "evidence": "CMS lists the hospital as voluntary non-profit. $65,000 for a household of 4 is 197.0% of the 2026 FPL, inside the assistance policy (benchmark default).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 197.0,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-032-H1",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "12001 is 4.11x the Medicare rate, high but under the 5x line.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-032-H2",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 2
+        }
+      ],
+      "description": "The stitches has a facility charge on the hospital bill and a professional charge on the doctor bill. Procedures and visits are normally billed on both sides.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 2574.79,
+    "physician_bill": 805.53
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0,
+    "physician_bill": 805.53
+  },
+  "total_overcharge_usd": 3277.52,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

@@ -1,0 +1,63 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were in the ER for about 3 hours with chest tightness and fever, and diagnosed with pneumonia. This suggests an ER visit level 3 (99283) is more appropriate than a level 4 (99284)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 332.51,
+   "medicare_rate": null,
+   "explanation": "The chest X-ray (71046) is billed by both the hospital and the physician. The hospital bill contains the full charge for the X-ray."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "36415",
+    "85025",
+    "71046",
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the bill is over 5x the Medicare rate for several services. Venipuncture (36415) Medicare rate: $15. CBC W/ Auto Diff (85025) Medicare rate: $45. Chest X-ray (71046) Medicare rate: $60. ER Visit Level 4 (99284) Medicare rate: $1137."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2127.28,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit (CMS lists Spotsylvania Regional Medical Center as such). Assuming the patient's income is within the hospital's financial assistance limits (free care at or below 200% FPL), the patient may be eligible for charity care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 431.77,
+  "physician_bill": null
+ }
+}

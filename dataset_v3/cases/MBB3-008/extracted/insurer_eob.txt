@@ -1,0 +1,33 @@
+ UnitedChoice Health                                                                                                                                              THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:               Taylor Notreal                               Member ID:              XQ964682831                                Group #:        985087
+ Plan:                 UnitedChoice HDHP 4000                       Plan type:              HDHP with HSA                              Statement date: 11/12/2026
+
+ Claim # 88123909414             |   Provider: INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL                               |   In-network    |   Patient: Taylor Notreal
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.    Deductible        Copay       Coins.    Plan paid   You owe   Notes
+10/13/2026     Sleep study                 95810        2,775.82      1,372.08     1,403.74           0.00         0.00         0.00       140.37     1,263.37    140.37   CO-45 PR-2
+10/13/2026     Sleep study                 95806         794.01         441.05          352.96        0.00         0.00         0.00        35.30      317.66      35.30   CO-45 PR-2
+
+
+Claim totals                                           3,569.83      1,813.13      1,756.70          0.00         0.00          0.00       175.67    1,581.03     175.67
+ What you owe this provider for this claim:                          $175.67
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $4,000.00                        $4,000.00                            $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $4,300.00                            $4,475.67
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                   Page 1
+

@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "72148"
+   ],
+   "overcharge_usd": 936.34,
+   "medicare_rate": null,
+   "explanation": "The insurer denied the MRI (72148, $936.34) with CARC CO-197 (contractual obligation due to missing precertification/prior authorization) and assigned $0.00 patient responsibility for that line ($72.85 total owed for the claim), but the hospital failed to write off the CO-197 denial and billed the patient $1,009.19."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85,
+  "physician_bill": null
+ }
+}

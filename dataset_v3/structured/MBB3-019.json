@@ -1,0 +1,352 @@
+{
+ "payload": {
+  "case_id": "MBB3-019",
+  "hospital": {
+   "facility_id": "450021",
+   "facility_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+   "address": "3500 GASTON AVE",
+   "city": "DALLAS",
+   "state": "TX",
+   "zip_code": "75246",
+   "county": "DALLAS",
+   "telephone": "(214) 820-8082",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Blake Notreal",
+   "dob": "11/08/1999",
+   "address": "8530 Oak St, Dallas, TX 75246",
+   "member_id": "MB020239250",
+   "group": "831925"
+  },
+  "account": "237839117",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "34-0354374",
+  "hospital_npi": "1290830451",
+  "setting_label": "Outpatient imaging",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "rev": "0480",
+     "code": "93306",
+     "mods": [],
+     "desc": "HEART ULTRASOUND FULL STUDY",
+     "units": 1,
+     "unit_price": 1878.68,
+     "amount": 1878.68,
+     "show_code": true,
+     "cdm": "898286"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-13",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -848.54
+    },
+    {
+     "date": "2026-11-13",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -818.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-15",
+   "through": "2026-10-15",
+   "total_charges": 1878.68,
+   "balance": 212.14
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Trinity Heart Imaging Associates",
+   "specialty": "cardiology",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1193188774",
+   "tin": "20-0490165",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "code": "93306",
+     "mods": [
+      "TC"
+     ],
+     "desc": "HEART ULTRASOUND FULL STUDY",
+     "units": 1,
+     "unit_price": 329.28,
+     "amount": 329.28,
+     "pos": "22"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-15",
+     "code": "93306",
+     "mods": [
+      "26"
+     ],
+     "desc": "HEART ULTRASOUND FULL STUDY",
+     "units": 1,
+     "unit_price": 170.01,
+     "amount": 170.01,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-13",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -292.3
+    },
+    {
+     "date": "2026-11-13",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -133.92
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-17",
+   "address": "591 Medical Pkwy Ste 232, Dallas, TX 75246",
+   "account": "P0422684",
+   "total_charges": 499.29,
+   "balance": 73.07
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "63264756494",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": "0480",
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 1878.68,
+       "discount": 818.0,
+       "allowed": 1060.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 212.14,
+       "plan_paid": 848.54,
+       "you_owe": 212.14,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 2900.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3112.14
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1878.68,
+     "total_discount": 818.0,
+     "total_allowed": 1060.68,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 212.14,
+     "total_plan_paid": 848.54,
+     "total_you_owe": 212.14,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": "0480",
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 1878.68,
+       "discount": 818.0,
+       "allowed": 1060.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 212.14,
+       "plan_paid": 848.54,
+       "you_owe": 212.14,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 212.14,
+     "correct_plan_paid": 848.54,
+     "processed": "2026-11-10"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Trinity Heart Imaging Associates",
+     "network": "In-network",
+     "claim_no": "37918592161",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": null,
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 329.28,
+       "discount": 92.27,
+       "allowed": 237.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 47.4,
+       "plan_paid": 189.61,
+       "you_owe": 47.4,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": null,
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 170.01,
+       "discount": 41.65,
+       "allowed": 128.36,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 25.67,
+       "plan_paid": 102.69,
+       "you_owe": 25.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3112.14
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3185.21
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 499.29,
+     "total_discount": 133.92,
+     "total_allowed": 365.37,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 73.07,
+     "total_plan_paid": 292.3,
+     "total_you_owe": 73.07,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": null,
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 329.28,
+       "discount": 92.27,
+       "allowed": 237.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 47.4,
+       "plan_paid": 189.61,
+       "you_owe": 47.4,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-15",
+       "code": "93306",
+       "rev": null,
+       "desc": "HEART ULTRASOUND FULL STUDY",
+       "billed": 170.01,
+       "discount": 41.65,
+       "allowed": 128.36,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 25.67,
+       "plan_paid": 102.69,
+       "you_owe": 25.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 73.07,
+     "correct_plan_paid": 292.3,
+     "processed": "2026-11-10"
+    }
+   ],
+   "processed": "2026-11-10",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Blake Notreal",
+    "dob": "11/08/1999",
+    "address": "8530 Oak St, Dallas, TX 75246",
+    "member_id": "MB020239250",
+    "group": "831925"
+   }
+  }
+ ]
+}

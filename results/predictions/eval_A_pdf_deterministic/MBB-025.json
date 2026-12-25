@@ -1,0 +1,70 @@
+{
+  "bill_id": "MBB-025",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-025",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "140294",
+    "hospital_name": "DEACONESS ILLINOIS CROSSROADS",
+    "state": "IL",
+    "zip_code": "62864",
+    "locality_name": null,
+    "pfs_setting": "nonfacility",
+    "service_date": "2027-02-08",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 185.4,
+    "out_of_network_balance_billed": false,
+    "stated_total": 618.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99204",
+        "modifier": null,
+        "description": "NEW PATIENT OFFICE VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 566.0,
+        "line_total": 566.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "93000",
+        "modifier": null,
+        "description": "ELECTROCARDIOGRAM WITH INTERPRETATION",
+        "units": 1.0,
+        "unit_price": 26.0,
+        "line_total": 26.0,
+        "service_date": "2027-02-08"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": null,
+        "hcpcs": "93000",
+        "modifier": "77",
+        "description": "ELECTROCARDIOGRAM WITH INTERPRETATION",
+        "units": 1.0,
+        "unit_price": 26.0,
+        "line_total": 26.0,
+        "service_date": "2027-02-08"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.011,
+    "total_seconds": 0.023
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

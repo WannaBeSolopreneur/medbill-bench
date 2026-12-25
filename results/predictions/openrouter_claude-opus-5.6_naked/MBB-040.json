@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-040",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": 320.0,
+      "billed_amount": 1164.0,
+      "estimated_overcharge": 582.0,
+      "explanation": "CPT 74177 (CT abdomen and pelvis with contrast) is billed for 2 units on one date of service. This appears to exceed the practitioner MUE limit, estimated from model knowledge as 1 unit per day. A single combined abdomen/pelvis CT is normally reported once, so the second unit ($582.00) is the likely overcharge."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1197.26,
+      "estimated_overcharge": 1197.26,
+      "explanation": "Services were rendered at Saint Anthony Medical Center in Rockford, IL (OSF HealthCare), a nonprofit hospital subject to IRS Section 501(r) Financial Assistance Policy rules. The patient responsibility of $1,197.26 exceeds the $1,000 threshold, so the patient should be screened for financial assistance. The amount shown is the maximum potential relief; actual relief depends on income and on whether the hospital's policy covers this physician group."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-006",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99203",
+        "20610"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 246.0,
+      "estimated_overcharge": 246.0,
+      "explanation": "CPT 99203 (new patient E/M visit) is bundled into CPT 20610 (large joint aspiration/injection) under Medicare NCCI Practitioner PTP edits when billed on the same date of service without a significant, separately identifiable E/M modifier (modifier 25)."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "20610"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 556.0,
+      "estimated_overcharge": 278.0,
+      "explanation": "CPT 20610 (arthrocentesis, aspiration and/or injection, major joint or bursa) is billed for 4 units on a single date of service, exceeding the Medicare NCCI Practitioner MUE limit of 2 units per day."
+    }
+  ]
+}

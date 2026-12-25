@@ -1,0 +1,100 @@
+{
+  "title": "MedBill Bench rules: No Surprises Act good faith estimate dispute and IRS 501(r) nonprofit hospital financial assistance",
+  "compiled_on": "2026-12-24",
+  "note": "Rules are encoded from the official CMS and IRS pages listed in each section. Dollar and day thresholds are copied from those pages. This is reference data for flagging bills, not legal advice.",
+  "no_surprises_act_ppdr": {
+    "name": "Patient-provider dispute resolution (PPDR) for uninsured or self-pay patients",
+    "effective": "No Surprises Act protections apply to care received on or after 2022-01-01",
+    "eligibility_all_required": [
+      "When you got care, you did not have health insurance or did not use your health insurance to pay for it (uninsured or self-pay).",
+      "Before you got care, you told your provider that you were not using insurance to pay for it.",
+      "You got care on or after January 1, 2022.",
+      "You have a good faith estimate that you received from your health care provider or facility.",
+      "You have an initial bill dated within the last 120 calendar days.",
+      "One of your providers or facilities charged at least $400 more than their good faith estimate."
+    ],
+    "threshold_usd_over_good_faith_estimate": 400,
+    "threshold_rule": "billed_amount - good_faith_estimate >= 400, evaluated per provider or facility",
+    "dispute_window_calendar_days_from_initial_bill": 120,
+    "administrative_fee_usd": 25,
+    "administrative_fee_refundable": false,
+    "fee_credit_if_decided_in_patient_favor": "If the dispute is decided in your favor, the $25 will be deducted from the amount you owe your provider.",
+    "settlement_minimum_reduction_usd": 12.5,
+    "protections_during_dispute": [
+      "Provider or facility cannot move the bill into collections, or threaten to do so.",
+      "Provider or facility cannot collect existing late fees on unpaid bills until the dispute process ends.",
+      "Provider or facility cannot take action against you because you are disputing your bill.",
+      "If the bill is already in collections, the provider or facility must stop pursuing payment until the dispute is resolved."
+    ],
+    "not_eligible_if_insurance_used": "If you used health insurance, you do not qualify for PPDR. Separate No Surprises Act protections apply to out-of-network emergency and certain facility bills.",
+    "good_faith_estimate_timing_45_cfr_149_610": [
+      {
+        "trigger": "Primary item or service scheduled at least 3 business days before it is furnished",
+        "deadline": "No later than 1 business day after the date of scheduling"
+      },
+      {
+        "trigger": "Primary item or service scheduled at least 10 business days before it is furnished",
+        "deadline": "No later than 3 business days after the date of scheduling"
+      },
+      {
+        "trigger": "Good faith estimate requested by an uninsured (or self-pay) individual",
+        "deadline": "No later than 3 business days after the date of the request"
+      }
+    ],
+    "sources": [
+      "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill",
+      "https://www.cms.gov/nosurprises/consumers/payment-disagreements",
+      "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-G/section-149.610",
+      "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-G/section-149.620"
+    ]
+  },
+  "irs_501r_nonprofit_hospital_charity_care": {
+    "applies_to": "Hospital organizations exempt under IRC 501(c)(3) that operate one or more hospital facilities. Applied facility by facility.",
+    "requirements": [
+      "501(r)(3): Community Health Needs Assessment (CHNA)",
+      "501(r)(4): Written Financial Assistance Policy (FAP) and Emergency Medical Care Policy",
+      "501(r)(5): Limitation on charges",
+      "501(r)(6): Billing and collections limits before extraordinary collection actions"
+    ],
+    "fap_minimum_requirements_501r4": [
+      "Applies to all emergency and other medically necessary care provided by the hospital facility, including such care provided in the facility by a substantially related entity.",
+      "Is widely publicized, including on a website, free paper copies, community notification, and notice on billing statements.",
+      "States eligibility criteria, the basis for calculating amounts charged, and how to apply."
+    ],
+    "limitation_on_charges_501r5": {
+      "emergency_or_medically_necessary_care": "A FAP-eligible individual may not be charged more than the amounts generally billed (AGB) to individuals who have insurance covering such care.",
+      "other_care_covered_under_fap": "Charges to FAP-eligible individuals must be less than gross charges.",
+      "agb_methods": [
+        "Look-back method (gross charges multiplied by an AGB percentage based on allowed claims over a prior 12-month period)",
+        "Prospective Medicare or Medicaid method"
+      ],
+      "note": "Each hospital sets its own FAP eligibility thresholds and AGB percentage. Those are not in CMS Hospital General Information and must come from each hospital's FAP."
+    },
+    "billing_and_collections_501r6": {
+      "rule": "A hospital must make reasonable efforts to determine whether an individual is FAP-eligible before engaging in extraordinary collection actions (ECAs).",
+      "eca_examples": [
+        "Selling an individual's debt to another party (unless conditions in the regulation are met)",
+        "Reporting adverse information to consumer credit reporting agencies",
+        "Deferring, denying, or requiring payment before providing medically necessary care because of unpaid prior bills",
+        "Actions requiring legal or judicial process, such as liens, foreclosure, bank levies, civil actions, arrest, body attachment, or wage garnishment"
+      ]
+    },
+    "cms_hospital_general_information_proxy": {
+      "field": "hospitals.hospital_ownership",
+      "nonprofit_values": [
+        "Voluntary non-profit - Private",
+        "Voluntary non-profit - Church",
+        "Voluntary non-profit - Other"
+      ],
+      "flag_column": "hospitals.is_nonprofit = 1 when hospital_ownership starts with 'Voluntary non-profit'",
+      "caveat": "CMS ownership is a proxy. It does not prove 501(c)(3) status or 501(r) compliance. Government, proprietary, physician-owned, tribal, VA and DoD hospitals are not flagged."
+    },
+    "sources": [
+      "https://www.irs.gov/charities-non-profits/financial-assistance-policies-faps",
+      "https://www.irs.gov/charities-non-profits/limitation-on-charges-section-501r5",
+      "https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6",
+      "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.501(r)-5",
+      "https://data.cms.gov/provider-data/dataset/xubh-q36u"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "MBB2-030",
+  "title": "CLEAN: legit Level 5 stroke symptoms, OOP max reached mid-claim",
+  "is_clean_control": true,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440009",
+    "name": "CUMBERLAND MEDICAL CENTER",
+    "state": "TN",
+    "county": "CUMBERLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-030-H1",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "description": "Level 5 is supported: sudden weakness and slurred speech, head CT, labs, EKG, four IV medicines, transfer to a stroke center.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-030-H2",
+      "looks_like": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 11
+        }
+      ],
+      "description": "Three additional IV pushes is under the outpatient MUE.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-030-H3",
+      "looks_like": "eob_oop_max_violation",
+      "line_refs": [],
+      "description": "$365 was left before the out-of-pocket max and exactly $365 of cost sharing was applied.",
+      "document": "insurer_eob"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 365.0,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 365.0
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

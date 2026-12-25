@@ -1,0 +1,75 @@
+{
+  "bill_id": "MBB-008",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "explanation": "Outpatient hospital MUE for 96374 (initial IV push, single/initial drug) is 1 unit per date of service; 3 units were billed. Additional pushes are not reported as extra units of 96374."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 3.0,
+      "billed_amount": 310.0,
+      "estimated_overcharge": 307.0,
+      "explanation": "Billed $310.00 is 103.33x the Medicare allowance (~$3.00 CLFS). OPPS Addendum B assigns 36415 no higher separate APC facility rate (status Q4/A)."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "Line 4: 1 \u00d7 $240.00 = $240.00, but the line total is $265.00 (off by $25.00). Bill-level sum of stated line totals equals the stated total of $4,103.00, so the error is line-level only."
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 is billed on lines 4 and 5 for the same date of service (02/16/2027) with no repeat-procedure modifier (76, 77, 59, XE, XS, XP, or XU)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 265.0,
+      "estimated_overcharge": 256.54,
+      "explanation": "Line total $265.00 is 31.32x the Medicare CBC allowance (~$8.46 CLFS). Even the $240.00 unit price is 28.37x. OPPS Addendum B has no higher separate APC rate for 85025."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 240.0,
+      "estimated_overcharge": 231.54,
+      "explanation": "Billed $240.00 is 28.37x the Medicare CBC allowance (~$8.46 CLFS). OPPS Addendum B has no higher separate APC facility rate for 85025."
+    }
+  ]
+}

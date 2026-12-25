@@ -1,0 +1,35 @@
+INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL
+1350 East Market Street, Warren, OH 44482                Tel (330) 841-9011
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 76-0231064   FL6 STMT COVERS PERIOD 10/13/2026 THRU 10/13/2026   FL3a PAT CNTL # 857328068
+FL57 CCN 360055   FL56 NPI 1777707115   FL50 PAYER UnitedChoice Health - UnitedChoice HDHP 4000
+Patient:             Taylor Notreal                                                    Statement date:   11/21/2026
+Address:             6722 Birch St, Warren, OH 44482                                   Account #:        857328068
+Date of birth:       12/25/1971                                                        Service dates:    10/13/2026 - 10/13/2026
+Primary payer:       UnitedChoice Health - UnitedChoice HDHP 4000                      Payment due:      12/16/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0740    SLEEP LAB OVERNIGHT STUDY                                95810          10/13/2026   1         2,775.82      0.00
+02     0740    SLEEP HOME TEST UNATTENDED                               95806          10/13/2026   1           794.01      0.00
+
+       0001    TOTAL CHARGES                                                                                  3,569.83      0.00
+
+TOTAL CHARGES                                                                                               3,569.83
+PAYMENTS AND ADJUSTMENTS
+     11/15/2026      INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                1,581.03-
+     11/15/2026      CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                  1,813.13-
+
+
+PATIENT BALANCE DUE                                                                                         $175.67
+
+Questions about this bill? Call Patient Financial Services at (330) 841-9011, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

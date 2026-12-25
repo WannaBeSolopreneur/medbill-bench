@@ -1,0 +1,47 @@
+VERDE VALLEY MEDICAL CENTER
+269 South Candy Lane, Cottonwood, AZ 86326 Tel (928) 773-2357
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Jordan Specimen                                                    Statement date:        12/12/2026
+Address:             1636 Maple St, Cottonwood, AZ 86326                                Account #:             791672327
+Date of birth:       04/01/1984                                                         Service dates:         11/12/2026 - 11/12/2026
+Primary payer:       SELF-PAY / UNINSURED                                               Payment due:           01/06/2027
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+025X             PHARMACY                                                                                           $69.10
+031X             PATHOLOGY                                                                                        $161.73
+051X             CLINIC                                                                                          $4,122.80
+TOTAL CHARGES                                                                                                  $4,353.63
+PAYMENTS AND ADJUSTMENTS
+  11/12/2026         UNINSURED DISCOUNT 15%                                                                       ($653.04)
+
+
+PATIENT BALANCE DUE                                                                                           $3,700.59
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (928) 773-2357, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+VERDE VALLEY MEDICAL CENTER
+269 South Candy Lane, Cottonwood, AZ 86326 Tel (928) 773-2357
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     11/12/2026        0250        LIDOCAINE 1% 10ML                                             1       $69.10
+2     11/12/2026        0510        EXCISE BENIGN LES TRUNK/ARM/LEG                    11400      1    $3,304.23
+3     11/12/2026        0510        LAC REPAIR SIMPLE UP TO 2.5CM                      12001-59   1     $818.57
+4     11/12/2026        0310        SURG PATH TISSUE EXAM LVL IV                       88305      1     $161.73
+                                    PAGE SUBTOTAL                                                     $4,353.63
+                                    RUNNING TOTAL OF CHARGES                                          $4,353.63
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                           Page 2
+

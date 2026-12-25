@@ -1,0 +1,90 @@
+{
+  "bill_id": "MBB-003",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99283"
+      ],
+      "explanation": "Line 1 units*unit_price = 1*$891.00 = $891.00, but line total is $896.50 (off by $5.50).",
+      "units": 1,
+      "unit_price": 891.0,
+      "line_total": 896.5
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 is billed on lines 2 and 4 on 02/28/2027 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 102.23,
+      "explanation": "Line 2 85025 billed $110.00 (1 unit(s)), 14.16x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "81003"
+      ],
+      "expected_medicare_rate": 2.19,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 187.81,
+      "explanation": "Line 3 81003 billed $190.00 (1 unit(s)), 86.76x the Medicare OPPS facility allowed amount of $2.19 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 102.23,
+      "explanation": "Line 4 85025 billed $110.00 (1 unit(s)), 14.16x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 145.0,
+      "billed_amount": 1291.0,
+      "estimated_overcharge": 1146.0,
+      "explanation": "Line 5 96360 billed $1291.00 (1 unit(s)), 8.90x the Medicare OPPS facility allowed amount of $145.00 per unit."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay patient GFE $1,668.98 vs stated total $2,597.50; difference $928.52 >= $400.",
+      "stated_total": 2597.5,
+      "good_faith_estimate": 1668.98,
+      "difference": 928.52
+    }
+  ]
+}

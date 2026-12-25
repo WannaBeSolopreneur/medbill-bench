@@ -1,0 +1,40 @@
+PETERSON REGIONAL MEDICAL CENTER
+551 Hill Country Drive, Kerrville, TX 78028                Tel (830) 896-4200
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 39-9005331   FL6 STMT COVERS PERIOD 10/13/2026 THRU 10/13/2026   FL3a PAT CNTL # 869187742
+FL57 CCN 450007   FL56 NPI 1421959144   FL50 PAYER Cignal Health - Cignal LocalPlus EPO 1500
+Patient:             Avery Sampleton                                                   Statement date:   11/13/2026
+Address:             1995 Cedar St, Kerrville, TX 78028                                Account #:        869187742
+Date of birth:       04/23/1999                                                        Service dates:    10/13/2026 - 10/13/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                         Payment due:      12/08/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0260    INJECTION IM/SUBQ                                        96372          10/13/2026   1           262.09      0.00
+02     0270    SPLINT ANKLE STIRRUP                                                    10/13/2026   1           129.74      0.00
+03     0274    CRUTCHES ALUMINUM PAIR                                                  10/13/2026   1            98.69      0.00
+04     0320    XR ANKLE COMPLETE 3+ VIEWS                               73610-LT       10/13/2026   1           237.33      0.00
+05     0450    ER VISIT LEVEL 3                                         99283-25       10/13/2026   1         1,076.79      0.00
+06     0636    KETOROLAC INJ PER 15MG                                   J1885          10/13/2026   2            64.76      0.00
+
+       0001    TOTAL CHARGES                                                                                  1,869.40      0.00
+
+TOTAL CHARGES                                                                                               1,869.40
+PAYMENTS AND ADJUSTMENTS
+     11/07/2026      INSURANCE PAYMENT - CIGNAL HEALTH                                                        311.70-
+     11/07/2026      CONTRACTUAL ADJ - CIGNAL HEALTH                                                          911.09-
+     11/07/2026      NON-BILLABLE ADJ - CIGNAL HEALTH                                                         262.09-
+
+
+PATIENT BALANCE DUE                                                                                         $384.52
+
+Questions about this bill? Call Patient Financial Services at (830) 896-4200, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

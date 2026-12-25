@@ -1,0 +1,19 @@
+{
+  "bill_id": "MBB-039",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 936.0,
+      "estimated_overcharge": 468.0,
+      "explanation": "CPT 74177 was billed twice on 03/19/2027 for identical abdomen and pelvis CT scans with contrast, without a valid repeat-procedure or distinct-service modifier. The second $468.00 charge appears duplicative."
+    }
+  ]
+}

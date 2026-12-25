@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-019",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "87880"
+   ],
+   "overcharge_usd": 67.17,
+   "medicare_rate": null,
+   "explanation": "CPT 87880 (Strep A rapid antigen test) is billed for 3 units on a single date of service, exceeding the CMS MUE limit of 2 units by 1 unit ($67.17/unit)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a Level 5 ER visit (99285) for a straightforward 1-hour pediatric visit for earache and fever involving only a rapid strep swab and oral ibuprofen/amoxicillin, whereas the facility billed a Level 3 visit (99283)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 261.36,
+  "physician_bill": null
+ }
+}

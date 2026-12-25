@@ -1,0 +1,26 @@
+Olentangy Radiology Inc
+527 Medical Pkwy Ste 464, Columbus, OH 43214 TIN 20-9523176 NPI 1332267390
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                                         2 PATIENT               Emerson Testwood
+3 DOB                     01/09/1999                                       11c PLAN                SELF-PAY / UNINSURED
+32 SERVICE FACILITY       RIVERSIDE METHODIST HOSPITAL                     33 BILLING PROVIDER     Olentangy Radiology Inc
+SPECIALTY                 Radiology                                        26 PATIENT ACCT         P8754364
+STATEMENT DATE            11/28/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI            F CHARGES
+
+1       11/02/2026       23      70450-26           CT HEAD/BRAIN NO CONTRAST                         1     7390               $166.49
+
+28 TOTAL CHARGE                                                                                                               $166.49
+
+
+AMOUNT YOU OWE                                                                                                               $166.49
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

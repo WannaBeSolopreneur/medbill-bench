@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-006",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 150.0,
+   "medicare_rate": null,
+   "explanation": "The hospital billed the full EOB patient responsibility of $309.99 without crediting the $150.00 deposit documented by receipt R6969517 for the same account and procedure. The remaining balance should be $159.99."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 159.99,
+  "physician_bill": null
+ }
+}

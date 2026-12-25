@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-036",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 136.4,
+   "medicare_rate": null,
+   "explanation": "Line 4 duplicates the CBC with automated differential on line 3, with identical date, CDM number and charge. The patient describes one blood draw, and there is no offsetting credit or indication of repeat testing."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 36.95,
+   "medicare_rate": null,
+   "explanation": "Three venipuncture units were billed on one date, exceeding the CMS outpatient hospital MUE of two units. The excess unit costs $36.95."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2696.0,
+  "physician_bill": null
+ }
+}

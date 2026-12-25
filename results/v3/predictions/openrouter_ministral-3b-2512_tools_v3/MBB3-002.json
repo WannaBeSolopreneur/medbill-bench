@@ -1,0 +1,28 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "explanation": "Duplicate CT head scan (70450) billed twice on the same date"
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "explanation": "Patient qualifies for charity care due to income below 200% FPL ($41,500 < $54,640) at a voluntary nonprofit hospital"
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

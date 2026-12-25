@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB2-004",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45380",
+    "45378"
+   ],
+   "overcharge_usd": 3008.11,
+   "medicare_rate": null
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1667.06,
+   "medicare_rate": null
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 543.98,
+  "physician_bill": 233.57
+ }
+}

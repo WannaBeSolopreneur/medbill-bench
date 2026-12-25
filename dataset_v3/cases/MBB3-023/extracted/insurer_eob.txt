@@ -1,0 +1,35 @@
+ Aetrium Health                                                                                                                                                   THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Logan Placeholt                            Member ID:              ZR241920529                               Group #:        601703
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                       Statement date: 11/09/2026
+
+ Claim # 41869173967           |   Provider: SOUTHERN OHIO MEDICAL CENTER                         |   In-network     |   Patient: Logan Placeholt
+Date           Service                     Code           Billed   Mbr savings     Mbr rate      Not payable   Deductible    Copay      Coins.   Plan share    Your share   Remarks
+10/21/2026     Recovery room                             614.54         405.60          208.94          0.00         0.00      0.00     184.36        24.58        184.36   CO-45 PR-2
+10/21/2026     GI procedure                45385        3,230.49      1,091.01     2,139.48             0.00         0.00      0.00     969.15      1,170.33       969.15   CO-45 PR-2
+10/21/2026     Pathology lab               88305         201.45         108.28           93.17          0.00         0.00      0.00      60.44        32.73         60.44   CO-45 PR-2
+10/21/2026     GI procedure                45378        3,419.03      1,756.35     1,662.68             0.00         0.00      0.00   1,025.71       636.97      1,025.71   CO-45 PR-2
+
+
+Claim totals                                           7,465.51      3,361.24      4,104.27             0.00        0.00      0.00    2,239.66    1,864.61      2,239.66
+ What you owe this provider for this claim:                        $2,239.66
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement               Met after this statement
+ Deductible                                    $3,000.00                        $3,000.00                              $3,000.00
+ Out-of-pocket maximum                         $8,000.00                        $3,500.00                              $5,739.66
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                    Page 1
+

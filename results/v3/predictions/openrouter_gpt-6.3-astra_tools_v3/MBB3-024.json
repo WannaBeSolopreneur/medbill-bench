@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A Level 5 ER visit is inconsistent with the brief, uncomplicated tick removal using tweezers and an antiseptic wipe. The bill shows no additional testing, treatment or substantial facility resources supporting this level."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "CMS lists Memorial Hospital in Carthage (CCN 141305) as a voluntary private nonprofit. Annual household income of $58,000 for four people is 175.76% of the 2026 federal poverty guideline, qualifying for full forgiveness under the default 200% FPL free-care threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

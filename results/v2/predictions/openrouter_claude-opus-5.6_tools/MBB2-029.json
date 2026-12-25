@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "12001",
+    "11400"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "Simple closure 12001 is bundled into excision 11400 (NCCI modifier indicator 1). Modifier XS claims a separate site, but the patient describes one mole on the upper back closed with stitches at that same spot, so the bypass is not valid."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 723.47,
+   "explanation": "Self-pay charge of $4,066.34 is about 5.6x the OPPS rate of $723.47."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a voluntary non-profit hospital. A household of 5 with $109,000 income is at 281.8% FPL, which is within the default 50% discount tier (at or below 400% FPL). 50% of the $5,135.19 balance is $2,567.60."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-028",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "82962"
+      ],
+      "expected_medicare_rate": 3.07,
+      "billed_amount": 240.0,
+      "estimated_overcharge": 236.93,
+      "explanation": "Line 3 82962 billed $240.00 (1 unit(s)), 78.18x the Medicare OPPS facility allowed amount of $3.07 per unit."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "explanation": "CPT 74177 billed with 4 units; Hospital Outpatient MUE is 2."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+ UnitedChoice Health                                                                                                                                               THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Morgan Demoray                             Member ID:              ZR498198158                                     Group #:        585351
+ Plan:                   UnitedChoice HDHP 4000                     Plan type:              HDHP with HSA                                   Statement date: 11/12/2026
+
+ Claim # 56680393041             |   Provider: UNITY MEDICAL CENTER               |    In-network       |     Patient: Morgan Demoray
+Date           Type of service             Code       Amt billed     Discounts        Allowed        Not cov.      Deductible       Copay    Coins.   Plan paid   You owe   Notes
+10/22/2026     Emergency room              99284        1,254.00        571.92          682.08              0.00         0.00        0.00     68.21     613.87      68.21   CO-45 PR-2
+10/22/2026     Pharmacy                    J1885           62.58         60.76            1.82              0.00         0.00        0.00      0.18        1.64      0.18   CO-45 PR-2
+10/22/2026     Laboratory                  81003           53.12         35.06           18.06              0.00         0.00        0.00      1.81      16.25       1.81   CO-45 PR-2
+10/22/2026     IV / injection              96374         649.41         301.71          347.70              0.00         0.00        0.00     34.77     312.93      34.77   CO-45 PR-2
+
+
+Claim totals                                           2,019.11        969.45         1,049.66          0.00            0.00         0.00   104.97      944.69     104.97
+ What you owe this provider for this claim:                          $104.97
+
+ Claim # 47382163816             |   Provider: Apex Emergency Medicine Partners                  |    Out-of-network            |   Patient: Morgan Demoray
+Date           Type of service             Code       Amt billed     Discounts        Allowed        Not cov.      Deductible       Copay    Coins.   Plan paid   You owe   Notes
+10/22/2026     Doctor visit                99284         365.10         185.69          179.41              0.00         0.00        0.00     17.94     161.47      17.94   CO-45 PR-2
+10/22/2026     Medical service             96374         112.52          58.98           53.54              0.00         0.00        0.00      5.35      48.19       5.35   CO-45 PR-2
+
+
+Claim totals                                             477.62        244.67          232.95           0.00            0.00         0.00    23.29      209.66      23.29
+ What you owe this provider for this claim:                            $23.29
+ Cost sharing for this claim was calculated under the federal No Surprises Act.
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement                Met after this statement
+ Deductible                                    $4,000.00                        $4,000.00                               $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $4,500.00                               $4,628.26
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                    Page 1
+

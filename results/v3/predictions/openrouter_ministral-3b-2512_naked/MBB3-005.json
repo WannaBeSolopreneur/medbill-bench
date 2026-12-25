@@ -1,0 +1,57 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": 364.16,
+   "medicare_rate": null,
+   "explanation": "Lines 1\u20132 (97110) and line 3 (97161) show CO-45 write-offs not reflected in the patient balance, despite matching EOB adjustments. The hospital bill\u2019s total charges ($1,298.33) minus the EOB\u2019s patient responsibility ($88.29) equals $210.04, but the EOB\u2019s $856.90 CO-45 adjustment is not credited."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": 37.52,
+   "medicare_rate": null,
+   "explanation": "The EOB\u2019s allowed amounts (187.60, 156.33, 97.50) are correctly applied, but the patient\u2019s OOP max ($2,688.29) was already met before these claims (deductible $1,500 + prior OOP $1,188.29). The coinsurance ($37.52 + $31.27 + $19.50) exceeds the allowed amount\u2019s share of the OOP max, but the EOB does not recompute this correctly for the patient\u2019s total OOP."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill|patient_context",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "97110",
+    "97161"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient\u2019s description (\u2018about an hour in all\u2019) and the bill\u2019s 6 units of 97110 (97110-50) + 1 unit of 97161 (97161-50) exceed the documented evaluation/exercise session. A 15-minute PT session is typically billed at 97110-50 (1 unit) or 97110-51 (2 units) for 30 mins, not 6 units of 97110 alone."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "72100",
+    "G0463",
+    "72148"
+   ],
+   "overcharge_usd": 1009.19,
+   "explanation": "The bill shows $1,788.44 total charges, but the EOB says the patient owes only $72.85 after a $487.85 contractual write-off (CO-45) and $291.40 insurance payment. The hospital did not post the CO-45 in full."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85
+ }
+}

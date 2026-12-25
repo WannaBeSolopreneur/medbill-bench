@@ -1,0 +1,42 @@
+{
+ "case_id": "MBD-003",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Harris Regional Hospital, Patient Financial Services",
+   "subject": "Request for a coded itemized bill and review of two charges",
+   "body": "To: Harris Regional Hospital, Patient Financial Services\nAccount number: 492360015\nPatient: Logan Placeholt\nStatement date: 11/28/2026\n\nI am a self-pay patient. My online statement for October 29, 2026 asks for $3,238.90 but shows no procedure codes, so I cannot check it.\n\nPlease send me an itemized bill with the procedure code, units and charge for every line. This is also a request under my HIPAA Right of Access, 45 CFR 164.524.\n\nPlease also review two lines. Line 3 is a liver blood panel at $160.58, and line 6 is a comprehensive metabolic panel from the same visit. These appear to be codes 80076 and 80053. If so, the national NCCI edits treat the liver panel as part of the larger panel, and no modifier can override that. Please remove the $160.58.\n\nLine 4 is ketorolac, 2 units for $81.56, or $40.78 per unit. If the code is J1885, Medicare's rate is $0.57 per unit. Please review that price.\n\nWith the liver panel removed, the balance would be $3,078.32. Please hold the account while you check.\n\nSincerely,\nLogan Placeholt"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/28/2026",
+    "Screenshot of the portal statement"
+   ],
+   "send_to": "Harris Regional Hospital, Patient Financial Services. Phone (828) 586-7000. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Take a screenshot of the portal statement with today's date on it.",
+    "Do not state the codes as a fact yet. They are our best match for the descriptions until the hospital sends the coded bill.",
+    "Write down the date you sent the request. The hospital has 30 days to act on it.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, my portal statement has no procedure codes. I need an itemized bill with codes for the balance of $3,238.90. Which address or form do you use for medical and billing record requests?"
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Harris Regional Hospital, Patient Financial Services",
+   "subject": "Formal HIPAA access request for my billing records",
+   "body": "To: Harris Regional Hospital, Patient Financial Services\nAccount number: 492360015\nPatient: Logan Placeholt\nStatement date: 11/28/2026\n\nWhat your portal can show does not limit what I can ask for. This is a formal request under the HIPAA Right of Access, 45 CFR 164.524.\n\nThat right covers the designated record set, and 45 CFR 164.501 says this includes billing records about me. Please send my billing records for October 29, 2026, with the codes, modifiers and units for each line, in electronic form to me. You must act on this request within 30 days of receiving it.\n\nMy questions also stand. If line 3 is code 80076 and line 6 is code 80053, the liver panel at $160.58 is part of the metabolic panel and must come off. That would leave $3,078.32.\n\nPlease keep the account on hold until I have the records and an answer. If you deny this request, please send the denial in writing with the reason.\n\nSincerely,\nLogan Placeholt"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "hipaa_access_request",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send the signed written access request to the hospital's medical records (health information) office as well as billing. Ask for electronic copies. Keep proof of the date. If 30 days pass with no records or written reason, file a HIPAA complaint with HHS at hhs.gov, and you can also complain to the state attorney general."
+  }
+ }
+}

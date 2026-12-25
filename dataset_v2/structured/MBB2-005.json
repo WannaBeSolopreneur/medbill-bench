@@ -1,0 +1,799 @@
+{
+ "payload": {
+  "case_id": "MBB2-005",
+  "hospital": {
+   "facility_id": "340004",
+   "facility_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "address": "601 N ELM ST",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "zip_code": "27261",
+   "county": "GUILFORD",
+   "telephone": "(336) 878-6000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Specimen",
+   "dob": "11/19/1984",
+   "address": "8160 Birch St, High Point, NC 27261",
+   "member_id": "ZR586052164",
+   "group": "233756"
+  },
+  "account": "878911235",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "25-8347833",
+  "hospital_npi": "1500989477",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-01",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 283.88,
+     "amount": 283.88,
+     "show_code": false,
+     "cdm": "417740"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-01",
+     "rev": "0352",
+     "code": "74177",
+     "mods": [],
+     "desc": "CT ABD + PELVIS WITH CONTRAST",
+     "units": 1,
+     "unit_price": 1551.18,
+     "amount": 1551.18,
+     "show_code": false,
+     "cdm": "611066"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-01",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 37.7,
+     "amount": 37.7,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-01",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 145.62,
+     "amount": 145.62,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-01",
+     "rev": "0258",
+     "code": "J7030",
+     "mods": [],
+     "desc": "NORMAL SALINE 1000ML",
+     "units": 1,
+     "unit_price": 76.04,
+     "amount": 76.04,
+     "show_code": false,
+     "cdm": "801852"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-01",
+     "rev": "0352",
+     "code": "74177",
+     "mods": [],
+     "desc": "CT ABD + PELVIS WITH CONTRAST",
+     "units": 1,
+     "unit_price": 1551.18,
+     "amount": 1551.18,
+     "show_code": false,
+     "cdm": "611066"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-01",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1925.43,
+     "amount": 1925.43,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 8,
+     "date": "2026-10-01",
+     "rev": "0352",
+     "code": "74177",
+     "mods": [],
+     "desc": "VOID CT ABD + PELVIS WITH CONTRAST",
+     "units": -1,
+     "unit_price": 1551.18,
+     "amount": -1551.18,
+     "show_code": false,
+     "cdm": "611066",
+     "reversal_of": 6
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-17",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -459.97
+    },
+    {
+     "date": "2026-11-17",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -2347.96
+    },
+    {
+     "date": "2026-11-19",
+     "desc": "PATIENT PAYMENT - THANK YOU",
+     "amount": -150.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-23",
+   "due_date": "2026-12-18",
+   "show_fap_line": true,
+   "from": "2026-10-01",
+   "through": "2026-10-01",
+   "total_charges": 4019.85,
+   "balance": 1061.92
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "HIGH POINT REGIONAL HEALTH SYSTEM",
+     "network": "In-network",
+     "claim_no": "56228305526",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-01",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 283.88,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 283.88,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-01",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1551.18,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1551.18,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-01",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.7,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 37.7,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-01",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.62,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 145.62,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-01",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 76.04,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 76.04,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-01",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1925.43,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1925.43,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 900.0,
+      "oop_met": 900.0
+     },
+     "ytd_after": {
+      "ded_met": 900.0,
+      "oop_met": 900.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 4019.85,
+     "total_discount": 0.0,
+     "total_allowed": 0.0,
+     "total_not_covered": 4019.85,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 0.0,
+     "total_you_owe": 0.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-01",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 283.88,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 283.88,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-01",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1551.18,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1551.18,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-01",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.7,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 37.7,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-01",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.62,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 145.62,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-01",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 76.04,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 76.04,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-01",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1925.43,
+       "discount": 0.0,
+       "allowed": 0.0,
+       "not_covered": 1925.43,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-16",
+        "MA01"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 0.0,
+     "correct_plan_paid": 0.0,
+     "processed": "2026-10-17"
+    }
+   ],
+   "processed": "2026-10-17",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Jordan Specimen",
+    "dob": "11/19/1984",
+    "address": "8160 Birch St, High Point, NC 27261",
+    "member_id": "ZR586052164",
+    "group": "233756"
+   }
+  },
+  {
+   "kind": "insurer_eob_revised",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "HIGH POINT REGIONAL HEALTH SYSTEM",
+     "network": "In-network",
+     "claim_no": "56228305526",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-01",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 283.88,
+       "discount": 187.36,
+       "allowed": 96.52,
+       "not_covered": 0.0,
+       "deductible": 96.52,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 96.52,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-01",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1551.18,
+       "discount": 873.96,
+       "allowed": 677.22,
+       "not_covered": 0.0,
+       "deductible": 677.22,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 677.22,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-01",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.7,
+       "discount": 24.88,
+       "allowed": 12.82,
+       "not_covered": 0.0,
+       "deductible": 12.82,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.82,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-01",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.62,
+       "discount": 96.11,
+       "allowed": 49.51,
+       "not_covered": 0.0,
+       "deductible": 49.51,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 49.51,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-01",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 76.04,
+       "discount": 50.19,
+       "allowed": 25.85,
+       "not_covered": 0.0,
+       "deductible": 25.85,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 25.85,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-01",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1925.43,
+       "discount": 1115.46,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 900.0,
+      "oop_met": 900.0
+     },
+     "ytd_after": {
+      "ded_met": 1761.92,
+      "oop_met": 2111.92
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 4019.85,
+     "total_discount": 2347.96,
+     "total_allowed": 1671.89,
+     "total_not_covered": 0.0,
+     "total_deductible": 861.92,
+     "total_copay": 350.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 459.97,
+     "total_you_owe": 1211.92,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-01",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 283.88,
+       "discount": 187.36,
+       "allowed": 96.52,
+       "not_covered": 0.0,
+       "deductible": 96.52,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 96.52,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-01",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1551.18,
+       "discount": 873.96,
+       "allowed": 677.22,
+       "not_covered": 0.0,
+       "deductible": 677.22,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 677.22,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-01",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.7,
+       "discount": 24.88,
+       "allowed": 12.82,
+       "not_covered": 0.0,
+       "deductible": 12.82,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.82,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-01",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 145.62,
+       "discount": 96.11,
+       "allowed": 49.51,
+       "not_covered": 0.0,
+       "deductible": 49.51,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 49.51,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-01",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 76.04,
+       "discount": 50.19,
+       "allowed": 25.85,
+       "not_covered": 0.0,
+       "deductible": 25.85,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 25.85,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-01",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1925.43,
+       "discount": 1115.46,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1211.92,
+     "correct_plan_paid": 459.97,
+     "processed": "2026-11-14"
+    }
+   ],
+   "processed": "2026-11-14",
+   "revised": true,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Jordan Specimen",
+    "dob": "11/19/1984",
+    "address": "8160 Birch St, High Point, NC 27261",
+    "member_id": "ZR586052164",
+    "group": "233756"
+   }
+  }
+ ]
+}

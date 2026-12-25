@@ -1,0 +1,42 @@
+{
+ "case_id": "MBD-015",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Peterson Regional Medical Center, Patient Financial Services",
+   "subject": "Payment from my second insurer is missing",
+   "body": "To: Peterson Regional Medical Center, Patient Financial Services\nAccount number: 493389209\nPatient: Morgan Testwood\nStatement date: 11/19/2026\n\nYour bill of November 19, 2026 asks for $654.00. It leaves out my second insurer.\n\nHarborline Supplemental Benefits processed this visit of October 5, 2026 on claim H840615936. Its EOB, dated November 10, 2026, says it paid you $594.00 and that I owe $60.00.\n\nPlease post the Harborline payment and send me a corrected bill for $60.00.\n\nSincerely,\nMorgan Testwood\n5931 Elm St, Kerrville, TX 78028"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/19/2026",
+    "Both EOBs"
+   ],
+   "send_to": "Peterson Regional Medical Center, Patient Financial Services. Phone (830) 896-4200. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Attach both EOBs, the one from Prairie BlueCross Mutual and the second one from Harborline.",
+    "Do not pay the $654.00. You owe $60.00.",
+    "Ask the hospital to add Harborline to your account as the second plan, so this does not happen again.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $654.00, but my second insurer, Harborline, paid you $594.00. Can you check for that payment and correct the balance to $60.00?"
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Peterson Regional Medical Center, Patient Financial Services",
+   "subject": "Your balance uses only the first of my two EOBs",
+   "body": "To: Peterson Regional Medical Center, Patient Financial Services\nAccount number: 493389209\nPatient: Morgan Testwood\nStatement date: 11/19/2026\n\nYou looked at the first EOB only. Prairie BlueCross Mutual is my primary plan, and it left $654.00 after its payment.\n\nHarborline is my second plan. Its EOB of November 10, 2026, claim H840615936, shows that it paid you $594.00 of that amount and left me $60.00.\n\nPlease find and post the $594.00 and send me a corrected bill for $60.00. If you say you did not receive it, tell me in writing and I will ask Harborline to trace the payment.\n\nSincerely,\nMorgan Testwood\n5931 Elm St, Kerrville, TX 78028"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "three_way_call",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Call Harborline and ask for proof of the $594.00 payment: the date and the check or transfer number. Then ask Harborline to join a three-way call with the billing office so they can match the payment to your account."
+  }
+ }
+}

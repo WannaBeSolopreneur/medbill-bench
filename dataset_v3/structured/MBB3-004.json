@@ -1,0 +1,146 @@
+{
+ "payload": {
+  "case_id": "MBB3-004",
+  "hospital": {
+   "facility_id": "490141",
+   "facility_name": "SPOTSYLVANIA REGIONAL MEDICAL CENTER",
+   "address": "4600 SPOTSYLVANIA PARKWAY",
+   "city": "FREDERICKSBURG",
+   "state": "VA",
+   "zip_code": "22408",
+   "county": "SPOTSYLVANIA",
+   "telephone": "(540) 498-4000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Quinn Notreal",
+   "dob": "06/24/1994",
+   "address": "2908 Elm St, Fredericksburg, VA 22408",
+   "member_id": "MB833572924",
+   "group": "660044"
+  },
+  "account": "976015462",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "79-2162112",
+  "hospital_npi": "1312107058",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 37.22,
+     "amount": 37.22,
+     "show_code": true,
+     "cdm": "811076"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-19",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 139.06,
+     "amount": 139.06,
+     "show_code": true,
+     "cdm": "209620"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-19",
+     "rev": "0324",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 332.51,
+     "amount": 332.51,
+     "show_code": true,
+     "cdm": "716886"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-19",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1618.49,
+     "amount": 1618.49,
+     "show_code": true,
+     "cdm": "509129"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-18",
+   "due_date": "2026-12-13",
+   "show_fap_line": true,
+   "from": "2026-10-19",
+   "through": "2026-10-19",
+   "total_charges": 2127.28,
+   "balance": 2127.28
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Fredericksburg PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1591021366",
+   "tin": "16-2549130",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 627.85,
+     "amount": 627.85,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-19",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 43.71,
+     "amount": 43.71,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "address": "500 Medical Pkwy Ste 304, Fredericksburg, VA 22408",
+   "account": "P2739086",
+   "total_charges": 671.56,
+   "balance": 671.56
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

@@ -1,0 +1,152 @@
+{
+ "census_counties/national_county2020.txt": {
+  "url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
+  "fetched_on": "2026-12-24",
+  "bytes": 126639,
+  "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6"
+ },
+ "cms_manual_ch4/clm104c04.pdf": {
+  "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c04.pdf",
+  "fetched_on": "2026-12-24",
+  "bytes": 1842101,
+  "sha256": "807c7b346a8bfe2dab2e5a0db22d1193adcea4d2c5adf796bccdc71784a03885"
+ },
+ "cms_nosurprises_help/help.html": {
+  "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights",
+  "fetched_on": "2026-12-24",
+  "bytes": 204335,
+  "sha256": "76bd7c9676108e7c362778016582c01821729facb79c2fd0e75fb45a9d48c1aa"
+ },
+ "cms_nosurprises_help2/dispute-bill.html": {
+  "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/submit-complaint",
+  "fetched_on": "2026-12-24",
+  "bytes": 199307,
+  "sha256": "07147c465d0680d6fbf089d0139cecd6f8f53710dc94235fb1c4553040573f5b"
+ },
+ "cms_opps_addenda_2026/2026-NFRM-Addendum-D1.csv": {
+  "url": "https://www.cms.gov/files/zip/2026-nfrm-opps-addenda.zip (member: Addendum D1 csv; the rest of the zip was not kept because it holds AMA descriptors)",
+  "fetched_on": "2026-12-24",
+  "bytes": 6975,
+  "sha256": "a500386dd5c53d64483442d4b9e459affacd348b341f603e1ee1c1856387363e"
+ },
+ "ecfr_26_1.501r-1/section-1.501r-1.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-26.xml?part=1&section=1.501(r)-1",
+  "fetched_on": "2026-12-24",
+  "bytes": 16765,
+  "sha256": "6404178d3bfeb82a8b9e77eefe2add3d3a346ec674c0848c1c2383f6f6abcc93"
+ },
+ "ecfr_26_1.501r-4/section-1.501r-4.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-26.xml?part=1&section=1.501(r)-4",
+  "fetched_on": "2026-12-24",
+  "bytes": 29782,
+  "sha256": "c1e8224bc8b0ba7a312c5f8801874090369e0b3786a7b7b3fbc3f1b3fec5a41c"
+ },
+ "ecfr_26_1.501r-5/section-1.501r-5.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-26.xml?part=1&section=1.501(r)-5",
+  "fetched_on": "2026-12-24",
+  "bytes": 16657,
+  "sha256": "aa08446b2c095c17b00801a1151571b76c9fc7d5e59d150acd70580d23397805"
+ },
+ "ecfr_26_1.501r-6/section-1.501r-6.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-26.xml?part=1&section=1.501(r)-6",
+  "fetched_on": "2026-12-24",
+  "bytes": 38450,
+  "sha256": "b3651e3c3d5bb716a6568ed7bafeb96e39ef46c702d5fb6afc5d569a44dbe539"
+ },
+ "ecfr_45_149.110/section-149.110.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.110",
+  "fetched_on": "2026-12-24",
+  "bytes": 8175,
+  "sha256": "75ce1a3342f9fc12e4ca566297fc6d008c11643c6a8f3040f3f9b126227dd00f"
+ },
+ "ecfr_45_149.120/section-149.120.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.120",
+  "fetched_on": "2026-12-24",
+  "bytes": 3985,
+  "sha256": "85f2478dea83e45bd686547c3a6cd3ad670969dfac99846a62482bc76fc162b4"
+ },
+ "ecfr_45_149.130/section-149.130.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.130",
+  "fetched_on": "2026-12-24",
+  "bytes": 3339,
+  "sha256": "296dc3cfce9cf0d9543ae796f0ec2daeb0c2509cf32e0cbf632f4df42fb5bae1"
+ },
+ "ecfr_45_149.30/section-149.30.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.30",
+  "fetched_on": "2026-12-24",
+  "bytes": 12238,
+  "sha256": "557fdab0d86bbb2dc9f35059425bb431fb7661bad83f9c665d029a4f6db57ff3"
+ },
+ "ecfr_45_149.410/section-149.410.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.410",
+  "fetched_on": "2026-12-24",
+  "bytes": 7706,
+  "sha256": "2461b5569c61e0b4eb194838ca84396e10dd0c0b9525aa195d1e4913dbdc8710"
+ },
+ "ecfr_45_149.420/section-149.420.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.420",
+  "fetched_on": "2026-12-24",
+  "bytes": 13059,
+  "sha256": "3bf7d14137a6365453fab392ad543e485fb3a746c1f59aba49ac39e8797383ba"
+ },
+ "ecfr_45_149.440/section-149.440.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.440",
+  "fetched_on": "2026-12-24",
+  "bytes": 1328,
+  "sha256": "9aceea005e6a237ce7b45152071f513bbda65ab83a96cb89adcc57e7ea1e9b18"
+ },
+ "ecfr_45_149.610/section-149.610.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.610",
+  "fetched_on": "2026-12-24",
+  "bytes": 23935,
+  "sha256": "d6dce0cd2d180b9fe2f45d5d1dd13df963e7d346ae0ab67be4f8b16c49c45873"
+ },
+ "ecfr_45_149.620/section-149.620.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=149&section=149.620",
+  "fetched_on": "2026-12-24",
+  "bytes": 33737,
+  "sha256": "bb8a6071098e8af4db994af26aec6e020d0620b40311cde73e3b60cc23f0d822"
+ },
+ "ecfr_45_164.501/section-164.501.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=164&section=164.501",
+  "fetched_on": "2026-12-24",
+  "bytes": 12744,
+  "sha256": "5e4740fe25c275c37e39f8e9028f25f40b24e3800e796e72b1efd71125bd2e57"
+ },
+ "ecfr_45_164.524/section-164.524.xml": {
+  "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=164&section=164.524",
+  "fetched_on": "2026-12-24",
+  "bytes": 13421,
+  "sha256": "194e4623274ae820702fd9bcece2f7525d4d34696d0a18ade64728f9ece2a612"
+ },
+ "fpl_aspe/poverty-guidelines.html": {
+  "url": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+  "fetched_on": "2026-12-24",
+  "bytes": 56667,
+  "sha256": "aa844e60b8bc3b0dd1af114acb7ba013a6c03d64709aa8a5fb3e018a6df08eb7"
+ },
+ "fpl_fr_2026_00755/2026-00755.htm": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
+  "fetched_on": "2026-12-24",
+  "bytes": 11666,
+  "sha256": "307da664c933f82b944c2eab55555ee957325bb931f97762a5cad094b005c93c"
+ },
+ "x12_carc/claim-adjustment-reason-codes.html": {
+  "url": "https://x12.org/codes/claim-adjustment-reason-codes",
+  "fetched_on": "2026-12-24",
+  "bytes": 230060,
+  "sha256": "1be3448b2aa6af87f3cb32b192f65ca8dc3e0fa11da6bbfa15e0b8d9fbcfe450"
+ },
+ "x12_group/claim-adjustment-group-codes.html": {
+  "url": "https://x12.org/codes/claim-adjustment-group-codes",
+  "fetched_on": "2026-12-24",
+  "bytes": 106596,
+  "sha256": "eda763d51fe1fa2bfa86b59bb41d44bf14bfd60395fb6081ecf57df77030f94a"
+ },
+ "x12_rarc/remittance-advice-remark-codes.html": {
+  "url": "https://x12.org/codes/remittance-advice-remark-codes",
+  "fetched_on": "2026-12-24",
+  "bytes": 513218,
+  "sha256": "79039eaf6389f542f6f9ba34ef2e1e44413d3363de9de68da40e674c5aad88da"
+ }
+}

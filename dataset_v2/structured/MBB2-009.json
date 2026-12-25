@@ -1,0 +1,348 @@
+{
+ "payload": {
+  "case_id": "MBB2-009",
+  "hospital": {
+   "facility_id": "360008",
+   "facility_name": "SOUTHERN OHIO MEDICAL CENTER",
+   "address": "1805 27TH STREET",
+   "city": "PORTSMOUTH",
+   "state": "OH",
+   "zip_code": "45662",
+   "county": "SCIOTO",
+   "telephone": "(740) 356-8435",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Other",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Sampleton",
+   "dob": "02/08/1965",
+   "address": "5177 Oak St, Portsmouth, OH 45662",
+   "member_id": "XQ736400609",
+   "group": "588438"
+  },
+  "account": "642275152",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "17-7327304",
+  "hospital_npi": "1943193538",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "rev": "0510",
+     "code": "G0463",
+     "mods": [],
+     "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+     "units": 1,
+     "unit_price": 565.78,
+     "amount": 565.78,
+     "show_code": true,
+     "cdm": "252978"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-09",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -206.75
+    },
+    {
+     "date": "2026-11-09",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -307.34
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-15",
+   "due_date": "2026-12-10",
+   "show_fap_line": true,
+   "from": "2026-10-15",
+   "through": "2026-10-15",
+   "total_charges": 565.78,
+   "balance": 51.69
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Lakeside Dermatology Associates",
+   "specialty": "dermatology",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1339370843",
+   "tin": "87-3617775",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-15",
+     "code": "17000",
+     "mods": [
+      "XS"
+     ],
+     "desc": "DESTRUCT PREMALIG LESION 1ST",
+     "units": 1,
+     "unit_price": 129.52,
+     "amount": 129.52,
+     "pos": "22"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-15",
+     "code": "11102",
+     "mods": [],
+     "desc": "SKIN BX TANGENTIAL 1ST LESION",
+     "units": 1,
+     "unit_price": 86.99,
+     "amount": 86.99,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-09",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -112.14
+    },
+    {
+     "date": "2026-11-09",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -76.33
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-12",
+   "address": "708 Medical Pkwy Ste 336, Portsmouth, OH 45662",
+   "account": "P7149173",
+   "total_charges": 216.51,
+   "balance": 28.04
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "SOUTHERN OHIO MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "98262366142",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 565.78,
+       "discount": 307.34,
+       "allowed": 258.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.69,
+       "plan_paid": 206.75,
+       "you_owe": 51.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 4200.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4251.69
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 565.78,
+     "total_discount": 307.34,
+     "total_allowed": 258.44,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 51.69,
+     "total_plan_paid": 206.75,
+     "total_you_owe": 51.69,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 565.78,
+       "discount": 307.34,
+       "allowed": 258.44,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 51.69,
+       "plan_paid": 206.75,
+       "you_owe": 51.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 51.69,
+     "correct_plan_paid": 206.75,
+     "processed": "2026-11-06"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Lakeside Dermatology Associates",
+     "network": "In-network",
+     "claim_no": "77803163805",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "17000",
+       "rev": null,
+       "desc": "DESTRUCT PREMALIG LESION 1ST",
+       "billed": 129.52,
+       "discount": 44.74,
+       "allowed": 84.78,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 16.96,
+       "plan_paid": 67.82,
+       "you_owe": 16.96,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-15",
+       "code": "11102",
+       "rev": null,
+       "desc": "SKIN BX TANGENTIAL 1ST LESION",
+       "billed": 86.99,
+       "discount": 31.59,
+       "allowed": 55.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.08,
+       "plan_paid": 44.32,
+       "you_owe": 11.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 4251.69
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4279.73
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 216.51,
+     "total_discount": 76.33,
+     "total_allowed": 140.18,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 28.04,
+     "total_plan_paid": 112.14,
+     "total_you_owe": 28.04,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-15",
+       "code": "17000",
+       "rev": null,
+       "desc": "DESTRUCT PREMALIG LESION 1ST",
+       "billed": 129.52,
+       "discount": 44.74,
+       "allowed": 84.78,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 16.96,
+       "plan_paid": 67.82,
+       "you_owe": 16.96,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-15",
+       "code": "11102",
+       "rev": null,
+       "desc": "SKIN BX TANGENTIAL 1ST LESION",
+       "billed": 86.99,
+       "discount": 31.59,
+       "allowed": 55.4,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.08,
+       "plan_paid": 44.32,
+       "you_owe": 11.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 28.04,
+     "correct_plan_paid": 112.14,
+     "processed": "2026-11-06"
+    }
+   ],
+   "processed": "2026-11-06",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Jordan Sampleton",
+    "dob": "02/08/1965",
+    "address": "5177 Oak St, Portsmouth, OH 45662",
+    "member_id": "XQ736400609",
+    "group": "588438"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+SOUTHERN OHIO MEDICAL CENTER
+1805 27Th Street, Portsmouth, OH 45662               Tel (740) 356-8435
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 91-0990489   FL6 STMT COVERS PERIOD 10/23/2026 THRU 10/23/2026            FL3a PAT CNTL # 591548441
+FL57 CCN 360008   FL56 NPI 1195691640   FL50 PAYER SELF-PAY / UNINSURED
+Patient:             Drew Mockford                                                     Statement date:    11/22/2026
+Address:             8992 Elm St, Portsmouth, OH 45662                                 Account #:         591548441
+Date of birth:       06/21/1982                                                        Service dates:     10/23/2026 - 10/23/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:       12/17/2026
+
+LN   FL42      FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN     FL47 TOT CHG   FL48 NC
+
+01   0360      KNEE ARTHROSCOPY MENISCUS TRIM                           29881-RT       10/23/2026   1         18,415.87      0.00
+02   0370      ANESTHESIA GAS + SUPPLIES                                               10/23/2026   1          1,186.40      0.00
+03   0636      ONDANSETRON INJ PER 1MG                                  J2405          10/23/2026   4             93.56      0.00
+04   0710      RECOVERY RM 1ST HR                                                      10/23/2026   1            944.40      0.00
+
+     0001      TOTAL CHARGES                                                                                  20,640.23      0.00
+
+TOTAL CHARGES                                                                                               20,640.23
+
+
+PATIENT BALANCE DUE                                                                                       $20,640.23
+
+Questions about this bill? Call Patient Financial Services at (740) 356-8435, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

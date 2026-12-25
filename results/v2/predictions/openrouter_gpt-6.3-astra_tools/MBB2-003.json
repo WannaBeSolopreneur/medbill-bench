@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "12002"
+   ],
+   "overcharge_usd": 812.4,
+   "medicare_rate": null,
+   "explanation": "The two simple laceration repair descriptions correspond to CPT 12001 and 12002. CMS NCCI prohibits billing these together (modifier indicator 0). The $812.40 column-2 charge for 12001 should be removed."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "12002"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 204.98,
+   "explanation": "The uninsured patient was charged $1,245.72 for simple laceration repair, approximately 6.08 times the Medicare OPPS rate of $204.98."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2412.83,
+   "medicare_rate": null,
+   "explanation": "CMS lists Tucson Medical Center as a voluntary nonprofit hospital. Household income of $41,000 for three people is 150.1% of the 2026 federal poverty guideline of $27,320, qualifying for free care under the default 200% FPL threshold. The entire outstanding balance qualifies for forgiveness."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

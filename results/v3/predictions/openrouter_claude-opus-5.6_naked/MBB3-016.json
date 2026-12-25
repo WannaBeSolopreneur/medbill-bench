@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 63.41,
+   "medicare_rate": null,
+   "explanation": "The EOB says the patient owes $63.41 on this claim. The receipt (R0927076, 11/06/2026, account P3223161) shows it was paid in full. The practice then moved that payment to a different account (P2721012) on 11/16/2026 and billed the $63.41 again. The correct balance is $0.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 265.64,
+  "physician_bill": 0.0
+ }
+}

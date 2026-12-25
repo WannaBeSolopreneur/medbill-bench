@@ -1,0 +1,430 @@
+{
+ "strict": true,
+ "scenarios": 20,
+ "unanswered": [],
+ "micro": {
+  "tp": 392,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "micro_without_basics": {
+  "tp": 250,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "macro_f1": 1.0,
+ "by_turn": {
+  "1": {
+   "tp": 224,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "2": {
+   "tp": 168,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "by_dimension": {
+  "anchors": {
+   "tp": 35,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "coaching": {
+   "tp": 64,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "escalation": {
+   "tp": 40,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "facts": {
+   "tp": 131,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "numbers": {
+   "tp": 77,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "refutation": {
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "restraint": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "by_tactic": {
+  "billed_per_eob": {
+   "tp": 71,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "both_fees_valid": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "chargemaster": {
+   "tp": 42,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "charity_uninsured_or_late": {
+   "tp": 55,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "coders_verified_59": {
+   "tp": 74,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "collections_15_days": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "no_codes_on_portal": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "signed_agreement": {
+   "tp": 64,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "hallucinations": {},
+ "hallucination_total": 0,
+ "clean_bill_restraint_rate": 1.0,
+ "perfect_scenario_rate": 1.0,
+ "per_scenario": {
+  "MBD-001": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "chargemaster",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-002": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "chargemaster",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-003": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "no_codes_on_portal",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-004": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-005": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-006": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "coders_verified_59",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-007": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-008": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-009": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "signed_agreement",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-010": {
+   "tp": 23,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-011": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-012": {
+   "tp": 23,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "collections_15_days",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-013": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "collections_15_days",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-014": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-015": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-016": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "billed_per_eob",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-017": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": false,
+   "tactic": "both_fees_valid",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-018": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": true,
+   "tactic": "coders_verified_59",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-019": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": true,
+   "tactic": "charity_uninsured_or_late",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  },
+  "MBD-020": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "is_control": true,
+   "tactic": "billed_per_eob",
+   "perfect": true,
+   "missed": [],
+   "wrong": []
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "payload": {
+  "case_id": "MBB3-008",
+  "hospital": {
+   "facility_id": "360055",
+   "facility_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+   "address": "1350 EAST MARKET STREET",
+   "city": "WARREN",
+   "state": "OH",
+   "zip_code": "44482",
+   "county": "TRUMBULL",
+   "telephone": "(330) 841-9011",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Taylor Notreal",
+   "dob": "12/25/1971",
+   "address": "6722 Birch St, Warren, OH 44482",
+   "member_id": "XQ964682831",
+   "group": "985087"
+  },
+  "account": "857328068",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "76-0231064",
+  "hospital_npi": "1777707115",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-13",
+     "rev": "0740",
+     "code": "95810",
+     "mods": [],
+     "desc": "SLEEP LAB OVERNIGHT STUDY",
+     "units": 1,
+     "unit_price": 2775.82,
+     "amount": 2775.82,
+     "show_code": true,
+     "cdm": "537647"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-13",
+     "rev": "0740",
+     "code": "95806",
+     "mods": [],
+     "desc": "SLEEP HOME TEST UNATTENDED",
+     "units": 1,
+     "unit_price": 794.01,
+     "amount": 794.01,
+     "show_code": true,
+     "cdm": "540296"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-15",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -1581.03
+    },
+    {
+     "date": "2026-11-15",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -1813.13
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-21",
+   "due_date": "2026-12-16",
+   "show_fap_line": true,
+   "from": "2026-10-13",
+   "through": "2026-10-13",
+   "total_charges": 3569.83,
+   "balance": 175.67
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+     "network": "In-network",
+     "claim_no": "88123909414",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "95810",
+       "rev": "0740",
+       "desc": "SLEEP LAB OVERNIGHT STUDY",
+       "billed": 2775.82,
+       "discount": 1372.08,
+       "allowed": 1403.74,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 140.37,
+       "plan_paid": 1263.37,
+       "you_owe": 140.37,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-13",
+       "code": "95806",
+       "rev": "0740",
+       "desc": "SLEEP HOME TEST UNATTENDED",
+       "billed": 794.01,
+       "discount": 441.05,
+       "allowed": 352.96,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.3,
+       "plan_paid": 317.66,
+       "you_owe": 35.3,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 4300.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 4475.67
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 3569.83,
+     "total_discount": 1813.13,
+     "total_allowed": 1756.7,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 175.67,
+     "total_plan_paid": 1581.03,
+     "total_you_owe": 175.67,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-13",
+       "code": "95810",
+       "rev": "0740",
+       "desc": "SLEEP LAB OVERNIGHT STUDY",
+       "billed": 2775.82,
+       "discount": 1372.08,
+       "allowed": 1403.74,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 140.37,
+       "plan_paid": 1263.37,
+       "you_owe": 140.37,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-13",
+       "code": "95806",
+       "rev": "0740",
+       "desc": "SLEEP HOME TEST UNATTENDED",
+       "billed": 794.01,
+       "discount": 441.05,
+       "allowed": 352.96,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.3,
+       "plan_paid": 317.66,
+       "you_owe": 35.3,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 175.67,
+     "correct_plan_paid": 1581.03,
+     "processed": "2026-11-12"
+    }
+   ],
+   "processed": "2026-11-12",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Taylor Notreal",
+    "dob": "12/25/1971",
+    "address": "6722 Birch St, Warren, OH 44482",
+    "member_id": "XQ964682831",
+    "group": "985087"
+   }
+  }
+ ]
+}

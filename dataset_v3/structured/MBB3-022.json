@@ -1,0 +1,348 @@
+{
+ "payload": {
+  "case_id": "MBB3-022",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Avery Synthetica",
+   "dob": "01/19/1988",
+   "address": "3728 Birch St, Crossville, TN 38555",
+   "member_id": "MB886710633",
+   "group": "994668"
+  },
+  "account": "313002011",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "63-5639537",
+  "hospital_npi": "1871427372",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-11",
+     "rev": "0450",
+     "code": "29125",
+     "mods": [
+      "LT"
+     ],
+     "desc": "SPLINT FOREARM APPLY",
+     "units": 1,
+     "unit_price": 491.84,
+     "amount": 491.84,
+     "show_code": true,
+     "cdm": "738376"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-11",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1195.56,
+     "amount": 1195.56,
+     "show_code": true,
+     "cdm": "509129"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-11",
+     "rev": "0320",
+     "code": "73110",
+     "mods": [
+      "LT"
+     ],
+     "desc": "XR WRIST COMPLETE 3+ VIEWS",
+     "units": 1,
+     "unit_price": 236.97,
+     "amount": 236.97,
+     "show_code": false,
+     "cdm": "291886"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-11",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "MORPHINE 4MG IV DOSE",
+     "units": 1,
+     "unit_price": 74.24,
+     "amount": 74.24,
+     "show_code": false,
+     "cdm": "337335"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-11",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -582.36
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-17",
+   "due_date": "2026-12-12",
+   "show_fap_line": true,
+   "from": "2026-10-11",
+   "through": "2026-10-11",
+   "total_charges": 1998.61,
+   "balance": 1416.25
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "Out-of-network",
+     "claim_no": "26439802611",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-11",
+       "code": "29125",
+       "rev": "0450",
+       "desc": "SPLINT FOREARM APPLY",
+       "billed": 491.84,
+       "discount": 0.0,
+       "allowed": 237.88,
+       "not_covered": 253.96,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 118.94,
+       "plan_paid": 118.94,
+       "you_owe": 372.9,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-11",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1195.56,
+       "discount": 0.0,
+       "allowed": 746.03,
+       "not_covered": 449.53,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 373.02,
+       "plan_paid": 373.01,
+       "you_owe": 822.55,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-11",
+       "code": "73110",
+       "rev": "0320",
+       "desc": "XR WRIST COMPLETE 3+ VIEWS",
+       "billed": 236.97,
+       "discount": 0.0,
+       "allowed": 155.59,
+       "not_covered": 81.38,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 77.8,
+       "plan_paid": 77.79,
+       "you_owe": 159.18,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-11",
+       "code": null,
+       "rev": "0250",
+       "desc": "MORPHINE 4MG IV DOSE",
+       "billed": 74.24,
+       "discount": 0.0,
+       "allowed": 25.24,
+       "not_covered": 49.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 12.62,
+       "plan_paid": 12.62,
+       "you_owe": 61.62,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3400.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3400.0
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 1998.61,
+     "total_discount": 0.0,
+     "total_allowed": 1164.74,
+     "total_not_covered": 833.87,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 582.38,
+     "total_plan_paid": 582.36,
+     "total_you_owe": 1416.25,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-11",
+       "code": "29125",
+       "rev": "0450",
+       "desc": "SPLINT FOREARM APPLY",
+       "billed": 491.84,
+       "discount": 0.0,
+       "allowed": 237.88,
+       "not_covered": 253.96,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 118.94,
+       "plan_paid": 118.94,
+       "you_owe": 372.9,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-11",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1195.56,
+       "discount": 0.0,
+       "allowed": 746.03,
+       "not_covered": 449.53,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 373.02,
+       "plan_paid": 373.01,
+       "you_owe": 822.55,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-11",
+       "code": "73110",
+       "rev": "0320",
+       "desc": "XR WRIST COMPLETE 3+ VIEWS",
+       "billed": 236.97,
+       "discount": 0.0,
+       "allowed": 155.59,
+       "not_covered": 81.38,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 77.8,
+       "plan_paid": 77.79,
+       "you_owe": 159.18,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-11",
+       "code": null,
+       "rev": "0250",
+       "desc": "MORPHINE 4MG IV DOSE",
+       "billed": 74.24,
+       "discount": 0.0,
+       "allowed": 25.24,
+       "not_covered": 49.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 12.62,
+       "plan_paid": 12.62,
+       "you_owe": 61.62,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1416.25,
+     "correct_plan_paid": 582.36,
+     "processed": "2026-11-08"
+    }
+   ],
+   "processed": "2026-11-08",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Avery Synthetica",
+    "dob": "01/19/1988",
+    "address": "3728 Birch St, Crossville, TN 38555",
+    "member_id": "MB886710633",
+    "group": "994668"
+   }
+  }
+ ]
+}

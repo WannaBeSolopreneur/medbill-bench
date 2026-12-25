@@ -1,0 +1,105 @@
+{
+  "case_id": "MBB2-001",
+  "title": "ER ankle sprain billed Level 5, duplicate supply, contractual adj missing",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450021",
+    "name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "state": "TX",
+    "county": "DALLAS",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "DALLAS",
+    "mac": "04412",
+    "number": "11"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-001-T1",
+      "trap_type": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "codes": [
+        "99285"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Rolled ankle, one X-ray, a wrap and ibuprofen, about an hour. No labs, CT, IV or monitoring on the bill.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "supported_codes": [
+        "99281",
+        "99282",
+        "99283"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-001-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [],
+      "overcharge_usd": 44.66,
+      "medicare_rate": null,
+      "evidence": "Elastic bandage charged twice with no reversal; one ankle was wrapped.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-001-T3",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1643.75,
+      "medicare_rate": null,
+      "evidence": "Hospital posted the plan payment but never posted the CO-45 write-off shown on the EOB.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 2035.09,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": null
+  },
+  "total_overcharge_usd": 1688.41,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

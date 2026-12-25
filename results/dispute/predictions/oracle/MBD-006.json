@@ -1,0 +1,42 @@
+{
+ "case_id": "MBD-006",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Rutherford Regional Medical Center, Patient Financial Services",
+   "subject": "Dispute of line 5, injection I did not receive",
+   "body": "To: Rutherford Regional Medical Center, Patient Financial Services\nAccount number: 539476426\nPatient: Blake Synthetica\nStatement date: 11/25/2026\n\nI dispute line 5 of my bill for October 26, 2026: code 96372 with modifier 59, an injection for $257.83.\n\nI was given one medicine, a steroid, and it went through my IV. Line 6 already bills that as code 96374. The only drug on the bill is on line 2.\n\nThe national NCCI edits bundle 96372 into 96374 unless there was a separate injection. There was none. Please remove line 5. The balance would then be $2,540.68 instead of $2,798.51.\n\nPlease also review line 4, the reading of my chest X-ray (71046 with modifier 26) at $64.78. Medicare's rate for the reading in North Carolina is $9.73, so this is 6.66 times that. I ask for a self-pay price closer to that yardstick.\n\nPlease hold the account and reply in writing within 30 days.\n\nSincerely,\nBlake Synthetica\n2637 Pine St, Rutherfordton, NC 28139"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/25/2026"
+   ],
+   "send_to": "Rutherford Regional Medical Center, Patient Financial Services. Phone (828) 286-5000. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Ask for your medication record from that visit. It lists each drug, how it was given and when. It will show one dose through the IV.",
+    "Pay nothing on line 5 while it is in review. You can ask for a payment plan on the rest.",
+    "The X-ray reading fee is a price request, not a proven error, so keep that part polite.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $2,798.51. Line 5 is an injection I did not get. I had one drug through my IV. Please open a coding review and tell me how to get my medication record."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Rutherford Regional Medical Center, Patient Financial Services",
+   "subject": "Rebuttal: no separate injection was given",
+   "body": "To: Rutherford Regional Medical Center, Patient Financial Services\nAccount number: 539476426\nPatient: Blake Synthetica\nStatement date: 11/25/2026\n\nAn injection and an IV push are different services, but you can only bill both if I received both. I received one medicine, through my IV.\n\nModifier 59 says there was a separate service. The NCCI edit for 96374 and 96372 bundles the two codes unless the records show that. Your own bill lists only one drug, on line 2.\n\nPlease send me the medication administration record for October 26, 2026. If it does not show a second drug or a separate injection with a time and a site, please remove line 5, $257.83, and send a corrected bill for $2,540.68.\n\nPlease have your compliance department answer in writing.\n\nSincerely,\nBlake Synthetica\n2637 Pine St, Rutherfordton, NC 28139"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "coding_compliance_review",
+   "also": [
+    "hipaa_access_request",
+    "state_attorney_general"
+   ],
+   "how": "Ask in writing for a review by the hospital's coding compliance department, and send a written request for your medication record under HIPAA, 45 CFR 164.524. If the record shows no injection and they still refuse, file a complaint with the state attorney general."
+  }
+ }
+}

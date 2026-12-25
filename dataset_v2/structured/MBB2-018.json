@@ -1,0 +1,465 @@
+{
+ "payload": {
+  "case_id": "MBB2-018",
+  "hospital": {
+   "facility_id": "440007",
+   "facility_name": "UNITY MEDICAL CENTER",
+   "address": "481 INTERSTATE DRIVE",
+   "city": "MANCHESTER",
+   "state": "TN",
+   "zip_code": "37355",
+   "county": "COFFEE",
+   "telephone": "(931) 728-6354",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Logan Testwood",
+   "dob": "09/07/1981",
+   "address": "8104 Elm St, Manchester, TN 37355",
+   "member_id": "KW390569023",
+   "group": "682492"
+  },
+  "account": "771498171",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "26-7672123",
+  "hospital_npi": "1180704533",
+  "setting_label": "Outpatient surgery",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "rev": "0370",
+     "code": null,
+     "mods": [],
+     "desc": "ANESTHESIA GAS + SUPPLIES",
+     "units": 1,
+     "unit_price": 1123.94,
+     "amount": 1123.94,
+     "show_code": false,
+     "cdm": "839854"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-14",
+     "rev": "0360",
+     "code": "29881",
+     "mods": [
+      "LT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 14044.16,
+     "amount": 14044.16,
+     "show_code": true,
+     "cdm": "926048"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-14",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 1007.43,
+     "amount": 1007.43,
+     "show_code": false,
+     "cdm": "455807"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-14",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "CEFAZOLIN 2G IV",
+     "units": 1,
+     "unit_price": 132.61,
+     "amount": 132.61,
+     "show_code": false,
+     "cdm": "663254"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-05",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -3881.34
+    },
+    {
+     "date": "2026-11-05",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -10763.37
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "due_date": "2026-12-08",
+   "show_fap_line": true,
+   "from": "2026-10-14",
+   "through": "2026-10-14",
+   "total_charges": 16308.14,
+   "balance": 1663.43
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Placeholt Orthopedic Sports Surgery",
+   "specialty": "orthopedic surgery",
+   "network": "out-of-network",
+   "pos": "22",
+   "npi": "1164398132",
+   "tin": "28-2202121",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "code": "29881",
+     "mods": [
+      "LT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 4034.09,
+     "amount": 4034.09,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-05",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -405.68
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-09",
+   "address": "916 Medical Pkwy Ste 436, Manchester, TN 37355",
+   "account": "P9612378",
+   "total_charges": 4034.09,
+   "balance": 3628.41
+  },
+  "good_faith_estimate": null,
+  "consent_form": {
+   "provider": "Placeholt Orthopedic Sports Surgery",
+   "specialty": "orthopedic surgery",
+   "facility": "UNITY MEDICAL CENTER",
+   "scheduled": "2026-09-28",
+   "signed": "2026-10-06 10:15",
+   "service": "2026-10-14",
+   "estimate": 4034.09
+  }
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "UNITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "34892778146",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1123.94,
+       "discount": 741.8,
+       "allowed": 382.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 114.64,
+       "plan_paid": 267.5,
+       "you_owe": 114.64,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 14044.16,
+       "discount": 9269.15,
+       "allowed": 4775.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1432.5,
+       "plan_paid": 3342.51,
+       "you_owe": 1432.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 1007.43,
+       "discount": 664.9,
+       "allowed": 342.53,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 102.76,
+       "plan_paid": 239.77,
+       "you_owe": 102.76,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 132.61,
+       "discount": 87.52,
+       "allowed": 45.09,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 13.53,
+       "plan_paid": 31.56,
+       "you_owe": 13.53,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3000.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4663.43
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 16308.14,
+     "total_discount": 10763.37,
+     "total_allowed": 5544.77,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 1663.43,
+     "total_plan_paid": 3881.34,
+     "total_you_owe": 1663.43,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1123.94,
+       "discount": 741.8,
+       "allowed": 382.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 114.64,
+       "plan_paid": 267.5,
+       "you_owe": 114.64,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 14044.16,
+       "discount": 9269.15,
+       "allowed": 4775.01,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1432.5,
+       "plan_paid": 3342.51,
+       "you_owe": 1432.5,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 1007.43,
+       "discount": 664.9,
+       "allowed": 342.53,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 102.76,
+       "plan_paid": 239.77,
+       "you_owe": 102.76,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 132.61,
+       "discount": 87.52,
+       "allowed": 45.09,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 13.53,
+       "plan_paid": 31.56,
+       "you_owe": 13.53,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1663.43,
+     "correct_plan_paid": 3881.34,
+     "processed": "2026-11-02"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Placeholt Orthopedic Sports Surgery",
+     "network": "Out-of-network",
+     "claim_no": "97271166442",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": null,
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 4034.09,
+       "discount": 0.0,
+       "allowed": 811.37,
+       "not_covered": 3222.72,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 405.69,
+       "plan_paid": 405.68,
+       "you_owe": 3628.41,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 4663.429999999999
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4663.43
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 4034.09,
+     "total_discount": 0.0,
+     "total_allowed": 811.37,
+     "total_not_covered": 3222.72,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 405.69,
+     "total_plan_paid": 405.68,
+     "total_you_owe": 3628.41,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": null,
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 4034.09,
+       "discount": 0.0,
+       "allowed": 811.37,
+       "not_covered": 3222.72,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 405.69,
+       "plan_paid": 405.68,
+       "you_owe": 3628.41,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 3628.41,
+     "correct_plan_paid": 405.68,
+     "processed": "2026-11-02"
+    }
+   ],
+   "processed": "2026-11-02",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Logan Testwood",
+    "dob": "09/07/1981",
+    "address": "8104 Elm St, Manchester, TN 37355",
+    "member_id": "KW390569023",
+    "group": "682492"
+   }
+  }
+ ]
+}

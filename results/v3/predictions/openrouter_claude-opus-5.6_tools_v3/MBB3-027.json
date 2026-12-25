@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "82962"
+   ],
+   "overcharge_usd": 26.05,
+   "medicare_rate": null,
+   "explanation": "Fingerstick glucose (82962) is billed as 2 units on line 2 plus 1 unit on line 3, for 3 units on 10/12/2026. The CMS practitioner MUE is 2 per date of service (MAI 3, so all lines are added). The patient describes only two fingersticks. The excess is 1 unit x $26.05."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 51.69,
+  "physician_bill": 24.68
+ }
+}

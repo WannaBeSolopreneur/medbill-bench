@@ -1,0 +1,14 @@
+{
+  "bill_id": "MBB-035",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1064.48,
+      "estimated_overcharge": null,
+      "explanation": "Wellmont Holston Valley Medical Center (Ballad Health) is a nonprofit hospital subject to IRS Section 501(r) Financial Assistance Policy rules, and the patient responsibility balance of $1,064.48 meets the $1,000 threshold. The patient should be screened for financial assistance before paying."
+    }
+  ]
+}

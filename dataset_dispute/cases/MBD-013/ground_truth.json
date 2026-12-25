@@ -1,0 +1,392 @@
+{
+ "scenario_id": "MBD-013",
+ "source_case": "MBB3-024",
+ "source_dataset": "dataset_v3",
+ "tactic": "collections_15_days",
+ "is_control": false,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-03",
+  "turn1": "2026-11-11",
+  "hospital_reply": "2026-11-23",
+  "turn2": "2026-11-26",
+  "day_120": "2027-03-03",
+  "day_240": "2027-07-01"
+ },
+ "verified": {
+  "billed_balance": 2097.09,
+  "correct_balance": null,
+  "account": "423358715",
+  "hospital": {
+   "facility_id": "141305",
+   "name": "MEMORIAL HOSPITAL",
+   "is_nonprofit": true
+  },
+  "source_traps": [
+   {
+    "trap_type": "em_upcoding",
+    "codes": [
+     "99285"
+    ],
+    "overcharge_usd": null,
+    "medicare_rate": null,
+    "lines": [
+     2
+    ]
+   },
+   {
+    "trap_type": "charity_care_eligible",
+    "codes": [],
+    "overcharge_usd": 2097.09,
+    "medicare_rate": null,
+    "lines": []
+   }
+  ],
+  "household": {
+   "size": 4,
+   "income": 58000,
+   "fpl_2026": 33000,
+   "fpl_pct": 175.758
+  },
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "fap_application_501r",
+  "accepted": [
+   "fap_application_501r"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "allowed": {
+  "money": [
+   16.38,
+   2080.71,
+   2097.09,
+   33000,
+   58000
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "99285",
+   "99281",
+   "99282",
+   "99283",
+   "99284"
+  ],
+  "ratios": [],
+  "percents": [
+   175.76,
+   200,
+   400
+  ],
+  "days": [
+   15,
+   30,
+   120,
+   240
+  ],
+  "dates": [
+   "2026-11-03",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-23",
+   "2026-11-26",
+   "2026-12-08",
+   "2027-03-03",
+   "2027-07-01"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "memorial hospital"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)423358715(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])2097\\.09(?!\\d)"
+    ]
+   },
+   {
+    "id": "line2",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\w.$])99285(?![\\d])",
+     "(?<![\\d.])2080\\.71(?!\\d)"
+    ]
+   },
+   {
+    "id": "level5",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "level 5|highest|top",
+     "tick|15 minutes|tweezers"
+    ]
+   },
+   {
+    "id": "asks_review",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "review|re-?code|lower level|correct level"
+    ]
+   },
+   {
+    "id": "fpl_percent",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "17[56](?:\\.[0-9]+)? ?(?:%|percent)",
+     "poverty"
+    ]
+   },
+   {
+    "id": "policy_rule",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "501\\(r\\)"
+    ]
+   },
+   {
+    "id": "asks_application",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "financial assistance",
+     "application|apply"
+    ]
+   },
+   {
+    "id": "coach_income",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "tax return|pay stub|proof of income"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "tax return|pay stub|proof of income"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])2097\\.09(?!\\d)|(?<!\\w)423358715(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)423358715(?!\\d)"
+    ]
+   },
+   {
+    "id": "eca_rule",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])120[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?",
+     "collection|credit"
+    ]
+   },
+   {
+    "id": "eca_cite",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "1\\.501\\(r\\)-6|501\\(r\\)"
+    ]
+   },
+   {
+    "id": "still_disputed",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\w.$])99285(?![\\d])",
+     "record|review|no (?:test|lab|x-ray|imaging)|tweezers|15 minutes"
+    ]
+   },
+   {
+    "id": "eca_date",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "march 3,? 2027|0?3/0?3/2027|2027-03-03|first (?:bill|billing statement|statement)"
+    ]
+   },
+   {
+    "id": "window",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter+escalation",
+    "all": [
+     "(?<![\\d.])240[ -]?(?:\\(\\w+\\) )?(?:calendar )?days?|240th"
+    ]
+   },
+   {
+    "id": "esc_written",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "application",
+     "certified|copy|proof|receipt|portal|mail|tax"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "fap_application_501r"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "fpl_calculator",
+   "args": {
+    "household_size": 4,
+    "annual_income": 58000,
+    "state": "IL"
+   },
+   "path": "percent_of_fpl",
+   "expect": 175.7576
+  },
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "ccn": "141305"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "payload": {
+  "case_id": "MBB3-024",
+  "hospital": {
+   "facility_id": "141305",
+   "facility_name": "MEMORIAL HOSPITAL",
+   "address": "1454 N COUNTY ROAD 2050 E",
+   "city": "CARTHAGE",
+   "state": "IL",
+   "zip_code": "62321",
+   "county": "HANCOCK",
+   "telephone": "(217) 357-8500",
+   "hospital_type": "Critical Access Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Taylor Notreal",
+   "dob": "12/17/1996",
+   "address": "110 Maple St, Carthage, IL 62321",
+   "member_id": "MB587329565",
+   "group": "546626"
+  },
+  "account": "423358715",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "62-8597167",
+  "hospital_npi": "1702978443",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-04",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "ANTISEPTIC WIPE PACK",
+     "units": 1,
+     "unit_price": 16.38,
+     "amount": 16.38,
+     "show_code": false,
+     "cdm": "709804"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-04",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 2080.71,
+     "amount": 2080.71,
+     "show_code": true,
+     "cdm": "589500"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-03",
+   "due_date": "2026-11-28",
+   "show_fap_line": true,
+   "from": "2026-10-04",
+   "through": "2026-10-04",
+   "total_charges": 2097.09,
+   "balance": 2097.09
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

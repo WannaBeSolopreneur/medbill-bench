@@ -1,0 +1,63 @@
+{
+  "bill_id": "MBB-008",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "duplicate_charge",
+    "math_error",
+    "mue_violation"
+  ],
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 505.0,
+      "estimated_overcharge": 240.0,
+      "explanation": "Code 85025 appears on 2 lines (4, 5) for the same date of service 2027-02-16 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $240.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier"
+    },
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1980.0,
+      "estimated_overcharge": 1320.0,
+      "explanation": "Code 96374 is billed for 3 units on 2027-02-16, above the 2027 Q1 NCCI MUE limit of 1 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "mue_limit": 1,
+      "total_units": 3.0
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 265.0,
+      "estimated_overcharge": 25.0,
+      "explanation": "Line 4 shows a total of $265.00, but 1 units x $240.00 = $240.00, a difference of $25.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

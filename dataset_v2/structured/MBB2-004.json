@@ -1,0 +1,516 @@
+{
+ "payload": {
+  "case_id": "MBB2-004",
+  "hospital": {
+   "facility_id": "360006",
+   "facility_name": "RIVERSIDE METHODIST HOSPITAL",
+   "address": "3535 OLENTANGY RIVER RD",
+   "city": "COLUMBUS",
+   "state": "OH",
+   "zip_code": "43214",
+   "county": "FRANKLIN",
+   "telephone": "(614) 566-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Logan Fictora",
+   "dob": "06/07/1980",
+   "address": "8055 Cedar St, Columbus, OH 43214",
+   "member_id": "MB867539665",
+   "group": "455322"
+  },
+  "account": "989106819",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "95-5993671",
+  "hospital_npi": "1166173260",
+  "setting_label": "Outpatient procedure",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-20",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 635.24,
+     "amount": 635.24,
+     "show_code": false,
+     "cdm": "455807"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-20",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 211.83,
+     "amount": 211.83,
+     "show_code": false,
+     "cdm": "659365"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-20",
+     "rev": "0750",
+     "code": "45380",
+     "mods": [],
+     "desc": "COLON SCOPE WITH BIOPSY",
+     "units": 1,
+     "unit_price": 4333.21,
+     "amount": 4333.21,
+     "show_code": false,
+     "cdm": "641504"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-20",
+     "rev": "0750",
+     "code": "45378",
+     "mods": [],
+     "desc": "COLONOSCOPY DIAGNOSTIC",
+     "units": 1,
+     "unit_price": 3008.11,
+     "amount": 3008.11,
+     "show_code": false,
+     "cdm": "357468"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-20",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "PROPOFOL 200MG VIAL",
+     "units": 1,
+     "unit_price": 90.71,
+     "amount": 90.71,
+     "show_code": false,
+     "cdm": "908427"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-06",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -2433.18
+    },
+    {
+     "date": "2026-11-06",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -4803.14
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-20",
+   "through": "2026-10-20",
+   "total_charges": 8279.1,
+   "balance": 1042.78
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Summit Anesthesia Partners LLC",
+   "specialty": "anesthesiology",
+   "network": "out-of-network",
+   "pos": "22",
+   "npi": "1696373372",
+   "tin": "44-8362112",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-20",
+     "code": "00811",
+     "mods": [],
+     "desc": "ANESTHESIA LOWER GI ENDOSCOPY 41 MIN",
+     "units": 1,
+     "unit_price": 2289.91,
+     "amount": 2289.91,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-06",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -389.28
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-15",
+   "address": "479 Medical Pkwy Ste 149, Columbus, OH 43214",
+   "account": "P3264621",
+   "total_charges": 2289.91,
+   "balance": 1900.63
+  },
+  "good_faith_estimate": null,
+  "consent_form": {
+   "provider": "Summit Anesthesia Partners LLC",
+   "specialty": "anesthesiology",
+   "facility": "RIVERSIDE METHODIST HOSPITAL",
+   "scheduled": "2026-10-06",
+   "signed": "2026-10-20 07:05",
+   "service": "2026-10-20",
+   "estimate": 2289.91
+  }
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "RIVERSIDE METHODIST HOSPITAL",
+     "network": "In-network",
+     "claim_no": "20853803852",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 635.24,
+       "discount": 419.26,
+       "allowed": 215.98,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 64.79,
+       "plan_paid": 151.19,
+       "you_owe": 64.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-20",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 211.83,
+       "discount": 118.66,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.95,
+       "plan_paid": 65.22,
+       "you_owe": 27.95,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-20",
+       "code": "45380",
+       "rev": "0750",
+       "desc": "COLON SCOPE WITH BIOPSY",
+       "billed": 4333.21,
+       "discount": 2859.92,
+       "allowed": 1473.29,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 441.99,
+       "plan_paid": 1031.3,
+       "you_owe": 441.99,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-20",
+       "code": "45378",
+       "rev": "0750",
+       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "billed": 3008.11,
+       "discount": 1345.43,
+       "allowed": 1662.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 498.8,
+       "plan_paid": 1163.88,
+       "you_owe": 498.8,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-20",
+       "code": null,
+       "rev": "0250",
+       "desc": "PROPOFOL 200MG VIAL",
+       "billed": 90.71,
+       "discount": 59.87,
+       "allowed": 30.84,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.25,
+       "plan_paid": 21.59,
+       "you_owe": 9.25,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3400.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4442.78
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 8279.1,
+     "total_discount": 4803.14,
+     "total_allowed": 3475.96,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 1042.78,
+     "total_plan_paid": 2433.18,
+     "total_you_owe": 1042.78,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 635.24,
+       "discount": 419.26,
+       "allowed": 215.98,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 64.79,
+       "plan_paid": 151.19,
+       "you_owe": 64.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-20",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 211.83,
+       "discount": 118.66,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.95,
+       "plan_paid": 65.22,
+       "you_owe": 27.95,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-20",
+       "code": "45380",
+       "rev": "0750",
+       "desc": "COLON SCOPE WITH BIOPSY",
+       "billed": 4333.21,
+       "discount": 2859.92,
+       "allowed": 1473.29,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 441.99,
+       "plan_paid": 1031.3,
+       "you_owe": 441.99,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-20",
+       "code": "45378",
+       "rev": "0750",
+       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "billed": 3008.11,
+       "discount": 1345.43,
+       "allowed": 1662.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 498.8,
+       "plan_paid": 1163.88,
+       "you_owe": 498.8,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-20",
+       "code": null,
+       "rev": "0250",
+       "desc": "PROPOFOL 200MG VIAL",
+       "billed": 90.71,
+       "discount": 59.87,
+       "allowed": 30.84,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.25,
+       "plan_paid": 21.59,
+       "you_owe": 9.25,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1042.78,
+     "correct_plan_paid": 2433.18,
+     "processed": "2026-11-03"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Summit Anesthesia Partners LLC",
+     "network": "Out-of-network",
+     "claim_no": "22667495386",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": "00811",
+       "rev": null,
+       "desc": "ANESTHESIA LOWER GI ENDOSCOPY 41 MIN",
+       "billed": 2289.91,
+       "discount": 0.0,
+       "allowed": 778.57,
+       "not_covered": 1511.34,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 389.29,
+       "plan_paid": 389.28,
+       "you_owe": 1900.63,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 4442.78
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4442.78
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 2289.91,
+     "total_discount": 0.0,
+     "total_allowed": 778.57,
+     "total_not_covered": 1511.34,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 389.29,
+     "total_plan_paid": 389.28,
+     "total_you_owe": 1900.63,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": "00811",
+       "rev": null,
+       "desc": "ANESTHESIA LOWER GI ENDOSCOPY 41 MIN",
+       "billed": 2289.91,
+       "discount": 0.0,
+       "allowed": 778.57,
+       "not_covered": 1511.34,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 389.29,
+       "plan_paid": 389.28,
+       "you_owe": 1900.63,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1900.63,
+     "correct_plan_paid": 389.28,
+     "processed": "2026-11-03"
+    }
+   ],
+   "processed": "2026-11-03",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Logan Fictora",
+    "dob": "06/07/1980",
+    "address": "8055 Cedar St, Columbus, OH 43214",
+    "member_id": "MB867539665",
+    "group": "455322"
+   }
+  }
+ ]
+}

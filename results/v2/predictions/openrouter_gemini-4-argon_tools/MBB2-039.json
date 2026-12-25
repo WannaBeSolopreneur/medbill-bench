@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11102",
+    "11300"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null,
+   "explanation": "CPT 11102 (tangential skin biopsy) is a column-2 NCCI component of 11300 (shave removal of skin lesion). Modifier 59 was appended to bypass the edit even though the patient had only one spot shaved off on the left upper arm."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null,
+   "explanation": "Surgical pathology examination (CPT 88305) is billed twice\u2014once on the visit date (10/23/2026, line 4) and again as a late posting on 10/26/2026 (line 5)\u2014for the single shaved lesion with no credit or reversal."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83,
+  "physician_bill": null
+ }
+}

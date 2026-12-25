@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-016",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99283-25",
+    "12002"
+   ],
+   "overcharge_usd": 63.41,
+   "medicare_rate": null,
+   "explanation": "Receipt R0927076 confirms payment of the full $63.41 EOB patient responsibility on 11/06/2026 for account P3223161. The physician transferred that payment to account P2721012 on 11/16/2026 and incorrectly billed the patient again."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 265.64,
+  "physician_bill": 0.0
+ }
+}

@@ -1,0 +1,27 @@
+Placeholt Orthopedic Sports Surgery
+916 Medical Pkwy Ste 436, Manchester, TN 37355 TIN 28-2202121 NPI 1164398132
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             KW390569023                                      2 PATIENT               Logan Testwood
+3 DOB                     09/07/1981                                       11c PLAN                Aetrium Open Access PPO 3000
+32 SERVICE FACILITY       UNITY MEDICAL CENTER                             33 BILLING PROVIDER     Placeholt Orthopedic Sports Surgery
+SPECIALTY                 Orthopedic Surgery                               26 PATIENT ACCT         P9612378
+STATEMENT DATE            11/09/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/14/2026       22      29881-LT           KNEE ARTHROSCOPY MENISCUS TRIM                    1     8132             $4,034.09
+
+28 TOTAL CHARGE                                                                                                           $4,034.09
+    11/05/2026       INSURANCE PAYMENT - AETRIUM HEALTH                                                                       -$405.68
+
+
+AMOUNT YOU OWE                                                                                                          $3,628.41
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                     Page 1
+

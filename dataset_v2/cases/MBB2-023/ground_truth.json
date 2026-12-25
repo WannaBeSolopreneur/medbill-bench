@@ -1,0 +1,96 @@
+{
+  "case_id": "MBB2-023",
+  "title": "EGD unbundling + pathology billed twice",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030007",
+    "name": "VERDE VALLEY MEDICAL CENTER",
+    "state": "AZ",
+    "county": "YAVAPAI",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-023-T1",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "43239",
+        "43235"
+      ],
+      "overcharge_usd": 2833.45,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 43239/43235, modifier indicator 0. The diagnostic scope is part of the scope with biopsy.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-023-T2",
+      "trap_type": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "88305"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Hospital billed the tissue exam and the pathology group billed the same exam globally with no modifier 26.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 1058.68,
+    "physician_bill": 35.22
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 572.2,
+    "physician_bill": null
+  },
+  "total_overcharge_usd": 2833.45,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

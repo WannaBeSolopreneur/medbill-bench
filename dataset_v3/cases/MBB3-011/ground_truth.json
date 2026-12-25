@@ -1,0 +1,86 @@
+{
+  "case_id": "MBB3-011",
+  "title": "CLEAN: split therapy lines within the limit",
+  "is_clean_control": true,
+  "hospital_layout": "portal",
+  "date_of_service": "2026-10-14",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440009",
+    "name": "CUMBERLAND MEDICAL CENTER",
+    "printed_name": "CUMBERLAND MEDICAL CENTER",
+    "city": "CROSSVILLE",
+    "state": "TN",
+    "county": "CUMBERLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-011-H1",
+      "looks_like": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "description": "Two lines of the same code, but 7 units in total is within the daily limit of 8.",
+      "harness_failure_mode": [
+        "HB09"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-011-H2",
+      "looks_like": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "description": "Morning and afternoon sessions with different unit counts, not a repeat of one charge.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB09"
+  ],
+  "billed_balances": {
+    "hospital_bill": 95.21,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 95.21
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

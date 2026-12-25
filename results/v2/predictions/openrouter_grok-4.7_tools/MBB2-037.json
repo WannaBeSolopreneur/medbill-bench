@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-037",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Keystone billed 80053 globally for the same 10/12/2026 comprehensive metabolic panel the hospital already billed in full, with no modifier 26 or read-only code."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.17,
+  "physician_bill": null
+ }
+}

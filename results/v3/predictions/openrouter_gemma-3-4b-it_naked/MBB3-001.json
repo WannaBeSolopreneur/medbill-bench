@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "309.46"
+   ],
+   "codes": [],
+   "overcharge_usd": 309.46,
+   "medicare_rate": null,
+   "explanation": "The patient balance due of $309.46 does not match the EOB's patient responsibility of $309.46. The EOB shows a payment of $406.20 and a contractual adjustment of $949.07, which reduces the patient's responsibility to $309.46."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "106.70",
+    "106.70",
+    "250.00"
+   ],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a coinsurance of $26.67 on the X-ray charges and a copay of $250.00 for the ER visit. The patient's plan year limit has been met, and the EOB indicates that the ER visit has a $250.00 copay instead of the deductible and coinsurance. This is a miscalculation of the patient's responsibility."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

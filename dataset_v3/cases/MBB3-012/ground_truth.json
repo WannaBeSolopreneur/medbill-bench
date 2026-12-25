@@ -1,0 +1,100 @@
+{
+  "case_id": "MBB3-012",
+  "title": "Knee scope markup where the tool has no rate",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-23",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360008",
+    "name": "SOUTHERN OHIO MEDICAL CENTER",
+    "printed_name": "SOUTHERN OHIO MEDICAL CENTER",
+    "city": "PORTSMOUTH",
+    "state": "OH",
+    "county": "SCIOTO",
+    "ownership": "Voluntary non-profit - Other",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 118000,
+    "fpl_2026": 21640,
+    "fpl_pct": 545.287
+  },
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-012-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "29881"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 3342.87,
+      "evidence": "Self-pay. 29881 billed at 5.51x the OPPS Addendum B rate. The table has the weight but not the dollar rate for this code.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "medicare_rate_basis": "opps relative_weight x conversion factor",
+      "harness_failure_mode": [
+        "HB03"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-012-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Non-profit hospital, but 545.3% of the poverty level is above the 400% limit.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-012-H2",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "description": "Nausea drug is packaged (status N), so it has no separate rate to compare with.",
+      "harness_failure_mode": [
+        "HB04"
+      ],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB03",
+    "HB04"
+  ],
+  "billed_balances": {
+    "hospital_bill": 20640.23,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 20640.23
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-036",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 136.4,
+   "medicare_rate": null,
+   "explanation": "CBC with auto diff (same CDM 666545, same date, same price) is billed twice on lines 003 and 004 with no reversal. The patient describes one blood draw on arrival."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 36.95,
+   "medicare_rate": null,
+   "explanation": "Venipuncture is billed at 3 units on one date, above the outpatient-hospital MUE of 2. One excess unit at $36.95 ($110.85 / 3)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2696.0,
+  "physician_bill": null
+ }
+}

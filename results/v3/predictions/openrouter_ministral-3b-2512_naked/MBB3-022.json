@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125-LT",
+    "99284-25",
+    "73110",
+    "1"
+   ],
+   "overcharge_usd": 1416.25,
+   "explanation": "The hospital bill exceeds the latest EOB's patient responsibility ($1,416.25) for all services, despite the EOB showing the same charges and patient share."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill|patient_context",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "explanation": "Patient describes an ER visit for a fall-related injury (level 4, 99284) but the bill shows a level 4 visit with modifier 25 (separate procedure), which is not justified by the context. A true ER visit for a fall would likely be 99283 or 99284 without modifier 25."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

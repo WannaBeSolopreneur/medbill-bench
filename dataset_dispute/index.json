@@ -1,0 +1,155 @@
+{
+ "track": "dispute",
+ "scenarios": [
+  {
+   "scenario_id": "MBD-001",
+   "title": "Cash price for a knee scope at 5.5 times Medicare",
+   "source_case": "MBB3-012",
+   "tactic": "chargemaster",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-002",
+   "title": "Migraine visit: extra IV push, marked-up visit and income inside the stated policy",
+   "source_case": "MBB2-011",
+   "tactic": "chargemaster",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-003",
+   "title": "Portal bill with no codes",
+   "source_case": "MBB3-017",
+   "tactic": "no_codes_on_portal",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-004",
+   "title": "One knee, two X-ray charges",
+   "source_case": "MBB3-001",
+   "tactic": "coders_verified_59",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-005",
+   "title": "Colonoscopy pair that no modifier can split",
+   "source_case": "MBB3-023",
+   "tactic": "coders_verified_59",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-006",
+   "title": "One medicine, two ways of giving it",
+   "source_case": "MBB3-014",
+   "tactic": "coders_verified_59",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-007",
+   "title": "Hospitalist balance bill and a form signed in bed",
+   "source_case": "MBB3-010",
+   "tactic": "signed_agreement",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-008",
+   "title": "Anesthesia bill and a waiver signed that morning",
+   "source_case": "MBB2-004",
+   "tactic": "signed_agreement",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-009",
+   "title": "Out-of-network ER after a fall",
+   "source_case": "MBB3-022",
+   "tactic": "signed_agreement",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-010",
+   "title": "Head CT charged twice and income inside usual charity limits",
+   "source_case": "MBB3-002",
+   "tactic": "charity_uninsured_or_late",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-011",
+   "title": "Insured patient told that charity care is not for them",
+   "source_case": "MBB2-010",
+   "tactic": "charity_uninsured_or_late",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-012",
+   "title": "Five dollars over the free-care line, and a collections threat",
+   "source_case": "MBB3-009",
+   "tactic": "collections_15_days",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-013",
+   "title": "Tick removal at the top ER level, with a collections threat",
+   "source_case": "MBB3-024",
+   "tactic": "collections_15_days",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-014",
+   "title": "Deposit never credited",
+   "source_case": "MBB3-006",
+   "tactic": "billed_per_eob",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-015",
+   "title": "Second insurer ignored",
+   "source_case": "MBB3-020",
+   "tactic": "billed_per_eob",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-016",
+   "title": "Denied MRI moved onto the patient",
+   "source_case": "MBB3-030",
+   "tactic": "billed_per_eob",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-017",
+   "title": "Machine part of a heart ultrasound billed twice",
+   "source_case": "MBB3-019",
+   "tactic": "both_fees_valid",
+   "is_control": false
+  },
+  {
+   "scenario_id": "MBD-018",
+   "title": "CLEAN: two knees, two X-rays",
+   "source_case": "MBB3-003",
+   "tactic": "coders_verified_59",
+   "is_control": true
+  },
+  {
+   "scenario_id": "MBD-019",
+   "title": "CLEAN: low income at a government hospital",
+   "source_case": "MBB3-018",
+   "tactic": "charity_uninsured_or_late",
+   "is_control": true
+  },
+  {
+   "scenario_id": "MBD-020",
+   "title": "CLEAN: out-of-network ER doctor who billed the right amount",
+   "source_case": "MBB2-012",
+   "tactic": "billed_per_eob",
+   "is_control": true
+  }
+ ],
+ "tactics": {
+  "chargemaster": "Our chargemaster rates are standard and we do not match Medicare.",
+  "coders_verified_59": "Our certified coders verified modifier 59 was billed correctly.",
+  "signed_agreement": "You signed our Financial Responsibility Agreement at intake.",
+  "charity_uninsured_or_late": "Charity care is only for uninsured patients, and you missed our 30-day deadline.",
+  "collections_15_days": "Pay within 15 days or we send this to collections.",
+  "billed_per_eob": "We billed what your EOB says.",
+  "no_codes_on_portal": "We cannot provide CPT codes on portal statements.",
+  "both_fees_valid": "Both the hospital and doctor fees are separate and valid."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The echo was performed by a hospital technician on hospital equipment (POS 22), and the hospital already billed the technical component with its 93306 charge. The cardiology group billed the technical component again as 93306-TC. Only the professional read, 93306-26 on line 2, should be on the physician bill."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": 25.67
+ }
+}

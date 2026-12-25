@@ -1,0 +1,67 @@
+{
+  "bill_id": "MBB-024",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "99213",
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 620.0,
+      "estimated_overcharge": 620.0,
+      "explanation": "Codes 99214 (Column 1) and 99213 (Column 2) are an active 2027 Q1 NCCI PTP edit (practitioner) with modifier indicator 1, and neither code carries an NCCI-associated modifier that would allow separate payment. The Column 2 service 99213 is normally bundled into 99214.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, practitioner table",
+      "column1": "99214",
+      "column2": "99213",
+      "modifier_indicator": 1,
+      "service_date": "2027-01-17",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "99213"
+      ],
+      "expected_medicare_rate": 90.05,
+      "billed_amount": 620.0,
+      "estimated_overcharge": 529.95,
+      "explanation": "Line 3 bills $620.00 for 1 unit(s) of 99213, which is $620.00 per unit. The Medicare allowed amount is $90.05 per unit (2027 Medicare PFS RVU27A (Jan 2027)), so the charge is 6.89x Medicare.",
+      "rule_reference": "2027 Medicare PFS RVU27A (Jan 2027), status A, nonfacility PE RVUs, PFS modifier '', locality NORTH CAROLINA, GPCI work 1.0 / PE 0.94 / MP 0.613, CF 33.4002",
+      "billed_per_unit": 620.0,
+      "markup_multiple": 6.89,
+      "medicare_rate_source": "2027 Medicare PFS RVU27A (Jan 2027)",
+      "finding_id": "F02"
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 964.0,
+      "estimated_overcharge": null,
+      "explanation": "ALAMANCE REGIONAL MEDICAL CENTER (CMS facility 340070) is listed by CMS as Voluntary non-profit - Private, and the patient is uninsured or self-pay. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership.",
+      "hospital_facility_id": "340070",
+      "patient_balance": 964.0,
+      "finding_id": "F03"
+    }
+  ],
+  "trap_types_found": [
+    "charity_care_eligible",
+    "extreme_markup",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 1149.95
+}

@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "45380"
+   ],
+   "overcharge_usd": 5844.2,
+   "medicare_rate": null,
+   "explanation": "Colon scope with biopsy (45380) billed as an in-network service at Methodist Hospital, but the patient is uninsured. No Surprises Act does not apply to self-pay patients, but the charge exceeds the hospital\u2019s own GFE threshold (self-pay providers must not bill more than $400 above their GFE)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Methodist Hospital is a voluntary non-profit (IRS 501(r)) in San Antonio, TX. The patient\u2019s household income of $39000/year (200% of the 2026 HHS poverty guideline for a family of 3) qualifies them for free care at or below 200% FPL. The $5920.40 balance is partially forgivable under charity care policies."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

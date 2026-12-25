@@ -1,0 +1,31 @@
+{
+  "bill_id": "MBB-029",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "0450",
+        "0305",
+        "0307",
+        "0260"
+      ],
+      "expected_medicare_rate": 135.0,
+      "explanation": "The total charges are $2,350.00, but the expected Medicare rate for the first charge (99283) is $135.00. The total charges do not match the expected Medicare rate for the first charge.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "trap_type": "math_error"
+    }
+  ],
+  "llm_seconds": 8.85,
+  "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"0450\", \"0305\", \"0307\", \"0260\"], \"expected_medicare_rate\": 135.00, \"explanation\": \"The total charges are $2,350.00, but the expected Medicare rate for the first charge (99283) is $135.00. The total charges do not match the expected Medicare rate for the first charge.\", \"line_numbers\": [1, 2, 3, 4], \"trap_type\": \"math_error\"}]}"
+}

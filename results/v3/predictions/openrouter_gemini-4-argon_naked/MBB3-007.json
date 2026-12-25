@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-007",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "45380"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 1113.18,
+   "explanation": "Colon scope with biopsy (CPT 45380) is billed at $5,844.20, which exceeds 5x the OPPS Medicare rate of $1,113.18."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 5920.4,
+  "physician_bill": null
+ }
+}

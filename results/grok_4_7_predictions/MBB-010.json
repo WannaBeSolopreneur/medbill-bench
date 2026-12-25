@@ -1,0 +1,86 @@
+{
+  "bill_id": "MBB-010",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "explanation": "Simple repairs 12002 and 12001 billed together without a bypass modifier; 12001 is bundled into the more extensive 12002 (MI=1)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "12001"
+      ],
+      "expected_medicare_rate": 195.0,
+      "billed_amount": 2348.0,
+      "estimated_overcharge": 2153.0,
+      "explanation": "Line 3 12001 billed $2348.00 (1 unit(s)), 12.04x the Medicare OPPS facility allowed amount of $195.00 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "82962"
+      ],
+      "expected_medicare_rate": 3.07,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 106.93,
+      "explanation": "Line 4 82962 billed $110.00 (1 unit(s)), 35.83x the Medicare OPPS facility allowed amount of $3.07 per unit."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        5
+      ],
+      "codes": [
+        "12002",
+        "99282"
+      ],
+      "explanation": "ED visit 99282 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        3,
+        5
+      ],
+      "codes": [
+        "12001",
+        "99282"
+      ],
+      "explanation": "ED visit 99282 billed with laceration repair 12001 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        6
+      ],
+      "codes": [
+        "80053"
+      ],
+      "expected_medicare_rate": 10.56,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 99.44,
+      "explanation": "Line 6 80053 billed $110.00 (1 unit(s)), 10.42x the Medicare OPPS facility allowed amount of $10.56 per unit."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Independence Health System Clarion Hospital is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured with $3,698.00 patient responsibility."
+    }
+  ]
+}

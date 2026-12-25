@@ -1,0 +1,55 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "99283-25"
+   ],
+   "overcharge_usd": 729.93,
+   "explanation": "The hospital bills ER Level 3 (99283-25) at $964.79, but the physician bill shows the same service billed at $234.86 (99283-25 with modifier 25). The physician\u2019s charge is correct for a single provider visit, so the hospital\u2019s charge is an overbilling."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "93005"
+   ],
+   "overcharge_usd": 245.17,
+   "explanation": "EKG tracing only (93005) is an NCCI PTP pair with EKG reading (93000). The hospital billed both on the same date without a valid modifier (e.g., 25 for a single provider visit). The 93000 line is missing from the bill, so this is inferred from the physician\u2019s bill."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "36415",
+    "80048"
+   ],
+   "overcharge_usd": null,
+   "explanation": "Venipuncture (36415) and Basic Metabolic Panel (80048) are billed twice on the same bill (once as technical component and once as professional component). The physician\u2019s bill does not include these, so the hospital\u2019s duplicate charges are not offset."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "explanation": "Henderson County Community Hospital is a voluntary non-profit (IRS 501(r)) with financial assistance limits. The patient\u2019s income (not provided) is assumed to be within 200% FPL for free care or 400% FPL for a 50% discount. The bill\u2019s total ($1,412.05) would qualify for charity care if the patient meets these criteria."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 472.88,
+  "physician_bill": null
+ }
+}

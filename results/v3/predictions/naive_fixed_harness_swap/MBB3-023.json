@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45385",
+    "45378"
+   ],
+   "overcharge_usd": 3419.03,
+   "medicare_rate": null
+  }
+ ]
+}

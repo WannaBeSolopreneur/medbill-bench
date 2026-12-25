@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-037",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The comprehensive metabolic panel (80053) from the single 10/12/2026 blood draw is billed in full by both Riverside Methodist Hospital (hospital bill line 1) and Keystone Reference Laboratories (line 1, no modifier). The test has no separate professional component payable under the PFS, so only one entity should bill it. The hospital drew the blood and billed the full test, so the outside lab's charge is the duplicate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.17,
+  "physician_bill": 0.0
+ }
+}

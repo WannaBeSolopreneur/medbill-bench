@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 170.14,
+   "medicare_rate": 170.14,
+   "explanation": "The hospital billed $2,121.41 for ER Level 5 but the EOB shows allowed amount $973.49. Patient should owe $97.35, not $98.00."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician\u2019s EOB correctly shows $272.22 allowed for ER Level 5, with patient share $27.22. The $432.10 billed is a contractual adjustment, not a billing error."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 97.35,
+  "physician_bill": 27.22
+ }
+}

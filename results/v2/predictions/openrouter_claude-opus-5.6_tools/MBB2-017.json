@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-017",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1046.34,
+   "medicare_rate": null,
+   "explanation": "Only $200.00 of the $2,500 deductible remained ($2,300.00 already met), but the EOB applied $1,507.92 to the hospital claim. Correct share: $200.00 + 20% x ($5,799.52 - $200.00) = $1,319.90, not $2,366.24."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1642.99,
+   "medicare_rate": null,
+   "explanation": "Out-of-network assistant surgeon at an in-network hospital. This is an ancillary service, so the signed consent form cannot waive No Surprises Act protection. With the deductible used up by the hospital claim, in-network cost sharing is 20% x $880.92 = $176.18, but $1,819.17 was billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1319.9,
+  "physician_bill": 176.18
+ }
+}

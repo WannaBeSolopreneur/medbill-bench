@@ -1,0 +1,48 @@
+PETERSON REGIONAL MEDICAL CENTER
+551 Hill Country Drive, Kerrville, TX 78028 Tel (830) 896-4200
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Quinn Demoray                                                      Statement date:        11/14/2026
+Address:             4521 Maple St, Kerrville, TX 78028                                 Account #:             380860901
+Date of birth:       01/18/1967                                                         Service dates:         10/07/2026 - 10/07/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                 Payment due:           12/09/2026
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+025X             PHARMACY                                                                                           $23.89
+032X             RADIOLOGY - DIAGNOSTIC                                                                            $649.39
+045X             EMERGENCY ROOM                                                                                    $869.02
+TOTAL CHARGES                                                                                                  $1,542.30
+PAYMENTS AND ADJUSTMENTS
+  11/08/2026         INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                 ($456.67)
+  11/08/2026         CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                   ($666.43)
+
+
+PATIENT BALANCE DUE                                                                                             $419.20
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (830) 896-4200, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+PETERSON REGIONAL MEDICAL CENTER
+551 Hill Country Drive, Kerrville, TX 78028 Tel (830) 896-4200
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     10/07/2026        0320        XR KNEE 1-2 VIEWS                                  73560-LT   1     $268.30
+2     10/07/2026        0320        XR KNEE 3 VIEWS                                    73562-RT   1     $381.09
+3     10/07/2026        0450        ER VISIT LEVEL 3                                   99283      1     $869.02
+4     10/07/2026        0250        IBUPROFEN 600MG TAB                                           1      $23.89
+                                    PAGE SUBTOTAL                                                     $1,542.30
+                                    RUNNING TOTAL OF CHARGES                                          $1,542.30
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                          Page 2
+

@@ -1,0 +1,51 @@
+{
+  "bill_id": "MBB-020",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        6
+      ],
+      "codes": [
+        "80048",
+        "80053"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 190.0,
+      "explanation": "Codes 80053 (Column 1) and 80048 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 80048 is normally bundled into 80053.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "80053",
+      "column2": "80048",
+      "modifier_indicator": 0,
+      "service_date": "2027-01-31",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1221.0,
+      "estimated_overcharge": 100.0,
+      "explanation": "Line 4 shows a total of $1,221.00, but 1 units x $1,121.00 = $1,121.00, a difference of $100.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 1121.0,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "math_error",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 290.0
+}

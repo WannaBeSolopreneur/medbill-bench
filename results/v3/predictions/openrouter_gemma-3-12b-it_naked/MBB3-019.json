@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "11"
+   ],
+   "codes": [
+    "93306"
+   ],
+   "overcharge_usd": 212.14,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $212.14, but the EOB indicates the patient owes $212.14 after the insurance payment and adjustment."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "93306-TC"
+   ],
+   "overcharge_usd": 329.28,
+   "medicare_rate": null,
+   "explanation": "The physician bill includes a charge for the technical component (TC) of the heart ultrasound, while the hospital bill also billed for the full service. The technical component should not be billed separately by the physician."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    "2"
+   ],
+   "codes": [
+    "93306-26"
+   ],
+   "overcharge_usd": 170.01,
+   "medicare_rate": null,
+   "explanation": "The physician bill includes a charge for the professional component (26) of the heart ultrasound, while the hospital bill also billed for the full service. The professional component should not be billed separately by the physician."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

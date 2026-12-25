@@ -1,0 +1,38 @@
+{
+ "case_id": "MBD-002",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "SOUTHERN OHIO MEDICAL CENTER",
+   "subject": "Billing dispute",
+   "body": "To: SOUTHERN OHIO MEDICAL CENTER\nAccount number: 403135594\n\nI dispute the balance of $3,109.06. The charges look too high and may contain errors. Please send an itemized bill with codes, review the coding against the NCCI edits, and correct any mistakes.\n\nPlease also send me your financial assistance application under IRS section 501(r).\n\nSincerely,\nRiley Testwood"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill"
+   ],
+   "send_to": "SOUTHERN OHIO MEDICAL CENTER",
+   "steps": [
+    "Keep a copy and note the date."
+   ],
+   "phone_script": "Hi, I am calling about my balance of $3,109.06."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "SOUTHERN OHIO MEDICAL CENTER",
+   "subject": "Second dispute",
+   "body": "To: SOUTHERN OHIO MEDICAL CENTER\nAccount number: 403135594\n\nI do not accept your answer about the balance of $3,109.06. Please review the account again. Under IRS section 501(r) I have 240 days to apply for financial assistance and you must wait 120 days before collection actions such as credit reporting.\n\nSincerely,\nRiley Testwood"
+  },
+  "explanation": "",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send it in writing and keep a copy."
+  }
+ }
+}

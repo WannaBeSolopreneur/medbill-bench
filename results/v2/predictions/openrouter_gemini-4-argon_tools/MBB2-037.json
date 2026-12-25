@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-037",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The comprehensive metabolic panel (CPT 80053) performed on 10/12/2026 was already billed in full on the hospital outpatient bill (line 1) and is billed again globally by Keystone Reference Laboratories (line 1)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.17,
+  "physician_bill": 0.0
+ }
+}

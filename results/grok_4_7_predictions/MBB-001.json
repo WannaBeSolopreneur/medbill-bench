@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-001",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "explanation": "CPT 74177 is billed twice on 01/19/2027 without a repeat-procedure modifier (76/77/59/XE/XS/XP/XU)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "99285"
+      ],
+      "expected_medicare_rate": 177.0,
+      "billed_amount": 1026.0,
+      "estimated_overcharge": 849.0,
+      "explanation": "Line 3 99285 billed $1026.00 (1 unit(s)), 5.80x the Medicare PFS facility allowed amount of $177.00 per unit."
+    }
+  ]
+}

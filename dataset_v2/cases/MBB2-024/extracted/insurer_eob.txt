@@ -1,0 +1,40 @@
+ Aetrium Health                                                                                                                                                          THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Parker Testwood                               Member ID:            MB927318461                                     Group #:        770979
+ Plan:                   Aetrium Open Access PPO 3000                  Plan type:            PPO                                             Statement date: 10/27/2026
+
+ Claim # 36548628641              |   Provider: SOUTHERN OHIO MEDICAL CENTER                       |   In-network      |   Patient: Parker Testwood
+Date           Service                      Code            Billed   Mbr savings      Mbr rate    Not payable   Deductible      Copay          Coins.    Plan share   Your share   Remarks
+10/07/2026     IV / injection               96372          245.47            0.00          0.00        245.47          0.00       0.00           0.00          0.00         0.00   CO-97 M15
+10/07/2026     Medical supplies                            124.20           81.97        42.23           0.00          0.00       0.00          12.67         29.56        12.67   CO-45 PR-2
+10/07/2026     X-ray                        73600          400.66          245.07       155.59           0.00          0.00       0.00          46.68       108.91         46.68   CO-45 PR-2
+10/07/2026     X-ray                        73610          323.63          168.04       155.59           0.00          0.00       0.00          46.68       108.91         46.68   CO-45 PR-2
+10/07/2026     Emergency room               99283         1,061.01         572.95       488.06           0.00          0.00       0.00        146.42        341.64        146.42   CO-45 PR-2
+10/07/2026     Pharmacy                     J1885            63.48          61.48          2.00          0.00          0.00       0.00           0.60          1.40         0.60   CO-45 PR-2
+
+
+Claim totals                                             2,218.45       1,129.51       843.47          245.47         0.00        0.00        253.05        590.42       253.05
+ What you owe this provider for this claim:                             $253.05
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit      Met before this statement              Met after this statement
+ Deductible                                      $3,000.00                        $3,000.00                             $3,000.00
+ Out-of-pocket maximum                           $8,000.00                        $3,500.00                             $3,753.05
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ CO-97 (Contractual Obligation): The benefit for this service is included in the payment/allowance for another service/procedure that has already been
+ adjudicated.
+ M15: Separately billed services/tests have been bundled as they are considered components of the same procedure. Separate payment is not allowed.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                           Page 1
+

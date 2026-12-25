@@ -1,0 +1,826 @@
+{
+ "payload": {
+  "case_id": "MBB2-030",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Drew Specimen",
+   "dob": "08/08/1975",
+   "address": "8434 Maple St, Crossville, TN 38555",
+   "member_id": "XQ789131109",
+   "group": "651367"
+  },
+  "account": "440305502",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "65-8607533",
+  "hospital_npi": "1203485237",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-29",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LEVETIRACETAM 500MG IV",
+     "units": 1,
+     "unit_price": 91.83,
+     "amount": 91.83,
+     "show_code": false,
+     "cdm": "687140"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-29",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "FAMOTIDINE 20MG IV",
+     "units": 1,
+     "unit_price": 48.06,
+     "amount": 48.06,
+     "show_code": false,
+     "cdm": "501769"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-29",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ONDANSETRON 4MG IV",
+     "units": 1,
+     "unit_price": 62.82,
+     "amount": 62.82,
+     "show_code": false,
+     "cdm": "745970"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-29",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 580.72,
+     "amount": 580.72,
+     "show_code": false,
+     "cdm": "687858"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-29",
+     "rev": "0450",
+     "code": "99285",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 5",
+     "units": 1,
+     "unit_price": 1788.6,
+     "amount": 1788.6,
+     "show_code": true,
+     "cdm": "998438"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-29",
+     "rev": "0351",
+     "code": "70450",
+     "mods": [],
+     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "units": 1,
+     "unit_price": 369.67,
+     "amount": 369.67,
+     "show_code": false,
+     "cdm": "204914"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-29",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 37.34,
+     "amount": 37.34,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 8,
+     "date": "2026-10-29",
+     "rev": "0730",
+     "code": "93005",
+     "mods": [],
+     "desc": "EKG TRACING ONLY",
+     "units": 1,
+     "unit_price": 226.67,
+     "amount": 226.67,
+     "show_code": false,
+     "cdm": "520747"
+    },
+    {
+     "ln": 9,
+     "date": "2026-10-29",
+     "rev": "0300",
+     "code": "82962",
+     "mods": [],
+     "desc": "GLUCOSE FINGERSTICK",
+     "units": 1,
+     "unit_price": 28.99,
+     "amount": 28.99,
+     "show_code": false,
+     "cdm": "280194"
+    },
+    {
+     "ln": 10,
+     "date": "2026-10-29",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 138.43,
+     "amount": 138.43,
+     "show_code": false,
+     "cdm": "666545"
+    },
+    {
+     "ln": 11,
+     "date": "2026-10-29",
+     "rev": "0260",
+     "code": "96375",
+     "mods": [],
+     "desc": "IV PUSH EACH ADDL NEW DRUG",
+     "units": 3,
+     "unit_price": 181.47,
+     "amount": 544.41,
+     "show_code": false,
+     "cdm": "773632"
+    },
+    {
+     "ln": 12,
+     "date": "2026-10-29",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LABETALOL 20MG IV",
+     "units": 1,
+     "unit_price": 161.02,
+     "amount": 161.02,
+     "show_code": false,
+     "cdm": "829599"
+    },
+    {
+     "ln": 13,
+     "date": "2026-10-29",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 279.6,
+     "amount": 279.6,
+     "show_code": false,
+     "cdm": "417740"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-22",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -2082.41
+    },
+    {
+     "date": "2026-11-22",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -1910.75
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-28",
+   "due_date": "2026-12-23",
+   "show_fap_line": true,
+   "from": "2026-10-29",
+   "through": "2026-10-29",
+   "total_charges": 4358.16,
+   "balance": 365.0
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "73496334586",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "LEVETIRACETAM 500MG IV",
+       "billed": 91.83,
+       "discount": 60.61,
+       "allowed": 31.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.24,
+       "plan_paid": 24.98,
+       "you_owe": 6.24,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "FAMOTIDINE 20MG IV",
+       "billed": 48.06,
+       "discount": 31.72,
+       "allowed": 16.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.27,
+       "plan_paid": 13.07,
+       "you_owe": 3.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "ONDANSETRON 4MG IV",
+       "billed": 62.82,
+       "discount": 41.46,
+       "allowed": 21.36,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.27,
+       "plan_paid": 17.09,
+       "you_owe": 4.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-29",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 580.72,
+       "discount": 167.83,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.58,
+       "plan_paid": 330.31,
+       "you_owe": 82.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-29",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1788.6,
+       "discount": 632.58,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 268.64,
+       "coinsurance": 0.0,
+       "plan_paid": 887.38,
+       "you_owe": 268.64,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-29",
+       "code": "70450",
+       "rev": "0351",
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 369.67,
+       "discount": 166.73,
+       "allowed": 202.94,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 202.94,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-29",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.34,
+       "discount": 24.64,
+       "allowed": 12.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 12.7,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-29",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 226.67,
+       "discount": 112.16,
+       "allowed": 114.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 114.51,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-10-29",
+       "code": "82962",
+       "rev": "0300",
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 28.99,
+       "discount": 19.13,
+       "allowed": 9.86,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 9.86,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 10,
+       "date": "2026-10-29",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 138.43,
+       "discount": 91.36,
+       "allowed": 47.07,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 47.07,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 11,
+       "date": "2026-10-29",
+       "code": "96375",
+       "rev": "0260",
+       "desc": "IV PUSH EACH ADDL NEW DRUG",
+       "billed": 544.41,
+       "discount": 271.72,
+       "allowed": 272.69,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 272.69,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 12,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "LABETALOL 20MG IV",
+       "billed": 161.02,
+       "discount": 106.27,
+       "allowed": 54.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 54.75,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 13,
+       "date": "2026-10-29",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 279.6,
+       "discount": 184.54,
+       "allowed": 95.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 95.06,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 6135.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 6500.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 4358.16,
+     "total_discount": 1910.75,
+     "total_allowed": 2447.41,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 268.64,
+     "total_coinsurance": 96.36,
+     "total_plan_paid": 2082.41,
+     "total_you_owe": 365.0,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "LEVETIRACETAM 500MG IV",
+       "billed": 91.83,
+       "discount": 60.61,
+       "allowed": 31.22,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.24,
+       "plan_paid": 24.98,
+       "you_owe": 6.24,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "FAMOTIDINE 20MG IV",
+       "billed": 48.06,
+       "discount": 31.72,
+       "allowed": 16.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.27,
+       "plan_paid": 13.07,
+       "you_owe": 3.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "ONDANSETRON 4MG IV",
+       "billed": 62.82,
+       "discount": 41.46,
+       "allowed": 21.36,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 4.27,
+       "plan_paid": 17.09,
+       "you_owe": 4.27,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-29",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 580.72,
+       "discount": 167.83,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 82.58,
+       "plan_paid": 330.31,
+       "you_owe": 82.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-29",
+       "code": "99285",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 5",
+       "billed": 1788.6,
+       "discount": 632.58,
+       "allowed": 1156.02,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 268.64,
+       "coinsurance": 0.0,
+       "plan_paid": 887.38,
+       "you_owe": 268.64,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-29",
+       "code": "70450",
+       "rev": "0351",
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 369.67,
+       "discount": 166.73,
+       "allowed": 202.94,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 202.94,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-29",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 37.34,
+       "discount": 24.64,
+       "allowed": 12.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 12.7,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 8,
+       "date": "2026-10-29",
+       "code": "93005",
+       "rev": "0730",
+       "desc": "EKG TRACING ONLY",
+       "billed": 226.67,
+       "discount": 112.16,
+       "allowed": 114.51,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 114.51,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 9,
+       "date": "2026-10-29",
+       "code": "82962",
+       "rev": "0300",
+       "desc": "GLUCOSE FINGERSTICK",
+       "billed": 28.99,
+       "discount": 19.13,
+       "allowed": 9.86,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 9.86,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 10,
+       "date": "2026-10-29",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 138.43,
+       "discount": 91.36,
+       "allowed": 47.07,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 47.07,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 11,
+       "date": "2026-10-29",
+       "code": "96375",
+       "rev": "0260",
+       "desc": "IV PUSH EACH ADDL NEW DRUG",
+       "billed": 544.41,
+       "discount": 271.72,
+       "allowed": 272.69,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 272.69,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 12,
+       "date": "2026-10-29",
+       "code": null,
+       "rev": "0250",
+       "desc": "LABETALOL 20MG IV",
+       "billed": 161.02,
+       "discount": 106.27,
+       "allowed": 54.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 54.75,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 13,
+       "date": "2026-10-29",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 279.6,
+       "discount": 184.54,
+       "allowed": 95.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 95.06,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 365.0,
+     "correct_plan_paid": 2082.41,
+     "processed": "2026-11-19"
+    }
+   ],
+   "processed": "2026-11-19",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Drew Specimen",
+    "dob": "08/08/1975",
+    "address": "8434 Maple St, Crossville, TN 38555",
+    "member_id": "XQ789131109",
+    "group": "651367"
+   }
+  }
+ ]
+}

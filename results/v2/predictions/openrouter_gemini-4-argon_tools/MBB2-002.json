@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Hospital billed a Level 4 ER visit (99284) for a brief 30-minute visit for mild contact dermatitis treated only with topical 1% hydrocortisone cream and no diagnostic testing or procedures."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55,
+   "medicare_rate": null,
+   "explanation": "Physician bill charges 2 units of ER visit code 99283 on a single date of service, exceeding the CMS practitioner MUE limit of 1 unit per day ($381.10 / 2 = $190.55 excess charge)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": 108.69
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "payload": {
+  "case_id": "MBB2-027",
+  "hospital": {
+   "facility_id": "340004",
+   "facility_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "address": "601 N ELM ST",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "zip_code": "27261",
+   "county": "GUILFORD",
+   "telephone": "(336) 878-6000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Skyler Testwood",
+   "dob": "08/18/1971",
+   "address": "2372 Oak St, High Point, NC 27261",
+   "member_id": "MB096196147",
+   "group": "731883"
+  },
+  "account": "884458990",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "85-1628825",
+  "hospital_npi": "1260547318",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-23",
+     "rev": "0351",
+     "code": "70450",
+     "mods": [],
+     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "units": 1,
+     "unit_price": 398.78,
+     "amount": 398.78,
+     "show_code": true,
+     "cdm": "204914"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-23",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ACETAMINOPHEN 500MG X2",
+     "units": 1,
+     "unit_price": 24.03,
+     "amount": 24.03,
+     "show_code": false,
+     "cdm": "642809"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-23",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1465.32,
+     "amount": 1465.32,
+     "show_code": true,
+     "cdm": "747650"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-16",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -658.78
+    },
+    {
+     "date": "2026-11-16",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -947.01
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-22",
+   "due_date": "2026-12-17",
+   "show_fap_line": true,
+   "from": "2026-10-23",
+   "through": "2026-10-23",
+   "total_charges": 1888.13,
+   "balance": 282.34
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Precision Teleradiology LLC",
+   "specialty": "radiology",
+   "network": "out-of-network",
+   "pos": "23",
+   "npi": "1382212024",
+   "tin": "20-9919702",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-23",
+     "code": "70450",
+     "mods": [],
+     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "units": 1,
+     "unit_price": 286.66,
+     "amount": 286.66,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-16",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -89.89
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "address": "121 Medical Pkwy Ste 432, High Point, NC 27261",
+   "account": "P4232716",
+   "total_charges": 286.66,
+   "balance": 196.77
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "HIGH POINT REGIONAL HEALTH SYSTEM",
+     "network": "In-network",
+     "claim_no": "39907961826",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-23",
+       "code": "70450",
+       "rev": "0351",
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 398.78,
+       "discount": 211.86,
+       "allowed": 186.92,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 56.08,
+       "plan_paid": 130.84,
+       "you_owe": 56.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-23",
+       "code": null,
+       "rev": "0250",
+       "desc": "ACETAMINOPHEN 500MG X2",
+       "billed": 24.03,
+       "discount": 15.86,
+       "allowed": 8.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.45,
+       "plan_paid": 5.72,
+       "you_owe": 2.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-23",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1465.32,
+       "discount": 719.29,
+       "allowed": 746.03,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 223.81,
+       "plan_paid": 522.22,
+       "you_owe": 223.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3300.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3582.34
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1888.13,
+     "total_discount": 947.01,
+     "total_allowed": 941.12,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 282.34,
+     "total_plan_paid": 658.78,
+     "total_you_owe": 282.34,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-23",
+       "code": "70450",
+       "rev": "0351",
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 398.78,
+       "discount": 211.86,
+       "allowed": 186.92,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 56.08,
+       "plan_paid": 130.84,
+       "you_owe": 56.08,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-23",
+       "code": null,
+       "rev": "0250",
+       "desc": "ACETAMINOPHEN 500MG X2",
+       "billed": 24.03,
+       "discount": 15.86,
+       "allowed": 8.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.45,
+       "plan_paid": 5.72,
+       "you_owe": 2.45,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-23",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1465.32,
+       "discount": 719.29,
+       "allowed": 746.03,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 223.81,
+       "plan_paid": 522.22,
+       "you_owe": 223.81,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 282.34,
+     "correct_plan_paid": 658.78,
+     "processed": "2026-11-13"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Precision Teleradiology LLC",
+     "network": "Out-of-network",
+     "claim_no": "94417597676",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-23",
+       "code": "70450",
+       "rev": null,
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 286.66,
+       "discount": 0.0,
+       "allowed": 179.78,
+       "not_covered": 106.88,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 89.89,
+       "plan_paid": 89.89,
+       "you_owe": 196.77,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3582.3399999999997
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3582.34
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 286.66,
+     "total_discount": 0.0,
+     "total_allowed": 179.78,
+     "total_not_covered": 106.88,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 89.89,
+     "total_plan_paid": 89.89,
+     "total_you_owe": 196.77,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-23",
+       "code": "70450",
+       "rev": null,
+       "desc": "CT HEAD/BRAIN NO CONTRAST",
+       "billed": 286.66,
+       "discount": 0.0,
+       "allowed": 179.78,
+       "not_covered": 106.88,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 89.89,
+       "plan_paid": 89.89,
+       "you_owe": 196.77,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 196.77,
+     "correct_plan_paid": 89.89,
+     "processed": "2026-11-13"
+    }
+   ],
+   "processed": "2026-11-13",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Skyler Testwood",
+    "dob": "08/18/1971",
+    "address": "2372 Oak St, High Point, NC 27261",
+    "member_id": "MB096196147",
+    "group": "731883"
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285-25"
+   ],
+   "overcharge_usd": 1707.5,
+   "explanation": "ER visit level 5 (99285-25) billed at $1,707.50, but the latest EOB shows the patient\u2019s share as $350.00 (copay) for the same line."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "overcharge_usd": 150.0,
+   "explanation": "The EOB itself incorrectly charges the patient for coinsurance after the out-of-pocket max was already met. The allowed amounts (11,404.49) exceed the deductible ($2,500) and the OOP max ($6,500) was not triggered for these lines. The patient should owe only the copay ($350) for the ER visit and nothing else for coinsurance."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5,
+    6
+   ],
+   "overcharge_usd": 17241.24,
+   "explanation": "Pharmacy services (scorpion antivenom) billed as out-of-network (J0716-59 and J0716) despite the hospital being in-network. The patient should have in-network cost-sharing (40% coinsurance) instead of the full billed amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 350.0,
+  "physician_bill": null
+ }
+}

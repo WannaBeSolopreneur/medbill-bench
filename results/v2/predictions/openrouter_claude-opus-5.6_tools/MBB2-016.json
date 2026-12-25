@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11,
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "Line 011 repeats the head CT on line 001 (same CDM 204914, same $479.56), posted 11/03, the day after the visit. The patient had one CT and went home on 11/02, the radiologist billed one read, and there is no offsetting credit."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "Self-pay ER level 4 visit billed at $2,467.64 against an OPPS rate of $426.30, about 5.8x Medicare."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "CMS lists Riverside Methodist as voluntary non-profit. The uninsured patient has a household of 1 and income of about $22,000, which is 137.8% of the 2026 FPL ($15,960). That is below the default 200% free-care limit, so the full printed balance is forgivable."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

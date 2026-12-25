@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "codes": [
+    "29881-RT",
+    "10/23/2026",
+    "J2405",
+    "10/23/2026"
+   ],
+   "overcharge_usd": 18415.87,
+   "medicare_rate": null,
+   "explanation": "The charges for the knee arthroscopy, anesthesia, ondansetron, and recovery room are significantly higher than Medicare rates. The hospital is self-pay, and the patient's income is $118,000. The markup is 5x or more of the Medicare rate.  The OPPS Addendum B rate for knee arthroscopy is approximately $10,000 - $14,000, depending on the specific procedure and facility. Anesthesia is around $800-1200.  Ondansetron is around $30-50. Recovery room is around $500-800.  The total is far above what is reasonable for a self-pay patient."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 20640.23,
+   "medicare_rate": null,
+   "explanation": "The bill is for $20,640.23, and the patient is self-pay. The patient's income is $118,000. The No Surprises Act should apply, and the patient should only be responsible for in-network cost sharing. The bill exceeds the patient's potential liability under the No Surprises Act."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 10320.12,
+  "physician_bill": null
+ }
+}

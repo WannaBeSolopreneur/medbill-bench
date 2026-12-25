@@ -1,0 +1,46 @@
+ Prairie BlueCross Mutual                                                                                                                                       THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Sawyer Demoray                             Member ID:                MB143059249                               Group #:        022831
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:                PPO                                       Statement date: 11/05/2026
+
+ Claim # 58024295306                |   Provider: CUMBERLAND MEDICAL CENTER                   |   In-network     |       Patient: Sawyer Demoray
+Svc date       Service                        Code        Billed     Plan disc.     Allowed         Not cov.   Deductible       Copay    Coins.    Plan paid   You owe    Remarks
+10/14/2026     Pharmacy                                  151.01          99.67           51.34          0.00          51.34      0.00      0.00         0.00      51.34   CO-45 PR-1
+10/14/2026     Medical supplies                          254.37         167.88           86.49          0.00          86.49      0.00      0.00         0.00      86.49   CO-45 PR-1
+10/14/2026     Outpatient surgery             29881    14,569.92      9,616.15     4,953.77             0.00         662.17      0.00    858.32     3,433.28   1,520.49   CO-45 PR-1 PR-2
+10/14/2026     Anesthesia supplies                      1,165.93        769.51          396.42          0.00         396.42      0.00      0.00         0.00     396.42   CO-45 PR-1
+10/14/2026     Recovery room                             916.17         604.67          311.50          0.00         311.50      0.00      0.00         0.00     311.50   CO-45 PR-1
+
+
+Claim totals                                          17,057.40     11,257.88      5,799.52            0.00     1,507.92         0.00   858.32     3,433.28    2,366.24
+ What you owe this provider for this claim:                        $2,366.24
+
+ Claim # 24207145739                |   Provider: Ridgeview Surgical Assist PC            |   Out-of-network         |    Patient: Sawyer Demoray
+Svc date       Service                        Code        Billed     Plan disc.     Allowed         Not cov.   Deductible       Copay    Coins.    Plan paid   You owe    Remarks
+10/14/2026     Surgery / procedure            29881     2,347.72          0.00          880.92      1,466.80             0.00    0.00    352.37      528.55    1,819.17   PR-45 PR-2
+
+
+Claim totals                                           2,347.72           0.00      880.92         1,466.80              0.00    0.00   352.37       528.55    1,819.17
+ What you owe this provider for this claim:                        $1,819.17
+
+ Your plan year progress (in-network, individual)
+                                             Plan year limit   Met before this statement               Met after this statement
+ Deductible                                       $2,500.00                     $2,300.00                              $2,500.00
+ Out-of-pocket maximum                            $6,500.00                     $2,300.00                              $3,619.90
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-1 (Patient Responsibility): Deductible Amount
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                       Page 1
+

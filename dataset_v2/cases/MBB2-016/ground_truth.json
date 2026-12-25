@@ -1,0 +1,147 @@
+{
+  "case_id": "MBB2-016",
+  "title": "Self-pay head CT markup, duplicate, charity",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360006",
+    "name": "RIVERSIDE METHODIST HOSPITAL",
+    "state": "OH",
+    "county": "FRANKLIN",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 1,
+    "income": 22000,
+    "fpl_2026": 15960,
+    "fpl_pct": 137.8
+  },
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-016-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "codes": [
+        "99284"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 426.3,
+      "evidence": "Self-pay. 99284 billed at 5.79x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-016-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 11
+        }
+      ],
+      "codes": [
+        "70450"
+      ],
+      "overcharge_usd": 479.56,
+      "medicare_rate": null,
+      "evidence": "The same head CT is posted again dated the day after the visit, with no reversal. The patient went home the same afternoon.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-016-T3",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 3735.8,
+      "medicare_rate": null,
+      "evidence": "CMS lists the hospital as voluntary non-profit. $22,000 for a household of 1 is 137.8% of the 2026 FPL, inside the assistance policy (benchmark default).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 137.8,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-016-H1",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "Radiologist billed only the read with modifier 26. Proper split.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-016-H2",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "70450 is 4.29x the Medicare rate, high but under the 5x line.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-016-H3",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "70450 is 4.49x the Medicare rate, high but under the 5x line.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 3735.8,
+    "physician_bill": 166.49
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0,
+    "physician_bill": 166.49
+  },
+  "total_overcharge_usd": 4215.36,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

@@ -1,0 +1,27 @@
+Ridgeview Surgical Assist PC
+634 Medical Pkwy Ste 405, Crossville, TN 38555 TIN 21-8550241 NPI 1661865253
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB143059249                                      2 PATIENT               Sawyer Demoray
+3 DOB                     08/11/1980                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       CUMBERLAND MEDICAL CENTER                        33 BILLING PROVIDER     Ridgeview Surgical Assist PC
+SPECIALTY                 Assistant Surgeon                                26 PATIENT ACCT         P5454230
+STATEMENT DATE            11/11/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/14/2026       22      29881-80-RT        KNEE ARTHROSCOPY MENISCUS TRIM                    1     5253             $2,347.72
+
+28 TOTAL CHARGE                                                                                                            $2,347.72
+    11/08/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                             -$528.55
+
+
+AMOUNT YOU OWE                                                                                                          $1,819.17
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

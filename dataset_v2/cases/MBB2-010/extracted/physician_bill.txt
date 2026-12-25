@@ -1,0 +1,28 @@
+Valley Radiology Consultants
+138 Medical Pkwy Ste 164, Crossville, TN 38555 TIN 25-1984458 NPI 1664614292
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB342397499                                      2 PATIENT               Jordan Demoray
+3 DOB                     12/11/1982                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       CUMBERLAND MEDICAL CENTER                        33 BILLING PROVIDER     Valley Radiology Consultants
+SPECIALTY                 Radiology                                        26 PATIENT ACCT         P8767502
+STATEMENT DATE            11/05/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
+
+1       10/08/2026       23      71046              XR CHEST 2 VIEWS                                  1     4292                  $82.56
+
+28 TOTAL CHARGE                                                                                                               $82.56
+    11/02/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                                 -$46.77
+    11/02/2026       CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                                   -$24.10
+
+
+AMOUNT YOU OWE                                                                                                              $11.69
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                    Page 1
+

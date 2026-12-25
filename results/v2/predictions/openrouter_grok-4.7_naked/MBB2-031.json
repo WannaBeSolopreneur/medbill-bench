@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-031",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "99283",
+    "12001"
+   ],
+   "overcharge_usd": 1596.26,
+   "medicare_rate": null,
+   "explanation": "Hospital statement of 11/30/2026 still shows a $0 insurance payment and a $2,032.68 balance, ignoring the 11/21/2026 revised EOB (CO-45 and plan payment posted) that sets patient responsibility at $436.42."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Physician billed ER level 5 (99285) for a simple fingertip laceration numbed and closed with three stitches in about an hour; the hospital billed 99283. Level 5 requires an immediate significant threat to life or function."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 436.42,
+  "physician_bill": null
+ }
+}

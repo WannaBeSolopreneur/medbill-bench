@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital bill of $1,498.11 is $454.55 above the hospital's own Good Faith Estimate of $1,043.56, which exceeds the $400 dispute threshold. The whole difference is on the MRI line ($1,411.55 billed vs $957.00 estimated)."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 239.25,
+   "explanation": "Self-pay brain MRI without contrast (code 70551 taken from the estimate) is billed at $1,411.55, about 5.9 times the Medicare OPPS rate of roughly $239 (APC 5523). The rate is an approximate figure from memory and should be checked against Addendum B."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56,
+  "physician_bill": null
+ }
+}

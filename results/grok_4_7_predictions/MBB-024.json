@@ -1,0 +1,60 @@
+{
+  "bill_id": "MBB-024",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "explanation": "E/M 99214 and 97110 same DOS without modifier 25."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "99214",
+        "99213"
+      ],
+      "explanation": "Two office E/M codes 99214 and 99213 billed on the same DOS; only one E/M is payable."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "97110",
+        "99213"
+      ],
+      "explanation": "E/M 99213 and 97110 same DOS without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "99213"
+      ],
+      "expected_medicare_rate": 63.65,
+      "billed_amount": 620.0,
+      "estimated_overcharge": 556.35,
+      "explanation": "Line 3 99213 billed $620.00 (1 unit(s)), 9.74x the Medicare PFS facility allowed amount of $63.65 per unit."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Alamance Regional Medical Center (Cone Health) is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    }
+  ]
+}

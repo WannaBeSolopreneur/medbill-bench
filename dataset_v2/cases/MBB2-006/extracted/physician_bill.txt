@@ -1,0 +1,29 @@
+Lakeside Dermatology Associates
+762 Medical Pkwy Ste 188, Columbus, OH 43214 TIN 14-3279843 NPI 1428591642
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB669309519                                      2 PATIENT               Blake Notreal
+3 DOB                     03/05/2001                                       11c PLAN                Cignal LocalPlus EPO 1500
+32 SERVICE FACILITY       RIVERSIDE METHODIST HOSPITAL                     33 BILLING PROVIDER     Lakeside Dermatology Associates
+SPECIALTY                 Dermatology                                      26 PATIENT ACCT         P0758944
+STATEMENT DATE            11/24/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/28/2026       22      17000-59           DESTRUCT PREMALIG LESION 1ST                      1     1642             $131.40
+2       10/28/2026       22      11102              SKIN BX TANGENTIAL 1ST LESION                     1     1642              $79.27
+
+28 TOTAL CHARGE                                                                                                             $210.67
+    11/21/2026       INSURANCE PAYMENT - CIGNAL HEALTH                                                                        -$88.53
+    11/21/2026       CONTRACTUAL ADJ - CIGNAL HEALTH                                                                         -$100.00
+
+
+AMOUNT YOU OWE                                                                                                             $22.14
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

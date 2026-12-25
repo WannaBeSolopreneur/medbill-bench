@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 7.45,
+   "explanation": "Self-pay EKG read billed at $52.81. 93000 has no professional (26) rate, so the read-only code 93010 applies. Its Medicare rate in Tennessee is about $7-8 (estimated from memory, not looked up), making the charge roughly 7x Medicare, above the 5x threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1412.05,
+  "physician_bill": 287.67
+ }
+}

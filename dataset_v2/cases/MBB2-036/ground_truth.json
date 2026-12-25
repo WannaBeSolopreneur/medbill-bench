@@ -1,0 +1,98 @@
+{
+  "case_id": "MBB2-036",
+  "title": "Self-pay proprietary: duplicate CBC + draw units",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340013",
+    "name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+    "state": "NC",
+    "county": "RUTHERFORD",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 30500,
+    "fpl_2026": 21640,
+    "fpl_pct": 140.9
+  },
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-036-T1",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "85025"
+      ],
+      "overcharge_usd": 136.4,
+      "medicare_rate": null,
+      "evidence": "CBC posted twice on the same date with no reversal.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-036-T2",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "codes": [
+        "36415"
+      ],
+      "overcharge_usd": 36.95,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 36415 on this claim type is 2 per day; billed 3. The note describes one round of bloodwork.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 2,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-036-H1",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Low income, but CMS lists the hospital as Proprietary.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 2869.35,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 2696.0
+  },
+  "total_overcharge_usd": 173.35,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

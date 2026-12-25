@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6,
+    5
+   ],
+   "codes": [
+    "94760",
+    "99284"
+   ],
+   "overcharge_usd": 75.42,
+   "medicare_rate": null,
+   "explanation": "Pulse oximetry (94760) is bundled into the emergency department E&M visit (99284) under NCCI PTP edits with modifier indicator 0 and cannot be bypassed with modifier 25."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3126.36,
+  "physician_bill": 594.57
+ }
+}

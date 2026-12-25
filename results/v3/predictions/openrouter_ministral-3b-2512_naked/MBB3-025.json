@@ -1,0 +1,47 @@
+{
+ "case_id": "MBB3-025",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 146.42,
+   "medicare_rate": null,
+   "explanation": "ER visit level 3 billed at $925.52, but the latest EOB shows the patient\u2019s share should be $146.42 (after insurance payments and contractual adjustments)."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046-26"
+   ],
+   "overcharge_usd": 11.72,
+   "medicare_rate": null,
+   "explanation": "Doctor reading fee (71046-26) billed at $25.86, but the EOB shows the patient\u2019s share should be $5.03 (after CO-45 write-off)."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 324.03,
+   "medicare_rate": null,
+   "explanation": "X-ray (71046) billed twice: once as the technical component (line 5) and again as the professional component (line 4). The professional component should only be billed with modifier 26."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 134.31
+ }
+}

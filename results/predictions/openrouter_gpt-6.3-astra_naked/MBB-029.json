@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-029",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 207.13,
+      "billed_amount": 1657.0,
+      "estimated_overcharge": 1449.87,
+      "explanation": "The IV hydration infusion is billed at approximately 8.00 times the estimated Medicare OPPS facility rate, exceeding the 5.0x extreme markup threshold."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1313.85,
+      "estimated_overcharge": 1313.85,
+      "explanation": "The bill explicitly identifies an out-of-network emergency visit and a $1,313.85 balance billed to the patient. The No Surprises Act generally prohibits out-of-network balance billing for emergency services beyond applicable in-network cost sharing."
+    }
+  ]
+}

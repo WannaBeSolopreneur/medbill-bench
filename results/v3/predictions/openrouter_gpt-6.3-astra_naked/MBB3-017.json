@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "80076",
+    "80053"
+   ],
+   "overcharge_usd": 160.58,
+   "medicare_rate": null,
+   "explanation": "The hepatic function panel (80076) overlaps the comprehensive metabolic panel (80053) and should not be billed separately for the same blood draw."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 95.07,
+   "explanation": "The self-pay charge of $836.62 for the initial IV push exceeds five times the Medicare outpatient hospital rate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3078.32,
+  "physician_bill": null
+ }
+}

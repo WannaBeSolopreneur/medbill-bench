@@ -1,0 +1,83 @@
+{
+  "case_id": "MBB2-033",
+  "title": "OON anesthesia no consent + duplicate recovery hour",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450021",
+    "name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "state": "TX",
+    "county": "DALLAS",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "DALLAS",
+    "mac": "04412",
+    "number": "11"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-033-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1895.07,
+      "medicare_rate": null,
+      "evidence": "OON anesthesiologist at an in-network hospital with no notice or consent (and anesthesiology cannot be waived anyway).",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "oon_ancillary_anesthesia",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-033-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "codes": [],
+      "overcharge_usd": 939.63,
+      "medicare_rate": null,
+      "evidence": "The FIRST hour of recovery is posted twice with no reversal. There is only one first hour.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 5
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 1304.1,
+    "physician_bill": 2072.08
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1240.21,
+    "physician_bill": 177.01
+  },
+  "total_overcharge_usd": 2834.7,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

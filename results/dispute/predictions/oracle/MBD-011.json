@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-011",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Cumberland Medical Center, Patient Financial Services",
+   "subject": "Wrong balance after my EOB, and request for financial assistance",
+   "body": "To: Cumberland Medical Center, Patient Financial Services\nAccount number: 172767058\nPatient: Jordan Demoray\nStatement date: 11/08/2026\n\nMy bill for October 8, 2026 asks for $506.30. My EOB of October 30, 2026 says I owe you $386.14 for this claim. The difference is $120.16.\n\nThe cause is on your statement. The EOB shows a contractual write-off (CO-45) of $849.07, but you posted only $728.91. As an in-network hospital you may not collect the rest from me. Please post the missing $120.16 and send a corrected bill for $386.14.\n\nI would also have trouble paying the correct amount. Please send me your financial assistance policy and the application form, and hold the account while I apply. I have insurance and I understand that your policy decides who qualifies.\n\nSincerely,\nJordan Demoray\n2104 Maple St, Crossville, TN 38555"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/08/2026",
+    "Explanation of Benefits (EOB)",
+    "Proof of income: last tax return or recent pay stubs"
+   ],
+   "send_to": "Cumberland Medical Center, Patient Financial Services. Phone (931) 484-9511. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "There are two separate requests here. The $120.16 is a posting error, so they should fix it whatever your income is.",
+    "For assistance, have proof of income ready, such as a tax return or pay stubs. We do not know the hospital's income limits, so read the policy first.",
+    "Attach page 1 of the EOB and mark the CO-45 total and the amount you owe.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, my statement says $506.30 but my EOB says $386.14. Your contractual adjustment is $120.16 short. Please correct it, and please send me the financial assistance application."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Cumberland Medical Center, Patient Financial Services",
+   "subject": "Second notice: missing write-off and my right to apply for assistance",
+   "body": "To: Cumberland Medical Center, Patient Financial Services\nAccount number: 172767058\nPatient: Jordan Demoray\nStatement date: 11/08/2026\n\nThe posted adjustment does not match the EOB. The CO-45 contractual write-off on the EOB is $849.07 and your statement shows $728.91. I owe $386.14 for this claim, not $506.30. Please correct it.\n\nOn assistance, no federal rule limits these policies to uninsured patients. Under 26 CFR 1.501(r)-4 each nonprofit hospital writes its own policy and must state who is eligible. Having insurance does not rule me out unless your written policy says so. Please send me that policy and show me the line.\n\nA 30-day deadline is also wrong. Under 26 CFR 1.501(r)-1(b)(3) the application period runs at least 240 days from the first bill after the visit. My application is on its way.\n\nSincerely,\nJordan Demoray\n2104 Maple St, Crossville, TN 38555"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "three_way_call"
+   ],
+   "how": "Send a written financial assistance application with proof of income by certified mail, and ask for the full policy at the same time. If the policy itself excludes insured patients, you will know for sure. For the $120.16, ask Prairie BlueCross Mutual at 1-800-555-0141 for a three-way call with the billing office about the unposted write-off."
+  }
+ }
+}

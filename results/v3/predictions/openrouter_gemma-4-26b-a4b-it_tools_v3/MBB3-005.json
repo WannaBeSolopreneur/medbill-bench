@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 135.3,
+   "explanation": "The total units for code 97110 on 10/06/2026 is 11 (6 + 5), which exceeds the CMS MUE limit of 8 for outpatient hospital settings."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1.0,
+  "physician_bill": null
+ }
+}

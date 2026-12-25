@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "10/09/2026 Medical supplies (89.95), X-ray 73562 (367.86), X-ray 73560 (287.42), ER visit 99283 (919.50)"
+   ],
+   "overcharge_usd": 227.8,
+   "explanation": "The EOB incorrectly charges the patient for covered services after the out-of-pocket maximum ($5,000) was already met. Lines 1\u20133 (medical supplies, X-rays) and line 4 (ER visit) should have no patient responsibility."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

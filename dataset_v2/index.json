@@ -1,0 +1,642 @@
+{
+  "benchmark": "MedBill Bench v2 (Hard Mode)",
+  "seed": 2026,
+  "n_cases": 40,
+  "cases": [
+    {
+      "case_id": "MBB2-001",
+      "title": "ER ankle sprain billed Level 5, duplicate supply, contractual adj missing",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "duplicate_charge",
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-002",
+      "title": "ER rash: facility Level 4 and ER doctor 2 units",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "mue_violation"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-003",
+      "title": "Self-pay laceration, codes hidden, nonprofit charity",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "extreme_markup",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-004",
+      "title": "Colonoscopy unbundling + OON anesthesia waiver",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "nsa_violation"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "consent_form",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-005",
+      "title": "CLEAN: voided duplicate CT, revised EOB posted correctly",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "insurer_eob_revised",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-006",
+      "title": "Derm modifier 59 one spot + OOP max met",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-007",
+      "title": "Self-pay CT over GFE at proprietary hospital",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "extreme_markup"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "good_faith_estimate",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-008",
+      "title": "OON ER doctor balance bill + duplicate CBC",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "duplicate_charge"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-009",
+      "title": "CLEAN: legit XS two skin sites",
+      "layout": "ub04",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-010",
+      "title": "Chest X-ray billed globally twice + partial contractual adj",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "split_bill_duplicate",
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-011",
+      "title": "Self-pay migraine markup, IV push units, FAP 250%",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "mue_violation",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-012",
+      "title": "CLEAN: legit Level 5 chest pain, OON doctor billed the NSA amount",
+      "layout": "ub04",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-013",
+      "title": "Revised EOB ignored + CBC unbundling",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing",
+        "ncci_unbundling"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "insurer_eob_revised",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-014",
+      "title": "Clinic 99215 for a refill + coinsurance on billed",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-015",
+      "title": "CLEAN: last of HDHP deductible applied correctly",
+      "layout": "portal",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-016",
+      "title": "Self-pay head CT markup, duplicate, charity",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "duplicate_charge",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-017",
+      "title": "Assistant surgeon OON waiver + deductible over-applied",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "consent_form",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-018",
+      "title": "CLEAN: valid OON surgeon consent",
+      "layout": "summary_detail",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 2,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "consent_form",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-019",
+      "title": "Strep test units + ER doctor Level 5 for earache",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "mue_violation",
+        "em_upcoding"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-020",
+      "title": "CLEAN: proprietary 'community' hospital self-pay",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-021",
+      "title": "Self-pay knee injection GFE overrun + units",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "mue_violation",
+        "extreme_markup"
+      ],
+      "hard_negatives": 2,
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "good_faith_estimate",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-022",
+      "title": "CLEAN: GFE overrun under $400, income just over 400% FPL",
+      "layout": "portal",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "good_faith_estimate",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-023",
+      "title": "EGD unbundling + pathology billed twice",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "split_bill_duplicate"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-024",
+      "title": "Ankle X-ray 59 abuse + CO-97 billed to patient",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse",
+        "eob_balance_billing"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-025",
+      "title": "CLEAN: proper 26 split, CO-97 written off, PR-204 crutches",
+      "layout": "ub04",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-026",
+      "title": "Self-pay no-code ledger: CT markup + CMP/BMP, income over FAP",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "ncci_unbundling"
+      ],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-027",
+      "title": "OON teleradiology balance bill + global CT",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "split_bill_duplicate"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-028",
+      "title": "OOP max met but coinsurance + duplicate drug",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_oop_max_violation",
+        "duplicate_charge"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-029",
+      "title": "Self-pay mole: XS abuse, markup, 50% charity tier",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse",
+        "extreme_markup",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-030",
+      "title": "CLEAN: legit Level 5 stroke symptoms, OOP max reached mid-claim",
+      "layout": "chargemaster",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 3,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-031",
+      "title": "CO-16 denial then revised EOB ignored + ER doc Level 5",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "eob_balance_billing",
+        "em_upcoding"
+      ],
+      "hard_negatives": 2,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "insurer_eob_revised",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-032",
+      "title": "Self-pay TX: ER doctor markup, repair units, charity near 200%",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "mue_violation",
+        "charity_care_eligible"
+      ],
+      "hard_negatives": 2,
+      "documents": [
+        "hospital_bill",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-033",
+      "title": "OON anesthesia no consent + duplicate recovery hour",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "duplicate_charge"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-034",
+      "title": "IV push + injection with XU, one medicine",
+      "layout": "ub04",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-035",
+      "title": "Dizziness Level 5 + EKG 93000 split + deductible over-applied",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "em_upcoding",
+        "split_bill_duplicate",
+        "eob_oop_max_violation"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-036",
+      "title": "Self-pay proprietary: duplicate CBC + draw units",
+      "layout": "chargemaster",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "mue_violation"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-037",
+      "title": "Same CMP billed by hospital and reference lab",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "split_bill_duplicate"
+      ],
+      "hard_negatives": 0,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-038",
+      "title": "NSA-processed ER doctor balance bill + IV push unbundling",
+      "layout": "portal",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_violation",
+        "ncci_unbundling"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "insurer_eob",
+        "physician_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-039",
+      "title": "Self-pay shave + biopsy 59 same spot + duplicate path",
+      "layout": "summary_detail",
+      "is_clean_control": false,
+      "trap_types": [
+        "modifier_59_abuse",
+        "duplicate_charge"
+      ],
+      "hard_negatives": 1,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    },
+    {
+      "case_id": "MBB2-040",
+      "title": "CLEAN: legit 59 separate sites, income over FAP",
+      "layout": "summary_detail",
+      "is_clean_control": true,
+      "trap_types": [],
+      "hard_negatives": 4,
+      "documents": [
+        "hospital_bill",
+        "patient_context"
+      ]
+    }
+  ]
+}

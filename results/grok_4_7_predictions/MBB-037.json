@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-037",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99203"
+      ],
+      "expected_medicare_rate": 80.19,
+      "billed_amount": 449.0,
+      "estimated_overcharge": 368.81,
+      "explanation": "Line 1 99203 billed $449.00 (1 unit(s)), 5.60x the Medicare PFS facility allowed amount of $80.19 per unit."
+    }
+  ]
+}

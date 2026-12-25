@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-010",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    3
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 120.16,
+   "medicare_rate": null,
+   "explanation": "The hospital billed $506.30 instead of the EOB patient responsibility of $386.14. It failed to post the CO-45 contractual adjustments of $22.81 for pharmacy and $97.35 for the chest X-ray."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Valley Radiology Consultants billed global CPT 71046 without modifier 26 for the same chest X-ray billed on hospital line 3. The radiologist should bill only the professional interpretation component."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 386.14,
+  "physician_bill": null
+ }
+}

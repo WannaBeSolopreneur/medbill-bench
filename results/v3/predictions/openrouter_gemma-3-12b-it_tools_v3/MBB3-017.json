@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB3-017",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "ER Visit Level 4"
+   ],
+   "overcharge_usd": 10000.0,
+   "medicare_rate": null,
+   "explanation": "The bill is for a self-pay patient. The ER Visit Level 4 is billed at $1,847.88, which is more than 5x the Medicare rate of $368.00 for 99283."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "ER Visit Level 4"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient describes a straightforward ER visit with pain medication and blood work, suggesting an E&M level of 99282 or 99283. Billing a Level 4 (99284) is likely an upcode."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2238.9
+ }
+}

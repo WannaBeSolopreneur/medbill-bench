@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+   ],
+   "codes": [
+    "96365",
+    "36415",
+    "80048",
+    "99285-25",
+    "J0716-59",
+    "J0716"
+   ],
+   "overcharge_usd": 500.0,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $500.00, but the EOB indicates the patient owes $500.00 after all payments and adjustments. The EOB shows CO-45 write-offs that were not posted to the bill."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

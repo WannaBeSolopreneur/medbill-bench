@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "2",
+    "2"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 2080.71,
+   "medicare_rate": null,
+   "explanation": "The ER visit is an ancillary service. The patient is self-pay and the bill exceeds the in-network cost sharing. The patient's income is $58,000, which is below the 2026 FPL guidelines for charity care eligibility. The patient was there for 15 minutes, which is consistent with a minor emergency."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2080.71
+ }
+}

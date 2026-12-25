@@ -1,0 +1,75 @@
+{
+  "case_id": "MBB2-017",
+  "title": "Assistant surgeon OON waiver + deductible over-applied",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "consent_form",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440009",
+    "name": "CUMBERLAND MEDICAL CENTER",
+    "state": "TN",
+    "county": "CUMBERLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-017-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1642.99,
+      "medicare_rate": null,
+      "evidence": "Assistant surgeons are ancillary under 45 CFR 149.420(b)(1)(ii); a signed consent cannot waive protections, so only in-network cost sharing is owed.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "ancillary_waiver_invalid",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-017-T2",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1046.34,
+      "medicare_rate": null,
+      "evidence": "The EOB shows only $200 of the $2,500 deductible left before these claims, but the hospital claim applied more than that.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "deductible_over_applied",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 2366.24,
+    "physician_bill": 1819.17
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1319.9,
+    "physician_bill": 176.18
+  },
+  "total_overcharge_usd": 2689.33,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

@@ -1,0 +1,67 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+   ],
+   "codes": [
+    "96360",
+    "36415",
+    "80053",
+    "85025",
+    "99284-25",
+    "94760"
+   ],
+   "overcharge_usd": 3201.78,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a total charge of $3,201.78, but there is no EOB provided. The patient is self-pay and owes the full amount."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 594.57,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a charge of $594.57, but there is no EOB provided. The patient is self-pay and owes the full amount."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they had a fever and couldn't keep water down for two days and were at the ER for 4 hours. A 99284 level ER visit is appropriate for this presentation."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3201.78,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured, has a household income of $29,000, and is being treated at Los Angeles Community Hospital, a voluntary non-profit. According to the 2026 HHS poverty guidelines, a household of two with an income of $29,000 is eligible for free care (below 200% FPL)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 0.0
+ }
+}

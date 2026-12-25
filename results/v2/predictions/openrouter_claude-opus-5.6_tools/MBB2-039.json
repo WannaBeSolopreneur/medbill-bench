@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11102",
+    "11300"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null,
+   "explanation": "NCCI bundles 11102 (column 2) into 11300 (column 1), modifier indicator 1. Modifier 59 was used to bypass the edit, but the patient describes only one spot on the left upper arm shaved in a single session, so there was no separate site or session."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null,
+   "explanation": "The pathology exam 88305 on line 4 (10/23/2026) is charged again on line 5 as a late posting dated 10/26/2026. Only one specimen was taken, the statement covers service on 10/23/2026 only, and there is no offsetting credit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83,
+  "physician_bill": null
+ }
+}

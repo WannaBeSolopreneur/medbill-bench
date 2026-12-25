@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "medicare_rate": 36.65,
+   "overcharge_usd": null
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "overcharge_usd": 2813.55
+  }
+ ]
+}

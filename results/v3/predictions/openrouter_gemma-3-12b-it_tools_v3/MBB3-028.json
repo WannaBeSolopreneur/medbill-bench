@@ -1,0 +1,56 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "HENDERSON COUNTY COMMUNITY HOSPITAL",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "codes": [
+    "36415",
+    "80048",
+    "99283-25",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a total charge of $1,412.05, but there is no EOB provided to offset this amount.  Therefore, the patient is being billed the full amount."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "Emergency Physicians of Lexington PLLC",
+   "line_numbers": [
+    "1",
+    "2"
+   ],
+   "codes": [
+    "99283-25",
+    "93000-26"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a total charge of $287.67, but there is no EOB provided to offset this amount. Therefore, the patient is being billed the full amount."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "Emergency Physicians of Lexington PLLC",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99283-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states their heart was racing after too much coffee and they went to the ER. The E&M level billed (99283) suggests a more complex visit than described."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

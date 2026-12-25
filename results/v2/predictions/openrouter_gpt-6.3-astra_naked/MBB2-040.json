@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-040",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 399.3,
+   "explanation": "The self-pay charge of $3,304.23 for benign lesion excision exceeds five times the estimated Medicare outpatient hospital rate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3700.59,
+  "physician_bill": null
+ }
+}

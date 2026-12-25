@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-004",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "45378",
+    "45380"
+   ],
+   "overcharge_usd": 3008.11,
+   "medicare_rate": null,
+   "explanation": "Diagnostic colonoscopy (CPT 45378, line 4) is a column-2 component of colon scope with biopsy (CPT 45380, line 3) under NCCI PTP edits with modifier indicator 0 and cannot be billed separately."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "00811"
+   ],
+   "overcharge_usd": 1667.06,
+   "medicare_rate": null,
+   "explanation": "Out-of-network anesthesiology (ancillary service) provided at an in-network facility is subject to the No Surprises Act; notice-and-consent waivers cannot be used for ancillary specialties (and the form was also signed the morning of the procedure rather than 72 hours in advance). Patient cost sharing is limited to the 30% in-network coinsurance ($233.57) on the $778.57 allowed amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 543.98,
+  "physician_bill": 233.57
+ }
+}

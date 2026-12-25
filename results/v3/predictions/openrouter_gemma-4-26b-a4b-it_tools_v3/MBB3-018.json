@@ -1,0 +1,25 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "73610",
+    "99283",
+    "0450"
+   ],
+   "overcharge_usd": 1743.81,
+   "explanation": "Total billed charges are $1743.81 over the Good Faith Estimate of this provider."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1743.81,
+  "physician_bill": 29.73
+ }
+}

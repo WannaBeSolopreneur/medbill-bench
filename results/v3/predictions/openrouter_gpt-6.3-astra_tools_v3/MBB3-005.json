@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 275.88,
+   "medicare_rate": null,
+   "explanation": "The hospital billed 11 units of therapeutic exercise on one date. The CMS outpatient hospital MUE is 8 units (MAI 3), requiring aggregation across both lines. Three excess units at $91.96 each total $275.88."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 69.53,
+  "physician_bill": null
+ }
+}

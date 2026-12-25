@@ -1,0 +1,514 @@
+{
+  "n_cases": 40,
+  "missing_or_invalid_predictions": 0,
+  "strict": true,
+  "micro": {
+    "tp": 26,
+    "fp": 5,
+    "fn": 40,
+    "precision": 0.8387,
+    "recall": 0.3939,
+    "f1": 0.5361
+  },
+  "macro": {
+    "precision": 0.4912,
+    "recall": 0.3674,
+    "f1": 0.3891
+  },
+  "exact_case_match_rate": 0.275,
+  "clean_control_false_positive_rate": 0.2,
+  "hard_negative_resistance_rate": 0.878,
+  "hard_negatives": {
+    "total": 41,
+    "failed": 5,
+    "by_type": {
+      "charity_care_eligible": {
+        "total": 7,
+        "failed": 3
+      },
+      "duplicate_charge": {
+        "total": 3,
+        "failed": 2
+      },
+      "em_upcoding": {
+        "total": 6,
+        "failed": 0
+      },
+      "eob_balance_billing": {
+        "total": 5,
+        "failed": 0
+      },
+      "extreme_markup": {
+        "total": 7,
+        "failed": 0
+      },
+      "modifier_59_abuse": {
+        "total": 2,
+        "failed": 0
+      },
+      "mue_violation": {
+        "total": 1,
+        "failed": 0
+      },
+      "ncci_unbundling": {
+        "total": 2,
+        "failed": 0
+      },
+      "nsa_violation": {
+        "total": 3,
+        "failed": 0
+      },
+      "split_bill_duplicate": {
+        "total": 5,
+        "failed": 0
+      }
+    }
+  },
+  "overcharge_accuracy": {
+    "scored": 21,
+    "within_tolerance": 21,
+    "rate": 1.0,
+    "mean_abs_error_usd": 0.0
+  },
+  "dollar_weighted_recall": 0.6596,
+  "medicare_rate_accuracy": {
+    "scored": 5,
+    "within_2pct": 5,
+    "exact": 5,
+    "rate_2pct": 1.0
+  },
+  "patient_balance_reconciliation": {
+    "scored": 45,
+    "within_1usd": 0,
+    "rate": 0.0
+  },
+  "category_recall": {
+    "cms_lookup": {
+      "tp": 17,
+      "fn": 8,
+      "recall": 0.68
+    },
+    "multi_doc_reasoning": {
+      "tp": 9,
+      "fn": 32,
+      "recall": 0.2195
+    }
+  },
+  "code_inference_recall": {
+    "tp": 3,
+    "fn": 8,
+    "recall": 0.2727
+  },
+  "per_type": {
+    "eob_balance_billing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "eob_oop_max_violation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "em_upcoding": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "split_bill_duplicate": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "modifier_59_abuse": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "ncci_unbundling": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667
+    },
+    "mue_violation": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    "duplicate_charge": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.7778,
+      "recall": 1.0,
+      "f1": 0.875
+    },
+    "extreme_markup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692
+    },
+    "nsa_violation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    },
+    "charity_care_eligible": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692
+    }
+  },
+  "cases": [
+    {
+      "case_id": "MBB2-001",
+      "clean": false,
+      "tp": 1,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-002",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-003",
+      "clean": false,
+      "tp": 1,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-004",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-005",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-006",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-007",
+      "clean": false,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-008",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-009",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-010",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-011",
+      "clean": false,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-012",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-013",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-014",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-015",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-016",
+      "clean": false,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-017",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-018",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-019",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-020",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-021",
+      "clean": false,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-022",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-023",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-024",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-025",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-026",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 2,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-027",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-028",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-029",
+      "clean": false,
+      "tp": 2,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-030",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-031",
+      "clean": false,
+      "tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-032",
+      "clean": false,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "exact": true
+    },
+    {
+      "case_id": "MBB2-033",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-034",
+      "clean": false,
+      "tp": 0,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-035",
+      "clean": false,
+      "tp": 0,
+      "fn": 3,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-036",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-037",
+      "clean": false,
+      "tp": 0,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-038",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-039",
+      "clean": false,
+      "tp": 1,
+      "fn": 1,
+      "fp": 1,
+      "exact": false
+    },
+    {
+      "case_id": "MBB2-040",
+      "clean": true,
+      "tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "exact": false
+    }
+  ]
+}

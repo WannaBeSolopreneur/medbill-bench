@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null,
+   "explanation": "The hospital billed $498.52 instead of the EOB's $253.05 patient responsibility. The $245.47 injection charge was denied as bundled under CO-97/M15 and is a contractual obligation, not patient responsibility."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "73600",
+    "73610"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 was used on the two-view ankle X-ray to bypass the NCCI edit with the complete ankle X-ray. Both examinations involve the same right ankle during the same ER visit, with no documented distinct imaging session."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37,
+  "physician_bill": null
+ }
+}

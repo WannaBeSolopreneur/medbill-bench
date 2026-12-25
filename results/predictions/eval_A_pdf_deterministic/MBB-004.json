@@ -1,0 +1,92 @@
+{
+  "bill_id": "MBB-004",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-004",
+    "bill_type": "ub04",
+    "hospital_facility_id": "100150",
+    "hospital_name": "LOWER KEYS MEDICAL CENTER",
+    "state": "FL",
+    "zip_code": "33040",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-14",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 140.86,
+    "out_of_network_balance_billed": false,
+    "stated_total": 1985.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0350",
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": "HEAD CT SCAN WITHOUT CONTRAST",
+        "units": 1.0,
+        "unit_price": 267.0,
+        "line_total": 267.0,
+        "service_date": "2027-02-14"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0300",
+        "hcpcs": "36415",
+        "modifier": null,
+        "description": "ROUTINE BLOOD DRAW FROM A VEIN",
+        "units": 1.0,
+        "unit_price": 310.0,
+        "line_total": 310.0,
+        "service_date": "2027-02-14"
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 48.0,
+        "line_total": 48.0,
+        "service_date": "2027-02-14"
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifier": "XE",
+        "description": "EMERGENCY DEPARTMENT VISIT, MODERATE LEVEL",
+        "units": 1.0,
+        "unit_price": 669.0,
+        "line_total": 669.0,
+        "service_date": "2027-02-14"
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 691.0,
+        "line_total": 691.0,
+        "service_date": "2027-02-14"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.014,
+    "parse_audit_seconds": 0.007,
+    "total_seconds": 0.022
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

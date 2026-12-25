@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-031",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "99283",
+    "12001"
+   ],
+   "overcharge_usd": 1596.26,
+   "medicare_rate": null,
+   "explanation": "Hospital bills the full $2,032.68 charge instead of posting the revised EOB payment of $525.58 and contractual adjustment of $1,070.68, leaving a correct patient responsibility of $436.42."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Physician billed a Level 5 ER visit (99285) for a simple fingertip laceration requiring three sutures and a one-hour stay, while the facility billed Level 3 (99283)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 436.42,
+  "physician_bill": null
+ }
+}

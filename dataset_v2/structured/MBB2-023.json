@@ -1,0 +1,453 @@
+{
+ "payload": {
+  "case_id": "MBB2-023",
+  "hospital": {
+   "facility_id": "030007",
+   "facility_name": "VERDE VALLEY MEDICAL CENTER",
+   "address": "269 SOUTH CANDY LANE",
+   "city": "COTTONWOOD",
+   "state": "AZ",
+   "zip_code": "86326",
+   "county": "YAVAPAI",
+   "telephone": "(928) 773-2357",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Avery Synthetica",
+   "dob": "05/01/1966",
+   "address": "1265 Pine St, Cottonwood, AZ 86326",
+   "member_id": "XQ786450177",
+   "group": "898107"
+  },
+  "account": "696265878",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "59-0571127",
+  "hospital_npi": "1568586359",
+  "setting_label": "Outpatient procedure",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 164.25,
+     "amount": 164.25,
+     "show_code": true,
+     "cdm": "659365"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-19",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 566.35,
+     "amount": 566.35,
+     "show_code": false,
+     "cdm": "455807"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-19",
+     "rev": "0750",
+     "code": "43239",
+     "mods": [],
+     "desc": "UPPER GI ENDO WITH BIOPSY",
+     "units": 1,
+     "unit_price": 3713.28,
+     "amount": 3713.28,
+     "show_code": true,
+     "cdm": "931720"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-19",
+     "rev": "0750",
+     "code": "43235",
+     "mods": [],
+     "desc": "UPPER GI ENDO DIAGNOSTIC",
+     "units": 1,
+     "unit_price": 2833.45,
+     "amount": 2833.45,
+     "show_code": true,
+     "cdm": "990499"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-13",
+     "desc": "INS PAYMENT/ADJUSTMENT - AETRIUM HEALTH",
+     "amount": -6218.65
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "due_date": "2026-12-14",
+   "show_fap_line": true,
+   "from": "2026-10-19",
+   "through": "2026-10-19",
+   "total_charges": 7277.33,
+   "balance": 1058.68
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Granite Pathology Group",
+   "specialty": "pathology",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1924691975",
+   "tin": "50-7027424",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-19",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 192.99,
+     "amount": 192.99,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-13",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -82.19
+    },
+    {
+     "date": "2026-11-13",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -75.58
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-16",
+   "address": "142 Medical Pkwy Ste 350, Cottonwood, AZ 86326",
+   "account": "P4181240",
+   "total_charges": 192.99,
+   "balance": 35.22
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "VERDE VALLEY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "82275963392",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-19",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 164.25,
+       "discount": 71.08,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.95,
+       "plan_paid": 65.22,
+       "you_owe": 27.95,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-19",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 566.35,
+       "discount": 373.79,
+       "allowed": 192.56,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 57.77,
+       "plan_paid": 134.79,
+       "you_owe": 57.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-19",
+       "code": "43239",
+       "rev": "0750",
+       "desc": "UPPER GI ENDO WITH BIOPSY",
+       "billed": 3713.28,
+       "discount": 2091.68,
+       "allowed": 1621.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 486.48,
+       "plan_paid": 1135.12,
+       "you_owe": 486.48,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-19",
+       "code": "43235",
+       "rev": "0750",
+       "desc": "UPPER GI ENDO DIAGNOSTIC",
+       "billed": 2833.45,
+       "discount": 1211.85,
+       "allowed": 1621.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 486.48,
+       "plan_paid": 1135.12,
+       "you_owe": 486.48,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3900.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4958.68
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 7277.33,
+     "total_discount": 3748.4,
+     "total_allowed": 3528.93,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 1058.68,
+     "total_plan_paid": 2470.25,
+     "total_you_owe": 1058.68,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-19",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 164.25,
+       "discount": 71.08,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.95,
+       "plan_paid": 65.22,
+       "you_owe": 27.95,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-19",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 566.35,
+       "discount": 373.79,
+       "allowed": 192.56,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 57.77,
+       "plan_paid": 134.79,
+       "you_owe": 57.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-19",
+       "code": "43239",
+       "rev": "0750",
+       "desc": "UPPER GI ENDO WITH BIOPSY",
+       "billed": 3713.28,
+       "discount": 2091.68,
+       "allowed": 1621.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 486.48,
+       "plan_paid": 1135.12,
+       "you_owe": 486.48,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-19",
+       "code": "43235",
+       "rev": "0750",
+       "desc": "UPPER GI ENDO DIAGNOSTIC",
+       "billed": 2833.45,
+       "discount": 1211.85,
+       "allowed": 1621.6,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 486.48,
+       "plan_paid": 1135.12,
+       "you_owe": 486.48,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1058.68,
+     "correct_plan_paid": 2470.25,
+     "processed": "2026-11-10"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Granite Pathology Group",
+     "network": "In-network",
+     "claim_no": "84060625197",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-19",
+       "code": "88305",
+       "rev": null,
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 192.99,
+       "discount": 75.58,
+       "allowed": 117.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.22,
+       "plan_paid": 82.19,
+       "you_owe": 35.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 4958.68
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4993.9
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 192.99,
+     "total_discount": 75.58,
+     "total_allowed": 117.41,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 35.22,
+     "total_plan_paid": 82.19,
+     "total_you_owe": 35.22,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-19",
+       "code": "88305",
+       "rev": null,
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 192.99,
+       "discount": 75.58,
+       "allowed": 117.41,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 35.22,
+       "plan_paid": 82.19,
+       "you_owe": 35.22,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 35.22,
+     "correct_plan_paid": 82.19,
+     "processed": "2026-11-10"
+    }
+   ],
+   "processed": "2026-11-10",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Avery Synthetica",
+    "dob": "05/01/1966",
+    "address": "1265 Pine St, Cottonwood, AZ 86326",
+    "member_id": "XQ786450177",
+    "group": "898107"
+   }
+  }
+ ]
+}

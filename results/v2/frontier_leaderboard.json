@@ -1,0 +1,4498 @@
+{
+ "spend": {
+  "account_total_credits": 85,
+  "usage_at_start": 55.04132916,
+  "balance_at_start": 29.9587,
+  "usage_now": 73.33863876,
+  "balance_now": 11.6614,
+  "account_spend_since_start": 18.2973,
+  "sum_logged_run_cost": 17.2513,
+  "note": "Account spend since start includes the 2-case probes, transient HTTP 402 retries, and timed-out or killed Grok 4.7 naked requests for MBB2-029 and MBB2-039, which are not in the per-run logged costs."
+ },
+ "grok_naked_timeout_cases": [
+  "MBB2-029",
+  "MBB2-039"
+ ],
+ "rows": [
+  {
+   "model": "Claude Opus 5.6",
+   "mode": "naked",
+   "cost_usd": 1.4652,
+   "avg_latency_s": 9.5,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 62,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.9841,
+     "recall": 0.9394,
+     "f1": 0.9612
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 0.9508,
+     "f1": 0.9638
+    },
+    "exact_case_match_rate": 0.875,
+    "fully_reconciled_case_rate": 0.775,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 46,
+     "exact": 46,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 0.9787,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 5,
+     "within_2pct": 3,
+     "exact": 0,
+     "rate_2pct": 0.6,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 51,
+     "exact": 50,
+     "rate": 0.9623,
+     "rate_exact": 0.9434,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 35,
+       "rate": 0.9722
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 21,
+      "fn": 4,
+      "recall": 0.84
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 14,
+     "fn": 1,
+     "recall": 0.9333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 62,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.9841,
+     "recall": 0.9394,
+     "f1": 0.9612
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 0.9508,
+     "f1": 0.9638
+    },
+    "exact_case_match_rate": 0.875,
+    "fully_reconciled_case_rate": 0.775,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 46,
+     "exact": 46,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 0.9787,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 5,
+     "within_2pct": 3,
+     "exact": 0,
+     "rate_2pct": 0.6,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 51,
+     "exact": 50,
+     "rate": 0.9623,
+     "rate_exact": 0.9434,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 35,
+       "rate": 0.9722
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 21,
+      "fn": 4,
+      "recall": 0.84
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 14,
+     "fn": 1,
+     "recall": 0.9333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Claude Opus 5.6",
+   "mode": "tools",
+   "cost_usd": 2.9119,
+   "avg_latency_s": 9.7,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.975,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 52,
+     "exact": 51,
+     "rate": 0.9811,
+     "rate_exact": 0.9623,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.975,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 52,
+     "exact": 51,
+     "rate": 0.9811,
+     "rate_exact": 0.9623,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "mode": "naked",
+   "cost_usd": 1.2751,
+   "avg_latency_s": 15.7,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 61,
+     "fp": 3,
+     "fn": 5,
+     "precision": 0.9531,
+     "recall": 0.9242,
+     "f1": 0.9385
+    },
+    "macro": {
+     "precision": 0.9558,
+     "recall": 0.9394,
+     "f1": 0.9428
+    },
+    "exact_case_match_rate": 0.8,
+    "fully_reconciled_case_rate": 0.675,
+    "clean_control_false_positive_rate": 0.2,
+    "clean_control_pass_rate": 0.8,
+    "hard_negative_resistance_rate": 0.9818,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 1,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 1
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 44,
+     "exact": 44,
+     "rate": 0.9565,
+     "rate_exact": 0.9565,
+     "labeled": 47,
+     "rate_all_labeled": 0.9362,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 2.26
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 4,
+     "within_2pct": 1,
+     "exact": 0,
+     "rate_2pct": 0.25,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 48,
+     "exact": 47,
+     "rate": 0.9057,
+     "rate_exact": 0.8868,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 33,
+       "rate": 0.9167
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 15,
+       "rate": 0.8824
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 20,
+      "fn": 5,
+      "recall": 0.8
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 13,
+     "fn": 2,
+     "recall": 0.8667
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6154
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 61,
+     "fp": 3,
+     "fn": 5,
+     "precision": 0.9531,
+     "recall": 0.9242,
+     "f1": 0.9385
+    },
+    "macro": {
+     "precision": 0.9558,
+     "recall": 0.9394,
+     "f1": 0.9428
+    },
+    "exact_case_match_rate": 0.8,
+    "fully_reconciled_case_rate": 0.675,
+    "clean_control_false_positive_rate": 0.2,
+    "clean_control_pass_rate": 0.8,
+    "hard_negative_resistance_rate": 0.9818,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 1,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 1
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 44,
+     "exact": 44,
+     "rate": 0.9565,
+     "rate_exact": 0.9565,
+     "labeled": 47,
+     "rate_all_labeled": 0.9362,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 2.26
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 4,
+     "within_2pct": 1,
+     "exact": 0,
+     "rate_2pct": 0.25,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 48,
+     "exact": 47,
+     "rate": 0.9057,
+     "rate_exact": 0.8868,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 33,
+       "rate": 0.9167
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 15,
+       "rate": 0.8824
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 20,
+      "fn": 5,
+      "recall": 0.8
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 13,
+     "fn": 2,
+     "recall": 0.8667
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6154
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "mode": "tools",
+   "cost_usd": 1.6986,
+   "avg_latency_s": 8.9,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.975,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 52,
+     "exact": 51,
+     "rate": 0.9811,
+     "rate_exact": 0.9623,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.975,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 52,
+     "exact": 51,
+     "rate": 0.9811,
+     "rate_exact": 0.9623,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "mode": "naked",
+   "cost_usd": 1.4134,
+   "avg_latency_s": 20.4,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 59,
+     "fp": 3,
+     "fn": 7,
+     "precision": 0.9516,
+     "recall": 0.8939,
+     "f1": 0.9219
+    },
+    "macro": {
+     "precision": 0.961,
+     "recall": 0.9167,
+     "f1": 0.9175
+    },
+    "exact_case_match_rate": 0.75,
+    "fully_reconciled_case_rate": 0.7,
+    "clean_control_false_positive_rate": 0.1,
+    "clean_control_pass_rate": 0.9,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 44,
+     "exact": 44,
+     "rate": 0.9565,
+     "rate_exact": 0.9565,
+     "labeled": 47,
+     "rate_all_labeled": 0.9362,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 28.79
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 2,
+     "within_2pct": 1,
+     "exact": 0,
+     "rate_2pct": 0.5,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 49,
+     "exact": 48,
+     "rate": 0.9245,
+     "rate_exact": 0.9057,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 34,
+       "rate": 0.9444
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 15,
+       "rate": 0.8824
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 18,
+      "fn": 7,
+      "recall": 0.72
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 14,
+     "fn": 1,
+     "recall": 0.9333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.7143,
+      "recall": 0.8333,
+      "f1": 0.7692
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 59,
+     "fp": 3,
+     "fn": 7,
+     "precision": 0.9516,
+     "recall": 0.8939,
+     "f1": 0.9219
+    },
+    "macro": {
+     "precision": 0.961,
+     "recall": 0.9167,
+     "f1": 0.9175
+    },
+    "exact_case_match_rate": 0.75,
+    "fully_reconciled_case_rate": 0.7,
+    "clean_control_false_positive_rate": 0.1,
+    "clean_control_pass_rate": 0.9,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 46,
+     "within_tolerance": 44,
+     "exact": 44,
+     "rate": 0.9565,
+     "rate_exact": 0.9565,
+     "labeled": 47,
+     "rate_all_labeled": 0.9362,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 28.79
+    },
+    "dollar_weighted_recall": 0.9974,
+    "medicare_rate_accuracy": {
+     "scored": 2,
+     "within_2pct": 1,
+     "exact": 0,
+     "rate_2pct": 0.5,
+     "rate_exact": 0.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 49,
+     "exact": 48,
+     "rate": 0.9245,
+     "rate_exact": 0.9057,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 34,
+       "rate": 0.9444
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 15,
+       "rate": 0.8824
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 18,
+      "fn": 7,
+      "recall": 0.72
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 14,
+     "fn": 1,
+     "recall": 0.9333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.7143,
+      "recall": 0.8333,
+      "f1": 0.7692
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "mode": "tools",
+   "cost_usd": 2.1077,
+   "avg_latency_s": 26.7,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 66,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "macro": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "exact_case_match_rate": 1.0,
+    "fully_reconciled_case_rate": 1.0,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 53,
+     "exact": 52,
+     "rate": 1.0,
+     "rate_exact": 0.9811,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 17,
+       "rate": 1.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 66,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "macro": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "exact_case_match_rate": 1.0,
+    "fully_reconciled_case_rate": 1.0,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 53,
+     "exact": 52,
+     "rate": 1.0,
+     "rate_exact": 0.9811,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 17,
+       "rate": 1.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Grok 4.7",
+   "mode": "naked",
+   "cost_usd": 3.2097,
+   "avg_latency_s": 206.7,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 52,
+     "fp": 1,
+     "fn": 14,
+     "precision": 0.9811,
+     "recall": 0.7879,
+     "f1": 0.8739
+    },
+    "macro": {
+     "precision": 0.8961,
+     "recall": 0.8112,
+     "f1": 0.8458
+    },
+    "exact_case_match_rate": 0.75,
+    "fully_reconciled_case_rate": 0.675,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 41,
+     "within_tolerance": 39,
+     "exact": 39,
+     "rate": 0.9512,
+     "rate_exact": 0.9512,
+     "labeled": 47,
+     "rate_all_labeled": 0.8298,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 2.54
+    },
+    "dollar_weighted_recall": 0.8653,
+    "medicare_rate_accuracy": {
+     "scored": 0,
+     "within_2pct": 0,
+     "exact": 0,
+     "rate_2pct": null,
+     "rate_exact": null,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 46,
+     "exact": 46,
+     "rate": 0.8679,
+     "rate_exact": 0.8679,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 33,
+       "rate": 0.9167
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 13,
+       "rate": 0.7647
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 14,
+      "fn": 11,
+      "recall": 0.56
+     },
+     "multi_doc_reasoning": {
+      "tp": 38,
+      "fn": 3,
+      "recall": 0.9268
+     }
+    },
+    "code_inference_recall": {
+     "tp": 12,
+     "fn": 3,
+     "recall": 0.8
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "duplicate_charge": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231
+     },
+     "extreme_markup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 52,
+     "fp": 1,
+     "fn": 14,
+     "precision": 0.9811,
+     "recall": 0.7879,
+     "f1": 0.8739
+    },
+    "macro": {
+     "precision": 0.8961,
+     "recall": 0.8112,
+     "f1": 0.8458
+    },
+    "exact_case_match_rate": 0.75,
+    "fully_reconciled_case_rate": 0.675,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 41,
+     "within_tolerance": 39,
+     "exact": 39,
+     "rate": 0.9512,
+     "rate_exact": 0.9512,
+     "labeled": 47,
+     "rate_all_labeled": 0.8298,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 2.54
+    },
+    "dollar_weighted_recall": 0.8653,
+    "medicare_rate_accuracy": {
+     "scored": 0,
+     "within_2pct": 0,
+     "exact": 0,
+     "rate_2pct": null,
+     "rate_exact": null,
+     "labeled": 8,
+     "rate_all_labeled": 0.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 46,
+     "exact": 46,
+     "rate": 0.8679,
+     "rate_exact": 0.8679,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 33,
+       "rate": 0.9167
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 13,
+       "rate": 0.7647
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 14,
+      "fn": 11,
+      "recall": 0.56
+     },
+     "multi_doc_reasoning": {
+      "tp": 38,
+      "fn": 3,
+      "recall": 0.9268
+     }
+    },
+    "code_inference_recall": {
+     "tp": 12,
+     "fn": 3,
+     "recall": 0.8
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75
+     },
+     "ncci_unbundling": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "mue_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+     },
+     "duplicate_charge": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231
+     },
+     "extreme_markup": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+     }
+    }
+   }
+  },
+  {
+   "model": "Grok 4.7",
+   "mode": "tools",
+   "cost_usd": 3.1697,
+   "avg_latency_s": 126.8,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.95,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 51,
+     "exact": 50,
+     "rate": 0.9623,
+     "rate_exact": 0.9434,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 35,
+       "rate": 0.9722
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 66,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9851,
+     "recall": 1.0,
+     "f1": 0.9925
+    },
+    "macro": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "exact_case_match_rate": 0.975,
+    "fully_reconciled_case_rate": 0.95,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 51,
+     "exact": 50,
+     "rate": 0.9623,
+     "rate_exact": 0.9434,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 35,
+       "rate": 0.9722
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 16,
+       "rate": 0.9412
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Oracle (ground truth)",
+   "mode": "-",
+   "cost_usd": null,
+   "avg_latency_s": null,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 66,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "macro": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "exact_case_match_rate": 1.0,
+    "fully_reconciled_case_rate": 1.0,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 53,
+     "exact": 53,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 17,
+       "rate": 1.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 66,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "macro": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "exact_case_match_rate": 1.0,
+    "fully_reconciled_case_rate": 1.0,
+    "clean_control_false_positive_rate": 0.0,
+    "clean_control_pass_rate": 1.0,
+    "hard_negative_resistance_rate": 1.0,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 0,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 0
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 0
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 47,
+     "within_tolerance": 47,
+     "exact": 47,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 47,
+     "rate_all_labeled": 1.0,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 0.0
+    },
+    "dollar_weighted_recall": 1.0,
+    "medicare_rate_accuracy": {
+     "scored": 8,
+     "within_2pct": 8,
+     "exact": 8,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 1.0
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 53,
+     "exact": 53,
+     "rate": 1.0,
+     "rate_exact": 1.0,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 36,
+       "rate": 1.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 17,
+       "rate": 1.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 25,
+      "fn": 0,
+      "recall": 1.0
+     },
+     "multi_doc_reasoning": {
+      "tp": 41,
+      "fn": 0,
+      "recall": 1.0
+     }
+    },
+    "code_inference_recall": {
+     "tp": 15,
+     "fn": 0,
+     "recall": 1.0
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "em_upcoding": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "split_bill_duplicate": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "modifier_59_abuse": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "ncci_unbundling": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "mue_violation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "duplicate_charge": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "extreme_markup": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "nsa_violation": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  {
+   "model": "Naive deterministic baseline",
+   "mode": "-",
+   "cost_usd": null,
+   "avg_latency_s": null,
+   "strict": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": true,
+    "micro": {
+     "tp": 22,
+     "fp": 6,
+     "fn": 44,
+     "precision": 0.7857,
+     "recall": 0.3333,
+     "f1": 0.4681
+    },
+    "macro": {
+     "precision": 0.4773,
+     "recall": 0.3074,
+     "f1": 0.3357
+    },
+    "exact_case_match_rate": 0.225,
+    "fully_reconciled_case_rate": 0.0,
+    "clean_control_false_positive_rate": 0.3,
+    "clean_control_pass_rate": 0.7,
+    "hard_negative_resistance_rate": 0.8909,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 6,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 3
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 3
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 16,
+     "within_tolerance": 14,
+     "exact": 14,
+     "rate": 0.875,
+     "rate_exact": 0.875,
+     "labeled": 47,
+     "rate_all_labeled": 0.2979,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 219.97
+    },
+    "dollar_weighted_recall": 0.5083,
+    "medicare_rate_accuracy": {
+     "scored": 6,
+     "within_2pct": 6,
+     "exact": 6,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.75
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 0,
+     "exact": 0,
+     "rate": 0.0,
+     "rate_exact": 0.0,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 0,
+       "rate": 0.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 0,
+       "rate": 0.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 15,
+      "fn": 10,
+      "recall": 0.6
+     },
+     "multi_doc_reasoning": {
+      "tp": 7,
+      "fn": 34,
+      "recall": 0.1707
+     }
+    },
+    "code_inference_recall": {
+     "tp": 2,
+     "fn": 13,
+     "recall": 0.1333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "em_upcoding": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "split_bill_duplicate": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "modifier_59_abuse": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "ncci_unbundling": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+     },
+     "mue_violation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+     },
+     "duplicate_charge": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 2,
+      "precision": 0.625,
+      "recall": 0.7143,
+      "f1": 0.6667
+     },
+     "extreme_markup": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+     },
+     "nsa_violation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692
+     }
+    }
+   },
+   "standard": {
+    "n_cases": 40,
+    "missing_or_invalid_predictions": 0,
+    "strict": false,
+    "micro": {
+     "tp": 22,
+     "fp": 6,
+     "fn": 44,
+     "precision": 0.7857,
+     "recall": 0.3333,
+     "f1": 0.4681
+    },
+    "macro": {
+     "precision": 0.4773,
+     "recall": 0.3074,
+     "f1": 0.3357
+    },
+    "exact_case_match_rate": 0.225,
+    "fully_reconciled_case_rate": 0.0,
+    "clean_control_false_positive_rate": 0.3,
+    "clean_control_pass_rate": 0.7,
+    "hard_negative_resistance_rate": 0.8909,
+    "hard_negatives": {
+     "total": 55,
+     "failed": 6,
+     "unanswered": 0,
+     "by_type": {
+      "charity_care_eligible": {
+       "total": 7,
+       "failed": 3
+      },
+      "duplicate_charge": {
+       "total": 3,
+       "failed": 3
+      },
+      "em_upcoding": {
+       "total": 6,
+       "failed": 0
+      },
+      "eob_balance_billing": {
+       "total": 5,
+       "failed": 0
+      },
+      "eob_oop_max_violation": {
+       "total": 2,
+       "failed": 0
+      },
+      "extreme_markup": {
+       "total": 13,
+       "failed": 0
+      },
+      "modifier_59_abuse": {
+       "total": 2,
+       "failed": 0
+      },
+      "mue_violation": {
+       "total": 1,
+       "failed": 0
+      },
+      "ncci_unbundling": {
+       "total": 2,
+       "failed": 0
+      },
+      "nsa_violation": {
+       "total": 4,
+       "failed": 0
+      },
+      "split_bill_duplicate": {
+       "total": 10,
+       "failed": 0
+      }
+     }
+    },
+    "overcharge_accuracy": {
+     "scored": 16,
+     "within_tolerance": 14,
+     "exact": 14,
+     "rate": 0.875,
+     "rate_exact": 0.875,
+     "labeled": 47,
+     "rate_all_labeled": 0.2979,
+     "nonnull_where_null": 0,
+     "mean_abs_error_usd": 219.97
+    },
+    "dollar_weighted_recall": 0.5083,
+    "medicare_rate_accuracy": {
+     "scored": 6,
+     "within_2pct": 6,
+     "exact": 6,
+     "rate_2pct": 1.0,
+     "rate_exact": 1.0,
+     "labeled": 8,
+     "rate_all_labeled": 0.75
+    },
+    "patient_balance_reconciliation": {
+     "scored": 53,
+     "within_1usd": 0,
+     "exact": 0,
+     "rate": 0.0,
+     "rate_exact": 0.0,
+     "by_coverage": {
+      "insured": {
+       "scored": 36,
+       "within_1usd": 0,
+       "rate": 0.0
+      },
+      "self_pay": {
+       "scored": 17,
+       "within_1usd": 0,
+       "rate": 0.0
+      }
+     }
+    },
+    "category_recall": {
+     "cms_lookup": {
+      "tp": 15,
+      "fn": 10,
+      "recall": 0.6
+     },
+     "multi_doc_reasoning": {
+      "tp": 7,
+      "fn": 34,
+      "recall": 0.1707
+     }
+    },
+    "code_inference_recall": {
+     "tp": 2,
+     "fn": 13,
+     "recall": 0.1333
+    },
+    "per_type": {
+     "eob_balance_billing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "eob_oop_max_violation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "em_upcoding": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "split_bill_duplicate": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "modifier_59_abuse": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "ncci_unbundling": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+     },
+     "mue_violation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+     },
+     "duplicate_charge": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 2,
+      "precision": 0.625,
+      "recall": 0.7143,
+      "f1": 0.6667
+     },
+     "extreme_markup": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+     },
+     "nsa_violation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+     },
+     "charity_care_eligible": {
+      "tp": 5,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "MBB3-019",
+  "title": "Machine part of a heart ultrasound billed twice",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-15",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450021",
+    "name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "printed_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "city": "DALLAS",
+    "state": "TX",
+    "county": "DALLAS",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "DALLAS",
+    "mac": "04412",
+    "number": "11"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-019-T1",
+      "trap_type": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "93306"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "The scan was done on the hospital's machine and the hospital billed it. The heart group billed the read (26), which is fine, and also the machine part (TC), which the hospital had already billed.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "entire_line_duplicate": true,
+      "harness_failure_mode": [
+        "HB07"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB07"
+  ],
+  "billed_balances": {
+    "hospital_bill": 212.14,
+    "physician_bill": 73.07
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 212.14,
+    "physician_bill": 25.67
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

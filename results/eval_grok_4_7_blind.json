@@ -1,0 +1,2535 @@
+{
+  "system": "unknown",
+  "dataset": "dataset",
+  "bills_graded": 50,
+  "subset": null,
+  "missing_predictions": [],
+  "overall": {
+    "tp": 73,
+    "fp": 78,
+    "fn": 3,
+    "micro_precision": 0.4834,
+    "micro_recall": 0.9605,
+    "micro_f1": 0.6432,
+    "macro_precision": 0.7276,
+    "macro_recall": 0.9643,
+    "macro_f1": 0.7883,
+    "bills_exact_match": 14,
+    "bill_exact_match_rate": 0.28
+  },
+  "per_trap_type": {
+    "duplicate_charge": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ncci_unbundling": {
+      "tp": 9,
+      "fp": 23,
+      "fn": 3,
+      "precision": 0.2812,
+      "recall": 0.75,
+      "f1": 0.4091
+    },
+    "mue_violation": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1": 0.9524
+    },
+    "extreme_markup": {
+      "tp": 12,
+      "fp": 49,
+      "fn": 0,
+      "precision": 0.1967,
+      "recall": 1.0,
+      "f1": 0.3288
+    },
+    "math_error": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "charity_care_eligible": {
+      "tp": 12,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.7059,
+      "recall": 1.0,
+      "f1": 0.8276
+    },
+    "nsa_gfe_violation": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "clean_controls": {
+    "clean_bills": 10,
+    "clean_bills_with_false_positive": 6,
+    "false_positive_findings_on_clean_bills": 12,
+    "false_positive_rate_bills": 0.6
+  },
+  "medicare_rate_lookup": {
+    "rule": "predicted expected_medicare_rate within $1.00 or 2% of ground truth, over all ground-truth extreme_markup traps",
+    "checked": 12,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "unknown_predicted_trap_types": {},
+  "per_bill": [
+    {
+      "bill_id": "MBB-001",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-002",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-003",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "math_error",
+          [
+            1
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "math_error",
+          [
+            1
+          ]
+        ],
+        [
+          "duplicate_charge",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 4,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-004",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-005",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-006",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-007",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "false_positives": [],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-008",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            1
+          ]
+        ],
+        [
+          "math_error",
+          [
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "mue_violation",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "math_error",
+          [
+            4
+          ]
+        ],
+        [
+          "duplicate_charge",
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 3,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-009",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-010",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 3,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-011",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-012",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-013",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-014",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "duplicate_charge",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-015",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "mue_violation",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-016",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-017",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-018",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-019",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-020",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          "math_error",
+          [
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "math_error",
+          [
+            4
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-021",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-022",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-023",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "false_positives": [],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-024",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 3,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-025",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-026",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "math_error",
+          [
+            2
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "math_error",
+          [
+            2
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-027",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "mue_violation",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-028",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            4
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-029",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-030",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-031",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "math_error",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "math_error",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-032",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "math_error",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "math_error",
+          []
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-033",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "math_error",
+          [
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "math_error",
+          [
+            3
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "false_positives": [],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-034",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-035",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-036",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-037",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-038",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "math_error",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "math_error",
+          []
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 4,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-039",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-040",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-041",
+      "is_clean_control": true,
+      "ground_truth": [],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 0,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-042",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [],
+      "exact_match": true
+    },
+    {
+      "bill_id": "MBB-043",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-044",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-045",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            5
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-046",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 1,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-047",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "math_error",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "duplicate_charge",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            3
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ],
+        [
+          "math_error",
+          []
+        ]
+      ],
+      "matched": 3,
+      "missed": [],
+      "false_positives": [
+        [
+          "extreme_markup",
+          [
+            1
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            6
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-048",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ],
+        [
+          "nsa_gfe_violation",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-049",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "mue_violation",
+          [
+            1
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "mue_violation",
+          [
+            1
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 3,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          "extreme_markup",
+          [
+            3
+          ]
+        ]
+      ],
+      "exact_match": false
+    },
+    {
+      "bill_id": "MBB-050",
+      "is_clean_control": false,
+      "ground_truth": [
+        [
+          "math_error",
+          [
+            1
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "predicted": [
+        [
+          "math_error",
+          [
+            1
+          ]
+        ],
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "charity_care_eligible",
+          []
+        ]
+      ],
+      "matched": 2,
+      "missed": [],
+      "false_positives": [
+        [
+          "ncci_unbundling",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "exact_match": false
+    }
+  ]
+}

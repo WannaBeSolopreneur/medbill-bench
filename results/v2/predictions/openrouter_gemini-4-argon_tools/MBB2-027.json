@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-027",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Precision Teleradiology LLC billed CPT 70450 globally without modifier 26 even though the hospital already billed the technical/facility component of the CT head scan on the hospital bill."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 142.84,
+   "medicare_rate": null,
+   "explanation": "Precision Teleradiology LLC is an out-of-network ancillary (radiology) provider for an emergency visit at an in-network hospital, protected under the No Surprises Act. The patient was billed $196.77 (50% OON coinsurance of $89.89 plus $106.88 balance bill above the $179.78 allowed amount) instead of the 30% in-network coinsurance ($53.93), an overcharge of $142.84."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 282.34,
+  "physician_bill": null
+ }
+}

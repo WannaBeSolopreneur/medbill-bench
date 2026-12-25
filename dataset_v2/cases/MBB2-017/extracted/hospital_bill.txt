@@ -1,0 +1,38 @@
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555              Tel (931) 484-9511
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 36-7197225   FL6 STMT COVERS PERIOD 10/14/2026 THRU 10/14/2026   FL3a PAT CNTL # 849148845
+FL57 CCN 440009   FL56 NPI 1545497673   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Sawyer Demoray                                                    Statement date:   11/14/2026
+Address:             701 Birch St, Crossville, TN 38555                                Account #:        849148845
+Date of birth:       08/11/1980                                                        Service dates:    10/14/2026 - 10/14/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/09/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0250    CEFAZOLIN 2G IV                                                         10/14/2026   1           151.01      0.00
+02     0272    ARTHROSCOPY SHAVER BLADE                                                10/14/2026   1           254.37      0.00
+03     0360    KNEE ARTHROSCOPY MENISCUS TRIM                           29881-RT       10/14/2026   1        14,569.92      0.00
+04     0370    ANESTHESIA GAS + SUPPLIES                                               10/14/2026   1         1,165.93      0.00
+05     0710    RECOVERY RM 1ST HR                                                      10/14/2026   1           916.17      0.00
+
+       0001    TOTAL CHARGES                                                                                 17,057.40      0.00
+
+TOTAL CHARGES                                                                                              17,057.40
+PAYMENTS AND ADJUSTMENTS
+     11/08/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                           3,433.28-
+     11/08/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                            11,257.88-
+
+
+PATIENT BALANCE DUE                                                                                       $2,366.24
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

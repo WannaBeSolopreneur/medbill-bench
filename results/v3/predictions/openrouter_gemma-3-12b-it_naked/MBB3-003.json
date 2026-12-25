@@ -1,0 +1,42 @@
+{
+ "case_id": "MBB3-003",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "codes": [
+    "73560-LT",
+    "73562-RT",
+    "99283",
+    "1"
+   ],
+   "overcharge_usd": 419.2,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $419.20, but the EOB indicates the patient's responsibility is $419.20. The EOB shows a $350 copay for the ER visit, and the remaining balance is coinsurance. The hospital bill does not reflect the EOB's patient responsibility."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2"
+   ],
+   "codes": [
+    "73560-LT",
+    "73562-RT"
+   ],
+   "overcharge_usd": 0,
+   "medicare_rate": null,
+   "explanation": "NCCI edit 016267 indicates that 73562 (XR KNEE 3 VIEWS) should not be billed with 73560 (XR KNEE 1-2 VIEWS) on the same date of service without a modifier. Both codes are billed on the same bill."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 419.2
+ }
+}

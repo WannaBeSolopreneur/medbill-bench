@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-039",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "11300",
+    "11102-59"
+   ],
+   "overcharge_usd": 1123.36,
+   "medicare_rate": null,
+   "explanation": "CMS NCCI bundles biopsy 11102 into shave removal 11300 unless a distinct service justifies modifier 59. The patient describes only one lesion treated during one session, so the separate biopsy charge is unjustified."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    5
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": 238.7,
+   "medicare_rate": null,
+   "explanation": "The same pathology examination was charged twice for $238.70 each. The patient describes one lesion submitted to the laboratory, and the later posting on October 26 has no corresponding credit or evidence of another specimen."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1585.83,
+  "physician_bill": null
+ }
+}

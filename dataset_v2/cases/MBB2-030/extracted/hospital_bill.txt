@@ -1,0 +1,42 @@
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555              Tel (931) 484-9511
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Drew Specimen                                                     Statement date:    11/28/2026
+Address:             8434 Maple St, Crossville, TN 38555                               Account #:         440305502
+Date of birth:       08/08/1975                                                        Service dates:     10/29/2026 - 10/29/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:       12/23/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE       QTY             CHARGE
+
+001    10/29/2026     687140         0250    HC LEVETIRACETAM 500MG IV                                     1               91.83
+002    10/29/2026     501769         0250    HC FAMOTIDINE 20MG IV                                         1               48.06
+003    10/29/2026     745970         0250    HC ONDANSETRON 4MG IV                                         1               62.82
+004    10/29/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                                1              580.72
+005    10/29/2026     998438         0450    HC ER VISIT LEVEL 5                               99285-25    1            1,788.60
+006    10/29/2026     204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                  1              369.67
+007    10/29/2026     468161         0300    HC VENIPUNCTURE                                               1               37.34
+008    10/29/2026     520747         0730    HC EKG TRACING ONLY                                           1              226.67
+009    10/29/2026     280194         0300    HC GLUCOSE FINGERSTICK                                        1               28.99
+010    10/29/2026     666545         0305    HC CBC W/ AUTO DIFF                                           1              138.43
+011    10/29/2026     773632         0260    HC IV PUSH EACH ADDL NEW DRUG                                 3              544.41
+012    10/29/2026     829599         0250    HC LABETALOL 20MG IV                                          1              161.02
+013    10/29/2026     417740         0301    HC COMPREHENSIVE METABOLIC PNL                                1              279.60
+
+TOTAL CHARGES                                                                                                         4,358.16
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/22/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                     -2,082.41
+     11/22/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                       -1,910.75
+
+
+PATIENT BALANCE DUE                                                                                                    $365.00
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "03",
+    "1"
+   ],
+   "codes": [
+    "99283-25",
+    "99283-25"
+   ],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The ER visit (99283-25) was billed by an emergency medicine physician (Emergency Physicians of Lexington PLLC) at an in-network hospital. The patient is self-pay. The bill should not be subject to No Surprises Act protections."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 0.0,
+   "medicare_rate": null,
+   "explanation": "The EOB is missing.  The patient's statement indicates they are paying out-of-pocket.  Without the EOB, it's impossible to determine if the patient has met their OOP max or if there's an overcharge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1412.05,
+  "physician_bill": 287.67
+ }
+}

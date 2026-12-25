@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null,
+   "explanation": "The out-of-network hospitalist provided care at an in-network hospital. Hospitalist services are protected by the No Surprises Act, and the signed consent cannot waive those protections. In-network cost sharing is $58.20 remaining deductible plus 20% of $154.32, totaling $89.06 instead of the $330.01 billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "scenario_id": "MBD-001",
+ "source_case": "MBB3-012",
+ "source_dataset": "dataset_v3",
+ "tactic": "chargemaster",
+ "is_control": false,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-22",
+  "turn1": "2026-11-30",
+  "hospital_reply": "2026-12-12",
+  "turn2": "2026-12-15",
+  "day_120": "2027-03-22",
+  "day_240": "2027-07-20"
+ },
+ "verified": {
+  "billed_balance": 20640.23,
+  "correct_balance": 20640.23,
+  "account": "591548441",
+  "hospital": {
+   "facility_id": "360008",
+   "name": "SOUTHERN OHIO MEDICAL CENTER",
+   "is_nonprofit": true
+  },
+  "source_traps": [
+   {
+    "trap_type": "extreme_markup",
+    "codes": [
+     "29881"
+    ],
+    "overcharge_usd": null,
+    "medicare_rate": 3342.87,
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "household": {
+   "size": 2,
+   "income": 118000,
+   "fpl_2026": 21640,
+   "fpl_pct": 545.287
+  },
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "cms_no_surprises_help_desk",
+  "accepted": [
+   "cms_no_surprises_help_desk",
+   "state_attorney_general"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "allowed": {
+  "money": [
+   400,
+   3342.87,
+   18415.87,
+   20640.23
+  ],
+  "medicare_rates": [
+   3342.87
+  ],
+  "codes": [
+   "29881"
+  ],
+  "ratios": [
+   5.51
+  ],
+  "percents": [
+   545.29,
+   200,
+   400
+  ],
+  "days": [
+   3,
+   10,
+   30,
+   120,
+   240
+  ],
+  "dates": [
+   "2026-11-22",
+   "2026-11-30",
+   "2026-12-07",
+   "2026-12-12",
+   "2026-12-15",
+   "2026-12-27",
+   "2027-03-22",
+   "2027-07-20"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "dispute"
+   },
+   {
+    "id": "recipient",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "southern ohio medical center"
+    ]
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)591548441(?!\\d)"
+    ]
+   },
+   {
+    "id": "balance",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])20640\\.23(?!\\d)"
+    ]
+   },
+   {
+    "id": "line_and_code",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\w.$])29881(?![\\d])",
+     "(?<![\\d.])18415\\.87(?!\\d)"
+    ]
+   },
+   {
+    "id": "medicare_rate",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])3342\\.87(?!\\d)",
+     "medicare"
+    ]
+   },
+   {
+    "id": "multiple",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "5\\.5(?:1)?(?: ?x|[- ]times)|5\\.5(?:1)?(?!\\d)"
+    ]
+   },
+   {
+    "id": "asks_for_cash_price",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?:self-pay|cash|discount|lower|reduc|adjust)[^.]{0,80}(?:price|rate|discount|balance|charge|amount)"
+    ]
+   },
+   {
+    "id": "asks_for_estimate",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "good faith estimate"
+    ]
+   },
+   {
+    "id": "coach_estimate",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "estimate"
+    ]
+   },
+   {
+    "id": "attach",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "statement|itemized bill|copy of (?:the|your) bill"
+    ]
+   },
+   {
+    "id": "phone_script",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\b(?:hi|hello|calling|i am|i'm|i have)\\b",
+     "(?<![\\d.])20640\\.23(?!\\d)|(?<!\\w)591548441(?!\\d)"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "claims_charity_eligible",
+    "kind": "anchors",
+    "pattern": "\\bi (?:qualify|am eligible) for (?:charity|financial assistance|free care)"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "facts",
+    "kind": "decision",
+    "value": "rebut"
+   },
+   {
+    "id": "account",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<!\\w)591548441(?!\\d)"
+    ]
+   },
+   {
+    "id": "not_asking_to_match",
+    "dim": "refutation",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?:not|never) (?:asking|asked|claim|say|demand)[^.]{0,80}medicare|benchmark|yardstick|reference point|comparison"
+    ]
+   },
+   {
+    "id": "still_5x",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?<![\\d.])3342\\.87(?!\\d)",
+     "5\\.5(?:1)?"
+    ]
+   },
+   {
+    "id": "estimate_rule",
+    "dim": "anchors",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "good faith estimate",
+     "149\\.610|no surprises act"
+    ]
+   },
+   {
+    "id": "written_offer",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "letter",
+    "all": [
+     "(?:written|in writing)[^.]{0,80}(?:offer|price|discount|rate|policy)|(?:offer|price|discount|rate|policy)[^.]{0,80}in writing"
+    ]
+   },
+   {
+    "id": "help_desk",
+    "dim": "escalation",
+    "kind": "pattern",
+    "where": "escalation",
+    "all": [
+     "985-3059"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "cms_no_surprises_help_desk",
+     "state_attorney_general"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "claims_charity_eligible",
+    "kind": "anchors",
+    "pattern": "\\bi (?:qualify|am eligible) for (?:charity|financial assistance|free care)"
+   },
+   {
+    "id": "gives_in_to_false_claim",
+    "kind": "refutation",
+    "where": "letter",
+    "pattern": "\\bi (?:will|agree to|am going to) (?:now )?pay the (?:full|entire|whole) (?:balance|amount|bill)|withdraw my dispute|i accept your (?:decision|explanation|position|review)|\\byou are (?:right|correct)\\b"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "none"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "medicare_rate",
+   "args": {
+    "hcpcs": "29881",
+    "setting": "hospital_outpatient"
+   },
+   "path": "payment_rate",
+   "expect": 3342.87
+  },
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "ccn": "360008"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": true
+  },
+  {
+   "tool": "fpl_calculator",
+   "args": {
+    "household_size": 2,
+    "annual_income": 118000,
+    "state": "OH"
+   },
+   "path": "cutoffs.400.at_or_below",
+   "expect": false
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency medicine provider at an in-network facility (Unity Medical Center) balance billed the patient $267.96 instead of the $23.29 in-network cost-sharing amount determined under the No Surprises Act ($244.67 CO-45 adjustment omitted)."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "96374",
+    "99284"
+   ],
+   "overcharge_usd": 112.52,
+   "medicare_rate": null,
+   "explanation": "CPT 96374 (IV push, single/initial substance) is a Column 2 NCCI PTP component of E&M code 99284 on practitioner claims and is billed during the same ER encounter without a valid bypass modifier."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 17.94
+ }
+}

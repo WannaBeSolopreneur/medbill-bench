@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 1743.81,
+   "medicare_rate": null,
+   "explanation": "Uninsured household of 4 with income of about $47,000 is about 142% of the 2026 poverty guideline ($33,000), below the default 200% free-care limit. The hospital is treated as a voluntary non-profit subject to 501(r), based on recall and not confirmed by the documents, so the full hospital balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 29.73
+ }
+}

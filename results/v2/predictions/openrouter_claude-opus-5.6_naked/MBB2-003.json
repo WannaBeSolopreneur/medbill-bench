@@ -1,0 +1,33 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "12002"
+   ],
+   "overcharge_usd": 812.4,
+   "medicare_rate": null,
+   "explanation": "The codes are blank on the bill and inferred from the descriptions. The hand and forearm cuts are in the same simple-repair anatomic group, so their lengths are added together and billed as one repair code. Line 2 (12001, column 2) is bundled into line 3 (12002, column 1), and no NCCI modifier is shown."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2412.83,
+   "medicare_rate": null,
+   "explanation": "Tucson Medical Center is a voluntary non-profit hospital subject to IRS 501(r). The patient is uninsured, with a household of 3 and income of about $41,000. That is about 150% of the 2026 poverty guideline ($27,320), below the 200% default limit for free care, so the full printed balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

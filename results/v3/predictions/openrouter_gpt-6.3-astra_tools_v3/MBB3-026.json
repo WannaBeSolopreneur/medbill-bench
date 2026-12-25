@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 243.77,
+   "explanation": "The self-pay brain MRI charge of $1,411.55 is 5.79 times the Medicare OPPS rate of $243.77. The Good Faith Estimate identifies the MRI as CPT 70551."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null,
+   "explanation": "The hospital billed $1,498.11 against its $1,043.56 Good Faith Estimate, exceeding the $400 federal dispute threshold. The entire $454.55 difference comes from the MRI charge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were kept at the ER for 5 hours and threw up repeatedly, which is consistent with an ER visit level 4 (99284). However, the patient's description does not suggest a level 4 visit. A level 3 (99283) would be more appropriate."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "6"
+   ],
+   "codes": [
+    "12011"
+   ],
+   "overcharge_usd": 709.07,
+   "medicare_rate": null,
+   "explanation": "The physician billed for the lac repair (12011), but the hospital also billed for it."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "codes": [
+    "70450",
+    "85025",
+    "80048",
+    "99283-25",
+    "36415",
+    "12011"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 72.82,
+   "explanation": "The patient is self-pay and the hospital is a voluntary non-profit. The CT Head/Brain (70450) is billed at 5.1x the Medicare rate."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2316.13,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured, the hospital is a voluntary non-profit (St. Mary's), and the patient's income ($31,925) is within the 2026 HHS poverty guidelines for 400% FPL ($47,760 for an individual). The patient is eligible for a 50% discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.07,
+  "physician_bill": null
+ }
+}

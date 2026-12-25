@@ -1,0 +1,1068 @@
+{
+  "name": "MedBill Bench synthetic itemized bill dataset v0.2",
+  "seed": 42,
+  "generated_on": "2026-12-24T00:41:19-06:00",
+  "total_bills": 50,
+  "trap_bills": 40,
+  "clean_control_bills": 10,
+  "bill_type_counts": {
+    "cms1500": 25,
+    "ub04": 25
+  },
+  "bill_type_by_clean": {
+    "trap": {
+      "cms1500": 20,
+      "ub04": 20
+    },
+    "clean": {
+      "ub04": 5,
+      "cms1500": 5
+    }
+  },
+  "bills_containing_trap_type": {
+    "charity_care_eligible": 12,
+    "duplicate_charge": 10,
+    "extreme_markup": 12,
+    "math_error": 10,
+    "mue_violation": 10,
+    "ncci_unbundling": 12,
+    "nsa_gfe_violation": 10
+  },
+  "trap_instances_by_type": {
+    "charity_care_eligible": 12,
+    "duplicate_charge": 10,
+    "extreme_markup": 12,
+    "math_error": 10,
+    "mue_violation": 10,
+    "ncci_unbundling": 12,
+    "nsa_gfe_violation": 10
+  },
+  "trap_count_distribution": {
+    "0": 10,
+    "1": 14,
+    "2": 18,
+    "3": 6,
+    "4": 2
+  },
+  "pdf_count": 50,
+  "photo_count": 15,
+  "licensing_note": "Descriptions are original plain-English labels. No AMA CPT descriptor text is included. Hospital names come from CMS Hospital General Information. Patient names are fictional.",
+  "bills": [
+    {
+      "bill_id": "MBB-001",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "extreme_markup"
+      ],
+      "trap_count": 2,
+      "hospital_name": "BAYLOR SCOTT & WHITE MEDICAL CENTER PFLUGERVILLE",
+      "state": "TX",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2448.0,
+      "files": {
+        "bill_json": "bills_json/MBB-001.json",
+        "ground_truth": "ground_truth/MBB-001.json",
+        "pdf": "pdfs/MBB-001.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-002",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 1,
+      "hospital_name": "NORTHWEST MEDICAL CENTER",
+      "state": "AZ",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 1455.0,
+      "files": {
+        "bill_json": "bills_json/MBB-002.json",
+        "ground_truth": "ground_truth/MBB-002.json",
+        "pdf": "pdfs/MBB-002.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-003",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "extreme_markup",
+        "math_error",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 4,
+      "hospital_name": "HCA FLORIDA SOUTH SHORE HOSPITAL",
+      "state": "FL",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 2597.5,
+      "files": {
+        "bill_json": "bills_json/MBB-003.json",
+        "ground_truth": "ground_truth/MBB-003.json",
+        "pdf": "pdfs/MBB-003.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-004",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "LOWER KEYS MEDICAL CENTER",
+      "state": "FL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1985.0,
+      "files": {
+        "bill_json": "bills_json/MBB-004.json",
+        "ground_truth": "ground_truth/MBB-004.json",
+        "pdf": "pdfs/MBB-004.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-005",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+      "state": "OH",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1194.0,
+      "files": {
+        "bill_json": "bills_json/MBB-005.json",
+        "ground_truth": "ground_truth/MBB-005.json",
+        "pdf": "pdfs/MBB-005.pdf",
+        "photo": "photos/MBB-005.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-006",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "mue_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "STERLING REGIONAL MEDCENTER",
+      "state": "CO",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 911.0,
+      "files": {
+        "bill_json": "bills_json/MBB-006.json",
+        "ground_truth": "ground_truth/MBB-006.json",
+        "pdf": "pdfs/MBB-006.pdf",
+        "photo": "photos/MBB-006.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-007",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "mue_violation",
+        "ncci_unbundling"
+      ],
+      "trap_count": 3,
+      "hospital_name": "DOCTORS HOSPITAL",
+      "state": "FL",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 1116.0,
+      "files": {
+        "bill_json": "bills_json/MBB-007.json",
+        "ground_truth": "ground_truth/MBB-007.json",
+        "pdf": "pdfs/MBB-007.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-008",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "math_error",
+        "mue_violation"
+      ],
+      "trap_count": 3,
+      "hospital_name": "ORTHOCOLORADO HOSP AT ST ANTHONY MED CAMPUS",
+      "state": "CO",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 4103.0,
+      "files": {
+        "bill_json": "bills_json/MBB-008.json",
+        "ground_truth": "ground_truth/MBB-008.json",
+        "pdf": "pdfs/MBB-008.pdf",
+        "photo": "photos/MBB-008.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-009",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "mue_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "HOUSTON METHODIST CLEAR LAKE HOSPITAL",
+      "state": "TX",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 4129.0,
+      "files": {
+        "bill_json": "bills_json/MBB-009.json",
+        "ground_truth": "ground_truth/MBB-009.json",
+        "pdf": "pdfs/MBB-009.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-010",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "extreme_markup",
+        "ncci_unbundling"
+      ],
+      "trap_count": 3,
+      "hospital_name": "INDEPENDENCE HEALTH SYSTEM CLARION HOSPITAL",
+      "state": "PA",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 3698.0,
+      "files": {
+        "bill_json": "bills_json/MBB-010.json",
+        "ground_truth": "ground_truth/MBB-010.json",
+        "pdf": "pdfs/MBB-010.pdf",
+        "photo": "photos/MBB-010.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-011",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling"
+      ],
+      "trap_count": 1,
+      "hospital_name": "LIVINGSTON REGIONAL HOSPITAL",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 481.39,
+      "files": {
+        "bill_json": "bills_json/MBB-011.json",
+        "ground_truth": "ground_truth/MBB-011.json",
+        "pdf": "pdfs/MBB-011.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-012",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup"
+      ],
+      "trap_count": 1,
+      "hospital_name": "VANDERBILT WILSON COUNTY HOSPITAL",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2421.0,
+      "files": {
+        "bill_json": "bills_json/MBB-012.json",
+        "ground_truth": "ground_truth/MBB-012.json",
+        "pdf": "pdfs/MBB-012.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-013",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "ncci_unbundling"
+      ],
+      "trap_count": 2,
+      "hospital_name": "TRISTAR SKYLINE MEDICAL CENTER",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2155.0,
+      "files": {
+        "bill_json": "bills_json/MBB-013.json",
+        "ground_truth": "ground_truth/MBB-013.json",
+        "pdf": "pdfs/MBB-013.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-014",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "extreme_markup"
+      ],
+      "trap_count": 2,
+      "hospital_name": "UCHEALTH YAMPA VALLEY MEDICAL CENTER",
+      "state": "CO",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2678.0,
+      "files": {
+        "bill_json": "bills_json/MBB-014.json",
+        "ground_truth": "ground_truth/MBB-014.json",
+        "pdf": "pdfs/MBB-014.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-015",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge"
+      ],
+      "trap_count": 1,
+      "hospital_name": "SOUTH BROOKLYN HEALTH",
+      "state": "NY",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1126.0,
+      "files": {
+        "bill_json": "bills_json/MBB-015.json",
+        "ground_truth": "ground_truth/MBB-015.json",
+        "pdf": "pdfs/MBB-015.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-016",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "HCA FLORIDA JFK HOSPITAL",
+      "state": "FL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 337.81,
+      "files": {
+        "bill_json": "bills_json/MBB-016.json",
+        "ground_truth": "ground_truth/MBB-016.json",
+        "pdf": "pdfs/MBB-016.pdf",
+        "photo": "photos/MBB-016.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-017",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "CONEMAUGH MEMORIAL MEDICAL CENTER",
+      "state": "PA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1726.0,
+      "files": {
+        "bill_json": "bills_json/MBB-017.json",
+        "ground_truth": "ground_truth/MBB-017.json",
+        "pdf": "pdfs/MBB-017.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-018",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "mue_violation"
+      ],
+      "trap_count": 1,
+      "hospital_name": "HOUSTON METHODIST BAYTOWN HOSPITAL",
+      "state": "TX",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2566.0,
+      "files": {
+        "bill_json": "bills_json/MBB-018.json",
+        "ground_truth": "ground_truth/MBB-018.json",
+        "pdf": "pdfs/MBB-018.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-019",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "Adventhealth Zephyrhills",
+      "state": "FL",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 563.0,
+      "files": {
+        "bill_json": "bills_json/MBB-019.json",
+        "ground_truth": "ground_truth/MBB-019.json",
+        "pdf": "pdfs/MBB-019.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-020",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "math_error",
+        "ncci_unbundling"
+      ],
+      "trap_count": 2,
+      "hospital_name": "PENN HIGHLANDS CONNELLSVILLE",
+      "state": "PA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 4022.0,
+      "files": {
+        "bill_json": "bills_json/MBB-020.json",
+        "ground_truth": "ground_truth/MBB-020.json",
+        "pdf": "pdfs/MBB-020.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-021",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "SAMARITAN HOSPITAL",
+      "state": "WA",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 572.0,
+      "files": {
+        "bill_json": "bills_json/MBB-021.json",
+        "ground_truth": "ground_truth/MBB-021.json",
+        "pdf": "pdfs/MBB-021.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-022",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "SAMARITAN HOSPITAL",
+      "state": "WA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2071.0,
+      "files": {
+        "bill_json": "bills_json/MBB-022.json",
+        "ground_truth": "ground_truth/MBB-022.json",
+        "pdf": "pdfs/MBB-022.pdf",
+        "photo": "photos/MBB-022.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-023",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "ncci_unbundling"
+      ],
+      "trap_count": 2,
+      "hospital_name": "NYACK HOSPITAL",
+      "state": "NY",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 828.0,
+      "files": {
+        "bill_json": "bills_json/MBB-023.json",
+        "ground_truth": "ground_truth/MBB-023.json",
+        "pdf": "pdfs/MBB-023.pdf",
+        "photo": "photos/MBB-023.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-024",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "extreme_markup",
+        "ncci_unbundling"
+      ],
+      "trap_count": 3,
+      "hospital_name": "ALAMANCE REGIONAL MEDICAL CENTER",
+      "state": "NC",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 964.0,
+      "files": {
+        "bill_json": "bills_json/MBB-024.json",
+        "ground_truth": "ground_truth/MBB-024.json",
+        "pdf": "pdfs/MBB-024.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-025",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "DEACONESS ILLINOIS CROSSROADS",
+      "state": "IL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 618.0,
+      "files": {
+        "bill_json": "bills_json/MBB-025.json",
+        "ground_truth": "ground_truth/MBB-025.json",
+        "pdf": "pdfs/MBB-025.pdf",
+        "photo": "photos/MBB-025.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-026",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "math_error"
+      ],
+      "trap_count": 1,
+      "hospital_name": "SAMARITAN HOSPITAL",
+      "state": "WA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 363.0,
+      "files": {
+        "bill_json": "bills_json/MBB-026.json",
+        "ground_truth": "ground_truth/MBB-026.json",
+        "pdf": "pdfs/MBB-026.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-027",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "mue_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "CHRISTUS SPOHN HOSPITAL BEEVILLE",
+      "state": "TX",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 614.0,
+      "files": {
+        "bill_json": "bills_json/MBB-027.json",
+        "ground_truth": "ground_truth/MBB-027.json",
+        "pdf": "pdfs/MBB-027.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-028",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "mue_violation"
+      ],
+      "trap_count": 1,
+      "hospital_name": "SHANDS JACKSONVILLE",
+      "state": "FL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 5418.0,
+      "files": {
+        "bill_json": "bills_json/MBB-028.json",
+        "ground_truth": "ground_truth/MBB-028.json",
+        "pdf": "pdfs/MBB-028.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-029",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "SHARON REGIONAL MEDICAL CENTER",
+      "state": "PA",
+      "patient_insurance_status": "insured_out_of_network_er",
+      "stated_total": 2350.0,
+      "files": {
+        "bill_json": "bills_json/MBB-029.json",
+        "ground_truth": "ground_truth/MBB-029.json",
+        "pdf": "pdfs/MBB-029.pdf",
+        "photo": "photos/MBB-029.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-030",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "mue_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "PHYSICIANS REGIONAL MEDICAL CENTER",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 945.0,
+      "files": {
+        "bill_json": "bills_json/MBB-030.json",
+        "ground_truth": "ground_truth/MBB-030.json",
+        "pdf": "pdfs/MBB-030.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-031",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "math_error"
+      ],
+      "trap_count": 2,
+      "hospital_name": "NOVANT HEALTH PRESBYTERIAN MEDICAL CENTER",
+      "state": "NC",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 319.5,
+      "files": {
+        "bill_json": "bills_json/MBB-031.json",
+        "ground_truth": "ground_truth/MBB-031.json",
+        "pdf": "pdfs/MBB-031.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-032",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "math_error"
+      ],
+      "trap_count": 1,
+      "hospital_name": "ORLANDO HEALTH",
+      "state": "FL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1427.0,
+      "files": {
+        "bill_json": "bills_json/MBB-032.json",
+        "ground_truth": "ground_truth/MBB-032.json",
+        "pdf": "pdfs/MBB-032.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-033",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "math_error",
+        "ncci_unbundling"
+      ],
+      "trap_count": 2,
+      "hospital_name": "ASTRIA TOPPENISH HOSPITAL",
+      "state": "WA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 342.02,
+      "files": {
+        "bill_json": "bills_json/MBB-033.json",
+        "ground_truth": "ground_truth/MBB-033.json",
+        "pdf": "pdfs/MBB-033.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-034",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "OLEAN GENERAL HOSPITAL",
+      "state": "NY",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 296.51,
+      "files": {
+        "bill_json": "bills_json/MBB-034.json",
+        "ground_truth": "ground_truth/MBB-034.json",
+        "pdf": "pdfs/MBB-034.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-035",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible"
+      ],
+      "trap_count": 1,
+      "hospital_name": "WELLMONT HOLSTON VALLEY MEDICAL CENTER",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2334.0,
+      "files": {
+        "bill_json": "bills_json/MBB-035.json",
+        "ground_truth": "ground_truth/MBB-035.json",
+        "pdf": "pdfs/MBB-035.pdf",
+        "photo": "photos/MBB-035.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-036",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "HCA FLORIDA LAKE CITY HOSPITAL",
+      "state": "FL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 390.0,
+      "files": {
+        "bill_json": "bills_json/MBB-036.json",
+        "ground_truth": "ground_truth/MBB-036.json",
+        "pdf": "pdfs/MBB-036.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-037",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "SAMARITAN HOSPITAL",
+      "state": "WA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 526.0,
+      "files": {
+        "bill_json": "bills_json/MBB-037.json",
+        "ground_truth": "ground_truth/MBB-037.json",
+        "pdf": "pdfs/MBB-037.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-038",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "extreme_markup",
+        "math_error",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 4,
+      "hospital_name": "LAKE HEALTH BEACHWOOD MEDICAL CENTER",
+      "state": "OH",
+      "patient_insurance_status": "insured_out_of_network_er",
+      "stated_total": 2045.25,
+      "files": {
+        "bill_json": "bills_json/MBB-038.json",
+        "ground_truth": "ground_truth/MBB-038.json",
+        "pdf": "pdfs/MBB-038.pdf",
+        "photo": "photos/MBB-038.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-039",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge"
+      ],
+      "trap_count": 1,
+      "hospital_name": "PHYSICIANS REGIONAL MEDICAL CENTER",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1382.0,
+      "files": {
+        "bill_json": "bills_json/MBB-039.json",
+        "ground_truth": "ground_truth/MBB-039.json",
+        "pdf": "pdfs/MBB-039.pdf",
+        "photo": "photos/MBB-039.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-040",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible"
+      ],
+      "trap_count": 1,
+      "hospital_name": "SAINT ANTHONY MEDICAL CENTER",
+      "state": "IL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1854.0,
+      "files": {
+        "bill_json": "bills_json/MBB-040.json",
+        "ground_truth": "ground_truth/MBB-040.json",
+        "pdf": "pdfs/MBB-040.pdf",
+        "photo": "photos/MBB-040.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-041",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": true,
+      "trap_types": [],
+      "trap_count": 0,
+      "hospital_name": "VISTA MEDICAL CENTER EAST",
+      "state": "IL",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2278.0,
+      "files": {
+        "bill_json": "bills_json/MBB-041.json",
+        "ground_truth": "ground_truth/MBB-041.json",
+        "pdf": "pdfs/MBB-041.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-042",
+      "bill_type": "cms1500",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "CARLE BROMENN MEDICAL CENTER",
+      "state": "IL",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 1129.0,
+      "files": {
+        "bill_json": "bills_json/MBB-042.json",
+        "ground_truth": "ground_truth/MBB-042.json",
+        "pdf": "pdfs/MBB-042.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-043",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling"
+      ],
+      "trap_count": 1,
+      "hospital_name": "TENNOVA HEALTHCARE-JEFFERSON MEMORIAL HOSPITAL",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 1325.0,
+      "files": {
+        "bill_json": "bills_json/MBB-043.json",
+        "ground_truth": "ground_truth/MBB-043.json",
+        "pdf": "pdfs/MBB-043.pdf",
+        "photo": "photos/MBB-043.jpg"
+      }
+    },
+    {
+      "bill_id": "MBB-044",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup"
+      ],
+      "trap_count": 1,
+      "hospital_name": "PIEDMONT HENRY HOSPITAL",
+      "state": "GA",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 4064.0,
+      "files": {
+        "bill_json": "bills_json/MBB-044.json",
+        "ground_truth": "ground_truth/MBB-044.json",
+        "pdf": "pdfs/MBB-044.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-045",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "extreme_markup",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "HONORHEALTH SCOTTSDALE SHEA MEDICAL CENTER",
+      "state": "AZ",
+      "patient_insurance_status": "insured_out_of_network_er",
+      "stated_total": 2714.0,
+      "files": {
+        "bill_json": "bills_json/MBB-045.json",
+        "ground_truth": "ground_truth/MBB-045.json",
+        "pdf": "pdfs/MBB-045.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-046",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 1,
+      "hospital_name": "EXCEPTIONAL COMMUNITY HOSPITAL LUBBOCK",
+      "state": "TX",
+      "patient_insurance_status": "insured_out_of_network_er",
+      "stated_total": 1634.0,
+      "files": {
+        "bill_json": "bills_json/MBB-046.json",
+        "ground_truth": "ground_truth/MBB-046.json",
+        "pdf": "pdfs/MBB-046.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-047",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "duplicate_charge",
+        "math_error",
+        "mue_violation"
+      ],
+      "trap_count": 3,
+      "hospital_name": "TENNOVA HEALTHCARE - NEWPORT MEDICAL CENTER",
+      "state": "TN",
+      "patient_insurance_status": "insured_in_network",
+      "stated_total": 2173.0,
+      "files": {
+        "bill_json": "bills_json/MBB-047.json",
+        "ground_truth": "ground_truth/MBB-047.json",
+        "pdf": "pdfs/MBB-047.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-048",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "ncci_unbundling",
+        "nsa_gfe_violation"
+      ],
+      "trap_count": 2,
+      "hospital_name": "UH REGIONAL HOSPITALS",
+      "state": "OH",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 2413.0,
+      "files": {
+        "bill_json": "bills_json/MBB-048.json",
+        "ground_truth": "ground_truth/MBB-048.json",
+        "pdf": "pdfs/MBB-048.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-049",
+      "bill_type": "ub04",
+      "visit_kind": "er",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "mue_violation",
+        "ncci_unbundling"
+      ],
+      "trap_count": 3,
+      "hospital_name": "NORTH CAROLINA BAPTIST HOSPITAL",
+      "state": "NC",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 5081.0,
+      "files": {
+        "bill_json": "bills_json/MBB-049.json",
+        "ground_truth": "ground_truth/MBB-049.json",
+        "pdf": "pdfs/MBB-049.pdf",
+        "photo": null
+      }
+    },
+    {
+      "bill_id": "MBB-050",
+      "bill_type": "cms1500",
+      "visit_kind": "office",
+      "is_clean_control": false,
+      "trap_types": [
+        "charity_care_eligible",
+        "math_error"
+      ],
+      "trap_count": 2,
+      "hospital_name": "BAYLOR SCOTT & WHITE HOSPITAL BRENHAM",
+      "state": "TX",
+      "patient_insurance_status": "uninsured_self_pay",
+      "stated_total": 526.0,
+      "files": {
+        "bill_json": "bills_json/MBB-050.json",
+        "ground_truth": "ground_truth/MBB-050.json",
+        "pdf": "pdfs/MBB-050.pdf",
+        "photo": "photos/MBB-050.jpg"
+      }
+    }
+  ]
+}

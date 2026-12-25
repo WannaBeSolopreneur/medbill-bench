@@ -1,0 +1,25 @@
+{
+ "case_id": "MBB3-018",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "73610",
+    "99283"
+   ],
+   "overcharge_usd": 1743.81,
+   "medicare_rate": null,
+   "explanation": "Memorial Hospital in Chester, IL is a voluntary non-profit 501(r) hospital. The uninsured patient's household income of $47,000 for a family of 4 is 142% of the 2026 FPL ($33,000), which is below the 200% FPL ($66,000) threshold for 100% free care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 29.73
+ }
+}

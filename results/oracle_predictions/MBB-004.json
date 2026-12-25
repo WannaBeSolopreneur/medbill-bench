@@ -1,0 +1,7 @@
+{
+  "bill_id": "MBB-004",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0
+}

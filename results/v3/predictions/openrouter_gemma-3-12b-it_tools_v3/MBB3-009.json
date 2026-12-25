@@ -1,0 +1,63 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "24"
+   ],
+   "codes": [
+    "0351",
+    "0305",
+    "0301",
+    "0450",
+    "0300",
+    "0450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a patient balance of $2,316.13. As an uninsured patient, the patient is responsible for the full amount. There is no EOB to compare against."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "24"
+   ],
+   "codes": [
+    "99284-25",
+    "12011"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows an amount you owe of $706.09. As an uninsured patient, the patient is responsible for the full amount. There is no EOB to compare against."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The E&M level billed (99284) appears higher than the patient's description of a 5-hour ER visit with vomiting. A level 3 (99283) seems more appropriate."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and has an annual income of $31,925, which is below 200% of the 2026 HHS poverty guideline for one person in Illinois ($28,180). St. Mary's Hospital is a voluntary non-profit (IRS 501(r)). The patient may be eligible for financial assistance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2316.13,
+  "physician_bill": 706.09
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "bill_id": "MBB-008",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "expected_medicare_rate": 193.55,
+      "billed_amount": 1980.0,
+      "estimated_overcharge": 1320.0,
+      "explanation": "CPT 96374 (initial IV push of a single substance/drug) has a Medicare MUE limit of 1 unit per day, as only one initial push may be reported per encounter, but 3 units are billed."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "96374",
+        "36415"
+      ],
+      "expected_medicare_rate": 0.0,
+      "billed_amount": 310.0,
+      "estimated_overcharge": 310.0,
+      "explanation": "CPT 36415 (routine venipuncture) is bundled into CPT 96374 (initial therapeutic/diagnostic IV push) under NCCI PTP edits when billed without an appropriate bypass modifier."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 240.0,
+      "billed_amount": 265.0,
+      "estimated_overcharge": 25.0,
+      "explanation": "Line 4 lists a quantity of 1 at a unit charge of $240.00, which equals $240.00, but the line total is stated as $265.00 (an overcharge of $25.00)."
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 0.0,
+      "billed_amount": 240.0,
+      "estimated_overcharge": 240.0,
+      "explanation": "CPT 85025 (complete blood count with differential) is billed twice on lines 4 and 5 on the same date of service without a repeat-procedure modifier."
+    }
+  ]
+}

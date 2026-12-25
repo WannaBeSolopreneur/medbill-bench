@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "70551",
+    "95167"
+   ],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null,
+   "explanation": "The hospital bill exceeds its own Good Faith Estimate by $454.55, exceeding the No Surprises Act threshold of $400 for self-pay services."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56
+ }
+}

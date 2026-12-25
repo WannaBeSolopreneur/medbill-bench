@@ -1,0 +1,69 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were at the grocery store and hit their head, and were given Tylenol. A level 4 ER visit is unlikely given this presentation. A level 3 (99283) would be more appropriate."
+  },
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5,
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 858.04,
+   "medicare_rate": null,
+   "explanation": "CMS MUE for 70450 is 1.0. The bill lists two units."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "codes": [
+    "10/12/2026",
+    "36415",
+    "80053",
+    "85025",
+    "70450",
+    "70450",
+    "99284"
+   ],
+   "overcharge_usd": 1807.21,
+   "medicare_rate": null,
+   "explanation": "Patient is uninsured and the bill is over $400. Acetaminophen (27.59), Venipuncture (42.49), Comprehensive Metabolic Panel (1197.12), CBC w/ Auto Diff (170.11), CT Head/Brain (858.04), ER Visit (1615.72). Medicare rates are: Acetaminophen: $12.88, Venipuncture: $23.62, Comprehensive Metabolic Panel: $39.88, CBC w/ Auto Diff: $21.68, CT Head/Brain: $616.72, ER Visit: $137.72. Total Medicare rate: $1,171.86. Markup is 5x or more."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "Patient is uninsured, household income is $41,500, which is below 200% FPL ($47,760 for a family of 3 in 2026). The hospital is a voluntary non-profit (CMS lists). Patient is eligible for charity care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

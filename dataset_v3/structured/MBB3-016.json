@@ -1,0 +1,483 @@
+{
+ "payload": {
+  "case_id": "MBB3-016",
+  "hospital": {
+   "facility_id": "340008",
+   "facility_name": "SCOTLAND MEMORIAL HOSPITAL",
+   "address": "500 LAUCHWOOD DR",
+   "city": "LAURINBURG",
+   "state": "NC",
+   "zip_code": "28352",
+   "county": "SCOTLAND",
+   "telephone": "(910) 291-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Skyler Notreal",
+   "dob": "02/22/1986",
+   "address": "7948 Maple St, Laurinburg, NC 28352",
+   "member_id": "XQ980877203",
+   "group": "674375"
+  },
+  "account": "924737391",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "90-7430055",
+  "hospital_npi": "1559693402",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-08",
+     "rev": "0450",
+     "code": "12002",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+     "units": 1,
+     "unit_price": 910.99,
+     "amount": 910.99,
+     "show_code": false,
+     "cdm": "486866"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-08",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "SUTURE TRAY",
+     "units": 1,
+     "unit_price": 113.71,
+     "amount": 113.71,
+     "show_code": false,
+     "cdm": "303189"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-08",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 838.15,
+     "amount": 838.15,
+     "show_code": false,
+     "cdm": "895911"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-02",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -619.8
+    },
+    {
+     "date": "2026-11-02",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -977.41
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-08",
+   "due_date": "2026-12-03",
+   "show_fap_line": true,
+   "from": "2026-10-08",
+   "through": "2026-10-08",
+   "total_charges": 1862.85,
+   "balance": 265.64
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Laurinburg PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1162283340",
+   "tin": "39-0719998",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-08",
+     "code": "99283",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 200.73,
+     "amount": 200.73,
+     "pos": "23"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-08",
+     "code": "12002",
+     "mods": [],
+     "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+     "units": 1,
+     "unit_price": 138.92,
+     "amount": 138.92,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-02",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -147.95
+    },
+    {
+     "date": "2026-11-02",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -128.29
+    },
+    {
+     "date": "2026-11-06",
+     "desc": "PATIENT PAYMENT - THANK YOU",
+     "amount": -63.41
+    },
+    {
+     "date": "2026-11-16",
+     "desc": "PAYMENT TRANSFER TO ACCT P2721012",
+     "amount": 63.41
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "address": "238 Medical Pkwy Ste 490, Laurinburg, NC 28352",
+   "account": "P3223161",
+   "total_charges": 339.65,
+   "balance": 63.41
+  },
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [
+   {
+    "doc": "physician_bill",
+    "amount": 63.41,
+    "date": "2026-11-06",
+    "purpose": "Payment in full, statement of 11/05/2026",
+    "method": "VISA ending 4417",
+    "payee": "Emergency Physicians of Laurinburg PLLC",
+    "account": "P3223161",
+    "number": "R0927076"
+   }
+  ],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "SCOTLAND MEMORIAL HOSPITAL",
+     "network": "In-network",
+     "claim_no": "85537241259",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "12002",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+       "billed": 910.99,
+       "discount": 552.27,
+       "allowed": 358.72,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 107.62,
+       "plan_paid": 251.1,
+       "you_owe": 107.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.71,
+       "discount": 75.05,
+       "allowed": 38.66,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.6,
+       "plan_paid": 27.06,
+       "you_owe": 11.6,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 838.15,
+       "discount": 350.09,
+       "allowed": 488.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 146.42,
+       "plan_paid": 341.64,
+       "you_owe": 146.42,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3700.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3965.64
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1862.85,
+     "total_discount": 977.41,
+     "total_allowed": 885.44,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 265.64,
+     "total_plan_paid": 619.8,
+     "total_you_owe": 265.64,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "12002",
+       "rev": "0450",
+       "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+       "billed": 910.99,
+       "discount": 552.27,
+       "allowed": 358.72,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 107.62,
+       "plan_paid": 251.1,
+       "you_owe": 107.62,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": null,
+       "rev": "0270",
+       "desc": "SUTURE TRAY",
+       "billed": 113.71,
+       "discount": 75.05,
+       "allowed": 38.66,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.6,
+       "plan_paid": 27.06,
+       "you_owe": 11.6,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 838.15,
+       "discount": 350.09,
+       "allowed": 488.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 146.42,
+       "plan_paid": 341.64,
+       "you_owe": 146.42,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 265.64,
+     "correct_plan_paid": 619.8,
+     "processed": "2026-10-30"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Laurinburg PLLC",
+     "network": "In-network",
+     "claim_no": "28380185581",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 200.73,
+       "discount": 84.83,
+       "allowed": 115.9,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 81.13,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": "12002",
+       "rev": null,
+       "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+       "billed": 138.92,
+       "discount": 43.46,
+       "allowed": 95.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 28.64,
+       "plan_paid": 66.82,
+       "you_owe": 28.64,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3965.64
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 4029.05
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 339.65,
+     "total_discount": 128.29,
+     "total_allowed": 211.36,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 63.41,
+     "total_plan_paid": 147.95,
+     "total_you_owe": 63.41,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 200.73,
+       "discount": 84.83,
+       "allowed": 115.9,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 81.13,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": "12002",
+       "rev": null,
+       "desc": "LAC REPAIR SIMPLE 2.6-7.5CM",
+       "billed": 138.92,
+       "discount": 43.46,
+       "allowed": 95.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 28.64,
+       "plan_paid": 66.82,
+       "you_owe": 28.64,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 63.41,
+     "correct_plan_paid": 147.95,
+     "processed": "2026-10-30"
+    }
+   ],
+   "processed": "2026-10-30",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Skyler Notreal",
+    "dob": "02/22/1986",
+    "address": "7948 Maple St, Laurinburg, NC 28352",
+    "member_id": "XQ980877203",
+    "group": "674375"
+   }
+  }
+ ]
+}

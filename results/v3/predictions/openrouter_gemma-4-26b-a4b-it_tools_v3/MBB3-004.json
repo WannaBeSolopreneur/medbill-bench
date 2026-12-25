@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 43.71,
+   "explanation": "The hospital bill already charges for the technical component of the XR CHEST 2 VIEWS (71046); the physician bill should only charge the professional component."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": 627.85
+ }
+}

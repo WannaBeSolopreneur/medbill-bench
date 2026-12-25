@@ -1,0 +1,20 @@
+{
+ "case_id": "MBB3-011",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "97110 (4x), 97161 (1x)"
+   ],
+   "overcharge_usd": 95.21,
+   "explanation": "The hospital bill lists 4 units of PT Exercise (97110) at $91.50 each and 1 unit of PT First Evaluation (97161) at $292.92, totaling $933.42. The EOB shows the insurer paid $222.15 toward the patient\u2019s share, but the patient\u2019s total responsibility is correctly listed as $95.21 (sum of CO-45 patient shares: $37.33 + $29.88 + $28.00 + $87.11). The bill overcharges the patient by $95.21."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 95.21
+ }
+}

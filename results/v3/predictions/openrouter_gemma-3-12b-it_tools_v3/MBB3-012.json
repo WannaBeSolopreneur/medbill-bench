@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": 9207.96,
+   "medicare_rate": 9207.96,
+   "explanation": "The billed charge of $18,415.87 for 29881-RT is more than 5x the Medicare rate of $3,687.96."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 11432.27
+ }
+}

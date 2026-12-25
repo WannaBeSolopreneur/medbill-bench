@@ -1,0 +1,36 @@
+ Cignal Health                                                                                                                                                    THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Skyler Placeholt                           Member ID:              MB044414616                                 Group #:        393624
+ Plan:                   Cignal LocalPlus EPO 1500                  Plan type:              EPO                                         Statement date: 11/06/2026
+
+ Claim # 21396621786              |   Provider: RIVERSIDE METHODIST HOSPITAL                     |   In-network     |    Patient: Skyler Placeholt
+Service dt     Service                     Code           Billed      Discount      Allowed          Not cov.   Deductible     Copay     Coins.      Plan paid   You owe   See notes
+10/09/2026     Medical supplies                            89.95         59.37           30.58           0.00           0.00     0.00      6.12         24.46       6.12   CO-45 PR-2
+10/09/2026     X-ray                       73562         367.86         234.49          133.37           0.00           0.00     0.00     26.67        106.70      26.67   CO-45 PR-2
+10/09/2026     X-ray                       73560         287.42         154.05          133.37           0.00           0.00     0.00     26.67        106.70      26.67   CO-45 PR-2
+10/09/2026     Emergency room              99283         919.50         501.16          418.34           0.00           0.00   250.00      0.00        168.34     250.00   CO-45 PR-3
+
+
+Claim totals                                           1,664.73        949.07       715.66              0.00            0.00   250.00     59.46        406.20     309.46
+ What you owe this provider for this claim:                          $309.46
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement                Met after this statement
+ Deductible                                     $1,500.00                       $1,500.00                               $1,500.00
+ Out-of-pocket maximum                          $5,000.00                       $5,000.00                               $5,000.00
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                   Page 1
+

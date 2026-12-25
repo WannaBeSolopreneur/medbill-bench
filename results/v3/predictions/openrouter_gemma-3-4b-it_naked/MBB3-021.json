@@ -1,0 +1,47 @@
+{
+ "case_id": "MBB3-021",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "06"
+   ],
+   "codes": [
+    "J0716"
+   ],
+   "overcharge_usd": 10.9,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a patient responsibility of $82.58 for the first vial of antivenom, but the bill shows $0.00. The EOB shows a contractual adjustment of $584.00, which should be applied to the bill."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "05"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 350.0,
+   "medicare_rate": null,
+   "explanation": "The EOB shows a $350.00 copay for the ER visit, which is higher than the in-network deductible of $2,500.00. The patient's out-of-pocket maximum has not been met."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    "05"
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 350.0,
+   "medicare_rate": null,
+   "explanation": "The ER visit was an emergency service, and the bill exceeds the in-network cost sharing. The patient's plan covers a $350.00 copay for the ER visit, but the bill is for $1,707.50. The patient is in-network."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 500.0
+ }
+}

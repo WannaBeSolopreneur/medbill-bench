@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "Complete blood count with automated differential (85025) is billed twice on 10/18/2026 (lines 3 and 4) for $152.64 each without a credit or reversal."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "Frontline Emergency Care Group is an out-of-network emergency medicine provider at an in-network facility (Baylor University Medical Center). Under the No Surprises Act, the provider cannot balance bill the $171.53 above the $222.62 allowed amount (which goes toward the remaining deductible)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

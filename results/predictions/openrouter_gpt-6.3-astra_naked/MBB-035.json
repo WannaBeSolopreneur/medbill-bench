@@ -1,0 +1,14 @@
+{
+  "bill_id": "MBB-035",
+  "findings": [
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1064.48,
+      "estimated_overcharge": null,
+      "explanation": "Wellmont Holston Valley Medical Center is a nonprofit hospital subject to IRS Section 501(r) financial assistance requirements. The insured patient's estimated responsibility of $1,064.48 exceeds the $1,000 screening threshold. The patient should be evaluated for financial assistance under the hospital's Financial Assistance Policy."
+    }
+  ]
+}

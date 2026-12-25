@@ -1,0 +1,40 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73560"
+   ],
+   "overcharge_usd": 287.42,
+   "medicare_rate": null,
+   "explanation": "73560 is the column-2 code of NCCI pair 73562/73560 (modifier indicator 1). Both lines are RT on the same date, and the patient describes one injured right knee X-rayed in one ER visit. Nothing in the documents supports a separate site or session, so modifier 59 is not valid."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "73562",
+    "73560",
+    "99283"
+   ],
+   "overcharge_usd": 309.46,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the $5,000.00 out-of-pocket maximum was already fully met before this claim, yet it charges a $250.00 copay and $59.46 coinsurance. Correct patient responsibility is $0.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

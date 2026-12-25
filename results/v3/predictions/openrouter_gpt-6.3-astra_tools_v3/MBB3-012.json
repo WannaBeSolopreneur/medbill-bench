@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 3342.87,
+   "explanation": "The self-pay charge of $18,415.87 for knee arthroscopy is 5.51 times the Medicare OPPS rate of $3,342.87, exceeding the 5x markup threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 20640.23,
+  "physician_bill": null
+ }
+}

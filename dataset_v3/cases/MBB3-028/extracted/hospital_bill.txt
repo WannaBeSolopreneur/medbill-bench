@@ -1,0 +1,34 @@
+HENDERSON COUNTY COMMUNITY HOSPITAL
+200 W Church St, Lexington, TN 38351              Tel (731) 968-1801
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 65-4819548   FL6 STMT COVERS PERIOD 10/25/2026 THRU 10/25/2026            FL3a PAT CNTL # 946546067
+FL57 CCN 440008   FL56 NPI 1021407091   FL50 PAYER SELF-PAY / UNINSURED
+Patient:             Drew Specimen                                                     Statement date:    11/24/2026
+Address:             7669 Maple St, Lexington, TN 38351                                Account #:         946546067
+Date of birth:       04/06/1980                                                        Service dates:     10/25/2026 - 10/25/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:       12/19/2026
+
+LN   FL42      FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN     FL47 TOT CHG   FL48 NC
+
+01   0300      VENIPUNCTURE                                             36415          10/25/2026   1             33.89      0.00
+02   0301      BASIC METABOLIC PNL                                      80048          10/25/2026   1            168.20      0.00
+03   0450      ER VISIT LEVEL 3                                         99283-25       10/25/2026   1            964.79      0.00
+04   0730      EKG TRACING ONLY                                         93005          10/25/2026   1            245.17      0.00
+
+     0001      TOTAL CHARGES                                                                                   1,412.05      0.00
+
+TOTAL CHARGES                                                                                                 1,412.05
+
+
+PATIENT BALANCE DUE                                                                                        $1,412.05
+
+Questions about this bill? Call Patient Financial Services at (731) 968-1801, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

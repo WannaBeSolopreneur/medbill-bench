@@ -1,0 +1,42 @@
+ Prairie BlueCross Mutual                                                                                                                                          THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Blake Demoray                              Member ID:              MB788880729                                     Group #:        046093
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                             Statement date: 11/02/2026
+
+ Claim # 55195134315               |   Provider: VERDE VALLEY MEDICAL CENTER                     |    In-network        |    Patient: Blake Demoray
+Svc date       Service                       Code         Billed     Plan disc.     Allowed            Not cov.   Deductible       Copay     Coins.   Plan paid   You owe   Remarks
+10/12/2026     Outpatient clinic             G0463       472.72         214.28          258.44             0.00             0.00    0.00      51.69     206.75      51.69   CO-45 PR-2
+
+
+Claim totals                                             472.72        214.28       258.44                0.00              0.00    0.00     51.69      206.75      51.69
+ What you owe this provider for this claim:                            $51.69
+
+ Claim # 53662118262               |   Provider: Copper Basin Internal Medicine             |        In-network     |       Patient: Blake Demoray
+Svc date       Service                       Code         Billed     Plan disc.     Allowed            Not cov.   Deductible       Copay     Coins.   Plan paid   You owe   Remarks
+10/12/2026     Doctor visit                  99213       160.19          54.51          105.68             0.00             0.00    0.00      21.14      84.54      21.14   CO-45 PR-2
+10/12/2026     Laboratory                    82962         52.10         34.39           17.71             0.00             0.00    0.00       3.54      14.17       3.54   CO-45 PR-2
+10/12/2026     Laboratory                    82962         26.05         17.19            8.86             0.00             0.00    0.00       1.77        7.09      1.77   CO-45 PR-2
+
+
+Claim totals                                             238.34        106.09       132.25                0.00              0.00    0.00     26.45      105.80      26.45
+ What you owe this provider for this claim:                            $26.45
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit    Met before this statement                  Met after this statement
+ Deductible                                      $2,500.00                      $2,500.00                                 $2,500.00
+ Out-of-pocket maximum                           $6,500.00                      $3,100.00                                 $3,178.14
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                    Page 1
+

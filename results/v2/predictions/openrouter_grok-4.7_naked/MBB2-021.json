@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital bill ($2,933.55) is $1,861.66 over its own Good Faith Estimate ($1,071.89). Line 1 bills 3 units of 20610; the estimate and the visit were one right-knee injection."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

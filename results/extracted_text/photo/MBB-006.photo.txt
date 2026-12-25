@@ -1,0 +1,12 @@
+HOSPITALIST GROUP AT STERLING REGIONAL MEDCENTER   STATEMENT   UF   PROFESSIONALCHARGES
+615 Fairhurst St，Sterling,C0 80751
+PATIENT MORGAN FICTIONAL   ACC0UNTH-122614   DOS01/06/2027
+PAYER   SELF PAY   Selfpay/uninsured
+DOS   CODE   MOD   DESCRIPTION   UNITS   CHARGE   TOTAL
+01/06/2027   71046   Chestx-ray,two views   1   109.00   109.00
+01/06/2027   99203   New patientoffice visit，low complexity   1   246.00   246.00
+01/06/2027   20610   Large jointaspiration or injection   4   139.00   556.00
+Total charges   $911.00
+Good Faith Estimateprovided beforeservice   $786.71
+Amountduefrompatient   $911.00
+SYNTHETICTESTBILLgeneratedbyMedBill Benchforbenchmarking.Notareal patient,provider statementorbill.

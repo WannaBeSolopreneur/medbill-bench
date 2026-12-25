@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB2-014",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "G0463",
+    "99215"
+   ],
+   "overcharge_usd": 95.74,
+   "medicare_rate": null,
+   "explanation": "Deductible was already met. Plan coinsurance is 30% of the allowed amount, but both claims charge 30% of billed charges (G0463 $131.70 vs $71.41 of $238.04; 99215 $98.68 vs $63.23 of $210.75)."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99215"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "99215 is a high-level established visit, but the patient describes a ~10-minute stable blood-pressure refill with no dose change and the bill shows no other services."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 71.41,
+  "physician_bill": null
+ }
+}

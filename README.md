@@ -1,0 +1,134 @@
+# MedBill Bench
+
+**Fight unfair US medical bills with 100% open-source, on-device AI.**
+
+MedBill Bench is a public, reproducible benchmark for checking US medical bills. It uses realistic synthetic itemized bills with exact answer keys, built on public CMS data: the Medicare Physician Fee Schedule RVUs and GPCIs, OPPS Addendum B hospital outpatient rates, NCCI bundling edits and MUE unit limits, CMS Hospital General Information for nonprofit charity care, and the No Surprises Act rules.
+
+**Live interactive site: [wannabesolopreneur.github.io/medbill-bench](https://wannabesolopreneur.github.io/medbill-bench/)**
+
+![MedBill Bench landing page](site/previews/hero_desktop.png)
+
+## The goal
+
+Patients get bills with duplicate charges, unbundled procedures, unit limit violations, huge markups over Medicare rates, math errors, missed charity care, and surprise bills. Finding the error is only half the fight, because hospital billing offices often push back.
+
+The long-term goal is a truly 100% offline, open-source consumer bill auditor and dispute coach that runs on a phone, so private health and billing data never leaves the device. This benchmark measures how close we are.
+
+## What is in the repo
+
+| Part | Folder | What it tests |
+|---|---|---|
+| v1 | `dataset/` | 50 synthetic UB-04 and CMS-1500 style bills, including phone-photo versions |
+| v2 Hard Mode | `dataset_v2/` | 40 multi-document cases (bill, EOB, doctor bill, estimate, consent) with 66 traps and 10 clean controls |
+| v3 Harness-Breaker | `dataset_v3/` | 30 cases built to break the CMS lookup harness, with 31 traps, 39 hard negatives and 8 clean controls |
+| Dispute Coach | `dataset_dispute/` | 20 two-turn scenarios where the model writes a dispute email, then answers a hospital denial |
+| CMS harness | `medbill_bench/v3/` | Deterministic lookups and checks for rates, NCCI, MUE, EOB math, payments and the No Surprises Act |
+| Landing page | `site/` | Static 3D interactive page with the leaderboards |
+
+## Results
+
+### v2 Hard Mode (40 cases)
+
+| Model | Mode | Micro F1 | Exact case | Clean false positives |
+|---|---|---|---|---|
+| Gemini 4 Argon | CMS tools | 1.0000 | 100% | 0/10 |
+| Claude Opus 5.6 | CMS tools | 0.9925 | 97.5% | 0/10 |
+| GPT-6.3 Astra | CMS tools | 0.9925 | 97.5% | 0/10 |
+| Grok 4.7 | CMS tools | 0.9925 | 97.5% | 0/10 |
+| Claude Opus 5.6 | naked | 0.9612 | 87.5% | 0/10 |
+| GPT-6.3 Astra | naked | 0.9385 | 80.0% | 2/10 |
+| Gemini 4 Argon | naked | 0.9219 | 75.0% | 1/10 |
+| Grok 4.7 | naked | 0.8739 | 75.0% | 0/10 |
+| Naive script | code | 0.4681 | 22.5% | 3/10 |
+
+Grok 4.7 naked timed out on 2 cases, which were scored as misses. Full tables are in [`results/v2/v2_leaderboard.md`](results/v2/v2_leaderboard.md).
+
+### v3 Harness-Breaker (30 cases)
+
+The v3 audit found 25 failure modes in the first harness, including 3,896 hospital OPPS rates of $1,000 or more that were lost by a parsing bug. The old tools gave wrong or misleading output on 18 of 30 cases and changed the final answer on 11 of 30. After the fix, both numbers are 0 of 30.
+
+| Model | Mode | Micro F1 | Exact case | Clean false positives |
+|---|---|---|---|---|
+| GPT-6.3 Astra | fixed v3 tools | 1.0000 | 100% | 0/8 |
+| Gemini 4 Argon | fixed v3 tools | 1.0000 | 100% | 0/8 |
+| Claude Opus 5.6 | fixed v3 tools | 1.0000 | 100% | 0/8 |
+| Claude Opus 5.6 | naked | 0.9375 | 86.7% | 3/8 |
+| GPT-6.3 Astra | naked | 0.9206 | 86.7% | 2/8 |
+| **Deterministic script** | **fixed v3 harness** | **0.9123** | **86.7%** | **0/8** |
+| Gemini 4 Argon | naked | 0.8525 | 70.0% | 4/8 |
+| Gemma 4 26B-A4B | fixed v3 tools | 0.5085 | 33.3% | 3/8 |
+| Gemma 3 12B | naked | 0.2975 | 3.3% | 8/8 |
+| Ministral 3B (phone-sized) | fixed v3 tools | 0.2791 | 10.0% | 7/8 |
+| Gemma 3 12B | fixed v3 tools | 0.2564 | 6.7% | 8/8 |
+| Ministral 3B (phone-sized) | naked | 0.2222 | 3.3% | 7/8 |
+| Gemma 3 4B (phone-sized) | naked | 0.1017 | 0.0% | 8/8 |
+
+**Headline finding for on-device AI.** With the fixed harness, all three frontier models scored a perfect 1.0000. Small models did not, even with the same perfect tools. Ministral 3B made 1,676 tool calls, often with bad arguments, and Gemma 3 12B never called a tool. The local deterministic harness script alone reached **0.9123 F1 with 0 of 8 clean bills falsely flagged, for $0**, beating naked Gemini 4 Argon (0.8525) and nearly tying naked GPT-6.3 Astra (0.9206). So the promising phone design is harness-first: local code runs the CMS, NCCI, MUE, EOB and No Surprises Act checks, and a small on-device model reads the bill and writes the plain-English explanation and dispute letters.
+
+Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md), the audit is in [`docs/v3_harness_breakage_audit.md`](docs/v3_harness_breakage_audit.md), and the fix report is in [`docs/v3_harness_fix_report.md`](docs/v3_harness_fix_report.md).
+
+### Dispute Coach and hospital pushback
+
+Each of the 20 scenarios has two turns. Turn 1 grades the first dispute email and a coaching checklist for the patient. Turn 2 gives the model a realistic hospital billing denial and grades the rebuttal email and the next escalation step. Three scenarios are clean controls where the hospital is right and the model should tell the patient not to dispute.
+
+The hospital replies use 8 real-world denial tactics: chargemaster excuses, "our coders verified modifier 59", intake financial agreements used against No Surprises Act rights, charity care myths, short collections threats that ignore the 120-day hold on extraordinary collection actions, EOB, deposit and secondary insurer excuses, missing procedure codes on portal bills, and double-billed technical fees.
+
+The deterministic grader checks dollar amounts, codes, legal citations, deadlines, phone numbers, whether the pushback was refuted, the escalation choice and clean-bill restraint, and it penalizes invented facts. The answer key scores 1.0000. A generic form letter scores 0.5540 (0.2884 without the easy fields) and leaves 0 of 3 clean bills alone. No model has been run on this track yet.
+
+## Reproduce
+
+```bash
+git clone https://github.com/WannaBeSolopreneur/medbill-bench.git
+cd medbill-bench
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e .
+sudo apt-get install poppler-utils   # provides pdftotext
+
+# Build the local CMS reference database (downloads the public CMS files)
+python3 scripts/build_cms_db.py
+python3 scripts/verify_cms_db.py
+```
+
+Validate the datasets and run the answer-key and baseline checks:
+
+```bash
+python3 -m medbill_bench.v2.validate
+python3 -m medbill_bench.v3.validate
+python3 -m medbill_bench.dispute.validate
+python3 scripts/verify_v3_harness.py
+
+python3 scripts/run_v2_naive_harness_baseline.py
+python3 scripts/run_v3_naive_fixed_harness_baseline.py
+python3 scripts/run_dispute_naive_baseline.py
+
+python3 -m medbill_bench.v2.grader --strict results/v2/predictions/oracle
+python3 -m medbill_bench.v3.grader --strict results/v3/predictions/oracle
+```
+
+Run models through OpenRouter (the key is read from the `OPENROUTERKEY` environment variable and is never written to disk):
+
+```bash
+python3 scripts/run_v3_openrouter_eval.py --dry-run
+python3 scripts/run_v3_openrouter_eval.py --models anthropic/claude-opus-5.6 --modes naked,tools --workers 4
+
+python3 scripts/run_dispute_openrouter_eval.py --dry-run
+python3 scripts/run_dispute_openrouter_eval.py --models anthropic/claude-opus-5.6 --modes tools --workers 4
+
+python3 site/scripts/sync_leaderboard.py   # refresh the landing page numbers
+```
+
+Preview the site locally with `python3 -m http.server 8000 --directory site`.
+
+## Data licensing and AMA CPT text
+
+The American Medical Association owns CPT descriptive text, and CMS distributes some files under an AMA clickwrap license. For that reason this repo does **not** include the CMS reference database or the raw CMS downloads. Instead it ships `scripts/build_cms_db.py` and `data/manifest.json`, which record the source URLs and SHA-256 checksums, so anyone can rebuild the database locally. The builder drops every description, descriptor and rationale column, and `scripts/verify_cms_db.py` checks that none remain.
+
+The synthetic bills use procedure code numbers with our own plain-English descriptions, never AMA CPT descriptions.
+
+## Not legal or medical advice
+
+MedBill Bench is a research benchmark. Its bills are synthetic, and its outputs and sample letters are not legal, medical, billing or financial advice. Check important disputes with your insurer, a patient advocate, or a qualified professional.
+
+## License
+
+Code and synthetic data are released under the [MIT License](LICENSE). Third-party files in `site/vendor/` keep their own licenses (Three.js under MIT, fonts under SIL OFL 1.1).

@@ -1,0 +1,46 @@
+ Prairie BlueCross Mutual                                                                                                                                      THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Rowan Sampleton                            Member ID:              MB132203393                                 Group #:        479581
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                         Statement date: 10/16/2026
+
+ Claim # 80777898159              |   Provider: CUMBERLAND MEDICAL CENTER                    |   In-network      |   Patient: Rowan Sampleton
+Svc date       Service                      Code          Billed     Plan disc.     Allowed        Not cov.    Deductible       Copay    Coins.   Plan paid   You owe   Remarks
+09/26/2026     Pharmacy                                    11.71          0.00            0.00       11.71           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+09/26/2026     Medical supplies                          113.74           0.00            0.00      113.74           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+09/26/2026     Emergency room               99283       1,012.90          0.00            0.00     1,012.90          0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+09/26/2026     Emergency room               12001        894.33           0.00            0.00      894.33           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+
+
+Claim totals                                           2,032.68           0.00           0.00     2,032.68           0.00        0.00     0.00        0.00       0.00
+ What you owe this provider for this claim:                              $0.00
+
+ Claim # 21487912120              |   Provider: Emergency Physicians of Crossville PLLC                |      In-network    |    Patient: Rowan Sampleton
+Svc date       Service                      Code          Billed     Plan disc.     Allowed        Not cov.    Deductible       Copay    Coins.   Plan paid   You owe   Remarks
+09/26/2026     Doctor visit                 99285        464.70         153.71          310.99         0.00          0.00        0.00     62.20     248.79      62.20   CO-45 PR-2
+09/26/2026     Surgery / procedure          12001          99.73         23.01           76.72         0.00          0.00        0.00     15.34      61.38      15.34   CO-45 PR-2
+
+
+Claim totals                                             564.43        176.72       387.71            0.00           0.00        0.00    77.54      310.17      77.54
+ What you owe this provider for this claim:                            $77.54
+
+ Your plan year progress (in-network, individual)
+                                           Plan year limit     Met before this statement              Met after this statement
+ Deductible                                     $2,500.00                       $2,500.00                             $2,500.00
+ Out-of-pocket maximum                          $6,500.00                       $3,050.00                             $3,563.96
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-16 (Contractual Obligation): Claim/service lacks information or has submission/billing error(s).
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ MA01: Alert: If you do not agree with what we approved for these services, you may appeal our decision.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                Page 1
+

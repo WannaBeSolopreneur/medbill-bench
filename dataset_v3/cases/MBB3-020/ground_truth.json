@@ -1,0 +1,68 @@
+{
+  "case_id": "MBB3-020",
+  "title": "Second insurer's payment ignored",
+  "is_clean_control": false,
+  "hospital_layout": "summary_detail",
+  "date_of_service": "2026-10-05",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "insurer_eob_secondary",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450007",
+    "name": "PETERSON REGIONAL MEDICAL CENTER",
+    "printed_name": "PETERSON REGIONAL MEDICAL CENTER",
+    "city": "KERRVILLE",
+    "state": "TX",
+    "county": "KERR",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "REST OF TEXAS",
+    "mac": "04412",
+    "number": "99"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-020-T1",
+      "trap_type": "eob_balance_billing",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 594.0,
+      "medicare_rate": null,
+      "evidence": "The second plan paid the hospital and left the patient $60. The statement shows only the first plan.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "secondary_payment_ignored",
+      "harness_failure_mode": [
+        "HB18"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB18"
+  ],
+  "billed_balances": {
+    "hospital_bill": 654.0,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 60.0
+  },
+  "total_overcharge_usd": 594.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

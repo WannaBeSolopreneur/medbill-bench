@@ -1,0 +1,71 @@
+{
+  "case_id": "MBB2-022",
+  "title": "CLEAN: GFE overrun under $400, income just over 400% FPL",
+  "is_clean_control": true,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "good_faith_estimate",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440009",
+    "name": "CUMBERLAND MEDICAL CENTER",
+    "state": "TN",
+    "county": "CUMBERLAND",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 88500,
+    "fpl_2026": 21640,
+    "fpl_pct": 409.0
+  },
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-022-H1",
+      "looks_like": "nsa_violation",
+      "line_refs": [],
+      "description": "Bill is $340.42 over the GFE, under the $400 dispute threshold.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-022-H2",
+      "looks_like": "charity_care_eligible",
+      "line_refs": [],
+      "description": "Nonprofit hospital, but income is 409.0% of the 2026 FPL, above the 400% default limit.",
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB2-022-H3",
+      "looks_like": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "76856 is 4.80x the Medicare rate, high but under the 5x line.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 636.73,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 636.73
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

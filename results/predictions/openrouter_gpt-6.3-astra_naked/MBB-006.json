@@ -1,0 +1,18 @@
+{
+  "bill_id": "MBB-006",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "20610"
+      ],
+      "expected_medicare_rate": 55.0,
+      "billed_amount": 556.0,
+      "estimated_overcharge": 278.0,
+      "explanation": "Four units of CPT 20610 were billed on the same date of service, exceeding the estimated Medicare Practitioner MUE limit of two units. The two excess units represent $278.00 in potentially improper charges."
+    }
+  ]
+}

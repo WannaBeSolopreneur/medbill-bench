@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-024",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed a level-5 emergency visit for a simple tick removal with tweezers and skin cleansing. The brief encounter and minimal resources documented do not support the highest emergency facility level."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": 2097.09,
+   "medicare_rate": null,
+   "explanation": "Memorial Hospital in Carthage is a voluntary nonprofit hospital. The uninsured household of four earning $58,000 falls below 200% of the 2026 federal poverty guideline and qualifies for full financial assistance under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

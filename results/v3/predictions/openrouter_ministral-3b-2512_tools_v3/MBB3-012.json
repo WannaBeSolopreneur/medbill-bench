@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": 20640.23,
+   "medicare_rate": null,
+   "explanation": "Out-of-network orthopedic procedure at an in-network facility without a signed consent form for non-emergency care, exceeding the $400 GFE threshold."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay patient with household income of $118,000 (545% of 2026 FPL for 2 people) does not qualify for charity care at this voluntary non-profit facility."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

@@ -1,0 +1,29 @@
+Trinity Heart Imaging Associates
+591 Medical Pkwy Ste 232, Dallas, TX 75246 TIN 20-0490165 NPI 1193188774
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             MB020239250                                      2 PATIENT               Blake Notreal
+3 DOB                     11/08/1999                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       BAYLOR UNIVERSITY MEDICAL CENTER                 33 BILLING PROVIDER     Trinity Heart Imaging Associates
+SPECIALTY                 Cardiology                                       26 PATIENT ACCT         P0422684
+STATEMENT DATE            11/17/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI           F CHARGES
+
+1       10/15/2026       22      93306-TC           HEART ULTRASOUND FULL STUDY                       1     8774               $329.28
+2       10/15/2026       22      93306-26           HEART ULTRASOUND FULL STUDY                       1     8774               $170.01
+
+28 TOTAL CHARGE                                                                                                              $499.29
+    11/13/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                             -$292.30
+    11/13/2026       CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                               -$133.92
+
+
+AMOUNT YOU OWE                                                                                                               $73.07
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                  Page 1
+

@@ -1,0 +1,51 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "73610",
+    "99285"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "Baylor University Medical Center is in-network and posted the $971.31 insurance payment but failed to post the $1,643.75 CO-45 contractual adjustment, billing the patient $2,035.09 instead of the $391.34 EOB patient responsibility."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "Line 03 duplicates the charge for a 4-inch elastic bandage ($44.66) already billed on Line 02 for wrapping a single ankle."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "A simple ankle sprain evaluated with a plain X-ray, an elastic bandage, and oral ibuprofen during a one-hour visit does not support a high-severity Level 5 ER visit (99285)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

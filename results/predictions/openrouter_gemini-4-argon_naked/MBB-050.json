@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-050",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 420.0,
+      "estimated_overcharge": 0.0,
+      "explanation": "Line 1 lists 1 unit at a unit fee of $440.00, which equals $440.00, but the extended line amount is stated as $420.00 (a $20.00 calculation discrepancy)."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 526.0,
+      "estimated_overcharge": 420.0,
+      "explanation": "CPT 99214 (established patient E/M visit) is bundled into CPT 97110 (therapeutic exercise) under Medicare NCCI Practitioner PTP edits when performed on the same date of service without a significant, separately identifiable E/M modifier (such as modifier 25) appended to 99214."
+    }
+  ]
+}

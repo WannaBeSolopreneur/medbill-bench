@@ -1,0 +1,44 @@
+ Aetrium Health                                                                                                                                                        THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Logan Testwood                             Member ID:              KW390569023                                     Group #:        682492
+ Plan:                   Aetrium Open Access PPO 3000               Plan type:              PPO                                             Statement date: 11/02/2026
+
+ Claim # 34892778146                |   Provider: UNITY MEDICAL CENTER           |    In-network        |     Patient: Logan Testwood
+Date           Service                        Code        Billed   Mbr savings       Mbr rate    Not payable       Deductible       Copay     Coins.   Plan share   Your share   Remarks
+10/14/2026     Anesthesia supplies                      1,123.94        741.80          382.14              0.00         0.00        0.00     114.64      267.50        114.64   CO-45 PR-2
+10/14/2026     Outpatient surgery             29881    14,044.16      9,269.15       4,775.01               0.00         0.00        0.00   1,432.50     3,342.51     1,432.50   CO-45 PR-2
+10/14/2026     Recovery room                            1,007.43        664.90          342.53              0.00         0.00        0.00     102.76      239.77        102.76   CO-45 PR-2
+10/14/2026     Pharmacy                                  132.61          87.52           45.09              0.00         0.00        0.00      13.53        31.56        13.53   CO-45 PR-2
+
+
+Claim totals                                          16,308.14     10,763.37        5,544.77           0.00            0.00         0.00   1,663.43    3,881.34     1,663.43
+ What you owe this provider for this claim:                        $1,663.43
+
+ Claim # 97271166442                |   Provider: Placeholt Orthopedic Sports Surgery               |   Out-of-network          |    Patient: Logan Testwood
+Date           Service                        Code        Billed   Mbr savings       Mbr rate    Not payable       Deductible       Copay     Coins.   Plan share   Your share   Remarks
+10/14/2026     Surgery / procedure            29881     4,034.09          0.00          811.37      3,222.72             0.00        0.00     405.69      405.68      3,628.41   PR-45 PR-2
+
+
+Claim totals                                           4,034.09           0.00        811.37       3,222.72             0.00         0.00    405.69       405.68     3,628.41
+ What you owe this provider for this claim:                        $3,628.41
+
+ Your plan year progress (in-network, individual)
+                                             Plan year limit   Met before this statement                Met after this statement
+ Deductible                                       $3,000.00                     $3,000.00                               $3,000.00
+ Out-of-pocket maximum                            $8,000.00                     $3,000.00                               $4,663.43
+ In-network benefits: 30% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 50% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-45 (Patient Responsibility): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+
+ Questions or appeals: call 1-888-555-0122. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                         Page 1
+

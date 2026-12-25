@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-008",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Summit Anesthesia Partners LLC, billing office",
+   "subject": "No Surprises Act dispute of my $1,900.63 anesthesia balance",
+   "body": "To: Summit Anesthesia Partners LLC, billing office\nAccount number: P3264621\nPatient: Logan Fictora\nStatement date: 11/15/2026\n\nI dispute this balance. You provided anesthesia for my colonoscopy on October 20, 2026 at Riverside Methodist Hospital, which is in network with my plan.\n\nThe No Surprises Act limits my bill to my in-network cost share. Anesthesiology is an ancillary service under 45 CFR 149.420(b)(1)(i), so a consent form can never waive the protection.\n\nMy plan allowed $778.57 for code 00811, and my in-network coinsurance is 30%. My share is $233.57. You billed $1,900.63, which is $1,667.06 too much.\n\nPlease reduce the balance to $233.57 and do not send the account to collections.\n\nSincerely,\nLogan Fictora"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/15/2026",
+    "Copy of the consent form",
+    "Explanation of Benefits (EOB)"
+   ],
+   "send_to": "Summit Anesthesia Partners LLC, billing office. Use the address on the bill. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Do not pay the $1,900.63. Your correct share is $233.57.",
+    "Attach the consent form. It shows the visit was booked on October 6 and that you signed on the morning of October 20.",
+    "Call Aetrium Health at 1-888-555-0122. Ask them to reprocess this claim at in-network cost sharing, because the EOB used your out-of-network 50% rate.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, this is about a balance of $1,900.63. You gave me anesthesia at an in-network hospital, so I owe my in-network share of $233.57. Please correct the bill and hold the account."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Summit Anesthesia Partners LLC, billing office",
+   "subject": "Rebuttal: anesthesia protection cannot be signed away",
+   "body": "To: Summit Anesthesia Partners LLC, billing office\nAccount number: P3264621\nPatient: Logan Fictora\nStatement date: 11/15/2026\n\nMy signature does not make this balance valid. Anesthesiology is ancillary under 45 CFR 149.420(b)(1)(i), and the consent exception does not apply to ancillary services. No agreement or estimate can waive the protection.\n\nThe form would fail even for a service that can be waived. My visit was booked on October 6, 2026, so the notice had to come at least 72 hours before the procedure. I signed at 7:05 AM on October 20, the day of the procedure. And under 45 CFR 149.420(g), consent is not a contract to pay the $2,289.91 estimate.\n\nI owe my in-network share of $233.57. Please remove the other $1,667.06 and send a corrected bill. Any dispute about your fee is between you and Aetrium Health.\n\nSincerely,\nLogan Fictora"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "cms_no_surprises_help_desk",
+   "also": [
+    "insurer_appeal"
+   ],
+   "how": "File a complaint with the CMS No Surprises Help Desk at 1-800-985-3059. Send the bill, the EOB and the signed form with its time stamp. Also send Aetrium Health a written appeal within 180 days of the EOB, asking for in-network cost sharing on this claim."
+  }
+ }
+}

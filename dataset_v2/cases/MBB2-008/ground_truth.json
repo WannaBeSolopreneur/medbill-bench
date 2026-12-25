@@ -1,0 +1,85 @@
+{
+  "case_id": "MBB2-008",
+  "title": "OON ER doctor balance bill + duplicate CBC",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "450021",
+    "name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+    "state": "TX",
+    "county": "DALLAS",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "DALLAS",
+    "mac": "04412",
+    "number": "11"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-008-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 171.53,
+      "medicare_rate": null,
+      "evidence": "Emergency care at an in-network hospital. The OON ER doctor may only collect in-network cost sharing, but the claim was processed out-of-network and the doctor billed the rest.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "oon_emergency",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-008-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "85025"
+      ],
+      "overcharge_usd": 152.64,
+      "medicare_rate": null,
+      "evidence": "CBC charged twice on the same date with one blood draw and no reversal.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 1076.06,
+    "physician_bill": 394.15
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1024.16,
+    "physician_bill": 222.62
+  },
+  "total_overcharge_usd": 324.17,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

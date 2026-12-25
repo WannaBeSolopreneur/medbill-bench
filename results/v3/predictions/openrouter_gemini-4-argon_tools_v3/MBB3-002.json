@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 429.02,
+   "medicare_rate": null,
+   "explanation": "CPT 70450 (CT Head/Brain without contrast) is billed twice on 10/12/2026 (lines 5 and 6) for a single head CT scan with no offsetting reversal."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "Patient is uninsured at a voluntary non-profit hospital (CCN 340047) with a household of 3 and income of $41,500 (151.90% of the 2026 FPL of $27,320), qualifying for 100% free care under the <=200% FPL charity care threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

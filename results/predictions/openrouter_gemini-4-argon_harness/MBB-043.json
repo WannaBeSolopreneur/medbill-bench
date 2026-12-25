@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-043",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "80048",
+        "80053"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 65.0,
+      "estimated_overcharge": 65.0,
+      "explanation": "Codes 80053 (Column 1) and 80048 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 80048 is normally bundled into 80053.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "80053",
+      "column2": "80048",
+      "modifier_indicator": 0,
+      "service_date": "2027-03-06",
+      "finding_id": "F01"
+    }
+  ]
+}

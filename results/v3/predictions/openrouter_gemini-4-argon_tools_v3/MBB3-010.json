@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null,
+   "explanation": "Out-of-network hospitalist at an in-network hospital (High Point Regional Health System) billed $330.01 (40% OON coinsurance plus $210.08 balance bill above the $212.52 allowed amount). Hospitalist medicine is an ancillary specialty under the No Surprises Act (45 CFR 149.420(b)(1)), and the care was also post-stabilization observation from an ER visit with same-day bedside consent, so the notice-and-consent waiver is invalid. Patient responsibility is capped at in-network cost sharing of $89.06 ($58.20 remaining deductible + 20% coinsurance of $30.86 on the remaining $154.32 allowed amount)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

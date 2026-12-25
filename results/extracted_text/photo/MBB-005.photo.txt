@@ -1,0 +1,19 @@
+Insight Hospital And Medical Center Trumbull
+1350EastMarketStreet,Warren,OH44482Tel(330)841-9011
+Itemized Hospital Bill(Outpatient/ Emergency)
+Patientname   AveryMockford   Statementdate01/26/2027
+AccountnumberA-444332   Payer   ExampleHealthPlanPPO
+Dateofservice   01/02/2027   Coverage   Insurance:in network
+Rev Cd   HCPCS   Mod Description   Qty UnitCharge Total Charges
+0450   29125   Shortarmsplintapplication   1   $245.00   $245.00
+0450   99283   Emergencydepartmentvisit,moderatelevel   1   $719.00   $719.00
+0320   73610   AnkleX-ray,threeormoreviews   1   $230.00   $230.00
+Total charges:   $1,194.00
+Insurancepending/adjustments:   seeEOB
+Estimatedpatientresponsibility:   $299.20
+Amountduefrompatient:   $299.20
+Ifyoucannotpaythisbill infull,youmayqualifyforfinancialassistanceorapaymentplan.
+FinancialassistanceapplicationsareavailableatthePatientFinancialServicesoffice.
+Paymentisduewithin30daysofthestatementdate.Pleaseincludeyouraccountnumber.
+REMITTO:InsightHospitalAndMedicalCenterTrumbull,PatientAccounting,1350EastMarketStreet,Warren,OH44482
+SYNTHETICTESTBILLgeneratedbyMedBill Benchforbenchmarking.Notareal patient,providerstatementorbill.

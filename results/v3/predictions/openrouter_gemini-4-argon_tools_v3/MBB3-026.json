@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-026",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": 454.55,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital bill total ($1,498.11) exceeds the provider's Good Faith Estimate ($1,043.56) by $454.55 due to line 1 (MRI brain, 70551) being billed at $1,411.55 instead of the estimated $957.00, surpassing the $400 No Surprises Act PPDR threshold."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70551"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 243.77,
+   "explanation": "Self-pay charge of $1,411.55 for brain MRI without contrast (70551) is 5.79 times the Medicare OPPS rate of $243.77."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1043.56,
+  "physician_bill": null
+ }
+}

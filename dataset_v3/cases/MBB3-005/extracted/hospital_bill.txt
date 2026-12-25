@@ -1,0 +1,32 @@
+SCOTLAND MEMORIAL HOSPITAL
+500 Lauchwood Dr, Laurinburg, NC 28352               Tel (910) 291-7000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Emerson Sampleton                                                 Statement date:   11/13/2026
+Address:             3781 Pine St, Laurinburg, NC 28352                                Account #:        197915401
+Date of birth:       08/27/1971                                                        Service dates:    10/06/2026 - 10/06/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                         Payment due:      12/08/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/06/2026     831935         0420    HC PT EXERCISE EACH 15 MIN                        97110      6              551.76
+002    10/06/2026     831935         0420    HC PT EXERCISE EACH 15 MIN                        97110      5              459.80
+003    10/06/2026     308341         0424    HC PT FIRST EVALUATION LOW                        97161      1              286.77
+
+TOTAL CHARGES                                                                                                        1,298.33
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/07/2026      INSURANCE PAYMENT - CIGNAL HEALTH                                                                 -353.14
+     11/07/2026      CONTRACTUAL ADJ - CIGNAL HEALTH                                                                   -856.90
+
+
+PATIENT BALANCE DUE                                                                                                    $88.29
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (910) 291-7000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

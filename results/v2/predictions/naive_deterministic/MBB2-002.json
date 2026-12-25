@@ -1,0 +1,16 @@
+{
+ "case_id": "MBB2-002",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99283"
+   ],
+   "overcharge_usd": 190.55
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+BAYLOR UNIVERSITY MEDICAL CENTER
+3500 Gaston Ave, Dallas, TX 75246             Tel (214) 820-8082
+
+PATIENT ITEMIZED STATEMENT - UB-04 DETAIL (FL4 TYPE OF BILL 0131)
+FL5 FED TAX NO 58-8616569   FL6 STMT COVERS PERIOD 10/03/2026 THRU 10/03/2026   FL3a PAT CNTL # 998051283
+FL57 CCN 450021   FL56 NPI 1684743907   FL50 PAYER Prairie BlueCross Mutual - BlueCross PPO Gold 2500
+Patient:             Casey Specimen                                                    Statement date:   11/07/2026
+Address:             3758 Pine St, Dallas, TX 75246                                    Account #:        998051283
+Date of birth:       09/17/1970                                                        Service dates:    10/03/2026 - 10/03/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:      12/02/2026
+
+LN     FL42    FL43 DESCRIPTION                                         FL44 HCPCS     FL45 DATE
+                                                                                               FL46 UN    FL47 TOT CHG   FL48 NC
+
+01     0250    IBUPROFEN 600MG TAB                                                     10/03/2026   1            21.58      0.00
+02     0270    ELASTIC BANDAGE 4IN                                                     10/03/2026   1            44.66      0.00
+03     0270    ELASTIC BANDAGE 4IN                                                     10/03/2026   1            44.66      0.00
+04     0320    XR ANKLE COMPLETE 3+ VIEWS                               73610-RT       10/03/2026   1           368.63      0.00
+05     0450    ER VISIT LEVEL 5                                         99285          10/03/2026   1         2,526.87      0.00
+
+       0001    TOTAL CHARGES                                                                                  3,006.40      0.00
+
+TOTAL CHARGES                                                                                               3,006.40
+PAYMENTS AND ADJUSTMENTS
+     11/01/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                             971.31-
+
+
+PATIENT BALANCE DUE                                                                                       $2,035.09
+
+Questions about this bill? Call Patient Financial Services at (214) 820-8082, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

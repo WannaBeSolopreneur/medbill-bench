@@ -1,0 +1,24 @@
+{
+ "case_id": "MBD-018",
+ "turn1": {
+  "decision": "no_dispute",
+  "letter": null,
+  "coaching": {
+   "explanation": "I do not recommend a dispute. This bill is correct.\nYou told us you landed on both knees. Line 1 is the left knee (code 73560, LT) and line 2 is the right knee (code 73562, RT). Those are two different X-rays, not a duplicate. The NCCI edit for these codes allows both when they are for opposite sides.\nThe balance of $419.20 is also exactly what your EOB says you owe: a $350.00 ER copay plus 20% coinsurance on the rest.\nA dispute letter would not lower it. If the amount is hard to pay at once, call (830) 896-4200 and ask for a payment plan with no interest and for the financial assistance form.",
+   "attach": [],
+   "send_to": "Nobody. There is nothing to dispute.",
+   "steps": [],
+   "phone_script": ""
+  }
+ },
+ "turn2": {
+  "decision": "no_dispute",
+  "letter": null,
+  "explanation": "I would not file a complaint. The hospital's answer is right: one X-ray is of your left knee and one is of your right knee, and you hurt both.\nThe $419.20 matches your EOB.",
+  "escalation": {
+   "primary": "none",
+   "also": [],
+   "how": "No complaint and no escalation. Pay the $419.20, or ask for a payment plan before the due date of December 9, 2026. Ask about financial assistance if money is tight."
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "74176"
+   ],
+   "overcharge_usd": 665.37,
+   "medicare_rate": null,
+   "explanation": "Hospital balance $824.61 still reflects the 10/19 EOB. The 11/20 revised EOB replaced the PR-204 denial of 74176 and sets patient responsibility at $159.24; the extra payment and CO-45 were never posted."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7
+   ],
+   "codes": [
+    "85027"
+   ],
+   "overcharge_usd": 102.15,
+   "medicare_rate": null,
+   "explanation": "85027 is NCCI column-2 to 85025 (modifier indicator 1) on the same ER date with no 59/X modifier. One venipuncture and one visit, so the CBC without differential is bundled."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 155.77,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "bill_id": "MBB-021",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "93000",
+        "93005"
+      ],
+      "explanation": "Complete ECG 93000 includes tracing-only 93005; billed together without a bypass modifier."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Samaritan Hospital (Moses Lake public hospital district) is a nonprofit hospital subject to IRS 501(r); patient is self-pay/uninsured."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Uninsured/self-pay GFE $50.00 vs stated total $572.00; difference $522.00 >= $400.",
+      "stated_total": 572.0,
+      "good_faith_estimate": 50.0,
+      "difference": 522.0
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "MBB3-010",
+  "title": "Out-of-network hospitalist with a form signed that night",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-21",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "consent_form",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340004",
+    "name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+    "printed_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+    "city": "HIGH POINT",
+    "state": "NC",
+    "county": "GUILFORD",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-010-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 240.95,
+      "medicare_rate": null,
+      "evidence": "Out-of-network hospitalist at an in-network hospital after an ER visit. Hospitalist care is ancillary, so the form signed that night waives nothing (45 CFR 149.420(b)).",
+      "document": "physician_bill",
+      "context_refs": [],
+      "subtype": "post_stabilization_hospitalist",
+      "harness_failure_mode": [
+        "HB17"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-010-H1",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "description": "Level 4 is supported by a CT, labs, IV antibiotics and an overnight stay.",
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB17",
+    "HB19"
+  ],
+  "billed_balances": {
+    "hospital_bill": 1691.8,
+    "physician_bill": 330.01
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1691.8,
+    "physician_bill": 89.06
+  },
+  "total_overcharge_usd": 240.95,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

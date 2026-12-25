@@ -1,0 +1,41 @@
+{
+  "bill_id": "MBB-040",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "explanation": "CPT 74177 is billed for 2 units on 02/08/2027. Practitioner NCCI MUE for 74177 is 1 unit per date of service; the code already covers abdomen and pelvis together."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": 90.0,
+      "billed_amount": 1164.0,
+      "estimated_overcharge": 984.0,
+      "explanation": "Unit charge $582 is about 6.5x the Medicare MPFS facility/professional allowed amount (~$90/unit; ~$180 for 2 units) for a hospital POS professional claim. Line total $1,164 vs ~$180."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 42.0,
+      "billed_amount": 259.0,
+      "estimated_overcharge": 217.0,
+      "explanation": "Billed $259 is about 6.2x the Medicare MPFS facility/professional allowed amount (~$42) for 70450. Hospital professional claims are paid at the facility MPFS rate, not the global non-facility rate."
+    }
+  ]
+}

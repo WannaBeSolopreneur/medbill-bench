@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 240.95,
+   "medicare_rate": null,
+   "explanation": "Out-of-network hospitalist at an in-network facility billed out-of-network coinsurance and balance billing ($330.01); notice-and-consent waivers are invalid for hospitalists and emergency/observation care under the No Surprises Act, so patient cost sharing is limited to the in-network amount of $89.06 ($58.20 remaining deductible plus 20% coinsurance of $30.86 on the remaining $154.32 allowed amount)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1691.8,
+  "physician_bill": 89.06
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "payload": {
+  "case_id": "MBB3-025",
+  "hospital": {
+   "facility_id": "160045",
+   "facility_name": "ST. LUKE'S HOSPITAL",
+   "address": "1026 A AVE NE",
+   "city": "CEDAR RAPIDS",
+   "state": "IA",
+   "zip_code": "52402",
+   "county": "LINN",
+   "telephone": "(319) 369-7211",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Skyler Placeholt",
+   "dob": "08/15/1985",
+   "address": "1479 Oak St, Cedar Rapids, IA 52402",
+   "member_id": "XQ715329980",
+   "group": "732941"
+  },
+  "account": "244860253",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "50-4180884",
+  "hospital_npi": "1792872759",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 925.52,
+     "amount": 925.52,
+     "show_code": true,
+     "cdm": "895911"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-14",
+     "rev": "0306",
+     "code": "87804",
+     "mods": [],
+     "desc": "FLU RAPID TEST",
+     "units": 1,
+     "unit_price": 71.5,
+     "amount": 71.5,
+     "show_code": true,
+     "cdm": "757793"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-14",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "COUGH SYRUP DOSE",
+     "units": 1,
+     "unit_price": 38.14,
+     "amount": 38.14,
+     "show_code": false,
+     "cdm": "653743"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-14",
+     "rev": "0972",
+     "code": "71046",
+     "mods": [
+      "26"
+     ],
+     "desc": "XR CHEST 2 VIEWS READ",
+     "units": 1,
+     "unit_price": 25.86,
+     "amount": 25.86,
+     "show_code": true,
+     "cdm": "716886"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-14",
+     "rev": "0324",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 324.03,
+     "amount": 324.03,
+     "show_code": true,
+     "cdm": "716886"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-06",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -488.37
+    },
+    {
+     "date": "2026-11-06",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -687.37
+    },
+    {
+     "date": "2026-11-12",
+     "desc": "PATIENT PAYMENT - THANK YOU",
+     "amount": -75.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-13",
+   "due_date": "2026-12-08",
+   "show_fap_line": true,
+   "from": "2026-10-14",
+   "through": "2026-10-14",
+   "total_charges": 1385.05,
+   "balance": 134.31
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [
+   {
+    "doc": "hospital_bill",
+    "amount": 75.0,
+    "date": "2026-11-12",
+    "purpose": "Payment on account",
+    "method": "VISA ending 4417",
+    "payee": "ST. LUKE'S HOSPITAL",
+    "account": "244860253",
+    "number": "R3711757"
+   }
+  ],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "ST. LUKE'S HOSPITAL",
+     "network": "In-network",
+     "claim_no": "32492400389",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 925.52,
+       "discount": 437.46,
+       "allowed": 488.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 146.42,
+       "plan_paid": 341.64,
+       "you_owe": 146.42,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "87804",
+       "rev": "0306",
+       "desc": "FLU RAPID TEST",
+       "billed": 71.5,
+       "discount": 47.19,
+       "allowed": 24.31,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.29,
+       "plan_paid": 17.02,
+       "you_owe": 7.29,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "COUGH SYRUP DOSE",
+       "billed": 38.14,
+       "discount": 25.17,
+       "allowed": 12.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.89,
+       "plan_paid": 9.08,
+       "you_owe": 3.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": "71046",
+       "rev": "0972",
+       "desc": "XR CHEST 2 VIEWS READ",
+       "billed": 25.86,
+       "discount": 9.11,
+       "allowed": 16.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.03,
+       "plan_paid": 11.72,
+       "you_owe": 5.03,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-14",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 324.03,
+       "discount": 168.44,
+       "allowed": 155.59,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 46.68,
+       "plan_paid": 108.91,
+       "you_owe": 46.68,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3600.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3809.31
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1385.05,
+     "total_discount": 687.37,
+     "total_allowed": 697.68,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 209.31,
+     "total_plan_paid": 488.37,
+     "total_you_owe": 209.31,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 925.52,
+       "discount": 437.46,
+       "allowed": 488.06,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 146.42,
+       "plan_paid": 341.64,
+       "you_owe": 146.42,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": "87804",
+       "rev": "0306",
+       "desc": "FLU RAPID TEST",
+       "billed": 71.5,
+       "discount": 47.19,
+       "allowed": 24.31,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 7.29,
+       "plan_paid": 17.02,
+       "you_owe": 7.29,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "COUGH SYRUP DOSE",
+       "billed": 38.14,
+       "discount": 25.17,
+       "allowed": 12.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 3.89,
+       "plan_paid": 9.08,
+       "you_owe": 3.89,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": "71046",
+       "rev": "0972",
+       "desc": "XR CHEST 2 VIEWS READ",
+       "billed": 25.86,
+       "discount": 9.11,
+       "allowed": 16.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.03,
+       "plan_paid": 11.72,
+       "you_owe": 5.03,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-14",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 324.03,
+       "discount": 168.44,
+       "allowed": 155.59,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 46.68,
+       "plan_paid": 108.91,
+       "you_owe": 46.68,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 209.31,
+     "correct_plan_paid": 488.37,
+     "processed": "2026-11-03"
+    }
+   ],
+   "processed": "2026-11-03",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Skyler Placeholt",
+    "dob": "08/15/1985",
+    "address": "1479 Oak St, Cedar Rapids, IA 52402",
+    "member_id": "XQ715329980",
+    "group": "732941"
+   }
+  }
+ ]
+}

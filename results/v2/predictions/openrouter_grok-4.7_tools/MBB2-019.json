@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-019",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "87880"
+   ],
+   "overcharge_usd": 67.17,
+   "medicare_rate": null,
+   "explanation": "Strep A antigen 87880 is billed at 3 units on 10/25/2026; the outpatient-hospital MUE is 2. Excess is 1 unit at $67.17."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Professional ER visit is coded 99285, but the child had an earache and fever, a throat swab, an ear exam, oral meds, and discharge in about an hour. The facility coded the same visit 99283."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 261.36,
+  "physician_bill": null
+ }
+}

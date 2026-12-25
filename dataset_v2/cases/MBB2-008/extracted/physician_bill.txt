@@ -1,0 +1,27 @@
+Frontline Emergency Care Group
+900 Medical Pkwy Ste 235, Dallas, TX 75246 TIN 26-1702144 NPI 1596715008
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             ZR029189427                                      2 PATIENT               Morgan Fictora
+3 DOB                     11/11/1990                                       11c PLAN                BlueCross PPO Gold 2500
+32 SERVICE FACILITY       BAYLOR UNIVERSITY MEDICAL CENTER                 33 BILLING PROVIDER     Frontline Emergency Care Group
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P1617839
+STATEMENT DATE            11/15/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/18/2026       23      99284-25           ER VISIT LEVEL 4                                  1     5008             $394.15
+
+28 TOTAL CHARGE                                                                                                            $394.15
+    11/12/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                              $0.00
+
+
+AMOUNT YOU OWE                                                                                                           $394.15
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                Page 1
+

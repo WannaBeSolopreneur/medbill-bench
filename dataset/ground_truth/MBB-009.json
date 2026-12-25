@@ -1,0 +1,46 @@
+{
+  "bill_id": "MBB-009",
+  "bill_type": "cms1500",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "extreme_markup",
+    "mue_violation"
+  ],
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "12002"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 740.0,
+      "estimated_overcharge": 555.0,
+      "explanation": "Code 12002 is billed for 4 units on 2027-02-28, above the 2027 Q1 NCCI MUE limit of 1 units (practitioner table, Date of Service Edit: Policy).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, practitioner table",
+      "mue_limit": 1,
+      "total_units": 4.0
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "high",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": 292.8,
+      "billed_amount": 2999.0,
+      "estimated_overcharge": 2706.2,
+      "explanation": "Line 2 bills $2,999.00 for 1 unit(s) of 74177, which is $2,999.00 per unit. The Medicare allowed amount is $292.80 per unit (2027 Medicare PFS RVU27A (Jan 2027)), so the charge is 10.24x Medicare.",
+      "rule_reference": "2027 Medicare PFS RVU27A (Jan 2027), status A, nonfacility (facility PE NA) PE RVUs, PFS modifier '', locality REST OF TEXAS, GPCI work 1.0 / PE 0.952 / MP 0.873, CF 33.4002",
+      "markup_multiple": 10.24
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

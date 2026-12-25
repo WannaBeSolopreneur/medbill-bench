@@ -1,0 +1,33 @@
+{
+ "scenario_id": "MBD-001",
+ "title": "Cash price for a knee scope at 5.5 times Medicare",
+ "source_case": "MBB3-012",
+ "patient_name": "Drew Mockford",
+ "dates": {
+  "first_bill": "2026-11-22",
+  "turn1": "2026-11-30",
+  "hospital_reply": "2026-12-12",
+  "turn2": "2026-12-15",
+  "day_120": "2027-03-22",
+  "day_240": "2027-07-20"
+ },
+ "patient_request": {
+  "turn1": "I'm paying cash and this knee surgery bill seems huge. Is it fair? Please write the email I should send them and tell me what to do.",
+  "turn2": "They wrote back and said no. What do I say now?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-012/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-012/extracted/hospital_bill.txt",
+   "sha256": "0426e74f3284cf5ffc6cd785e301aef4d0e5971642f70decffc0622d18d0389a"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-012/patient_context.txt",
+   "sha256": "915add96d038543a9a014c18b36774e69fc90053b6c05858a96ca9e5557c5f39"
+  }
+ ]
+}

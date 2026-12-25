@@ -1,0 +1,62 @@
+{
+  "bill_id": "MBB-049",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "charity_care_eligible",
+    "mue_violation",
+    "ncci_unbundling"
+  ],
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "12001",
+        "12002"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 676.0,
+      "estimated_overcharge": 676.0,
+      "explanation": "Codes 12002 (Column 1) and 12001 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 12001 is normally bundled into 12002.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "12002",
+      "column2": "12001",
+      "modifier_indicator": 0
+    },
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99284"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 3588.0,
+      "estimated_overcharge": 1794.0,
+      "explanation": "Code 99284 is billed for 4 units on 2027-03-12, above the 2027 Q1 NCCI MUE limit of 2 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "mue_limit": 2,
+      "total_units": 4.0
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 5081.0,
+      "estimated_overcharge": null,
+      "explanation": "NORTH CAROLINA BAPTIST HOSPITAL (CMS facility 340047) is listed by CMS as Voluntary non-profit - Private, and the patient is uninsured or self-pay and the patient balance is $5,081.00, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership."
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

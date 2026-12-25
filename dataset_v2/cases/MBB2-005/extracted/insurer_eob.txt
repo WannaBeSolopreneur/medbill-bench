@@ -1,0 +1,37 @@
+ Prairie BlueCross Mutual                                                                                                                                        THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Jordan Specimen                              Member ID:             ZR586052164                                  Group #:        233756
+ Plan:                   BlueCross PPO Gold 2500                      Plan type:             PPO                                          Statement date: 10/17/2026
+
+ Claim # 56228305526            |   Provider: HIGH POINT REGIONAL HEALTH SYSTEM                            |   In-network     |   Patient: Jordan Specimen
+Svc date       Service                      Code            Billed     Plan disc.     Allowed       Not cov.     Deductible       Copay    Coins.   Plan paid   You owe   Remarks
+10/01/2026     Laboratory                   80053          283.88            0.00         0.00        283.88           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+10/01/2026     CT scan                      74177        1,551.18            0.00         0.00      1,551.18           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+10/01/2026     Laboratory                   36415           37.70            0.00         0.00         37.70           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+10/01/2026     Laboratory                   85025          145.62            0.00         0.00        145.62           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+10/01/2026     Pharmacy                     J7030           76.04            0.00         0.00         76.04           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+10/01/2026     Emergency room               99284        1,925.43            0.00         0.00      1,925.43           0.00        0.00      0.00        0.00      0.00   CO-16 MA01
+
+
+Claim totals                                            4,019.85            0.00          0.00     4,019.85           0.00         0.00     0.00        0.00       0.00
+ What you owe this provider for this claim:                                $0.00
+
+ Your plan year progress (in-network, individual)
+                                            Plan year limit      Met before this statement                 Met after this statement
+ Deductible                                      $2,500.00                          $900.00                                  $900.00
+ Out-of-pocket maximum                           $6,500.00                          $900.00                                  $900.00
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-16 (Contractual Obligation): Claim/service lacks information or has submission/billing error(s).
+ MA01: Alert: If you do not agree with what we approved for these services, you may appeal our decision.
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

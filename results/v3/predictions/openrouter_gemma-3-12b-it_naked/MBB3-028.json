@@ -1,0 +1,67 @@
+{
+ "case_id": "MBB3-028",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "03"
+   ],
+   "codes": [
+    "99283-25"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "ER visit level 3 seems high for a patient who went to the ER for racing heart after too much coffee, had an EKG and blood test, and went home after 2 hours. A 99282 or 99281 would be more appropriate."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "04"
+   ],
+   "codes": [
+    "93005"
+   ],
+   "overcharge_usd": 245.17,
+   "medicare_rate": null,
+   "explanation": "The EKG was billed by both the hospital and the physician. The hospital's line for the EKG should not be present."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "physician_bill",
+   "line_numbers": [
+    "2"
+   ],
+   "codes": [
+    "93000-26"
+   ],
+   "overcharge_usd": 52.81,
+   "medicare_rate": null,
+   "explanation": "Modifier -26 is inappropriate here. The EKG read is part of the ER visit and should not be separately billed."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "codes": [
+    "36415",
+    "80048",
+    "99283-25",
+    "93005"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is self-pay. The markup on the venipuncture (33.89), basic metabolic panel (168.20), ER visit (964.79), and EKG (245.17) exceeds 5x the Medicare rate."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1166.88,
+  "physician_bill": null
+ }
+}

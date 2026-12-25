@@ -1,0 +1,38 @@
+ UnitedChoice Health                                                                                                                                      THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Sawyer Testwood                            Member ID:              ZR004270271                            Group #:        642772
+ Plan:                   UnitedChoice HDHP 4000                     Plan type:              HDHP with HSA                          Statement date: 11/17/2026
+
+ Claim # 55572282781             |   Provider: TUCSON MEDICAL CENTER                |    In-network     |    Patient: Sawyer Testwood
+Date           Type of service             Code       Amt billed     Discounts      Allowed      Not cov.    Deductible    Copay    Coins.   Plan paid   You owe   Notes
+10/27/2026     Pharmacy                    J2405           85.72         56.58           29.14        0.00         0.00     0.00      2.91      26.23       2.91   CO-45 PR-2
+10/27/2026     Laboratory                  80048         167.62         110.63           56.99        0.00         0.00     0.00      5.70      51.29       5.70   CO-45 PR-2
+10/27/2026     Laboratory                  36415           38.49         25.40           13.09        0.00         0.00     0.00      1.31      11.78       1.31   CO-45 PR-2
+10/27/2026     IV / injection              96374         973.68         625.98          347.70        0.00         0.00     0.00     34.77     312.93      34.77   CO-45 PR-2
+10/27/2026     Emergency room              99284        1,234.27        552.19          682.08        0.00         0.00     0.00     68.21     613.87      68.21   CO-45 PR-2
+10/27/2026     Pharmacy                    J7030           78.15         51.58           26.57        0.00         0.00     0.00      2.66      23.91       2.66   CO-45 PR-2
+10/27/2026     Pharmacy                    J2405           85.72         56.58           29.14        0.00         0.00     0.00      2.91      26.23       2.91   CO-45 PR-2
+
+
+Claim totals                                           2,663.65      1,478.94      1,184.71           0.00        0.00      0.00   118.47    1,066.24     118.47
+ What you owe this provider for this claim:                          $118.47
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $4,000.00                        $4,000.00                            $4,000.00
+ Out-of-pocket maximum                         $7,000.00                        $7,000.00                            $7,000.00
+ In-network benefits: 10% coinsurance on the allowed amount after the deductible.
+ Out-of-network benefits: 30% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+
+ Questions or appeals: call 1-866-555-0177. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                            Page 1
+

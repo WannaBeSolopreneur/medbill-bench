@@ -1,0 +1,42 @@
+{
+  "bill_id": "MBB-010",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "12002",
+        "12001"
+      ],
+      "expected_medicare_rate": 0.0,
+      "billed_amount": 2348.0,
+      "estimated_overcharge": 2348.0,
+      "explanation": "Both codes describe simple wound repairs within the same anatomical grouping. The repair lengths should be combined and reported using the appropriate single repair code. No bypass modifier is present."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "12001"
+      ],
+      "expected_medicare_rate": 234.8,
+      "billed_amount": 2348.0,
+      "estimated_overcharge": 2113.2,
+      "explanation": "The simple wound repair charge is approximately 10 times the estimated Medicare OPPS facility rate, exceeding the 5.0x markup threshold."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 3698.0,
+      "estimated_overcharge": null,
+      "explanation": "Independence Health System Clarion Hospital is a nonprofit hospital subject to IRS Section 501(r) financial assistance requirements. The uninsured, self-pay patient should be screened for financial assistance before paying the $3,698.00 balance. The actual discount depends on eligibility under the hospital's financial assistance policy."
+    }
+  ]
+}

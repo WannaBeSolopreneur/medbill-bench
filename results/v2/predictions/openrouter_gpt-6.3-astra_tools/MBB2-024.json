@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-024",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 245.47,
+   "medicare_rate": null,
+   "explanation": "The hospital bills $498.52 despite the EOB assigning only $253.05 to the patient. The $245.47 injection charge was denied under CO-97/M15 as bundled, a contractual obligation that cannot be billed to the patient."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "73600",
+    "73610"
+   ],
+   "overcharge_usd": 400.66,
+   "medicare_rate": null,
+   "explanation": "CMS NCCI bundles 73600 into 73610 with modifier indicator 1. Both X-rays concern the same right ankle during one ER visit, with no documented separate session or site supporting modifier 59 on line 3. Removing that line eliminates $46.68 in patient coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 206.37,
+  "physician_bill": null
+ }
+}

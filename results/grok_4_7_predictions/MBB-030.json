@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-030",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "explanation": "CPT 93000 billed with 5 units; Practitioner MUE is 2."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": 15.49,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 582.55,
+      "explanation": "Line 3 93000 billed $660.00 (5 unit(s)), 8.52x the Medicare PFS allowed amount of $15.49 per unit."
+    }
+  ]
+}

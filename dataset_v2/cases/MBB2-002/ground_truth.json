@@ -1,0 +1,99 @@
+{
+  "case_id": "MBB2-002",
+  "title": "ER rash: facility Level 4 and ER doctor 2 units",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "physician_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030006",
+    "name": "TUCSON MEDICAL CENTER",
+    "state": "AZ",
+    "county": "PIMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-002-T1",
+      "trap_type": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "99284"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": null,
+      "evidence": "Itchy rash, looked at and given a cream. No tests, no IV, no injection on the bill.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "supported_codes": [
+        "99281",
+        "99282"
+      ],
+      "requires_code_inference": true,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-002-T2",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "99283"
+      ],
+      "overcharge_usd": 190.55,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 99283 on this claim type is 1 per day; billed 2. There was one visit.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "mue_limit": 1,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-002-H1",
+      "looks_like": "eob_balance_billing",
+      "line_refs": [],
+      "description": "HDHP deductible not met. The large balance equals the EOB patient amount.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 692.75,
+    "physician_bill": 217.38
+  },
+  "correct_patient_owes": {
+    "hospital_bill": null,
+    "physician_bill": 108.69
+  },
+  "total_overcharge_usd": 190.55,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

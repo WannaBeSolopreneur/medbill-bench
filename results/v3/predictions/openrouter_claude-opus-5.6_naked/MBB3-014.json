@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "96372"
+   ],
+   "overcharge_usd": 257.83,
+   "medicare_rate": null,
+   "explanation": "96372 is bundled into 96374 (NCCI modifier indicator 1). Modifier 59 was used to bypass the edit, but the patient describes only one steroid given through the IV, and the bill shows only one drug (methylprednisolone IV). Nothing supports a separate IM/SubQ injection."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 8.3,
+   "explanation": "Self-pay patient was billed $64.78 for the professional read (modifier 26) of a 2-view chest X-ray. The Medicare PFS professional rate in North Carolina is about $8.30 (estimated from memory), so the charge is roughly 7 to 8 times Medicare, above the 5x threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2540.68,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB3-029",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6,
+    5
+   ],
+   "codes": [
+    "94760",
+    "99284"
+   ],
+   "overcharge_usd": 75.42,
+   "medicare_rate": null,
+   "explanation": "Spot pulse oximetry (94760) is bundled into the same-day ER visit (99284) under NCCI. Modifier 25 on the visit does not make it separately billable, so the 94760 charge should be removed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 3126.36,
+  "physician_bill": 594.57
+ }
+}

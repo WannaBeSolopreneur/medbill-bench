@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-017",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1046.34,
+   "medicare_rate": null,
+   "explanation": "The patient had already met $2,300.00 of the $2,500.00 individual deductible before this statement, leaving only $200.00 of deductible remaining. However, the EOB applied $1,507.92 in deductible and $858.32 in coinsurance ($2,366.24 total) on the $5,799.52 allowed amount instead of $200.00 deductible plus 20% coinsurance on the remaining $5,599.52 ($1,119.90), which totals $1,319.90."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-80-RT"
+   ],
+   "overcharge_usd": 1642.99,
+   "medicare_rate": null,
+   "explanation": "Under the No Surprises Act, assistant surgeons are ancillary providers at an in-network facility for whom notice-and-consent balance billing waivers are invalid. The patient only owes the 20% in-network coinsurance on the $880.92 allowed amount ($176.18) rather than the $1,819.17 billed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1319.9,
+  "physician_bill": 176.18
+ }
+}

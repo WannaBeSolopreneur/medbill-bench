@@ -1,0 +1,30 @@
+{
+  "bill_id": "MBB-022",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99284",
+        "12002"
+      ],
+      "explanation": "ED visit 99284 billed with laceration repair 12002 without modifier 25."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 182.23,
+      "explanation": "Line 3 85025 billed $190.00 (1 unit(s)), 24.45x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    }
+  ]
+}

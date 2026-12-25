@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency physician group at an in-network hospital billed $267.96. The EOB applied No Surprises Act cost sharing of $23.29 (10% of the $232.95 allowed). The extra $244.67 is the EOB discount amount, which is prohibited balance billing."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 23.29
+ }
+}

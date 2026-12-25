@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-013",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "74176"
+   ],
+   "overcharge_usd": 665.37,
+   "medicare_rate": null,
+   "explanation": "The hospital bill dated 11/29/2026 demands $824.61 based on the initial EOB, ignoring the revised EOB dated 11/20/2026 which covered the CT scan (74176) and reduced total patient responsibility to $159.24."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7,
+    6
+   ],
+   "codes": [
+    "85027",
+    "85025"
+   ],
+   "overcharge_usd": 102.15,
+   "medicare_rate": null,
+   "explanation": "CBC without differential (85027, line 7) is a component of CBC with automated differential (85025, line 6) under NCCI PTP edits and cannot be separately billed on the same date without an appropriate modifier."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 155.77,
+  "physician_bill": null
+ }
+}

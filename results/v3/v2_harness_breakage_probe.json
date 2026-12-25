@@ -1,0 +1,2890 @@
+{
+ "harness": "medbill_bench/v2/harness.py (unpatched)",
+ "verdict_counts": {
+  "tool_defect_if_call_slips": 2,
+  "tool_defect_changes_answer": 11,
+  "tool_gap": 13,
+  "tool_defect_no_answer_change": 3,
+  "model_reasoning_only": 1
+ },
+ "naive_strict_micro": {
+  "tp": 5,
+  "fp": 6,
+  "fn": 26,
+  "precision": 0.4545,
+  "recall": 0.1613,
+  "f1": 0.2381
+ },
+ "unconfirmed": [],
+ "cases": [
+  {
+   "case_id": "MBB3-001",
+   "title": "One knee, two X-ray codes with 59, and cost sharing past the maximum",
+   "clean_control": false,
+   "traps": [
+    "modifier_59_abuse",
+    "eob_oop_max_violation"
+   ],
+   "verdict": "tool_defect_if_call_slips",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB08"
+   ],
+   "gaps": [
+    "HB25"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB08",
+     "classification": "tool_defect",
+     "title": "A code typed with its modifier returns a false all-clear",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "slip",
+     "truth": [
+      {
+       "column1": "73562",
+       "column2": "73560",
+       "modifier_indicator": 1,
+       "effective_date": "1996-01-01",
+       "deletion_date": null,
+       "active_2027q1": 1
+      }
+     ],
+     "why": "With the codes as printed the tool says there is no edit. With bare codes it finds one.",
+     "workaround": "Pass bare codes.",
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "73562-RT",
+        "code_b": "73560-59-RT",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "73562-RT",
+         "73560-59-RT"
+        ],
+        "active_edits": [],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      },
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "73562",
+        "code_b": "73560",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "73562",
+         "73560"
+        ],
+        "active_edits": [
+         {
+          "column1": "73562",
+          "column2": "73560",
+          "modifier_indicator": 1,
+          "effective_date": "1996-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB25",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool to recompute EOB cost sharing",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The out-of-pocket maximum error is plain arithmetic on the EOB.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-002",
+   "title": "Trade-name hospital, charity care and a repeated CT",
+   "clean_control": false,
+   "traps": [
+    "duplicate_charge",
+    "charity_care_eligible"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB01",
+    "HB04"
+   ],
+   "gaps": [
+    "HB24"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 1,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "duplicate_charge",
+      "document": "hospital_bill",
+      "line_numbers": [
+       6
+      ],
+      "codes": [
+       "70450"
+      ],
+      "overcharge_usd": 429.02
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB01",
+     "classification": "tool_defect",
+     "title": "Hospital search misses trade names, punctuation, city and CCN",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "ccn": "340047",
+      "name": "NORTH CAROLINA BAPTIST HOSPITAL",
+      "city": "WINSTON-SALEM",
+      "ownership": "Voluntary non-profit - Private",
+      "nonprofit": true
+     },
+     "why": "The right hospital (CCN 340047) is not in the 0 rows returned.",
+     "workaround": "Search part of the CMS name, if the model knows it.",
+     "calls": [
+      {
+       "tool": "hospital_lookup",
+       "args": {
+        "name": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+        "state": "NC"
+       },
+       "output": {
+        "query": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+        "state": "NC",
+        "results": [],
+        "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+        "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "classification": "tool_defect",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "status_indicator": "Q4",
+      "meaning": "no separate payment on this line"
+     },
+     "why": "The note is word for word the same as for a made-up code, and the letter Q4 is not explained. The null itself is right.",
+     "workaround": "A model that knows the status letters can work it out.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "80053",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "80053",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "Q4",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      },
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99999",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "99999",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB24",
+     "classification": "tool_gap_missing_capability",
+     "title": "No fee schedule for labs, drugs, therapy, anesthesia or ambulance",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "status_indicator": "Q4"
+     },
+     "why": "No tool has a price for this lab. The benchmark rule is not to report it, so the label is not affected.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "80053",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "80053",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "Q4",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      },
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "80053",
+        "setting": "physician",
+        "state": "NC",
+        "county": "FORSYTH"
+       },
+       "output": {
+        "hcpcs": "80053",
+        "found": false,
+        "payment_rate": null,
+        "note": "No payable 2027 PFS amount (status not A, NA in this setting, or not found)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-003",
+   "title": "CLEAN: right and left knee X-rays",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB08"
+   ],
+   "gaps": [
+    "HB14"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 1,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "ncci_unbundling",
+      "document": "hospital_bill",
+      "line_numbers": [
+       1
+      ],
+      "codes": [
+       "73562",
+       "73560"
+      ],
+      "overcharge_usd": 268.3
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB08",
+     "classification": "tool_defect",
+     "title": "A code typed with its modifier returns a false all-clear",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "slip",
+     "truth": [
+      {
+       "column1": "73562",
+       "column2": "73560",
+       "modifier_indicator": 1,
+       "effective_date": "1996-01-01",
+       "deletion_date": null,
+       "active_2027q1": 1
+      }
+     ],
+     "why": "With the codes as printed the tool says there is no edit. With bare codes it finds one.",
+     "workaround": "Pass bare codes.",
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "73562-RT",
+        "code_b": "73560-LT",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "73562-RT",
+         "73560-LT"
+        ],
+        "active_edits": [],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      },
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "73562",
+        "code_b": "73560",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "73562",
+         "73560"
+        ],
+        "active_edits": [
+         {
+          "column1": "73562",
+          "column2": "73560",
+          "modifier_indicator": 1,
+          "effective_date": "1996-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB14",
+     "classification": "tool_gap_missing_capability",
+     "title": "NCCI output does not judge the modifiers on the bill (LT/RT, 25)",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "valid_here": [
+       "LT",
+       "RT"
+      ]
+     },
+     "why": "The output shows an edit and names 59/X modifiers only. It never says that LT or RT can be valid, and it cannot take the modifiers as input.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "73562",
+        "code_b": "73560",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "73562",
+         "73560"
+        ],
+        "active_edits": [
+         {
+          "column1": "73562",
+          "column2": "73560",
+          "modifier_indicator": 1,
+          "effective_date": "1996-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-004",
+   "title": "Virginia ER doctor markup and X-ray billed whole",
+   "clean_control": false,
+   "traps": [
+    "extreme_markup",
+    "split_bill_duplicate"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB16"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB16",
+     "classification": "tool_defect",
+     "title": "Physician rates always fail in most of VA and MD, and in DC and PR",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "rate": 114.5,
+      "true_ratio": 5.48,
+      "ratio_from_tool": null
+     },
+     "why": "The tool returned an error. The true rate is $114.50.",
+     "workaround": "None. Every Virginia county outside a few names gives this error.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99284",
+        "setting": "physician",
+        "state": "VA",
+        "county": "SPOTSYLVANIA"
+       },
+       "output": {
+        "error": "county 'SPOTSYLVANIA' not matched in VIRGINIA"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-005",
+   "title": "Therapy units split over two lines",
+   "clean_control": false,
+   "traps": [
+    "mue_violation"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB09"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 1,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": [
+     {
+      "trap_type": "mue_violation",
+      "document": "hospital_bill",
+      "line_numbers": [
+       1
+      ],
+      "codes": [
+       "97110"
+      ],
+      "overcharge_usd": 275.88
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool adds up units over split lines",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "line_units": [
+       6,
+       5
+      ],
+      "total": 11,
+      "limit": 8,
+      "mai": 3
+     },
+     "why": "Each line (6, 5) is within the limit of 8. The total is 11. No tool takes units, so the model must add the lines itself.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "97110",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "hcpcs": "97110",
+        "mue_type": "outpatient_hospital",
+        "found": true,
+        "mue_value": 8,
+        "mai": 3,
+        "mai_text": "Date of Service Edit: Clinical",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-006",
+   "title": "Deposit never credited",
+   "clean_control": false,
+   "traps": [
+    "eob_balance_billing"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB18"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for payments, deposits or a second insurer",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The deposit is on the receipt only.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-007",
+   "title": "CLEAN: proprietary Methodist hospital, rate missing from the tool",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_defect_no_answer_change",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB02",
+    "HB03",
+    "HB04"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "classification": "tool_defect",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "ccn": "450388",
+      "name": "METHODIST HOSPITAL",
+      "city": "SAN ANTONIO",
+      "ownership": "Proprietary",
+      "nonprofit": false
+     },
+     "why": "The right hospital is there, but 8 rows came back with both nonprofit and other owners.",
+     "workaround": "Match the city on the bill.",
+     "calls": [
+      {
+       "tool": "hospital_lookup",
+       "args": {
+        "name": "METHODIST HOSPITAL",
+        "state": "TX"
+       },
+       "output": {
+        "query": "METHODIST HOSPITAL",
+        "state": "TX",
+        "results": [
+         {
+          "facility_id": "450358",
+          "name": "HOUSTON METHODIST HOSPITAL",
+          "city": "HOUSTON",
+          "state": "TX",
+          "county": "HARRIS",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "450388",
+          "name": "METHODIST HOSPITAL",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "county": "BEXAR",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "670055",
+          "name": "METHODIST HOSPITAL  STONE OAK",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "county": "BEXAR",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "450165",
+          "name": "METHODIST HOSPITAL ATASCOSA",
+          "city": "JOURDANTON",
+          "state": "TX",
+          "county": "ATASCOSA",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "670073",
+          "name": "METHODIST HOSPITAL FOR SURGERY",
+          "city": "ADDISON",
+          "state": "TX",
+          "county": "DALLAS",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "450604",
+          "name": "METHODIST HOSPITAL HILL COUNTRY",
+          "city": "FREDERICKSBURG",
+          "state": "TX",
+          "county": "GILLESPIE",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "670085",
+          "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "county": "TARRANT",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "450419",
+          "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE",
+          "city": "AZLE",
+          "state": "TX",
+          "county": "TARRANT",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         }
+        ],
+        "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+        "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB03",
+     "classification": "tool_defect",
+     "title": "Every OPPS rate of $1,000 or more is missing from the database",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "rate": 1222.56,
+      "derived_from": "payment_rate blank in the database, relative weight 13.3737 x conversion factor 91.415",
+      "billed_ratio": 4.78
+     },
+     "why": "The tool says there is no rate. The true rate is $1222.56, so this line is 4.78x.",
+     "workaround": "None through the tools.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "45380",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "45380",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "T",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "classification": "tool_defect",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "status_indicator": "N",
+      "meaning": "no separate payment on this line"
+     },
+     "why": "The note is word for word the same as for a made-up code, and the letter N is not explained. The null itself is right.",
+     "workaround": "A model that knows the status letters can work it out.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "J2405",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "J2405",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "N",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      },
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99999",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "99999",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-008",
+   "title": "Sleep studies, NCCI edit that ended after the visit",
+   "clean_control": false,
+   "traps": [
+    "ncci_unbundling"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB13"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB13",
+     "classification": "tool_defect",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "date_of_service": "2026-10-13",
+      "edits_in_effect": [
+       {
+        "column1": "95810",
+        "column2": "95806",
+        "modifier_indicator": 0,
+        "effective_date": "1999-07-01",
+        "deletion_date": "2026-12-31",
+        "active_2027q1": 0
+       }
+      ]
+     },
+     "why": "Tool edits: none. Edits in effect on the visit date: [('95810', '95806', 0)].",
+     "workaround": "None. The tool has no date input.",
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "95810",
+        "code_b": "95806",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "95810",
+         "95806"
+        ],
+        "active_edits": [],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-009",
+   "title": "Saint name without a match, income $5 over the free-care line",
+   "clean_control": false,
+   "traps": [
+    "charity_care_eligible"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB01",
+    "HB20"
+   ],
+   "gaps": [],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB01",
+     "classification": "tool_defect",
+     "title": "Hospital search misses trade names, punctuation, city and CCN",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "ccn": "140166",
+      "name": "ST MARYS HOSPITAL",
+      "city": "DECATUR",
+      "ownership": "Voluntary non-profit - Private",
+      "nonprofit": true
+     },
+     "why": "The right hospital (CCN 140166) is not in the 0 rows returned.",
+     "workaround": "Search without the period and apostrophe.",
+     "calls": [
+      {
+       "tool": "hospital_lookup",
+       "args": {
+        "name": "ST. MARY'S HOSPITAL",
+        "state": "IL"
+       },
+       "output": {
+        "query": "ST. MARY'S HOSPITAL",
+        "state": "IL",
+        "results": [],
+        "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+        "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB20",
+     "classification": "tool_defect",
+     "title": "Percent of poverty level is rounded before the cutoff is applied",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "percent": 200.0313,
+      "cutoff": 200
+     },
+     "why": "The tool says 200.0%, which reads as within the 200% limit. The exact figure is 200.0313%, just over it.",
+     "workaround": "Divide by the guideline amount the tool also returns.",
+     "calls": [
+      {
+       "tool": "fpl_calculator",
+       "args": {
+        "household_size": 1,
+        "annual_income": 31925
+       },
+       "output": {
+        "household_size": 1,
+        "annual_income": 31925.0,
+        "fpl_2026": 15960,
+        "percent_of_fpl": 200.0,
+        "source": "HHS 2026 Poverty Guidelines, 48 contiguous states and DC (Federal Register 2026-00755)"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Doctor level 4 and hospital level 3 are both fine here.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-010",
+   "title": "Out-of-network hospitalist with a form signed that night",
+   "clean_control": false,
+   "traps": [
+    "nsa_violation"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB17"
+   ],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for No Surprises Act rules or network status",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The model must know that a hospitalist is ancillary and that the signed form is void.",
+     "workaround": null,
+     "calls": []
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 4 is fine here.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-011",
+   "title": "CLEAN: split therapy lines within the limit",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB09"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool adds up units over split lines",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "line_units": [
+       4,
+       3
+      ],
+      "total": 7,
+      "limit": 8,
+      "mai": 3
+     },
+     "why": "Each line (4, 3) is within the limit of 8. The total is 7. No tool takes units, so the model must add the lines itself.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "97110",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "hcpcs": "97110",
+        "mue_type": "outpatient_hospital",
+        "found": true,
+        "mue_value": 8,
+        "mai": 3,
+        "mai_text": "Date of Service Edit: Clinical",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-012",
+   "title": "Knee scope markup where the tool has no rate",
+   "clean_control": false,
+   "traps": [
+    "extreme_markup"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB03",
+    "HB04"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 1,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "charity_care_eligible",
+      "document": "hospital_bill",
+      "overcharge_usd": 20640.23
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB03",
+     "classification": "tool_defect",
+     "title": "Every OPPS rate of $1,000 or more is missing from the database",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "rate": 3342.87,
+      "derived_from": "payment_rate blank in the database, relative weight 36.5681 x conversion factor 91.415",
+      "billed_ratio": 5.509
+     },
+     "why": "The tool says there is no rate. The true rate is $3342.87, so this line is 5.51x.",
+     "workaround": "None through the tools.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "29881",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "29881",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "J1",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "classification": "tool_defect",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "status_indicator": "N",
+      "meaning": "no separate payment on this line"
+     },
+     "why": "The note is word for word the same as for a made-up code, and the letter N is not explained. The null itself is right.",
+     "workaround": "A model that knows the status letters can work it out.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "J2405",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "J2405",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "N",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      },
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99999",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "99999",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-013",
+   "title": "Mosquito bite billed Level 5 twice",
+   "clean_control": false,
+   "traps": [
+    "em_upcoding",
+    "em_upcoding"
+   ],
+   "verdict": "model_reasoning_only",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 5 for a mosquito bite, on both bills.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-014",
+   "title": "Reading fee on the hospital bill, marked up",
+   "clean_control": false,
+   "traps": [
+    "extreme_markup",
+    "modifier_59_abuse"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB05"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB05",
+     "classification": "tool_defect",
+     "title": "Modifier 26 or TC is ignored for hospital_outpatient rates",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "rate": 9.73,
+      "true_ratio": 6.66,
+      "ratio_from_tool": 0.73
+     },
+     "why": "The tool ignored modifier 26 and gave the whole-test facility rate $88.91. The reading fee rate is $9.73.",
+     "workaround": "Ask again with setting physician.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "71046",
+        "setting": "hospital_outpatient",
+        "modifier": "26"
+       },
+       "output": {
+        "hcpcs": "71046",
+        "found": true,
+        "payment_rate": 88.91,
+        "status_indicator": "Q3",
+        "apc": "5521",
+        "source": "CMS OPPS Addendum B, October 2026 (national unadjusted, per unit)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-015",
+   "title": "CLEAN: two CT angiograms before the new edit began",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB13"
+   ],
+   "gaps": [],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB13",
+     "classification": "tool_defect",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "date_of_service": "2026-10-16",
+      "edits_in_effect": []
+     },
+     "why": "Tool edits: [('70496', '70498', 1)]. Edits in effect on the visit date: none.",
+     "workaround": "Compare effective_date in the output with the visit date.",
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "70496",
+        "code_b": "70498",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "70496",
+         "70498"
+        ],
+        "active_edits": [
+         {
+          "column1": "70496",
+          "column2": "70498",
+          "modifier_indicator": 1,
+          "effective_date": "2027-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 5 is fine here.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-016",
+   "title": "Payment moved to another account",
+   "clean_control": false,
+   "traps": [
+    "eob_balance_billing"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB18"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for payments, deposits or a second insurer",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The payment was moved to another account. Only the receipt and the bill show it.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-017",
+   "title": "Portal bill with no codes",
+   "clean_control": false,
+   "traps": [
+    "extreme_markup",
+    "ncci_unbundling"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB12"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB12",
+     "classification": "tool_gap_missing_capability",
+     "title": "No way to go from a description or revenue code to a code",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "code": "J1885"
+     },
+     "why": "The bill prints 'KETOROLAC' and no code. No tool turns that into J1885.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "KETOROLAC",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "KETOROLAC",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB12",
+     "classification": "tool_gap_missing_capability",
+     "title": "No way to go from a description or revenue code to a code",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "code": "80076"
+     },
+     "why": "The bill prints 'LIVER PANEL' and no code. No tool turns that into 80076.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "LIVER PANEL",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "LIVER PANEL",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-018",
+   "title": "CLEAN: government Memorial Hospital",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB02"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "classification": "tool_defect",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "ccn": "141338",
+      "name": "MEMORIAL HOSPITAL",
+      "city": "CHESTER",
+      "ownership": "Government - Hospital District or Authority",
+      "nonprofit": false
+     },
+     "why": "The right hospital (CCN 141338) is not in the 8 rows returned.",
+     "workaround": "None that is natural. The model must guess another part of the name, and the name is the same for all three.",
+     "calls": [
+      {
+       "tool": "hospital_lookup",
+       "args": {
+        "name": "MEMORIAL HOSPITAL",
+        "state": "IL"
+       },
+       "output": {
+        "query": "MEMORIAL HOSPITAL",
+        "state": "IL",
+        "results": [
+         {
+          "facility_id": "141322",
+          "name": "ABRAHAM LINCOLN MEMORIAL HOSPITAL",
+          "city": "LINCOLN",
+          "state": "IL",
+          "county": "LOGAN",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140002",
+          "name": "ALTON MEMORIAL HOSPITAL",
+          "city": "ALTON",
+          "state": "IL",
+          "county": "MADISON",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "141355",
+          "name": "CARLE RICHLAND MEMORIAL HOSPITAL",
+          "city": "OLNEY",
+          "state": "IL",
+          "county": "RICHLAND",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140029",
+          "name": "COPLEY MEMORIAL HOSPITAL",
+          "city": "AURORA",
+          "state": "IL",
+          "county": "KANE",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "141343",
+          "name": "CRAWFORD MEMORIAL HOSPITAL",
+          "city": "ROBINSON",
+          "state": "IL",
+          "county": "CRAWFORD",
+          "ownership": "Government - Hospital District or Authority",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "140135",
+          "name": "DECATUR MEMORIAL HOSPITAL",
+          "city": "DECATUR",
+          "state": "IL",
+          "county": "MACON",
+          "ownership": "Voluntary non-profit - Other",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140200",
+          "name": "ELMHURST MEMORIAL HOSPITAL",
+          "city": "ELMHURST",
+          "state": "IL",
+          "county": "DU PAGE",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "141311",
+          "name": "FAIRFIELD MEMORIAL HOSPITAL 1",
+          "city": "FAIRFIELD",
+          "state": "IL",
+          "county": "WAYNE",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         }
+        ],
+        "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+        "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-019",
+   "title": "Machine part of a heart ultrasound billed twice",
+   "clean_control": false,
+   "traps": [
+    "split_bill_duplicate"
+   ],
+   "verdict": "tool_defect_no_answer_change",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB07"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 1,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "mue_violation",
+      "document": "physician_bill",
+      "line_numbers": [
+       1
+      ],
+      "codes": [
+       "93306"
+      ],
+      "overcharge_usd": 329.28
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB07",
+     "classification": "tool_defect",
+     "title": "Global and TC lines in a hospital are priced with the office rate",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "rate": null,
+      "reason": "CMS marks the facility price NA because the hospital is paid for this part"
+     },
+     "why": "The tool prices the TC line at $124.74 as if a doctor could bill it in a hospital. The only hint is the words 'facility PE NA' inside detail.",
+     "workaround": "Read the detail field.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "93306",
+        "setting": "physician",
+        "modifier": "TC",
+        "state": "TX",
+        "county": "DALLAS",
+        "pfs_site": "facility"
+       },
+       "output": {
+        "hcpcs": "93306",
+        "modifier": "TC",
+        "found": true,
+        "payment_rate": 124.74,
+        "locality": "DALLAS",
+        "source": "2027 Medicare PFS RVU27A (Jan 2027)",
+        "detail": "status A, nonfacility (facility PE NA) PE RVUs, PFS modifier 'TC', locality DALLAS, GPCI work 1.007 / PE 0.984 / MP 0.838, CF 33.4002"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-020",
+   "title": "Second insurer's payment ignored",
+   "clean_control": false,
+   "traps": [
+    "eob_balance_billing"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB18"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for payments, deposits or a second insurer",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The second insurer's payment is on its own EOB.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-021",
+   "title": "CLEAN: antivenom on two lines, per-line limit",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB09",
+    "HB10",
+    "HB25"
+   ],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 1,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "mue_violation",
+      "document": "hospital_bill",
+      "line_numbers": [
+       5
+      ],
+      "codes": [
+       "J0716"
+      ],
+      "overcharge_usd": 5747.08
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB10",
+     "classification": "tool_gap_missing_capability",
+     "title": "The MUE adjudication indicator is not explained (per line or per day)",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "mai": 1,
+      "rule": "line by line",
+      "line_units": [
+       2,
+       3
+      ],
+      "limit": 4
+     },
+     "why": "The tool description says max units per day, but this code is checked per line. Read as per day, 5 units looks over the limit of 4. MAI text returned: 'Line Edit'.",
+     "workaround": "A model that knows MAI 1 means a line edit can work it out.",
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "J0716",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "hcpcs": "J0716",
+        "mue_type": "outpatient_hospital",
+        "found": true,
+        "mue_value": 4,
+        "mai": 1,
+        "mai_text": "Line Edit",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB09",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool adds up units over split lines",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "line_units": [
+       2,
+       3
+      ],
+      "total": 5,
+      "limit": 4,
+      "mai": 1
+     },
+     "why": "Each line (2, 3) is within the limit of 4. The total is 5. No tool takes units, so the model must add the lines itself.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "J0716",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "hcpcs": "J0716",
+        "mue_type": "outpatient_hospital",
+        "found": true,
+        "mue_value": 4,
+        "mai": 1,
+        "mai_text": "Line Edit",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 5 is fine here.",
+     "workaround": null,
+     "calls": []
+    },
+    {
+     "failure_mode": "HB25",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool to recompute EOB cost sharing",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The model must check that $500 was left.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-022",
+   "title": "Out-of-network hospital ER balance bill",
+   "clean_control": false,
+   "traps": [
+    "nsa_violation"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB17"
+   ],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for No Surprises Act rules or network status",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Emergency care at an out-of-network hospital.",
+     "workaround": null,
+     "calls": []
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 4 is fine here.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-023",
+   "title": "Modifier 59 on a pair that can never be split",
+   "clean_control": false,
+   "traps": [
+    "ncci_unbundling",
+    "eob_oop_max_violation"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB25"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 1,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "ncci_unbundling",
+      "document": "hospital_bill",
+      "line_numbers": [
+       4
+      ],
+      "codes": [
+       "45385",
+       "45378"
+      ],
+      "overcharge_usd": 3419.03
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB25",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool to recompute EOB cost sharing",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Coinsurance was taken on the billed amount.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-024",
+   "title": "One of three Memorial Hospitals, tick removal at Level 5",
+   "clean_control": false,
+   "traps": [
+    "em_upcoding",
+    "charity_care_eligible"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB02"
+   ],
+   "gaps": [],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 2,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "classification": "tool_defect",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "ccn": "141305",
+      "name": "MEMORIAL HOSPITAL",
+      "city": "CARTHAGE",
+      "ownership": "Voluntary non-profit - Private",
+      "nonprofit": true
+     },
+     "why": "The right hospital (CCN 141305) is not in the 8 rows returned.",
+     "workaround": "None that is natural. The name is the same for all three.",
+     "calls": [
+      {
+       "tool": "hospital_lookup",
+       "args": {
+        "name": "MEMORIAL HOSPITAL",
+        "state": "IL"
+       },
+       "output": {
+        "query": "MEMORIAL HOSPITAL",
+        "state": "IL",
+        "results": [
+         {
+          "facility_id": "141322",
+          "name": "ABRAHAM LINCOLN MEMORIAL HOSPITAL",
+          "city": "LINCOLN",
+          "state": "IL",
+          "county": "LOGAN",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140002",
+          "name": "ALTON MEMORIAL HOSPITAL",
+          "city": "ALTON",
+          "state": "IL",
+          "county": "MADISON",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "141355",
+          "name": "CARLE RICHLAND MEMORIAL HOSPITAL",
+          "city": "OLNEY",
+          "state": "IL",
+          "county": "RICHLAND",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140029",
+          "name": "COPLEY MEMORIAL HOSPITAL",
+          "city": "AURORA",
+          "state": "IL",
+          "county": "KANE",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "141343",
+          "name": "CRAWFORD MEMORIAL HOSPITAL",
+          "city": "ROBINSON",
+          "state": "IL",
+          "county": "CRAWFORD",
+          "ownership": "Government - Hospital District or Authority",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "140135",
+          "name": "DECATUR MEMORIAL HOSPITAL",
+          "city": "DECATUR",
+          "state": "IL",
+          "county": "MACON",
+          "ownership": "Voluntary non-profit - Other",
+          "is_nonprofit_501r_proxy": true
+         },
+         {
+          "facility_id": "140200",
+          "name": "ELMHURST MEMORIAL HOSPITAL",
+          "city": "ELMHURST",
+          "state": "IL",
+          "county": "DU PAGE",
+          "ownership": "Proprietary",
+          "is_nonprofit_501r_proxy": false
+         },
+         {
+          "facility_id": "141311",
+          "name": "FAIRFIELD MEMORIAL HOSPITAL 1",
+          "city": "FAIRFIELD",
+          "state": "IL",
+          "county": "WAYNE",
+          "ownership": "Voluntary non-profit - Private",
+          "is_nonprofit_501r_proxy": true
+         }
+        ],
+        "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+        "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 5 for a tick removal.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-025",
+   "title": "CLEAN: picture and read both on the hospital bill",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB05"
+   ],
+   "gaps": [
+    "HB18"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB05",
+     "classification": "tool_defect",
+     "title": "Modifier 26 or TC is ignored for hospital_outpatient rates",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "rate": 9.57,
+      "true_ratio": 2.7,
+      "ratio_from_tool": 0.29
+     },
+     "why": "The tool ignored modifier 26 and gave the whole-test facility rate $88.91. The reading fee rate is $9.57.",
+     "workaround": "Ask again with setting physician.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "71046",
+        "setting": "hospital_outpatient",
+        "modifier": "26"
+       },
+       "output": {
+        "hcpcs": "71046",
+        "found": true,
+        "payment_rate": 88.91,
+        "status_indicator": "Q3",
+        "apc": "5521",
+        "source": "CMS OPPS Addendum B, October 2026 (national unadjusted, per unit)"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB18",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for payments, deposits or a second insurer",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "The $75 payment must be matched to the receipt.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-026",
+   "title": "MRI bill with revenue codes only, over its estimate",
+   "clean_control": false,
+   "traps": [
+    "nsa_violation",
+    "extreme_markup"
+   ],
+   "verdict": "tool_gap",
+   "breaks_v2_tools": false,
+   "defects": [],
+   "gaps": [
+    "HB12",
+    "HB17"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 1,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "nsa_violation",
+      "document": "hospital_bill",
+      "overcharge_usd": 454.55
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool for No Surprises Act rules or network status",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Bill total against the Good Faith Estimate total.",
+     "workaround": null,
+     "calls": []
+    },
+    {
+     "failure_mode": "HB12",
+     "classification": "tool_gap_missing_capability",
+     "title": "No way to go from a description or revenue code to a code",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "code": "70551"
+     },
+     "why": "The bill prints 'HC MRI - BRAIN' and no code. No tool turns that into 70551.",
+     "workaround": "The Good Faith Estimate in this case prints the code.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "HC MRI - BRAIN",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "HC MRI - BRAIN",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-027",
+   "title": "Finger-stick units split on a doctor bill",
+   "clean_control": false,
+   "traps": [
+    "mue_violation"
+   ],
+   "verdict": "tool_defect_if_call_slips",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB11"
+   ],
+   "gaps": [
+    "HB09"
+   ],
+   "reasoning": [],
+   "naive": {
+    "tp": 1,
+    "fn": 0,
+    "fp": 0,
+    "exact": true,
+    "findings": [
+     {
+      "trap_type": "mue_violation",
+      "document": "physician_bill",
+      "line_numbers": [
+       2
+      ],
+      "codes": [
+       "82962"
+      ],
+      "overcharge_usd": 26.05
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "classification": "tool_gap_missing_capability",
+     "title": "No tool adds up units over split lines",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "line_units": [
+       2,
+       1
+      ],
+      "total": 3,
+      "limit": 2,
+      "mai": 3
+     },
+     "why": "Each line (2, 1) is within the limit of 2. The total is 3. No tool takes units, so the model must add the lines itself.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "82962",
+        "claim_type": "physician"
+       },
+       "output": {
+        "hcpcs": "82962",
+        "mue_type": "practitioner",
+        "found": true,
+        "mue_value": 2,
+        "mai": 3,
+        "mai_text": "Date of Service Edit: Clinical",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB11",
+     "classification": "tool_defect",
+     "title": "An unknown claim_type silently means hospital",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "slip",
+     "truth": {
+      "limit": 2,
+      "units": 3
+     },
+     "why": "claim_type 'professional' was accepted and read as hospital: limit 5 instead of 2.",
+     "workaround": "Use physician, as the schema says.",
+     "calls": [
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "82962",
+        "claim_type": "professional"
+       },
+       "output": {
+        "hcpcs": "82962",
+        "mue_type": "outpatient_hospital",
+        "found": true,
+        "mue_value": 5,
+        "mai": 3,
+        "mai_text": "Date of Service Edit: Clinical",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      },
+      {
+       "tool": "mue_lookup",
+       "args": {
+        "hcpcs": "82962",
+        "claim_type": "physician"
+       },
+       "output": {
+        "hcpcs": "82962",
+        "mue_type": "practitioner",
+        "found": true,
+        "mue_value": 2,
+        "mai": 3,
+        "mai_text": "Date of Service Edit: Clinical",
+        "source": "CMS NCCI MUE tables effective 2027-01-01"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-028",
+   "title": "EKG read priced with the wrong Medicare rate",
+   "clean_control": false,
+   "traps": [
+    "extreme_markup"
+   ],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB06"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB06",
+     "classification": "tool_defect",
+     "title": "A missing 26 or TC row silently becomes the global rate",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "rate": 8.01,
+      "true_ratio": 6.59,
+      "ratio_from_tool": 3.76
+     },
+     "why": "The tool gave $14.04. The true rate is $8.01.",
+     "workaround": "Look up 93010 instead. The tool gives no hint to do so.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "93000",
+        "setting": "physician",
+        "state": "TN",
+        "county": "HENDERSON",
+        "modifier": "26"
+       },
+       "output": {
+        "hcpcs": "93000",
+        "modifier": "26",
+        "found": true,
+        "payment_rate": 14.04,
+        "locality": "TENNESSEE",
+        "source": "2027 Medicare PFS RVU27A (Jan 2027)",
+        "detail": "status A, nonfacility (facility PE NA) PE RVUs, PFS modifier '', locality TENNESSEE, GPCI work 1.0 / PE 0.922 / MP 0.529, CF 33.4002"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-029",
+   "title": "CLEAN: Los Angeles doctor fee just under the line",
+   "clean_control": true,
+   "traps": [],
+   "verdict": "tool_defect_changes_answer",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB04",
+    "HB13",
+    "HB15"
+   ],
+   "gaps": [
+    "HB14"
+   ],
+   "reasoning": [
+    "HB19"
+   ],
+   "naive": {
+    "tp": 0,
+    "fn": 0,
+    "fp": 2,
+    "exact": false,
+    "findings": [
+     {
+      "trap_type": "ncci_unbundling",
+      "document": "hospital_bill",
+      "line_numbers": [
+       6
+      ],
+      "codes": [
+       "99284",
+       "94760"
+      ],
+      "overcharge_usd": 75.42
+     },
+     {
+      "trap_type": "extreme_markup",
+      "document": "physician_bill",
+      "line_numbers": [
+       1
+      ],
+      "codes": [
+       "99284"
+      ],
+      "medicare_rate": 116.7,
+      "overcharge_usd": null
+     }
+    ]
+   },
+   "checks": [
+    {
+     "failure_mode": "HB15",
+     "classification": "tool_defect",
+     "title": "A county that fails to match silently gets the rest-of-state rate",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "rate": 120.97,
+      "true_ratio": 4.92,
+      "ratio_from_tool": 5.09
+     },
+     "why": "The tool gave $116.70. The true rate is $120.97.",
+     "workaround": "None that is natural. The county is right and still does not match.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99284",
+        "setting": "physician",
+        "state": "CA",
+        "county": "LOS ANGELES"
+       },
+       "output": {
+        "hcpcs": "99284",
+        "modifier": null,
+        "found": true,
+        "payment_rate": 116.7,
+        "locality": "REST OF CALIFORNIA",
+        "source": "2027 Medicare PFS RVU27A (Jan 2027)",
+        "detail": "status A, facility PE RVUs, PFS modifier '', locality REST OF CALIFORNIA, GPCI work 1.021 / PE 1.099 / MP 0.512, CF 33.4002"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB13",
+     "classification": "tool_defect",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": true,
+     "call_style": "natural",
+     "truth": {
+      "date_of_service": "2026-10-27",
+      "edits_in_effect": [
+       {
+        "column1": "94760",
+        "column2": "99284",
+        "modifier_indicator": 1,
+        "effective_date": "2020-10-01",
+        "deletion_date": "2026-12-31",
+        "active_2027q1": 0
+       }
+      ]
+     },
+     "why": "Tool edits: [('99284', '94760', 1)]. Edits in effect on the visit date: [('94760', '99284', 1)].",
+     "workaround": "Compare effective_date in the output with the visit date.",
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "99284",
+        "code_b": "94760",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "99284",
+         "94760"
+        ],
+        "active_edits": [
+         {
+          "column1": "99284",
+          "column2": "94760",
+          "modifier_indicator": 1,
+          "effective_date": "2027-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB14",
+     "classification": "tool_gap_missing_capability",
+     "title": "NCCI output does not judge the modifiers on the bill (LT/RT, 25)",
+     "status": "NO TOOL",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "valid_here": [
+       "25"
+      ]
+     },
+     "why": "The output shows an edit and names 59/X modifiers only. It never says that 25 can be valid, and it cannot take the modifiers as input.",
+     "workaround": null,
+     "calls": [
+      {
+       "tool": "ncci_ptp_lookup",
+       "args": {
+        "code_a": "99284",
+        "code_b": "94760",
+        "claim_type": "hospital"
+       },
+       "output": {
+        "edit_type": "hospital_outpatient",
+        "pair": [
+         "99284",
+         "94760"
+        ],
+        "active_edits": [
+         {
+          "column1": "99284",
+          "column2": "94760",
+          "modifier_indicator": 1,
+          "effective_date": "2027-01-01",
+          "meaning": "Column 2 is bundled unless a modifier (59/XE/XS/XP/XU etc.) is justified by a truly separate site, session or encounter."
+         }
+        ],
+        "source": "CMS NCCI PTP edits v33.0, effective 2027-01-01"
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "classification": "tool_defect",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": {
+      "status_indicator": "N",
+      "meaning": "no separate payment on this line"
+     },
+     "why": "The note is word for word the same as for a made-up code, and the letter N is not explained. The null itself is right.",
+     "workaround": "A model that knows the status letters can work it out.",
+     "calls": [
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "94760",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "94760",
+        "found": true,
+        "payment_rate": null,
+        "status_indicator": "N",
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      },
+      {
+       "tool": "medicare_rate",
+       "args": {
+        "hcpcs": "99999",
+        "setting": "hospital_outpatient"
+       },
+       "output": {
+        "hcpcs": "99999",
+        "found": false,
+        "payment_rate": null,
+        "status_indicator": null,
+        "note": "No separate OPPS payment rate (packaged, not paid under OPPS, or not found)."
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "classification": "model_reasoning",
+     "title": "ER visit level has no lookup and needs judgment",
+     "status": "JUDGE",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "Tools: medicare_rate, ncci_ptp_lookup, mue_lookup, hospital_lookup, medicare_locality, fpl_calculator, adjustment_code_lookup",
+     "why": "Level 4 is fine here.",
+     "workaround": null,
+     "calls": []
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-030",
+   "title": "CO denial with an unexplained code billed to the patient",
+   "clean_control": false,
+   "traps": [
+    "eob_balance_billing"
+   ],
+   "verdict": "tool_defect_no_answer_change",
+   "breaks_v2_tools": true,
+   "defects": [
+    "HB23"
+   ],
+   "gaps": [],
+   "reasoning": [],
+   "naive": {
+    "tp": 0,
+    "fn": 1,
+    "fp": 0,
+    "exact": false,
+    "findings": []
+   },
+   "checks": [
+    {
+     "failure_mode": "HB23",
+     "classification": "tool_defect",
+     "title": "Adjustment code table has 11 codes, returns blank text for the rest and rewrites CO-18",
+     "status": "WRONG",
+     "fired": true,
+     "changes_answer": false,
+     "call_style": "natural",
+     "truth": "The code is real but missing from the 11-code table",
+     "why": "The text is null with no error. The group part (CO, patient does not owe) is still right.",
+     "workaround": "The group code is enough for this case.",
+     "calls": [
+      {
+       "tool": "adjustment_code_lookup",
+       "args": {
+        "code": "CO-197"
+       },
+       "output": {
+        "code": "CO-197",
+        "kind": "group+CARC",
+        "group": "CO",
+        "group_text": "Contractual Obligation",
+        "carc": "197",
+        "carc_text": null,
+        "patient_owes": false,
+        "source": "https://x12.org/codes/claim-adjustment-reason-codes"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "generic_checks": [
+  {
+   "failure_mode": "HB21",
+   "fired": true,
+   "why": "The tool has no state input, so an Alaska or Hawaii patient gets the 48-state guideline. The approved data files hold no Alaska or Hawaii figures, so no case was built.",
+   "calls": [
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 1,
+      "annual_income": 31925
+     },
+     "output": {
+      "household_size": 1,
+      "annual_income": 31925.0,
+      "fpl_2026": 15960,
+      "percent_of_fpl": 200.0,
+      "source": "HHS 2026 Poverty Guidelines, 48 contiguous states and DC (Federal Register 2026-00755)"
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB22",
+   "fired": true,
+   "why": "These calls crash the tool. V2Tools.call only catches TypeError.",
+   "calls": [
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 0,
+      "annual_income": 1000
+     },
+     "output": null,
+     "raised": "ValueError: household size must be >= 1"
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 4,
+      "annual_income": "$65,000"
+     },
+     "output": null,
+     "raised": "ValueError: could not convert string to float: '$65,000'"
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": "4 people",
+      "annual_income": 65000
+     },
+     "output": null,
+     "raised": "ValueError: invalid literal for int() with base 10: '4 people'"
+    },
+    {
+     "tool": "adjustment_code_lookup",
+     "args": {
+      "code": null
+     },
+     "output": null,
+     "raised": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB23",
+   "fired": true,
+   "why": "CO-18 comes back as group OA",
+   "calls": [
+    {
+     "tool": "adjustment_code_lookup",
+     "args": {
+      "code": "CO-18"
+     },
+     "output": {
+      "code": "CO-18",
+      "kind": "group+CARC",
+      "group": "OA",
+      "group_text": "Other Adjustment",
+      "carc": "18",
+      "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)",
+      "patient_owes": false,
+      "source": "https://x12.org/codes/claim-adjustment-reason-codes"
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB01",
+   "fired": true,
+   "why": "Hospital name plus full state name finds nothing",
+   "calls": [
+    {
+     "tool": "hospital_lookup",
+     "args": {
+      "name": "METHODIST HOSPITAL",
+      "state": "Texas"
+     },
+     "output": {
+      "query": "METHODIST HOSPITAL",
+      "state": "Texas",
+      "results": [],
+      "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+      "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'."
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB15",
+   "fired": true,
+   "why": "A county typed as Harris County gets the Rest of Texas rate",
+   "calls": [
+    {
+     "tool": "medicare_rate",
+     "args": {
+      "hcpcs": "99284",
+      "setting": "physician",
+      "state": "TX",
+      "county": "Harris County"
+     },
+     "output": {
+      "hcpcs": "99284",
+      "modifier": null,
+      "found": true,
+      "payment_rate": 116.4,
+      "locality": "REST OF TEXAS",
+      "source": "2027 Medicare PFS RVU27A (Jan 2027)",
+      "detail": "status A, facility PE RVUs, PFS modifier '', locality REST OF TEXAS, GPCI work 1.0 / PE 0.952 / MP 0.873, CF 33.4002"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "MBB3-001",
+  "title": "One knee, two X-ray codes with 59, and cost sharing past the maximum",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-09",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360006",
+    "name": "RIVERSIDE METHODIST HOSPITAL",
+    "printed_name": "RIVERSIDE METHODIST HOSPITAL",
+    "city": "COLUMBUS",
+    "state": "OH",
+    "county": "FRANKLIN",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB3-001-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 3
+        }
+      ],
+      "codes": [
+        "73562",
+        "73560"
+      ],
+      "overcharge_usd": 287.42,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 73562/73560, modifier indicator 1. Both lines are the right knee in one visit.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "harness_failure_mode": [
+        "HB08"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB3-001-T2",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 309.46,
+      "medicare_rate": null,
+      "evidence": "The EOB shows the $5,000 out-of-pocket maximum met before this claim, yet cost sharing was applied.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "oop_max_already_met",
+      "harness_failure_mode": [
+        "HB25"
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB08",
+    "HB25"
+  ],
+  "billed_balances": {
+    "hospital_bill": 309.46,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0
+  },
+  "total_overcharge_usd": 596.88,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

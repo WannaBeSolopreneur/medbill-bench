@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378"
+   ],
+   "overcharge_usd": 3419.03,
+   "explanation": "45378 is an NCCI PTP pair with 45385 (Indicator 0). Modifier 59 cannot bypass this edit."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2239.66,
+  "physician_bill": null
+ }
+}

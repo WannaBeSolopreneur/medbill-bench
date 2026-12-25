@@ -1,0 +1,78 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "codes": [
+    "36415",
+    "85025",
+    "71046",
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital bill shows a total of $2,127.28, but there is no EOB provided. Therefore, it is impossible to determine if there is an eob_balance_billing issue."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1",
+    "2"
+   ],
+   "codes": [
+    "99284",
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill shows a total of $671.56, but there is no EOB provided. Therefore, it is impossible to determine if there is an eob_balance_billing issue."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    "1"
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient states they were in the ER for about 3 hours with chest tightness and a fever. A 99284 level ER visit is appropriate for these symptoms and the length of stay."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    "03"
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 332.51,
+   "medicare_rate": null,
+   "explanation": "The chest X-ray (71046) is also billed by the physician. The hospital bill should not include this service."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2127.28,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit (CMS lists Spotsylvania Regional Medical Center as a 501(r) organization). Assuming the patient's income is within the hospital's financial assistance limits (free care at or below 200% FPL), the patient may be eligible for charity care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1794.77,
+  "physician_bill": 237.84
+ }
+}

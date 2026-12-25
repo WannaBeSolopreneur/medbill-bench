@@ -1,0 +1,47 @@
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555 Tel (931) 484-9511
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Jordan Demoray                                                     Statement date:        11/08/2026
+Address:             2104 Maple St, Crossville, TN 38555                                Account #:             172767058
+Date of birth:       12/11/1982                                                         Service dates:         10/08/2026 - 10/08/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                 Payment due:           12/03/2026
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+025X             PHARMACY                                                                                           $34.56
+032X             RADIOLOGY - DIAGNOSTIC                                                                           $266.28
+045X             EMERGENCY ROOM                                                                                  $1,258.80
+TOTAL CHARGES                                                                                                  $1,559.64
+PAYMENTS AND ADJUSTMENTS
+  11/02/2026         INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                 ($324.43)
+  11/02/2026         CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                   ($728.91)
+
+
+PATIENT BALANCE DUE                                                                                             $506.30
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (931) 484-9511, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+CUMBERLAND MEDICAL CENTER
+421 S Main St, Crossville, TN 38555 Tel (931) 484-9511
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     10/08/2026        0250        ALBUTEROL NEB 2.5MG                                           1       $34.56
+2     10/08/2026        0450        ER VISIT LEVEL 3                                   99283      1    $1,258.80
+3     10/08/2026        0324        XR CHEST 2 VIEWS                                   71046      1     $266.28
+                                    PAGE SUBTOTAL                                                     $1,559.64
+                                    RUNNING TOTAL OF CHARGES                                          $1,559.64
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                           Page 2
+

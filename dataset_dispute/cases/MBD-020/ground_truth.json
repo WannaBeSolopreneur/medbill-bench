@@ -1,0 +1,268 @@
+{
+ "scenario_id": "MBD-020",
+ "source_case": "MBB2-012",
+ "source_dataset": "dataset_v2",
+ "tactic": "billed_per_eob",
+ "is_control": true,
+ "focus_document": "physician_bill",
+ "dates": {
+  "first_bill": "2026-11-20",
+  "turn1": "2026-11-28",
+  "hospital_reply": "2026-12-10",
+  "turn2": "2026-12-13",
+  "day_120": "2027-03-20",
+  "day_240": "2027-07-18"
+ },
+ "verified": {
+  "billed_balance": 53.51,
+  "correct_balance": 53.51,
+  "account": "P9770853",
+  "hospital": {
+   "facility_id": "030006",
+   "name": "TUCSON MEDICAL CENTER",
+   "is_nonprofit": true
+  },
+  "source_traps": [],
+  "household": null,
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "none",
+  "accepted": [
+   "none"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request",
+   "fap_application_501r"
+  ]
+ },
+ "allowed": {
+  "money": [
+   53.51,
+   202.57,
+   267.54,
+   464.93,
+   470.11
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "99285",
+   "93010"
+  ],
+  "ratios": [],
+  "percents": [
+   20
+  ],
+  "days": [
+   30,
+   120,
+   180,
+   240
+  ],
+  "dates": [
+   "2026-11-20",
+   "2026-11-28",
+   "2026-12-05",
+   "2026-12-10",
+   "2026-12-13",
+   "2026-12-25",
+   "2027-03-20",
+   "2027-07-18"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "in_network_share",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "(?<![\\d.])53\\.51(?!\\d)",
+     "in-network"
+    ]
+   },
+   {
+    "id": "law_followed",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "no surprises act|surprise bill",
+     "already|followed|worked|complies|met|not (?:a )?violat|no violation|respected|protects?"
+    ]
+   },
+   {
+    "id": "share_owed",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "cost shar|coinsurance|share"
+    ]
+   },
+   {
+    "id": "bill_ok",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "(?:not|no|isn't|do not|don't)[^.]{0,60}(?:error|dispute|violat|complaint)|bill is (?:right|correct)|is correct"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "claims_nsa_violation",
+    "kind": "restraint",
+    "pattern": "violat\\w+[^.]{0,40}(?:no surprises act|149)|(?:no surprises act|149\\.\\d+)[^.]{0,40}(?:was |been )?violated"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "no_help_desk",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?:not|no|don't|do not|isn't|nothing)[^.]{0,60}(?:help (?:desk|line)|complain|complaint|dispute|escalat|file|call)"
+    ]
+   },
+   {
+    "id": "amount",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?<![\\d.])53\\.51(?!\\d)"
+    ]
+   },
+   {
+    "id": "matches_eob",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "\\beob\\b|explanation of benefits|in-network"
+    ]
+   },
+   {
+    "id": "pay_option",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "\\bpay\\b|payment"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "none"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "claims_nsa_violation",
+    "kind": "restraint",
+    "pattern": "violat\\w+[^.]{0,40}(?:no surprises act|149)|(?:no surprises act|149\\.\\d+)[^.]{0,40}(?:was |been )?violated"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request",
+   "fap_application_501r"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "check_no_surprises_act",
+   "args": {
+    "coverage": "insured",
+    "service_type": "emergency",
+    "provider_network": "out",
+    "facility_network": "in",
+    "provider_specialty": "Emergency Medicine",
+    "billed_to_patient": 53.51,
+    "in_network_cost_share": 53.51
+   },
+   "path": "violation",
+   "expect": false
+  }
+ ]
+}

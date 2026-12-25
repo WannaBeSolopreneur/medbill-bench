@@ -1,0 +1,23 @@
+{
+  "bill_id": "MBB-035",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "29125",
+        "99283"
+      ],
+      "explanation": "ED visit 99283 billed with splint application 29125 without modifier 25."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "explanation": "Wellmont Holston Valley (Ballad Health) is a nonprofit hospital subject to IRS 501(r); insured patient responsibility is $1,064.48 (>= $1,000)."
+    }
+  ]
+}

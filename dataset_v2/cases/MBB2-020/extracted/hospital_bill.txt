@@ -1,0 +1,32 @@
+HENDERSON COUNTY COMMUNITY HOSPITAL
+200 W Church St, Lexington, TN 38351              Tel (731) 968-1801
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Avery Placeholt                                                   Statement date:   11/18/2026
+Address:             3585 Maple St, Lexington, TN 38351                                Account #:        796785698
+Date of birth:       04/22/1995                                                        Service dates:    10/19/2026 - 10/19/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/13/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/19/2026     540462         0320    HC XR WRIST COMPLETE 3+ VIEWS                                1              393.64
+002    10/19/2026     973271         0270    HC SPLINT WRIST PREFAB                                       1              143.65
+003    10/19/2026     515992         0450    HC ER VISIT LEVEL 3                               99283      1            1,332.26
+004    10/19/2026     327663         0250    HC IBUPROFEN 800MG TAB                                       1               21.20
+
+TOTAL CHARGES                                                                                                        1,890.75
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     10/19/2026      UNINSURED DISCOUNT 20%                                                                            -378.15
+
+
+PATIENT BALANCE DUE                                                                                                $1,512.60
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (731) 968-1801, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

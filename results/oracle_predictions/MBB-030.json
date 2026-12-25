@@ -1,0 +1,49 @@
+{
+  "bill_id": "MBB-030",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 264.0,
+      "explanation": "Code 93000 is billed for 5 units on 2027-02-10, above the 2027 Q1 NCCI MUE limit of 3 units (practitioner table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, practitioner table",
+      "total_units": 5.0,
+      "mue_limit": 3,
+      "service_date": "2027-02-10",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "93000"
+      ],
+      "expected_medicare_rate": 14.04,
+      "billed_amount": 660.0,
+      "estimated_overcharge": 589.8,
+      "explanation": "Line 3 bills $660.00 for 5 unit(s) of 93000, which is $132.00 per unit. The Medicare allowed amount is $14.04 per unit (2027 Medicare PFS RVU27A (Jan 2027)), so the charge is 9.40x Medicare.",
+      "rule_reference": "2027 Medicare PFS RVU27A (Jan 2027), status A, nonfacility PE RVUs, PFS modifier '', locality TENNESSEE, GPCI work 1.0 / PE 0.922 / MP 0.529, CF 33.4002",
+      "billed_per_unit": 132.0,
+      "markup_multiple": 9.4,
+      "medicare_rate_source": "2027 Medicare PFS RVU27A (Jan 2027)",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "extreme_markup",
+    "mue_violation"
+  ],
+  "total_estimated_overcharge": 853.8
+}

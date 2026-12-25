@@ -1,0 +1,503 @@
+{
+ "payload": {
+  "case_id": "MBB2-028",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Sawyer Testwood",
+   "dob": "10/17/1994",
+   "address": "1953 Oak St, Tucson, AZ 85712",
+   "member_id": "ZR004270271",
+   "group": "642772"
+  },
+  "account": "941753072",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "67-6886067",
+  "hospital_npi": "1504121762",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-27",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 21.43,
+     "amount": 85.72,
+     "show_code": false,
+     "cdm": "574689"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-27",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 167.62,
+     "amount": 167.62,
+     "show_code": false,
+     "cdm": "837705"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-27",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 38.49,
+     "amount": 38.49,
+     "show_code": false,
+     "cdm": "468161"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-27",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 973.68,
+     "amount": 973.68,
+     "show_code": false,
+     "cdm": "687858"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-27",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1234.27,
+     "amount": 1234.27,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-27",
+     "rev": "0258",
+     "code": "J7030",
+     "mods": [],
+     "desc": "NORMAL SALINE 1000ML",
+     "units": 1,
+     "unit_price": 78.15,
+     "amount": 78.15,
+     "show_code": false,
+     "cdm": "801852"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-27",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 21.43,
+     "amount": 85.72,
+     "show_code": false,
+     "cdm": "574689"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-20",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": -1066.24
+    },
+    {
+     "date": "2026-11-20",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -1478.94
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-26",
+   "due_date": "2026-12-21",
+   "show_fap_line": true,
+   "from": "2026-10-27",
+   "through": "2026-10-27",
+   "total_charges": 2663.65,
+   "balance": 118.47
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "TUCSON MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "55572282781",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-27",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 85.72,
+       "discount": 56.58,
+       "allowed": 29.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.91,
+       "plan_paid": 26.23,
+       "you_owe": 2.91,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-27",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 167.62,
+       "discount": 110.63,
+       "allowed": 56.99,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.7,
+       "plan_paid": 51.29,
+       "you_owe": 5.7,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-27",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 38.49,
+       "discount": 25.4,
+       "allowed": 13.09,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1.31,
+       "plan_paid": 11.78,
+       "you_owe": 1.31,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-27",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 973.68,
+       "discount": 625.98,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 34.77,
+       "plan_paid": 312.93,
+       "you_owe": 34.77,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-27",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1234.27,
+       "discount": 552.19,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 68.21,
+       "plan_paid": 613.87,
+       "you_owe": 68.21,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-27",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 78.15,
+       "discount": 51.58,
+       "allowed": 26.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.66,
+       "plan_paid": 23.91,
+       "you_owe": 2.66,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-27",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 85.72,
+       "discount": 56.58,
+       "allowed": 29.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.91,
+       "plan_paid": 26.23,
+       "you_owe": 2.91,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 4000.0,
+      "oop_met": 7000.0
+     },
+     "ytd_after": {
+      "ded_met": 4000.0,
+      "oop_met": 7000.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2663.65,
+     "total_discount": 1478.94,
+     "total_allowed": 1184.71,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 118.47,
+     "total_plan_paid": 1066.24,
+     "total_you_owe": 118.47,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-27",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 85.72,
+       "discount": 56.58,
+       "allowed": 29.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 29.14,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-27",
+       "code": "80048",
+       "rev": "0301",
+       "desc": "BASIC METABOLIC PNL",
+       "billed": 167.62,
+       "discount": 110.63,
+       "allowed": 56.99,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 56.99,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-27",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 38.49,
+       "discount": 25.4,
+       "allowed": 13.09,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 13.09,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-27",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 973.68,
+       "discount": 625.98,
+       "allowed": 347.7,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 347.7,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-27",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1234.27,
+       "discount": 552.19,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 682.08,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-27",
+       "code": "J7030",
+       "rev": "0258",
+       "desc": "NORMAL SALINE 1000ML",
+       "billed": 78.15,
+       "discount": 51.58,
+       "allowed": 26.57,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 26.57,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-27",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 85.72,
+       "discount": 56.58,
+       "allowed": 29.14,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 29.14,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 0.0,
+     "correct_plan_paid": 1184.71,
+     "processed": "2026-11-17"
+    }
+   ],
+   "processed": "2026-11-17",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Sawyer Testwood",
+    "dob": "10/17/1994",
+    "address": "1953 Oak St, Tucson, AZ 85712",
+    "member_id": "ZR004270271",
+    "group": "642772"
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-019",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "87880"
+   ],
+   "overcharge_usd": 67.17,
+   "medicare_rate": null,
+   "explanation": "Rapid strep A test (87880) was billed as 3 units on one date. The outpatient-hospital MUE is 2, so 1 unit is excess at $67.17 per unit. The patient describes a single throat swab."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The ER physician billed level 5 (99285) for an earache and fever handled with an exam, a throat swab, and oral amoxicillin and ibuprofen, with discharge in about an hour. This supports low to moderate complexity (about 99283), and the hospital itself billed level 3."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 261.36,
+  "physician_bill": null
+ }
+}

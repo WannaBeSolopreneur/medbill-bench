@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110",
+    "74.24"
+   ],
+   "overcharge_usd": 1416.25,
+   "explanation": "The provider is out-of-network for an emergency visit at an in-network facility. Under the No Surprises Act, the patient is only responsible for in-network cost sharing. The EOB incorrectly calculates out-of-network responsibility (50% coinsurance + balance billing) instead of in-network responsibility (30% coinsurance), and the hospital bill reflects this incorrect amount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

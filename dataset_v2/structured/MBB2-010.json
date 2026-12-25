@@ -1,0 +1,403 @@
+{
+ "payload": {
+  "case_id": "MBB2-010",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Demoray",
+   "dob": "12/11/1982",
+   "address": "2104 Maple St, Crossville, TN 38555",
+   "member_id": "MB342397499",
+   "group": "614052"
+  },
+  "account": "172767058",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "63-3683694",
+  "hospital_npi": "1832050878",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-08",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "ALBUTEROL NEB 2.5MG",
+     "units": 1,
+     "unit_price": 34.56,
+     "amount": 34.56,
+     "show_code": false,
+     "cdm": "321249"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-08",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 1258.8,
+     "amount": 1258.8,
+     "show_code": true,
+     "cdm": "515992"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-08",
+     "rev": "0324",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 266.28,
+     "amount": 266.28,
+     "show_code": true,
+     "cdm": "514377"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-02",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -324.43
+    },
+    {
+     "date": "2026-11-02",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -728.91
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-08",
+   "due_date": "2026-12-03",
+   "show_fap_line": true,
+   "from": "2026-10-08",
+   "through": "2026-10-08",
+   "total_charges": 1559.64,
+   "balance": 506.3
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Valley Radiology Consultants",
+   "specialty": "radiology",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1664614292",
+   "tin": "25-1984458",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-08",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 82.56,
+     "amount": 82.56,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-02",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -46.77
+    },
+    {
+     "date": "2026-11-02",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -24.1
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-05",
+   "address": "138 Medical Pkwy Ste 164, Crossville, TN 38555",
+   "account": "P8767502",
+   "total_charges": 82.56,
+   "balance": 11.69
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "35823853030",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": null,
+       "rev": "0250",
+       "desc": "ALBUTEROL NEB 2.5MG",
+       "billed": 34.56,
+       "discount": 22.81,
+       "allowed": 11.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.35,
+       "plan_paid": 9.4,
+       "you_owe": 2.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1258.8,
+       "discount": 728.91,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-08",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 266.28,
+       "discount": 97.35,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 2900.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3286.14
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1559.64,
+     "total_discount": 849.07,
+     "total_allowed": 710.57,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 350.0,
+     "total_coinsurance": 36.14,
+     "total_plan_paid": 324.43,
+     "total_you_owe": 386.14,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": null,
+       "rev": "0250",
+       "desc": "ALBUTEROL NEB 2.5MG",
+       "billed": 34.56,
+       "discount": 22.81,
+       "allowed": 11.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.35,
+       "plan_paid": 9.4,
+       "you_owe": 2.35,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-08",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 1258.8,
+       "discount": 728.91,
+       "allowed": 529.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 179.89,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-08",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 266.28,
+       "discount": 97.35,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 33.79,
+       "plan_paid": 135.14,
+       "you_owe": 33.79,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 386.14,
+     "correct_plan_paid": 324.43,
+     "processed": "2026-10-30"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Valley Radiology Consultants",
+     "network": "In-network",
+     "claim_no": "71619985073",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "71046",
+       "rev": null,
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 82.56,
+       "discount": 24.1,
+       "allowed": 58.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.69,
+       "plan_paid": 46.77,
+       "you_owe": 11.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3286.14
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3297.83
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 82.56,
+     "total_discount": 24.1,
+     "total_allowed": 58.46,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 11.69,
+     "total_plan_paid": 46.77,
+     "total_you_owe": 11.69,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-08",
+       "code": "71046",
+       "rev": null,
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 82.56,
+       "discount": 24.1,
+       "allowed": 58.46,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 11.69,
+       "plan_paid": 46.77,
+       "you_owe": 11.69,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 11.69,
+     "correct_plan_paid": 46.77,
+     "processed": "2026-10-30"
+    }
+   ],
+   "processed": "2026-10-30",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Jordan Demoray",
+    "dob": "12/11/1982",
+    "address": "2104 Maple St, Crossville, TN 38555",
+    "member_id": "MB342397499",
+    "group": "614052"
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-012",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "extreme_markup"
+  ],
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 106.81,
+      "billed_amount": 920.0,
+      "estimated_overcharge": 813.19,
+      "explanation": "Line 3 bills $920.00 for 1 unit(s) of 70450, which is $920.00 per unit. The Medicare allowed amount is $106.81 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 8.61x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator Q3, APC 5522",
+      "markup_multiple": 8.61
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

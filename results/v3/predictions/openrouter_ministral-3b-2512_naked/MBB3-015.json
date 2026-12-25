@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB3-015",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    8
+   ],
+   "codes": [
+    "99285-25"
+   ],
+   "overcharge_usd": 1945.88,
+   "explanation": "ER visit level 5 (99285) billed with modifier -25 (observation status) is incorrect for an ER visit; should be 99285 without modifier."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "70498"
+   ],
+   "overcharge_usd": 284.32,
+   "explanation": "Billed charge (624.80) exceeds allowed amount (340.48) by contractual adjustment (CO-45), but the EOB shows the patient owes the full allowed amount (340.48) after deductible/coinsurance. The hospital bill\u2019s charge (624.80) is not reconciled with the EOB\u2019s allowed amount."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "insurer_eob",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "70496"
+   ],
+   "overcharge_usd": 256.29,
+   "explanation": "Billed charge (596.77) exceeds allowed amount (340.48) by contractual adjustment (CO-45), but the EOB shows the patient owes the full allowed amount (340.48) after deductible/coinsurance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,27 @@
+Emergency Physicians of Lexington PLLC
+969 Medical Pkwy Ste 366, Lexington, TN 38351 TIN 23-5083610 NPI 1642668974
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             SELF-PAY                           2 PATIENT                             Drew Specimen
+3 DOB                     04/06/1980                         11c PLAN                              SELF-PAY / UNINSURED
+32 SERVICE FACILITY       HENDERSON COUNTY COMMUNITY HOSPITAL33 BILLING PROVIDER                   Emergency Physicians of Lexington PLLC
+SPECIALTY                 Emergency Medicine                 26 PATIENT ACCT                       P5589602
+STATEMENT DATE            11/20/2026                         29 PAYMENTS                           See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
+
+1       10/25/2026       23      99283-25           ER VISIT LEVEL 3                                  1     8974              $234.86
+2       10/25/2026       23      93000-26           EKG READ                                          1     8974               $52.81
+
+28 TOTAL CHARGE                                                                                                             $287.67
+
+
+AMOUNT YOU OWE                                                                                                            $287.67
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                 Page 1
+

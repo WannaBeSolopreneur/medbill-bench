@@ -1,0 +1,43 @@
+# CMS source data and the derived SQLite database.
+# AMA owns CPT descriptive text and the CMS clickwrap bars redistribution, so the
+# database is rebuilt locally with scripts/build_cms_db.py from data/manifest.json.
+data/cms_reference*.db
+data/*.db
+data/raw/
+*.sqlite
+*.sqlite3
+
+# Local model weights
+models/
+*.gguf
+
+# Scratch and debug output
+scratch_v2/
+scratch_v3/
+scratch_v3_fix/
+scratch*/
+*.bak*
+*.log
+results/**/run_logs/
+results/**/logs/
+results/openrouter_raw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Saved CMS manual copy (contains HCPCS/CPT descriptor tables)
+data/raw_v3fix/cms_manual_ch4/

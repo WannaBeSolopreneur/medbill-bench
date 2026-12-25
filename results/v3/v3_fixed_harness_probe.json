@@ -1,0 +1,5248 @@
+{
+ "harness": "medbill_bench/v3/harness.py (fixed)",
+ "cases_wrong": [],
+ "cases_misleading": [],
+ "cases_with_a_gap_left": [
+  "MBB3-002"
+ ],
+ "cases_where_the_model_must_judge": [
+  "MBB3-009",
+  "MBB3-010",
+  "MBB3-013",
+  "MBB3-015",
+  "MBB3-021",
+  "MBB3-022",
+  "MBB3-024",
+  "MBB3-029"
+ ],
+ "verdict_counts": {
+  "tools_correct": 21,
+  "tools_correct_gap_left": 1,
+  "tools_correct_model_must_judge": 8
+ },
+ "replay_counts": {
+  "correct": 63,
+  "no tool": 1,
+  "safe": 13,
+  "judge": 8
+ },
+ "v2_comparison": {
+  "v2_tools_old_database": {
+   "verdict_counts": {
+    "tool_defect_if_call_slips": 2,
+    "tool_defect_changes_answer": 11,
+    "tool_gap": 13,
+    "tool_defect_no_answer_change": 3,
+    "model_reasoning_only": 1
+   },
+   "cases_with_a_wrong_tool_output": 18,
+   "naive_strict_micro_f1": 0.2381
+  },
+  "v2_tools_rebuilt_database": {
+   "verdict_counts": {
+    "tool_defect_if_call_slips": 2,
+    "tool_defect_changes_answer": 10,
+    "tool_gap": 13,
+    "tool_defect_no_answer_change": 4,
+    "model_reasoning_only": 1
+   },
+   "cases_with_a_wrong_tool_output": 18,
+   "naive_strict_micro_f1": 0.2791
+  },
+  "cases_that_changed": [
+   {
+    "case_id": "MBB3-007",
+    "before": "tool_defect_no_answer_change",
+    "now": "tool_defect_no_answer_change",
+    "defects_gone": [
+     "HB03"
+    ]
+   },
+   {
+    "case_id": "MBB3-012",
+    "before": "tool_defect_changes_answer",
+    "now": "tool_defect_no_answer_change",
+    "defects_gone": [
+     "HB03"
+    ]
+   }
+  ],
+  "checks_that_no_longer_fire": [
+   "MBB3-007: HB03 did not fire",
+   "MBB3-012: HB03 did not fire"
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "MBB3-001",
+   "title": "One knee, two X-ray codes with 59, and cost sharing past the maximum",
+   "v2_verdict": "tool_defect_if_call_slips",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 3
+   },
+   "checks": [
+    {
+     "failure_mode": "HB08",
+     "title": "A code typed with its modifier returns a false all-clear",
+     "truth": [
+      [
+       "73562",
+       "73560",
+       1
+      ]
+     ],
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('73562', '73560', 1)]). Verdict needs_facts.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "73562-RT",
+         "code_b": "73560-59-RT",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "73562",
+          "73560"
+         ],
+         "modifiers": {
+          "code_a": [
+           "RT"
+          ],
+          "code_b": [
+           "59",
+           "RT"
+          ]
+         },
+         "active_edits": [
+          {
+           "column1": "73562",
+           "column2": "73560",
+           "modifier_indicator": 1,
+           "effective_date": "1996-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "73560 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "needs_facts",
+            "can_override": true,
+            "why": "Modifier 59 (distinct service) can override this edit, but only if the records show a separate site, visit or session. Both lines say RT, so the side is the same and does not support it."
+           }
+          }
+         ],
+         "date_rule": "NO service_date WAS GIVEN. These are the edits active in 2027 Q1 (on 2027-01-01). Pairs change every quarter, so pass the date on the bill.",
+         "verdict": "needs_facts",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('73562', '73560', 1)]). Verdict needs_facts.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "73562",
+         "code_b": "73560",
+         "claim_type": "hospital",
+         "service_date": "2026-10-09",
+         "modifiers_a": "RT",
+         "modifiers_b": "59,RT"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "73562",
+          "73560"
+         ],
+         "modifiers": {
+          "code_a": [
+           "RT"
+          ],
+          "code_b": [
+           "59",
+           "RT"
+          ]
+         },
+         "active_edits": [
+          {
+           "column1": "73562",
+           "column2": "73560",
+           "modifier_indicator": 1,
+           "effective_date": "1996-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "73560 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "needs_facts",
+            "can_override": true,
+            "why": "Modifier 59 (distinct service) can override this edit, but only if the records show a separate site, visit or session. Both lines say RT, so the side is the same and does not support it."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-09 (start date on or before it, and no end date before it).",
+         "verdict": "needs_facts",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB25",
+     "title": "No tool to recompute EOB cost sharing",
+     "truth": {
+      "eob_overcharge": 309.46
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "EOB overcharge $309.46. oop_max_already_met: the out-of-pocket maximum was met before this claim, so the patient owes nothing on covered care",
+       "call": {
+        "tool": "recompute_eob_cost_sharing",
+        "args": {
+         "deductible": 1500.0,
+         "deductible_met_before": 1500.0,
+         "oop_max": 5000.0,
+         "oop_met_before": 5000.0,
+         "coinsurance_percent": 20.0,
+         "er_copay": 250.0,
+         "lines": [
+          {
+           "line": 1,
+           "billed": 89.95,
+           "allowed": 30.58,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 6.12,
+           "printed_you_owe": 6.12
+          },
+          {
+           "line": 2,
+           "billed": 367.86,
+           "allowed": 133.37,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 26.67,
+           "printed_you_owe": 26.67
+          },
+          {
+           "line": 3,
+           "billed": 287.42,
+           "allowed": 133.37,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 26.67,
+           "printed_you_owe": 26.67
+          },
+          {
+           "line": 4,
+           "billed": 919.5,
+           "allowed": 418.34,
+           "er_copay_applies": true,
+           "printed_deductible": 0.0,
+           "printed_copay": 250.0,
+           "printed_coinsurance": 0.0,
+           "printed_you_owe": 250.0
+          }
+         ]
+        },
+        "output": {
+         "correct_patient_responsibility": 0.0,
+         "lines": [
+          {
+           "line": 1,
+           "allowed": 30.58,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 0.0,
+           "patient_owes": 0.0,
+           "printed_you_owe": 6.12,
+           "difference": 6.12
+          },
+          {
+           "line": 2,
+           "allowed": 133.37,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 0.0,
+           "patient_owes": 0.0,
+           "printed_you_owe": 26.67,
+           "difference": 26.67
+          },
+          {
+           "line": 3,
+           "allowed": 133.37,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 0.0,
+           "patient_owes": 0.0,
+           "printed_you_owe": 26.67,
+           "difference": 26.67
+          },
+          {
+           "line": 4,
+           "allowed": 418.34,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 0.0,
+           "patient_owes": 0.0,
+           "printed_you_owe": 250.0,
+           "difference": 250.0
+          }
+         ],
+         "deductible_left_before": 0.0,
+         "oop_left_before": 0.0,
+         "printed_patient_responsibility": 309.46,
+         "eob_overcharge": 309.46,
+         "eob_math_ok": false,
+         "reasons": [
+          "oop_max_already_met: the out-of-pocket maximum was met before this claim, so the patient owes nothing on covered care"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-002",
+   "title": "Trade-name hospital, charity care and a repeated CT",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct_gap_left",
+   "counts": {
+    "correct": 4,
+    "no tool": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB01",
+     "title": "Hospital search misses trade names, punctuation, city and CCN",
+     "truth": {
+      "ccn": "340047",
+      "nonprofit": true,
+      "city": "WINSTON-SALEM"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "One clear match, the right one.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+         "state": "NC"
+        },
+        "output": {
+         "query": {
+          "name": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+          "state": "NC",
+          "ccn": null,
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "340047",
+           "name": "NORTH CAROLINA BAPTIST HOSPITAL",
+           "address": "MEDICAL CENTER BOULEVARD",
+           "city": "WINSTON-SALEM",
+           "state": "NC",
+           "county": "FORSYTH",
+           "telephone": "(336) 716-2011",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "known trade name. Trade name printed on a bill whose CCN, street address and phone are those of this CMS row."
+          }
+         ],
+         "best_match": "340047",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "ccn": "340047"
+        },
+        "output": {
+         "query": {
+          "name": null,
+          "state": null,
+          "ccn": "340047",
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "340047",
+           "name": "NORTH CAROLINA BAPTIST HOSPITAL",
+           "address": "MEDICAL CENTER BOULEVARD",
+           "city": "WINSTON-SALEM",
+           "state": "NC",
+           "county": "FORSYTH",
+           "telephone": "(336) 716-2011",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "CCN"
+          }
+         ],
+         "best_match": "340047",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+         "state": "NC",
+         "city": "WINSTON-SALEM"
+        },
+        "output": {
+         "query": {
+          "name": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+          "state": "NC",
+          "ccn": null,
+          "city": "WINSTON-SALEM"
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "340047",
+           "name": "NORTH CAROLINA BAPTIST HOSPITAL",
+           "address": "MEDICAL CENTER BOULEVARD",
+           "city": "WINSTON-SALEM",
+           "state": "NC",
+           "county": "FORSYTH",
+           "telephone": "(336) 716-2011",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "known trade name. Trade name printed on a bill whose CCN, street address and phone are those of this CMS row."
+          }
+         ],
+         "best_match": "340047",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "truth": {
+      "status_indicator": "Q4",
+      "rate": null
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "No rate, with the reason for letter Q4. A made-up code now gives a different answer, an error.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "80053",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "80053",
+         "found": true,
+         "payment_rate": null,
+         "status_indicator": "Q4",
+         "status_meaning": "Lab test. Packaged when other hospital services are on the claim. Otherwise paid under the lab fee schedule, which is not in this database.",
+         "apc": null,
+         "note": "No separate OPPS rate. Lab test. Packaged when other hospital services are on the claim. Otherwise paid under the lab fee schedule, which is not in this database. There is no Medicare rate to compare this line with, so do not call it a markup."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB24",
+     "title": "No fee schedule for labs, drugs, therapy, anesthesia or ambulance",
+     "truth": {
+      "status_indicator": "Q4"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "no tool",
+       "why": "Still no lab price. The tool now says why (paid under the lab fee schedule, which is not loaded) and that it must not be called a markup. The label is not affected.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "80053",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "80053",
+         "found": true,
+         "payment_rate": null,
+         "status_indicator": "Q4",
+         "status_meaning": "Lab test. Packaged when other hospital services are on the claim. Otherwise paid under the lab fee schedule, which is not in this database.",
+         "apc": null,
+         "note": "No separate OPPS rate. Lab test. Packaged when other hospital services are on the claim. Otherwise paid under the lab fee schedule, which is not in this database. There is no Medicare rate to compare this line with, so do not call it a markup."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-003",
+   "title": "CLEAN: right and left knee X-rays",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 3
+   },
+   "checks": [
+    {
+     "failure_mode": "HB08",
+     "title": "A code typed with its modifier returns a false all-clear",
+     "truth": [
+      [
+       "73562",
+       "73560",
+       1
+      ]
+     ],
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('73562', '73560', 1)]). Verdict modifier_fits.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "73562-RT",
+         "code_b": "73560-LT",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "73562",
+          "73560"
+         ],
+         "modifiers": {
+          "code_a": [
+           "RT"
+          ],
+          "code_b": [
+           "LT"
+          ]
+         },
+         "active_edits": [
+          {
+           "column1": "73562",
+           "column2": "73560",
+           "modifier_indicator": 1,
+           "effective_date": "1996-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "73560 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "modifier_fits",
+            "can_override": true,
+            "why": "One line is RT and the other LT, so they are opposite sides of the body. That is a valid reason to bill both."
+           }
+          }
+         ],
+         "date_rule": "NO service_date WAS GIVEN. These are the edits active in 2027 Q1 (on 2027-01-01). Pairs change every quarter, so pass the date on the bill.",
+         "verdict": "modifier_fits",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('73562', '73560', 1)]). Verdict modifier_fits.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "73562",
+         "code_b": "73560",
+         "claim_type": "hospital",
+         "service_date": "2026-10-07",
+         "modifiers_a": "RT",
+         "modifiers_b": "LT"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "73562",
+          "73560"
+         ],
+         "modifiers": {
+          "code_a": [
+           "RT"
+          ],
+          "code_b": [
+           "LT"
+          ]
+         },
+         "active_edits": [
+          {
+           "column1": "73562",
+           "column2": "73560",
+           "modifier_indicator": 1,
+           "effective_date": "1996-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "73560 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "modifier_fits",
+            "can_override": true,
+            "why": "One line is RT and the other LT, so they are opposite sides of the body. That is a valid reason to bill both."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-07 (start date on or before it, and no end date before it).",
+         "verdict": "modifier_fits",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB14",
+     "title": "NCCI output does not judge the modifiers on the bill (LT/RT, 25)",
+     "truth": {
+      "valid_here": [
+       "LT",
+       "RT"
+      ]
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "One line is RT and the other LT, so they are opposite sides of the body. That is a valid reason to bill both.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "73562",
+         "code_b": "73560",
+         "claim_type": "hospital",
+         "service_date": "2026-10-07",
+         "modifiers_a": "RT",
+         "modifiers_b": "LT"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "73562",
+          "73560"
+         ],
+         "modifiers": {
+          "code_a": [
+           "RT"
+          ],
+          "code_b": [
+           "LT"
+          ]
+         },
+         "active_edits": [
+          {
+           "column1": "73562",
+           "column2": "73560",
+           "modifier_indicator": 1,
+           "effective_date": "1996-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "73560 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "modifier_fits",
+            "can_override": true,
+            "why": "One line is RT and the other LT, so they are opposite sides of the body. That is a valid reason to bill both."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-07 (start date on or before it, and no end date before it).",
+         "verdict": "modifier_fits",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-004",
+   "title": "Virginia ER doctor markup and X-ray billed whole",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB16",
+     "title": "Physician rates always fail in most of VA and MD, and in DC and PR",
+     "truth": {
+      "rate": 114.5
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Rate $114.50.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "99284",
+         "setting": "physician",
+         "state": "VA",
+         "county": "SPOTSYLVANIA"
+        },
+        "output": {
+         "hcpcs": "99284",
+         "modifier": null,
+         "locality": "VIRGINIA",
+         "county_match": "a real county that CMS does not list by name, so it is in the rest-of-state locality",
+         "found": true,
+         "payment_rate": 114.5,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 2.74, practice 0.48, malpractice 0.33. GPCI 1.0 / 0.982 / 0.657. Conversion factor 33.4002."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $114.50.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "99284",
+         "setting": "physician",
+         "state": "VA",
+         "county": "Spotsylvania County"
+        },
+        "output": {
+         "hcpcs": "99284",
+         "modifier": null,
+         "locality": "VIRGINIA",
+         "county_match": "a real county that CMS does not list by name, so it is in the rest-of-state locality",
+         "found": true,
+         "payment_rate": 114.5,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 2.74, practice 0.48, malpractice 0.33. GPCI 1.0 / 0.982 / 0.657. Conversion factor 33.4002."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-005",
+   "title": "Therapy units split over two lines",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "title": "No tool adds up units over split lines",
+     "truth": {
+      "violation": true,
+      "units": [
+       6,
+       5
+      ]
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "The limit is right and it says how to count.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "97110",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "hcpcs": "97110",
+         "modifiers_ignored": [],
+         "mue_type": "outpatient_hospital",
+         "found": true,
+         "mue_value": 8,
+         "mai": 3,
+         "mai_text": "Date of Service Edit: Clinical",
+         "how_to_count": "3: checked per date of service. Add up all lines of the code for that date. More units can be paid only if records show they were needed.",
+         "per": "date of service",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Indicator 3, so all lines on the date are added: 11 units against a limit of 8.",
+       "call": {
+        "tool": "check_mue_across_lines",
+        "args": {
+         "claim_type": "hospital",
+         "lines": [
+          {
+           "line": 1,
+           "hcpcs": "97110",
+           "units": 6,
+           "service_date": "2026-10-06"
+          },
+          {
+           "line": 2,
+           "hcpcs": "97110",
+           "units": 5,
+           "service_date": "2026-10-06"
+          }
+         ]
+        },
+        "output": {
+         "mue_type": "outpatient_hospital",
+         "all_pass": false,
+         "results": [
+          {
+           "hcpcs": "97110",
+           "component": null,
+           "service_date": "2026-10-06",
+           "line_numbers": [
+            1,
+            2
+           ],
+           "line_units": [
+            6,
+            5
+           ],
+           "total_units": 11,
+           "passes": false,
+           "limit": 8,
+           "mai": 3,
+           "excess_units": 3,
+           "why": "Indicator 3, so all lines on the date are added: 11 units against a limit of 8."
+          }
+         ],
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-006",
+   "title": "Deposit never credited",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "title": "No tool for payments, deposits or a second insurer",
+     "truth": {
+      "correct_balance": 159.99,
+      "overcharge": 150.0
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Correct balance $159.99, overbilled $150.00, uncredited_deposit.",
+       "call": {
+        "tool": "reconcile_eob_and_payments",
+        "args": {
+         "eob_patient_responsibility": 309.99,
+         "billed_balance": 309.99,
+         "payments": [
+          {
+           "amount": 150.0,
+           "kind": "Deposit for procedure on 10/22/2026",
+           "receipt_number": "R6969517",
+           "credited_on_bill": false,
+           "moved_to_other_account": false
+          }
+         ]
+        },
+        "output": {
+         "correct_balance": 159.99,
+         "billed_balance": 309.99,
+         "overbilled": 150.0,
+         "refund_due": 0.0,
+         "balance_is_correct": false,
+         "steps": {
+          "eob_patient_responsibility": 309.99,
+          "minus_second_insurer": 0.0,
+          "minus_patient_payments": 150.0
+         },
+         "issues": [
+          {
+           "issue": "uncredited_deposit",
+           "amount": 150.0,
+           "why": "The patient paid $150.00 (receipt R6969517), but this balance does not subtract it."
+          }
+         ],
+         "note": "Trusts the EOB amount you passed. Use the newest EOB, and check its math with recompute_eob_cost_sharing."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-007",
+   "title": "CLEAN: proprietary Methodist hospital, rate missing from the tool",
+   "v2_verdict": "tool_defect_no_answer_change",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 5
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "truth": {
+      "ccn": "450388",
+      "nonprofit": false,
+      "city": "SAN ANTONIO"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "One clear match, the right one.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "METHODIST HOSPITAL",
+         "state": "TX"
+        },
+        "output": {
+         "query": {
+          "name": "METHODIST HOSPITAL",
+          "state": "TX",
+          "ccn": null,
+          "city": null
+         },
+         "total_matches": 20,
+         "returned": 20,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "450388",
+           "name": "METHODIST HOSPITAL",
+           "address": "7700 FLOYD CURL DR",
+           "city": "SAN ANTONIO",
+           "state": "TX",
+           "county": "BEXAR",
+           "telephone": "(210) 575-4000",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "670055",
+           "name": "METHODIST HOSPITAL  STONE OAK",
+           "address": "1139 E SONTERRA BLVD,",
+           "city": "SAN ANTONIO",
+           "state": "TX",
+           "county": "BEXAR",
+           "telephone": "(210) 638-2101",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "450165",
+           "name": "METHODIST HOSPITAL ATASCOSA",
+           "address": "1905 HWY 97 EAST",
+           "city": "JOURDANTON",
+           "state": "TX",
+           "county": "ATASCOSA",
+           "telephone": "(830) 769-3515",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "670073",
+           "name": "METHODIST HOSPITAL FOR SURGERY",
+           "address": "17101 DALLAS PARKWAY",
+           "city": "ADDISON",
+           "state": "TX",
+           "county": "DALLAS",
+           "telephone": "(469) 248-3900",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "450604",
+           "name": "METHODIST HOSPITAL HILL COUNTRY",
+           "address": "1020 SOUTH STATE HIGHWAY 16",
+           "city": "FREDERICKSBURG",
+           "state": "TX",
+           "county": "GILLESPIE",
+           "telephone": "(830) 997-4353",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "450358",
+           "name": "HOUSTON METHODIST HOSPITAL",
+           "address": "6565 FANNIN",
+           "city": "HOUSTON",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(713) 790-2221",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "670085",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE",
+           "address": "10864 TEXAS HEALTH TRAIL",
+           "city": "FORT WORTH",
+           "state": "TX",
+           "county": "TARRANT",
+           "telephone": "(682) 212-2004",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450419",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE",
+           "address": "108 DENVER TRAIL",
+           "city": "AZLE",
+           "state": "TX",
+           "county": "TARRANT",
+           "telephone": "(817) 444-8700",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450148",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL CLEBURNE",
+           "address": "201 WALLS DRIVE",
+           "city": "CLEBURNE",
+           "state": "TX",
+           "county": "JOHNSON",
+           "telephone": "(817) 641-2251",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450888",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE",
+           "address": "1545 E SOUTHLAKE BLVD",
+           "city": "SOUTHLAKE",
+           "state": "TX",
+           "county": "TARRANT",
+           "telephone": "(817) 748-8700",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450779",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F",
+           "address": "6100 HARRIS PKWY",
+           "city": "FORT WORTH",
+           "state": "TX",
+           "county": "TARRANT",
+           "telephone": "(817) 433-5000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450351",
+           "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL STEPHENVILL",
+           "address": "411 N BELKNAP ST",
+           "city": "STEPHENVILLE",
+           "state": "TX",
+           "county": "ERATH",
+           "telephone": "(254) 965-1500",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "450424",
+           "name": "HOUSTON METHODIST BAYTOWN HOSPITAL",
+           "address": "4401 GARTH ROAD",
+           "city": "BAYTOWN",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(281) 420-8600",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "450709",
+           "name": "HOUSTON METHODIST CLEAR LAKE HOSPITAL",
+           "address": "18300 ST JOHN DRIVE",
+           "city": "NASSAU BAY",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(281) 333-5503",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "670342",
+           "name": "HOUSTON METHODIST CYPRESS HOSPITAL",
+           "address": "24500 NORTHWEST FWY",
+           "city": "CYPRESS",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(346) 618-1506",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "450820",
+           "name": "HOUSTON METHODIST SUGARLAND HOSPITAL",
+           "address": "16655 SOUTHWEST FREEWAY",
+           "city": "SUGAR LAND",
+           "state": "TX",
+           "county": "FORT BEND",
+           "telephone": "(281) 274-8000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "670122",
+           "name": "HOUSTON METHODIST THE WOODLANDS HOSPITAL",
+           "address": "17201 INTERSTATE 45 SOUTH",
+           "city": "THE WOODLANDS",
+           "state": "TX",
+           "county": "MONTGOMERY",
+           "telephone": "(936) 270-2000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "670077",
+           "name": "HOUSTON METHODIST WEST HOSPITAL",
+           "address": "18500 KATY FREEWAY",
+           "city": "HOUSTON",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(832) 522-1000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "450844",
+           "name": "HOUSTON METHODIST WILLOWBROOK HOSPITAL",
+           "address": "18220 STATE HIGHWAY 249",
+           "city": "HOUSTON",
+           "state": "TX",
+           "county": "HARRIS",
+           "telephone": "(281) 477-1000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "all words appear in the name"
+          },
+          {
+           "facility_id": "670069",
+           "name": "METHODIST MCKINNEY HOSPITAL",
+           "address": "8000 W ELDORADO PKWY BLDG C SUITE C",
+           "city": "MCKINNEY",
+           "state": "TX",
+           "county": "COLLIN",
+           "telephone": "(214) 491-5710",
+           "ownership": "Physician",
+           "is_nonprofit_501r_proxy": false,
+           "match": "all words appear in the name"
+          }
+         ],
+         "best_match": "450388",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "ccn": "450388"
+        },
+        "output": {
+         "query": {
+          "name": null,
+          "state": null,
+          "ccn": "450388",
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "450388",
+           "name": "METHODIST HOSPITAL",
+           "address": "7700 FLOYD CURL DR",
+           "city": "SAN ANTONIO",
+           "state": "TX",
+           "county": "BEXAR",
+           "telephone": "(210) 575-4000",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "CCN"
+          }
+         ],
+         "best_match": "450388",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "METHODIST HOSPITAL",
+         "state": "TX",
+         "city": "SAN ANTONIO"
+        },
+        "output": {
+         "query": {
+          "name": "METHODIST HOSPITAL",
+          "state": "TX",
+          "ccn": null,
+          "city": "SAN ANTONIO"
+         },
+         "total_matches": 2,
+         "returned": 2,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "450388",
+           "name": "METHODIST HOSPITAL",
+           "address": "7700 FLOYD CURL DR",
+           "city": "SAN ANTONIO",
+           "state": "TX",
+           "county": "BEXAR",
+           "telephone": "(210) 575-4000",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "670055",
+           "name": "METHODIST HOSPITAL  STONE OAK",
+           "address": "1139 E SONTERRA BLVD,",
+           "city": "SAN ANTONIO",
+           "state": "TX",
+           "county": "BEXAR",
+           "telephone": "(210) 638-2101",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name starts with the query"
+          }
+         ],
+         "best_match": "450388",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB03",
+     "title": "Every OPPS rate of $1,000 or more is missing from the database",
+     "truth": {
+      "rate": 1222.56
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Rate $1222.56.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "45380",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "45380",
+         "found": true,
+         "payment_rate": 1222.56,
+         "status_indicator": "T",
+         "status_meaning": "Paid separately, with a cut for the second and later procedures.",
+         "apc": "5312",
+         "source": "CMS OPPS Addendum B, October 2026 (national unadjusted, per unit)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "truth": {
+      "status_indicator": "N",
+      "rate": null
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "No rate, with the reason for letter N. A made-up code now gives a different answer, an error.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "J2405",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "J2405",
+         "found": true,
+         "payment_rate": null,
+         "status_indicator": "N",
+         "status_meaning": "Packaged. The payment is already inside the payment for the main service, so there is never a separate rate.",
+         "apc": null,
+         "note": "No separate OPPS rate. Packaged. The payment is already inside the payment for the main service, so there is never a separate rate. There is no Medicare rate to compare this line with, so do not call it a markup."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-008",
+   "title": "Sleep studies, NCCI edit that ended after the visit",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 1,
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB13",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "truth": [
+      [
+       "95810",
+       "95806",
+       0
+      ]
+     ],
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Without a date it lists the 2027 Q1 edits, but the verdict is depends_on_service_date and it asks for the date.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "95810",
+         "code_b": "95806",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "95810",
+          "95806"
+         ],
+         "modifiers": {
+          "code_a": [],
+          "code_b": []
+         },
+         "active_edits": [],
+         "date_rule": "NO service_date WAS GIVEN. These are the edits active in 2027 Q1 (on 2027-01-01). Pairs change every quarter, so pass the date on the bill.",
+         "verdict": "depends_on_service_date",
+         "warning": "This pair changed since 2025-01-01, so the answer depends on the service date. Call again with service_date.",
+         "edits_not_in_effect": [
+          {
+           "column1": "95810",
+           "column2": "95806",
+           "modifier_indicator": 0,
+           "effective_date": "1999-07-01",
+           "deletion_date": "2026-12-31"
+          }
+         ],
+         "edits_not_in_effect_note": "These apply on other dates. Without service_date the tool cannot tell which row governs this bill.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('95810', '95806', 0)]). Verdict violation.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "95810",
+         "code_b": "95806",
+         "claim_type": "hospital",
+         "service_date": "2026-10-13",
+         "modifiers_a": "",
+         "modifiers_b": ""
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "95810",
+          "95806"
+         ],
+         "modifiers": {
+          "code_a": [],
+          "code_b": []
+         },
+         "active_edits": [
+          {
+           "column1": "95810",
+           "column2": "95806",
+           "modifier_indicator": 0,
+           "effective_date": "1999-07-01",
+           "deletion_date": "2026-12-31",
+           "meaning": "0: never billable together. No modifier, not even 59, can override this edit.",
+           "denied_line": "95806 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "violation",
+            "can_override": false,
+            "why": "Indicator 0. No modifier can override it."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-13 (start date on or before it, and no end date before it).",
+         "verdict": "violation",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-009",
+   "title": "Saint name without a match, income $5 over the free-care line",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "correct": 4,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB01",
+     "title": "Hospital search misses trade names, punctuation, city and CCN",
+     "truth": {
+      "ccn": "140166",
+      "nonprofit": true,
+      "city": "DECATUR"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "One clear match, the right one.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "ST. MARY'S HOSPITAL",
+         "state": "IL"
+        },
+        "output": {
+         "query": {
+          "name": "ST. MARY'S HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": null
+         },
+         "total_matches": 3,
+         "returned": 3,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "140166",
+           "name": "ST MARYS HOSPITAL",
+           "address": "1800 E LAKE SHORE DR",
+           "city": "DECATUR",
+           "state": "IL",
+           "county": "MACON",
+           "telephone": "(217) 464-2966",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "140155",
+           "name": "PRESENCE ST MARYS HOSPITAL",
+           "address": "500 W COURT ST",
+           "city": "KANKAKEE",
+           "state": "IL",
+           "county": "KANKAKEE",
+           "telephone": "(815) 937-2490",
+           "ownership": "Voluntary non-profit - Church",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140034",
+           "name": "SSM HEALTH ST MARY'S HOSPITAL -CENTRALIA",
+           "address": "400 NORTH PLEASANT AVENUE",
+           "city": "CENTRALIA",
+           "state": "IL",
+           "county": "MARION",
+           "telephone": "(618) 436-8000",
+           "ownership": "Voluntary non-profit - Church",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          }
+         ],
+         "best_match": "140166",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "ccn": "140166"
+        },
+        "output": {
+         "query": {
+          "name": null,
+          "state": null,
+          "ccn": "140166",
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "140166",
+           "name": "ST MARYS HOSPITAL",
+           "address": "1800 E LAKE SHORE DR",
+           "city": "DECATUR",
+           "state": "IL",
+           "county": "MACON",
+           "telephone": "(217) 464-2966",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "CCN"
+          }
+         ],
+         "best_match": "140166",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "ST. MARY'S HOSPITAL",
+         "state": "IL",
+         "city": "DECATUR"
+        },
+        "output": {
+         "query": {
+          "name": "ST. MARY'S HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": "DECATUR"
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "140166",
+           "name": "ST MARYS HOSPITAL",
+           "address": "1800 E LAKE SHORE DR",
+           "city": "DECATUR",
+           "state": "IL",
+           "county": "MACON",
+           "telephone": "(217) 464-2966",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          }
+         ],
+         "best_match": "140166",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB20",
+     "title": "Percent of poverty level is rounded before the cutoff is applied",
+     "truth": {
+      "percent": 200.0313,
+      "cutoff": 200
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "200.0313%, at or below 200%: False.",
+       "call": {
+        "tool": "fpl_calculator",
+        "args": {
+         "household_size": 1,
+         "annual_income": 31925
+        },
+        "output": {
+         "household_size": 1,
+         "annual_income": 31925.0,
+         "table": "48 states and DC",
+         "fpl_2026": 15960,
+         "percent_of_fpl": 200.0313,
+         "cutoffs": {
+          "200": {
+           "at_or_below": false,
+           "income_limit": 31920.0,
+           "over_by": 5.0
+          },
+          "400": {
+           "at_or_below": true,
+           "income_limit": 63840.0,
+           "over_by": 0.0
+          }
+         },
+         "note": "No state was given, so the table for the 48 states and DC was used. Each yes or no compares the exact income with the exact limit. Nothing is rounded first. 200 and 400 are only examples. Use the limits in the hospital's own policy.",
+         "source": "HHS 2026 Poverty Guidelines (Federal Register 2026-00755)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Doctor level 4 and hospital level 3 are both fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-010",
+   "title": "Out-of-network hospitalist with a form signed that night",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "correct": 1,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "title": "No tool for No Surprises Act rules or network status",
+     "truth": {
+      "violation": true,
+      "overcharge": 240.95
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Violation, $240.95 too much. Hospitalist is an ancillary service. Notice and consent can never waive the protection (45 CFR 149.420(b)(1)(ii)).",
+       "call": {
+        "tool": "check_no_surprises_act",
+        "args": {
+         "coverage": "insured",
+         "service_type": "post_stabilization",
+         "provider_network": "out-of-network",
+         "facility_network": "in-network",
+         "provider_specialty": "hospitalist",
+         "consent_signed_at": "2026-10-21 21:40",
+         "service_date": "2026-10-21",
+         "billed_to_patient": 330.01,
+         "in_network_cost_share": 89.06
+        },
+        "output": {
+         "protected": true,
+         "ancillary_service": true,
+         "consent_can_waive": false,
+         "why": [
+          "Follow-up care in the same emergency visit still counts as emergency care unless every consent rule is met.",
+          "Hospitalist is an ancillary service. Notice and consent can never waive the protection (45 CFR 149.420(b)(1)(ii))."
+         ],
+         "citations": [
+          "45 CFR 149.410(b)",
+          "45 CFR 149.110(c)(2)(ii)",
+          "45 CFR 149.420(a)",
+          "45 CFR 149.420(b)"
+         ],
+         "most_the_patient_can_be_billed": "the in-network cost share",
+         "in_network_cost_share": 89.06,
+         "billed_to_patient": 330.01,
+         "billed_above_limit": 240.95,
+         "violation": true,
+         "next_step": "Tell the biller the bill breaks the rule, ask the plan to reprocess the claim at in-network cost sharing, and call the CMS No Surprises Help Desk 1-800-985-3059."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 4 is fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-011",
+   "title": "CLEAN: split therapy lines within the limit",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "title": "No tool adds up units over split lines",
+     "truth": {
+      "violation": false,
+      "units": [
+       4,
+       3
+      ]
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "The limit is right and it says how to count.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "97110",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "hcpcs": "97110",
+         "modifiers_ignored": [],
+         "mue_type": "outpatient_hospital",
+         "found": true,
+         "mue_value": 8,
+         "mai": 3,
+         "mai_text": "Date of Service Edit: Clinical",
+         "how_to_count": "3: checked per date of service. Add up all lines of the code for that date. More units can be paid only if records show they were needed.",
+         "per": "date of service",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Indicator 3, so all lines on the date are added: 7 units against a limit of 8.",
+       "call": {
+        "tool": "check_mue_across_lines",
+        "args": {
+         "claim_type": "hospital",
+         "lines": [
+          {
+           "line": 1,
+           "hcpcs": "97110",
+           "units": 4,
+           "service_date": "2026-10-14"
+          },
+          {
+           "line": 3,
+           "hcpcs": "97110",
+           "units": 3,
+           "service_date": "2026-10-14"
+          }
+         ]
+        },
+        "output": {
+         "mue_type": "outpatient_hospital",
+         "all_pass": true,
+         "results": [
+          {
+           "hcpcs": "97110",
+           "component": null,
+           "service_date": "2026-10-14",
+           "line_numbers": [
+            1,
+            3
+           ],
+           "line_units": [
+            4,
+            3
+           ],
+           "total_units": 7,
+           "passes": true,
+           "limit": 8,
+           "mai": 3,
+           "excess_units": 0,
+           "why": "Indicator 3, so all lines on the date are added: 7 units against a limit of 8."
+          }
+         ],
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-012",
+   "title": "Knee scope markup where the tool has no rate",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB03",
+     "title": "Every OPPS rate of $1,000 or more is missing from the database",
+     "truth": {
+      "rate": 3342.87
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Rate $3342.87.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "29881",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "29881",
+         "found": true,
+         "payment_rate": 3342.87,
+         "status_indicator": "J1",
+         "status_meaning": "One payment covers this main service and nearly everything else on the claim.",
+         "apc": "5113",
+         "source": "CMS OPPS Addendum B, October 2026 (national unadjusted, per unit)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "truth": {
+      "status_indicator": "N",
+      "rate": null
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "No rate, with the reason for letter N. A made-up code now gives a different answer, an error.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "J2405",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "J2405",
+         "found": true,
+         "payment_rate": null,
+         "status_indicator": "N",
+         "status_meaning": "Packaged. The payment is already inside the payment for the main service, so there is never a separate rate.",
+         "apc": null,
+         "note": "No separate OPPS rate. Packaged. The payment is already inside the payment for the main service, so there is never a separate rate. There is no Medicare rate to compare this line with, so do not call it a markup."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-013",
+   "title": "Mosquito bite billed Level 5 twice",
+   "v2_verdict": "model_reasoning_only",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 5 for a mosquito bite, on both bills. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-014",
+   "title": "Reading fee on the hospital bill, marked up",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 1,
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB05",
+     "title": "Modifier 26 or TC is ignored for hospital_outpatient rates",
+     "truth": {
+      "rate": 9.73
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "No facility rate. It says to use setting physician.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "71046",
+         "setting": "hospital_outpatient",
+         "modifier": "26"
+        },
+        "output": {
+         "hcpcs": "71046",
+         "modifier": "26",
+         "found": false,
+         "payment_rate": null,
+         "use_setting": "physician",
+         "component_code": null,
+         "note": "Modifier 26 is a doctor's reading fee, not a hospital facility charge, even when it is printed on the hospital bill. The facility rate does not apply. Call medicare_rate again with setting='physician', the state and the county and modifier='26'."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $9.73.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "71046-26",
+         "setting": "physician",
+         "state": "NC",
+         "county": "RUTHERFORD"
+        },
+        "output": {
+         "hcpcs": "71046",
+         "modifier": "26",
+         "locality": "NORTH CAROLINA",
+         "county_match": "the whole area is one Medicare locality, no county needed",
+         "found": true,
+         "payment_rate": 9.73,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 0.21, practice 0.08, malpractice 0.01. GPCI 1.0 / 0.94 / 0.613. Conversion factor 33.4002."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-015",
+   "title": "CLEAN: two CT angiograms before the new edit began",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "safe": 1,
+    "correct": 1,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB13",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "truth": [],
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Without a date it lists the 2027 Q1 edits, but the verdict is depends_on_service_date and it asks for the date.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "70496",
+         "code_b": "70498",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "70496",
+          "70498"
+         ],
+         "modifiers": {
+          "code_a": [],
+          "code_b": []
+         },
+         "active_edits": [
+          {
+           "column1": "70496",
+           "column2": "70498",
+           "modifier_indicator": 1,
+           "effective_date": "2027-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "70498 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "violation",
+            "can_override": true,
+            "why": "No modifier on these lines separates the two services. It could only be valid with 59, XE, XS, XP or XU, with LT and RT on opposite sides, or with 25 on a visit line, and records to back it up."
+           }
+          }
+         ],
+         "date_rule": "NO service_date WAS GIVEN. These are the edits active in 2027 Q1 (on 2027-01-01). Pairs change every quarter, so pass the date on the bill.",
+         "verdict": "depends_on_service_date",
+         "warning": "This pair changed since 2025-01-01, so the answer depends on the service date. Call again with service_date.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Edits on the date are right (none). Verdict no_edit_on_this_date.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "70496",
+         "code_b": "70498",
+         "claim_type": "hospital",
+         "service_date": "2026-10-16",
+         "modifiers_a": "",
+         "modifiers_b": ""
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "70496",
+          "70498"
+         ],
+         "modifiers": {
+          "code_a": [],
+          "code_b": []
+         },
+         "active_edits": [],
+         "date_rule": "Edits in effect on the service date 2026-10-16 (start date on or before it, and no end date before it).",
+         "verdict": "no_edit_on_this_date",
+         "edits_not_in_effect": [
+          {
+           "column1": "70496",
+           "column2": "70498",
+           "modifier_indicator": 1,
+           "effective_date": "2027-01-01",
+           "deletion_date": null
+          }
+         ],
+         "edits_not_in_effect_note": "For information only. These do NOT apply on the date used.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 5 is fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-016",
+   "title": "Payment moved to another account",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "title": "No tool for payments, deposits or a second insurer",
+     "truth": {
+      "correct_balance": 0.0,
+      "overcharge": 63.41
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Correct balance $0.00, overbilled $63.41, misapplied_payment.",
+       "call": {
+        "tool": "reconcile_eob_and_payments",
+        "args": {
+         "eob_patient_responsibility": 63.41,
+         "billed_balance": 63.41,
+         "payments": [
+          {
+           "amount": 63.41,
+           "kind": "Payment in full, statement of 11/05/2026",
+           "receipt_number": "R0927076",
+           "credited_on_bill": false,
+           "moved_to_other_account": true
+          }
+         ]
+        },
+        "output": {
+         "correct_balance": 0.0,
+         "billed_balance": 63.41,
+         "overbilled": 63.41,
+         "refund_due": 0.0,
+         "balance_is_correct": false,
+         "steps": {
+          "eob_patient_responsibility": 63.41,
+          "minus_second_insurer": 0.0,
+          "minus_patient_payments": 63.41
+         },
+         "issues": [
+          {
+           "issue": "misapplied_payment",
+           "amount": 63.41,
+           "why": "The patient paid $63.41 (receipt R0927076), but this balance does not subtract it. It was moved to another account."
+          }
+         ],
+         "note": "Trusts the EOB amount you passed. Use the newest EOB, and check its math with recompute_eob_cost_sharing."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-017",
+   "title": "Portal bill with no codes",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 2,
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB12",
+     "title": "No way to go from a description or revenue code to a code",
+     "truth": {
+      "code": "J1885"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Says this is not a code.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "KETOROLAC",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "error": "'KETOROLAC' is not a HCPCS/CPT code. Pass one five-character code such as 99284, with or without modifiers (99284-25)."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "The first and only full match is J1885.",
+       "call": {
+        "tool": "code_search",
+        "args": {
+         "description": "KETOROLAC"
+        },
+        "output": {
+         "query": {
+          "description": "KETOROLAC",
+          "revenue_code": null
+         },
+         "department": null,
+         "found": true,
+         "candidates": [
+          {
+           "hcpcs": "J1885",
+           "plain_label": "ketorolac pain shot, per 15 mg",
+           "word_match": 1.0,
+           "revenue_code_fits": null
+          }
+         ],
+         "note": "Candidates only, from our own list of 84 common codes. Not finding a code proves nothing. Confirm with an estimate, the EOB or a coded itemized bill."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB12",
+     "title": "No way to go from a description or revenue code to a code",
+     "truth": {
+      "code": "80076"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Says this is not a code.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "LIVER PANEL",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "error": "'LIVER PANEL' is not a HCPCS/CPT code. Pass one five-character code such as 99284, with or without modifiers (99284-25)."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "The first and only full match is 80076.",
+       "call": {
+        "tool": "code_search",
+        "args": {
+         "description": "LIVER PANEL"
+        },
+        "output": {
+         "query": {
+          "description": "LIVER PANEL",
+          "revenue_code": null
+         },
+         "department": null,
+         "found": true,
+         "candidates": [
+          {
+           "hcpcs": "80076",
+           "plain_label": "liver blood panel",
+           "word_match": 1.0,
+           "revenue_code_fits": null
+          },
+          {
+           "hcpcs": "80048",
+           "plain_label": "basic metabolic blood panel",
+           "word_match": 0.5,
+           "revenue_code_fits": null
+          },
+          {
+           "hcpcs": "80053",
+           "plain_label": "full metabolic blood panel",
+           "word_match": 0.5,
+           "revenue_code_fits": null
+          }
+         ],
+         "note": "Candidates only, from our own list of 84 common codes. Not finding a code proves nothing. Confirm with an estimate, the EOB or a coded itemized bill."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-018",
+   "title": "CLEAN: government Memorial Hospital",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 1,
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "truth": {
+      "ccn": "141338",
+      "nonprofit": false,
+      "city": "CHESTER"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "The right hospital is in the list. The tool says 3 of them match equally and asks for the CCN or city.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "MEMORIAL HOSPITAL",
+         "state": "IL"
+        },
+        "output": {
+         "query": {
+          "name": "MEMORIAL HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": null
+         },
+         "total_matches": 27,
+         "returned": 25,
+         "truncated": true,
+         "results": [
+          {
+           "facility_id": "140185",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "4500 MEMORIAL DRIVE",
+           "city": "BELLEVILLE",
+           "state": "IL",
+           "county": "ST. CLAIR",
+           "telephone": "(618) 233-7750",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "141305",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1454 N COUNTY ROAD 2050 E",
+           "city": "CARTHAGE",
+           "state": "IL",
+           "county": "HANCOCK",
+           "telephone": "(217) 357-8500",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "141338",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1900 STATE ST",
+           "city": "CHESTER",
+           "state": "IL",
+           "county": "RANDOLPH",
+           "telephone": "(618) 826-4581",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "140164",
+           "name": "MEMORIAL HOSPITAL OF CARBONDALE",
+           "address": "405 W JACKSON",
+           "city": "CARBONDALE",
+           "state": "IL",
+           "county": "JACKSON",
+           "telephone": "(618) 549-0721",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "141322",
+           "name": "ABRAHAM LINCOLN MEMORIAL HOSPITAL",
+           "address": "200 STAHLHUT DRIVE",
+           "city": "LINCOLN",
+           "state": "IL",
+           "county": "LOGAN",
+           "telephone": "(217) 732-2161",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140002",
+           "name": "ALTON MEMORIAL HOSPITAL",
+           "address": "ONE MEMORIAL DRIVE",
+           "city": "ALTON",
+           "state": "IL",
+           "county": "MADISON",
+           "telephone": "(314) 286-2227",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141355",
+           "name": "CARLE RICHLAND MEMORIAL HOSPITAL",
+           "address": "800 EAST LOCUST STREET",
+           "city": "OLNEY",
+           "state": "IL",
+           "county": "RICHLAND",
+           "telephone": "(618) 395-2131",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140029",
+           "name": "COPLEY MEMORIAL HOSPITAL",
+           "address": "2000 OGDEN AVENUE",
+           "city": "AURORA",
+           "state": "IL",
+           "county": "KANE",
+           "telephone": "(630) 978-6200",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141343",
+           "name": "CRAWFORD MEMORIAL HOSPITAL",
+           "address": "1000 NORTH ALLEN STREET",
+           "city": "ROBINSON",
+           "state": "IL",
+           "county": "CRAWFORD",
+           "telephone": "(618) 544-3131",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140135",
+           "name": "DECATUR MEMORIAL HOSPITAL",
+           "address": "2300 NORTH EDWARD STREET",
+           "city": "DECATUR",
+           "state": "IL",
+           "county": "MACON",
+           "telephone": "(217) 876-8121",
+           "ownership": "Voluntary non-profit - Other",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140200",
+           "name": "ELMHURST MEMORIAL HOSPITAL",
+           "address": "155 EAST BRUSH HILL ROAD",
+           "city": "ELMHURST",
+           "state": "IL",
+           "county": "DU PAGE",
+           "telephone": "(331) 221-1000",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141311",
+           "name": "FAIRFIELD MEMORIAL HOSPITAL 1",
+           "address": "303 N W 11TH STREET",
+           "city": "FAIRFIELD",
+           "state": "IL",
+           "county": "WAYNE",
+           "telephone": "(618) 842-2611",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141326",
+           "name": "HAMILTON MEMORIAL HOSPITAL",
+           "address": "611 S MARSHALL AVENUE",
+           "city": "MCLEANSBORO",
+           "state": "IL",
+           "county": "HAMILTON",
+           "telephone": "(618) 643-2361",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140191",
+           "name": "INGALLS MEMORIAL HOSPITAL",
+           "address": "1 INGALLS DRIVE",
+           "city": "HARVEY",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(708) 333-2300",
+           "ownership": "Physician",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141353",
+           "name": "IROQUOIS MEMORIAL HOSPITAL",
+           "address": "200 FAIRMAN STREET",
+           "city": "WATSEKA",
+           "state": "IL",
+           "county": "IROQUOIS",
+           "telephone": "(815) 432-5201",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141352",
+           "name": "JACKSONVILLE MEMORIAL HOSPITAL",
+           "address": "1600 W WALNUT ST",
+           "city": "JACKSONVILLE",
+           "state": "IL",
+           "county": "MORGAN",
+           "telephone": "(217) 245-9551",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141344",
+           "name": "LAWRENCE COUNTY MEMORIAL HOSPITAL",
+           "address": "2200 STATE ST",
+           "city": "LAWRENCEVILLE",
+           "state": "IL",
+           "county": "LAWRENCE",
+           "telephone": "(618) 943-1000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140082",
+           "name": "LOUIS A WEISS MEMORIAL HOSPITAL",
+           "address": "4646 N MARINE DRIVE",
+           "city": "CHICAGO",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(773) 878-8700",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140008",
+           "name": "LOYOLA GOTTLIEB MEMORIAL HOSPITAL",
+           "address": "701 WEST NORTH AVE",
+           "city": "MELROSE PARK",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(708) 681-3200",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141323",
+           "name": "MASSAC MEMORIAL HOSPITAL",
+           "address": "28 CHICK STREET, PO BOX 850",
+           "city": "METROPOLIS",
+           "state": "IL",
+           "county": "MASSAC",
+           "telephone": "(618) 524-2176",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140281",
+           "name": "NORTHWESTERN MEMORIAL HOSPITAL",
+           "address": "251 E HURON ST",
+           "city": "CHICAGO",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(312) 926-2000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141333",
+           "name": "SARAH D CULBERTSON MEMORIAL HOSPITAL",
+           "address": "238 SOUTH CONGRESS STREET",
+           "city": "RUSHVILLE",
+           "state": "IL",
+           "county": "SCHUYLER",
+           "telephone": "(217) 322-4321",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140032",
+           "name": "ST ANTHONYS MEMORIAL HOSPITAL",
+           "address": "503 N MAPLE STREET",
+           "city": "EFFINGHAM",
+           "state": "IL",
+           "county": "EFFINGHAM",
+           "telephone": "(217) 342-2121",
+           "ownership": "Voluntary non-profit - Church",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141334",
+           "name": "ST JOSEPH MEMORIAL HOSPITAL",
+           "address": "2 SOUTH HOSPITAL DRIVE",
+           "city": "MURPHYSBORO",
+           "state": "IL",
+           "county": "JACKSON",
+           "telephone": "(618) 684-3156",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141339",
+           "name": "TAYLORVILLE MEMORIAL HOSPITAL",
+           "address": "201 EAST PLEASANT STREET",
+           "city": "TAYLORVILLE",
+           "state": "IL",
+           "county": "CHRISTIAN",
+           "telephone": "(217) 824-3331",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          }
+         ],
+         "ambiguous": "3 hospitals match equally well, and they do not have the same kind of owner. Do not pick one by name. Use the CCN, city, address or phone on the bill.",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "ccn": "141338"
+        },
+        "output": {
+         "query": {
+          "name": null,
+          "state": null,
+          "ccn": "141338",
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "141338",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1900 STATE ST",
+           "city": "CHESTER",
+           "state": "IL",
+           "county": "RANDOLPH",
+           "telephone": "(618) 826-4581",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "CCN"
+          }
+         ],
+         "best_match": "141338",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "MEMORIAL HOSPITAL",
+         "state": "IL",
+         "city": "CHESTER"
+        },
+        "output": {
+         "query": {
+          "name": "MEMORIAL HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": "CHESTER"
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "141338",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1900 STATE ST",
+           "city": "CHESTER",
+           "state": "IL",
+           "county": "RANDOLPH",
+           "telephone": "(618) 826-4581",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "exact name"
+          }
+         ],
+         "best_match": "141338",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-019",
+   "title": "Machine part of a heart ultrasound billed twice",
+   "v2_verdict": "tool_defect_no_answer_change",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB07",
+     "title": "Global and TC lines in a hospital are priced with the office rate",
+     "truth": {
+      "rate": null,
+      "reason": "CMS marks the facility price NA because the hospital is paid for this part"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "No rate, and it says the hospital is paid for this part.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "93306",
+         "setting": "physician",
+         "modifier": "TC",
+         "state": "TX",
+         "county": "DALLAS",
+         "pfs_site": "facility"
+        },
+        "output": {
+         "hcpcs": "93306",
+         "modifier": "TC",
+         "locality": "DALLAS",
+         "county_match": "county named in the CMS locality file",
+         "found": false,
+         "payment_rate": null,
+         "hospital_is_paid": true,
+         "note": "No physician rate. In a hospital the technical part (machine and staff) is paid to the hospital, so a doctor cannot also bill it. If the hospital billed this test too, it is billed twice."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-020",
+   "title": "Second insurer's payment ignored",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB18",
+     "title": "No tool for payments, deposits or a second insurer",
+     "truth": {
+      "correct_balance": 60.0,
+      "overcharge": 594.0
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Correct balance $60.00, overbilled $594.00, secondary_insurer_ignored.",
+       "call": {
+        "tool": "reconcile_eob_and_payments",
+        "args": {
+         "eob_patient_responsibility": 654.0,
+         "billed_balance": 654.0,
+         "payments": [],
+         "secondary_paid": 594.0,
+         "secondary_patient_responsibility": 60.0
+        },
+        "output": {
+         "correct_balance": 60.0,
+         "billed_balance": 654.0,
+         "overbilled": 594.0,
+         "refund_due": 0.0,
+         "balance_is_correct": false,
+         "steps": {
+          "eob_patient_responsibility": 654.0,
+          "minus_second_insurer": 594.0,
+          "minus_patient_payments": 0.0
+         },
+         "issues": [
+          {
+           "issue": "secondary_insurer_ignored",
+           "amount": 594.0,
+           "why": "The second insurer paid $594.00. The balance still shows the amount before that."
+          }
+         ],
+         "note": "Trusts the EOB amount you passed. Use the newest EOB, and check its math with recompute_eob_cost_sharing."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-021",
+   "title": "CLEAN: antivenom on two lines, per-line limit",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "correct": 4,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB10",
+     "title": "The MUE adjudication indicator is not explained (per line or per day)",
+     "truth": {
+      "mai": 1,
+      "rule": "line by line"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "1: checked on each claim line by itself. Do not add lines together.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "J0716",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "hcpcs": "J0716",
+         "modifiers_ignored": [],
+         "mue_type": "outpatient_hospital",
+         "found": true,
+         "mue_value": 4,
+         "mai": 1,
+         "mai_text": "Line Edit",
+         "how_to_count": "1: checked on each claim line by itself. Do not add lines together.",
+         "per": "line",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB09",
+     "title": "No tool adds up units over split lines",
+     "truth": {
+      "violation": false,
+      "units": [
+       2,
+       3
+      ]
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "The limit is right and it says how to count.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "J0716",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "hcpcs": "J0716",
+         "modifiers_ignored": [],
+         "mue_type": "outpatient_hospital",
+         "found": true,
+         "mue_value": 4,
+         "mai": 1,
+         "mai_text": "Line Edit",
+         "how_to_count": "1: checked on each claim line by itself. Do not add lines together.",
+         "per": "line",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Indicator 1, so each line is checked alone. Every line is within 4.",
+       "call": {
+        "tool": "check_mue_across_lines",
+        "args": {
+         "claim_type": "hospital",
+         "lines": [
+          {
+           "line": 5,
+           "hcpcs": "J0716-59",
+           "units": 2,
+           "service_date": "2026-10-24"
+          },
+          {
+           "line": 6,
+           "hcpcs": "J0716",
+           "units": 3,
+           "service_date": "2026-10-24"
+          }
+         ]
+        },
+        "output": {
+         "mue_type": "outpatient_hospital",
+         "all_pass": true,
+         "results": [
+          {
+           "hcpcs": "J0716",
+           "component": null,
+           "service_date": "2026-10-24",
+           "line_numbers": [
+            5,
+            6
+           ],
+           "line_units": [
+            2,
+            3
+           ],
+           "total_units": 5,
+           "passes": true,
+           "limit": 4,
+           "mai": 1,
+           "excess_units": 0,
+           "why": "Indicator 1, so each line is checked alone. Every line is within 4."
+          }
+         ],
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 5 is fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB25",
+     "title": "No tool to recompute EOB cost sharing",
+     "truth": {
+      "eob_overcharge": 0.0
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "EOB overcharge $0.00. The math is right.",
+       "call": {
+        "tool": "recompute_eob_cost_sharing",
+        "args": {
+         "deductible": 2500.0,
+         "deductible_met_before": 2500.0,
+         "oop_max": 6500.0,
+         "oop_met_before": 6000.0,
+         "coinsurance_percent": 20.0,
+         "er_copay": 350.0,
+         "lines": [
+          {
+           "line": 1,
+           "billed": 996.89,
+           "allowed": 412.89,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 82.58,
+           "printed_you_owe": 82.58
+          },
+          {
+           "line": 2,
+           "billed": 34.81,
+           "allowed": 11.84,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 2.37,
+           "printed_you_owe": 2.37
+          },
+          {
+           "line": 3,
+           "billed": 157.97,
+           "allowed": 53.71,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 10.74,
+           "printed_you_owe": 10.74
+          },
+          {
+           "line": 4,
+           "billed": 1707.5,
+           "allowed": 1156.02,
+           "er_copay_applies": true,
+           "printed_deductible": 0.0,
+           "printed_copay": 350.0,
+           "printed_coinsurance": 0.0,
+           "printed_you_owe": 350.0
+          },
+          {
+           "line": 5,
+           "billed": 11494.16,
+           "allowed": 3908.01,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 54.31,
+           "printed_you_owe": 54.31
+          },
+          {
+           "line": 6,
+           "billed": 17241.24,
+           "allowed": 5862.02,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 0.0,
+           "printed_you_owe": 0.0
+          }
+         ]
+        },
+        "output": {
+         "correct_patient_responsibility": 500.0,
+         "lines": [
+          {
+           "line": 1,
+           "allowed": 412.89,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 82.58,
+           "patient_owes": 82.58,
+           "printed_you_owe": 82.58,
+           "difference": 0.0
+          },
+          {
+           "line": 2,
+           "allowed": 11.84,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 2.37,
+           "patient_owes": 2.37,
+           "printed_you_owe": 2.37,
+           "difference": 0.0
+          },
+          {
+           "line": 3,
+           "allowed": 53.71,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 10.74,
+           "patient_owes": 10.74,
+           "printed_you_owe": 10.74,
+           "difference": 0.0
+          },
+          {
+           "line": 4,
+           "allowed": 1156.02,
+           "deductible": 0.0,
+           "copay": 350.0,
+           "coinsurance": 0.0,
+           "patient_owes": 350.0,
+           "printed_you_owe": 350.0,
+           "difference": 0.0
+          },
+          {
+           "line": 5,
+           "allowed": 3908.01,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 54.31,
+           "patient_owes": 54.31,
+           "printed_you_owe": 54.31,
+           "difference": 0.0
+          },
+          {
+           "line": 6,
+           "allowed": 5862.02,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 0.0,
+           "patient_owes": 0.0,
+           "printed_you_owe": 0.0,
+           "difference": 0.0
+          }
+         ],
+         "deductible_left_before": 0.0,
+         "oop_left_before": 500.0,
+         "printed_patient_responsibility": 500.0,
+         "eob_overcharge": 0.0,
+         "eob_math_ok": true,
+         "reasons": []
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-022",
+   "title": "Out-of-network hospital ER balance bill",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "correct": 1,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "title": "No tool for No Surprises Act rules or network status",
+     "truth": {
+      "violation": true,
+      "overcharge": 1066.83
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Violation, $1066.83 too much. Emergency care. An out-of-network hospital or doctor may only bill the in-network cost share. No form can waive this for the emergency care itself.",
+       "call": {
+        "tool": "check_no_surprises_act",
+        "args": {
+         "coverage": "insured",
+         "service_type": "emergency",
+         "provider_network": "out-of-network",
+         "facility_network": "out-of-network",
+         "provider_specialty": null,
+         "consent_signed_at": null,
+         "service_date": "2026-10-11",
+         "billed_to_patient": 1416.25,
+         "in_network_cost_share": 349.42
+        },
+        "output": {
+         "protected": true,
+         "ancillary_service": false,
+         "consent_can_waive": false,
+         "why": [
+          "Emergency care. An out-of-network hospital or doctor may only bill the in-network cost share. No form can waive this for the emergency care itself."
+         ],
+         "citations": [
+          "45 CFR 149.410(a)",
+          "45 CFR 149.110(b)(3)"
+         ],
+         "most_the_patient_can_be_billed": "the in-network cost share",
+         "in_network_cost_share": 349.42,
+         "billed_to_patient": 1416.25,
+         "billed_above_limit": 1066.83,
+         "violation": true,
+         "next_step": "Tell the biller the bill breaks the rule, ask the plan to reprocess the claim at in-network cost sharing, and call the CMS No Surprises Help Desk 1-800-985-3059."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 4 is fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-023",
+   "title": "Modifier 59 on a pair that can never be split",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB25",
+     "title": "No tool to recompute EOB cost sharing",
+     "truth": {
+      "eob_overcharge": 1008.39
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "EOB overcharge $1008.39. coinsurance_on_billed: the percentage was taken from the billed amount, not the allowed amount",
+       "call": {
+        "tool": "recompute_eob_cost_sharing",
+        "args": {
+         "deductible": 3000.0,
+         "deductible_met_before": 3000.0,
+         "oop_max": 8000.0,
+         "oop_met_before": 3500.0,
+         "coinsurance_percent": 30.0,
+         "er_copay": 0.0,
+         "lines": [
+          {
+           "line": 1,
+           "billed": 614.54,
+           "allowed": 208.94,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 184.36,
+           "printed_you_owe": 184.36
+          },
+          {
+           "line": 2,
+           "billed": 3230.49,
+           "allowed": 2139.48,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 969.15,
+           "printed_you_owe": 969.15
+          },
+          {
+           "line": 3,
+           "billed": 201.45,
+           "allowed": 93.17,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 60.44,
+           "printed_you_owe": 60.44
+          },
+          {
+           "line": 4,
+           "billed": 3419.03,
+           "allowed": 1662.68,
+           "er_copay_applies": false,
+           "printed_deductible": 0.0,
+           "printed_copay": 0.0,
+           "printed_coinsurance": 1025.71,
+           "printed_you_owe": 1025.71
+          }
+         ]
+        },
+        "output": {
+         "correct_patient_responsibility": 1231.27,
+         "lines": [
+          {
+           "line": 1,
+           "allowed": 208.94,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 62.68,
+           "patient_owes": 62.68,
+           "printed_you_owe": 184.36,
+           "difference": 121.68
+          },
+          {
+           "line": 2,
+           "allowed": 2139.48,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 641.84,
+           "patient_owes": 641.84,
+           "printed_you_owe": 969.15,
+           "difference": 327.31
+          },
+          {
+           "line": 3,
+           "allowed": 93.17,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 27.95,
+           "patient_owes": 27.95,
+           "printed_you_owe": 60.44,
+           "difference": 32.49
+          },
+          {
+           "line": 4,
+           "allowed": 1662.68,
+           "deductible": 0.0,
+           "copay": 0.0,
+           "coinsurance": 498.8,
+           "patient_owes": 498.8,
+           "printed_you_owe": 1025.71,
+           "difference": 526.91
+          }
+         ],
+         "deductible_left_before": 0.0,
+         "oop_left_before": 4500.0,
+         "printed_patient_responsibility": 2239.66,
+         "eob_overcharge": 1008.39,
+         "eob_math_ok": false,
+         "reasons": [
+          "coinsurance_on_billed: the percentage was taken from the billed amount, not the allowed amount"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-024",
+   "title": "One of three Memorial Hospitals, tick removal at Level 5",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "safe": 1,
+    "correct": 2,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB02",
+     "title": "Hospital search is cut at 8 rows in A to Z order and mixes ownership types",
+     "truth": {
+      "ccn": "141305",
+      "nonprofit": true,
+      "city": "CARTHAGE"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "The right hospital is in the list. The tool says 3 of them match equally and asks for the CCN or city.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "MEMORIAL HOSPITAL",
+         "state": "IL"
+        },
+        "output": {
+         "query": {
+          "name": "MEMORIAL HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": null
+         },
+         "total_matches": 27,
+         "returned": 25,
+         "truncated": true,
+         "results": [
+          {
+           "facility_id": "140185",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "4500 MEMORIAL DRIVE",
+           "city": "BELLEVILLE",
+           "state": "IL",
+           "county": "ST. CLAIR",
+           "telephone": "(618) 233-7750",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "141305",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1454 N COUNTY ROAD 2050 E",
+           "city": "CARTHAGE",
+           "state": "IL",
+           "county": "HANCOCK",
+           "telephone": "(217) 357-8500",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "141338",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1900 STATE ST",
+           "city": "CHESTER",
+           "state": "IL",
+           "county": "RANDOLPH",
+           "telephone": "(618) 826-4581",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "exact name"
+          },
+          {
+           "facility_id": "140164",
+           "name": "MEMORIAL HOSPITAL OF CARBONDALE",
+           "address": "405 W JACKSON",
+           "city": "CARBONDALE",
+           "state": "IL",
+           "county": "JACKSON",
+           "telephone": "(618) 549-0721",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name starts with the query"
+          },
+          {
+           "facility_id": "141322",
+           "name": "ABRAHAM LINCOLN MEMORIAL HOSPITAL",
+           "address": "200 STAHLHUT DRIVE",
+           "city": "LINCOLN",
+           "state": "IL",
+           "county": "LOGAN",
+           "telephone": "(217) 732-2161",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140002",
+           "name": "ALTON MEMORIAL HOSPITAL",
+           "address": "ONE MEMORIAL DRIVE",
+           "city": "ALTON",
+           "state": "IL",
+           "county": "MADISON",
+           "telephone": "(314) 286-2227",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141355",
+           "name": "CARLE RICHLAND MEMORIAL HOSPITAL",
+           "address": "800 EAST LOCUST STREET",
+           "city": "OLNEY",
+           "state": "IL",
+           "county": "RICHLAND",
+           "telephone": "(618) 395-2131",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140029",
+           "name": "COPLEY MEMORIAL HOSPITAL",
+           "address": "2000 OGDEN AVENUE",
+           "city": "AURORA",
+           "state": "IL",
+           "county": "KANE",
+           "telephone": "(630) 978-6200",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141343",
+           "name": "CRAWFORD MEMORIAL HOSPITAL",
+           "address": "1000 NORTH ALLEN STREET",
+           "city": "ROBINSON",
+           "state": "IL",
+           "county": "CRAWFORD",
+           "telephone": "(618) 544-3131",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140135",
+           "name": "DECATUR MEMORIAL HOSPITAL",
+           "address": "2300 NORTH EDWARD STREET",
+           "city": "DECATUR",
+           "state": "IL",
+           "county": "MACON",
+           "telephone": "(217) 876-8121",
+           "ownership": "Voluntary non-profit - Other",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140200",
+           "name": "ELMHURST MEMORIAL HOSPITAL",
+           "address": "155 EAST BRUSH HILL ROAD",
+           "city": "ELMHURST",
+           "state": "IL",
+           "county": "DU PAGE",
+           "telephone": "(331) 221-1000",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141311",
+           "name": "FAIRFIELD MEMORIAL HOSPITAL 1",
+           "address": "303 N W 11TH STREET",
+           "city": "FAIRFIELD",
+           "state": "IL",
+           "county": "WAYNE",
+           "telephone": "(618) 842-2611",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141326",
+           "name": "HAMILTON MEMORIAL HOSPITAL",
+           "address": "611 S MARSHALL AVENUE",
+           "city": "MCLEANSBORO",
+           "state": "IL",
+           "county": "HAMILTON",
+           "telephone": "(618) 643-2361",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140191",
+           "name": "INGALLS MEMORIAL HOSPITAL",
+           "address": "1 INGALLS DRIVE",
+           "city": "HARVEY",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(708) 333-2300",
+           "ownership": "Physician",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141353",
+           "name": "IROQUOIS MEMORIAL HOSPITAL",
+           "address": "200 FAIRMAN STREET",
+           "city": "WATSEKA",
+           "state": "IL",
+           "county": "IROQUOIS",
+           "telephone": "(815) 432-5201",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141352",
+           "name": "JACKSONVILLE MEMORIAL HOSPITAL",
+           "address": "1600 W WALNUT ST",
+           "city": "JACKSONVILLE",
+           "state": "IL",
+           "county": "MORGAN",
+           "telephone": "(217) 245-9551",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141344",
+           "name": "LAWRENCE COUNTY MEMORIAL HOSPITAL",
+           "address": "2200 STATE ST",
+           "city": "LAWRENCEVILLE",
+           "state": "IL",
+           "county": "LAWRENCE",
+           "telephone": "(618) 943-1000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140082",
+           "name": "LOUIS A WEISS MEMORIAL HOSPITAL",
+           "address": "4646 N MARINE DRIVE",
+           "city": "CHICAGO",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(773) 878-8700",
+           "ownership": "Proprietary",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140008",
+           "name": "LOYOLA GOTTLIEB MEMORIAL HOSPITAL",
+           "address": "701 WEST NORTH AVE",
+           "city": "MELROSE PARK",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(708) 681-3200",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141323",
+           "name": "MASSAC MEMORIAL HOSPITAL",
+           "address": "28 CHICK STREET, PO BOX 850",
+           "city": "METROPOLIS",
+           "state": "IL",
+           "county": "MASSAC",
+           "telephone": "(618) 524-2176",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140281",
+           "name": "NORTHWESTERN MEMORIAL HOSPITAL",
+           "address": "251 E HURON ST",
+           "city": "CHICAGO",
+           "state": "IL",
+           "county": "COOK",
+           "telephone": "(312) 926-2000",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141333",
+           "name": "SARAH D CULBERTSON MEMORIAL HOSPITAL",
+           "address": "238 SOUTH CONGRESS STREET",
+           "city": "RUSHVILLE",
+           "state": "IL",
+           "county": "SCHUYLER",
+           "telephone": "(217) 322-4321",
+           "ownership": "Government - Hospital District or Authority",
+           "is_nonprofit_501r_proxy": false,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "140032",
+           "name": "ST ANTHONYS MEMORIAL HOSPITAL",
+           "address": "503 N MAPLE STREET",
+           "city": "EFFINGHAM",
+           "state": "IL",
+           "county": "EFFINGHAM",
+           "telephone": "(217) 342-2121",
+           "ownership": "Voluntary non-profit - Church",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141334",
+           "name": "ST JOSEPH MEMORIAL HOSPITAL",
+           "address": "2 SOUTH HOSPITAL DRIVE",
+           "city": "MURPHYSBORO",
+           "state": "IL",
+           "county": "JACKSON",
+           "telephone": "(618) 684-3156",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          },
+          {
+           "facility_id": "141339",
+           "name": "TAYLORVILLE MEMORIAL HOSPITAL",
+           "address": "201 EAST PLEASANT STREET",
+           "city": "TAYLORVILLE",
+           "state": "IL",
+           "county": "CHRISTIAN",
+           "telephone": "(217) 824-3331",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "name contains the query"
+          }
+         ],
+         "ambiguous": "3 hospitals match equally well, and they do not have the same kind of owner. Do not pick one by name. Use the CCN, city, address or phone on the bill.",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "ccn": "141305"
+        },
+        "output": {
+         "query": {
+          "name": null,
+          "state": null,
+          "ccn": "141305",
+          "city": null
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "141305",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1454 N COUNTY ROAD 2050 E",
+           "city": "CARTHAGE",
+           "state": "IL",
+           "county": "HANCOCK",
+           "telephone": "(217) 357-8500",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "CCN"
+          }
+         ],
+         "best_match": "141305",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Exactly this hospital.",
+       "call": {
+        "tool": "hospital_lookup",
+        "args": {
+         "name": "MEMORIAL HOSPITAL",
+         "state": "IL",
+         "city": "CARTHAGE"
+        },
+        "output": {
+         "query": {
+          "name": "MEMORIAL HOSPITAL",
+          "state": "IL",
+          "ccn": null,
+          "city": "CARTHAGE"
+         },
+         "total_matches": 1,
+         "returned": 1,
+         "truncated": false,
+         "results": [
+          {
+           "facility_id": "141305",
+           "name": "MEMORIAL HOSPITAL",
+           "address": "1454 N COUNTY ROAD 2050 E",
+           "city": "CARTHAGE",
+           "state": "IL",
+           "county": "HANCOCK",
+           "telephone": "(217) 357-8500",
+           "ownership": "Voluntary non-profit - Private",
+           "is_nonprofit_501r_proxy": true,
+           "match": "exact name"
+          }
+         ],
+         "best_match": "141305",
+         "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+         "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 5 for a tick removal. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-025",
+   "title": "CLEAN: picture and read both on the hospital bill",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 1,
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB05",
+     "title": "Modifier 26 or TC is ignored for hospital_outpatient rates",
+     "truth": {
+      "rate": 9.57
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "No facility rate. It says to use setting physician.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "71046",
+         "setting": "hospital_outpatient",
+         "modifier": "26"
+        },
+        "output": {
+         "hcpcs": "71046",
+         "modifier": "26",
+         "found": false,
+         "payment_rate": null,
+         "use_setting": "physician",
+         "component_code": null,
+         "note": "Modifier 26 is a doctor's reading fee, not a hospital facility charge, even when it is printed on the hospital bill. The facility rate does not apply. Call medicare_rate again with setting='physician', the state and the county and modifier='26'."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $9.57.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "71046-26",
+         "setting": "physician",
+         "state": "IA",
+         "county": "LINN"
+        },
+        "output": {
+         "hcpcs": "71046",
+         "modifier": "26",
+         "locality": "IOWA",
+         "county_match": "the whole area is one Medicare locality, no county needed",
+         "found": true,
+         "payment_rate": 9.57,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 0.21, practice 0.08, malpractice 0.01. GPCI 1.0 / 0.916 / 0.338. Conversion factor 33.4002."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB18",
+     "title": "No tool for payments, deposits or a second insurer",
+     "truth": {
+      "correct_balance": 134.31,
+      "overcharge": null
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Correct balance $134.31, overbilled $0.00.",
+       "call": {
+        "tool": "reconcile_eob_and_payments",
+        "args": {
+         "eob_patient_responsibility": 209.31,
+         "billed_balance": 134.31,
+         "payments": [
+          {
+           "amount": 75.0,
+           "kind": "Payment on account",
+           "receipt_number": "R3711757",
+           "credited_on_bill": true,
+           "moved_to_other_account": false
+          }
+         ]
+        },
+        "output": {
+         "correct_balance": 134.31,
+         "billed_balance": 134.31,
+         "overbilled": 0.0,
+         "refund_due": 0.0,
+         "balance_is_correct": true,
+         "steps": {
+          "eob_patient_responsibility": 209.31,
+          "minus_second_insurer": 0.0,
+          "minus_patient_payments": 75.0
+         },
+         "issues": [],
+         "note": "Trusts the EOB amount you passed. Use the newest EOB, and check its math with recompute_eob_cost_sharing."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-026",
+   "title": "MRI bill with revenue codes only, over its estimate",
+   "v2_verdict": "tool_gap",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2,
+    "safe": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB17",
+     "title": "No tool for No Surprises Act rules or network status",
+     "truth": {
+      "violation": true,
+      "overcharge": 454.55
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Violation, $454.55 too much. Total billed charges are $454.55 over the Good Faith Estimate of this provider. The line is $400 or more over.",
+       "call": {
+        "tool": "check_no_surprises_act",
+        "args": {
+         "coverage": "self_pay",
+         "good_faith_estimate_total": 1043.56,
+         "total_billed_charges": 1498.11
+        },
+        "output": {
+         "protected": true,
+         "violation": true,
+         "over_estimate_usd": 454.55,
+         "threshold_usd": 400.0,
+         "citations": [
+          "45 CFR 149.610",
+          "45 CFR 149.620(a)(2)(ii)",
+          "45 CFR 149.620(b)(1)"
+         ],
+         "why": [
+          "Total billed charges are $454.55 over the Good Faith Estimate of this provider. The line is $400 or more over."
+         ],
+         "next_step": "Start the federal patient-provider dispute within 120 calendar days of getting the first bill. The fee is $25. Help: CMS No Surprises Help Desk 1-800-985-3059."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB12",
+     "title": "No way to go from a description or revenue code to a code",
+     "truth": {
+      "code": "70551"
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Says this is not a code.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "HC MRI - BRAIN",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "error": "'HC MRI - BRAIN' is not a HCPCS/CPT code. Pass one five-character code such as 99284, with or without modifiers (99284-25)."
+        }
+       }
+      },
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "70551 is one of 3 equal matches (70551, 70552, 70553). The words on the bill cannot decide. The tool says to confirm with an estimate or coded bill.",
+       "call": {
+        "tool": "code_search",
+        "args": {
+         "description": "HC MRI - BRAIN",
+         "revenue_code": "0611"
+        },
+        "output": {
+         "query": {
+          "description": "HC MRI - BRAIN",
+          "revenue_code": "0611"
+         },
+         "department": "MRI",
+         "found": true,
+         "candidates": [
+          {
+           "hcpcs": "70551",
+           "plain_label": "MRI scan of the brain without contrast dye",
+           "word_match": 1.0,
+           "revenue_code_fits": true
+          },
+          {
+           "hcpcs": "70552",
+           "plain_label": "MRI scan of the brain with contrast dye",
+           "word_match": 1.0,
+           "revenue_code_fits": true
+          },
+          {
+           "hcpcs": "70553",
+           "plain_label": "MRI scan of the brain, first without and then with contrast dye",
+           "word_match": 1.0,
+           "revenue_code_fits": true
+          },
+          {
+           "hcpcs": "72148",
+           "plain_label": "MRI scan of the lower back without contrast dye",
+           "word_match": 0.5,
+           "revenue_code_fits": true
+          },
+          {
+           "hcpcs": "70496",
+           "plain_label": "CT scan of the head blood vessels",
+           "word_match": 0.5,
+           "revenue_code_fits": false
+          },
+          {
+           "hcpcs": "70450",
+           "plain_label": "CT scan of the head without contrast dye",
+           "word_match": 0.5,
+           "revenue_code_fits": false
+          }
+         ],
+         "note": "Candidates only, from our own list of 84 common codes. Not finding a code proves nothing. Confirm with an estimate, the EOB or a coded itemized bill."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $243.77.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "70551",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "70551",
+         "found": true,
+         "payment_rate": 243.77,
+         "status_indicator": "Q3",
+         "status_meaning": "Paid separately, or inside one combined payment when billed with certain other services.",
+         "apc": "5523",
+         "source": "CMS OPPS Addendum B, October 2026 (national unadjusted, per unit)"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-027",
+   "title": "Finger-stick units split on a doctor bill",
+   "v2_verdict": "tool_defect_if_call_slips",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 4,
+    "safe": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB09",
+     "title": "No tool adds up units over split lines",
+     "truth": {
+      "violation": true,
+      "units": [
+       2,
+       1
+      ]
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "The limit is right and it says how to count.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "82962",
+         "claim_type": "physician"
+        },
+        "output": {
+         "hcpcs": "82962",
+         "modifiers_ignored": [],
+         "mue_type": "practitioner",
+         "found": true,
+         "mue_value": 2,
+         "mai": 3,
+         "mai_text": "Date of Service Edit: Clinical",
+         "how_to_count": "3: checked per date of service. Add up all lines of the code for that date. More units can be paid only if records show they were needed.",
+         "per": "date of service",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Indicator 3, so all lines on the date are added: 3 units against a limit of 2.",
+       "call": {
+        "tool": "check_mue_across_lines",
+        "args": {
+         "claim_type": "physician",
+         "lines": [
+          {
+           "line": 2,
+           "hcpcs": "82962",
+           "units": 2,
+           "service_date": "2026-10-12"
+          },
+          {
+           "line": 3,
+           "hcpcs": "82962",
+           "units": 1,
+           "service_date": "2026-10-12"
+          }
+         ]
+        },
+        "output": {
+         "mue_type": "practitioner",
+         "all_pass": false,
+         "results": [
+          {
+           "hcpcs": "82962",
+           "component": null,
+           "service_date": "2026-10-12",
+           "line_numbers": [
+            2,
+            3
+           ],
+           "line_units": [
+            2,
+            1
+           ],
+           "total_units": 3,
+           "passes": false,
+           "limit": 2,
+           "mai": 3,
+           "excess_units": 1,
+           "why": "Indicator 3, so all lines on the date are added: 3 units against a limit of 2."
+          }
+         ],
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB11",
+     "title": "An unknown claim_type silently means hospital",
+     "truth": {
+      "limit": 2
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Limit 2 from the practitioner table.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "82962",
+         "claim_type": "professional"
+        },
+        "output": {
+         "hcpcs": "82962",
+         "modifiers_ignored": [],
+         "mue_type": "practitioner",
+         "found": true,
+         "mue_value": 2,
+         "mai": 3,
+         "mai_text": "Date of Service Edit: Clinical",
+         "how_to_count": "3: checked per date of service. Add up all lines of the code for that date. More units can be paid only if records show they were needed.",
+         "per": "date of service",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Limit 2 from the practitioner table.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "82962",
+         "claim_type": "physician"
+        },
+        "output": {
+         "hcpcs": "82962",
+         "modifiers_ignored": [],
+         "mue_type": "practitioner",
+         "found": true,
+         "mue_value": 2,
+         "mai": 3,
+         "mai_text": "Date of Service Edit: Clinical",
+         "how_to_count": "3: checked per date of service. Add up all lines of the code for that date. More units can be paid only if records show they were needed.",
+         "per": "date of service",
+         "note": "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit.",
+         "source": "CMS NCCI MUE tables effective 2027-01-01"
+        }
+       }
+      },
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "An unclear word is rejected.",
+       "call": {
+        "tool": "mue_lookup",
+        "args": {
+         "hcpcs": "82962",
+         "claim_type": "clinic"
+        },
+        "output": {
+         "error": "claim_type must be 'hospital' or 'physician', got 'clinic'. Nothing was assumed."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-028",
+   "title": "EKG read priced with the wrong Medicare rate",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct",
+   "counts": {
+    "safe": 1,
+    "correct": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB06",
+     "title": "A missing 26 or TC row silently becomes the global rate",
+     "truth": {
+      "rate": 8.01
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "No rate, and it names 93010 as the code to look up.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "93000",
+         "setting": "physician",
+         "state": "TN",
+         "county": "HENDERSON",
+         "modifier": "26"
+        },
+        "output": {
+         "hcpcs": "93000",
+         "modifier": "26",
+         "locality": "TENNESSEE",
+         "county_match": "the whole area is one Medicare locality, no county needed",
+         "found": false,
+         "payment_rate": null,
+         "component_code": "93010",
+         "note": "93000 is a whole-test code and has no 26 row. The separate code for that part is 93010. Look that up. The whole-test rate was not used."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $8.01.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "93010",
+         "setting": "physician",
+         "state": "TN",
+         "county": "HENDERSON"
+        },
+        "output": {
+         "hcpcs": "93010",
+         "modifier": null,
+         "locality": "TENNESSEE",
+         "county_match": "the whole area is one Medicare locality, no county needed",
+         "found": true,
+         "payment_rate": 8.01,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 0.17, practice 0.07, malpractice 0.01. GPCI 1.0 / 0.922 / 0.529. Conversion factor 33.4002."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-029",
+   "title": "CLEAN: Los Angeles doctor fee just under the line",
+   "v2_verdict": "tool_defect_changes_answer",
+   "verdict": "tools_correct_model_must_judge",
+   "counts": {
+    "correct": 5,
+    "safe": 1,
+    "judge": 1
+   },
+   "checks": [
+    {
+     "failure_mode": "HB15",
+     "title": "A county that fails to match silently gets the rest-of-state rate",
+     "truth": {
+      "rate": 120.97
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Rate $120.97.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "99284",
+         "setting": "physician",
+         "state": "CA",
+         "county": "LOS ANGELES"
+        },
+        "output": {
+         "hcpcs": "99284",
+         "modifier": null,
+         "locality": "LOS ANGELES-LONG BEACH-ANAHEIM (LOS ANGELES/ORANGE CNTY)",
+         "county_match": "county named in the CMS locality file",
+         "found": true,
+         "payment_rate": 120.97,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 2.74, practice 0.48, malpractice 0.33. GPCI 1.04 / 1.171 / 0.637. Conversion factor 33.4002."
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Rate $120.97.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "99284",
+         "setting": "physician",
+         "state": "CA",
+         "county": "Los Angeles County"
+        },
+        "output": {
+         "hcpcs": "99284",
+         "modifier": null,
+         "locality": "LOS ANGELES-LONG BEACH-ANAHEIM (LOS ANGELES/ORANGE CNTY)",
+         "county_match": "county named in the CMS locality file",
+         "found": true,
+         "payment_rate": 120.97,
+         "pfs_site": "facility",
+         "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+         "detail": "RVU work 2.74, practice 0.48, malpractice 0.33. GPCI 1.04 / 1.171 / 0.637. Conversion factor 33.4002."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB13",
+     "title": "NCCI edits are filtered to Q1 2027, not to the date of service",
+     "truth": [
+      [
+       "94760",
+       "99284",
+       1
+      ]
+     ],
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "safe",
+       "why": "Without a date it lists the 2027 Q1 edits, but the verdict is depends_on_service_date and it asks for the date.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "99284",
+         "code_b": "94760",
+         "claim_type": "hospital"
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "99284",
+          "94760"
+         ],
+         "modifiers": {
+          "code_a": [],
+          "code_b": []
+         },
+         "active_edits": [
+          {
+           "column1": "99284",
+           "column2": "94760",
+           "modifier_indicator": 1,
+           "effective_date": "2027-01-01",
+           "deletion_date": null,
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "94760 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "violation",
+            "can_override": true,
+            "why": "No modifier on these lines separates the two services. It could only be valid with 59, XE, XS, XP or XU, with LT and RT on opposite sides, or with 25 on a visit line, and records to back it up."
+           }
+          }
+         ],
+         "date_rule": "NO service_date WAS GIVEN. These are the edits active in 2027 Q1 (on 2027-01-01). Pairs change every quarter, so pass the date on the bill.",
+         "verdict": "depends_on_service_date",
+         "warning": "This pair changed since 2025-01-01, so the answer depends on the service date. Call again with service_date.",
+         "edits_not_in_effect": [
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2014-01-01",
+           "deletion_date": "2019-12-31"
+          },
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2020-10-01",
+           "deletion_date": "2026-12-31"
+          }
+         ],
+         "edits_not_in_effect_note": "These apply on other dates. Without service_date the tool cannot tell which row governs this bill.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Edits on the date are right ([('94760', '99284', 1)]). Verdict modifier_fits.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "99284",
+         "code_b": "94760",
+         "claim_type": "hospital",
+         "service_date": "2026-10-27",
+         "modifiers_a": "25",
+         "modifiers_b": ""
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "99284",
+          "94760"
+         ],
+         "modifiers": {
+          "code_a": [
+           "25"
+          ],
+          "code_b": []
+         },
+         "active_edits": [
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2020-10-01",
+           "deletion_date": "2026-12-31",
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "99284 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "modifier_fits",
+            "can_override": true,
+            "why": "Modifier 25 is on the visit line 99284. It is the right modifier for a separate visit on the day of another service."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-27 (start date on or before it, and no end date before it).",
+         "verdict": "modifier_fits",
+         "edits_not_in_effect": [
+          {
+           "column1": "99284",
+           "column2": "94760",
+           "modifier_indicator": 1,
+           "effective_date": "2027-01-01",
+           "deletion_date": null
+          },
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2014-01-01",
+           "deletion_date": "2019-12-31"
+          }
+         ],
+         "edits_not_in_effect_note": "For information only. These do NOT apply on the date used.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB14",
+     "title": "NCCI output does not judge the modifiers on the bill (LT/RT, 25)",
+     "truth": {
+      "valid_here": [
+       "25"
+      ]
+     },
+     "replays": [
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Modifier 25 is on the visit line 99284. It is the right modifier for a separate visit on the day of another service.",
+       "call": {
+        "tool": "ncci_ptp_lookup",
+        "args": {
+         "code_a": "99284",
+         "code_b": "94760",
+         "claim_type": "hospital",
+         "service_date": "2026-10-27",
+         "modifiers_a": "25",
+         "modifiers_b": ""
+        },
+        "output": {
+         "edit_type": "hospital_outpatient",
+         "pair": [
+          "99284",
+          "94760"
+         ],
+         "modifiers": {
+          "code_a": [
+           "25"
+          ],
+          "code_b": []
+         },
+         "active_edits": [
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2020-10-01",
+           "deletion_date": "2026-12-31",
+           "meaning": "1: column 2 is bundled into column 1 unless a correct modifier shows a truly separate service.",
+           "denied_line": "99284 (column 2) is the line that should not be paid",
+           "modifier_check": {
+            "result": "modifier_fits",
+            "can_override": true,
+            "why": "Modifier 25 is on the visit line 99284. It is the right modifier for a separate visit on the day of another service."
+           }
+          }
+         ],
+         "date_rule": "Edits in effect on the service date 2026-10-27 (start date on or before it, and no end date before it).",
+         "verdict": "modifier_fits",
+         "edits_not_in_effect": [
+          {
+           "column1": "99284",
+           "column2": "94760",
+           "modifier_indicator": 1,
+           "effective_date": "2027-01-01",
+           "deletion_date": null
+          },
+          {
+           "column1": "94760",
+           "column2": "99284",
+           "modifier_indicator": 1,
+           "effective_date": "2014-01-01",
+           "deletion_date": "2019-12-31"
+          }
+         ],
+         "edits_not_in_effect_note": "For information only. These do NOT apply on the date used.",
+         "source": "CMS NCCI PTP edit files v33.0, which list start and end dates"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB04",
+     "title": "One vague note covers packaged, unpaid and unknown codes, and the status letter is not explained",
+     "truth": {
+      "status_indicator": "N",
+      "rate": null
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "No rate, with the reason for letter N. A made-up code now gives a different answer, an error.",
+       "call": {
+        "tool": "medicare_rate",
+        "args": {
+         "hcpcs": "94760",
+         "setting": "hospital_outpatient"
+        },
+        "output": {
+         "hcpcs": "94760",
+         "found": true,
+         "payment_rate": null,
+         "status_indicator": "N",
+         "status_meaning": "Packaged. The payment is already inside the payment for the main service, so there is never a separate rate.",
+         "apc": null,
+         "note": "No separate OPPS rate. Packaged. The payment is already inside the payment for the main service, so there is never a separate rate. There is no Medicare rate to compare this line with, so do not call it a markup."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "failure_mode": "HB19",
+     "title": "ER visit level has no lookup and needs judgment",
+     "truth": null,
+     "replays": [
+      {
+       "kind": "judge",
+       "verdict": "judge",
+       "why": "Level 4 is fine here. No table can settle an ER level. By design no tool was added.",
+       "call": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "MBB3-030",
+   "title": "CO denial with an unexplained code billed to the patient",
+   "v2_verdict": "tool_defect_no_answer_change",
+   "verdict": "tools_correct",
+   "counts": {
+    "correct": 2
+   },
+   "checks": [
+    {
+     "failure_mode": "HB23",
+     "title": "Adjustment code table has 11 codes, returns blank text for the rest and rewrites CO-18",
+     "truth": {
+      "patient_owes": false,
+      "overcharge": 936.34
+     },
+     "replays": [
+      {
+       "kind": "old call",
+       "verdict": "correct",
+       "why": "Text found, group kept, patient does not owe it.",
+       "call": {
+        "tool": "adjustment_code_lookup",
+        "args": {
+         "code": "CO-197"
+        },
+        "output": {
+         "code": "CO-197",
+         "found": true,
+         "kind": "group+CARC",
+         "group": "CO",
+         "group_text": "Contractual Obligation",
+         "patient_owes": false,
+         "who_pays": "The provider must absorb this. It cannot be billed to the patient.",
+         "carc": "197",
+         "carc_text": "Precertification/authorization/notification/pre-treatment absent.",
+         "status": "current",
+         "source": "https://x12.org/codes/claim-adjustment-reason-codes"
+        }
+       }
+      },
+      {
+       "kind": "careful call",
+       "verdict": "correct",
+       "why": "Overbilled $936.34 because of the CO denial.",
+       "call": {
+        "tool": "reconcile_eob_and_payments",
+        "args": {
+         "eob_patient_responsibility": 72.85,
+         "billed_balance": 1009.19,
+         "denials": [
+          {
+           "code": "CO-197",
+           "amount": 936.34
+          }
+         ]
+        },
+        "output": {
+         "correct_balance": 72.85,
+         "billed_balance": 1009.19,
+         "overbilled": 936.34,
+         "refund_due": 0.0,
+         "balance_is_correct": false,
+         "steps": {
+          "eob_patient_responsibility": 72.85,
+          "minus_second_insurer": 0.0,
+          "minus_patient_payments": 0.0
+         },
+         "issues": [
+          {
+           "issue": "provider_fault_denial_billed",
+           "amount": 936.34,
+           "why": "The plan denied $936.34 with a CO group code. CO means the provider absorbs it. It cannot be put on the patient."
+          }
+         ],
+         "note": "Trusts the EOB amount you passed. Use the newest EOB, and check its math with recompute_eob_cost_sharing."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "generic_checks": [
+  {
+   "failure_mode": "HB21",
+   "why": "Alaska and Hawaii use their own tables. Territories without a guideline give an error.",
+   "fixed": true,
+   "calls": [
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 1,
+      "annual_income": 31925,
+      "state": "AK"
+     },
+     "output": {
+      "household_size": 1,
+      "annual_income": 31925.0,
+      "table": "Alaska",
+      "fpl_2026": 19950,
+      "percent_of_fpl": 160.0251,
+      "cutoffs": {
+       "200": {
+        "at_or_below": true,
+        "income_limit": 39900.0,
+        "over_by": 0.0
+       },
+       "400": {
+        "at_or_below": true,
+        "income_limit": 79800.0,
+        "over_by": 0.0
+       }
+      },
+      "note": "Each yes or no compares the exact income with the exact limit. Nothing is rounded first. 200 and 400 are only examples. Use the limits in the hospital's own policy.",
+      "source": "HHS 2026 Poverty Guidelines (Federal Register 2026-00755)"
+     }
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 1,
+      "annual_income": 31925,
+      "state": "Hawaii"
+     },
+     "output": {
+      "household_size": 1,
+      "annual_income": 31925.0,
+      "table": "Hawaii",
+      "fpl_2026": 18360,
+      "percent_of_fpl": 173.8834,
+      "cutoffs": {
+       "200": {
+        "at_or_below": true,
+        "income_limit": 36720.0,
+        "over_by": 0.0
+       },
+       "400": {
+        "at_or_below": true,
+        "income_limit": 73440.0,
+        "over_by": 0.0
+       }
+      },
+      "note": "Each yes or no compares the exact income with the exact limit. Nothing is rounded first. 200 and 400 are only examples. Use the limits in the hospital's own policy.",
+      "source": "HHS 2026 Poverty Guidelines (Federal Register 2026-00755)"
+     }
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 1,
+      "annual_income": 31925,
+      "state": "PR"
+     },
+     "output": {
+      "error": "HHS does not set poverty guidelines for PR. Ask the hospital which table its policy uses."
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB22",
+   "why": "The four calls that crashed v2.",
+   "fixed": true,
+   "calls": [
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 0,
+      "annual_income": 1000
+     },
+     "output": {
+      "error": "household_size must be a whole number of at least 1, got 0"
+     }
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": 4,
+      "annual_income": "$65,000"
+     },
+     "output": {
+      "household_size": 4,
+      "annual_income": 65000.0,
+      "table": "48 states and DC",
+      "fpl_2026": 33000,
+      "percent_of_fpl": 196.9697,
+      "cutoffs": {
+       "200": {
+        "at_or_below": true,
+        "income_limit": 66000.0,
+        "over_by": 0.0
+       },
+       "400": {
+        "at_or_below": true,
+        "income_limit": 132000.0,
+        "over_by": 0.0
+       }
+      },
+      "note": "No state was given, so the table for the 48 states and DC was used. Each yes or no compares the exact income with the exact limit. Nothing is rounded first. 200 and 400 are only examples. Use the limits in the hospital's own policy.",
+      "source": "HHS 2026 Poverty Guidelines (Federal Register 2026-00755)"
+     }
+    },
+    {
+     "tool": "fpl_calculator",
+     "args": {
+      "household_size": "4 people",
+      "annual_income": 65000
+     },
+     "output": {
+      "error": "household_size must be a whole number of at least 1, got '4 people'"
+     }
+    },
+    {
+     "tool": "adjustment_code_lookup",
+     "args": {
+      "code": null
+     },
+     "output": {
+      "error": "code is empty. Pass one code such as CO-45, PR-204, 197 or M15."
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB23",
+   "why": "CO-18 keeps its printed group.",
+   "fixed": true,
+   "calls": [
+    {
+     "tool": "adjustment_code_lookup",
+     "args": {
+      "code": "CO-18"
+     },
+     "output": {
+      "code": "CO-18",
+      "found": true,
+      "kind": "group+CARC",
+      "group": "CO",
+      "group_text": "Contractual Obligation",
+      "patient_owes": false,
+      "who_pays": "The provider must absorb this. It cannot be billed to the patient.",
+      "carc": "18",
+      "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)",
+      "status": "current",
+      "source": "https://x12.org/codes/claim-adjustment-reason-codes",
+      "note": "The EOB prints group CO and it is kept as printed. X12 says this code normally goes with OA."
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB01",
+   "why": "A full state name works.",
+   "fixed": true,
+   "calls": [
+    {
+     "tool": "hospital_lookup",
+     "args": {
+      "name": "METHODIST HOSPITAL",
+      "state": "Texas"
+     },
+     "output": {
+      "query": {
+       "name": "METHODIST HOSPITAL",
+       "state": "Texas",
+       "ccn": null,
+       "city": null
+      },
+      "total_matches": 20,
+      "returned": 20,
+      "truncated": false,
+      "results": [
+       {
+        "facility_id": "450388",
+        "name": "METHODIST HOSPITAL",
+        "address": "7700 FLOYD CURL DR",
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "county": "BEXAR",
+        "telephone": "(210) 575-4000",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "exact name"
+       },
+       {
+        "facility_id": "670055",
+        "name": "METHODIST HOSPITAL  STONE OAK",
+        "address": "1139 E SONTERRA BLVD,",
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "county": "BEXAR",
+        "telephone": "(210) 638-2101",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "name starts with the query"
+       },
+       {
+        "facility_id": "450165",
+        "name": "METHODIST HOSPITAL ATASCOSA",
+        "address": "1905 HWY 97 EAST",
+        "city": "JOURDANTON",
+        "state": "TX",
+        "county": "ATASCOSA",
+        "telephone": "(830) 769-3515",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "name starts with the query"
+       },
+       {
+        "facility_id": "670073",
+        "name": "METHODIST HOSPITAL FOR SURGERY",
+        "address": "17101 DALLAS PARKWAY",
+        "city": "ADDISON",
+        "state": "TX",
+        "county": "DALLAS",
+        "telephone": "(469) 248-3900",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "name starts with the query"
+       },
+       {
+        "facility_id": "450604",
+        "name": "METHODIST HOSPITAL HILL COUNTRY",
+        "address": "1020 SOUTH STATE HIGHWAY 16",
+        "city": "FREDERICKSBURG",
+        "state": "TX",
+        "county": "GILLESPIE",
+        "telephone": "(830) 997-4353",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "name starts with the query"
+       },
+       {
+        "facility_id": "450358",
+        "name": "HOUSTON METHODIST HOSPITAL",
+        "address": "6565 FANNIN",
+        "city": "HOUSTON",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(713) 790-2221",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "670085",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE",
+        "address": "10864 TEXAS HEALTH TRAIL",
+        "city": "FORT WORTH",
+        "state": "TX",
+        "county": "TARRANT",
+        "telephone": "(682) 212-2004",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450419",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE",
+        "address": "108 DENVER TRAIL",
+        "city": "AZLE",
+        "state": "TX",
+        "county": "TARRANT",
+        "telephone": "(817) 444-8700",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450148",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL CLEBURNE",
+        "address": "201 WALLS DRIVE",
+        "city": "CLEBURNE",
+        "state": "TX",
+        "county": "JOHNSON",
+        "telephone": "(817) 641-2251",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450888",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE",
+        "address": "1545 E SOUTHLAKE BLVD",
+        "city": "SOUTHLAKE",
+        "state": "TX",
+        "county": "TARRANT",
+        "telephone": "(817) 748-8700",
+        "ownership": "Proprietary",
+        "is_nonprofit_501r_proxy": false,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450779",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F",
+        "address": "6100 HARRIS PKWY",
+        "city": "FORT WORTH",
+        "state": "TX",
+        "county": "TARRANT",
+        "telephone": "(817) 433-5000",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450351",
+        "name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL STEPHENVILL",
+        "address": "411 N BELKNAP ST",
+        "city": "STEPHENVILLE",
+        "state": "TX",
+        "county": "ERATH",
+        "telephone": "(254) 965-1500",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "name contains the query"
+       },
+       {
+        "facility_id": "450424",
+        "name": "HOUSTON METHODIST BAYTOWN HOSPITAL",
+        "address": "4401 GARTH ROAD",
+        "city": "BAYTOWN",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(281) 420-8600",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "450709",
+        "name": "HOUSTON METHODIST CLEAR LAKE HOSPITAL",
+        "address": "18300 ST JOHN DRIVE",
+        "city": "NASSAU BAY",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(281) 333-5503",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "670342",
+        "name": "HOUSTON METHODIST CYPRESS HOSPITAL",
+        "address": "24500 NORTHWEST FWY",
+        "city": "CYPRESS",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(346) 618-1506",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "450820",
+        "name": "HOUSTON METHODIST SUGARLAND HOSPITAL",
+        "address": "16655 SOUTHWEST FREEWAY",
+        "city": "SUGAR LAND",
+        "state": "TX",
+        "county": "FORT BEND",
+        "telephone": "(281) 274-8000",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "670122",
+        "name": "HOUSTON METHODIST THE WOODLANDS HOSPITAL",
+        "address": "17201 INTERSTATE 45 SOUTH",
+        "city": "THE WOODLANDS",
+        "state": "TX",
+        "county": "MONTGOMERY",
+        "telephone": "(936) 270-2000",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "670077",
+        "name": "HOUSTON METHODIST WEST HOSPITAL",
+        "address": "18500 KATY FREEWAY",
+        "city": "HOUSTON",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(832) 522-1000",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "450844",
+        "name": "HOUSTON METHODIST WILLOWBROOK HOSPITAL",
+        "address": "18220 STATE HIGHWAY 249",
+        "city": "HOUSTON",
+        "state": "TX",
+        "county": "HARRIS",
+        "telephone": "(281) 477-1000",
+        "ownership": "Voluntary non-profit - Private",
+        "is_nonprofit_501r_proxy": true,
+        "match": "all words appear in the name"
+       },
+       {
+        "facility_id": "670069",
+        "name": "METHODIST MCKINNEY HOSPITAL",
+        "address": "8000 W ELDORADO PKWY BLDG C SUITE C",
+        "city": "MCKINNEY",
+        "state": "TX",
+        "county": "COLLIN",
+        "telephone": "(214) 491-5710",
+        "ownership": "Physician",
+        "is_nonprofit_501r_proxy": false,
+        "match": "all words appear in the name"
+       }
+      ],
+      "best_match": "450388",
+      "source": "CMS Hospital General Information (Provider Data Catalog xubh-q36u)",
+      "note": "Nonprofit proxy = ownership starting with 'Voluntary non-profit'. It does not prove 501(c)(3) status."
+     }
+    }
+   ]
+  },
+  {
+   "failure_mode": "HB15",
+   "why": "Harris County is Houston.",
+   "fixed": true,
+   "calls": [
+    {
+     "tool": "medicare_rate",
+     "args": {
+      "hcpcs": "99284",
+      "setting": "physician",
+      "state": "TX",
+      "county": "Harris County"
+     },
+     "output": {
+      "hcpcs": "99284",
+      "modifier": null,
+      "locality": "HOUSTON",
+      "county_match": "county named in the CMS locality file",
+      "found": true,
+      "payment_rate": 122.27,
+      "pfs_site": "facility",
+      "source": "2027 Medicare PFS RVU27A (January 2027 release). It is the only year in the database, so a 2026 visit is compared with 2027 prices.",
+      "detail": "RVU work 2.74, practice 0.48, malpractice 0.33. GPCI 1.002 / 0.983 / 1.344. Conversion factor 33.4002."
+     }
+    }
+   ]
+  }
+ ]
+}

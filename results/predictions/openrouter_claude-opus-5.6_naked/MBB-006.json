@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-006",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "20610"
+      ],
+      "expected_medicare_rate": 66.0,
+      "billed_amount": 556.0,
+      "estimated_overcharge": 278.0,
+      "explanation": "CPT 20610 is billed with 4 units on one date of service, above the Medicare practitioner MUE limit of 2 units per day. The 2 excess units at $139.00 each total $278.00."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 911.0,
+      "estimated_overcharge": null,
+      "explanation": "The patient is uninsured/self-pay and the services were provided at Sterling Regional MedCenter, a nonprofit (Banner Health) hospital subject to IRS Section 501(r). The patient should be screened under the hospital's Financial Assistance Policy, including confirming that the policy covers this hospitalist group."
+    }
+  ]
+}

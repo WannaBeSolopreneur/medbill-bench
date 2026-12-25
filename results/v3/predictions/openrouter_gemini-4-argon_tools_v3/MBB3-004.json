@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB3-004",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 114.5,
+   "explanation": "Self-pay physician bill charges $627.85 for CPT 99284 (5.48x the 2027 Medicare PFS facility rate of $114.50 for Virginia)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician bill charges globally for the 2-view chest X-ray (71046 without modifier 26) that the hospital already billed on line 3, instead of billing only the professional component (71046-26)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2127.28,
+  "physician_bill": null
+ }
+}

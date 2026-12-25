@@ -1,0 +1,21 @@
+{
+ "case_id": "MBB3-019",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "93306"
+   ],
+   "overcharge_usd": 1666.54,
+   "explanation": "The hospital bill charges $1,878.68 for a single unit of 93306, but the EOB shows the patient owes only $212.14 after the insurer\u2019s $848.54 payment and the $818.00 contractual adjustment. The EOB\u2019s $212.14 is correct: the allowed amount ($1,060.68) minus the insurer\u2019s $848.54 payment leaves $212.14 for the patient. The hospital\u2019s charge of $1,878.68 is a $1,666.54 overcharge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 212.14,
+  "physician_bill": null
+ }
+}

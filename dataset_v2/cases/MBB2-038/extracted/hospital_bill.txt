@@ -1,0 +1,38 @@
+Unity Medical Center
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $104.97                                   12/16/2026                        618479467                 11/21/2026
+    Guarantor: Morgan Demoray        Coverage on file: UnitedChoice Health - UnitedChoice HDHP 4000
+
+
+Visit details
+Emergency department visit | 10/22/2026 - 10/22/2026 | Manchester, TN
+
+#     Date            Description                                                                          Qty               Amount
+1     10/22/2026      ER Visit Level 4                                                                       1              $1,254.00
+2     10/22/2026      Ketorolac INJ Per 15MG                                                                 2                 $62.58
+3     10/22/2026      Urinalysis Auto No Scope                                                               1                 $53.12
+4     10/22/2026      IV Push Single/initial Drug                                                            1               $649.41
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $2,019.11
+Payments, adjustments and credits
+    11/15/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                 -$944.69
+    11/15/2026       CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                                   -$969.45
+
+
+PATIENT BALANCE DUE                                                                                                        $104.97
+
+Questions about this bill? Call Patient Financial Services at (931) 728-6354, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                             Page 1
+

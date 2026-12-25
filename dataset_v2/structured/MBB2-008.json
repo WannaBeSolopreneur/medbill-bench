@@ -1,0 +1,615 @@
+{
+ "payload": {
+  "case_id": "MBB2-008",
+  "hospital": {
+   "facility_id": "450021",
+   "facility_name": "BAYLOR UNIVERSITY MEDICAL CENTER",
+   "address": "3500 GASTON AVE",
+   "city": "DALLAS",
+   "state": "TX",
+   "zip_code": "75246",
+   "county": "DALLAS",
+   "telephone": "(214) 820-8082",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Morgan Fictora",
+   "dob": "11/11/1990",
+   "address": "9030 Birch St, Dallas, TX 75246",
+   "member_id": "ZR029189427",
+   "group": "369046"
+  },
+  "account": "347204606",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "62-4312449",
+  "hospital_npi": "1445096323",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-18",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 693.09,
+     "amount": 693.09,
+     "show_code": true,
+     "cdm": "687858"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-18",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 40.19,
+     "amount": 40.19,
+     "show_code": true,
+     "cdm": "468161"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-18",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 152.64,
+     "amount": 152.64,
+     "show_code": true,
+     "cdm": "666545"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-18",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 152.64,
+     "amount": 152.64,
+     "show_code": true,
+     "cdm": "666545"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-18",
+     "rev": "0324",
+     "code": "71046",
+     "mods": [],
+     "desc": "XR CHEST 2 VIEWS",
+     "units": 1,
+     "unit_price": 332.94,
+     "amount": 332.94,
+     "show_code": true,
+     "cdm": "514377"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-18",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1587.54,
+     "amount": 1587.54,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 7,
+     "date": "2026-10-18",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 19.69,
+     "amount": 78.76,
+     "show_code": true,
+     "cdm": "574689"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-12",
+     "desc": "INS PAYMENT/ADJUSTMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -1961.74
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-18",
+   "due_date": "2026-12-13",
+   "show_fap_line": true,
+   "from": "2026-10-18",
+   "through": "2026-10-18",
+   "total_charges": 3037.8,
+   "balance": 1076.06
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Frontline Emergency Care Group",
+   "specialty": "emergency medicine",
+   "network": "out-of-network",
+   "pos": "23",
+   "npi": "1596715008",
+   "tin": "26-1702144",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-18",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 394.15,
+     "amount": 394.15,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-12",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": 0.0
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-15",
+   "address": "900 Medical Pkwy Ste 235, Dallas, TX 75246",
+   "account": "P1617839",
+   "total_charges": 394.15,
+   "balance": 394.15
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "BAYLOR UNIVERSITY MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "54569480274",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-18",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 693.09,
+       "discount": 280.2,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 412.89,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 412.89,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-18",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 40.19,
+       "discount": 26.53,
+       "allowed": 13.66,
+       "not_covered": 0.0,
+       "deductible": 13.66,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 13.66,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-18",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 152.64,
+       "discount": 100.74,
+       "allowed": 51.9,
+       "not_covered": 0.0,
+       "deductible": 51.9,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.9,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-18",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 152.64,
+       "discount": 100.74,
+       "allowed": 51.9,
+       "not_covered": 0.0,
+       "deductible": 51.9,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.9,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-18",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 332.94,
+       "discount": 164.01,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 168.93,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 168.93,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-18",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1587.54,
+       "discount": 777.57,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-18",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 78.76,
+       "discount": 51.98,
+       "allowed": 26.78,
+       "not_covered": 0.0,
+       "deductible": 26.78,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 26.78,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 400.0,
+      "oop_met": 400.0
+     },
+     "ytd_after": {
+      "ded_met": 1126.06,
+      "oop_met": 1476.06
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 3037.8,
+     "total_discount": 1501.77,
+     "total_allowed": 1536.03,
+     "total_not_covered": 0.0,
+     "total_deductible": 726.06,
+     "total_copay": 350.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 459.97,
+     "total_you_owe": 1076.06,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-18",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 693.09,
+       "discount": 280.2,
+       "allowed": 412.89,
+       "not_covered": 0.0,
+       "deductible": 412.89,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 412.89,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-18",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 40.19,
+       "discount": 26.53,
+       "allowed": 13.66,
+       "not_covered": 0.0,
+       "deductible": 13.66,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 13.66,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-18",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 152.64,
+       "discount": 100.74,
+       "allowed": 51.9,
+       "not_covered": 0.0,
+       "deductible": 51.9,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.9,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-18",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 152.64,
+       "discount": 100.74,
+       "allowed": 51.9,
+       "not_covered": 0.0,
+       "deductible": 51.9,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.9,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-18",
+       "code": "71046",
+       "rev": "0324",
+       "desc": "XR CHEST 2 VIEWS",
+       "billed": 332.94,
+       "discount": 164.01,
+       "allowed": 168.93,
+       "not_covered": 0.0,
+       "deductible": 168.93,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 168.93,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-18",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1587.54,
+       "discount": 777.57,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 7,
+       "date": "2026-10-18",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 78.76,
+       "discount": 51.98,
+       "allowed": 26.78,
+       "not_covered": 0.0,
+       "deductible": 26.78,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 26.78,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1076.06,
+     "correct_plan_paid": 459.97,
+     "processed": "2026-11-09"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Frontline Emergency Care Group",
+     "network": "Out-of-network",
+     "claim_no": "64988135854",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-18",
+       "code": "99284",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 394.15,
+       "discount": 0.0,
+       "allowed": 222.62,
+       "not_covered": 171.53,
+       "deductible": 222.62,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 394.15,
+       "codes": [
+        "PR-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1126.06,
+      "oop_met": 1476.06
+     },
+     "ytd_after": {
+      "ded_met": 1348.68,
+      "oop_met": 1698.68
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 394.15,
+     "total_discount": 0.0,
+     "total_allowed": 222.62,
+     "total_not_covered": 171.53,
+     "total_deductible": 222.62,
+     "total_copay": 0.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 0.0,
+     "total_you_owe": 394.15,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-18",
+       "code": "99284",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 394.15,
+       "discount": 0.0,
+       "allowed": 222.62,
+       "not_covered": 171.53,
+       "deductible": 222.62,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 394.15,
+       "codes": [
+        "PR-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 394.15,
+     "correct_plan_paid": 0.0,
+     "processed": "2026-11-09"
+    }
+   ],
+   "processed": "2026-11-09",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Morgan Fictora",
+    "dob": "11/11/1990",
+    "address": "9030 Birch St, Dallas, TX 75246",
+    "member_id": "ZR029189427",
+    "group": "369046"
+   }
+  }
+ ]
+}

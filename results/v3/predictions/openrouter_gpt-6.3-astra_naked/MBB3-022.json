@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "The out-of-network hospital provided emergency care protected by the No Surprises Act. The in-network deductible was already met, so the patient owes only 30% of the $1,164.74 allowed amount ($349.42), not the billed balance of $1,416.25."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

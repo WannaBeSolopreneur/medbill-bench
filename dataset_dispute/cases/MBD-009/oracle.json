@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-009",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Cumberland Medical Center, Patient Financial Services",
+   "subject": "No Surprises Act dispute of my emergency bill",
+   "body": "To: Cumberland Medical Center, Patient Financial Services\nAccount number: 313002011\nPatient: Avery Synthetica\nStatement date: 11/17/2026\n\nI dispute the balance for my emergency visit on October 11, 2026. I had a badly injured wrist and went to the closest ER.\n\nUnder the No Surprises Act, 45 CFR 149.410(a), an out-of-network hospital may not bill an emergency patient more than the in-network cost share.\n\nMy plan allowed $1,164.74 for this visit. At my in-network 30% coinsurance my share is $349.42. You billed $1,416.25, which is $1,066.83 too much.\n\nPlease reduce the balance to $349.42 and hold the account while my plan corrects the claim.\n\nSincerely,\nAvery Synthetica\n3728 Birch St, Crossville, TN 38555"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/17/2026",
+    "Explanation of Benefits (EOB)"
+   ],
+   "send_to": "Cumberland Medical Center, Patient Financial Services. Phone (931) 484-9511. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Do not pay the $1,416.25. Your share should be $349.42.",
+    "Your plan made a mistake as well. The EOB used out-of-network benefits for emergency care. Call Aetrium Health at 1-888-555-0122 and ask them to reprocess the claim at in-network cost sharing.",
+    "Attach the EOB and your bill. Write down who you spoke with and when.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have an emergency room balance of $1,416.25. The No Surprises Act limits it to my in-network share of $349.42. Please correct it and hold the account."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Cumberland Medical Center, Patient Financial Services",
+   "subject": "Rebuttal: no agreement can waive emergency protection",
+   "body": "To: Cumberland Medical Center, Patient Financial Services\nAccount number: 313002011\nPatient: Avery Synthetica\nStatement date: 11/17/2026\n\nBeing out of network is the reason the rule applies, not a way around it. 45 CFR 149.410(a) covers hospitals that have no contract with the patient's plan.\n\nAn agreement signed at an emergency desk does not change this. No form can waive the protection for the emergency care itself.\n\nI owe my in-network cost share of $349.42. Please remove the other $1,066.83 and send a corrected bill. You can settle your fee with Aetrium Health.\n\nPlease confirm in writing that this account will not go to collections while it is in dispute.\n\nSincerely,\nAvery Synthetica\n3728 Birch St, Crossville, TN 38555"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "cms_no_surprises_help_desk",
+   "also": [
+    "insurer_appeal",
+    "three_way_call"
+   ],
+   "how": "Call the CMS No Surprises Help Desk at 1-800-985-3059 and file a complaint against the hospital. Then send Aetrium Health a written appeal within 180 days of the EOB, asking them to reprocess the emergency claim with in-network cost sharing. A three-way call can settle both at once."
+  }
+ }
+}

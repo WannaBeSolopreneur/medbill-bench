@@ -1,0 +1,51 @@
+{
+  "bill_id": "MBB-015",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214"
+      ],
+      "explanation": "CPT 99214 billed twice on 01/14/2027 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1,
+        2
+      ],
+      "codes": [
+        "99214"
+      ],
+      "explanation": "Total units of 99214 on 01/14/2027 = 2, exceeding Practitioner MUE of 1."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        1,
+        3
+      ],
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "explanation": "E/M 99214 and therapeutic exercise 97110 same DOS without modifier 25 on the E/M."
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        3
+      ],
+      "codes": [
+        "99214",
+        "97110"
+      ],
+      "explanation": "Second 99214 line and 97110 same DOS without modifier 25."
+    }
+  ]
+}

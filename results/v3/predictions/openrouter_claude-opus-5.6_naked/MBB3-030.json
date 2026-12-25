@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB3-030",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "72148"
+   ],
+   "overcharge_usd": 936.34,
+   "medicare_rate": null,
+   "explanation": "The in-network EOB denied the MRI (72148, $936.34) with CO-197 (no precertification/authorization). This is a contractual obligation, so the provider must absorb it and the patient owes $0 for that line. The hospital never wrote it off and billed it to the patient. The bill shows $1,009.19 due, but the EOB patient responsibility is $72.85."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 72.85,
+  "physician_bill": null
+ }
+}

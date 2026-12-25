@@ -1,0 +1,43 @@
+{
+ "case_id": "MBD-005",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Dispute of line 4, second colonoscopy charge",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 219183493\nPatient: Logan Placeholt\nStatement date: 11/20/2026\n\nI dispute line 4 of my bill for October 21, 2026: code 45378 with modifier 59, billed at $3,419.03.\n\nI had one colonoscopy, and a polyp was removed during it. Line 2 bills that as code 45385. A look-only scope is part of the scope that removes a polyp.\n\nThe national NCCI edits list 45378 as bundled into 45385 with modifier indicator 0. That means no modifier, including 59, can make both payable for the same session.\n\nPlease remove line 4, send my insurer a corrected claim, and hold my $2,239.66 balance until the new EOB arrives.\n\nSincerely,\nLogan Placeholt\n4922 Cedar St, Portsmouth, OH 45662"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/20/2026",
+    "Explanation of Benefits (EOB)"
+   ],
+   "send_to": "Southern Ohio Medical Center, Patient Financial Services. Phone (740) 356-8435. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "There is a second mistake, and it belongs to your insurer. Your plan takes 30% of the allowed amount, but this EOB took 30% of the billed amount.",
+    "By our math your share on the allowed amounts is $1,231.27, not $2,239.66. That is $1,008.39 too much. With line 4 removed as well, you should owe $732.47.",
+    "Call Aetrium Health at 1-888-555-0122 and ask them to reprocess the claim using the allowed amounts. Attach the EOB to everything you send.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I am calling about my balance of $2,239.66. Line 4 is a second colonoscopy code with modifier 59 on a pair that cannot be split. Please send it to coding review and hold the account."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Southern Ohio Medical Center, Patient Financial Services",
+   "subject": "Rebuttal: modifier 59 cannot unlock codes 45385 and 45378",
+   "body": "To: Southern Ohio Medical Center, Patient Financial Services\nAccount number: 219183493\nPatient: Logan Placeholt\nStatement date: 11/20/2026\n\nYour reply says modifier 59 allows both procedures to be paid. For this pair that is not correct.\n\nThe NCCI edit for 45385 and 45378 has modifier indicator 0. CMS uses 0 for pairs where a modifier never overrides the edit. So 59 has no effect here, no matter who reviewed it.\n\nPlease remove line 4, code 45378 at $3,419.03, and send Aetrium Health a corrected claim. If you refuse, please have your compliance department send me the written rule you rely on.\n\nI will pay my correct share once the claim is fixed. Please hold the account until then.\n\nSincerely,\nLogan Placeholt\n4922 Cedar St, Portsmouth, OH 45662"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "insurer_appeal",
+   "also": [
+    "three_way_call",
+    "coding_compliance_review"
+   ],
+   "how": "Appeal in writing to Aetrium Health within 180 days of the EOB. Ask for two fixes: deny code 45378 as bundled, and take 30% coinsurance on the allowed amount, not the billed amount. The second fix alone is worth $1,008.39. With both, you owe $732.47. Ask for a three-way call with the hospital at 1-888-555-0122."
+  }
+ }
+}

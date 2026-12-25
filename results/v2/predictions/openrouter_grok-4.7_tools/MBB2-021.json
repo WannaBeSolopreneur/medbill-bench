@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 930.83,
+   "medicare_rate": null,
+   "explanation": "Facility billed 3 units of 20610 (aspirate/inject major joint) on 10/09/2026; outpatient-hospital MUE is 2. Excess 1 unit at $930.83."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "Self-pay hospital charges of $2,933.55 are $1,861.66 above this facility's Good Faith Estimate of $1,071.89 (threshold is $400), driven by billing 3 units of 20610 instead of the estimated 1."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 36.65,
+   "explanation": "Self-pay professional charge of $204.93 for 20610 is more than 5 times the 2027 PFS facility rate of $36.65 (North Carolina)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

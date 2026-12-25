@@ -1,0 +1,27 @@
+{
+ "case_id": "MBB3-022",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "29125",
+    "99284",
+    "73110"
+   ],
+   "overcharge_usd": 1066.83,
+   "medicare_rate": null,
+   "explanation": "Out-of-network hospital balance-billed for emergency care. The No Surprises Act limits the patient to in-network cost sharing: deductible already met, so 30% of the $1,164.74 allowed amount = $349.42. The bill asks for $1,416.25 (50% out-of-network coinsurance plus $833.87 above the allowed amount), which is $1,066.83 too much."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 349.42,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "case_id": "MBB3-009",
+ "findings": [
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 1158.07,
+   "medicare_rate": null,
+   "explanation": "St. Mary's Hospital (CCN 140166) is a voluntary non-profit hospital. For a 1-person household in 2026, the federal poverty level is $15,960 (200% FPL = $31,920; 400% FPL = $63,840). The patient's annual income of $31,925 is 200.03% of FPL (above 200% but below 400% FPL), qualifying the uninsured patient for a 50% charity care discount ($1,158.07 off the $2,316.13 hospital bill)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1158.06,
+  "physician_bill": 706.09
+ }
+}

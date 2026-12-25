@@ -1,0 +1,45 @@
+{
+ "case_id": "MBB3-010",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": 459.97,
+   "explanation": "The hospital billed the patient $1,401.21 for an ER visit level 4 (99284-25), but the EOB shows the plan denied $2,406.60 with a CO-45 write-off. The patient should owe only the remaining $1,691.80 minus the $459.97 payment, not the full $1,401.21."
+  },
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 92.59,
+   "explanation": "The physician billed the patient $422.60 for a hospitalist visit, but the EOB shows the patient\u2019s responsibility is $237.42 after the $92.59 payment. The remaining $330.01 balance on the bill is incorrect."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99222"
+   ],
+   "overcharge_usd": 210.08,
+   "explanation": "The hospitalist (ancillary provider) at an in-network facility billed $422.60, but the in-network cost share is $212.52. The patient cannot be billed more than the in-network share for this service."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1231.83,
+  "physician_bill": null
+ }
+}

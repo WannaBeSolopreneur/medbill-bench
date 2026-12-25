@@ -1,0 +1,348 @@
+{
+ "payload": {
+  "case_id": "MBB3-001",
+  "hospital": {
+   "facility_id": "360006",
+   "facility_name": "RIVERSIDE METHODIST HOSPITAL",
+   "address": "3535 OLENTANGY RIVER RD",
+   "city": "COLUMBUS",
+   "state": "OH",
+   "zip_code": "43214",
+   "county": "FRANKLIN",
+   "telephone": "(614) 566-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Skyler Placeholt",
+   "dob": "06/07/1968",
+   "address": "4416 Maple St, Columbus, OH 43214",
+   "member_id": "MB044414616",
+   "group": "393624"
+  },
+  "account": "682126788",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "57-2401775",
+  "hospital_npi": "1090632661",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-09",
+     "rev": "0270",
+     "code": null,
+     "mods": [],
+     "desc": "KNEE SLEEVE ELASTIC",
+     "units": 1,
+     "unit_price": 89.95,
+     "amount": 89.95,
+     "show_code": false,
+     "cdm": "317059"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-09",
+     "rev": "0320",
+     "code": "73562",
+     "mods": [
+      "RT"
+     ],
+     "desc": "XR KNEE 3 VIEWS",
+     "units": 1,
+     "unit_price": 367.86,
+     "amount": 367.86,
+     "show_code": true,
+     "cdm": "944317"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-09",
+     "rev": "0320",
+     "code": "73560",
+     "mods": [
+      "59",
+      "RT"
+     ],
+     "desc": "XR KNEE 1-2 VIEWS",
+     "units": 1,
+     "unit_price": 287.42,
+     "amount": 287.42,
+     "show_code": true,
+     "cdm": "378903"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-09",
+     "rev": "0450",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 1,
+     "unit_price": 919.5,
+     "amount": 919.5,
+     "show_code": true,
+     "cdm": "895911"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-09",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -406.2
+    },
+    {
+     "date": "2026-11-09",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -949.07
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-15",
+   "due_date": "2026-12-10",
+   "show_fap_line": true,
+   "from": "2026-10-09",
+   "through": "2026-10-09",
+   "total_charges": 1664.73,
+   "balance": 309.46
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "RIVERSIDE METHODIST HOSPITAL",
+     "network": "In-network",
+     "claim_no": "21396621786",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-09",
+       "code": null,
+       "rev": "0270",
+       "desc": "KNEE SLEEVE ELASTIC",
+       "billed": 89.95,
+       "discount": 59.37,
+       "allowed": 30.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 6.12,
+       "plan_paid": 24.46,
+       "you_owe": 6.12,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-09",
+       "code": "73562",
+       "rev": "0320",
+       "desc": "XR KNEE 3 VIEWS",
+       "billed": 367.86,
+       "discount": 234.49,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 26.67,
+       "plan_paid": 106.7,
+       "you_owe": 26.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-09",
+       "code": "73560",
+       "rev": "0320",
+       "desc": "XR KNEE 1-2 VIEWS",
+       "billed": 287.42,
+       "discount": 154.05,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 26.67,
+       "plan_paid": 106.7,
+       "you_owe": 26.67,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-09",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 919.5,
+       "discount": 501.16,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 168.34,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 5000.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 5000.0
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1664.73,
+     "total_discount": 949.07,
+     "total_allowed": 715.66,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 250.0,
+     "total_coinsurance": 59.46,
+     "total_plan_paid": 406.2,
+     "total_you_owe": 309.46,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-09",
+       "code": null,
+       "rev": "0270",
+       "desc": "KNEE SLEEVE ELASTIC",
+       "billed": 89.95,
+       "discount": 59.37,
+       "allowed": 30.58,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 30.58,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-09",
+       "code": "73562",
+       "rev": "0320",
+       "desc": "XR KNEE 3 VIEWS",
+       "billed": 367.86,
+       "discount": 234.49,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 133.37,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-09",
+       "code": "73560",
+       "rev": "0320",
+       "desc": "XR KNEE 1-2 VIEWS",
+       "billed": 287.42,
+       "discount": 154.05,
+       "allowed": 133.37,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 133.37,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-09",
+       "code": "99283",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 919.5,
+       "discount": 501.16,
+       "allowed": 418.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 418.34,
+       "you_owe": 0.0,
+       "codes": [
+        "CO-45"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 0.0,
+     "correct_plan_paid": 715.66,
+     "processed": "2026-11-06"
+    }
+   ],
+   "processed": "2026-11-06",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Skyler Placeholt",
+    "dob": "06/07/1968",
+    "address": "4416 Maple St, Columbus, OH 43214",
+    "member_id": "MB044414616",
+    "group": "393624"
+   }
+  }
+ ]
+}

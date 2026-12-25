@@ -1,0 +1,79 @@
+{
+  "case_id": "MBB3-008",
+  "title": "Sleep studies, NCCI edit that ended after the visit",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "date_of_service": "2026-10-13",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360055",
+    "name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+    "printed_name": "INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL",
+    "city": "WARREN",
+    "state": "OH",
+    "county": "TRUMBULL",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB3-008-T1",
+      "trap_type": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "codes": [
+        "95810",
+        "95806"
+      ],
+      "overcharge_usd": 794.01,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 95810/95806, modifier indicator 0, in effect until 2026-12-31. The visit was in October 2026, so the edit applied.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "harness_failure_mode": [
+        "HB13"
+      ],
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "harness_failure_mode": [
+    "HB13"
+  ],
+  "billed_balances": {
+    "hospital_bill": 175.67,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 140.37
+  },
+  "total_overcharge_usd": 794.01,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

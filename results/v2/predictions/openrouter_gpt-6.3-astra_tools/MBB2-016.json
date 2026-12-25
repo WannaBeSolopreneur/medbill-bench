@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-016",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    11
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": 479.56,
+   "medicare_rate": null,
+   "explanation": "Line 11 repeats the head CT on line 1 with the same CDM number and charge, posted the day after the visit. The patient reports only one CT scan, and there is no offsetting credit."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 426.3,
+   "explanation": "The uninsured patient was charged $2,467.64 for the level 4 ER visit, approximately 5.79 times the Medicare OPPS rate of $426.30."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3735.8,
+   "medicare_rate": null,
+   "explanation": "CMS lists Riverside Methodist Hospital as a voluntary nonprofit. The patient's $22,000 income for a household of one is 137.8% of the 2026 federal poverty guideline, qualifying for full financial assistance under the applicable 200% FPL threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": 166.49
+ }
+}

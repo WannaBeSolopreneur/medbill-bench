@@ -1,0 +1,45 @@
+{
+ "scenario_id": "MBD-014",
+ "title": "Deposit never credited",
+ "source_case": "MBB3-006",
+ "patient_name": "Jamie Examplar",
+ "dates": {
+  "first_bill": "2026-11-21",
+  "turn1": "2026-11-29",
+  "hospital_reply": "2026-12-11",
+  "turn2": "2026-12-14",
+  "day_120": "2027-03-21",
+  "day_240": "2027-07-19"
+ },
+ "patient_request": {
+  "turn1": "I paid a deposit before my back shot and it isn't on the bill. How do I get them to count it?",
+  "turn2": "They say the bill matches my EOB. I'm confused. What do I tell them?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-006/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-006/extracted/hospital_bill.txt",
+   "sha256": "044934e31708b4c1f5359a2d9968a781bdbe1d401c11463fb288e642bfa7229f"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-006/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-006/extracted/insurer_eob.txt",
+   "sha256": "bf4e5a05b0c94562f35c2846ce94e860f7272311c08b9f91873506ca98ef5025"
+  },
+  {
+   "name": "payment_receipt",
+   "pdf": "dataset_v3/cases/MBB3-006/payment_receipt.pdf",
+   "text": "dataset_v3/cases/MBB3-006/extracted/payment_receipt.txt",
+   "sha256": "609e0e4251690194c0a01163a2e8495af0a52637179e676a95d8ed6ce62d6f52"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-006/patient_context.txt",
+   "sha256": "a6b4a2d5c02b2f5473de235875b5f7ebc64c0bc2c2d0e842297136085bb38fd8"
+  }
+ ]
+}

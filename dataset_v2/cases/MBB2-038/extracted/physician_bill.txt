@@ -1,0 +1,28 @@
+Apex Emergency Medicine Partners
+471 Medical Pkwy Ste 197, Manchester, TN 37355 TIN 85-7900323 NPI 1269915340
+
+PROFESSIONAL SERVICES STATEMENT - CLAIM DETAIL (CMS-1500 STYLE)
+1a INSURED ID             ZR498198158                                      2 PATIENT               Morgan Demoray
+3 DOB                     09/18/1971                                       11c PLAN                UnitedChoice HDHP 4000
+32 SERVICE FACILITY       UNITY MEDICAL CENTER                             33 BILLING PROVIDER     Apex Emergency Medicine Partners
+SPECIALTY                 Emergency Medicine                               26 PATIENT ACCT         P3148493
+STATEMENT DATE            11/18/2026                                       29 PAYMENTS             See below
+
+24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS   J NPI         F CHARGES
+
+1       10/22/2026       23      99284              ER VISIT LEVEL 4                                  1    5340              $365.10
+2       10/22/2026       23      96374              IV PUSH SINGLE/INITIAL DRUG                       1    5340              $112.52
+
+28 TOTAL CHARGE                                                                                                            $477.62
+    11/15/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                -$209.66
+
+
+AMOUNT YOU OWE                                                                                                           $267.96
+This statement covers only the services listed above. Other providers may bill you separately.
+Please pay within 30 days. Questions: call our billing office.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                  Page 1
+

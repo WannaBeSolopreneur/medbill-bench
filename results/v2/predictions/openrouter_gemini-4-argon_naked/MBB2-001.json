@@ -1,0 +1,51 @@
+{
+ "case_id": "MBB2-001",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "73610-RT",
+    "99285"
+   ],
+   "overcharge_usd": 1643.75,
+   "medicare_rate": null,
+   "explanation": "The hospital bill only credited the insurer payment of $971.31 and failed to post the $1,643.75 CO-45 contractual adjustment, billing the patient $2,035.09 instead of the EOB patient responsibility of $391.34."
+  },
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [],
+   "overcharge_usd": 44.66,
+   "medicare_rate": null,
+   "explanation": "A 4-inch elastic bandage ($44.66) is billed twice on lines 2 and 3 for a single right ankle wrap with no credit or reversal."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "An uncomplicated rolled ankle evaluated with an X-ray, wrapped in an Ace bandage, and treated with oral ibuprofen during a one-hour ER visit does not support a Level 5 emergency department visit (99285)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

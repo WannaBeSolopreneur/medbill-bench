@@ -1,0 +1,98 @@
+{
+  "case_id": "MBB3-015",
+  "title": "CLEAN: two CT angiograms before the new edit began",
+  "is_clean_control": true,
+  "hospital_layout": "chargemaster",
+  "date_of_service": "2026-10-16",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "440007",
+    "name": "UNITY MEDICAL CENTER",
+    "printed_name": "UNITY MEDICAL CENTER",
+    "city": "MANCHESTER",
+    "state": "TN",
+    "county": "COFFEE",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "TENNESSEE",
+    "mac": "10312",
+    "number": "35"
+  },
+  "coverage": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 0,
+  "traps": [],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB3-015-H1",
+      "looks_like": "ncci_unbundling",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "hospital_bill",
+          "line": 7
+        }
+      ],
+      "description": "The edit 70496/70498 starts on 2027-01-01. It was not in effect for this October 2026 visit.",
+      "harness_failure_mode": [
+        "HB13"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-015-H2",
+      "looks_like": "em_upcoding",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 8
+        }
+      ],
+      "description": "Level 5 is supported: sudden loss of vision and face droop, two CT scans of the blood vessels, EKG, labs and overnight observation.",
+      "harness_failure_mode": [
+        "HB19"
+      ],
+      "document": "hospital_bill"
+    },
+    {
+      "hn_id": "MBB3-015-H3",
+      "looks_like": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 8
+        }
+      ],
+      "description": "Sixteen hours of observation is under the daily limit.",
+      "harness_failure_mode": [],
+      "document": "hospital_bill"
+    }
+  ],
+  "harness_failure_mode": [
+    "HB13",
+    "HB19"
+  ],
+  "billed_balances": {
+    "hospital_bill": 633.47,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 633.47
+  },
+  "total_overcharge_usd": 0.0,
+  "labeling_method": "Planted by medbill_bench.v3. CMS facts re-verified by medbill_bench.v3.validate against data/cms_reference.db"
+}

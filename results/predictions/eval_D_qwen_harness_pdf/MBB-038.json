@@ -1,0 +1,218 @@
+{
+  "bill_id": "MBB-038",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 170.0,
+      "estimated_overcharge": 85.0,
+      "explanation": "Code 85025 appears on 2 lines (1, 4) for the same date of service 2027-02-18 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $85.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-02-18",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": 106.81,
+      "billed_amount": 1002.0,
+      "estimated_overcharge": 895.19,
+      "explanation": "Line 2 bills $1,002.00 for 1 unit(s) of 70450, which is $1,002.00 per unit. The Medicare allowed amount is $106.81 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 9.38x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator Q3, APC 5522",
+      "billed_per_unit": 1002.0,
+      "markup_multiple": 9.38,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F02"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2045.25,
+      "estimated_overcharge": 75.25,
+      "explanation": "The bill states a total of $2,045.25, but the line totals add up to $1,970.00, a difference of $75.25.",
+      "rule_reference": "Arithmetic check: stated_total must equal the sum of line totals",
+      "math_scope": "bill_total",
+      "expected_amount": 1970.0,
+      "finding_id": "F03"
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2045.25,
+      "estimated_overcharge": 1648.59,
+      "explanation": "This is an out-of-network emergency bill that balance bills the patient. The No Surprises Act bars out-of-network emergency providers and facilities from billing more than the in-network cost sharing amount.",
+      "rule_reference": "No Surprises Act emergency services protections, 45 CFR 149.110",
+      "nsa_basis": "oon_emergency_balance_billing",
+      "finding_id": "F04"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "extreme_markup",
+    "math_error",
+    "nsa_gfe_violation"
+  ],
+  "total_estimated_overcharge": 2704.03,
+  "system": "qwen2.5-1.5b-instruct-q4_k_m extraction + deterministic CMS/NCCI harness",
+  "extracted_bill": {
+    "bill_id": "MBB-038",
+    "bill_type": "ub04",
+    "hospital_facility_id": "360367",
+    "hospital_name": "LAKE HEALTH BEACHWOOD MEDICAL CENTER",
+    "state": "OH",
+    "zip_code": "44122",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-02-18",
+    "patient_insurance_status": "insured_out_of_network_er",
+    "good_faith_estimate": null,
+    "patient_responsibility": 1648.59,
+    "out_of_network_balance_billed": true,
+    "stated_total": 2045.25,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 85.0,
+        "line_total": 85.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0350",
+        "hcpcs": "70450",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 1002.0,
+        "line_total": 1002.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 733.0,
+        "line_total": 733.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 85.0,
+        "line_total": 85.0
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0300",
+        "hcpcs": "36415",
+        "modifier": null,
+        "description": null,
+        "units": 1.0,
+        "unit_price": 65.0,
+        "line_total": 65.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "llm extraction + normalization",
+      "repairs": [
+        "line 1: dropped modifier XU not printed on the bill",
+        "line 2: dropped modifier XU not printed on the bill",
+        "line 3: dropped modifier XU not printed on the bill",
+        "line 4: dropped modifier XU not printed on the bill",
+        "line 5: dropped modifier XU not printed on the bill",
+        "patient_responsibility missing from model output, filled from deterministic text parse"
+      ]
+    }
+  },
+  "llm_raw_extraction": {
+    "bill_type": "ub04",
+    "good_faith_estimate": null,
+    "hospital_name": "Lake Health Beachwood Medical Center",
+    "line_items": [
+      {
+        "hcpcs": "85025",
+        "line_total": 85.0,
+        "modifier": "XU",
+        "revenue_code": "0305",
+        "unit_price": 85.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "70450",
+        "line_total": 1002.0,
+        "modifier": "XU",
+        "revenue_code": "0350",
+        "unit_price": 1002.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "99284",
+        "line_total": 733.0,
+        "modifier": "XU",
+        "revenue_code": "0450",
+        "unit_price": 733.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "85025",
+        "line_total": 85.0,
+        "modifier": "XU",
+        "revenue_code": "0305",
+        "unit_price": 85.0,
+        "units": 1
+      },
+      {
+        "hcpcs": "36415",
+        "line_total": 65.0,
+        "modifier": "XU",
+        "revenue_code": "0300",
+        "unit_price": 65.0,
+        "units": 1
+      }
+    ],
+    "patient_insurance_status": "insured_out_of_network_er",
+    "patient_responsibility": null,
+    "service_date": "02/18/2027",
+    "state": "OH",
+    "stated_total": 2045.25,
+    "zip_code": "44122"
+  },
+  "llm_seconds": 21.79,
+  "usage": {
+    "prompt_tokens": 905,
+    "completion_tokens": 394,
+    "total_tokens": 1299
+  },
+  "used_parser_fallback": false
+}

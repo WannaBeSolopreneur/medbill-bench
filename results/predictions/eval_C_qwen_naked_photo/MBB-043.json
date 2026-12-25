@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-043",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99283",
+        "73610",
+        "29125",
+        "80053",
+        "80048"
+      ],
+      "expected_medicare_rate": 110.0,
+      "explanation": "The bill contains multiple charges for the same procedure codes without a repeat modifier. The total charges are $1,325.00, which is not aligned with the expected Medicare rate of $110.00 per unit.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 9.43,
+  "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 140,
+    "total_tokens": 1076
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99283\", \"73610\", \"29125\", \"80053\", \"80048\"], \"expected_medicare_rate\": 110.00, \"explanation\": \"The bill contains multiple charges for the same procedure codes without a repeat modifier. The total charges are $1,325.00, which is not aligned with the expected Medicare rate of $110.00 per unit.\", \"line_numbers\": [1, 2, 3, 4, 5], \"trap_type\": \"duplicate_charge\"}]}"
+}

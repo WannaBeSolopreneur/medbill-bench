@@ -1,0 +1,293 @@
+{
+ "payload": {
+  "case_id": "MBB2-014",
+  "hospital": {
+   "facility_id": "340004",
+   "facility_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "address": "601 N ELM ST",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "zip_code": "27261",
+   "county": "GUILFORD",
+   "telephone": "(336) 878-6000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Reese Demoray",
+   "dob": "11/08/1974",
+   "address": "5424 Cedar St, High Point, NC 27261",
+   "member_id": "KW346489639",
+   "group": "951169"
+  },
+  "account": "854099053",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "44-5519259",
+  "hospital_npi": "1897268148",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-21",
+     "rev": "0510",
+     "code": "G0463",
+     "mods": [],
+     "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+     "units": 1,
+     "unit_price": 438.99,
+     "amount": 438.99,
+     "show_code": false,
+     "cdm": "252978"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-11",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -106.34
+    },
+    {
+     "date": "2026-11-11",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -200.95
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "due_date": "2026-12-15",
+   "show_fap_line": true,
+   "from": "2026-10-21",
+   "through": "2026-10-21",
+   "total_charges": 438.99,
+   "balance": 131.7
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Northgate Internal Medicine",
+   "specialty": "internal medicine",
+   "network": "in-network",
+   "pos": "22",
+   "npi": "1210974903",
+   "tin": "69-3693852",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-21",
+     "code": "99215",
+     "mods": [],
+     "desc": "OFFICE VISIT EST PT LVL 5",
+     "units": 1,
+     "unit_price": 328.92,
+     "amount": 328.92,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-11",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -112.07
+    },
+    {
+     "date": "2026-11-11",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -118.17
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-16",
+   "address": "986 Medical Pkwy Ste 452, High Point, NC 27261",
+   "account": "P5847641",
+   "total_charges": 328.92,
+   "balance": 98.68
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "HIGH POINT REGIONAL HEALTH SYSTEM",
+     "network": "In-network",
+     "claim_no": "70914293498",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 438.99,
+       "discount": 200.95,
+       "allowed": 238.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 131.7,
+       "plan_paid": 106.34,
+       "you_owe": 131.7,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3350.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3481.7
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 438.99,
+     "total_discount": 200.95,
+     "total_allowed": 238.04,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 131.7,
+     "total_plan_paid": 106.34,
+     "total_you_owe": 131.7,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "G0463",
+       "rev": "0510",
+       "desc": "HOSP OUTPT CLINIC VISIT FACILITY",
+       "billed": 438.99,
+       "discount": 200.95,
+       "allowed": 238.04,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 71.41,
+       "plan_paid": 166.63,
+       "you_owe": 71.41,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 71.41,
+     "correct_plan_paid": 166.63,
+     "processed": "2026-11-08"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Northgate Internal Medicine",
+     "network": "In-network",
+     "claim_no": "84842936560",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99215",
+       "rev": null,
+       "desc": "OFFICE VISIT EST PT LVL 5",
+       "billed": 328.92,
+       "discount": 118.17,
+       "allowed": 210.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 98.68,
+       "plan_paid": 112.07,
+       "you_owe": 98.68,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3421.41
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 3520.09
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 328.92,
+     "total_discount": 118.17,
+     "total_allowed": 210.75,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 98.68,
+     "total_plan_paid": 112.07,
+     "total_you_owe": 98.68,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99215",
+       "rev": null,
+       "desc": "OFFICE VISIT EST PT LVL 5",
+       "billed": 328.92,
+       "discount": 118.17,
+       "allowed": 210.75,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 63.23,
+       "plan_paid": 147.52,
+       "you_owe": 63.23,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 63.23,
+     "correct_plan_paid": 147.52,
+     "processed": "2026-11-08"
+    }
+   ],
+   "processed": "2026-11-08",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Reese Demoray",
+    "dob": "11/08/1974",
+    "address": "5424 Cedar St, High Point, NC 27261",
+    "member_id": "KW346489639",
+    "group": "951169"
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "bill_id": "MBB-026",
+  "bill_type": "cms1500",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "math_error"
+  ],
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 168.0,
+      "estimated_overcharge": 10.0,
+      "explanation": "Line 2 shows a total of $168.00, but 1 units x $158.00 = $158.00, a difference of $10.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

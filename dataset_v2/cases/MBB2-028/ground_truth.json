@@ -1,0 +1,83 @@
+{
+  "case_id": "MBB2-028",
+  "title": "OOP max met but coinsurance + duplicate drug",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "030006",
+    "name": "TUCSON MEDICAL CENTER",
+    "state": "AZ",
+    "county": "PIMA",
+    "ownership": "Voluntary non-profit - Private",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "ARIZONA",
+    "mac": "03102",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 2,
+  "traps": [
+    {
+      "trap_id": "MBB2-028-T1",
+      "trap_type": "eob_oop_max_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 118.47,
+      "medicare_rate": null,
+      "evidence": "The EOB shows the $7,000 out-of-pocket max met before this claim, yet coinsurance was applied.",
+      "document": "insurer_eob",
+      "context_refs": [],
+      "subtype": "oop_max_already_met",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-028-T2",
+      "trap_type": "duplicate_charge",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 7
+        }
+      ],
+      "codes": [
+        "J2405"
+      ],
+      "overcharge_usd": 85.72,
+      "medicare_rate": null,
+      "evidence": "Ondansetron 4 units posted twice, but there is one IV push and the note describes a dose of nausea medicine.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "requires_code_inference": true,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 118.47,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0
+  },
+  "total_overcharge_usd": 204.19,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

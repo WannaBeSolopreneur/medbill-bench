@@ -1,0 +1,349 @@
+{
+ "payload": {
+  "case_id": "MBB3-023",
+  "hospital": {
+   "facility_id": "360008",
+   "facility_name": "SOUTHERN OHIO MEDICAL CENTER",
+   "address": "1805 27TH STREET",
+   "city": "PORTSMOUTH",
+   "state": "OH",
+   "zip_code": "45662",
+   "county": "SCIOTO",
+   "telephone": "(740) 356-8435",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Other",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Logan Placeholt",
+   "dob": "07/01/1981",
+   "address": "4922 Cedar St, Portsmouth, OH 45662",
+   "member_id": "ZR241920529",
+   "group": "601703"
+  },
+  "account": "219183493",
+  "payer_line": "Aetrium Health - Aetrium Open Access PPO 3000",
+  "plan_name": "Aetrium Open Access PPO 3000",
+  "insured": true,
+  "hospital_tin": "22-7448329",
+  "hospital_npi": "1580270020",
+  "setting_label": "Outpatient procedure",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-21",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 614.54,
+     "amount": 614.54,
+     "show_code": false,
+     "cdm": "816889"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-21",
+     "rev": "0750",
+     "code": "45385",
+     "mods": [],
+     "desc": "COLONOSCOPY POLYP SNARE REMOVAL",
+     "units": 1,
+     "unit_price": 3230.49,
+     "amount": 3230.49,
+     "show_code": true,
+     "cdm": "281426"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-21",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 201.45,
+     "amount": 201.45,
+     "show_code": true,
+     "cdm": "395919"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-21",
+     "rev": "0750",
+     "code": "45378",
+     "mods": [
+      "59"
+     ],
+     "desc": "COLONOSCOPY DIAGNOSTIC",
+     "units": 1,
+     "unit_price": 3419.03,
+     "amount": 3419.03,
+     "show_code": true,
+     "cdm": "482374"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-12",
+     "desc": "INSURANCE PAYMENT - AETRIUM HEALTH",
+     "amount": -1864.61
+    },
+    {
+     "date": "2026-11-12",
+     "desc": "CONTRACTUAL ADJ - AETRIUM HEALTH",
+     "amount": -3361.24
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "due_date": "2026-12-15",
+   "show_fap_line": true,
+   "from": "2026-10-21",
+   "through": "2026-10-21",
+   "total_charges": 7465.51,
+   "balance": 2239.66
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "SOUTHERN OHIO MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "41869173967",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 614.54,
+       "discount": 405.6,
+       "allowed": 208.94,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 184.36,
+       "plan_paid": 24.58,
+       "you_owe": 184.36,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-21",
+       "code": "45385",
+       "rev": "0750",
+       "desc": "COLONOSCOPY POLYP SNARE REMOVAL",
+       "billed": 3230.49,
+       "discount": 1091.01,
+       "allowed": 2139.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 969.15,
+       "plan_paid": 1170.33,
+       "you_owe": 969.15,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-21",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 201.45,
+       "discount": 108.28,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 60.44,
+       "plan_paid": 32.73,
+       "you_owe": 60.44,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-21",
+       "code": "45378",
+       "rev": "0750",
+       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "billed": 3419.03,
+       "discount": 1756.35,
+       "allowed": 1662.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 1025.71,
+       "plan_paid": 636.97,
+       "you_owe": 1025.71,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 3000.0,
+      "oop_met": 3500.0
+     },
+     "ytd_after": {
+      "ded_met": 3000.0,
+      "oop_met": 5739.66
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 7465.51,
+     "total_discount": 3361.24,
+     "total_allowed": 4104.27,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 2239.66,
+     "total_plan_paid": 1864.61,
+     "total_you_owe": 2239.66,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 614.54,
+       "discount": 405.6,
+       "allowed": 208.94,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 62.68,
+       "plan_paid": 146.26,
+       "you_owe": 62.68,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-21",
+       "code": "45385",
+       "rev": "0750",
+       "desc": "COLONOSCOPY POLYP SNARE REMOVAL",
+       "billed": 3230.49,
+       "discount": 1091.01,
+       "allowed": 2139.48,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 641.84,
+       "plan_paid": 1497.64,
+       "you_owe": 641.84,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-21",
+       "code": "88305",
+       "rev": "0310",
+       "desc": "SURG PATH TISSUE EXAM LVL IV",
+       "billed": 201.45,
+       "discount": 108.28,
+       "allowed": 93.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 27.95,
+       "plan_paid": 65.22,
+       "you_owe": 27.95,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-21",
+       "code": "45378",
+       "rev": "0750",
+       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "billed": 3419.03,
+       "discount": 1756.35,
+       "allowed": 1662.68,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 498.8,
+       "plan_paid": 1163.88,
+       "you_owe": 498.8,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1231.27,
+     "correct_plan_paid": 2873.0,
+     "processed": "2026-11-09"
+    }
+   ],
+   "processed": "2026-11-09",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Aetrium Health",
+    "plan": "Aetrium Open Access PPO 3000",
+    "plan_type": "PPO",
+    "style": "aetna",
+    "deductible": 3000.0,
+    "coins": 0.3,
+    "oop_max": 8000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.5,
+    "allowed_factor": 1.75,
+    "phone": "1-888-555-0122"
+   },
+   "patient": {
+    "name": "Logan Placeholt",
+    "dob": "07/01/1981",
+    "address": "4922 Cedar St, Portsmouth, OH 45662",
+    "member_id": "ZR241920529",
+    "group": "601703"
+   }
+  }
+ ]
+}

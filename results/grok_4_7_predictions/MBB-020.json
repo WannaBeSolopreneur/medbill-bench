@@ -1,0 +1,69 @@
+{
+  "bill_id": "MBB-020",
+  "findings": [
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "84484"
+      ],
+      "expected_medicare_rate": 12.47,
+      "billed_amount": 110.0,
+      "estimated_overcharge": 97.53,
+      "explanation": "Line 1 84484 billed $110.00 (1 unit(s)), 8.82x the Medicare OPPS facility allowed amount of $12.47 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "80053"
+      ],
+      "expected_medicare_rate": 10.56,
+      "billed_amount": 240.0,
+      "estimated_overcharge": 229.44,
+      "explanation": "Line 2 80053 billed $240.00 (1 unit(s)), 22.73x the Medicare OPPS facility allowed amount of $10.56 per unit."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "explanation": "Line 4 units*unit_price = 1*$1,121.00 = $1,121.00, but line total is $1,221.00 (off by $100.00).",
+      "units": 1,
+      "unit_price": 1121.0,
+      "line_total": 1221.0
+    },
+    {
+      "trap_type": "ncci_unbundling",
+      "line_numbers": [
+        2,
+        6
+      ],
+      "codes": [
+        "80053",
+        "80048"
+      ],
+      "explanation": "Comprehensive metabolic panel 80053 includes basic metabolic panel 80048; billed together without a bypass modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        6
+      ],
+      "codes": [
+        "80048"
+      ],
+      "expected_medicare_rate": 8.46,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 181.54,
+      "explanation": "Line 6 80048 billed $190.00 (1 unit(s)), 22.46x the Medicare OPPS facility allowed amount of $8.46 per unit."
+    }
+  ]
+}

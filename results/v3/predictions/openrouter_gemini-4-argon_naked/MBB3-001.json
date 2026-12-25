@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB3-001",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "73560",
+    "73562"
+   ],
+   "overcharge_usd": 287.42,
+   "medicare_rate": null,
+   "explanation": "Modifier 59 is improperly appended to 73560-RT (1-2 views) on the same right knee during the same ER encounter as 73562-RT (3 views) to bypass the NCCI edit."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [
+    "73562",
+    "73560",
+    "99283"
+   ],
+   "overcharge_usd": 309.46,
+   "medicare_rate": null,
+   "explanation": "The patient's $5,000.00 in-network out-of-pocket maximum was already met before this claim, so $0 cost sharing should have been assessed instead of $309.46."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

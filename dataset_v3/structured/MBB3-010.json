@@ -1,0 +1,577 @@
+{
+ "payload": {
+  "case_id": "MBB3-010",
+  "hospital": {
+   "facility_id": "340004",
+   "facility_name": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "address": "601 N ELM ST",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "zip_code": "27261",
+   "county": "GUILFORD",
+   "telephone": "(336) 878-6000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Blake Synthetica",
+   "dob": "07/11/1981",
+   "address": "460 Birch St, High Point, NC 27261",
+   "member_id": "KW955193684",
+   "group": "199329"
+  },
+  "account": "816191750",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "70-0311617",
+  "hospital_npi": "1511037535",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "chargemaster",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-21",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1401.21,
+     "amount": 1401.21,
+     "show_code": true,
+     "cdm": "509129"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-21",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "PIPERACILLIN-TAZO IV BAG",
+     "units": 1,
+     "unit_price": 205.24,
+     "amount": 205.24,
+     "show_code": false,
+     "cdm": "820104"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-21",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 264.26,
+     "amount": 264.26,
+     "show_code": false,
+     "cdm": "458125"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-21",
+     "rev": "0352",
+     "code": "74177",
+     "mods": [],
+     "desc": "CT ABD + PELVIS WITH CONTRAST",
+     "units": 1,
+     "unit_price": 1202.49,
+     "amount": 1202.49,
+     "show_code": false,
+     "cdm": "993950"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-21",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 35.63,
+     "amount": 35.63,
+     "show_code": false,
+     "cdm": "811076"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-21",
+     "rev": "0762",
+     "code": "G0378",
+     "mods": [],
+     "desc": "OBSERVATION PER HOUR",
+     "units": 18,
+     "unit_price": 80.53,
+     "amount": 1449.54,
+     "show_code": true,
+     "cdm": "247399"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-17",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -459.97
+    },
+    {
+     "date": "2026-11-17",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -2406.6
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-23",
+   "due_date": "2026-12-18",
+   "show_fap_line": true,
+   "from": "2026-10-21",
+   "through": "2026-10-22",
+   "total_charges": 4558.37,
+   "balance": 1691.8
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Piedmont Inpatient Physicians PA",
+   "specialty": "hospitalist",
+   "network": "out-of-network",
+   "pos": "22",
+   "npi": "1004727153",
+   "tin": "14-0240566",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-21",
+     "code": "99222",
+     "mods": [],
+     "desc": "HOSPITAL CARE FIRST DAY LVL 2",
+     "units": 1,
+     "unit_price": 422.6,
+     "amount": 422.6,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-17",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -92.59
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-21",
+   "address": "257 Medical Pkwy Ste 170, High Point, NC 27261",
+   "account": "P4613338",
+   "total_charges": 422.6,
+   "balance": 330.01
+  },
+  "good_faith_estimate": null,
+  "consent_form": {
+   "provider": "Piedmont Inpatient Physicians PA",
+   "specialty": "hospitalist",
+   "facility": "HIGH POINT REGIONAL HEALTH SYSTEM",
+   "scheduled": "2026-10-21",
+   "signed": "2026-10-21 21:40",
+   "service": "2026-10-21",
+   "estimate": 422.6
+  },
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "HIGH POINT REGIONAL HEALTH SYSTEM",
+     "network": "In-network",
+     "claim_no": "59127997293",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1401.21,
+       "discount": 591.24,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-21",
+       "code": null,
+       "rev": "0250",
+       "desc": "PIPERACILLIN-TAZO IV BAG",
+       "billed": 205.24,
+       "discount": 135.46,
+       "allowed": 69.78,
+       "not_covered": 0.0,
+       "deductible": 69.78,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 69.78,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-21",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 264.26,
+       "discount": 174.41,
+       "allowed": 89.85,
+       "not_covered": 0.0,
+       "deductible": 89.85,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 89.85,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-21",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1202.49,
+       "discount": 525.27,
+       "allowed": 677.22,
+       "not_covered": 0.0,
+       "deductible": 677.22,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 677.22,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-21",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.63,
+       "discount": 23.52,
+       "allowed": 12.11,
+       "not_covered": 0.0,
+       "deductible": 12.11,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.11,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-21",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1449.54,
+       "discount": 956.7,
+       "allowed": 492.84,
+       "not_covered": 0.0,
+       "deductible": 492.84,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 492.84,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1100.0,
+      "oop_met": 1100.0
+     },
+     "ytd_after": {
+      "ded_met": 2441.8,
+      "oop_met": 2791.8
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 4558.37,
+     "total_discount": 2406.6,
+     "total_allowed": 2151.77,
+     "total_not_covered": 0.0,
+     "total_deductible": 1341.8,
+     "total_copay": 350.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 459.97,
+     "total_you_owe": 1691.8,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1401.21,
+       "discount": 591.24,
+       "allowed": 809.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 350.0,
+       "coinsurance": 0.0,
+       "plan_paid": 459.97,
+       "you_owe": 350.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-21",
+       "code": null,
+       "rev": "0250",
+       "desc": "PIPERACILLIN-TAZO IV BAG",
+       "billed": 205.24,
+       "discount": 135.46,
+       "allowed": 69.78,
+       "not_covered": 0.0,
+       "deductible": 69.78,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 69.78,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-21",
+       "code": "80053",
+       "rev": "0301",
+       "desc": "COMPREHENSIVE METABOLIC PNL",
+       "billed": 264.26,
+       "discount": 174.41,
+       "allowed": 89.85,
+       "not_covered": 0.0,
+       "deductible": 89.85,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 89.85,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-21",
+       "code": "74177",
+       "rev": "0352",
+       "desc": "CT ABD + PELVIS WITH CONTRAST",
+       "billed": 1202.49,
+       "discount": 525.27,
+       "allowed": 677.22,
+       "not_covered": 0.0,
+       "deductible": 677.22,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 677.22,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-21",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.63,
+       "discount": 23.52,
+       "allowed": 12.11,
+       "not_covered": 0.0,
+       "deductible": 12.11,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 12.11,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-21",
+       "code": "G0378",
+       "rev": "0762",
+       "desc": "OBSERVATION PER HOUR",
+       "billed": 1449.54,
+       "discount": 956.7,
+       "allowed": 492.84,
+       "not_covered": 0.0,
+       "deductible": 492.84,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 492.84,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1691.8,
+     "correct_plan_paid": 459.97,
+     "processed": "2026-11-14"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Piedmont Inpatient Physicians PA",
+     "network": "Out-of-network",
+     "claim_no": "48037209595",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99222",
+       "rev": null,
+       "desc": "HOSPITAL CARE FIRST DAY LVL 2",
+       "billed": 422.6,
+       "discount": 0.0,
+       "allowed": 212.52,
+       "not_covered": 210.08,
+       "deductible": 58.2,
+       "copay": 0.0,
+       "coinsurance": 61.73,
+       "plan_paid": 92.59,
+       "you_owe": 330.01,
+       "codes": [
+        "PR-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2441.7999999999997,
+      "oop_met": 2791.8
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 2850.0
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 422.6,
+     "total_discount": 0.0,
+     "total_allowed": 212.52,
+     "total_not_covered": 210.08,
+     "total_deductible": 58.2,
+     "total_copay": 0.0,
+     "total_coinsurance": 61.73,
+     "total_plan_paid": 92.59,
+     "total_you_owe": 330.01,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-21",
+       "code": "99222",
+       "rev": null,
+       "desc": "HOSPITAL CARE FIRST DAY LVL 2",
+       "billed": 422.6,
+       "discount": 0.0,
+       "allowed": 212.52,
+       "not_covered": 210.08,
+       "deductible": 58.2,
+       "copay": 0.0,
+       "coinsurance": 61.73,
+       "plan_paid": 92.59,
+       "you_owe": 330.01,
+       "codes": [
+        "PR-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 330.01,
+     "correct_plan_paid": 92.59,
+     "processed": "2026-11-14"
+    }
+   ],
+   "processed": "2026-11-14",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Blake Synthetica",
+    "dob": "07/11/1981",
+    "address": "460 Birch St, High Point, NC 27261",
+    "member_id": "KW955193684",
+    "group": "199329"
+   }
+  }
+ ]
+}

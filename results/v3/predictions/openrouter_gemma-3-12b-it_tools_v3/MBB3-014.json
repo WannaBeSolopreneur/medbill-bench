@@ -1,0 +1,77 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284-25"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The patient describes an asthma attack and a short ER visit, suggesting a level 4 is high. A level 3 or 2 would be more appropriate."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3,
+    4
+   ],
+   "codes": [
+    "71046",
+    "71046-26"
+   ],
+   "overcharge_usd": 361.85,
+   "explanation": "The same chest X-ray is billed both as the technical component (71046) and the professional component (71046-26) on the same bill."
+  },
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    5
+   ],
+   "codes": [
+    "96372-59"
+   ],
+   "overcharge_usd": 257.83,
+   "explanation": "Modifier 59 is inappropriately used on the injection line. There is no indication of a conflicting procedure."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "codes": [
+    "99284-25",
+    "methylprednisolone",
+    "71046",
+    "71046-26",
+    "96372-59",
+    "96374"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient is self-pay/uninsured. The total bill is $2,798.51.  We need to check the OPPS and PFS rates to see if any lines are marked up excessively."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": null,
+   "explanation": "The patient is uninsured and the hospital is a voluntary non-profit. We need to determine the patient's income and compare it to the hospital's financial assistance limits to see if they qualify for charity care."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null
+ }
+}

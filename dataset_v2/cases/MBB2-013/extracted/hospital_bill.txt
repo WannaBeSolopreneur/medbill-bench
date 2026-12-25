@@ -1,0 +1,38 @@
+BAYLOR UNIVERSITY MEDICAL CENTER
+3500 Gaston Ave, Dallas, TX 75246             Tel (214) 820-8082
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Jordan Notreal                                                    Statement date:   11/29/2026
+Address:             5927 Pine St, Dallas, TX 75246                                    Account #:        124108605
+Date of birth:       11/16/1991                                                        Service dates:    09/30/2026 - 09/30/2026
+Primary payer:       UnitedChoice Health - UnitedChoice HDHP 4000                      Payment due:      12/24/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    09/30/2026     249093         0300    HC URINALYSIS AUTO NO SCOPE                                  1               58.08
+002    09/30/2026     468161         0300    HC VENIPUNCTURE                                              1               35.76
+003    09/30/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,376.65
+004    09/30/2026     215295         0352    HC CT ABD + PELVIS NO CONTRAST                               1              704.37
+005    09/30/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                               1              993.13
+006    09/30/2026     666545         0305    HC CBC W/ AUTO DIFF                                          1              133.54
+007    09/30/2026     478577         0305    HC CBC NO DIFF                                               1              102.15
+008    09/30/2026     837705         0301    HC BASIC METABOLIC PNL                                       1              172.69
+009    09/30/2026     349964         0636    HC KETOROLAC INJ PER 15MG                                    2               61.92
+
+TOTAL CHARGES                                                                                                        3,638.29
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     10/22/2026      INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                         -1,082.11
+     10/22/2026      CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                           -1,731.57
+
+
+PATIENT BALANCE DUE                                                                                                   $824.61
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (214) 820-8082, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

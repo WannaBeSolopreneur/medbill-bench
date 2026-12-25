@@ -1,0 +1,44 @@
+{
+ "case_id": "MBD-013",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Memorial Hospital, Patient Financial Services, Carthage, Illinois",
+   "subject": "Review of the ER level and request for financial assistance",
+   "body": "To: Memorial Hospital, Patient Financial Services, Carthage, Illinois\nAccount number: 423358715\nPatient: Taylor Notreal\nStatement date: 11/03/2026\n\nI ask for two things on my ER visit of October 4, 2026: a coding review and financial assistance.\n\nLine 2 is code 99285, the highest ER level, at $2,080.71. A doctor removed a tick from my leg with tweezers and wiped the skin. I was there about 15 minutes. I had no tests, no medicine and no IV. Please review the record and bill the level that matches this care.\n\nI am uninsured. We are a family of 4 with income of $58,000, which is 175.76% of the 2026 federal poverty level. CMS lists your hospital as a voluntary nonprofit, so IRS section 501(r) requires a written financial assistance policy. Please send me the policy and the application.\n\nPlease hold the $2,097.09 balance until both are decided.\n\nSincerely,\nTaylor Notreal\n110 Maple St, Carthage, IL 62321"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/03/2026",
+    "Proof of income: last tax return or recent pay stubs"
+   ],
+   "send_to": "Memorial Hospital, Patient Financial Services, Carthage, Illinois. Phone (217) 357-8500. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "The assistance request can remove more of the bill than the coding review, so send that form first.",
+    "Gather your tax return or pay stubs and a list of the 4 people in your family.",
+    "Ask for the ER record of the visit. The hospital decides the level from its own guidelines, so what the record says matters. We cannot promise the final price.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $2,097.09 for a tick removal billed at the top ER level. Please start a coding review, send me the financial assistance form, and hold the account."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Memorial Hospital, Patient Financial Services, Carthage, Illinois",
+   "subject": "Collections notice is too early, and the ER level is still in dispute",
+   "body": "To: Memorial Hospital, Patient Financial Services, Carthage, Illinois\nAccount number: 423358715\nPatient: Taylor Notreal\nStatement date: 11/03/2026\n\nPlease withdraw the 15-day notice. Under 26 CFR 1.501(r)-6, a nonprofit hospital must wait at least 120 days after the first bill before extraordinary collection actions such as credit reporting, selling the debt or a lawsuit. Your bill is dated November 3, 2026, so that is no earlier than March 3, 2027. You must also send written notice at least 30 days before.\n\nMy financial assistance application is enclosed. I may apply for at least 240 days from the first bill, and our income is 175.76% of the federal poverty level.\n\nYou say the visit was coded correctly, but you give no reason. Code 99285 is the highest level. The visit was a tick removed with tweezers in about 15 minutes, with no tests and no medicine on the bill. Please send me the record and your guidelines for choosing the level.\n\nSincerely,\nTaylor Notreal\n110 Maple St, Carthage, IL 62321"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "coding_compliance_review",
+    "cfpb_complaint",
+    "state_attorney_general"
+   ],
+   "how": "Send the written financial assistance application by certified mail with your tax return or pay stubs and keep a copy. This is the step that starts your protection under the 501(r) rules. If the hospital reports you to a credit bureau too early, complain to the CFPB at consumerfinance.gov and the state attorney general. Also ask for a written coding review."
+  }
+ }
+}

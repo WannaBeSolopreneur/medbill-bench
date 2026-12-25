@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "CBC 85025 is charged twice on 10/18/2026 (LN03 and LN04) at $152.64 with no credit or reversal; one blood draw was done."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "OON emergency physician at in-network Baylor billed $394.15, including $171.53 above the EOB allowed amount (PR-45). NSA limits the patient to in-network cost sharing on the $222.62 allowed amount, all of which applies to the remaining deductible."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

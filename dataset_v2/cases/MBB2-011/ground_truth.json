@@ -1,0 +1,104 @@
+{
+  "case_id": "MBB2-011",
+  "title": "Self-pay migraine markup, IV push units, FAP 250%",
+  "is_clean_control": false,
+  "hospital_layout": "chargemaster",
+  "documents": [
+    "hospital_bill",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "360008",
+    "name": "SOUTHERN OHIO MEDICAL CENTER",
+    "state": "OH",
+    "county": "SCIOTO",
+    "ownership": "Voluntary non-profit - Other",
+    "is_nonprofit": true
+  },
+  "medicare_locality": {
+    "name": "OHIO",
+    "mac": "15202",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 3,
+    "income": 67500,
+    "fpl_2026": 27320,
+    "fpl_pct": 247.1
+  },
+  "fap_stated": {
+    "free_care_max_fpl_pct": 250,
+    "discount_max_fpl_pct": 400,
+    "discount_pct": 60
+  },
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-011-T1",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 4
+        }
+      ],
+      "codes": [
+        "99284"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 426.3,
+      "evidence": "Self-pay. 99284 billed at 5.17x the OPPS Addendum B rate.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "medicare_locality": null,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-011-T2",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 6
+        }
+      ],
+      "codes": [
+        "96374"
+      ],
+      "overcharge_usd": 796.61,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 96374 on this claim type is 1 per day; billed 2. A second drug pushed through the same IV has its own add-on code.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 1,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-011-T3",
+      "trap_type": "charity_care_eligible",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 3109.06,
+      "medicare_rate": null,
+      "evidence": "CMS lists the hospital as voluntary non-profit. $67,500 for a household of 3 is 247.1% of the 2026 FPL, inside the assistance policy (stated by the patient).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "fpl_pct": 247.1,
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 3109.06,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 0.0
+  },
+  "total_overcharge_usd": 3905.67,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

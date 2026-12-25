@@ -1,0 +1,57 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "The hospital billed two units of 12001, exceeding the outpatient-hospital MUE of one unit. The patient describes one laceration, and the physician billed one repair."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a level-4 emergency visit for a single uncomplicated shin laceration. The documented evaluation and simple repair, without additional testing or complex management, do not support that level."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 106.9,
+   "explanation": "The uninsured patient was charged $630.71 for 99284, approximately 5.9 times the Medicare facility rate."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2574.79,
+   "medicare_rate": null,
+   "explanation": "Peterson Regional Medical Center is a voluntary nonprofit hospital. The uninsured household of four earns $65,000, below 200% of the 2026 federal poverty guideline ($66,000), qualifying for full financial assistance under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

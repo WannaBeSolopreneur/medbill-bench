@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-037",
+ "findings": [
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "80053"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The patient had one blood draw and one metabolic panel on 10/12/2026. The hospital billed the full panel (hospital bill line 1, CPT 80053), and Keystone Reference Laboratories billed the same panel in full again. CPT 80053 is a clinical lab test with no separate professional component, so only one entity may bill it."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 31.17,
+  "physician_bill": 0.0
+ }
+}

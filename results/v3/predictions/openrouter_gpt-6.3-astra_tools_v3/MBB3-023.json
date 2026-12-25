@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378-59",
+    "45385"
+   ],
+   "overcharge_usd": 3419.03,
+   "medicare_rate": null,
+   "explanation": "The diagnostic colonoscopy (45378) is bundled into the colonoscopy with snare polyp removal (45385). The active CMS NCCI edit has modifier indicator 0, so modifier 59 cannot override it. Line 4 should be removed."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "45385",
+    "88305",
+    "45378"
+   ],
+   "overcharge_usd": 1008.39,
+   "medicare_rate": null,
+   "explanation": "The deductible was already met. The plan requires 30% coinsurance on allowed amounts, totaling $1,231.27 across all four lines before correcting unbundling. The EOB incorrectly assigns $2,239.66 to the patient, an excess of $1,008.39."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 732.47,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "case_id": "MBB2-012",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "36415"
+   ],
+   "overcharge_usd": 40.1,
+   "medicare_rate": null,
+   "explanation": "Routine venipuncture (CPT 36415) has a CMS Medically Unlikely Edit (MUE) limit of 1 unit per day, even when multiple blood draws are performed; 2 units were billed ($40.10 per unit)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 462.2,
+  "physician_bill": 53.51
+ }
+}

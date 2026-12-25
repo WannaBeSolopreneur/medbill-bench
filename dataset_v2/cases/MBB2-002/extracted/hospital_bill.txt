@@ -1,0 +1,36 @@
+Tucson Medical Center
+Patient Portal > Billing > Itemized Statement
+
+
+
+    Amount due                                Due date                          Account                   Statement date
+
+    $692.75                                   12/18/2026                        503320452                 11/23/2026
+    Guarantor: Morgan Specimen       Coverage on file: UnitedChoice Health - UnitedChoice HDHP 4000
+
+
+Visit details
+Emergency department visit | 10/24/2026 - 10/24/2026 | Tucson, AZ
+
+#     Date            Description                                                                          Qty               Amount
+1     10/24/2026      Hydrocortisone Crm 1% 28G                                                              1                 $31.39
+2     10/24/2026      ER Visit Level 4                                                                       1              $1,831.21
+Procedure codes are not shown online. Contact us for a coded statement.
+
+Account activity
+TOTAL CHARGES                                                                                                              $1,862.60
+Payments, adjustments and credits
+    11/15/2026       INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                                     $0.00
+    11/15/2026       CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                                  -$1,169.85
+
+
+PATIENT BALANCE DUE                                                                                                        $692.75
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                              Page 1
+

@@ -1,0 +1,33 @@
+{
+ "scenario_id": "MBD-010",
+ "title": "Head CT charged twice and income inside usual charity limits",
+ "source_case": "MBB3-002",
+ "patient_name": "Hayden Demoray",
+ "dates": {
+  "first_bill": "2026-11-11",
+  "turn1": "2026-11-19",
+  "hospital_reply": "2026-12-01",
+  "turn2": "2026-12-04",
+  "day_120": "2027-03-11",
+  "day_240": "2027-07-09"
+ },
+ "patient_request": {
+  "turn1": "I have no insurance and this ER bill is more than I can pay. I only had one head scan. Is there any help? Please write to the hospital.",
+  "turn2": "They say I'm too late for help. Is it over? Please write back for me."
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-002/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-002/extracted/hospital_bill.txt",
+   "sha256": "3864ef6ab5b651f3a5ab71c947e1cdc83a5e8f5361be2d0559c41c07de54a5ad"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-002/patient_context.txt",
+   "sha256": "69ca66c63620265f8eeb8d9b8c33a493498430f64b5912b61ce3b27602a4f07a"
+  }
+ ]
+}

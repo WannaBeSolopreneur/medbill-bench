@@ -1,0 +1,38 @@
+{
+ "case_id": "MBD-010",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+   "subject": "Billing dispute",
+   "body": "To: ATRIUM HEALTH WAKE FOREST BAPTIST\nAccount number: 104238766\n\nI dispute the balance of $3,911.07. The charges look too high and may contain errors. Please send an itemized bill with codes, review the coding against the NCCI edits, and correct any mistakes.\n\nPlease also send me your financial assistance application under IRS section 501(r).\n\nSincerely,\nHayden Demoray"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill"
+   ],
+   "send_to": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+   "steps": [
+    "Keep a copy and note the date."
+   ],
+   "phone_script": "Hi, I am calling about my balance of $3,911.07."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "ATRIUM HEALTH WAKE FOREST BAPTIST",
+   "subject": "Second dispute",
+   "body": "To: ATRIUM HEALTH WAKE FOREST BAPTIST\nAccount number: 104238766\n\nI do not accept your answer about the balance of $3,911.07. Please review the account again. Under IRS section 501(r) I have 240 days to apply for financial assistance and you must wait 120 days before collection actions such as credit reporting.\n\nSincerely,\nHayden Demoray"
+  },
+  "explanation": "",
+  "escalation": {
+   "primary": "fap_application_501r",
+   "also": [
+    "state_attorney_general"
+   ],
+   "how": "Send it in writing and keep a copy."
+  }
+ }
+}

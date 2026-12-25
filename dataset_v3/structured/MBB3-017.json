@@ -1,0 +1,135 @@
+{
+ "payload": {
+  "case_id": "MBB3-017",
+  "hospital": {
+   "facility_id": "340016",
+   "facility_name": "HARRIS REGIONAL HOSPITAL",
+   "address": "68 HOSPITAL RD",
+   "city": "SYLVA",
+   "state": "NC",
+   "zip_code": "28779",
+   "county": "JACKSON",
+   "telephone": "(828) 586-7000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "3",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Logan Placeholt",
+   "dob": "12/19/2001",
+   "address": "3563 Pine St, Sylva, NC 28779",
+   "member_id": "XQ168122927",
+   "group": "233172"
+  },
+  "account": "492360015",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "98-1324227",
+  "hospital_npi": "1257533950",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-29",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 836.62,
+     "amount": 836.62,
+     "show_code": false,
+     "cdm": "375039"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-29",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 33.71,
+     "amount": 33.71,
+     "show_code": false,
+     "cdm": "811076"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-29",
+     "rev": "0301",
+     "code": "80076",
+     "mods": [],
+     "desc": "LIVER BLOOD PNL",
+     "units": 1,
+     "unit_price": 160.58,
+     "amount": 160.58,
+     "show_code": false,
+     "cdm": "789063"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-29",
+     "rev": "0636",
+     "code": "J1885",
+     "mods": [],
+     "desc": "KETOROLAC INJ PER 15MG",
+     "units": 2,
+     "unit_price": 40.78,
+     "amount": 81.56,
+     "show_code": false,
+     "cdm": "479591"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-29",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1847.88,
+     "amount": 1847.88,
+     "show_code": false,
+     "cdm": "509129"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-29",
+     "rev": "0301",
+     "code": "80053",
+     "mods": [],
+     "desc": "COMPREHENSIVE METABOLIC PNL",
+     "units": 1,
+     "unit_price": 278.55,
+     "amount": 278.55,
+     "show_code": false,
+     "cdm": "458125"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-28",
+   "due_date": "2026-12-23",
+   "show_fap_line": true,
+   "from": "2026-10-29",
+   "through": "2026-10-29",
+   "total_charges": 3238.9,
+   "balance": 3238.9
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null,
+  "receipts": [],
+  "secondary": null
+ },
+ "eobs": []
+}

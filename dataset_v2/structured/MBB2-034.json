@@ -1,0 +1,459 @@
+{
+ "payload": {
+  "case_id": "MBB2-034",
+  "hospital": {
+   "facility_id": "340013",
+   "facility_name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+   "address": "288 SOUTH RIDGECREST AVE",
+   "city": "RUTHERFORDTON",
+   "state": "NC",
+   "zip_code": "28139",
+   "county": "RUTHERFORD",
+   "telephone": "(828) 286-5000",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Quinn Notreal",
+   "dob": "10/11/1984",
+   "address": "2111 Birch St, Rutherfordton, NC 28139",
+   "member_id": "KW435944827",
+   "group": "678380"
+  },
+  "account": "782177361",
+  "payer_line": "Cignal Health - Cignal LocalPlus EPO 1500",
+  "plan_name": "Cignal LocalPlus EPO 1500",
+  "insured": true,
+  "hospital_tin": "71-0168113",
+  "hospital_npi": "1386728154",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-20",
+     "rev": "0260",
+     "code": "96372",
+     "mods": [
+      "XU"
+     ],
+     "desc": "INJECTION IM/SUBQ",
+     "units": 1,
+     "unit_price": 206.92,
+     "amount": 206.92,
+     "show_code": true,
+     "cdm": "576882"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-20",
+     "rev": "0260",
+     "code": "96374",
+     "mods": [],
+     "desc": "IV PUSH SINGLE/INITIAL DRUG",
+     "units": 1,
+     "unit_price": 728.58,
+     "amount": 728.58,
+     "show_code": true,
+     "cdm": "687858"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-20",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 35.78,
+     "amount": 35.78,
+     "show_code": true,
+     "cdm": "468161"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-20",
+     "rev": "0305",
+     "code": "85025",
+     "mods": [],
+     "desc": "CBC W/ AUTO DIFF",
+     "units": 1,
+     "unit_price": 136.87,
+     "amount": 136.87,
+     "show_code": true,
+     "cdm": "666545"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-20",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [
+      "25"
+     ],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1502.07,
+     "amount": 1502.07,
+     "show_code": true,
+     "cdm": "747650"
+    },
+    {
+     "ln": 6,
+     "date": "2026-10-20",
+     "rev": "0636",
+     "code": "J2405",
+     "mods": [],
+     "desc": "ONDANSETRON INJ PER 1MG",
+     "units": 4,
+     "unit_price": 20.51,
+     "amount": 82.04,
+     "show_code": true,
+     "cdm": "574689"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-14",
+     "desc": "INSURANCE PAYMENT - CIGNAL HEALTH",
+     "amount": -807.78
+    },
+    {
+     "date": "2026-11-14",
+     "desc": "CONTRACTUAL ADJ - CIGNAL HEALTH",
+     "amount": -1529.9
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-20",
+   "due_date": "2026-12-15",
+   "show_fap_line": true,
+   "from": "2026-10-20",
+   "through": "2026-10-20",
+   "total_charges": 2692.26,
+   "balance": 354.58
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "RUTHERFORD REGIONAL MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "67698063028",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": "96372",
+       "rev": "0260",
+       "desc": "INJECTION IM/SUBQ",
+       "billed": 206.92,
+       "discount": 96.58,
+       "allowed": 110.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 22.07,
+       "plan_paid": 88.27,
+       "you_owe": 22.07,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-20",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 728.58,
+       "discount": 402.61,
+       "allowed": 325.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 65.19,
+       "plan_paid": 260.78,
+       "you_owe": 65.19,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-20",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.78,
+       "discount": 23.61,
+       "allowed": 12.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.43,
+       "plan_paid": 9.74,
+       "you_owe": 2.43,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-20",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 136.87,
+       "discount": 90.33,
+       "allowed": 46.54,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.31,
+       "plan_paid": 37.23,
+       "you_owe": 9.31,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-20",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1502.07,
+       "discount": 862.62,
+       "allowed": 639.45,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 389.45,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-20",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 82.04,
+       "discount": 54.15,
+       "allowed": 27.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.58,
+       "plan_paid": 22.31,
+       "you_owe": 5.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1500.0,
+      "oop_met": 1700.0
+     },
+     "ytd_after": {
+      "ded_met": 1500.0,
+      "oop_met": 2054.58
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 2692.26,
+     "total_discount": 1529.9,
+     "total_allowed": 1162.36,
+     "total_not_covered": 0.0,
+     "total_deductible": 0.0,
+     "total_copay": 250.0,
+     "total_coinsurance": 104.58,
+     "total_plan_paid": 807.78,
+     "total_you_owe": 354.58,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-20",
+       "code": "96372",
+       "rev": "0260",
+       "desc": "INJECTION IM/SUBQ",
+       "billed": 206.92,
+       "discount": 96.58,
+       "allowed": 110.34,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 22.07,
+       "plan_paid": 88.27,
+       "you_owe": 22.07,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-20",
+       "code": "96374",
+       "rev": "0260",
+       "desc": "IV PUSH SINGLE/INITIAL DRUG",
+       "billed": 728.58,
+       "discount": 402.61,
+       "allowed": 325.97,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 65.19,
+       "plan_paid": 260.78,
+       "you_owe": 65.19,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-20",
+       "code": "36415",
+       "rev": "0300",
+       "desc": "VENIPUNCTURE",
+       "billed": 35.78,
+       "discount": 23.61,
+       "allowed": 12.17,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 2.43,
+       "plan_paid": 9.74,
+       "you_owe": 2.43,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-20",
+       "code": "85025",
+       "rev": "0305",
+       "desc": "CBC W/ AUTO DIFF",
+       "billed": 136.87,
+       "discount": 90.33,
+       "allowed": 46.54,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 9.31,
+       "plan_paid": 37.23,
+       "you_owe": 9.31,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-20",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1502.07,
+       "discount": 862.62,
+       "allowed": 639.45,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 250.0,
+       "coinsurance": 0.0,
+       "plan_paid": 389.45,
+       "you_owe": 250.0,
+       "codes": [
+        "CO-45",
+        "PR-3"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 6,
+       "date": "2026-10-20",
+       "code": "J2405",
+       "rev": "0636",
+       "desc": "ONDANSETRON INJ PER 1MG",
+       "billed": 82.04,
+       "discount": 54.15,
+       "allowed": 27.89,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 5.58,
+       "plan_paid": 22.31,
+       "you_owe": 5.58,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 354.58,
+     "correct_plan_paid": 807.78,
+     "processed": "2026-11-11"
+    }
+   ],
+   "processed": "2026-11-11",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO",
+    "style": "cigna",
+    "deductible": 1500.0,
+    "coins": 0.2,
+    "oop_max": 5000.0,
+    "er_copay": 250.0,
+    "oon_coins": null,
+    "allowed_factor": 1.5,
+    "phone": "1-877-555-0190"
+   },
+   "patient": {
+    "name": "Quinn Notreal",
+    "dob": "10/11/1984",
+    "address": "2111 Birch St, Rutherfordton, NC 28139",
+    "member_id": "KW435944827",
+    "group": "678380"
+   }
+  }
+ ]
+}

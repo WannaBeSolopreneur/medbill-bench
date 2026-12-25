@@ -1,0 +1,24 @@
+{
+ "case_id": "MBB2-034",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "96372",
+    "96374"
+   ],
+   "overcharge_usd": 206.92,
+   "medicare_rate": null,
+   "explanation": "96372-XU bypasses the NCCI PTP edit with 96374 (modifier indicator 1), but the visit was one IV antiemetic only (J2405); no separate IM/SQ drug or site."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 332.51,
+  "physician_bill": null
+ }
+}

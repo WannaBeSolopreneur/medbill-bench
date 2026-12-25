@@ -1,0 +1,41 @@
+{
+ "case_id": "MBB3-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "45378",
+    "45385"
+   ],
+   "overcharge_usd": 3419.03,
+   "medicare_rate": null,
+   "explanation": "Diagnostic colonoscopy 45378 is a column-2 code included in snare polypectomy 45385 on the same date and in the same session. The NCCI pair cannot be bypassed, so modifier 59 does not make line 4 separately billable."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "45385",
+    "88305",
+    "45378"
+   ],
+   "overcharge_usd": 1008.39,
+   "medicare_rate": null,
+   "explanation": "The 30% coinsurance was computed on billed charges ($7,465.51) instead of the allowed amounts ($4,104.27). Correct coinsurance by line is 62.68 + 641.84 + 27.95 + 498.80 = $1,231.27, versus $2,239.66 printed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 732.47,
+  "physician_bill": null
+ }
+}

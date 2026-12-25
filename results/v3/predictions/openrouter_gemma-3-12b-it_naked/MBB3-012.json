@@ -1,0 +1,30 @@
+{
+ "case_id": "MBB3-012",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-RT"
+   ],
+   "overcharge_usd": 14000.0,
+   "medicare_rate": 1000.0,
+   "explanation": "The charge for the knee arthroscopy is 18,415.87, which is more than 5x the Medicare rate of 3,300 (2026 OPPS Addendum B rate for 29881-RT). The patient is self-pay."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 20640.23,
+   "medicare_rate": null,
+   "explanation": "The patient's household income is $118,000, which is below the 400% FPL limit for financial assistance at a voluntary non-profit hospital. The patient is uninsured and the total bill is $20,640.23, which is eligible for a charity discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 6640.23
+ }
+}

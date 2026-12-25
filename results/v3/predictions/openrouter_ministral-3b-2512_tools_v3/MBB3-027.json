@@ -1,0 +1,34 @@
+{
+ "case_id": "MBB3-027",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "G0463"
+   ],
+   "overcharge_usd": 51.69,
+   "explanation": "The hospital bill shows $472.72 total charges, but the EOB says the patient owes only $51.69 for the same claim. The contractual adjustment ($214.28) was not fully credited to the patient\u2019s balance."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "G0463",
+    "99213"
+   ],
+   "overcharge_usd": null,
+   "explanation": "The hospital bill includes both a facility visit code (G0463) and a physician visit code (99213) for the same visit. The NCCI edit indicates 99213 should be bundled into G0463 unless a modifier like 59/XE/XS/XP/XU or 25 is present. The line LN 22 (99213) is a duplicate charge."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

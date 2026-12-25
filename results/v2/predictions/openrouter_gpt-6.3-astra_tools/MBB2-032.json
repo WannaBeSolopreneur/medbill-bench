@@ -1,0 +1,61 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "The hospital billed two units of simple laceration repair for one wound. The CMS outpatient hospital MUE permits one unit per date of service. The excess unit costs $702.73."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The physician billed a level-4 emergency visit for a single uncomplicated shin laceration treated with cleaning and simple suturing. The documented services do not support moderate-complexity medical decision-making."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 116.4,
+   "explanation": "The uninsured patient was charged $630.71, approximately 5.42 times the 2027 Medicare physician facility rate of $116.40 for Kerr County, Texas."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [],
+   "overcharge_usd": 2574.79,
+   "medicare_rate": null,
+   "explanation": "CMS identifies Peterson Regional Medical Center as a voluntary nonprofit hospital. Household income of $65,000 for four people is 197% of the 2026 federal poverty guideline of $33,000, qualifying the uninsured patient for full assistance under the default 200% FPL threshold."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

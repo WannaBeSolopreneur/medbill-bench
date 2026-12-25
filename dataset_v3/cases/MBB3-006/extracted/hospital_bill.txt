@@ -1,0 +1,47 @@
+TUCSON MEDICAL CENTER
+5301 East Grant Road, Tucson, AZ 85712 Tel (520) 324-1399
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Jamie Examplar                                                     Statement date:        11/21/2026
+Address:             6521 Birch St, Tucson, AZ 85712                                    Account #:             783801771
+Date of birth:       02/21/1989                                                         Service dates:         10/22/2026 - 10/22/2026
+Primary payer:       Cignal Health - Cignal LocalPlus EPO 1500                          Payment due:           12/16/2026
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+025X             PHARMACY                                                                                         $107.25
+036X             OPERATING ROOM                                                                                  $3,962.51
+071X             RECOVERY ROOM                                                                                    $464.88
+TOTAL CHARGES                                                                                                  $4,534.64
+PAYMENTS AND ADJUSTMENTS
+  11/14/2026         INSURANCE PAYMENT - CIGNAL HEALTH                                                          ($1,239.99)
+  11/14/2026         CONTRACTUAL ADJ - CIGNAL HEALTH                                                            ($2,984.66)
+
+
+PATIENT BALANCE DUE                                                                                             $309.99
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+TUCSON MEDICAL CENTER
+5301 East Grant Road, Tucson, AZ 85712 Tel (520) 324-1399
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     10/22/2026        0710        RECOVERY RM 1ST HR                                            1     $464.88
+2     10/22/2026        0360        SPINE STEROID INJ LUMBAR 1 LVL                     64483-LT   1    $3,962.51
+3     10/22/2026        0250        STEROID MEDICINE FOR INJECTION                                1     $107.25
+                                    PAGE SUBTOTAL                                                     $4,534.64
+                                    RUNNING TOTAL OF CHARGES                                          $4,534.64
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                           Page 2
+

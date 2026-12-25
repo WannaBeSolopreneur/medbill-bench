@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-040",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99285",
+        "74177",
+        "70450"
+      ],
+      "expected_medicare_rate": 1.0,
+      "explanation": "The bill contains multiple charges for the same procedure codes without a repeat modifier, indicating a duplicate charge.",
+      "line_numbers": [
+        1,
+        2,
+        3
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 6.22,
+  "usage": {
+    "prompt_tokens": 805,
+    "completion_tokens": 89,
+    "total_tokens": 894
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99285\", \"74177\", \"70450\"], \"expected_medicare_rate\": 1.0, \"explanation\": \"The bill contains multiple charges for the same procedure codes without a repeat modifier, indicating a duplicate charge.\",\"line_numbers\": [1, 2, 3] ,\"trap_type\": \"duplicate_charge\"}]}"
+}

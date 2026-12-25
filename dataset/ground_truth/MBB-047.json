@@ -1,0 +1,59 @@
+{
+  "bill_id": "MBB-047",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "duplicate_charge",
+    "math_error",
+    "mue_violation"
+  ],
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 320.0,
+      "estimated_overcharge": 160.0,
+      "explanation": "Code 85025 appears on 2 lines (1, 4) for the same date of service 2027-02-23 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $160.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier"
+    },
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        3
+      ],
+      "codes": [
+        "70450"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1038.0,
+      "estimated_overcharge": 519.0,
+      "explanation": "Code 70450 is billed for 6 units on 2027-02-23, above the 2027 Q1 NCCI MUE limit of 3 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "mue_limit": 3,
+      "total_units": 6.0
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2173.0,
+      "estimated_overcharge": 0.0,
+      "explanation": "The bill states a total of $2,173.00, but the line totals add up to $2,223.00, a difference of $-50.00.",
+      "rule_reference": "Arithmetic check: stated_total must equal the sum of line totals",
+      "math_scope": "bill_total"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

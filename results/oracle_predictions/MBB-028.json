@@ -1,0 +1,29 @@
+{
+  "bill_id": "MBB-028",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "severity": "high",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 4544.0,
+      "estimated_overcharge": 2272.0,
+      "explanation": "Code 74177 is billed for 4 units on 2027-01-30, above the 2027 Q1 NCCI MUE limit of 2 units (outpatient hospital table, Date of Service Edit: Clinical).",
+      "rule_reference": "NCCI Medically Unlikely Edits, 2027 Q1, outpatient_hospital table",
+      "total_units": 4.0,
+      "mue_limit": 2,
+      "service_date": "2027-01-30",
+      "finding_id": "F01"
+    }
+  ],
+  "trap_types_found": [
+    "mue_violation"
+  ],
+  "total_estimated_overcharge": 2272.0
+}

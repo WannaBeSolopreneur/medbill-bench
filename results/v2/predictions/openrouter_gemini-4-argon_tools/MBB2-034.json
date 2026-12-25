@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB2-034",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "96372",
+    "96374"
+   ],
+   "overcharge_usd": 206.92,
+   "medicare_rate": null,
+   "explanation": "CPT 96372 (IM/subcutaneous injection) is a column-2 NCCI bundle into CPT 96374 (IV push, single/initial drug) with modifier indicator 1. Modifier XU was appended on line 1 to bypass the edit, even though only one medication (ondansetron, J2405) was administered via IV during a single ER encounter."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 332.51,
+  "physician_bill": null
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "case_id": "MBB2-003",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "12002"
+   ],
+   "overcharge_usd": 812.4,
+   "medicare_rate": null,
+   "explanation": "Hand and forearm simple repairs are one anatomic group (extremities); lengths must be summed into a single code. 12001 is the NCCI column-2 code to 12002, billed the same day with no bypass modifier."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "12001",
+    "12002",
+    "99283"
+   ],
+   "overcharge_usd": 2412.83,
+   "medicare_rate": null,
+   "explanation": "Tucson Medical Center is a CMS voluntary nonprofit subject to 501(r). Household of 3 with income $41,000 is at or below 200% of the 2026 FPL, so free care forgives the full printed balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

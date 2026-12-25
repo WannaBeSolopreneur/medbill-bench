@@ -1,0 +1,59 @@
+{
+  "bill_id": "MBB-037",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [],
+  "trap_types_found": [],
+  "total_estimated_overcharge": 0.0,
+  "extracted_bill": {
+    "bill_id": "MBB-037",
+    "bill_type": "cms1500",
+    "hospital_facility_id": "500033",
+    "hospital_name": "SAMARITAN HOSPITAL",
+    "state": "WA",
+    "zip_code": "98837",
+    "locality_name": null,
+    "pfs_setting": "nonfacility",
+    "service_date": "2027-01-12",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 157.8,
+    "out_of_network_balance_billed": false,
+    "stated_total": 526.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": null,
+        "hcpcs": "99203",
+        "modifier": null,
+        "description": "NEW PATIENT OFFICE VISIT, LOW COMPLEXITY",
+        "units": 1.0,
+        "unit_price": 449.0,
+        "line_total": 449.0,
+        "service_date": "2027-01-12"
+      },
+      {
+        "line_number": 2,
+        "revenue_code": null,
+        "hcpcs": "71046",
+        "modifier": null,
+        "description": "CHEST X-RAY, TWO VIEWS",
+        "units": 1.0,
+        "unit_price": 77.0,
+        "line_total": 77.0,
+        "service_date": "2027-01-12"
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.011,
+    "parse_audit_seconds": 0.003,
+    "total_seconds": 0.014
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

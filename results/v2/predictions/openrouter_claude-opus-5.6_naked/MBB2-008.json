@@ -1,0 +1,35 @@
+{
+ "case_id": "MBB2-008",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "85025"
+   ],
+   "overcharge_usd": 152.64,
+   "medicare_rate": null,
+   "explanation": "CBC with auto diff (85025) is billed twice on 10/18/2026 (lines 3 and 4) at the same price, with no repeat modifier, no credit and nothing in the patient's note suggesting a second CBC. The patient share of the extra line is $51.90."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": 171.53,
+   "medicare_rate": null,
+   "explanation": "An out-of-network emergency physician at an in-network hospital balance billed the patient the full $394.15. The No Surprises Act limits the patient to in-network cost sharing on the $222.62 allowed amount. The deductible is not yet met, so $222.62 is owed and the $171.53 above it is prohibited."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1024.16,
+  "physician_bill": 222.62
+ }
+}

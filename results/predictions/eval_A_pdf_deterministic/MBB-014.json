@@ -1,0 +1,118 @@
+{
+  "bill_id": "MBB-014",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 96.0,
+      "estimated_overcharge": 48.0,
+      "explanation": "Code 85025 appears on 2 lines (2, 4) for the same date of service 2027-03-04 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $48.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier",
+      "service_date": "2027-03-04",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "12002"
+      ],
+      "expected_medicare_rate": 204.98,
+      "billed_amount": 1223.0,
+      "estimated_overcharge": 1018.02,
+      "explanation": "Line 1 bills $1,223.00 for 1 unit(s) of 12002, which is $1,223.00 per unit. The Medicare allowed amount is $204.98 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 5.97x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator Q1, APC 5051",
+      "billed_per_unit": 1223.0,
+      "markup_multiple": 5.97,
+      "medicare_rate_source": "CMS OPPS Addendum B (October 2026)",
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "duplicate_charge",
+    "extreme_markup"
+  ],
+  "total_estimated_overcharge": 1066.02,
+  "extracted_bill": {
+    "bill_id": "MBB-014",
+    "bill_type": "ub04",
+    "hospital_facility_id": "060049",
+    "hospital_name": "UCHEALTH YAMPA VALLEY MEDICAL CENTER",
+    "state": "CO",
+    "zip_code": "80487",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-03-04",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 189.11,
+    "out_of_network_balance_billed": false,
+    "stated_total": 2678.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifier": null,
+        "description": "SIMPLE SKIN WOUND REPAIR, 2.6 TO 7.5 CM",
+        "units": 1.0,
+        "unit_price": 1223.0,
+        "line_total": 1223.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 48.0,
+        "line_total": 48.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, UPPER MODERATE",
+        "units": 1.0,
+        "unit_price": 1359.0,
+        "line_total": 1359.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifier": null,
+        "description": "COMPLETE BLOOD COUNT WITH DIFFERENTIAL",
+        "units": 1.0,
+        "unit_price": 48.0,
+        "line_total": 48.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.015,
+    "total_seconds": 0.027
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

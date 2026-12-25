@@ -1,0 +1,42 @@
+{
+ "case_id": "MBB3-002",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "codes": [
+    "10/12/2026",
+    "36415",
+    "80053",
+    "85025",
+    "70450",
+    "70450",
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Self-pay bill with charges exceeding 5x Medicare rates. Acetaminophen (LN 01) - Medicare rate is $2.28, billed at $27.59 (12.07x). Venipuncture (LN 02) - Medicare rate is $39.30, billed at $42.49 (1.08x). Comprehensive Metabolic Panel (LN 03) - Medicare rate is $39.89, billed at $1,197.12 (30.07x). CBC w/ Auto Diff (LN 04) - Medicare rate is $23.18, billed at $170.11 (7.33x). CT Head/Brain (LN 05 & 06) - Medicare rate is $578.30, billed at $429.02 each (0.74x). ER Visit (LN 07) - Medicare rate is $1,377.38, billed at $1,615.72 (1.17x)."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3911.07,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient with household income of $41,500, which is below the 2026 200% FPL poverty guideline for a family of 3 ($46,360). The hospital is a voluntary non-profit (IRS 501(r)). The patient is eligible for charity care; the entire balance of $3,911.07 is eligible for a discount."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0
+ }
+}

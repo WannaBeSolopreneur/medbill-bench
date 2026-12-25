@@ -1,0 +1,141 @@
+{
+  "bill_id": "MBB-020",
+  "auditor": "medbill_bench.auditor (deterministic CMS/NCCI rules)",
+  "findings": [
+    {
+      "trap_type": "ncci_unbundling",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        6
+      ],
+      "codes": [
+        "80048",
+        "80053"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 190.0,
+      "estimated_overcharge": 190.0,
+      "explanation": "Codes 80053 (Column 1) and 80048 (Column 2) are an active 2027 Q1 NCCI PTP edit (hospital outpatient) with modifier indicator 0, so the codes are never payable together. The Column 2 service 80048 is normally bundled into 80053.",
+      "rule_reference": "NCCI Procedure-to-Procedure edits, 2027 Q1 v33.0, hospital_outpatient table",
+      "column1": "80053",
+      "column2": "80048",
+      "modifier_indicator": 0,
+      "service_date": "2027-01-31",
+      "finding_id": "F01"
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "74177"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 1221.0,
+      "estimated_overcharge": 100.0,
+      "explanation": "Line 4 shows a total of $1,221.00, but 1 units x $1,121.00 = $1,121.00, a difference of $100.00.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line",
+      "expected_amount": 1121.0,
+      "finding_id": "F02"
+    }
+  ],
+  "trap_types_found": [
+    "math_error",
+    "ncci_unbundling"
+  ],
+  "total_estimated_overcharge": 290.0,
+  "extracted_bill": {
+    "bill_id": "MBB-020",
+    "bill_type": "ub04",
+    "hospital_facility_id": "390184",
+    "hospital_name": "PENN HIGHLANDS CONNELLSVILLE",
+    "state": "PA",
+    "zip_code": "15425",
+    "locality_name": null,
+    "pfs_setting": null,
+    "service_date": "2027-01-31",
+    "patient_insurance_status": "insured_in_network",
+    "good_faith_estimate": null,
+    "patient_responsibility": 408.4,
+    "out_of_network_balance_billed": false,
+    "stated_total": 4022.0,
+    "line_items": [
+      {
+        "line_number": 1,
+        "revenue_code": "0301",
+        "hcpcs": "84484",
+        "modifier": null,
+        "description": "TROPONIN HEART ENZYME BLOOD TEST",
+        "units": 1.0,
+        "unit_price": 110.0,
+        "line_total": 110.0
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifier": null,
+        "description": "COMPREHENSIVE METABOLIC BLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 240.0,
+        "line_total": 240.0
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifier": null,
+        "description": "IV PUSH OF AN ADDITIONAL DRUG",
+        "units": 1.0,
+        "unit_price": 134.0,
+        "line_total": 134.0
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0350",
+        "hcpcs": "74177",
+        "modifier": null,
+        "description": "ABDOMEN AND PELVIS CT SCAN WITH CONTRAST",
+        "units": 1.0,
+        "unit_price": 1121.0,
+        "line_total": 1221.0
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0450",
+        "hcpcs": "99285",
+        "modifier": null,
+        "description": "EMERGENCY DEPARTMENT VISIT, HIGH LEVEL",
+        "units": 1.0,
+        "unit_price": 2127.0,
+        "line_total": 2127.0
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": "80048",
+        "modifier": null,
+        "description": "BASIC METABOLIC BLOOD PANEL",
+        "units": 1.0,
+        "unit_price": 190.0,
+        "line_total": 190.0
+      }
+    ],
+    "parser": {
+      "hospital_match_score": 1.001,
+      "source": "deterministic text parser"
+    }
+  },
+  "timing": {
+    "extract_seconds": 0.012,
+    "parse_audit_seconds": 0.039,
+    "total_seconds": 0.051
+  },
+  "extraction_meta": {
+    "extractor": "pdftotext -layout"
+  }
+}

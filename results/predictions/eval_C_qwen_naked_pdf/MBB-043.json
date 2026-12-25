@@ -1,0 +1,33 @@
+{
+  "bill_id": "MBB-043",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99283",
+        "73610",
+        "29125",
+        "80053",
+        "80048"
+      ],
+      "expected_medicare_rate": null,
+      "explanation": "The bill contains multiple charges for the same service (Emergency department visit, ankle X-ray, short arm splint application, comprehensive metabolic blood panel, and basic metabolic blood panel). This is a duplicate charge.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 13.29,
+  "usage": {
+    "prompt_tokens": 947,
+    "completion_tokens": 126,
+    "total_tokens": 1073
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99283\", \"73610\", \"29125\", \"80053\", \"80048\"], \"expected_medicare_rate\": null, \"explanation\": \"The bill contains multiple charges for the same service (Emergency department visit, ankle X-ray, short arm splint application, comprehensive metabolic blood panel, and basic metabolic blood panel). This is a duplicate charge.\", \"line_numbers\": [1, 2, 3, 4, 5], \"trap_type\": \"duplicate_charge\"}]}"
+}

@@ -1,0 +1,36 @@
+TUCSON MEDICAL CENTER
+5301 East Grant Road, Tucson, AZ 85712               Tel (520) 324-1399
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Sawyer Testwood                                                   Statement date:   11/26/2026
+Address:             1953 Oak St, Tucson, AZ 85712                                     Account #:        941753072
+Date of birth:       10/17/1994                                                        Service dates:    10/27/2026 - 10/27/2026
+Primary payer:       UnitedChoice Health - UnitedChoice HDHP 4000                      Payment due:      12/21/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001    10/27/2026     574689         0636    HC ONDANSETRON INJ PER 1MG                                   4               85.72
+002    10/27/2026     837705         0301    HC BASIC METABOLIC PNL                                       1              167.62
+003    10/27/2026     468161         0300    HC VENIPUNCTURE                                              1               38.49
+004    10/27/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                               1              973.68
+005    10/27/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,234.27
+006    10/27/2026     801852         0258    HC NORMAL SALINE 1000ML                                      1               78.15
+007    10/27/2026     574689         0636    HC ONDANSETRON INJ PER 1MG                                   4               85.72
+
+TOTAL CHARGES                                                                                                        2,663.65
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/20/2026      INSURANCE PAYMENT - UNITEDCHOICE HEALTH                                                         -1,066.24
+     11/20/2026      CONTRACTUAL ADJ - UNITEDCHOICE HEALTH                                                           -1,478.94
+
+
+PATIENT BALANCE DUE                                                                                                   $118.47
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (520) 324-1399, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

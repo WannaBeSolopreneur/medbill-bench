@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "Simple repair 12001 is bundled into benign lesion excision 11400 (NCCI modifier indicator 1). Modifier XS claims a separate site, but the patient describes one mole on the upper back closed with a few stitches at that same site."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 716.0,
+   "explanation": "Self-pay charge of $4,066.34 for 11400 is more than 5x the Medicare OPPS rate. The rate given is an estimate from memory (APC 5071, about $716) and should be checked against the current Addendum B."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at a hospital understood to be voluntary non-profit (501(r)). Household of 5 with $109,000 income is about 282% of the 2026 FPL ($38,680), which is above 200% and at or below 400%, so the default 50% discount applies to the $5,135.19 balance."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

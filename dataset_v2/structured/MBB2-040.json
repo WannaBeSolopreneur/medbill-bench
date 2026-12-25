@@ -1,0 +1,113 @@
+{
+ "payload": {
+  "case_id": "MBB2-040",
+  "hospital": {
+   "facility_id": "030007",
+   "facility_name": "VERDE VALLEY MEDICAL CENTER",
+   "address": "269 SOUTH CANDY LANE",
+   "city": "COTTONWOOD",
+   "state": "AZ",
+   "zip_code": "86326",
+   "county": "YAVAPAI",
+   "telephone": "(928) 773-2357",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Jordan Specimen",
+   "dob": "04/01/1984",
+   "address": "1636 Maple St, Cottonwood, AZ 86326",
+   "member_id": "MB559247158",
+   "group": "878982"
+  },
+  "account": "791672327",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "64-1045082",
+  "hospital_npi": "1671470976",
+  "setting_label": "Hospital outpatient clinic",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-11-12",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "LIDOCAINE 1% 10ML",
+     "units": 1,
+     "unit_price": 69.1,
+     "amount": 69.1,
+     "show_code": false,
+     "cdm": "784481"
+    },
+    {
+     "ln": 2,
+     "date": "2026-11-12",
+     "rev": "0510",
+     "code": "11400",
+     "mods": [],
+     "desc": "EXCISE BENIGN LES TRUNK/ARM/LEG",
+     "units": 1,
+     "unit_price": 3304.23,
+     "amount": 3304.23,
+     "show_code": true,
+     "cdm": "721741"
+    },
+    {
+     "ln": 3,
+     "date": "2026-11-12",
+     "rev": "0510",
+     "code": "12001",
+     "mods": [
+      "59"
+     ],
+     "desc": "LAC REPAIR SIMPLE UP TO 2.5CM",
+     "units": 1,
+     "unit_price": 818.57,
+     "amount": 818.57,
+     "show_code": true,
+     "cdm": "673373"
+    },
+    {
+     "ln": 4,
+     "date": "2026-11-12",
+     "rev": "0310",
+     "code": "88305",
+     "mods": [],
+     "desc": "SURG PATH TISSUE EXAM LVL IV",
+     "units": 1,
+     "unit_price": 161.73,
+     "amount": 161.73,
+     "show_code": true,
+     "cdm": "659365"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-12",
+     "desc": "UNINSURED DISCOUNT 15%",
+     "amount": -653.04
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-12-12",
+   "due_date": "2027-01-06",
+   "show_fap_line": true,
+   "from": "2026-11-12",
+   "through": "2026-11-12",
+   "total_charges": 4353.63,
+   "balance": 3700.59
+  },
+  "physician_bill": null,
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": []
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-026",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2,
+    4
+   ],
+   "codes": [
+    "80048",
+    "80053"
+   ],
+   "overcharge_usd": 165.54,
+   "medicare_rate": null,
+   "explanation": "Basic metabolic panel (80048, line 002) is fully included in the comprehensive metabolic panel (80053, line 004) ordered on the same date; NCCI PTP edit pairs 80053/80048 with modifier indicator 0."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    3
+   ],
+   "codes": [
+    "70450"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 106.81,
+   "explanation": "Self-pay charge of $627.08 for CT head/brain without contrast (70450, line 003) is 5.87x the Medicare OPPS Addendum B rate of $106.81."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2935.84,
+  "physician_bill": null
+ }
+}

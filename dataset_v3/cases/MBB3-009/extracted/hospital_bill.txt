@@ -1,0 +1,47 @@
+ST. MARY'S HOSPITAL
+1800 E Lake Shore Dr, Decatur, IL 62521 Tel (217) 464-2966
+
+PATIENT STATEMENT - SUMMARY OF CHARGES
+Patient:             Riley Sampleton                                                    Statement date:        11/09/2026
+Address:             1818 Oak St, Decatur, IL 62521                                     Account #:             587884555
+Date of birth:       09/01/1999                                                         Service dates:         10/10/2026 - 10/10/2026
+Primary payer:       SELF-PAY / UNINSURED                                               Payment due:           12/04/2026
+
+REV              DEPARTMENT                                                                                     CHARGES
+
+030X             LABORATORY                                                                                       $326.05
+035X             CT SCAN                                                                                          $403.51
+045X             EMERGENCY ROOM                                                                                  $1,586.57
+TOTAL CHARGES                                                                                                  $2,316.13
+
+
+PATIENT BALANCE DUE                                                                                           $2,316.13
+An itemized detail of charges follows on the next pages.
+
+Questions about this bill? Call Patient Financial Services at (217) 464-2966, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                               Page 1
+ST. MARY'S HOSPITAL
+1800 E Lake Shore Dr, Decatur, IL 62521 Tel (217) 464-2966
+
+DETAIL OF CHARGES
+LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
+
+1     10/10/2026        0351        CT HEAD/BRAIN NO CONTRAST                          70450      1     $403.51
+2     10/10/2026        0305        CBC W/ AUTO DIFF                                   85025      1     $129.70
+3     10/10/2026        0301        BASIC METABOLIC PNL                                80048      1     $161.97
+4     10/10/2026        0450        ER VISIT LEVEL 3                                   99283-25   1     $877.50
+5     10/10/2026        0300        VENIPUNCTURE                                       36415      1      $34.38
+6     10/10/2026        0450        LAC REPAIR FACE SIMPLE TO 2.5CM                    12011      1     $709.07
+                                    PAGE SUBTOTAL                                                     $2,316.13
+                                    RUNNING TOTAL OF CHARGES                                          $2,316.13
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                          Page 2
+

@@ -1,0 +1,33 @@
+{
+  "case_id": "MBB3-019",
+  "documents": [
+    {
+      "name": "hospital_bill",
+      "pdf": "hospital_bill.pdf",
+      "text": "extracted/hospital_bill.txt"
+    },
+    {
+      "name": "insurer_eob",
+      "pdf": "insurer_eob.pdf",
+      "text": "extracted/insurer_eob.txt"
+    },
+    {
+      "name": "physician_bill",
+      "pdf": "physician_bill.pdf",
+      "text": "extracted/physician_bill.txt"
+    },
+    {
+      "name": "patient_context",
+      "pdf": null,
+      "text": "patient_context.txt"
+    }
+  ],
+  "model_inputs": [
+    "extracted/hospital_bill.txt",
+    "extracted/insurer_eob.txt",
+    "extracted/physician_bill.txt",
+    "patient_context.txt"
+  ],
+  "hospital_layout": "ub04",
+  "insured": true
+}

@@ -1,0 +1,46 @@
+{
+  "bill_id": "MBB-038",
+  "findings": [
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        1,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 170.0,
+      "estimated_overcharge": 85.0,
+      "explanation": "CPT 85025 (Complete blood count with differential) is billed twice on the same date of service (lines 1 and 4) without a repeat-procedure modifier."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2045.25,
+      "estimated_overcharge": 75.25,
+      "explanation": "The sum of the itemized line charges ($85.00 + $1,002.00 + $733.00 + $85.00 + $65.00 = $1,970.00) does not match the stated total charges of $2,045.25, overstating the total by $75.25."
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1648.59,
+      "estimated_overcharge": 1648.59,
+      "explanation": "The patient is being balance billed $1,648.59 for an out-of-network emergency department visit, which is prohibited under the federal No Surprises Act."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 1648.59,
+      "estimated_overcharge": null,
+      "explanation": "The hospital offers a Financial Assistance Policy (IRS Section 501(r)) and the patient has an out-of-pocket responsibility balance of $1,648.59 (>= $1,000), making the bill eligible for charity care / financial assistance screening."
+    }
+  ]
+}

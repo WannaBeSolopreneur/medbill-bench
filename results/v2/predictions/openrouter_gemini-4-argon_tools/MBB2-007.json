@@ -1,0 +1,40 @@
+{
+ "case_id": "MBB2-007",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "codes": [
+    "74177",
+    "80048",
+    "36415"
+   ],
+   "overcharge_usd": 457.33,
+   "medicare_rate": null,
+   "explanation": "The self-pay hospital bill total ($2,386.37) exceeds the facility's Good Faith Estimate ($1,929.04) by $457.33, which is above the $400 No Surprises Act PPDR threshold."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "74177"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 356.43,
+   "explanation": "Line 1 (CPT 74177) is billed at $1,959.87 on a self-pay bill, which is 5.50x the Medicare OPPS Addendum B rate of $356.43."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1929.04,
+  "physician_bill": null
+ }
+}

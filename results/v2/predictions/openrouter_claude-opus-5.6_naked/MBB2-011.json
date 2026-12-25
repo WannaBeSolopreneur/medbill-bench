@@ -1,0 +1,31 @@
+{
+ "case_id": "MBB2-011",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    6
+   ],
+   "codes": [
+    "96374"
+   ],
+   "overcharge_usd": 796.61,
+   "medicare_rate": null,
+   "explanation": "IV push, single/initial drug (inferred CPT 96374) is billed with 2 units on one date, but the outpatient-hospital MUE is 1. A second, different drug would be reported with 96375, not a second initial push. Excess is 1 unit x $796.61."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 3109.06,
+   "medicare_rate": null,
+   "explanation": "The patient is uninsured and Southern Ohio Medical Center is a voluntary non-profit hospital subject to IRS 501(r). The 2026 poverty guideline for a household of 3 is $27,320, so $67,500 is about 247% FPL. That is under the hospital's 250% free-care limit ($68,300), so the full printed balance should be forgiven."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

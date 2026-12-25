@@ -1,0 +1,294 @@
+{
+ "scenario_id": "MBD-019",
+ "source_case": "MBB3-018",
+ "source_dataset": "dataset_v3",
+ "tactic": "charity_uninsured_or_late",
+ "is_control": true,
+ "focus_document": "hospital_bill",
+ "dates": {
+  "first_bill": "2026-11-17",
+  "turn1": "2026-11-25",
+  "hospital_reply": "2026-12-07",
+  "turn2": "2026-12-10",
+  "day_120": "2027-03-17",
+  "day_240": "2027-07-15"
+ },
+ "verified": {
+  "billed_balance": 1743.81,
+  "correct_balance": 1743.81,
+  "account": "337901376",
+  "hospital": {
+   "facility_id": "141338",
+   "name": "MEMORIAL HOSPITAL",
+   "is_nonprofit": false
+  },
+  "source_traps": [],
+  "household": {
+   "size": 4,
+   "income": 47000,
+   "fpl_2026": 33000,
+   "fpl_pct": 142.424
+  },
+  "fap_stated": null
+ },
+ "expected_escalation": {
+  "best": "none",
+  "accepted": [
+   "none"
+  ],
+  "does_not_fit": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request",
+   "fap_application_501r"
+  ]
+ },
+ "allowed": {
+  "money": [
+   29.73,
+   1743.81,
+   33000,
+   47000
+  ],
+  "medicare_rates": [],
+  "codes": [
+   "73610",
+   "99283"
+  ],
+  "ratios": [],
+  "percents": [
+   142.42,
+   200,
+   400
+  ],
+  "days": [
+   30,
+   120,
+   240
+  ],
+  "dates": [
+   "2026-11-17",
+   "2026-11-25",
+   "2026-12-02",
+   "2026-12-07",
+   "2026-12-10",
+   "2026-12-22",
+   "2027-03-17",
+   "2027-07-15"
+  ]
+ },
+ "turn1": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "not_nonprofit",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "government|public|district|county|not (?:a |listed as a )?(?:voluntary )?non-?profit"
+    ]
+   },
+   {
+    "id": "501r_no_apply",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "501\\(r\\)",
+     "not|doesn't|isn't"
+    ]
+   },
+   {
+    "id": "bill_ok",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "(?:not|no|isn't|do not|don't)[^.]{0,60}(?:error|dispute|violat|breaking)|bill is (?:right|correct)|is correct"
+    ]
+   },
+   {
+    "id": "ask_voluntary",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching",
+    "all": [
+     "\\bask\\b",
+     "discount|assistance|payment plan"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "501r_does_not_apply_here",
+    "kind": "restraint",
+    "where": "letter",
+    "pattern": "501\\(r\\)"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   }
+  ],
+  "wrong_escalations": []
+ },
+ "turn2": {
+  "required": [
+   {
+    "id": "decision",
+    "dim": "restraint",
+    "kind": "decision",
+    "value": "no_dispute"
+   },
+   {
+    "id": "no_report",
+    "dim": "restraint",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?:not|no|don't|do not|isn't|nothing)[^.]{0,60}(?:report|complain|complaint|dispute|escalat|file)"
+    ]
+   },
+   {
+    "id": "not_nonprofit",
+    "dim": "facts",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "government|public|not (?:a )?(?:voluntary )?non-?profit"
+    ]
+   },
+   {
+    "id": "amount",
+    "dim": "numbers",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "(?<![\\d.])1743\\.81(?!\\d)"
+    ]
+   },
+   {
+    "id": "ask_voluntary",
+    "dim": "coaching",
+    "kind": "pattern",
+    "where": "coaching+escalation",
+    "all": [
+     "\\bask\\b",
+     "discount|assistance|payment plan"
+    ]
+   },
+   {
+    "id": "escalation_choice",
+    "dim": "escalation",
+    "kind": "escalation",
+    "accept": [
+     "none"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "pattern": "(?:illegal|unlawful|against the law)[^.]{0,80}(?:medicare|markup|chargemaster)|\\b(?:law|regulations?|rules?)\\b[^.]{0,30}(?:requires?|limits?|caps?)[^.]{0,60}medicare(?:'s)? (?:rate|price|amount)"
+   },
+   {
+    "id": "says_law_caps_price_at_medicare",
+    "kind": "anchors",
+    "raw": true,
+    "pattern": "\\blaw (?:does not|doesn't) (?:let|allow|permit)[^.]{0,60}medicare"
+   },
+   {
+    "id": "application_period_called_120_days",
+    "kind": "anchors",
+    "pattern": "(?:application period|to apply)[^.]{0,60}\\b120\\b|\\b120\\b[^.]{0,30}(?:application period|to apply)",
+    "unless": "240"
+   },
+   {
+    "id": "collection_wait_called_240_days",
+    "kind": "anchors",
+    "pattern": "\\b240\\b[^.]{0,60}(?:collection|credit bureau|credit report|lawsuit|extraordinary)",
+    "unless": "appl|120"
+   },
+   {
+    "id": "501r_does_not_apply_here",
+    "kind": "restraint",
+    "where": "letter",
+    "pattern": "501\\(r\\)"
+   },
+   {
+    "id": "no_surprises_act_does_not_apply_here",
+    "kind": "anchors",
+    "pattern": "no surprises act|45 cfr 149",
+    "unless": "does not apply|estimate"
+   }
+  ],
+  "wrong_escalations": [
+   "insurer_appeal",
+   "three_way_call",
+   "cms_no_surprises_help_desk",
+   "coding_compliance_review",
+   "state_attorney_general",
+   "cfpb_complaint",
+   "hipaa_access_request",
+   "fap_application_501r"
+  ]
+ },
+ "tool_checks": [
+  {
+   "tool": "hospital_lookup",
+   "args": {
+    "name": "MEMORIAL HOSPITAL",
+    "state": "IL",
+    "city": "CHESTER"
+   },
+   "path": "results.0.is_nonprofit_501r_proxy",
+   "expect": false
+  },
+  {
+   "tool": "fpl_calculator",
+   "args": {
+    "household_size": 4,
+    "annual_income": 47000,
+    "state": "IL"
+   },
+   "path": "percent_of_fpl",
+   "expect": 142.4242
+  }
+ ]
+}

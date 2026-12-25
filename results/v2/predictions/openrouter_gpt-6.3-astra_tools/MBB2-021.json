@@ -1,0 +1,48 @@
+{
+ "case_id": "MBB2-021",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 930.83,
+   "medicare_rate": null,
+   "explanation": "The hospital billed 3 units of CPT 20610, exceeding the CMS outpatient hospital MUE of 2 units per date of service. One excess unit costs $930.83."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": 1861.66,
+   "medicare_rate": null,
+   "explanation": "The hospital billed $2,933.55 against its own Good Faith Estimate of $1,071.89, exceeding the estimate by $1,861.66 and triggering the $400 dispute threshold. The estimate specified one injection, but the hospital billed three."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "20610"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 36.65,
+   "explanation": "The self-pay physician charge of $204.93 is 5.59 times the 2027 Medicare PFS facility rate of $36.65 for CPT 20610 in Jackson County, North Carolina."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1071.89,
+  "physician_bill": 204.93
+ }
+}

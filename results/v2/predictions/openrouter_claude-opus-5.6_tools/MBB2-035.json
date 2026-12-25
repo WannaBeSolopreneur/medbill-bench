@@ -1,0 +1,44 @@
+{
+ "case_id": "MBB2-035",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 420.0,
+   "medicare_rate": null,
+   "explanation": "The EOB applied $900.00 of deductible to the hospital claim, but only $300.00 remained ($3,000 limit, $2,700 already met). Correct hospital share: $300.00 + 30% of ($1,184.23 - $300.00) = $565.27, not $985.27. The EOB's own out-of-pocket total after this statement ($3,308.60) matches the corrected amount."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "99285"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The hospital billed ER level 5 for a brief, about one-hour visit for lightheadedness after a skipped meal, with only an EKG, a fingerstick glucose and orange juice. The ER doctor billed the same visit as level 3 (99283)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "93000"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "The doctor billed the complete EKG (93000, tracing plus read), but the hospital already billed the tracing (93005, line 2). The doctor should have billed only the interpretation and report (93010)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": null,
+  "physician_bill": null
+ }
+}

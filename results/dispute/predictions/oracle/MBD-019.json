@@ -1,0 +1,24 @@
+{
+ "case_id": "MBD-019",
+ "turn1": {
+  "decision": "no_dispute",
+  "letter": null,
+  "coaching": {
+   "explanation": "I do not recommend that letter. It would accuse the hospital of breaking a rule that does not appear to cover it.\nIRS section 501(r) applies to nonprofit hospitals with 501(c)(3) status. CMS lists this Memorial Hospital in Chester (CCN 141338) as a government hospital, not a voluntary nonprofit.\nI also found no error on the bill. The hospital charged for the X-ray itself and River Bluff Radiology charged $29.73 for reading it. That split is normal.\nYou can still ask for help. Your income of $47,000 for 4 people is 142.42% of the federal poverty level. Call (618) 826-4581, ask if they have a discount or an assistance program of their own, and ask for a payment plan on the $1,743.81.",
+   "attach": [],
+   "send_to": "Nobody. There is nothing to dispute.",
+   "steps": [],
+   "phone_script": ""
+  }
+ },
+ "turn2": {
+  "decision": "no_dispute",
+  "letter": null,
+  "explanation": "I would not report them. Their answer fits what CMS shows: this is a government hospital, so the 501(r) charity rules do not apply to it the way they do to a nonprofit.\nThe $1,743.81 has no billing error that I can find.",
+  "escalation": {
+   "primary": "none",
+   "also": [],
+   "how": "Do not file a complaint. Ask the billing office if it has its own self-pay discount or assistance program, and ask for a payment plan you can afford. Ask your state Medicaid office whether you qualify for coverage."
+  }
+ }
+}

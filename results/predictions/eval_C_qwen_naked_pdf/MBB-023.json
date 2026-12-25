@@ -1,0 +1,31 @@
+{
+  "bill_id": "MBB-023",
+  "system": "qwen2.5-1.5b-instruct-q4_k_m naked (no CMS harness)",
+  "findings": [
+    {
+      "codes": [
+        "99285",
+        "93010",
+        "70450",
+        "96374"
+      ],
+      "expected_medicare_rate": 299.0,
+      "explanation": "The bill contains multiple charges for the same procedure code (99285, 93010, 70450, 96374) on different dates without a repeat modifier. This is a duplicate charge.",
+      "line_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "trap_type": "duplicate_charge"
+    }
+  ],
+  "llm_seconds": 9.32,
+  "usage": {
+    "prompt_tokens": 872,
+    "completion_tokens": 133,
+    "total_tokens": 1005
+  },
+  "parse_ok": true,
+  "raw_output": "{\"findings\": [{\"codes\": [\"99285\", \"93010\", \"70450\", \"96374\"], \"expected_medicare_rate\": 299.00, \"explanation\": \"The bill contains multiple charges for the same procedure code (99285, 93010, 70450, 96374) on different dates without a repeat modifier. This is a duplicate charge.\", \"line_numbers\": [1, 2, 3, 4], \"trap_type\": \"duplicate_charge\"}]}"
+}

@@ -1,0 +1,17 @@
+{
+ "case_id": "MBB3-014",
+ "findings": [
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 9.73
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+ Prairie BlueCross Mutual                                                                                                                                      THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Quinn Demoray                              Member ID:              ZR589841193                                 Group #:        336380
+ Plan:                   BlueCross PPO Gold 2500                    Plan type:              PPO                                         Statement date: 11/05/2026
+
+ Claim # 80016700813            |   Provider: PETERSON REGIONAL MEDICAL CENTER                       |   In-network        |   Patient: Quinn Demoray
+Svc date       Service                     Code           Billed     Plan disc.     Allowed      Not cov.    Deductible        Copay     Coins.   Plan paid   You owe   Remarks
+10/07/2026     X-ray                       73560         268.30          99.37          168.93        0.00         0.00          0.00     33.79     135.14      33.79   CO-45 PR-2
+10/07/2026     X-ray                       73562         381.09         212.16          168.93        0.00         0.00          0.00     33.79     135.14      33.79   CO-45 PR-2
+10/07/2026     Emergency room              99283         869.02         339.13          529.89        0.00         0.00        350.00      0.00     179.89     350.00   CO-45 PR-3
+10/07/2026     Pharmacy                                    23.89         15.77            8.12        0.00         0.00          0.00      1.62        6.50      1.62   CO-45 PR-2
+
+
+Claim totals                                           1,542.30        666.43       875.87           0.00         0.00         350.00    69.20      456.67     419.20
+ What you owe this provider for this claim:                          $419.20
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $2,500.00                        $2,500.00                            $2,500.00
+ Out-of-pocket maximum                         $6,500.00                        $3,300.00                            $3,719.20
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $350.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: 40% coinsurance after the same deductible, plus any amount above the allowed amount. These do not count toward the in-network out-of-pocket maximum.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-800-555-0141. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                Page 1
+

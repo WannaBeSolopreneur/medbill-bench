@@ -1,0 +1,64 @@
+{
+ "case_id": "MBB2-032",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "12001"
+   ],
+   "overcharge_usd": 702.73,
+   "medicare_rate": null,
+   "explanation": "Outpatient-hospital MUE for 12001 is 1 unit per date. Line bills 2 units for one simple shin laceration; excess 1 unit x $702.73."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2,
+    3
+   ],
+   "codes": [
+    "12001",
+    "99283"
+   ],
+   "overcharge_usd": 2574.79,
+   "medicare_rate": null,
+   "explanation": "Uninsured patient at voluntary nonprofit Peterson Regional Medical Center. Household of 4 with income $65,000 is 197% of 2026 FPL, at or below the 200% free-care limit, so the full printed balance is forgiven."
+  },
+  {
+   "trap_type": "em_upcoding",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "ER level 4 (99284) is higher than a single simple shin laceration that was examined, cleaned, and sutured in about 90 minutes. The facility coded 99283 and no moderate-complexity work is described."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "99284"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 116.4,
+   "explanation": "Self-pay 99284 is billed at $630.71, 5.4 times the 2027 PFS facility rate of $116.40 for Rest of Texas (Kerr County)."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0,
+  "physician_bill": null
+ }
+}

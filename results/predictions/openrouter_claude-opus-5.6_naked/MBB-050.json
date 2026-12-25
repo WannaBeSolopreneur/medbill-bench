@@ -1,0 +1,27 @@
+{
+  "bill_id": "MBB-050",
+  "findings": [
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99214"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 420.0,
+      "estimated_overcharge": 0.0,
+      "explanation": "Line 1 shows 1 unit x $440.00 = $440.00, but the line amount is $420.00, a $20.00 discrepancy. The line is under-extended relative to the listed fee, so no overcharge results from the arithmetic itself. The stated total of $526.00 matches the sum of the printed line amounts."
+    },
+    {
+      "trap_type": "charity_care_eligible",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 526.0,
+      "estimated_overcharge": 526.0,
+      "explanation": "The patient is self-pay/uninsured and the facility is Baylor Scott & White Hospital Brenham, a nonprofit hospital subject to IRS Section 501(r) financial assistance policy rules. The patient should be screened for financial assistance. The overcharge shown is the maximum potential reduction; the actual amount depends on income eligibility and whether this professional group is covered by the hospital's policy."
+    }
+  ]
+}

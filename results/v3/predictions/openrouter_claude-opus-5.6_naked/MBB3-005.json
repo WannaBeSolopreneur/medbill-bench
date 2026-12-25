@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-005",
+ "findings": [
+  {
+   "trap_type": "mue_violation",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "97110"
+   ],
+   "overcharge_usd": 275.88,
+   "medicare_rate": null,
+   "explanation": "97110 is billed as 6 + 5 = 11 units on 10/06/2026. The outpatient-hospital MUE is 8 units per date (MAI 3, so lines are added together). The excess is 3 units x $91.96 = $275.88. The patient also describes a visit of only about an hour in all."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 69.53,
+  "physician_bill": null
+ }
+}

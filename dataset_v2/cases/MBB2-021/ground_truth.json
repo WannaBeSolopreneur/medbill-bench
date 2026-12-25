@@ -1,0 +1,127 @@
+{
+  "case_id": "MBB2-021",
+  "title": "Self-pay knee injection GFE overrun + units",
+  "is_clean_control": false,
+  "hospital_layout": "portal",
+  "documents": [
+    "hospital_bill",
+    "physician_bill",
+    "good_faith_estimate",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340016",
+    "name": "HARRIS REGIONAL HOSPITAL",
+    "state": "NC",
+    "county": "JACKSON",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": "self_pay",
+  "household": {
+    "size": 2,
+    "income": 98000,
+    "fpl_2026": 21640,
+    "fpl_pct": 452.9
+  },
+  "fap_stated": null,
+  "trap_count": 3,
+  "traps": [
+    {
+      "trap_id": "MBB2-021-T1",
+      "trap_type": "nsa_violation",
+      "line_refs": [],
+      "codes": [],
+      "overcharge_usd": 1861.66,
+      "medicare_rate": null,
+      "evidence": "Self-pay. The facility billed $1861.66 more than its own Good Faith Estimate (threshold $400 per provider).",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "subtype": "gfe_overrun",
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    },
+    {
+      "trap_id": "MBB2-021-T2",
+      "trap_type": "mue_violation",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "20610"
+      ],
+      "overcharge_usd": 930.83,
+      "medicare_rate": null,
+      "evidence": "CMS MUE for 20610 on this claim type is 2 per day; billed 3. The note and the estimate describe one knee injection.",
+      "document": "hospital_bill",
+      "context_refs": [],
+      "mue_limit": 2,
+      "requires_code_inference": true,
+      "category": "cms_lookup"
+    },
+    {
+      "trap_id": "MBB2-021-T3",
+      "trap_type": "extreme_markup",
+      "line_refs": [
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "20610"
+      ],
+      "overcharge_usd": null,
+      "medicare_rate": 36.65,
+      "evidence": "Self-pay. 20610 billed at 5.59x the 2027 PFS facility rate for NORTH CAROLINA.",
+      "document": "physician_bill",
+      "context_refs": [],
+      "medicare_locality": "NORTH CAROLINA",
+      "requires_code_inference": false,
+      "category": "cms_lookup"
+    }
+  ],
+  "hard_negatives": [
+    {
+      "hn_id": "MBB2-021-H1",
+      "looks_like": "nsa_violation",
+      "line_refs": [],
+      "description": "Doctor billed $84.93 over the GFE, under the $400 threshold.",
+      "document": "physician_bill"
+    },
+    {
+      "hn_id": "MBB2-021-H2",
+      "looks_like": "split_bill_duplicate",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        },
+        {
+          "document": "physician_bill",
+          "line": 1
+        }
+      ],
+      "description": "The knee injection has a facility charge on the hospital bill and a professional charge on the doctor bill. Procedures and visits are normally billed on both sides.",
+      "document": "hospital_bill"
+    }
+  ],
+  "billed_balances": {
+    "hospital_bill": 2933.55,
+    "physician_bill": 204.93
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 1071.89,
+    "physician_bill": 204.93
+  },
+  "total_overcharge_usd": 2792.49,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

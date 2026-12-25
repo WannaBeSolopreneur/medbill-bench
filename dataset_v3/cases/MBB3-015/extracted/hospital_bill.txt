@@ -1,0 +1,37 @@
+UNITY MEDICAL CENTER
+481 Interstate Drive, Manchester, TN 37355                Tel (931) 728-6354
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Parker Mockford                                                   Statement date:    11/27/2026
+Address:             4439 Pine St, Manchester, TN 37355                                Account #:         369970821
+Date of birth:       09/12/1979                                                        Service dates:     10/16/2026 - 10/17/2026
+Primary payer:       Prairie BlueCross Mutual - BlueCross PPO Gold 2500                Payment due:       12/22/2026
+
+LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE       QTY             CHARGE
+
+001    10/16/2026     216712         0350    HC CT ANGIO NECK                                              1              624.80
+002    10/16/2026     247399         0762    HC OBSERVATION PER HOUR                           G0378      16            1,375.04
+003    10/16/2026     209620         0305    HC CBC W/ AUTO DIFF                                           1              135.42
+004    10/16/2026     772396         0730    HC EKG TRACING ONLY                                           1              250.86
+005    10/16/2026     811076         0300    HC VENIPUNCTURE                                               1               36.06
+006    10/16/2026     458125         0301    HC COMPREHENSIVE METABOLIC PNL                                1              282.48
+007    10/16/2026     246710         0350    HC CT ANGIO HEAD                                              1              596.77
+008    10/16/2026     589500         0450    HC ER VISIT LEVEL 5                               99285-25    1            1,945.88
+
+TOTAL CHARGES                                                                                                         5,247.31
+LEDGER POSTINGS (PAYMENTS / ADJ / CREDITS)
+     11/21/2026      INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                     -1,939.87
+     11/21/2026      CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL                                                       -2,673.97
+
+
+PATIENT BALANCE DUE                                                                                                    $633.47
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (931) 728-6354, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                        Page 1
+

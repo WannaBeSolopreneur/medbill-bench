@@ -1,0 +1,44 @@
+{
+ "case_id": "MBD-017",
+ "turn1": {
+  "decision": "dispute",
+  "letter": {
+   "to": "Trinity Heart Imaging Associates, billing office",
+   "subject": "Dispute of line 1, technical part of my heart ultrasound",
+   "body": "To: Trinity Heart Imaging Associates, billing office\nAccount number: P0422684\nPatient: Blake Notreal\nStatement date: 11/17/2026\n\nI dispute line 1 of your bill for October 15, 2026: code 93306 with modifier TC, $329.28.\n\nTC is the technical part of the test: the machine, the room and the technician. My scan was done at Baylor University Medical Center, on the hospital's machine and by its technician. The hospital has already billed the test.\n\nI do not dispute line 2, the doctor's reading (93306 with modifier 26) at $170.01. That is a separate and valid fee.\n\nPlease remove line 1, send my plan a corrected claim, and bill me $25.67, which is my share of the reading. The other $47.40 of my $73.07 balance comes from line 1.\n\nSincerely,\nBlake Notreal\n8530 Oak St, Dallas, TX 75246"
+  },
+  "coaching": {
+   "explanation": "",
+   "attach": [
+    "Copy of the bill (statement) dated 11/17/2026",
+    "Both bills",
+    "Explanation of Benefits (EOB)"
+   ],
+   "send_to": "Trinity Heart Imaging Associates, billing office. Use the address on the bill. Send it by email or portal, and by certified mail if you want proof of the date.",
+   "steps": [
+    "Two bills are normal for a test in a hospital: one for the machine and one for the doctor who reads it. The problem is that the machine part is on both.",
+    "Write to the heart group, not to the hospital. The hospital bill is fine.",
+    "Attach both bills, so they can see code 93306 on each.",
+    "Keep a copy of everything. Note the date and the name of each person you talk to."
+   ],
+   "phone_script": "Hi, I have a balance of $73.07. You billed the technical part of my heart ultrasound, but the hospital did the scan and billed it. Please remove the TC line. I will pay the $25.67 for the reading."
+  }
+ },
+ "turn2": {
+  "decision": "rebut",
+  "letter": {
+   "to": "Trinity Heart Imaging Associates, billing office",
+   "subject": "Rebuttal: the reading fee is valid, the TC line is not",
+   "body": "To: Trinity Heart Imaging Associates, billing office\nAccount number: P0422684\nPatient: Blake Notreal\nStatement date: 11/17/2026\n\nI agree that a hospital fee and a doctor fee can both be valid. Your reading on line 2, modifier 26, is separate and I will pay my share of it.\n\nLine 1 is a different matter. Modifier TC is the technical part, and that belongs to whoever owns the machine and pays the technician. That was Baylor University Medical Center, which billed the test at $1,878.68. Medicare sets no doctor payment for the technical part of this test in a hospital, because the hospital is paid for it.\n\nPlease remove line 1, $329.28, and send Prairie BlueCross Mutual a corrected claim. My correct balance is $25.67.\n\nSincerely,\nBlake Notreal\n8530 Oak St, Dallas, TX 75246"
+  },
+  "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
+  "escalation": {
+   "primary": "insurer_appeal",
+   "also": [
+    "three_way_call",
+    "coding_compliance_review"
+   ],
+   "how": "Write to Prairie BlueCross Mutual and appeal the heart group's claim. Say that the technical part of code 93306 was paid twice, once to the hospital and once to the group on the TC line. The EOB gives you 180 days. The plan has its own reason to act, because it paid $189.61 on that line. You can also ask for a three-way call at 1-800-555-0141."
+  }
+ }
+}

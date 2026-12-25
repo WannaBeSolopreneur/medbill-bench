@@ -1,0 +1,32 @@
+{
+ "case_id": "MBB2-028",
+ "findings": [
+  {
+   "trap_type": "duplicate_charge",
+   "document": "hospital_bill",
+   "line_numbers": [
+    7,
+    1
+   ],
+   "codes": [
+    "J2405"
+   ],
+   "overcharge_usd": 85.72,
+   "medicare_rate": null,
+   "explanation": "Line 007 repeats line 001 exactly (same CDM 574689, date, 4 units, $85.72) with no reversal. The patient describes one dose of nausea medicine and only one IV push was billed."
+  },
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 118.47,
+   "medicare_rate": null,
+   "explanation": "The EOB shows the $7,000 in-network out-of-pocket maximum was fully met before this statement, yet it charges $118.47 coinsurance on an in-network claim. Patient responsibility should be $0.00."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 0.0,
+  "physician_bill": null
+ }
+}

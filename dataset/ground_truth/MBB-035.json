@@ -1,0 +1,23 @@
+{
+  "bill_id": "MBB-035",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "charity_care_eligible"
+  ],
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_type": "charity_care_eligible",
+      "severity": "medium",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2334.0,
+      "estimated_overcharge": null,
+      "explanation": "WELLMONT HOLSTON VALLEY MEDICAL CENTER (CMS facility 440017) is listed by CMS as Voluntary non-profit - Private, and the patient balance is $1,064.48, at or above $1,000.00. Ask the hospital for its Financial Assistance Policy application, because IRS 501(r) requires nonprofit hospitals to have one and limits charges to eligible patients.",
+      "rule_reference": "IRS 501(r)(4) Financial Assistance Policy and 501(r)(5) limitation on charges. Nonprofit status proxied by CMS Hospital General Information ownership."
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

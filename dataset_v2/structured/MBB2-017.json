@@ -1,0 +1,523 @@
+{
+ "payload": {
+  "case_id": "MBB2-017",
+  "hospital": {
+   "facility_id": "440009",
+   "facility_name": "CUMBERLAND MEDICAL CENTER",
+   "address": "421 S MAIN ST",
+   "city": "CROSSVILLE",
+   "state": "TN",
+   "zip_code": "38555",
+   "county": "CUMBERLAND",
+   "telephone": "(931) 484-9511",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "4",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Sawyer Demoray",
+   "dob": "08/11/1980",
+   "address": "701 Birch St, Crossville, TN 38555",
+   "member_id": "MB143059249",
+   "group": "022831"
+  },
+  "account": "849148845",
+  "payer_line": "Prairie BlueCross Mutual - BlueCross PPO Gold 2500",
+  "plan_name": "BlueCross PPO Gold 2500",
+  "insured": true,
+  "hospital_tin": "36-7197225",
+  "hospital_npi": "1545497673",
+  "setting_label": "Outpatient surgery",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "ub04",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "CEFAZOLIN 2G IV",
+     "units": 1,
+     "unit_price": 151.01,
+     "amount": 151.01,
+     "show_code": false,
+     "cdm": "663254"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-14",
+     "rev": "0272",
+     "code": null,
+     "mods": [],
+     "desc": "ARTHROSCOPY SHAVER BLADE",
+     "units": 1,
+     "unit_price": 254.37,
+     "amount": 254.37,
+     "show_code": false,
+     "cdm": "808461"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-14",
+     "rev": "0360",
+     "code": "29881",
+     "mods": [
+      "RT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 14569.92,
+     "amount": 14569.92,
+     "show_code": true,
+     "cdm": "926048"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-14",
+     "rev": "0370",
+     "code": null,
+     "mods": [],
+     "desc": "ANESTHESIA GAS + SUPPLIES",
+     "units": 1,
+     "unit_price": 1165.93,
+     "amount": 1165.93,
+     "show_code": false,
+     "cdm": "839854"
+    },
+    {
+     "ln": 5,
+     "date": "2026-10-14",
+     "rev": "0710",
+     "code": null,
+     "mods": [],
+     "desc": "RECOVERY RM 1ST HR",
+     "units": 1,
+     "unit_price": 916.17,
+     "amount": 916.17,
+     "show_code": false,
+     "cdm": "455807"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-08",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -3433.28
+    },
+    {
+     "date": "2026-11-08",
+     "desc": "CONTRACTUAL ADJ - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -11257.88
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-14",
+   "due_date": "2026-12-09",
+   "show_fap_line": true,
+   "from": "2026-10-14",
+   "through": "2026-10-14",
+   "total_charges": 17057.4,
+   "balance": 2366.24
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Ridgeview Surgical Assist PC",
+   "specialty": "assistant surgeon",
+   "network": "out-of-network",
+   "pos": "22",
+   "npi": "1661865253",
+   "tin": "21-8550241",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-14",
+     "code": "29881",
+     "mods": [
+      "80",
+      "RT"
+     ],
+     "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+     "units": 1,
+     "unit_price": 2347.72,
+     "amount": 2347.72,
+     "pos": "22"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-08",
+     "desc": "INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL",
+     "amount": -528.55
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-11",
+   "address": "634 Medical Pkwy Ste 405, Crossville, TN 38555",
+   "account": "P5454230",
+   "total_charges": 2347.72,
+   "balance": 1819.17
+  },
+  "good_faith_estimate": null,
+  "consent_form": {
+   "provider": "Ridgeview Surgical Assist PC",
+   "specialty": "assistant surgeon",
+   "facility": "CUMBERLAND MEDICAL CENTER",
+   "scheduled": "2026-09-30",
+   "signed": "2026-10-09 14:20",
+   "service": "2026-10-14",
+   "estimate": 2347.72
+  }
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "CUMBERLAND MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "58024295306",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 151.01,
+       "discount": 99.67,
+       "allowed": 51.34,
+       "not_covered": 0.0,
+       "deductible": 51.34,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.34,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0272",
+       "desc": "ARTHROSCOPY SHAVER BLADE",
+       "billed": 254.37,
+       "discount": 167.88,
+       "allowed": 86.49,
+       "not_covered": 0.0,
+       "deductible": 86.49,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 86.49,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 14569.92,
+       "discount": 9616.15,
+       "allowed": 4953.77,
+       "not_covered": 0.0,
+       "deductible": 662.17,
+       "copay": 0.0,
+       "coinsurance": 858.32,
+       "plan_paid": 3433.28,
+       "you_owe": 1520.49,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1165.93,
+       "discount": 769.51,
+       "allowed": 396.42,
+       "not_covered": 0.0,
+       "deductible": 396.42,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 396.42,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 916.17,
+       "discount": 604.67,
+       "allowed": 311.5,
+       "not_covered": 0.0,
+       "deductible": 311.5,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 311.5,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2300.0,
+      "oop_met": 2300.0
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 4666.24
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 17057.4,
+     "total_discount": 11257.88,
+     "total_allowed": 5799.52,
+     "total_not_covered": 0.0,
+     "total_deductible": 1507.92,
+     "total_copay": 0.0,
+     "total_coinsurance": 858.32,
+     "total_plan_paid": 3433.28,
+     "total_you_owe": 2366.24,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0250",
+       "desc": "CEFAZOLIN 2G IV",
+       "billed": 151.01,
+       "discount": 99.67,
+       "allowed": 51.34,
+       "not_covered": 0.0,
+       "deductible": 51.34,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 51.34,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0272",
+       "desc": "ARTHROSCOPY SHAVER BLADE",
+       "billed": 254.37,
+       "discount": 167.88,
+       "allowed": 86.49,
+       "not_covered": 0.0,
+       "deductible": 86.49,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 86.49,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 3,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": "0360",
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 14569.92,
+       "discount": 9616.15,
+       "allowed": 4953.77,
+       "not_covered": 0.0,
+       "deductible": 62.17,
+       "copay": 0.0,
+       "coinsurance": 978.32,
+       "plan_paid": 3913.28,
+       "you_owe": 1040.49,
+       "codes": [
+        "CO-45",
+        "PR-1",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 4,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0370",
+       "desc": "ANESTHESIA GAS + SUPPLIES",
+       "billed": 1165.93,
+       "discount": 769.51,
+       "allowed": 396.42,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 79.28,
+       "plan_paid": 317.14,
+       "you_owe": 79.28,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 5,
+       "date": "2026-10-14",
+       "code": null,
+       "rev": "0710",
+       "desc": "RECOVERY RM 1ST HR",
+       "billed": 916.17,
+       "discount": 604.67,
+       "allowed": 311.5,
+       "not_covered": 0.0,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 62.3,
+       "plan_paid": 249.2,
+       "you_owe": 62.3,
+       "codes": [
+        "CO-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1319.9,
+     "correct_plan_paid": 4479.62,
+     "processed": "2026-11-05"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Ridgeview Surgical Assist PC",
+     "network": "Out-of-network",
+     "claim_no": "24207145739",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": null,
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 2347.72,
+       "discount": 0.0,
+       "allowed": 880.92,
+       "not_covered": 1466.8,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 352.37,
+       "plan_paid": 528.55,
+       "you_owe": 1819.17,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 2500.0,
+      "oop_met": 3619.9000000000005
+     },
+     "ytd_after": {
+      "ded_met": 2500.0,
+      "oop_met": 3619.9
+     },
+     "nsa_note": false,
+     "oon": true,
+     "total_billed": 2347.72,
+     "total_discount": 0.0,
+     "total_allowed": 880.92,
+     "total_not_covered": 1466.8,
+     "total_deductible": 0.0,
+     "total_copay": 0.0,
+     "total_coinsurance": 352.37,
+     "total_plan_paid": 528.55,
+     "total_you_owe": 1819.17,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-14",
+       "code": "29881",
+       "rev": null,
+       "desc": "KNEE ARTHROSCOPY MENISCUS TRIM",
+       "billed": 2347.72,
+       "discount": 0.0,
+       "allowed": 880.92,
+       "not_covered": 1466.8,
+       "deductible": 0.0,
+       "copay": 0.0,
+       "coinsurance": 352.37,
+       "plan_paid": 528.55,
+       "you_owe": 1819.17,
+       "codes": [
+        "PR-45",
+        "PR-2"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 1819.17,
+     "correct_plan_paid": 528.55,
+     "processed": "2026-11-05"
+    }
+   ],
+   "processed": "2026-11-05",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "Prairie BlueCross Mutual",
+    "plan": "BlueCross PPO Gold 2500",
+    "plan_type": "PPO",
+    "style": "bcbs",
+    "deductible": 2500.0,
+    "coins": 0.2,
+    "oop_max": 6500.0,
+    "er_copay": 350.0,
+    "oon_coins": 0.4,
+    "allowed_factor": 1.9,
+    "phone": "1-800-555-0141"
+   },
+   "patient": {
+    "name": "Sawyer Demoray",
+    "dob": "08/11/1980",
+    "address": "701 Birch St, Crossville, TN 38555",
+    "member_id": "MB143059249",
+    "group": "022831"
+   }
+  }
+ ]
+}

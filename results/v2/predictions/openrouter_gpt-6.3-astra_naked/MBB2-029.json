@@ -1,0 +1,46 @@
+{
+ "case_id": "MBB2-029",
+ "findings": [
+  {
+   "trap_type": "modifier_59_abuse",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "12001-XS",
+    "11400"
+   ],
+   "overcharge_usd": 836.36,
+   "medicare_rate": null,
+   "explanation": "Simple closure is included in the benign lesion excision. The patient describes one mole and closure of that same wound, so modifier XS is not justified."
+  },
+  {
+   "trap_type": "extreme_markup",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "11400"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": 625.59,
+   "explanation": "The uninsured patient's $4,066.34 excision charge is approximately 6.5 times the Medicare outpatient hospital rate."
+  },
+  {
+   "trap_type": "charity_care_eligible",
+   "document": "hospital_bill",
+   "line_numbers": [],
+   "codes": [],
+   "overcharge_usd": 2567.6,
+   "medicare_rate": null,
+   "explanation": "High Point Regional Health System is a voluntary nonprofit hospital. The uninsured household of five earning $109,000 falls between 200% and 400% of the 2026 federal poverty level, qualifying for a 50% discount under the default policy."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 2149.42,
+  "physician_bill": null
+ }
+}

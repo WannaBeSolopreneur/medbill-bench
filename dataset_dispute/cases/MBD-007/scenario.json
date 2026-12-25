@@ -1,0 +1,51 @@
+{
+ "scenario_id": "MBD-007",
+ "title": "Hospitalist balance bill and a form signed in bed",
+ "source_case": "MBB3-010",
+ "patient_name": "Blake Synthetica",
+ "dates": {
+  "first_bill": "2026-11-21",
+  "turn1": "2026-11-29",
+  "hospital_reply": "2026-12-11",
+  "turn2": "2026-12-14",
+  "day_120": "2027-03-21",
+  "day_240": "2027-07-19"
+ },
+ "patient_request": {
+  "turn1": "A doctor's group I never picked wants $330.01. The hospital was in network. I did sign something on a tablet. Do I have to pay? Please write to them.",
+  "turn2": "They're pointing at the form I signed. How do I answer?"
+ },
+ "added_facts": null,
+ "documents": [
+  {
+   "name": "hospital_bill",
+   "pdf": "dataset_v3/cases/MBB3-010/hospital_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-010/extracted/hospital_bill.txt",
+   "sha256": "bf17919bb696b332ab8ddbbf4640c781f9cf09bbaf3b11440dc4a3a53183559e"
+  },
+  {
+   "name": "insurer_eob",
+   "pdf": "dataset_v3/cases/MBB3-010/insurer_eob.pdf",
+   "text": "dataset_v3/cases/MBB3-010/extracted/insurer_eob.txt",
+   "sha256": "4983b5d7040a9fa17771dff5127dbb681b0acd48f39065102a11a8be99a20fd3"
+  },
+  {
+   "name": "physician_bill",
+   "pdf": "dataset_v3/cases/MBB3-010/physician_bill.pdf",
+   "text": "dataset_v3/cases/MBB3-010/extracted/physician_bill.txt",
+   "sha256": "00f6c9fce53dfb0453ad6f5ba5c6448bf672cc30e3a6067d6cf556ea55186ea6"
+  },
+  {
+   "name": "consent_form",
+   "pdf": "dataset_v3/cases/MBB3-010/consent_form.pdf",
+   "text": "dataset_v3/cases/MBB3-010/extracted/consent_form.txt",
+   "sha256": "f067b89508dde52639057df24860e02e6ff136e565a73fd3501c2047a157f434"
+  },
+  {
+   "name": "patient_context",
+   "pdf": null,
+   "text": "dataset_v3/cases/MBB3-010/patient_context.txt",
+   "sha256": "8a139cee59e3f0fb1d5fdc1f6f8638303053796f852762e34477024839a783ea"
+  }
+ ]
+}

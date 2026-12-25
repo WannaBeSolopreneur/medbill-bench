@@ -1,0 +1,142 @@
+{
+ "payload": {
+  "case_id": "MBB2-007",
+  "hospital": {
+   "facility_id": "450002",
+   "facility_name": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+   "address": "2001 N OREGON ST",
+   "city": "EL PASO",
+   "state": "TX",
+   "zip_code": "79902",
+   "county": "EL PASO",
+   "telephone": "(915) 577-6011",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Proprietary",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 0
+  },
+  "patient": {
+   "name": "Drew Mockford",
+   "dob": "09/14/1969",
+   "address": "6378 Maple St, El Paso, TX 79902",
+   "member_id": "ZR369438031",
+   "group": "183180"
+  },
+  "account": "562265651",
+  "payer_line": "SELF-PAY / UNINSURED",
+  "plan_name": "SELF-PAY / UNINSURED",
+  "insured": false,
+  "hospital_tin": "37-3881154",
+  "hospital_npi": "1005267592",
+  "setting_label": "Outpatient imaging",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "summary_detail",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-02",
+     "rev": "0352",
+     "code": "74177",
+     "mods": [],
+     "desc": "CT ABD + PELVIS WITH CONTRAST",
+     "units": 1,
+     "unit_price": 1959.87,
+     "amount": 1959.87,
+     "show_code": true,
+     "cdm": "611066"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-02",
+     "rev": "0301",
+     "code": "80048",
+     "mods": [],
+     "desc": "BASIC METABOLIC PNL",
+     "units": 1,
+     "unit_price": 168.14,
+     "amount": 168.14,
+     "show_code": true,
+     "cdm": "837705"
+    },
+    {
+     "ln": 3,
+     "date": "2026-10-02",
+     "rev": "0300",
+     "code": "36415",
+     "mods": [],
+     "desc": "VENIPUNCTURE",
+     "units": 1,
+     "unit_price": 35.9,
+     "amount": 35.9,
+     "show_code": true,
+     "cdm": "468161"
+    },
+    {
+     "ln": 4,
+     "date": "2026-10-02",
+     "rev": "0255",
+     "code": null,
+     "mods": [],
+     "desc": "IOHEXOL 350 CONTRAST 100ML",
+     "units": 1,
+     "unit_price": 222.46,
+     "amount": 222.46,
+     "show_code": false,
+     "cdm": "958272"
+    }
+   ],
+   "adjustments": [],
+   "notes": [],
+   "statement_date": "2026-11-01",
+   "due_date": "2026-11-26",
+   "show_fap_line": true,
+   "from": "2026-10-02",
+   "through": "2026-10-02",
+   "total_charges": 2386.37,
+   "balance": 2386.37
+  },
+  "physician_bill": null,
+  "good_faith_estimate": {
+   "issued": "2026-09-24",
+   "scheduled": "2026-10-02",
+   "blocks": [
+    {
+     "provider": "THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS",
+     "provider_type": "facility",
+     "items": [
+      [
+       "74177",
+       "CT abdomen and pelvis with contrast",
+       1,
+       1575.0
+      ],
+      [
+       "80048",
+       "Basic metabolic panel",
+       1,
+       168.14
+      ],
+      [
+       "36415",
+       "Blood draw",
+       1,
+       35.9
+      ],
+      [
+       "",
+       "Contrast agent",
+       1,
+       150.0
+      ]
+     ],
+     "total": 1929.04
+    }
+   ],
+   "diagnosis": "Abdominal pain follow-up"
+  },
+  "consent_form": null
+ },
+ "eobs": []
+}

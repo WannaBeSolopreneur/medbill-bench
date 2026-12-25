@@ -1,0 +1,21 @@
+{
+  "case_id": "MBB2-039",
+  "documents": [
+    {
+      "name": "hospital_bill",
+      "pdf": "hospital_bill.pdf",
+      "text": "extracted/hospital_bill.txt"
+    },
+    {
+      "name": "patient_context",
+      "pdf": null,
+      "text": "patient_context.txt"
+    }
+  ],
+  "model_inputs": [
+    "extracted/hospital_bill.txt",
+    "patient_context.txt"
+  ],
+  "hospital_layout": "summary_detail",
+  "insured": false
+}

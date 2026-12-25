@@ -1,0 +1,39 @@
+{
+ "case_id": "MBB2-017",
+ "findings": [
+  {
+   "trap_type": "eob_oop_max_violation",
+   "document": "insurer_eob",
+   "line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "codes": [
+    "29881"
+   ],
+   "overcharge_usd": 1046.34,
+   "medicare_rate": null,
+   "explanation": "Only $200.00 of the $2,500.00 deductible remained, but the hospital claim applied $1,507.92. Correct responsibility is $200.00 plus 20% of the remaining $5,599.52 allowed amount, totaling $1,319.90 rather than $2,366.24."
+  },
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "29881-80-RT"
+   ],
+   "overcharge_usd": 1642.99,
+   "medicare_rate": null,
+   "explanation": "The out-of-network assistant surgeon provided protected ancillary services at an in-network hospital. The signed consent cannot waive No Surprises Act protections for assistant surgeons. With the deductible satisfied, in-network cost sharing is 20% of $880.92, or $176.18, rather than $1,819.17."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 1319.9,
+  "physician_bill": 176.18
+ }
+}

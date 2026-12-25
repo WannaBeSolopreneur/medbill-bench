@@ -1,0 +1,70 @@
+{
+  "case_id": "MBB2-034",
+  "title": "IV push + injection with XU, one medicine",
+  "is_clean_control": false,
+  "hospital_layout": "ub04",
+  "documents": [
+    "hospital_bill",
+    "insurer_eob",
+    "patient_context"
+  ],
+  "hospital": {
+    "facility_id": "340013",
+    "name": "RUTHERFORD REGIONAL MEDICAL CENTER",
+    "state": "NC",
+    "county": "RUTHERFORD",
+    "ownership": "Proprietary",
+    "is_nonprofit": false
+  },
+  "medicare_locality": {
+    "name": "NORTH CAROLINA",
+    "mac": "11502",
+    "number": "00"
+  },
+  "coverage": {
+    "payer": "Cignal Health",
+    "plan": "Cignal LocalPlus EPO 1500",
+    "plan_type": "EPO"
+  },
+  "household": null,
+  "fap_stated": null,
+  "trap_count": 1,
+  "traps": [
+    {
+      "trap_id": "MBB2-034-T1",
+      "trap_type": "modifier_59_abuse",
+      "line_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 1
+        }
+      ],
+      "codes": [
+        "96374",
+        "96372"
+      ],
+      "overcharge_usd": 206.92,
+      "medicare_rate": null,
+      "evidence": "NCCI hospital edit 96374/96372, modifier indicator 1. The note and the only drug line show one medicine, given through the IV, so the XU line has no separate service.",
+      "document": "hospital_bill",
+      "context_refs": [
+        {
+          "document": "hospital_bill",
+          "line": 2
+        }
+      ],
+      "requires_code_inference": false,
+      "category": "multi_doc_reasoning"
+    }
+  ],
+  "hard_negatives": [],
+  "billed_balances": {
+    "hospital_bill": 354.58,
+    "physician_bill": null
+  },
+  "correct_patient_owes": {
+    "hospital_bill": 332.51
+  },
+  "total_overcharge_usd": 206.92,
+  "labeling_method": "Planted by medbill_bench.v2 generator; CMS facts re-verified by medbill_bench.v2.validate against data/cms_reference.db"
+}

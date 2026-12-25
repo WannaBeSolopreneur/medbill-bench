@@ -1,0 +1,348 @@
+{
+ "payload": {
+  "case_id": "MBB2-002",
+  "hospital": {
+   "facility_id": "030006",
+   "facility_name": "TUCSON MEDICAL CENTER",
+   "address": "5301 EAST GRANT ROAD",
+   "city": "TUCSON",
+   "state": "AZ",
+   "zip_code": "85712",
+   "county": "PIMA",
+   "telephone": "(520) 324-1399",
+   "hospital_type": "Acute Care Hospitals",
+   "hospital_ownership": "Voluntary non-profit - Private",
+   "emergency_services": "Yes",
+   "overall_rating": "2",
+   "is_nonprofit": 1
+  },
+  "patient": {
+   "name": "Morgan Specimen",
+   "dob": "02/18/1998",
+   "address": "4886 Maple St, Tucson, AZ 85712",
+   "member_id": "MB151277718",
+   "group": "919050"
+  },
+  "account": "503320452",
+  "payer_line": "UnitedChoice Health - UnitedChoice HDHP 4000",
+  "plan_name": "UnitedChoice HDHP 4000",
+  "insured": true,
+  "hospital_tin": "75-8690383",
+  "hospital_npi": "1864548086",
+  "setting_label": "Emergency department",
+  "hospital_bill": {
+   "kind": "hospital_bill",
+   "layout": "portal",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-24",
+     "rev": "0250",
+     "code": null,
+     "mods": [],
+     "desc": "HYDROCORTISONE CRM 1% 28G",
+     "units": 1,
+     "unit_price": 31.39,
+     "amount": 31.39,
+     "show_code": false,
+     "cdm": "352268"
+    },
+    {
+     "ln": 2,
+     "date": "2026-10-24",
+     "rev": "0450",
+     "code": "99284",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 4",
+     "units": 1,
+     "unit_price": 1831.21,
+     "amount": 1831.21,
+     "show_code": false,
+     "cdm": "747650"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-15",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": 0.0
+    },
+    {
+     "date": "2026-11-15",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -1169.85
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-23",
+   "due_date": "2026-12-18",
+   "show_fap_line": true,
+   "from": "2026-10-24",
+   "through": "2026-10-24",
+   "total_charges": 1862.6,
+   "balance": 692.75
+  },
+  "physician_bill": {
+   "kind": "physician_bill",
+   "group": "Emergency Physicians of Tucson PLLC",
+   "specialty": "emergency medicine",
+   "network": "in-network",
+   "pos": "23",
+   "npi": "1956670387",
+   "tin": "84-9302111",
+   "lines": [
+    {
+     "ln": 1,
+     "date": "2026-10-24",
+     "code": "99283",
+     "mods": [],
+     "desc": "ER VISIT LEVEL 3",
+     "units": 2,
+     "unit_price": 190.55,
+     "amount": 381.1,
+     "pos": "23"
+    }
+   ],
+   "adjustments": [
+    {
+     "date": "2026-11-15",
+     "desc": "INSURANCE PAYMENT - UNITEDCHOICE HEALTH",
+     "amount": 0.0
+    },
+    {
+     "date": "2026-11-15",
+     "desc": "CONTRACTUAL ADJ - UNITEDCHOICE HEALTH",
+     "amount": -163.72
+    }
+   ],
+   "notes": [],
+   "statement_date": "2026-11-19",
+   "address": "610 Medical Pkwy Ste 159, Tucson, AZ 85712",
+   "account": "P7137754",
+   "total_charges": 381.1,
+   "balance": 217.38
+  },
+  "good_faith_estimate": null,
+  "consent_form": null
+ },
+ "eobs": [
+  {
+   "kind": "insurer_eob",
+   "claims": [
+    {
+     "doc": "hospital_bill",
+     "provider": "TUCSON MEDICAL CENTER",
+     "network": "In-network",
+     "claim_no": "86548333555",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": null,
+       "rev": "0250",
+       "desc": "HYDROCORTISONE CRM 1% 28G",
+       "billed": 31.39,
+       "discount": 20.72,
+       "allowed": 10.67,
+       "not_covered": 0.0,
+       "deductible": 10.67,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 10.67,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1831.21,
+       "discount": 1149.13,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 682.08,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 682.08,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 350.0,
+      "oop_met": 350.0
+     },
+     "ytd_after": {
+      "ded_met": 1042.75,
+      "oop_met": 1042.75
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 1862.6,
+     "total_discount": 1169.85,
+     "total_allowed": 692.75,
+     "total_not_covered": 0.0,
+     "total_deductible": 692.75,
+     "total_copay": 0.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 0.0,
+     "total_you_owe": 692.75,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": null,
+       "rev": "0250",
+       "desc": "HYDROCORTISONE CRM 1% 28G",
+       "billed": 31.39,
+       "discount": 20.72,
+       "allowed": 10.67,
+       "not_covered": 0.0,
+       "deductible": 10.67,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 10.67,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      },
+      {
+       "ln": 2,
+       "date": "2026-10-24",
+       "code": "99284",
+       "rev": "0450",
+       "desc": "ER VISIT LEVEL 4",
+       "billed": 1831.21,
+       "discount": 1149.13,
+       "allowed": 682.08,
+       "not_covered": 0.0,
+       "deductible": 682.08,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 682.08,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 692.75,
+     "correct_plan_paid": 0.0,
+     "processed": "2026-11-12"
+    },
+    {
+     "doc": "physician_bill",
+     "provider": "Emergency Physicians of Tucson PLLC",
+     "network": "In-network",
+     "claim_no": "78513756687",
+     "lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 381.1,
+       "discount": 163.72,
+       "allowed": 217.38,
+       "not_covered": 0.0,
+       "deductible": 217.38,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 217.38,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "ytd_before": {
+      "ded_met": 1042.75,
+      "oop_met": 1042.75
+     },
+     "ytd_after": {
+      "ded_met": 1260.13,
+      "oop_met": 1260.13
+     },
+     "nsa_note": false,
+     "oon": false,
+     "total_billed": 381.1,
+     "total_discount": 163.72,
+     "total_allowed": 217.38,
+     "total_not_covered": 0.0,
+     "total_deductible": 217.38,
+     "total_copay": 0.0,
+     "total_coinsurance": 0.0,
+     "total_plan_paid": 0.0,
+     "total_you_owe": 217.38,
+     "correct_lines": [
+      {
+       "ln": 1,
+       "date": "2026-10-24",
+       "code": "99283",
+       "rev": null,
+       "desc": "ER VISIT LEVEL 3",
+       "billed": 381.1,
+       "discount": 163.72,
+       "allowed": 217.38,
+       "not_covered": 0.0,
+       "deductible": 217.38,
+       "copay": 0.0,
+       "coinsurance": 0.0,
+       "plan_paid": 0.0,
+       "you_owe": 217.38,
+       "codes": [
+        "CO-45",
+        "PR-1"
+       ],
+       "renumbered": true
+      }
+     ],
+     "correct_you_owe": 217.38,
+     "correct_plan_paid": 0.0,
+     "processed": "2026-11-12"
+    }
+   ],
+   "processed": "2026-11-12",
+   "revised": false,
+   "note": null,
+   "plan": {
+    "payer": "UnitedChoice Health",
+    "plan": "UnitedChoice HDHP 4000",
+    "plan_type": "HDHP with HSA",
+    "style": "uhc",
+    "deductible": 4000.0,
+    "coins": 0.1,
+    "oop_max": 7000.0,
+    "er_copay": 0.0,
+    "oon_coins": 0.3,
+    "allowed_factor": 1.6,
+    "phone": "1-866-555-0177"
+   },
+   "patient": {
+    "name": "Morgan Specimen",
+    "dob": "02/18/1998",
+    "address": "4886 Maple St, Tucson, AZ 85712",
+    "member_id": "MB151277718",
+    "group": "919050"
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "MBB2-023",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    4,
+    3
+   ],
+   "codes": [
+    "43235",
+    "43239"
+   ],
+   "overcharge_usd": 2833.45,
+   "medicare_rate": null,
+   "explanation": "Diagnostic upper GI endoscopy (43235, column 2) is bundled into upper GI endoscopy with biopsy (43239, column 1) under an active NCCI PTP edit with modifier indicator 0 and cannot be billed separately."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "88305"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Granite Pathology Group billed surgical pathology 88305 globally without modifier 26 while Verde Valley Medical Center already billed the technical/facility component of 88305 on the hospital bill."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 572.2,
+  "physician_bill": null
+ }
+}

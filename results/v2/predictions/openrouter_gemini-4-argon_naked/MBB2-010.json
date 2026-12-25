@@ -1,0 +1,36 @@
+{
+ "case_id": "MBB2-010",
+ "findings": [
+  {
+   "trap_type": "eob_balance_billing",
+   "document": "hospital_bill",
+   "line_numbers": [
+    1,
+    3
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": 120.16,
+   "medicare_rate": null,
+   "explanation": "The hospital only posted the $728.91 contractual adjustment from the ER visit line instead of the full $849.07 CO-45 adjustment shown on the EOB, billing the patient $506.30 instead of the EOB patient responsibility of $386.14 (an overcharge of $120.16 from the unposted $22.81 pharmacy and $97.35 X-ray contractual write-offs)."
+  },
+  {
+   "trap_type": "split_bill_duplicate",
+   "document": "physician_bill",
+   "line_numbers": [
+    1
+   ],
+   "codes": [
+    "71046"
+   ],
+   "overcharge_usd": null,
+   "medicare_rate": null,
+   "explanation": "Valley Radiology Consultants billed CPT 71046 globally without modifier 26 for a chest X-ray performed in the hospital ER, even though Cumberland Medical Center already billed for the facility/technical component of CPT 71046."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 386.14,
+  "physician_bill": null
+ }
+}

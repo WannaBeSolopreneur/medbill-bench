@@ -1,0 +1,37 @@
+RIVERSIDE METHODIST HOSPITAL
+3535 Olentangy River Rd, Columbus, OH 43214                Tel (614) 566-5000
+
+DETAILED PATIENT ACCOUNT LEDGER
+Patient:             Emerson Testwood                                                  Statement date:   12/02/2026
+Address:             4231 Elm St, Columbus, OH 43214                                   Account #:        763879958
+Date of birth:       01/09/1999                                                        Service dates:    11/02/2026 - 11/02/2026
+Primary payer:       SELF-PAY / UNINSURED                                              Payment due:      12/27/2026
+
+LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
+
+001   11/02/2026      204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                 1              479.56
+002   11/02/2026      559917         0270    HC ICE PACK INSTANT                                          1               18.18
+003   11/02/2026      358937         0250    HC IBUPROFEN 600MG TAB                                       1               36.83
+004   11/02/2026      642809         0250    HC ACETAMINOPHEN 500MG X2                                    1               24.29
+005   11/02/2026      747650         0450    HC ER VISIT LEVEL 4                               99284      1            2,467.64
+006   11/02/2026      492473         0250    HC BACITRACIN OINT PKT                                       1               30.18
+007   11/02/2026      710353         0270    HC WOUND CLEANSING KIT                                       1               52.07
+008   11/02/2026      560747         0250    HC ONDANSETRON ODT 4MG                                       1               45.30
+009   11/02/2026      320424         0270    HC CERVICAL COLLAR TEMP                                      1               90.13
+010   11/02/2026      570642         0270    HC GAUZE 4X4 STERILE                                         1               12.06
+011   11/03/2026      204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                 1              479.56
+
+TOTAL CHARGES                                                                                                        3,735.80
+
+
+PATIENT BALANCE DUE                                                                                                $3,735.80
+CODE column blank = no HCPCS on chargemaster line (code assigned at claim level).
+
+Questions about this bill? Call Patient Financial Services at (614) 566-5000, Mon-Fri 8am-5pm.
+Need help paying? Ask about financial assistance and payment plans. You may request an itemized statement at any time.
+
+
+
+
+SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                       Page 1
+

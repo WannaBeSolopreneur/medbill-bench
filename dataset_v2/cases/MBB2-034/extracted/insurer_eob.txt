@@ -1,0 +1,38 @@
+ Cignal Health                                                                                                                                                THIS IS NOT A BILL
+ Explanation of Benefits
+
+
+ Member:                 Quinn Notreal                              Member ID:              KW435944827                                Group #:        678380
+ Plan:                   Cignal LocalPlus EPO 1500                  Plan type:              EPO                                        Statement date: 11/11/2026
+
+ Claim # 67698063028            |   Provider: RUTHERFORD REGIONAL MEDICAL CENTER                         |   In-network     |    Patient: Quinn Notreal
+Service dt     Service                     Code           Billed      Discount      Allowed      Not cov.    Deductible    Copay        Coins.   Plan paid   You owe      See notes
+10/20/2026     IV / injection              96372         206.92          96.58          110.34        0.00         0.00         0.00     22.07      88.27       22.07     CO-45 PR-2
+10/20/2026     IV / injection              96374         728.58         402.61          325.97        0.00         0.00         0.00     65.19     260.78       65.19     CO-45 PR-2
+10/20/2026     Laboratory                  36415           35.78         23.61           12.17        0.00         0.00         0.00      2.43        9.74       2.43     CO-45 PR-2
+10/20/2026     Laboratory                  85025         136.87          90.33           46.54        0.00         0.00         0.00      9.31      37.23        9.31     CO-45 PR-2
+10/20/2026     Emergency room              99284        1,502.07        862.62          639.45        0.00         0.00    250.00         0.00     389.45      250.00     CO-45 PR-3
+10/20/2026     Pharmacy                    J2405           82.04         54.15           27.89        0.00         0.00         0.00      5.58      22.31        5.58     CO-45 PR-2
+
+
+Claim totals                                           2,692.26      1,529.90      1,162.36          0.00         0.00     250.00      104.58      807.78     354.58
+ What you owe this provider for this claim:                          $354.58
+
+ Your plan year progress (in-network, individual)
+                                          Plan year limit      Met before this statement             Met after this statement
+ Deductible                                    $1,500.00                        $1,500.00                            $1,500.00
+ Out-of-pocket maximum                         $5,000.00                        $1,700.00                            $2,054.58
+ In-network benefits: 20% coinsurance on the allowed amount after the deductible; $250.00 copay for the hospital ER visit charge instead of deductible and coinsurance.
+ Out-of-network benefits: emergency care only.
+ Remark code explanations
+ CO-45 (Contractual Obligation): Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.
+ PR-2 (Patient Responsibility): Coinsurance Amount
+ PR-3 (Patient Responsibility): Co-payment Amount
+
+ Questions or appeals: call 1-877-555-0190. You have 180 days to file an appeal.
+
+
+
+
+ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL BILL                                                                                                  Page 1
+

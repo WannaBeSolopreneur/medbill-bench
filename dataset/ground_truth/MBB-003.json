@@ -1,0 +1,75 @@
+{
+  "bill_id": "MBB-003",
+  "bill_type": "ub04",
+  "is_clean_control": false,
+  "planned_trap_types": [
+    "duplicate_charge",
+    "extreme_markup",
+    "math_error",
+    "nsa_gfe_violation"
+  ],
+  "trap_count": 4,
+  "traps": [
+    {
+      "trap_type": "duplicate_charge",
+      "severity": "high",
+      "line_numbers": [
+        2,
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 220.0,
+      "estimated_overcharge": 110.0,
+      "explanation": "Code 85025 appears on 2 lines (2, 4) for the same date of service 2027-02-28 with no repeat-procedure modifier (76, 77, 59, XE, XS, XP or XU). The repeated charge of about $110.00 looks like a duplicate.",
+      "rule_reference": "Duplicate billing check: same HCPCS on multiple lines, same date of service, no repeat modifier"
+    },
+    {
+      "trap_type": "extreme_markup",
+      "severity": "medium",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "96360"
+      ],
+      "expected_medicare_rate": 217.31,
+      "billed_amount": 1291.0,
+      "estimated_overcharge": 1073.69,
+      "explanation": "Line 5 bills $1,291.00 for 1 unit(s) of 96360, which is $1,291.00 per unit. The Medicare allowed amount is $217.31 per unit (CMS OPPS Addendum B (October 2026)), so the charge is 5.94x Medicare.",
+      "rule_reference": "CMS OPPS Addendum B (October 2026), status indicator S, APC 5693",
+      "markup_multiple": 5.94
+    },
+    {
+      "trap_type": "math_error",
+      "severity": "medium",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "99283"
+      ],
+      "expected_medicare_rate": null,
+      "billed_amount": 896.5,
+      "estimated_overcharge": 5.5,
+      "explanation": "Line 1 shows a total of $896.50, but 1 units x $891.00 = $891.00, a difference of $5.50.",
+      "rule_reference": "Arithmetic check: line_total must equal units x unit_price",
+      "math_scope": "line"
+    },
+    {
+      "trap_type": "nsa_gfe_violation",
+      "severity": "high",
+      "line_numbers": [],
+      "codes": [],
+      "expected_medicare_rate": null,
+      "billed_amount": 2597.5,
+      "estimated_overcharge": 928.52,
+      "explanation": "The uninsured or self-pay patient received a Good Faith Estimate of $1,668.98 but was billed $2,597.50, which is $928.52 more. A bill at least $400.00 above the Good Faith Estimate can be disputed through the No Surprises Act patient-provider dispute resolution process.",
+      "rule_reference": "No Surprises Act PPDR, 45 CFR 149.620. Threshold from data/nsa_501r_rules.json",
+      "nsa_basis": "gfe_exceeded"
+    }
+  ],
+  "labeling_method": "Planted by generator, then confirmed by medbill_bench.auditor on the structured bill"
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": "MBB2-038",
+ "findings": [
+  {
+   "trap_type": "nsa_violation",
+   "document": "physician_bill",
+   "line_numbers": [
+    1,
+    2
+   ],
+   "codes": [
+    "99284",
+    "96374"
+   ],
+   "overcharge_usd": 244.67,
+   "medicare_rate": null,
+   "explanation": "Out-of-network emergency physician group at an in-network hospital billed $267.96. The EOB sets in-network cost sharing under the No Surprises Act at $23.29. The $244.67 difference is prohibited balance billing."
+  },
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "physician_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "96374",
+    "99284"
+   ],
+   "overcharge_usd": 112.52,
+   "medicare_rate": null,
+   "explanation": "On practitioner claims, NCCI bundles 96374 (column 2) into 99284 (column 1), modifier indicator 1. Both were billed for the same date and encounter with no bypass modifier, so the IV push should not be billed separately."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 104.97,
+  "physician_bill": 17.94
+ }
+}

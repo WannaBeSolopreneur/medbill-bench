@@ -1,0 +1,23 @@
+{
+ "case_id": "MBB3-008",
+ "findings": [
+  {
+   "trap_type": "ncci_unbundling",
+   "document": "hospital_bill",
+   "line_numbers": [
+    2
+   ],
+   "codes": [
+    "95806",
+    "95810"
+   ],
+   "overcharge_usd": 794.01,
+   "medicare_rate": null,
+   "explanation": "Unattended home sleep study (95806) is an NCCI Column 2 component of attended in-lab polysomnography (95810) on the same date of service and cannot be billed separately when an attended sleep study was performed."
+  }
+ ],
+ "correct_patient_owes": {
+  "hospital_bill": 140.37,
+  "physician_bill": null
+ }
+}

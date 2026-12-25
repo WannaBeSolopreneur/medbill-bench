@@ -1,0 +1,11 @@
+Encounter Billing Summary   RadiologyAssociatesofBaylorScott&WhiteHospitalBrenham
+CMS-1500professional claimdetail   700MedicalParkway,Brenham,TX77833
+Patient:AveryMockford   Acct:H-132699   Stmtdate:03/31/2027
+Payer:SelfPay   Selfpay/uninsured   Facility:BaylorScott&WhiteHospital
+Line   Date ofservice CPT   Mod Service description   Units   Fee   Amount
+1   03/12/2027   99214   Establishedofficevisit,moderatelevel   1   440.00   420.00
+2   03/12/2027   97110   Therapeutic exercise,each15minutes   2   53.00   106.00
+Total charges   $526.00
+Amountduefrompatient   $526.00
+Thankyouforchoosingourpractice.Forbillingquestionscall thenumberonthisstatement.
+SYNTHETICTESTBILLgeneratedbyMedBill Benchforbenchmarking.Nota realpatient,providerstatementorbill.

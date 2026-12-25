@@ -1,0 +1,78 @@
+{
+  "bill_id": "MBB-008",
+  "findings": [
+    {
+      "trap_type": "mue_violation",
+      "line_numbers": [
+        1
+      ],
+      "codes": [
+        "96374"
+      ],
+      "explanation": "CPT 96374 (IV push, initial) billed with 3 units; Hospital Outpatient MUE is 1 (additional pushes use 96375)."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        2
+      ],
+      "codes": [
+        "36415"
+      ],
+      "expected_medicare_rate": 8.83,
+      "billed_amount": 310.0,
+      "estimated_overcharge": 301.17,
+      "explanation": "Line 2 36415 billed $310.00 (1 unit(s)), 35.11x the Medicare OPPS facility allowed amount of $8.83 per unit."
+    },
+    {
+      "trap_type": "math_error",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "Line 4 units*unit_price = 1*$240.00 = $240.00, but line total is $265.00 (off by $25.00).",
+      "units": 1,
+      "unit_price": 240.0,
+      "line_total": 265.0
+    },
+    {
+      "trap_type": "duplicate_charge",
+      "line_numbers": [
+        4,
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "explanation": "CPT 85025 billed on lines 4 and 5 on 02/16/2027 without a valid repeat-procedure modifier."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        4
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 265.0,
+      "estimated_overcharge": 257.23,
+      "explanation": "Line 4 85025 billed $265.00 (1 unit(s)), 34.11x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    },
+    {
+      "trap_type": "extreme_markup",
+      "line_numbers": [
+        5
+      ],
+      "codes": [
+        "85025"
+      ],
+      "expected_medicare_rate": 7.77,
+      "billed_amount": 240.0,
+      "estimated_overcharge": 232.23,
+      "explanation": "Line 5 85025 billed $240.00 (1 unit(s)), 30.89x the Medicare OPPS facility allowed amount of $7.77 per unit."
+    }
+  ]
+}
