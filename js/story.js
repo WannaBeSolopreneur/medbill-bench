@@ -63,11 +63,11 @@
      beat: which scene to show (0 room, 1 reading the bill, 2 phone, 3 resolved), fractions blend two of them.
      span: metres across the stage, ax and ay: where the target sits on the stage (ay in small-viewport heights) */
   const K = (beat, span, ax, ay, o) => ({ beat, span, ax, ay, cool: 0, f0: 0.34, f1: 0.82, ...o });
-  const hero = { f0: 0.86, f1: 1.05 };
+  const hero = { f0: 0.86, f1: 1.05, open: 1 };
   const small = [
-    [0, K(0, 1.5, 0.48, 0.72, hero)],
-    [0.08, K(0, 1.5, 0.48, 0.72, hero)],
-    [0.95, K(0, 1.74, 0.5, 0.15)],
+    [0, K(0, 1.12, 0.48, 0.75, hero)],
+    [0.08, K(0, 1.12, 0.48, 0.75, hero)],
+    [0.95, K(0, 1.74, 0.5, 0.15, { open: 0 })],
     [1.95, K(0, 1.74, 0.5, 0.15)],
     [2.3, K(1, 1.86, 0.5, 0.162)],
     [2.95, K(1, 1.86, 0.5, 0.162)],
@@ -82,9 +82,9 @@
   ];
   const L = (beat, span, o) => K(beat, span, 0.47, 0.5, { f0: 0.72, f1: 1, ...o });
   const large = [
-    [0, L(0, 2.6, { ax: 0.74, ay: 0.52 })],
-    [0.08, L(0, 2.6, { ax: 0.74, ay: 0.52 })],
-    [0.95, L(0, 2.8)],
+    [0, L(0, 2.1, { ax: 0.73, ay: 0.64, open: 1 })],
+    [0.08, L(0, 2.1, { ax: 0.73, ay: 0.64, open: 1 })],
+    [0.95, L(0, 2.8, { open: 0 })],
     [1.95, L(0, 2.8)],
     [2.3, L(1, 2.7)],
     [2.95, L(1, 2.7)],
