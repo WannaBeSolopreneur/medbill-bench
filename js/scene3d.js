@@ -1,10 +1,12 @@
-/* MedBill Bench 3D scene: a patient with a left forearm cast in a sling, at a desk at home in the evening.
+/* MedBill Bench 3D scene: a patient at home before a fall, in the ER, and back at the desk with a
+   left forearm cast in a sling.
    Classic script. Needs the globals THREE and THREE_GLTF. Exposes window.MedBillScene3D.
 
    init(canvas, options)      build and start. glb: model path. manual: the page calls step() itself.
                               onready() and onfail(message) report the result.
    setLens({span, ax, ay})    span is the metres seen across the canvas at the target. ax and ay (0..1)
                               say where on the canvas the target lands. Without it the beats set the framing.
+   setStory({set, hurt, smile, wince, splint, up})  which set is on and the state of the person, see "the story" below.
    setBeat(i, p, snap)        0 room, 1 bill, 2 phone, 3 resolved. p (0..1) moves from beat i to beat i + 1.
    resize()                   call when the canvas box changes.
    pause() / play()           stop or restart the clock.
@@ -22,7 +24,7 @@ window.MedBillScene3D = (() => {
   const DESK_BACK = 0.235, DESK_FRONT = 0.99, DESK_HALF = 0.82;
   const LAMP = { x: 0.395, z: 0.38 };
 
-  let renderer, canvas, room, front, camera, envMap, person;
+  let renderer, canvas, room, erRoom, front, home, papers, er, camera, envMap, coolMap, person, sitterPen, slingGroup;
   const bones = {}, rest = {};
 
   /* ---------- small tools ---------- */
@@ -129,16 +131,16 @@ window.MedBillScene3D = (() => {
   });
 
   /* ---------- light reflections: a tiny lit room, baked once ---------- */
-  function buildEnvironment() {
+  function buildEnvironment(cool) {
     const s = new THREE.Scene(), glow = (hex, k) => new THREE.MeshBasicMaterial({ color: new THREE.Color(hex).multiplyScalar(k), side: THREE.DoubleSide });
-    add(s, new THREE.BoxGeometry(8, 5, 8), new THREE.MeshBasicMaterial({ color: 0x4a3526, side: THREE.BackSide }));
-    add(s, new THREE.PlaneGeometry(1.6, 2.2), glow(0x6f95d0, 2.4), -2.4, 0.6, -3.8);
-    add(s, new THREE.SphereGeometry(0.7), glow(0xffc27a, 9), 2.2, 0.6, 1.2);
-    add(s, new THREE.PlaneGeometry(5, 5), glow(0xd9a873, 0.9), 0, 2.4, 0).rotation.x = Math.PI / 2;
-    add(s, new THREE.PlaneGeometry(8, 8), glow(0x6a4021, 0.6), 0, -2.4, 0).rotation.x = Math.PI / 2;
-    const pm = new THREE.PMREMGenerator(renderer);
-    envMap = pm.fromScene(s, 0.035).texture;
+    add(s, new THREE.BoxGeometry(8, 5, 8), new THREE.MeshBasicMaterial({ color: cool ? 0x5d6d74 : 0x4a3526, side: THREE.BackSide }));
+    add(s, new THREE.PlaneGeometry(1.6, 2.2), cool ? glow(0xcfe6ff, 3) : glow(0x6f95d0, 2.4), -2.4, 0.6, -3.8);
+    add(s, new THREE.SphereGeometry(0.7), cool ? glow(0xe8f4ff, 4) : glow(0xffc27a, 9), 2.2, 0.6, 1.2);
+    add(s, new THREE.PlaneGeometry(5, 5), cool ? glow(0xe4f0f6, 1.5) : glow(0xd9a873, 0.9), 0, 2.4, 0).rotation.x = Math.PI / 2;
+    add(s, new THREE.PlaneGeometry(8, 8), cool ? glow(0x6d7f86, 0.6) : glow(0x6a4021, 0.6), 0, -2.4, 0).rotation.x = Math.PI / 2;
+    const pm = new THREE.PMREMGenerator(renderer), map = pm.fromScene(s, 0.035).texture;
     pm.dispose();
+    return map;
   }
 
   /* ---------- the room behind the desk (its own scene, drawn first and slightly blurred) ---------- */
@@ -299,14 +301,15 @@ window.MedBillScene3D = (() => {
 
   /* ---------- desk and props ---------- */
   const blobMat = () => new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1, map: blobMat.map || (blobMat.map = radial([[0, 'rgba(30,13,4,.85)'], [0.45, 'rgba(30,13,4,.5)'], [0.75, 'rgba(30,13,4,.14)'], [1, 'rgba(30,13,4,0)']])) });
-  function ground(x, z, w, d, turn = 0, strength = 0.8) {
-    const m = add(front, new THREE.PlaneGeometry(w, d), blobMat(), x, DESK + 0.0005, z, false);
+  function ground(x, z, w, d, turn = 0, strength = 0.8, parent = home) {
+    const m = add(parent, new THREE.PlaneGeometry(w, d), blobMat(), x, DESK + 0.0005, z, false);
     m.rotation.set(-Math.PI / 2, 0, turn); m.material.opacity = strength; m.receiveShadow = false;
   }
   const PHONE = { x: -0.35, z: 0.49, turn: 0.3 }, BILL = { x: -0.09, z: 0.5, turn: 0.1 };
   function buildDesk() {
     front = new THREE.Scene();
     front.environment = envMap;
+    home = new THREE.Group(); papers = new THREE.Group(); home.add(papers); front.add(home);
     const oakMap = tile(woodTexture(11, ['#b9793f', '#b07038', '#c08147', '#b5753c', '#ad6c35'], 5), 1, 1);
     const oakRough = tile(woodTexture(11, [], 5, true), 1, 1);
     const oak = std(0xffffff, { map: oakMap, roughnessMap: oakRough, roughness: 0.82, bumpMap: oakRough, bumpScale: -0.35, envMapIntensity: 0.55 });
@@ -314,16 +317,16 @@ window.MedBillScene3D = (() => {
     const w = DESK_HALF * 2, d = DESK_FRONT - DESK_BACK, zc = (DESK_FRONT + DESK_BACK) / 2;
     const top = slab(w, d, 0.034, 0.012, 0.005), p = top.attributes.position, uv = top.attributes.uv, n = top.attributes.normal;
     for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) / w + 0.5, (Math.abs(n.getZ(i)) > 0.7 ? 0.1 + p.getY(i) : p.getZ(i) / d + 0.5));
-    add(front, top, oak, 0, DESK - 0.034, zc);
-    box(front, side, w - 0.1, 0.1, 0.02, 0, DESK - 0.084, DESK_FRONT - 0.045);
+    add(home, top, oak, 0, DESK - 0.034, zc);
+    box(home, side, w - 0.1, 0.1, 0.02, 0, DESK - 0.084, DESK_FRONT - 0.045);
     for (const x of [-1, 1]) {
-      box(front, side, 0.02, 0.1, d - 0.12, x * (w / 2 - 0.05), DESK - 0.084, zc);
-      for (const z of [DESK_BACK + 0.05, DESK_FRONT - 0.055]) add(front, new THREE.CylinderGeometry(0.027, 0.018, DESK - 0.034 - FLOOR, 20), side, x * (w / 2 - 0.055), (DESK - 0.034 + FLOOR) / 2, z);
-      box(front, side, 0.56, 0.072, 0.012, x * 0.33, DESK - 0.084, DESK_FRONT - 0.032);
-      add(front, new THREE.SphereGeometry(0.011, 16, 12), std(0xa8793c, { metalness: 0.9, roughness: 0.3, envMapIntensity: 1.2 }), x * 0.33, DESK - 0.084, DESK_FRONT - 0.018);
+      box(home, side, 0.02, 0.1, d - 0.12, x * (w / 2 - 0.05), DESK - 0.084, zc);
+      for (const z of [DESK_BACK + 0.05, DESK_FRONT - 0.055]) add(home, new THREE.CylinderGeometry(0.027, 0.018, DESK - 0.034 - FLOOR, 20), side, x * (w / 2 - 0.055), (DESK - 0.034 + FLOOR) / 2, z);
+      box(home, side, 0.56, 0.072, 0.012, x * 0.33, DESK - 0.084, DESK_FRONT - 0.032);
+      add(home, new THREE.SphereGeometry(0.011, 16, 12), std(0xa8793c, { metalness: 0.9, roughness: 0.3, envMapIntensity: 1.2 }), x * 0.33, DESK - 0.084, DESK_FRONT - 0.018);
     }
     /* chair */
-    const chair = new THREE.Group(); chair.rotation.y = TURN; front.add(chair);
+    const chair = new THREE.Group(); chair.rotation.y = TURN; home.add(chair);
     const seat = FLOOR + 0.47;
     add(chair, slab(0.44, 0.42, 0.03, 0.05, 0.006), side, 0, seat, 0.03);
     for (const x of [-1, 1]) {
@@ -334,7 +337,7 @@ window.MedBillScene3D = (() => {
 
     /* bill and opened envelope */
     const white = std(0xf4efe4, { roughness: 0.92, side: THREE.DoubleSide });
-    const set = new THREE.Group(); set.position.set(BILL.x, DESK, BILL.z); set.rotation.y = BILL.turn; front.add(set);
+    const set = new THREE.Group(); set.position.set(BILL.x, DESK, BILL.z); set.rotation.y = BILL.turn; papers.add(set);
     const sheetMap = paint(512, 680, (g, W, H) => { // abstract line blocks only
       g.fillStyle = '#f7f2e8'; g.fillRect(0, 0, W, H);
       const bar = (x, y, ww, h, c) => { g.fillStyle = c; g.fillRect(x, y, ww, h); };
@@ -358,30 +361,30 @@ window.MedBillScene3D = (() => {
     flat([[-EW / 2, -ED / 2], [EW / 2, -ED / 2], [EW / 2 - 0.05, -ED / 2 - 0.058], [-EW / 2 + 0.05, -ED / 2 - 0.058]], 0.0012, inner); // the open flap, under the sheet
     flat([[-EW / 2, -ED / 2 + 0.004], [-0.03, -ED / 2 + 0.018], [0.03, -ED / 2 + 0.018], [EW / 2, -ED / 2 + 0.004], [EW / 2, ED / 2], [-EW / 2, ED / 2]], 0.0072, kraft);
     for (const [x, z, a, b] of [[-EW / 2, 0, 0.0012, ED], [EW / 2, 0, 0.0012, ED], [0, ED / 2, EW, 0.0012]]) box(env, kraft, a, 0.007, b, x, 0.0042, z);
-    ground(BILL.x, BILL.z + 0.05, 0.36, 0.5, BILL.turn, 0.38);
+    ground(BILL.x, BILL.z + 0.05, 0.36, 0.5, BILL.turn, 0.38, papers);
 
     /* notepad */
-    const pad = new THREE.Group(); pad.position.set(-0.29, DESK, 0.75); pad.rotation.y = 0.26; front.add(pad);
+    const pad = new THREE.Group(); pad.position.set(-0.29, DESK, 0.75); pad.rotation.y = 0.26; papers.add(pad);
     add(pad, slab(0.125, 0.175, 0.004, 0.004, 0.0008), std(0x3d4a4e, { roughness: 0.7 }), 0, 0, 0);
     box(pad, white, 0.12, 0.008, 0.168, 0, 0.008, 0);
     const ruled = paint(256, 360, (g, W, H) => { g.fillStyle = '#f5eedd'; g.fillRect(0, 0, W, H); g.fillStyle = '#c9cfd0'; for (let y = 52; y < H - 14; y += 24) g.fillRect(16, y, W - 32, 2); });
     add(pad, new THREE.PlaneGeometry(0.12, 0.168), std(0xffffff, { map: ruled }), 0, 0.0123, 0, false).rotation.x = -Math.PI / 2;
     const steel = std(0x8c8a86, { metalness: 0.9, roughness: 0.35, envMapIntensity: 1.2 });
     for (let i = 0; i < 13; i++) add(pad, new THREE.TorusGeometry(0.0072, 0.0009, 6, 16), steel, -0.051 + i * 0.0085, 0.0075, -0.083).rotation.y = Math.PI / 2;
-    ground(-0.29, 0.75, 0.21, 0.27, 0.26, 0.7);
+    ground(-0.29, 0.75, 0.21, 0.27, 0.26, 0.7, papers);
 
     /* coaster and mug */
     const mx = 0.3, mz = 0.64;
-    add(front, lathe([[0, 0], [0.05, 0], [0.0525, 0.002], [0.0525, 0.007], [0.05, 0.009], [0, 0.009]], 48), std(0x7a4a28, { map: oakMap, roughness: 0.6 }), mx, DESK, mz);
+    add(home, lathe([[0, 0], [0.05, 0], [0.0525, 0.002], [0.0525, 0.007], [0.05, 0.009], [0, 0.009]], 48), std(0x7a4a28, { map: oakMap, roughness: 0.6 }), mx, DESK, mz);
     const cream = std(0xefe4cf, { roughness: 0.36, envMapIntensity: 0.6, side: THREE.DoubleSide }), my = DESK + 0.009;
-    add(front, lathe([[0, 0.002], [0.026, 0], [0.032, 0.002], [0.039, 0.012], [0.0415, 0.03], [0.0415, 0.088], [0.0405, 0.0915], [0.0385, 0.0905], [0.038, 0.084], [0.037, 0.016], [0, 0.012]], 56), cream, mx, my, mz);
-    const handle = wire([V(0.039, 0.074, 0), V(0.056, 0.075, 0), V(0.068, 0.058, 0), V(0.063, 0.034, 0), V(0.04, 0.022, 0)], 0.0056, cream, front, 30);
+    add(home, lathe([[0, 0.002], [0.026, 0], [0.032, 0.002], [0.039, 0.012], [0.0415, 0.03], [0.0415, 0.088], [0.0405, 0.0915], [0.0385, 0.0905], [0.038, 0.084], [0.037, 0.016], [0, 0.012]], 56), cream, mx, my, mz);
+    const handle = wire([V(0.039, 0.074, 0), V(0.056, 0.075, 0), V(0.068, 0.058, 0), V(0.063, 0.034, 0), V(0.04, 0.022, 0)], 0.0056, cream, home, 30);
     handle.position.set(mx, my, mz); handle.rotation.y = -0.55;
-    add(front, new THREE.CircleGeometry(0.038, 40), std(0x2c160b, { roughness: 0.12, envMapIntensity: 1 }), mx, my + 0.076, mz, false).rotation.x = -Math.PI / 2;
+    add(home, new THREE.CircleGeometry(0.038, 40), std(0x2c160b, { roughness: 0.12, envMapIntensity: 1 }), mx, my + 0.076, mz, false).rotation.x = -Math.PI / 2;
     ground(mx, mz, 0.19, 0.19, 0, 0.9);
 
     /* folded reading glasses */
-    const gl = new THREE.Group(); gl.position.set(0.15, DESK + 0.003, 0.845); gl.rotation.y = -0.3; front.add(gl);
+    const gl = new THREE.Group(); gl.position.set(0.15, DESK + 0.003, 0.845); gl.rotation.y = -0.3; home.add(gl);
     const frame = std(0x4a2f1f, { roughness: 0.3, envMapIntensity: 0.9 }), lens = std(0xdfe8ec, { roughness: 0.05, transparent: true, opacity: 0.16, envMapIntensity: 1.6, side: THREE.DoubleSide });
     for (const x of [-1, 1]) {
       const pts = []; for (let i = 0; i < 20; i++) { const a = i / 20 * Math.PI * 2; pts.push(V(x * 0.033 + Math.cos(a) * 0.0245, 0.0205 + Math.sin(a) * 0.019, 0)); }
@@ -395,7 +398,7 @@ window.MedBillScene3D = (() => {
     ground(0.15, 0.835, 0.17, 0.07, -0.3, 0.6);
 
     /* phone */
-    const phone = new THREE.Group(); phone.position.set(PHONE.x, DESK, PHONE.z); phone.rotation.y = PHONE.turn; front.add(phone);
+    const phone = new THREE.Group(); phone.position.set(PHONE.x, DESK, PHONE.z); phone.rotation.y = PHONE.turn; home.add(phone);
     add(phone, slab(0.074, 0.152, 0.0085, 0.012, 0.0018), std(0x33363a, { metalness: 0.7, roughness: 0.35, envMapIntensity: 1 }), 0, 0, 0);
     const screen = paint(256, 540, (g, W, H) => { const f = g.createLinearGradient(0, 0, W, H); f.addColorStop(0, '#0d1420'); f.addColorStop(0.44, '#16243a'); f.addColorStop(0.46, '#26384f'); f.addColorStop(0.6, '#1a2940'); f.addColorStop(0.62, '#0c121c'); f.addColorStop(1, '#07090d'); g.fillStyle = f; g.fillRect(0, 0, W, H); });
     const glass = slab(0.069, 0.147, 0.0007, 0.01, 0.0002), gp = glass.attributes.position, gu = glass.attributes.uv;
@@ -405,7 +408,7 @@ window.MedBillScene3D = (() => {
     ground(PHONE.x, PHONE.z, 0.13, 0.21, PHONE.turn, 0.85);
 
     /* lamp: turned brass and a linen drum shade */
-    const L = new THREE.Group(); L.position.set(LAMP.x, DESK, LAMP.z); front.add(L);
+    const L = new THREE.Group(); L.position.set(LAMP.x, DESK, LAMP.z); home.add(L);
     const brass = std(0xb98a44, { metalness: 0.92, roughness: 0.3, envMapIntensity: 1.5 });
     add(L, lathe([[0, 0], [0.074, 0], [0.076, 0.004], [0.074, 0.01], [0.066, 0.014], [0.06, 0.015], [0.052, 0.022], [0.026, 0.03], [0.015, 0.04], [0.0115, 0.052], [0.016, 0.06], [0.0175, 0.066], [0.012, 0.074], [0.0082, 0.085], [0.0078, 0.17], [0.013, 0.178], [0.014, 0.184], [0.009, 0.192], [0.0075, 0.2], [0.0072, 0.3], [0.0135, 0.302], [0.0135, 0.335], [0, 0.336]], 56), brass);
     for (let i = 0; i < 3; i++) { const a = i * 2.094 + 0.4; wire([V(0, 0.44, 0), V(Math.cos(a) * 0.07, 0.442, Math.sin(a) * 0.07), V(Math.cos(a) * 0.118, 0.452, Math.sin(a) * 0.118)], 0.0018, brass, L, 10).castShadow = false; }
@@ -427,7 +430,7 @@ window.MedBillScene3D = (() => {
     halo.position.set(LAMP.x, DESK + 0.32, LAMP.z - 0.85); halo.scale.set(1.9, 1.9, 1); // behind the sitter, so it never cuts through the body front.add(halo);
 
     /* light on the foreground */
-    front.add(new THREE.HemisphereLight(0xf6e0c6, 0x6e4a32, 0.8));
+    const hemi = new THREE.HemisphereLight(0xf6e0c6, 0x6e4a32, 0.8); front.add(hemi);
     const bulb = new THREE.SpotLight(0xffc78e, 3.6, 0, 1.08, 0.7, 1.6); // shines out of the shade, towards the sitter and the desk
     bulb.position.set(LAMP.x - 0.03, DESK + 0.4, LAMP.z + 0.05); bulb.target.position.set(-0.12, DESK + 0.05, 0.28);
     const key = new THREE.SpotLight(0xffe6cc, 14, 0, 0.42, 0.9, 2); // warm ceiling light from the front
@@ -441,6 +444,129 @@ window.MedBillScene3D = (() => {
     const bounce = new THREE.PointLight(0xffb066, 0.35, 1.6, 2); bounce.position.set(LAMP.x, DESK + 0.12, LAMP.z + 0.1);
     const knee = new THREE.PointLight(0xffcf9e, 0.5, 1.5, 1.6); knee.position.set(0.05, FLOOR + 0.35, 1.25);
     front.add(dusk, bounce, knee);
+    /* the hospital uses the same lamps with other colours, strengths and places. The number of lights never
+       changes, because that would make the browser compile every material again in the middle of a scroll. */
+    const cool = [[hemi, 0xe6f0f4, 0.95], [bulb, 0xd3e8ff, 1.5, [-0.75, 1.75, 1.15], [0, 1.3, 0.1]], [key, 0xf1f7ff, 13, [0.75, 3.1, 2.4], [0, 1.2, 0.15]],
+      [dusk, 0xc4e2f2, 0.8, [-2.0, 2.6, -1.4]], [bounce, 0xbfe2ff, 0.4, [-0.42, 1.5, 0.45]], [knee, 0xcddbe2, 0.55, [0.05, FLOOR + 0.5, 1.25]]];
+    const mood = cool.map(([l, color, power, at, to]) => ({ l, color: [l.color.clone(), new THREE.Color(color)], power: [l.intensity, power],
+      at: [l.position.clone(), at ? V(...at) : l.position.clone()], to: to && [l.target.position.clone(), V(...to)] }));
+    const hemiGround = [hemi.groundColor.clone(), new THREE.Color(0x71808a)];
+    setMood = (k) => { // 0 home, 1 hospital
+      for (const m of mood) {
+        m.l.color.lerpColors(m.color[0], m.color[1], k); m.l.intensity = mix(m.power[0], m.power[1], k); m.l.position.lerpVectors(m.at[0], m.at[1], k);
+        if (m.to) m.l.target.position.lerpVectors(m.to[0], m.to[1], k);
+      }
+      hemi.groundColor.lerpColors(hemiGround[0], hemiGround[1], k);
+    };
+  }
+
+  /* ---------- the hospital: an exam bed, a lit X-ray and an IV stand in front, its own room behind ---------- */
+  let setMood = () => {};
+  const SEAT = FLOOR + 0.5; // same height as the chair at home, so the legs keep their pose
+  function xrayTexture() { // a left wrist, seen from the back of the hand
+    return paint(640, 800, (g, W, H) => {
+      const bg = g.createRadialGradient(W / 2, H * 0.52, 60, W / 2, H / 2, H * 0.62);
+      bg.addColorStop(0, '#1d4460'); bg.addColorStop(0.6, '#0f2a40'); bg.addColorStop(1, '#081826');
+      g.fillStyle = bg; g.fillRect(0, 0, W, H);
+      g.lineCap = g.lineJoin = 'round';
+      const limb = (w, c, pts) => { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.stroke(); };
+      const fingers = [ // knuckle, then the three finger joints
+        [[268, 392], [236, 262], [216, 164], [206, 106], [202, 66]], [[312, 384], [306, 240], [302, 128], [300, 64], [299, 24]],
+        [[352, 390], [372, 256], [386, 152], [394, 92], [398, 52]], [[386, 408], [430, 292], [462, 208], [480, 160], [490, 128]]];
+      const thumb = [[238, 446], [158, 366], [108, 288], [80, 230]];
+      /* soft tissue */
+      g.globalAlpha = 0.2;
+      for (const f of fingers) limb(62, '#9fd0ea', f);
+      limb(66, '#9fd0ea', thumb); limb(190, '#9fd0ea', [[318, 400], [318, 470]]); limb(176, '#9fd0ea', [[318, 500], [322, 830]]);
+      g.globalAlpha = 1;
+      /* bones: a bright rim around a softer core, thicker at both ends */
+      const bone = (a, b, w) => {
+        const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L, p = (t, o) => [a[0] + ux * L * t - uy * o, a[1] + uy * L * t + ux * o];
+        g.beginPath(); g.moveTo(...p(0.03, w * 0.62));
+        g.quadraticCurveTo(...p(0.2, w * 0.62), ...p(0.36, w * 0.36)); g.lineTo(...p(0.66, w * 0.34)); g.quadraticCurveTo(...p(0.84, w * 0.56), ...p(0.95, w * 0.52));
+        g.quadraticCurveTo(...p(1.03, 0), ...p(0.95, -w * 0.52)); g.quadraticCurveTo(...p(0.84, -w * 0.56), ...p(0.66, -w * 0.34)); g.lineTo(...p(0.36, -w * 0.36));
+        g.quadraticCurveTo(...p(0.2, -w * 0.62), ...p(0.03, -w * 0.62)); g.quadraticCurveTo(...p(-0.04, 0), ...p(0.03, w * 0.62)); g.closePath();
+        g.fillStyle = 'rgba(206,234,248,.72)'; g.fill(); g.strokeStyle = 'rgba(246,253,255,.95)'; g.lineWidth = 5; g.stroke();
+      };
+      g.shadowColor = 'rgba(190,232,255,.55)'; g.shadowBlur = 14;
+      for (const f of fingers) for (let i = 0; i < 4; i++) { const [a, b] = [f[i], f[i + 1]]; bone([mix(a[0], b[0], 0.05), mix(a[1], b[1], 0.05)], [mix(a[0], b[0], 0.94), mix(a[1], b[1], 0.94)], [40, 32, 27, 23][i]); }
+      for (let i = 0; i < 3; i++) bone(thumb[i], [mix(thumb[i][0], thumb[i + 1][0], 0.93), mix(thumb[i][1], thumb[i + 1][1], 0.93)], [42, 36, 30][i]);
+      const blob = (x, y, rx, ry, a) => { g.beginPath(); g.ellipse(x, y, rx, ry, a, 0, 7); g.fillStyle = 'rgba(214,238,250,.72)'; g.fill(); g.strokeStyle = 'rgba(246,253,255,.95)'; g.lineWidth = 5; g.stroke(); };
+      for (const q of [[252, 462, 24, 20, 0.4], [288, 426, 20, 19, 0], [328, 430, 23, 30, 0.1], [374, 440, 24, 24, 0.3], [270, 506, 26, 32, 0.5], [322, 500, 27, 24, 0], [368, 490, 21, 25, -0.2]]) blob(...q);
+      bone([292, 548], [276, 850], 84); bone([376, 540], [388, 850], 50);
+      g.shadowBlur = 0;
+      g.fillStyle = 'rgba(240,250,255,.95)'; g.font = '700 64px sans-serif'; g.fillText('L', 566, 92); // side marker
+    });
+  }
+  function buildClinic() {
+    er = new THREE.Group(); er.visible = false; front.add(er);
+    const metal = std(0xb9c4ca, { metalness: 0.75, roughness: 0.35, envMapIntensity: 1 }), vinyl = std(0x4e7f8c, { roughness: 0.55, envMapIntensity: 0.5 }), paperMat = std(0xeef3f4, { roughness: 0.95 }), plastic = std(0xe3e9ea, { roughness: 0.5, envMapIntensity: 0.6 });
+    /* exam bed, seen from its long side */
+    const W = 1.9, D = 0.68, bz = -0.13;
+    add(er, slab(W, D, 0.1, 0.05, 0.018), vinyl, 0, SEAT - 0.102, bz);
+    add(er, slab(1.5, D + 0.006, 0.004, 0.002, 0.0008), paperMat, -0.12, SEAT - 0.003, bz);
+    const drop = add(er, new THREE.PlaneGeometry(1.5, 0.13), paperMat, -0.12, SEAT - 0.066, bz + D / 2 + 0.006, false); drop.material.side = THREE.DoubleSide;
+    box(er, plastic, W - 0.12, 0.05, D - 0.08, 0, SEAT - 0.13, bz);
+    for (const x of [-0.72, 0.72]) for (const z of [-0.22, 0.22]) { add(er, new THREE.CylinderGeometry(0.018, 0.018, 0.3, 16), metal, x, FLOOR + 0.2, bz + z); add(er, new THREE.SphereGeometry(0.036, 18, 14), std(0x3a464c, { roughness: 0.6 }), x, FLOOR + 0.036, bz + z); }
+    box(er, metal, W - 0.36, 0.03, 0.03, 0, FLOOR + 0.24, bz + 0.22);
+    /* a cushion under the forearm */
+    const pillow = new THREE.SphereGeometry(1, 48, 32), pp = pillow.attributes.position, sq = (v, e) => Math.sign(v) * Math.abs(v) ** e;
+    for (let i = 0; i < pp.count; i++) pp.setXYZ(i, sq(pp.getX(i), 0.45) * 0.175, pp.getY(i) * 0.09 * (1 - 0.25 * Math.abs(pp.getX(i)) ** 3), sq(pp.getZ(i), 0.5) * 0.12);
+    pillow.computeVertexNormals();
+    add(er, pillow, std(0xcfe0e6, { roughness: 1 }), 0.06, 1.09, 0.29).rotation.z = -0.12;
+    /* X-ray viewer on a stand */
+    const view = new THREE.Group(); view.position.set(-0.52, 0, 0.12); view.rotation.y = 0.2; er.add(view);
+    const bw = 0.37, bh = 0.46, cy = 1.52;
+    add(view, slab(bw, bh, 0.045, 0.018, 0.005), std(0xd7dfe2, { roughness: 0.5, envMapIntensity: 0.6 }), 0, cy, -0.045).rotation.x = Math.PI / 2;
+    add(view, new THREE.PlaneGeometry(bw - 0.024, bh - 0.024), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xe6f5ff).multiplyScalar(1.25) }), 0, cy, 0.0015, false);
+    add(view, new THREE.PlaneGeometry(bw - 0.052, bh - 0.052), new THREE.MeshBasicMaterial({ map: xrayTexture(), color: new THREE.Color(1.25, 1.25, 1.25) }), 0, cy, 0.0035, false);
+    for (const x of [-0.09, 0.09]) box(view, metal, 0.035, 0.016, 0.012, x, cy + bh / 2 - 0.016, 0.008);
+    add(view, new THREE.CylinderGeometry(0.012, 0.012, cy - FLOOR - 0.05, 16), metal, 0, (cy + FLOOR) / 2, -0.06);
+    for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, m = box(view, metal, 0.24, 0.02, 0.026, Math.cos(a) * 0.12, FLOOR + 0.05, -0.06 - Math.sin(a) * 0.12); m.rotation.y = a; }
+    const glow = add(er, new THREE.PlaneGeometry(1.15, 1.25), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.4, map: radial([[0, 'rgba(150,205,240,.7)'], [0.4, 'rgba(120,185,225,.28)'], [1, 'rgba(90,150,200,0)']]) }), -0.53, cy, 0.02, false); glow.receiveShadow = false;
+    /* IV stand */
+    const iv = new THREE.Group(); iv.position.set(0.5, 0, -0.2); er.add(iv);
+    add(iv, new THREE.CylinderGeometry(0.009, 0.009, 1.62, 14), metal, 0, FLOOR + 0.81, 0);
+    wire([V(-0.09, FLOOR + 1.58, 0), V(-0.075, FLOOR + 1.56, 0), V(0, FLOOR + 1.62, 0), V(0.075, FLOOR + 1.56, 0), V(0.09, FLOOR + 1.58, 0)], 0.005, metal, iv, 30);
+    const bag = add(iv, slab(0.105, 0.17, 0.028, 0.02, 0.009), std(0xe8f4f8, { roughness: 0.2, transparent: true, opacity: 0.72, envMapIntensity: 1.2 }), -0.075, FLOOR + 1.45, -0.014, false); bag.rotation.x = Math.PI / 2;
+    box(iv, std(0x5b93ad, { roughness: 0.8 }), 0.07, 0.05, 0.001, -0.075, FLOOR + 1.45, 0.016, false);
+    add(iv, new THREE.CylinderGeometry(0.011, 0.009, 0.05, 14), std(0xe8f4f8, { roughness: 0.2, transparent: true, opacity: 0.7 }), -0.075, FLOOR + 1.32, 0, false);
+    wire([V(-0.075, FLOOR + 1.3, 0), V(-0.07, FLOOR + 0.95, 0.02), V(-0.02, FLOOR + 0.72, 0.03), V(-0.01, FLOOR + 1.0, 0.01)], 0.0022, plastic, iv, 40);
+  }
+  function buildClinicRoom() {
+    erRoom = new THREE.Scene(); erRoom.environment = coolMap; erRoom.background = new THREE.Color(0x35464e);
+    const wall = std(0x9db7bd, { roughness: 0.95, envMapIntensity: 0.3 }), low = std(0x7ea0a8, { roughness: 0.8, envMapIntensity: 0.3 }), white = std(0xd6dfe1, { roughness: 0.6, envMapIntensity: 0.4 }), metal = std(0xaab8be, { metalness: 0.7, roughness: 0.35, envMapIntensity: 1 });
+    add(erRoom, new THREE.PlaneGeometry(9, 3.4), wall, 0, FLOOR + 1.7, WALL, false);
+    box(erRoom, low, 9, 0.95, 0.012, 0, FLOOR + 0.475, WALL + 0.004, false); box(erRoom, white, 9, 0.07, 0.04, 0, FLOOR + 0.98, WALL + 0.02);
+    const tiles = paint(512, 512, (g) => { g.fillStyle = '#8fa2a7'; g.fillRect(0, 0, 512, 512); const r = random(9); for (let i = 0; i < 2600; i++) { g.fillStyle = r() > 0.5 ? 'rgba(255,255,255,.1)' : 'rgba(40,60,70,.1)'; g.fillRect(r() * 512, r() * 512, 3, 3); } g.strokeStyle = 'rgba(50,70,78,.35)'; g.lineWidth = 3; g.strokeRect(0, 0, 512, 512); });
+    add(erRoom, new THREE.PlaneGeometry(8, 8), std(0xffffff, { map: tile(tiles, 12, 12), roughness: 0.35, envMapIntensity: 0.6 }), 0, FLOOR, 1.8, false).rotation.x = -Math.PI / 2;
+    /* privacy curtain on a ceiling track */
+    const cg = new THREE.PlaneGeometry(1.5, 2.15, 150, 6), cp = cg.attributes.position;
+    for (let i = 0; i < cp.count; i++) { const u = cp.getX(i) / 1.5; cp.setZ(i, Math.sin(u * Math.PI * 2 * 11) * 0.035 + Math.sin(u * 23) * 0.012); }
+    cg.computeVertexNormals(); add(erRoom, cg, std(0x4f8c94, { roughness: 1, side: THREE.DoubleSide }), -1.35, FLOOR + 1.38, WALL + 0.35);
+    box(erRoom, metal, 2.6, 0.03, 0.03, -1.0, FLOOR + 2.48, WALL + 0.35);
+    /* vital signs monitor */
+    const trace = paint(512, 360, (g, W, H) => {
+      g.fillStyle = '#07161d'; g.fillRect(0, 0, W, H); g.lineWidth = 6; g.lineJoin = 'round';
+      const wave = (y, c, f) => { g.strokeStyle = c; g.beginPath(); for (let x = 16; x < 350; x += 3) { const v = y - f((x % 84) / 84); x < 17 ? g.moveTo(x, v) : g.lineTo(x, v); } g.stroke(); };
+      wave(92, '#58e08c', (p) => (p > 0.4 && p < 0.46 ? -14 : p >= 0.46 && p < 0.54 ? 56 : p >= 0.54 && p < 0.6 ? -20 : 0)); wave(200, '#5cc8f0', (p) => 40 * Math.exp(-((p - 0.35) ** 2) * 40) + 14 * Math.exp(-((p - 0.62) ** 2) * 60)); wave(300, '#f0cf5c', (p) => 16 * Math.sin(p * 6.28));
+      g.font = '700 74px sans-serif'; g.fillStyle = '#58e08c'; g.fillText('76', 380, 106); g.fillStyle = '#5cc8f0'; g.fillText('98', 380, 216); g.fillStyle = '#f0cf5c'; g.fillText('16', 380, 318);
+    });
+    box(erRoom, std(0x2c383e, { roughness: 0.5 }), 0.54, 0.4, 0.07, 0.72, 2.02, WALL + 0.09); box(erRoom, metal, 0.05, 0.5, 0.05, 0.72, 1.85, WALL + 0.03);
+    add(erRoom, new THREE.PlaneGeometry(0.49, 0.345), new THREE.MeshBasicMaterial({ map: trace }), 0.72, 2.02, WALL + 0.127, false);
+    /* outlet rail, wall cabinet and counter */
+    box(erRoom, white, 1.0, 0.1, 0.05, 0.3, FLOOR + 1.2, WALL + 0.03); for (const [x, c] of [[0.0, 0x4fa36c], [0.16, 0xd8c04a], [0.32, 0x5c86c4]]) add(erRoom, new THREE.CylinderGeometry(0.022, 0.022, 0.05, 18), std(c), x, FLOOR + 1.2, WALL + 0.07).rotation.x = Math.PI / 2;
+    box(erRoom, white, 1.1, 0.62, 0.3, 1.75, 2.12, WALL + 0.16); box(erRoom, metal, 1.3, 0.04, 0.5, 1.75, FLOOR + 0.92, WALL + 0.26); box(erRoom, white, 1.26, 0.86, 0.46, 1.75, FLOOR + 0.46, WALL + 0.24);
+    for (const x of [1.72, 1.78]) box(erRoom, metal, 0.012, 0.16, 0.02, x, 1.95, WALL + 0.32);
+    /* ceiling panel light and the lamps of the room */
+    add(erRoom, new THREE.PlaneGeometry(1.4, 0.6), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xf2fbff).multiplyScalar(1.8) }), 0.1, FLOOR + 2.72, -0.6, false).rotation.x = Math.PI / 2;
+    erRoom.add(new THREE.HemisphereLight(0xe2eff4, 0x5b6d74, 0.85));
+    const top = new THREE.SpotLight(0xeaf6ff, 11, 0, 1.15, 1, 1.7); top.position.set(0.3, 2.9, 0.7); top.target.position.set(0.1, 1.5, WALL);
+    top.castShadow = true; top.shadow.mapSize.set(1024, 1024); top.shadow.camera.near = 0.4; top.shadow.camera.far = 6; top.shadow.bias = -0.0008; top.shadow.normalBias = 0.01; top.shadow.radius = 5; top.shadow.autoUpdate = false; top.shadow.needsUpdate = true;
+    const fill = new THREE.SpotLight(0xdcecf6, 6, 0, 0.62, 1, 1.6); fill.position.set(0.2, 2.5, 2.4); fill.target.position.set(0, FLOOR, -0.6);
+    const tint = new THREE.PointLight(0x9fd6e6, 0.6, 2.6, 2); tint.position.set(-1.0, 2.0, WALL + 0.7);
+    erRoom.add(top, top.target, fill, fill.target, tint);
+    erRoom.traverse((o) => { o.matrixAutoUpdate = false; o.updateMatrix(); });
   }
 
   /* ---------- skeleton helpers ---------- */
@@ -553,6 +679,73 @@ window.MedBillScene3D = (() => {
     const goal = nib.lerp(at, k); goal.y += Math.sin(Math.PI * k) * 0.035;
     rightArm(goal, gripQ.clone().slerp(reachQ, k));
   }
+
+  /* ---------- arm poses away from the desk pose ----------
+     Each is solved once at load and stored as bone turns relative to the parent, so it can be blended.
+     The pose with the sling never uses these. */
+  const ARM_BONE = /^(Shoulder|UpperArm|LowerArm|Hand|Index\d|Middle\d|Ring\d|Pinky\d|Thumb\d)\.(L|R)$/, arms = {}, SIT = { calm: 0.1, hurt: 0.55, er: 0.05 };
+  function reach(s, wrist, pole, dir, thumb, roll) { // two bone reach: wrist in world space, pole is where the elbow points
+    const S = pos('UpperArm.' + s), a = rest['UpperArm.' + s].len, b = rest['LowerArm.' + s].len, to = wrist.clone().sub(S), d = Math.min(to.length(), (a + b) * 0.992);
+    to.normalize();
+    const p = body(...pole), out = p.addScaledVector(to, -p.dot(to)).normalize(), c = (a * a + d * d - b * b) / (2 * a * d);
+    const elbow = S.clone().addScaledVector(to, a * c).addScaledVector(out, a * Math.sqrt(Math.max(0, 1 - c * c)));
+    aim('UpperArm.' + s, elbow.clone().sub(S));
+    setWorld('LowerArm.' + s, frameQ('LowerArm.' + s, wrist.clone().sub(elbow), body(...(roll || thumb))));
+    setWorld('Hand.' + s, frameQ('Hand.' + s, body(...dir), body(...thumb)));
+  }
+  function fingers(s, dir, thumb, bend, tight = 0.4, thumbBend = [0.1, 0.2]) {
+    const d = body(...dir).normalize(), t = body(...thumb), palm = d.clone().cross(t).normalize(); if (s === 'R') palm.negate();
+    ['Index', 'Middle', 'Ring', 'Pinky'].forEach((f, i) => { gather(s, f, d, tight); curl(s, f, bend.map((v) => v * (1 + i * 0.05)), palm); });
+    curl(s, 'Thumb', thumbBend, palm);
+    return palm;
+  }
+  function solve(lean, fn) {
+    spine(0, lean);
+    for (const n in rest) if (ARM_BONE.test(n)) bones[n].quaternion.copy(rest[n].local);
+    bones.Hips.updateMatrixWorld(true);
+    fn();
+    const map = {}; for (const n in rest) if (ARM_BONE.test(n)) map[n] = bones[n].quaternion.clone();
+    return map;
+  }
+  function solveArms() {
+    /* forearms resting on the empty desk */
+    arms.calm = solve(SIT.calm, () => {
+      reach('R', body(-0.185, DESK + 0.047, 0.42), [-0.8, -0.35, -0.3], [0.3, -0.1, 0.94], [0.88, 0.45, -0.24]); fingers('R', [0.3, -0.1, 0.94], [0.88, 0.45, -0.24], [0.22, 0.4, 0.25], 0.8);
+      reach('L', body(0.185, DESK + 0.047, 0.4), [0.8, -0.35, -0.3], [-0.3, -0.1, 0.94], [-0.88, 0.45, -0.24]); fingers('L', [-0.3, -0.1, 0.94], [-0.88, 0.45, -0.24], [0.22, 0.4, 0.25], 0.8);
+    });
+    /* the hurt wrist drawn in to the chest, the other hand closed around it. between keeps the hand clear of the arm on the way */
+    const hold = (gap, open, lift) => () => {
+      rotate('Shoulder.L', FWD, 0.13 * lift); rotate('Shoulder.R', FWD, -0.07 * lift);
+      const W = body(0.005, 1.35, 0.32), limp = [-0.86, 0.36, 0.42], limpThumb = [0.35, 0.9, 0.1];
+      reach('L', W, [0.6, -0.8, 0.1], limp, limpThumb, [0.5, 0.6, 0.3]); fingers('L', limp, limpThumb, [0.4, 0.65, 0.5], 0.85, [0.05, 0.2]);
+      const E = pos('LowerArm.L'), at = W.clone().lerp(E, 0.14), dir = [0.84, 0.52, 0.06], thumb = [-0.52, 0.84, 0.1];
+      const d = body(...dir).normalize(), palm = body(0, 0, -1);
+      reach('R', at.addScaledVector(d, -0.078).addScaledVector(palm, -0.052 - gap), [-0.7, -0.7, -0.1], dir, thumb, [-0.3, 0.9, 0.3]);
+      fingers('R', dir, thumb, open ? [0.15, 0.25, 0.2] : [0.85, 1.15, 0.7], open ? 0.7 : 0.97, open ? [0, 0] : [0.25, 0.35]);
+    };
+    arms.between = solve(SIT.hurt * 0.6, hold(0.09, true, 0.6));
+    arms.hurt = solve(SIT.hurt, hold(0, false, 1));
+    /* on the exam bed: the left arm as it will lie in the sling, on a cushion. The right hand rests on the bed */
+    arms.er = solve(SIT.er, () => {
+      for (const n in fixed) if (ARM_BONE.test(n) && n.endsWith('.L')) bones[n].quaternion.copy(fixed[n]);
+      reach('R', body(-0.3, SEAT + 0.075, 0.1), [-0.7, 0, -0.7], [-0.1, -0.35, 0.93], [0.95, 0.1, 0.1]); fingers('R', [-0.1, -0.35, 0.93], [0.95, 0.1, 0.1], [0.12, 0.25, 0.2]);
+    });
+  }
+  function poseFree(s, breath) { // everything except the desk pose with the sling
+    const inER = story.set === 1, h = story.hurt, left = smooth(h, 0, 0.5), right = smooth(h, 0.18, 0.62), grab = smooth(h, 0.55, 1); // the hurt arm moves first
+    spine(breath, inER ? SIT.er : mix(SIT.calm, SIT.hurt, smooth(h, 0, 1)));
+    const map = inER ? null : arms;
+    for (const n in arms.calm) {
+      const q = bones[n].quaternion, near = n.endsWith('L') ? left : right;
+      if (!map) q.copy(arms.er[n]); else { q.copy(map.calm[n]); if (near) q.slerp(map.between[n], near); if (grab) q.slerp(map.hurt[n], grab); }
+    }
+    bones.Chest.updateMatrixWorld(true);
+    const w = inER ? 0 : smooth(h, 0.1, 1);
+    rotate('Neck', LEFT, 0.02 + w * 0.05);
+    rotate('Head', LEFT, (inER ? -0.12 : -0.2) + w * 0.16);
+    rotate('Head', UP, (inER ? -0.12 : 0.1) + w * 0.12);
+    rotate('Head', FWD, (inER ? 0.02 : 0.045) - w * 0.2);
+  }
   function addPen(nib, axis) {
     const pen = new THREE.Group(), dark = std(0x24344a, { roughness: 0.28, envMapIntensity: 1 }), metal = std(0xc9a468, { metalness: 0.9, roughness: 0.28, envMapIntensity: 1.4 });
     add(pen, lathe([[0, 0], [0.0006, 0.0004], [0.0009, 0.003], [0.0026, 0.012], [0.0031, 0.016]], 20), metal);
@@ -561,7 +754,7 @@ window.MedBillScene3D = (() => {
     add(pen, lathe([[0.0043, 0.085], [0.0042, 0.134], [0.003, 0.138], [0, 0.1385]], 20), dark);
     box(pen, metal, 0.002, 0.036, 0.0012, 0, 0.116, 0.0055);
     pen.position.copy(nib); pen.quaternion.setFromUnitVectors(UP, axis);
-    front.add(pen); pen.updateMatrixWorld(true); bones['Hand.R'].attach(pen);
+    front.add(pen); pen.updateMatrixWorld(true); bones['Hand.R'].attach(pen); sitterPen = pen;
   }
 
   /* ---------- character ---------- */
@@ -592,14 +785,48 @@ window.MedBillScene3D = (() => {
       p.setZ(i, mid + (p.getZ(i) - mid) * 0.75 + 0.00006 + inner * 0.00008); p.setY(i, p.getY(i) - 0.00005);
     }
   }
+  /* The mouth is one tube with three shapes: calm, smile and wince. All have the same points, so they blend. */
+  const face = { mouth: null, brows: [], eyes: [], last: '' };
   function addMouth() {
-    const ray = new THREE.Raycaster(), pts = [];
-    for (let i = -4; i <= 4; i++) {
-      const u = i / 4; ray.set(body(u * 0.021, 1.6255 + u * u * 0.0022, 0.6), body(0, 0, -1));
-      const hit = ray.intersectObject(person, true)[0]; if (hit) pts.push(hit.point.addScaledVector(FWD, 0.0006));
+    const ray = new THREE.Raycaster(), N = 12;
+    const shapes = [(u) => [u * 0.021, 1.6255 + u * u * 0.0022], (u) => [u * 0.031, 1.6205 + u * u * 0.0125], (u) => [u * 0.0235, 1.6275 - u * u * 0.0062 + Math.sin(u * 7.2) * 0.0014]];
+    const radius = [() => 0.0021, (u) => 0.0029 - 0.0011 * u * u, () => 0.0024];
+    const tubes = shapes.map((shape, n) => {
+      const pts = [];
+      for (let i = -N; i <= N; i++) {
+        const [x, y] = shape(i / N); ray.set(body(x, y, 0.6), body(0, 0, -1));
+        const hit = ray.intersectObject(person, true)[0]; if (hit) pts.push(hit.point.addScaledVector(FWD, 0.0006));
+      }
+      if (pts.length < 2 * N + 1) return null;
+      const g = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 36, 1, 8), c = new THREE.CatmullRomCurve3(pts), p = g.attributes.position, nn = g.attributes.normal;
+      for (let i = 0; i <= 36; i++) { const o = c.getPointAt(i / 36), r = radius[n](i / 18 - 1); for (let j = 0; j <= 8; j++) { const k = i * 9 + j; p.setXYZ(k, o.x + nn.getX(k) * r, o.y + nn.getY(k) * r, o.z + nn.getZ(k) * r); } }
+      return g;
+    });
+    if (tubes.includes(null)) return;
+    const m = add(front, tubes[0].clone(), std(0x6b3a28)); m.updateMatrixWorld(true); bones.Head.attach(m);
+    face.mouth = { mesh: m, shapes: tubes.map((g) => g.attributes.position.array) };
+  }
+  function keepFace(o) { // brows and eyes: remember the calm shape and work out the others from it
+    const g = o.geometry, p = g.attributes.position, base = p.array.slice(); g.computeBoundingBox();
+    const { min, max } = g.boundingBox;
+    if (o.material.name === 'Eye') { face.eyes.push({ p, base, mat: o.material, mid: (min.z + max.z) / 2 }); return; }
+    const smile = base.slice(), wince = base.slice();
+    for (let i = 0; i < base.length; i += 3) {
+      const out = Math.abs(base[i]) / max.x, arch = 1 - (out - 0.6) ** 2 * 4;
+      smile[i + 2] += 0.00004 + 0.00005 * Math.max(0, arch) + 0.00007 * out; // lifted and level
+      wince[i + 2] += (0.5 - out) * 0.0002 + 0.00001; wince[i] *= 0.95; // inner ends up, outer ends down
     }
-    if (pts.length < 9) return;
-    const m = wire(pts, 0.0021, std(0x6b3a28), front, 24); m.updateMatrixWorld(true); bones.Head.attach(m);
+    face.brows.push({ p, base, smile, wince });
+  }
+  function setFace(smile, wince) {
+    const key = smile.toFixed(3) + wince.toFixed(3); if (key === face.last) return; face.last = key;
+    if (face.mouth) {
+      const p = face.mouth.mesh.geometry.attributes.position, [a, b, c] = face.mouth.shapes;
+      for (let i = 0; i < a.length; i++) p.array[i] = a[i] + (b[i] - a[i]) * smile + (c[i] - a[i]) * wince;
+      p.needsUpdate = true;
+    }
+    for (const o of face.brows) { for (let i = 0; i < o.base.length; i++) o.p.array[i] = o.base[i] + (o.smile[i] - o.base[i]) * smile + (o.wince[i] - o.base[i]) * wince; o.p.needsUpdate = true; }
+    for (const o of face.eyes) { const k = 1 - wince * 0.45 - smile * 0.08; for (let i = 2; i < o.base.length; i += 3) o.p.array[i] = o.mid + (o.base[i] - o.mid) * k; o.p.needsUpdate = true; }
   }
 
   /* ---------- cast on the LEFT forearm ----------
@@ -619,9 +846,10 @@ window.MedBillScene3D = (() => {
     const up = V(0, 1, 0).addScaledVector(axis, -axis.y).normalize(), out = up.clone().cross(axis);
     const local = (p) => { const d = p.clone().sub(E); return V(d.dot(axis), d.dot(up), d.dot(out)); };
     const world = (v) => E.clone().addScaledVector(axis, v.x).addScaledVector(up, v.y).addScaledVector(out, v.z);
-    let cloth;
+    let cloth, skin;
     person.traverse((o) => {
       if (!o.isSkinnedMesh) return;
+      const whole = o.geometry.clone(); let changed = false;
       const p = o.geometry.attributes.position, back = o.matrixWorld.clone().invert(), at = [];
       const put = (i, v) => { v.applyMatrix4(back); p.setXYZ(i, v.x, v.y, v.z); };
       if (o.material.name === 'Purple') { // drop the sleeve under the cast, tuck its last ring inside
@@ -631,13 +859,15 @@ window.MedBillScene3D = (() => {
         cloth = o.material; const keep = [];
         for (let i = 0; i < p.count; i += 3) if (!(hidden(at[i]) && hidden(at[i + 1]) && hidden(at[i + 2]))) keep.push(i, i + 1, i + 2);
         for (const i of keep) if (hidden(at[i])) put(i, world(V(CAST.start + 0.012, at[i].y * 0.72, at[i].z * 0.72)));
-        o.geometry.setIndex(keep);
+        o.geometry.setIndex(keep); changed = true;
       } else if (o.material.name.startsWith('Skin')) { // slim the wrist so it stays inside
         for (let i = 0; i < p.count; i++) {
           const v = local(o.localToWorld(o.getVertexPosition(i, V())));
-          if (v.x > 0.2 && v.x < 0.318 && Math.hypot(v.y, v.z) < 0.1) put(i, world(V(v.x, v.y * 0.7, v.z * 0.7)));
+          if (v.x > 0.2 && v.x < 0.318 && Math.hypot(v.y, v.z) < 0.1) { put(i, world(V(v.x, v.y * 0.7, v.z * 0.7))); changed = true; }
         }
+        if (changed) skin = o.material;
       }
+      if (changed) sleeves.push({ mesh: o, whole, cut: o.geometry }); // both versions are kept, the story picks one
     });
     const skeleton = new THREE.Skeleton(['LowerArm.L', 'Hand.L', 'Thumb2.L'].map((n) => bones[n]));
     function tube(rings, around, point, weight, tint, material) {
@@ -654,7 +884,8 @@ window.MedBillScene3D = (() => {
       g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(sw, 4));
       g.setIndex(idx); g.computeVertexNormals();
       const m = new THREE.SkinnedMesh(g, material); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; m.name = 'cast';
-      front.add(m); m.updateMatrixWorld(true); m.bind(skeleton);
+      front.add(m); m.updateMatrixWorld(true); m.bind(skeleton); castParts.push(m);
+      return m;
     }
     /* hard shell: the wound casting tape shows only as faint ridges */
     const PITCH = 0.027, turnAt = (s, a) => (((s / PITCH + a) % 1) + 1) % 1;
@@ -697,6 +928,21 @@ window.MedBillScene3D = (() => {
       const r = 0.002 + Math.sin(q) * 0.005 + fold;
       return V(CAST.start - 0.002 - Math.cos(q) * 0.0115 + fold * 1.5, cy + Math.sin(t) * (ry + r), cz + Math.cos(t) * (rz + r));
     }, () => [1, 0, 0], () => [1, 1, 1], fabric);
+    /* the bare forearm, seen in the ER before the splint is wrapped on */
+    const bareSkin = skin.clone(); bareSkin.vertexColors = true;
+    bareArm = tube(24, 32, (i, a) => {
+      const s = mix(0.045, 0.292, i / 23), t = a * Math.PI * 2, [, cy, cz, ry, rz] = outline(s), slim = mix(0.8, 0.74, smooth(s, 0.05, 0.2));
+      return V(s, cy + Math.sin(t) * ry * slim, cz + Math.cos(t) * rz * slim);
+    }, (v) => { const k = smooth(v.x, 0.235, 0.29); return [1 - k, k, 0]; }, () => [1, 1, 1], bareSkin);
+    castParts.pop();
+  }
+  const sleeves = [], castParts = []; let bareArm;
+  /* castParts: shell, thumb, padding at the elbow, padding at the hand, rolled sleeve. k (0..1) winds the splint on from the elbow */
+  function wrapCast(k) {
+    const [shell, thumb, near, far, cuff] = castParts, on = (m, v) => { m.visible = v; };
+    const part = (m, a, b) => { const v = THREE.MathUtils.clamp((k - a) / (b - a), 0, 1), n = m.geometry.index.count; m.geometry.setDrawRange(0, v >= 1 ? Infinity : Math.floor(n * v / 6) * 6); on(m, v > 0); };
+    part(shell, 0.04, 0.8); part(thumb, 0.74, 0.96); on(near, k > 0.02); on(far, k >= 0.8); on(cuff, true);
+    bareArm.visible = k < 0.98;
   }
 
   /* ---------- sling ----------
@@ -739,7 +985,7 @@ window.MedBillScene3D = (() => {
 
   const POUCH = { from: -0.07, to: 0.302 };
   function addSling() {
-    const sling = new THREE.Group(); sling.name = 'sling'; front.add(sling);
+    const sling = new THREE.Group(); sling.name = 'sling'; front.add(sling); slingGroup = sling;
     const torso = bodySurface(/^(LowerArm|UpperArm|Hand|Index|Middle|Ring|Pinky|Thumb)/), leftHand = /^(LowerArmL|HandL|(Index|Middle|Ring|Pinky|Thumb)\dL)/, all = bodySurface(leftHand, undefined, true), hoodie = bodySurface(leftHand, /^Purple/, true), skin = bodySurface(leftHand, /^Skin/);
     const E = pos('LowerArm.L'), a = pos('Hand.L').sub(E).normalize(), u = UP.clone().addScaledVector(a, -a.y).normalize(), f = a.clone().cross(u); if (f.dot(FWD) < 0) f.negate();
     const at = (s, ff, uu) => E.clone().addScaledVector(a, s).addScaledVector(f, ff).addScaledVector(u, uu);
@@ -861,11 +1107,28 @@ window.MedBillScene3D = (() => {
     };
   }
 
+  /* ---------- the story: which set is on and how far each small animation has come ----------
+     set: 0 home before the fall (no cast), 1 the ER (splint, no sling), 2 home after it (cast in the sling, papers on the desk).
+     hurt, smile, wince, splint and up run from 0 to 1. Everything is a plain function of these, so it can run backwards. */
+  const story = { set: 2, hurt: 0, smile: 0, wince: 0, splint: 1, up: 0 };
+  let dressed = -1;
+  function dress() { // swap sets. The page hides this behind a dip to dark
+    if (dressed === story.set) return;
+    dressed = story.set;
+    const inER = dressed === 1, after = dressed === 2;
+    home.visible = !inER; er.visible = inER; papers.visible = after; sitterPen.visible = after; slingGroup.visible = after;
+    for (const o of face.eyes) o.mat.roughness = inER ? 0.95 : 0.35; // no window glint in the eyes under the clinic lamps
+    front.environment = inER ? coolMap : envMap; setMood(inER ? 1 : 0);
+    for (const s of sleeves) s.mesh.geometry = dressed === 0 ? s.whole : s.cut;
+    if (dressed === 0) { for (const m of castParts) m.visible = false; bareArm.visible = false; } else wrapCast(1);
+  }
+
   /* ---------- beats ---------- */
   const KEYS = ['px', 'py', 'pz', 'tx', 'ty', 'tz', 'span', 'look', 'lean', 'side', 'tilt', 'phone', 'blur'];
   const view = (px, py, pz, tx, ty, tz, span) => ({ px, py, pz, tx, ty, tz, span });
-  /* opening view, used only while the story says the hero is on screen (lens.open, 1 at the top, 0 once the first beat starts) */
-  const OPEN = { tall: view(0.08, 2.62, 2.35, -0.03, 1.16, 0.5), wide: view(0.08, 2.42, 2.35, -0.02, 1.18, 0.48) };
+  /* the shots without a paper to read: face on for the opening, and the exam bed */
+  const FACE = { tall: view(0.12, 1.6, 3.1, 0.0, 1.5, 0.16), wide: view(0.12, 1.6, 3.1, 0.0, 1.5, 0.16) };
+  const CLINIC = { tall: view(-0.02, 1.62, 3.4, -0.09, 1.38, 0.1), wide: view(0.1, 1.62, 3.3, -0.05, 1.38, 0.1) };
   const BEATS = [ // span is the height in metres seen at the target
     { tall: view(0.13, 1.95, 3.6, 0.072, 1.41, 0.1, 2.52), wide: view(0.12, 1.8, 3.2, 0.02, 1.45, 0.1, 1.5), look: 0.55, lean: 0, side: 0, tilt: 0.02, phone: 0, blur: 0.8 },
     { tall: view(0.14, 1.82, 2.2, -0.015, 1.32, 0.25, 1.44), wide: view(0.3, 1.72, 2.0, 0.06, 1.36, 0.2, 0.95), look: 1, lean: 0.75, side: -0.05, tilt: 0.04, phone: 0, blur: 1.3 },
@@ -892,7 +1155,9 @@ window.MedBillScene3D = (() => {
       blur: new THREE.ShaderMaterial({ ...base, toneMapped: false, uniforms: { map: { value: null }, step: { value: new THREE.Vector2() } }, fragmentShader: `
         uniform sampler2D map; uniform vec2 step; varying vec2 vUv;
         void main(){ vec3 c = vec3(0.0); float t = 0.0;
-          for (int i = -6; i <= 6; i++) { float x = float(i), w = exp(-x * x / 14.0); c += texture2D(map, vUv + step * x).rgb * w; t += w; }
+          for (int i = -6; i <= 6; i++) { float x = float(i), w = exp(-x * x / 14.0); vec3 s = texture2D(map, vUv + step * x).rgb;
+            if (any(isnan(s))) s = vec3(0.0); // one broken or endlessly bright pixel must not become a white square
+            c += min(s, vec3(8.0)) * w; t += w; }
           gl_FragColor = vec4(c / t, 1.0); }` }),
       show: new THREE.ShaderMaterial({ ...base, uniforms: { map: { value: null } }, fragmentShader: `
         uniform sampler2D map; varying vec2 vUv;
@@ -908,12 +1173,9 @@ window.MedBillScene3D = (() => {
   function draw() {
     const s = state;
     let px = s.px, py = s.py, pz = s.pz, tx = s.tx, ty = s.ty, tz = s.tz;
-    const open = lens && lens.open > 0 ? Math.min(1, lens.open) : 0; // missing or NaN means the normal beat camera
-    if (open) { // blend from the overhead opening view back to the beat camera as the hero scrolls away
-      const w = smooth(aspect, 0.55, 1.35), e = open * open * (3 - 2 * open);
-      const o = (n) => mix(OPEN.tall[n], OPEN.wide[n], w);
-      px = mix(px, o('px'), e); py = mix(py, o('py'), e); pz = mix(pz, o('pz'), e);
-      tx = mix(tx, o('tx'), e); ty = mix(ty, o('ty'), e); tz = mix(tz, o('tz'), e);
+    if (story.set < 2) {
+      const w = smooth(aspect, 0.55, 1.35), v = story.set ? CLINIC : FACE, o = (n) => mix(v.tall[n], v.wide[n], w);
+      [px, py, pz, tx, ty, tz] = ['px', 'py', 'pz', 'tx', 'ty', 'tz'].map(o);
     }
     camera.position.set(px, py, pz); camera.lookAt(tx, ty, tz);
     camera.fov = 2 * Math.atan(s.span / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
@@ -925,10 +1187,10 @@ window.MedBillScene3D = (() => {
       camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
     }
     /* nothing in the room moves, so its blurred picture is kept until the camera, the blur or the size changes */
-    const key = [...camera.matrixWorld.elements, ...camera.projectionMatrix.elements, s.blur, targets[0].width, targets[0].height].join();
+    const key = [story.set, ...camera.matrixWorld.elements, ...camera.projectionMatrix.elements, s.blur, targets[0].width, targets[0].height].join();
     if (key !== roomKey) {
       roomKey = key;
-      renderer.setRenderTarget(targets[0]); renderer.render(room, camera);
+      renderer.setRenderTarget(targets[0]); renderer.render(story.set === 1 ? erRoom : room, camera);
       const texel = s.blur * 0.00115;
       quad.blur.uniforms.step.value.set(texel / camera.aspect, 0); pass(quad.blur, targets[0], targets[1]);
       quad.blur.uniforms.step.value.set(0, texel); pass(quad.blur, targets[1], targets[2]);
@@ -951,7 +1213,14 @@ window.MedBillScene3D = (() => {
     damp(dt);
     if (!show) return;
     const i = idle(still ? 0 : t);
-    pose(state, i.breath, i.glance * (1 - state.phone) * 0.8, i.scribble);
+    dress();
+    if (story.set === 2) {
+      const up = story.up; // the last beat: the head comes up from the desk and the pen rests
+      if (up) i.scribble.multiplyScalar(1 - up);
+      pose(up ? { ...state, look: state.look - up * 0.2, side: state.side * (1 - up) } : state, i.breath, i.glance * (1 - state.phone) * 0.8 * (1 - up), i.scribble);
+    } else poseFree(state, i.breath);
+    if (story.set === 1) wrapCast(story.splint);
+    setFace(story.smile, story.wince);
     api._screen.emissiveIntensity = 0.4 + state.phone * 1.6;
     draw();
   }
@@ -964,6 +1233,7 @@ window.MedBillScene3D = (() => {
 
   api.setBeat = (i, p = 0, now = false) => { beat = Math.min(3, Math.max(0, i | 0)); progress = Math.min(1, Math.max(0, p)); if (now) snap(); };
   api.setLens = (l) => { lens = l; };
+  api.setStory = (o) => { for (const n in story) if (o[n] !== undefined) story[n] = o[n]; };
   api.snap = snap;
   api.pause = () => { running = false; };
   api.play = () => { running = true; last = null; };
@@ -996,6 +1266,7 @@ window.MedBillScene3D = (() => {
       if (name !== 'Eye') o.geometry = soften(o.geometry, name === 'Hair' ? 0.6 : shin ? 3.2 : name === 'Purple' ? 1.5 : 1.05);
       m.metalness = 0; m.roughness = name === 'Eye' ? 0.35 : name.startsWith('Skin') ? 0.7 : 0.92; m.envMapIntensity = 0.4;
       if (name.startsWith('Skin')) m.color.multiply(new THREE.Color(1.1, 0.92, 0.88));
+      if (name === 'Eyebrows' || name === 'Eye') keepFace(o);
       if (name === 'Purple') m.color.set('#78392a');
       if (name === 'LightBlue') m.color.set('#3b4a5c');
       if (shin) { o.material = m.clone(); o.material.name = 'Trousers'; o.material.color.set('#3b4a5c'); o.material.roughness = 0.92; const p = o.geometry.attributes.position, n = o.geometry.attributes.normal; for (let i = 0; i < p.count; i++) p.setXYZ(i, p.getX(i) + n.getX(i) * 0.00013, p.getY(i) + n.getY(i) * 0.00013, p.getZ(i) + n.getZ(i) * 0.00013); }
@@ -1005,7 +1276,7 @@ window.MedBillScene3D = (() => {
       const b = bones[n], kid = b.children.find((c) => c.isBone), along = kid ? kid.getWorldPosition(V()).sub(pos(n)) : V(0, 1, 0);
       rest[n] = { local: b.quaternion.clone(), world: b.getWorldQuaternion(Q()), len: along.length(), dir: along.normalize() };
     }
-    addMouth(); addCast(); freezePose(); addSling();
+    addMouth(); addCast(); freezePose(); addSling(); solveArms();
   }
 
   api.init = (el, options = {}) => {
@@ -1017,12 +1288,13 @@ window.MedBillScene3D = (() => {
       renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95;
       renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       camera = new THREE.PerspectiveCamera(30, 1, 0.1, 20);
-      buildEnvironment(); buildRoom(); buildDesk(); buildBlur(); api.resize();
+      envMap = buildEnvironment(); coolMap = buildEnvironment(true); buildRoom(); buildDesk(); buildClinicRoom(); buildClinic(); buildBlur(); api.resize();
       canvas.addEventListener('webglcontextrestored', () => { roomKey = ''; });
     } catch (e) { fail(e); return; }
     new THREE_GLTF.GLTFLoader().load(options.glb, (gltf) => {
       try {
-        buildPerson(gltf); api.ready = true; snap(); if (options.manual) running = false; else frame(clock, 0);
+        buildPerson(gltf); api.ready = true; snap();
+        for (const set of [1, 2, 0]) { story.set = set; frame(0, 0); } // draw every set once now, so no scroll has to wait for one if (options.manual) running = false; else frame(clock, 0);
         if (window.ResizeObserver) new ResizeObserver(() => api.resize()).observe(canvas); else addEventListener('resize', api.resize);
         if (!options.manual) requestAnimationFrame(loop);
         if (options.onready) options.onready();

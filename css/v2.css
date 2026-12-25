@@ -12,7 +12,7 @@
   --display: "Bricolage", "Trebuchet MS", sans-serif;
   --body: "Instrument", "Segoe UI", sans-serif;
   --mono: "Plex Mono", Consolas, monospace;
-  --rh: clamp(19px, 2.85svh, 26px); --row: 45px; --pw: min(calc(100vw - 28px), 400px);
+  --rh: clamp(19px, 2.85svh, 26px); --row: 45px; --say: 20px; --pw: min(calc(100vw - 28px), 400px);
 }
 * { box-sizing: border-box; }
 html { background: var(--ground); -webkit-text-size-adjust: 100%; }
@@ -31,19 +31,23 @@ p { text-wrap: pretty; }
 .stage.ready canvas { opacity: 1; }
 .cool { position: absolute; inset: 0; opacity: 0; background: linear-gradient(#25323f, #1a2029 60%, #14161a); mix-blend-mode: color; }
 .shade { position: absolute; inset: 0; background: linear-gradient(transparent var(--fade0, 40%), rgba(24,20,17,.93) var(--fade1, 62%), var(--ground)); }
+/* sets change behind this */
+.dip { position: absolute; inset: 0; opacity: 0; background: #0d0a08; }
 .stage::before { content: ""; position: absolute; inset: 0; z-index: 1; opacity: var(--side, 0); background: linear-gradient(var(--ground) 26%, rgba(24,20,17,.82) 36%, transparent 50%); }
 .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* phones: story.js stands the desk on the bottom edge and gives it the height of the paper on it */
 .desk { position: absolute; z-index: 2; left: 50%; top: 0; width: var(--pw); margin-left: calc(var(--pw) / -2); transform-origin: 50% 0; }
 
-/* the one-line strip on the top edge of the paper */
-.strip { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; padding: 10px 14px 12px 16px; color: var(--cream); background: #1b1512; border-radius: 12px 12px 0 0; box-shadow: 0 0 0 1px rgba(246,241,230,.14); visibility: hidden; }
-.says { display: grid; align-items: center; }
-.says p { grid-area: 1 / 1; font: 750 26px/1.1 var(--display); letter-spacing: -.022em; text-wrap: balance; }
+/* the sentence strip on the top edge of the paper. Its height is always three lines, so the paper never jumps */
+.strip { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); padding: 9px 14px 11px 16px; color: var(--cream); background: #1b1512; border-radius: 12px 12px 0 0; box-shadow: 0 0 0 1px rgba(246,241,230,.14); visibility: hidden; }
+.strip.alone { border-radius: 12px; }
+.says { display: grid; grid-template-rows: 100%; align-items: center; height: calc(3 * 1.2 * var(--say)); margin-top: 6px; }
+/* the shortest sentence still takes two lines */
+.says p:nth-child(3) { max-width: 13.5em; }
+.says p { grid-area: 1 / 1; font: 650 var(--say)/1.2 var(--display); letter-spacing: -.012em; text-wrap: balance; }
 .dots { display: flex; gap: 6px; }
 .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(246,241,230,.28); }
 .dots .on { background: var(--amber); }
-.strip .dots { flex-direction: column; gap: 5px; }
 
 /* short labels that point at one fact on a paper */
 .tag { display: inline-block; padding: 2px 9px 3px; border-radius: 5px; font: 700 12px/15px var(--body); letter-spacing: 0; white-space: nowrap; color: #3b2706; background: var(--amber); }
@@ -106,7 +110,6 @@ p { text-wrap: pretty; }
 .bal.is-ok b { color: var(--emerald); }
 .fold { overflow: hidden; }
 .after { display: flex; align-items: center; justify-content: space-between; height: 38px; padding: 0 31px 2px 16px; box-shadow: inset 5px 0 0 var(--crimson); background: rgba(120,95,60,.06); }
-#saveFold .after { justify-content: flex-start; gap: 9px; box-shadow: inset 5px 0 0 var(--emerald); font: 500 14px/1.2 var(--body); }
 .after .tag { font-size: 13.5px; line-height: 18px; }
 .after b { font-size: 21px; font-weight: 600; line-height: 1; color: var(--emerald); font-variant-numeric: tabular-nums; }
 
@@ -128,6 +131,29 @@ p { text-wrap: pretty; }
 .sums, .foot { overflow: hidden; }
 .nb { white-space: nowrap; }
 .foot { display: flex; justify-content: space-between; gap: 10px; padding: 5px 16px 6px; font: 400 11.5px/1.4 var(--body); color: var(--ink2); border-top: 1px solid var(--rule); }
+
+/* page one of the bill: totals only, over the rows */
+.cover { position: absolute; left: 0; right: 0; z-index: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 31px 0 16px; background: linear-gradient(100deg, #faf6ed, var(--paper) 45%, #ece4d4); }
+.cover .t { font: 700 19px/1.25 var(--display); letter-spacing: -.01em; }
+.cover .w { color: var(--ink2); }
+.cover dl { margin-top: 12px; }
+.cover dl div { display: flex; justify-content: space-between; align-items: baseline; padding: 11px 0; border-top: 1px solid var(--rule); font-size: 14px; }
+.cover dd { font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* last beat: four small bills */
+.fan { position: absolute; left: 0; top: 0; width: 100%; padding: 14px 2px 0; visibility: hidden; }
+.hand { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.mini { display: flex; flex-direction: column; min-width: 0; min-height: 104px; padding: 0 12px 9px; border: 0; border-radius: 2px; color: var(--ink); background: linear-gradient(100deg, #faf6ed, var(--paper) 45%, #ece4d4); box-shadow: 0 12px 26px -8px rgba(0,0,0,.7), 0 2px 6px rgba(0,0,0,.3); font: 400 13px/1.3 var(--body); text-align: left; cursor: pointer; touch-action: manipulation; }
+.mini i { margin: 0 -12px 7px; padding: 2px 0; font: 600 10.5px/1.3 var(--body); text-align: center; color: #5a3a08; background: #f3ddb0; }
+.mini b { font: 700 16px/1.15 var(--display); letter-spacing: -.01em; }
+.mini > span { color: var(--ink2); }
+.mini em { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-top: auto; padding-top: 6px; font: 600 13.5px/1.3 var(--mono); }
+.mini em span { font: 500 12px/1.3 var(--body); color: var(--ink2); }
+.mini:hover { background: #fffdf8; }
+.next { display: flex; justify-content: space-between; gap: 8px 16px; margin-top: 10px; }
+.next > * { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--cream); font: 600 14.5px/1.2 var(--body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; touch-action: manipulation; }
+.next button { color: var(--soft); font-weight: 500; }
+#leaderboard { scroll-margin-top: 24px; }
 
 /* slips that slide over the bill */
 .slip { position: absolute; left: 14px; right: 14px; top: calc(var(--rh) * .9); padding: 11px 14px 12px; background: #fffdf8; color: var(--ink); font-size: 13px; line-height: 1.35; border-radius: 3px; box-shadow: 0 0 0 1px rgba(60,45,30,.14), 0 22px 44px -10px rgba(20,12,6,.6); visibility: hidden; }
@@ -294,24 +320,23 @@ h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px);
 
 /* very short phones */
 @media (max-width: 899px) and (max-height: 600px) {
-  :root { --row: 44px; }
+  :root { --row: 44px; --say: 19px; }
   .strip { padding: 7px 12px 8px 14px; }
-  .says p { font-size: 22px; }
-  .strip .dots { gap: 3px; } .strip .dots i { width: 5px; height: 5px; }
   .slip { padding: 8px 12px 10px; font-size: 12.5px; }
   .eob { padding-bottom: 17px; }
   .slip header { margin-bottom: 5px; padding-bottom: 4px; }
 }
 @media (max-width: 379px) {
   .paper { font-size: 12px; }
-  .says p { font-size: 24px; }
+  :root { --say: 19px; }
   .pick { gap: 5px; } .models { padding-left: 8px; padding-right: 8px; }
   .pick button { padding: 6px 5px 7px; font-size: 11px; }
   .pick b { font-size: 12px; }
   .go2 > * { font-size: 14px; padding: 4px 6px; }
 }
-@media (max-width: 379px) and (max-height: 600px) { .says p { font-size: 22px; } }
+@media (max-width: 374px) { :root { --say: 18px; } } /* keeps the longest sentence to three lines */
 @media (max-width: 359px) {
+  :root { --say: 15.5px; }
   #hint { top: 4px; translate: none; padding: 1px 6px 2px; font-size: 11px; }
   #codeTag { left: 0; right: 0; top: auto; bottom: -1px; text-align: center; }
   .visit .who { padding-bottom: 26px; } .visit .tag { top: auto; left: 16px; right: auto; translate: 0 -23px; }
@@ -327,10 +352,13 @@ h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px);
   :root { --top: max(72px, 13svh); --rh: clamp(26px, 4.3svh, 38px); --row: 50px; --pw: clamp(400px, 34vw, 460px); }
   .stage::before { background: linear-gradient(90deg, rgba(24,20,17,.92) 30%, rgba(24,20,17,.6) 46%, transparent 62%); }
   .strip, #hint { display: none; }
+  .cover { padding: 0 39px 0 24px; } .cover .t { font-size: 24px; } .cover dl div { padding: 14px 0; font-size: 16px; } .cover dd { font-size: 20px; }
+  .fan { padding: 0; } .hand { gap: 20px; } .mini { min-height: 158px; padding: 0 16px 13px; font-size: 14.5px; } .mini i { margin: 0 -16px 12px; font-size: 12px; } .mini b { font-size: 20px; } .mini em { font-size: 16px; }
+  .next { margin-top: 22px; padding: 4px 14px; background: #1b1512; border-radius: 10px; }
   .desk { top: var(--top); left: auto; right: max(48px, calc(50vw - 590px)); margin: 0; }
   .paper { font-size: 14.5px; }
   .paper header span { font-size: 13px; }
-  .paper header, .paper.flat header, .row, .bal, .help, .foot, .after, #saveFold .after, .visit .who, .visit ul { padding-left: 24px; padding-right: 22px; }
+  .paper header, .paper.flat header, .row, .bal, .help, .foot, .after, .visit .who, .visit ul { padding-left: 24px; padding-right: 22px; }
   .row { grid-template-columns: 38px 1fr auto 8px; } .row + .row::after { left: 24px; right: 22px; }
   .row .d small, .sums { font-size: 13px; } .sums { padding: 7px 39px 7px 24px; }
   .badge { font-size: 13px; line-height: 17px; padding-left: 10px; padding-right: 10px; } .help { height: 54px; font-size: 14px; }
@@ -355,8 +383,8 @@ h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px);
   .cue { margin-top: 34px; }
   .cue p { font-size: 16px; } .cue small { font-size: 14px; }
   .beat { display: flex; flex-direction: column; justify-content: flex-end; padding: 0 max(48px, calc(50vw - 590px)) 14svh; }
-  .card { position: sticky; top: auto; left: auto; bottom: 14svh; width: 372px; height: auto; clip-path: none; overflow: visible; padding: 20px 24px 24px; background: #1b1512; border: 1px solid rgba(246,241,230,.13); border-radius: 12px; }
-  .card h2 { margin-top: 12px; font-size: 32px; font-weight: 700; line-height: 1.1; color: var(--cream); }
+  .card { position: sticky; top: auto; left: auto; bottom: 14svh; width: 460px; height: auto; clip-path: none; overflow: visible; padding: 20px 24px 24px; background: #1b1512; border: 1px solid rgba(246,241,230,.13); border-radius: 12px; }
+  .card h2 { margin-top: 12px; font-size: 25px; font-weight: 650; line-height: 1.18; color: var(--cream); }
   .card .dots i { width: 7px; height: 7px; }
   .bench { padding: 120px 0 100px; }
   .sources dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }

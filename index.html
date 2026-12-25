@@ -24,13 +24,14 @@
 
   <!-- pinned stage: 3D scene and the paper bill -->
   <div class="stage" id="stage">
-    <canvas id="scene" role="img" aria-label="A person with a left forearm cast in a sling sits at a desk at home reading a hospital bill."></canvas>
+    <canvas id="scene" role="img" aria-label="Avery, an animated patient, smiles at home, hurts his left wrist, gets a splint in the ER, and then goes over the hospital bill at his desk."></canvas>
     <div class="cool" id="cool" aria-hidden="true"></div>
     <div class="shade" aria-hidden="true"></div>
+    <div class="dip" id="dip" aria-hidden="true"></div>
 
     <div class="desk" id="desk">
       <!-- phones: one line per beat, attached to the top edge of the paper. Screen readers get the same lines from the beats below. -->
-      <div class="strip" id="strip" aria-hidden="true"><div class="says"></div><div class="dots"></div></div>
+      <div class="strip" id="strip" aria-hidden="true"><div class="dots"></div><div class="says"></div></div>
 
       <section class="paper visit" id="visit" aria-label="Avery's visit notes">
         <header><b>Visit notes</b><span>10/11/2026</span></header>
@@ -75,6 +76,11 @@
         </div>
       </section>
 
+      <section class="fan" id="fan" aria-label="Four more sample bills">
+        <div class="hand"></div>
+        <p class="next"><a href="#leaderboard">See how the models scored</a><button type="button" data-doc="script" aria-haspopup="dialog">How to dispute a bill</button></p>
+      </section>
+
       <svg class="join" id="join" aria-hidden="true"><path pathLength="1"/><circle r="4"/><circle r="4"/></svg>
     </div>
   </div>
@@ -88,51 +94,59 @@
       <div class="cue" id="cue"><p>Scroll to follow one bill <span aria-hidden="true">↓</span></p><small>The patient and bill are synthetic.</small></div>
     </header>
 
-    <article class="beat" data-len="1.25">
+    <article class="beat" data-len="2.3">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>A fall, then the closest ER.</h2>
-        <p class="sr">Step 1 of 6. Avery fell on porch steps and hurt their left wrist. The closest ER was Cumberland Medical Center in Crossville, Tennessee. Avery got X-rays, pain medicine by IV, and a splint. Write down each test, drug, and treatment right away.</p>
-      </div>
-    </article>
-
-    <article class="beat" data-len="1.8">
-      <div class="card">
-        <p class="dots" aria-hidden="true"></p>
-        <h2>The bill says Avery owes $1,416.25.</h2>
-        <p class="sr">Step 2 of 6. The hospital charged $1,998.61 and the insurer paid $582.36. Every row on the bill opens an explanation. OK means fine. Issue means ask. The X-ray has no code on the bill, so ask for it.</p>
+        <h2>Meet Avery, who has health insurance and recently hurt his wrist.</h2>
+        <p class="sr">Step 1 of 7. Avery fell on his porch steps and hurt his left wrist. He holds it against his chest.</p>
       </div>
     </article>
 
     <article class="beat" data-len="1.9">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>Two papers match. Both can be wrong.</h2>
-        <p class="sr">Step 3 of 6. The insurer statement also says $1,416.25. Both papers treated this emergency as regular out-of-network care.</p>
+        <h2>So he went to the ER, where they did an <span class="nb">X-ray</span> and put on a splint.</h2>
+        <p class="sr">Step 2 of 7. The closest ER was Cumberland Medical Center in Crossville, Tennessee. He got X-rays, pain medicine by IV, and a splint. He wrote down each test, drug, and treatment right away.</p>
       </div>
     </article>
 
-    <article class="beat" data-len="1.9">
+    <article class="beat" data-len="1.6">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>The law limits Avery's share to $349.42.</h2>
-        <p class="sr">Step 4 of 6. An out-of-network ER can bill only the in-network share for emergency care. The deductible was met, so that is 30% of $1,164.74, or $349.42. The bill asks for $1,066.83 more. 45 CFR 149.410 limits what the hospital can bill. 45 CFR 149.110 sets what the plan must cover.</p>
+        <h2>Then he got a bill for over <span class="nb">$1,400.</span></h2>
+        <p class="sr">Step 3 of 7. The balance due is $1,416.25. The hospital charged $1,998.61 and his insurer paid $582.36. This first page shows totals only.</p>
       </div>
     </article>
 
-    <article class="beat" data-len="2.3" id="beat5">
+    <article class="beat" data-len="2.7">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>Large models caught it. Two small ones missed.</h2>
-        <p class="sr">Step 5 of 6. This bill has one scored trap. All three large models caught it, with or without tools. The two small models shown here missed it. Choose a model on the bill to see its saved result.</p>
+        <h2>He asked for the itemized bill and saw his insurer treated the visit as <span class="nb">out-of-network.</span></h2>
+        <p class="sr">Step 4 of 7. Every row on the itemized bill opens an explanation. OK means fine. Issue means ask. The X-ray has no code on the bill, so he should ask for it. The insurer statement says out-of-network and also shows $1,416.25.</p>
+      </div>
+    </article>
+
+    <article class="beat" data-len="2.9">
+      <div class="card">
+        <p class="dots" aria-hidden="true"></p>
+        <h2>By law, he can only be charged his <span class="nb">in-network</span> share for emergency care, which is <span class="nb">$349.42.</span></h2>
+        <p class="sr">Step 5 of 7. His deductible was met, so his share is 30% of $1,164.74, or $349.42. The bill asks for $1,066.83 more. 45 CFR 149.410 limits what the hospital can bill. 45 CFR 149.110 sets what the plan must cover. To dispute it, he can call the insurer, write to the hospital, and call the CMS No Surprises Help Desk at 1-800-985-3059 if either refuses.</p>
+      </div>
+    </article>
+
+    <article class="beat" data-len="2.2">
+      <div class="card">
+        <p class="dots" aria-hidden="true"></p>
+        <h2>I want to test if AI can spot mistakes like this.</h2>
+        <p class="sr">Step 6 of 7. This bill has one scored trap. Claude Opus 5.6 caught it and said he owes $349.42. Ministral 3B missed it and said $0.00. Gemma 3 12B missed it and said $1,416.25. Choose a model on the bill to see its saved result.</p>
       </div>
     </article>
 
     <article class="beat" data-len="2.1">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>Dispute the bill. Ask for $349.42.</h2>
-        <p class="sr">Step 6 of 6. The corrected balance is $349.42, which is $1,066.83 less. Call the insurer, write to the hospital, and call the CMS No Surprises Help Desk if either refuses. The full script is on the bill.</p>
+        <h2>That is why I am releasing these synthetic bills to find out.</h2>
+        <p class="sr">Step 7 of 7. Four more sample bills cover unbundling, extreme markup, a unit limit, and nonprofit charity care. Choose one to open it below.</p>
       </div>
     </article>
   </div>
