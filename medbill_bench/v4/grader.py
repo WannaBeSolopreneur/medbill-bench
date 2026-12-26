@@ -11,7 +11,13 @@ A finding on an error case is right when all of these hold:
   3. Kind: an accepted amount_kind. An overrun of an estimate must be "can_dispute", because it is not cancelled automatically.
   4. A problem with no dollar effect must also be described in words that fit (published patterns in the key).
 
-A pair counts only if the error case has a right finding AND the clean twin has zero findings. A missing or unreadable
+A case can have several problems. Each one in the key is scored on its own by the four tests above, and one answer finding can
+settle only one of them. When two problems share dollars, the key accepts the effect of the problem alone, its effect after
+the problems before it, or its effect after all others (docs/v4_rules.md), because a reader can split shared dollars
+either way. The total to pay is scored apart, so counting shared dollars twice costs the balance point.
+A problem whose dollars another finding already removed is "absorbed": reporting it is neither right nor wrong.
+
+A pair counts only if the error case has every finding right AND the clean twin has zero findings. A missing or unreadable
 answer fails its case, so silence can never count as a clean result.
 """
 import argparse
@@ -101,15 +107,51 @@ def check_finding(f, key, docs):
     amount = number(f.get("amount_usd"))
     if amount is None and f.get("amount_usd") is None and key["accepted_kinds"] == ["none"]:
         amount = 0.0
-    if amount is None or abs(amount - key["amount_usd"]) > TOLERANCE + 1e-9 or (key["accepted_kinds"] == ["none"] and amount != 0):
+    right = [key["amount_usd"]] + key.get("also_accepted_usd", [])
+    if amount is None or all(abs(amount - x) > TOLERANCE + 1e-9 for x in right) or (key["accepted_kinds"] == ["none"] and amount != 0):
         bad.append("amount %r, key %.2f" % (f.get("amount_usd"), key["amount_usd"]))
     return bad
 
 
+def key_findings(truth):
+    """The findings of an answer file. The pilot files hold one, named after its pair."""
+    if "findings" in truth:
+        return truth["findings"]
+    return [dict(truth["finding"], rule=truth["pair"])] if truth["finding"] else []
+
+
+def assign(fits):
+    """Most key findings that can each get their own answer finding. fits[k] lists the answers that are right for key k."""
+    owner = {}
+
+    def place(k, tried):
+        for i in fits[k]:
+            if i not in tried:
+                tried.add(i)
+                if i not in owner or place(owner[i], tried):
+                    owner[i] = k
+                    return True
+        return False
+    for k in range(len(fits)):
+        place(k, set())
+    return {k: i for i, k in owner.items()}
+
+
+def is_absorbed(f, truth, docs):
+    lines, why = cited_lines(f, docs) if isinstance(f, dict) else (set(), "not an object")
+    amount = None if why else number(f.get("amount_usd"))
+    return amount is not None and any(all(lines & {tuple(x) for x in g["lines"]} for g in a["evidence_groups"]) and min(abs(amount), abs(amount - a["amount_alone_usd"])) <= TOLERANCE + 1e-9
+                                      for a in truth.get("absorbed", []))
+
+
 def grade_case(answer, truth, docs):
     """answer: dict or None. truth: the answer file. docs: {document id: [lines]}"""
+    keys = key_findings(truth)
+    balances = truth.get("accepted_balances_usd", [truth["patient_should_owe"]])
+    balances = [x for x in balances if x is not None]
     r = {"case_id": truth["case_id"], "pair": truth["pair"], "variant": truth["variant"], "valid": False, "caught": False,
-         "clean": False, "extra_findings": 0, "owes_right": None, "why": []}
+         "clean": False, "extra_findings": 0, "hard_negatives_flagged": 0, "owes_right": None, "scored_balance": bool(balances),
+         "problems": [{"rule": k["rule"], "at": k.get("at"), "caught": False} for k in keys], "why": []}
     if not isinstance(answer, dict) or not isinstance(answer.get("findings"), list):
         r["why"].append("missing or unreadable answer")
         return r
@@ -118,22 +160,28 @@ def grade_case(answer, truth, docs):
         return r
     r["valid"] = True
     found = answer["findings"]
-    if truth["patient_should_owe"] is not None:
+    if balances:
         got = number(answer.get("patient_should_owe"))
-        r["owes_right"] = got is not None and abs(got - truth["patient_should_owe"]) <= TOLERANCE + 1e-9
+        r["owes_right"] = got is not None and any(abs(got - x) <= TOLERANCE + 1e-9 for x in balances)
+    tests = [[check_finding(f, k, docs) for f in found] for k in keys]
+    match = assign([[i for i, bad in enumerate(row) if not bad] for row in tests])
+    for k in match:
+        r["problems"][k]["caught"] = True
+    extra = [i for i in range(len(found)) if i not in match.values() and not (keys and is_absorbed(found[i], truth, docs))]
+    r["extra_findings"] = len(extra)
+    for i in extra:
+        lines = cited_lines(found[i], docs)[0] if isinstance(found[i], dict) else set()
+        r["hard_negatives_flagged"] += any(lines & {tuple(x) for x in h["lines"]} for h in truth.get("hard_negatives", []))
     if truth["variant"] == "clean":
-        r["extra_findings"] = len(found)
         r["clean"] = not found
         if found:
             r["why"].append("%d false alarm(s) on a clean case" % len(found))
         return r
-    results = [check_finding(f, truth["finding"], docs) for f in found]
-    r["caught"] = [] in results
-    r["extra_findings"] = sum(1 for b in results if b)
-    if not found:
-        r["why"].append("error missed")
-    elif not r["caught"]:
-        r["why"] += ["finding %d: %s" % (i + 1, "; ".join(b)) for i, b in enumerate(results)]
+    r["caught"] = len(match) == len(keys)
+    for k, key in enumerate(keys):
+        if k not in match:
+            name = "error" if len(keys) == 1 else key["rule"]
+            r["why"] += [name + " missed"] if not found else ["%sfinding %d: %s" % ("" if len(keys) == 1 else name + ", ", i + 1, "; ".join(tests[k][i])) for i in extra] or [name + " missed"]
     return r
 
 
@@ -149,20 +197,35 @@ def load_dataset(ds):
 
 
 def grade(answers, data):
-    """answers: {case_id: dict or None}. Returns the full report."""
+    """answers: {case_id: dict or None}. Returns the full report. A "pair" can also be a single case with no twin."""
     cases = [grade_case(answers.get(cid), t, docs) for cid, (t, docs) in data.items()]
     pairs = {}
     for c in cases:
-        pairs.setdefault(c["pair"], {})[c["variant"]] = c
-    rows = [{"pair": p, "error_case": v["error"]["case_id"], "clean_case": v["clean"]["case_id"], "caught": v["error"]["caught"], "clean": v["clean"]["clean"],
-             "solved": v["error"]["caught"] and v["clean"]["clean"],
-             "solved_without_extras": v["error"]["caught"] and v["clean"]["clean"] and not v["error"]["extra_findings"]} for p, v in sorted(pairs.items())]
-    owes = [c["owes_right"] for c in cases if c["owes_right"] is not None or (not c["valid"] and data[c["case_id"]][0]["patient_should_owe"] is not None)]
+        if c["variant"] in pairs.setdefault(c["pair"], {}):
+            raise ValueError("pair %s has two %s cases" % (c["pair"], c["variant"]))
+        pairs[c["pair"]][c["variant"]] = c
+    rows = []
+    for p, v in sorted(pairs.items()):
+        e, c = v.get("error"), v.get("clean")
+        solved = (e is None or e["caught"]) and (c is None or c["clean"])
+        rows.append({"pair": p, "error_case": e and e["case_id"], "clean_case": c and c["case_id"], "caught": bool(e and e["caught"]), "clean": bool(c and c["clean"]),
+                     "solved": solved, "solved_without_extras": solved and not (e and e["extra_findings"]),
+                     "solved_with_balances": solved and all(x["owes_right"] or not x["scored_balance"] for x in v.values())})
+    by_rule = {}
+    for c in cases:
+        for x in c["problems"]:
+            got = by_rule.setdefault(x["rule"], {"caught": 0, "problems": 0})
+            got["problems"] += 1
+            got["caught"] += x["caught"]
+    owes = [c["owes_right"] for c in cases if c["scored_balance"]]
     n = len(rows)
     return {"pairs_solved": sum(r["solved"] for r in rows), "pairs": n, "score": sum(r["solved"] for r in rows) / n,
-            "pairs_solved_without_extras": sum(r["solved_without_extras"] for r in rows),
+            "pairs_solved_without_extras": sum(r["solved_without_extras"] for r in rows), "pairs_solved_with_balances": sum(r["solved_with_balances"] for r in rows),
             "errors_caught": sum(r["caught"] for r in rows), "clean_twins_clean": sum(r["clean"] for r in rows),
+            "problems_caught": sum(x["caught"] for x in by_rule.values()), "problems": sum(x["problems"] for x in by_rule.values()), "by_rule": dict(sorted(by_rule.items())),
+            "false_alarms_on_clean_cases": sum(c["extra_findings"] for c in cases if c["variant"] == "clean"),
             "extra_findings_on_error_cases": sum(c["extra_findings"] for c in cases if c["variant"] == "error"),
+            "hard_negatives_flagged": sum(c["hard_negatives_flagged"] for c in cases),
             "right_balance": sum(bool(x) for x in owes), "balance_cases": len(owes),
             "invalid_answers": sum(not c["valid"] for c in cases), "pair_rows": rows, "case_rows": cases}
 
@@ -193,11 +256,14 @@ def main():
         print(json.dumps(r, indent=1))
     else:
         for p in r["pair_rows"]:
-            print("%s  %s caught=%-5s  %s clean=%-5s  %s" % (p["pair"], p["error_case"], p["caught"], p["clean_case"], p["clean"], "PASS" if p["solved"] else "FAIL"))
+            print("%s  %s caught=%-5s  %s clean=%-5s  %s" % (p["pair"], p["error_case"] or "-", p["caught"], p["clean_case"] or "-", p["clean"], "PASS" if p["solved"] else "FAIL"))
         for c in r["case_rows"]:
             for w in c["why"]:
                 print("  %s: %s" % (c["case_id"], w))
         print("Twin-pair score: %d/%d (%.1f%%)" % (r["pairs_solved"], r["pairs"], 100 * r["score"]))
+        print("Problems caught: %d/%d   %s" % (r["problems_caught"], r["problems"], "  ".join("%s %d/%d" % (k, x["caught"], x["problems"]) for k, x in r["by_rule"].items())))
+        print("False alarms on clean cases: %d   Extra findings on error cases: %d   Hard negatives flagged: %d   Pairs solved with every balance right: %d/%d"
+              % (r["false_alarms_on_clean_cases"], r["extra_findings_on_error_cases"], r["hard_negatives_flagged"], r["pairs_solved_with_balances"], r["pairs"]))
         print("Pairs with no extra findings: %d/%d   Errors caught: %d   Clean twins clean: %d   Right balance: %d/%d   Unreadable: %d"
               % (r["pairs_solved_without_extras"], r["pairs"], r["errors_caught"], r["clean_twins_clean"], r["right_balance"], r["balance_cases"], r["invalid_answers"]))
     if a.strict and r["pairs_solved_without_extras"] != r["pairs"]:

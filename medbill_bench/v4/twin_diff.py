@@ -62,7 +62,7 @@ def compare(ds, p):
     fixed, broken = Facts(ex[0]), Facts(ex[1])
     for n in p["deciding_facts"]:
         fixed[n], broken[n] = clean[n], err[n]
-    if list(want) != [p["pair"]] or none:
+    if set(want) != set(p.get("rules", [p["pair"]])) or none:
         bad.append("rules give %s and %s" % (want, none))
     if rules.findings(fixed):
         bad.append("the error remains when only the deciding fact is corrected")

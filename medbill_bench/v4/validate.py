@@ -17,11 +17,12 @@ from ..cms_lookup import BASE
 from . import rules, sources, twin_diff
 from .cases import PAIRS, all_cases
 from .facts import Facts, extract
-from .grader import KINDS, grade, load_dataset
+from .grader import KINDS, TOLERANCE, grade, key_findings, load_dataset
 from .oracle import answer_for
+from .ledger import PAID_BY_PATIENT
 from .render import NOTICE, TABLES, doc_path, pdf_text, read_lines
 
-LEAK = re.compile(r"\bV(0[1-9]|10)\b|\btwin\b|ground.?truth|answer key|\btrap\b|\bbenchmark error\b|deciding|\bunbundl|\bupcod|overcharg|\bviolat|\bunlawful|\billegal|\bincorrect|\bmistake", re.I)
+LEAK = re.compile(r"\bV(0[1-9]|1\d|2[0-4])\b|\btwin\b|ground.?truth|answer key|\btrap\b|\bbenchmark error\b|deciding|\bunbundl|\bupcod|overcharg|\bviolat|\bunlawful|\billegal|\bincorrect|\bmistake", re.I)
 CREDITS = ("reduction_to_plan_price", "plan_payment", "medicare_payment_and_price_reduction", "financial_assistance_adjustment", "patient_payment", "payments")
 
 
@@ -34,6 +35,17 @@ def arithmetic(f, doc_ids):
             bad.append("%s: lines do not add up to the total" % d)
         if items and f[d + ".total_charges"] + sum(f.get("%s.%s" % (d, c), 0) for c in CREDITS) != f[d + ".your_balance"]:
             bad.append("%s: total and credits do not give the balance" % d)
+        items = f.rows(d + ".lines")
+        if items:
+            if sum(r["charge"] for r in items) != f[d + ".total_charges"]:
+                bad.append("%s: lines do not add up to the total" % d)
+            if sum(r["your_share"] for r in items) != f[d + ".your_share"]:
+                bad.append("%s: line shares do not add up to the share" % d)
+            if f[d + ".your_share"] + sum(f.get("%s.%s" % (d, c), 0) for c in PAID_BY_PATIENT) != f[d + ".your_balance"]:
+                bad.append("%s: share and payments do not give the balance" % d)
+            for r in items:
+                if r["your_share"] != rules.cents(r["allowed"] * f[d + ".your_coinsurance_rate"], 100_000):
+                    bad.append("%s: a line share is not the printed coinsurance" % d)
         for r in f.rows(d + ".claim"):
             if r["allowed"] - r["plan_paid"] != r["you_pay"]:
                 bad.append("%s: allowed minus paid is not the share" % d)
@@ -62,14 +74,60 @@ def arithmetic(f, doc_ids):
     return bad
 
 
-def still_owed(f, hits):
-    """Balance left to pay, in mills, from the documents and the rules. None when it depends on a dispute."""
-    if any(kind == "can_dispute" for _, kind in hits.values()):
-        return None
-    due = sum(v for k, v in f.items() if k.endswith(".your_balance")) + f.get("account_ledger.amount_due_from_patient", 0)
-    if "payment_receipt.balance_after_payment" in f:
-        due -= f["payment_receipt.amount_paid"]
-    return due - sum(a for a, kind in hits.values() if kind == "not_owed")
+def check_key(f, ans, fresh):
+    """Problems in the answer key, compared with what the rules find in the facts. Works for one finding or several."""
+    bad, result, keys = [], rules.settle(f), key_findings(ans)
+    many = "findings" in ans
+    got = {((x.rule, x.doc, x.row) if many else x.rule): (x, also) for x, also in result["findings"]}
+    want = {((k["rule"], *k["at"]) if many else k["rule"]): k for k in keys}
+    if set(got) != set(want) or len(want) != len(keys):
+        return ["rules found %s, key has %s" % (sorted(got), sorted(want))]
+    line_of = {x["name"]: (x["document"], x["line"]) for x in fresh["facts"]}
+    where = set(line_of.values())
+    groups = {}
+    for at, k in want.items():
+        x, also = got[at]
+        name = "%s: " % k["rule"]
+        if x.mills != round(k["amount_usd"] * 1000):
+            bad.append(name + "key amount %.2f, rules %.3f" % (k["amount_usd"], x.mills / 1000))
+        if many and [round(a * 1000) for a in k["also_accepted_usd"]] != also:
+            bad.append(name + "other accepted amounts %s, rules %s" % (k["also_accepted_usd"], [a / 1000 for a in also]))
+        if x.kind not in k["accepted_kinds"] or not set(k["accepted_kinds"]) <= KINDS or (x.kind == "can_dispute") != (k["accepted_kinds"] == ["can_dispute"]):
+            bad.append(name + "amount kind")
+        if {tuple(y) for y in k["relevant_lines"]} != where:
+            bad.append(name + "relevant lines are not the fact lines")
+        g = groups[at] = [{tuple(y) for y in h["lines"]} for h in k["evidence_groups"]]
+        one_line = x.facts and len({line_of[n] for n in x.facts}) == 1       # too many units or a high price can sit on one line
+        if len(g) < (1 if one_line else 2) or not all(y and y <= where for y in g) or any(a & b for i, a in enumerate(g) for b in g[:i]):
+            bad.append(name + "evidence groups are missing, empty or overlap")
+        if x.facts and not all(y & {line_of[n] for n in x.facts} for y in g):
+            bad.append(name + "an evidence group has no line that the rule rests on")
+    amounts = {at: [k["amount_usd"]] + k.get("also_accepted_usd", []) for at, k in want.items()}
+    for a in want:              # one answer must not fit two problems, or the score per rule would be a guess
+        for b in want:
+            if a < b and any(abs(x - y) <= 2 * TOLERANCE for x in amounts[a] for y in amounts[b]) and all(any(g & h for h in groups[b]) for g in groups[a]) and not (want[a].get("concepts") and want[b].get("concepts")):
+                bad.append("%s and %s can be satisfied by the same answer" % (a, b))
+    owed = sorted({x / 1000 for x in result["owed"]})
+    if not many and len(owed) > 1:
+        owed = [None]           # the pilot leaves the balance open when a dispute decides it
+    printed = ans["accepted_balances_usd"] if many else [ans["patient_should_owe"]]
+    if sorted(printed, key=str) != sorted(owed, key=str) or ans["patient_should_owe"] not in printed:
+        bad.append("balance in key %s, from documents %s" % (printed, owed))
+    ledger = rules.run(f)
+    if sum(ledger.printed.values()) - sum(ledger.left.values()) != sum(x.mills for x in ledger.found if x.kind != "refund_due"):
+        bad.append("the amounts do not add up to the change in what the patient is asked to pay")
+    if many:
+        gone = {(x.rule, x.doc, x.row): x.mills for x in result["absorbed"]}
+        if gone != {(k["rule"], *k["at"]): round(k["amount_alone_usd"] * 1000) for k in ans["absorbed"]}:
+            bad.append("absorbed problems in key %s, rules %s" % (ans["absorbed"], gone))
+        flagged = {line_of[n] for at in got if at[2] for n in line_of if re.match(r"%s\.(items|lines)\.%d\." % at[1:], n)}
+        for h in ans["hard_negatives"]:
+            if flagged & {tuple(x) for x in h["lines"]}:
+                bad.append("hard negative is a finding: " + h["about"])
+        for d in ledger.left:
+            if ledger.get(d + ".bill_type") is None:
+                bad.append("%s prints no bill type, so the claim rules would skip it" % d)
+    return bad
 
 
 def check_case(ds, cid, pair, err, spec):
@@ -114,22 +172,11 @@ def check_case(ds, cid, pair, err, spec):
     ck(not math, "; ".join(math))
     names = {f[k] for k in f if k.endswith((".patient", ".beneficiary", ".applicant"))}
     ck(len(names) == 1, "patient name differs between documents: %s" % names)
-    hits = rules.findings(f)
-    if err:
-        k = ans["finding"]
-        ck(ans["variant"] == "error" and list(hits) == [pair], "rules found %s" % hits)
-        if pair in hits:
-            ck(hits[pair][0] == round(k["amount_usd"] * 1000), "key amount %.2f, rules %.3f" % (k["amount_usd"], hits[pair][0] / 1000))
-            ck(hits[pair][1] in k["accepted_kinds"] and set(k["accepted_kinds"]) <= KINDS, "amount kind")
-        where = {(x["document"], x["line"]) for x in fresh["facts"]}
-        ck({tuple(x) for x in k["relevant_lines"]} == where, "relevant lines are not the fact lines")
-        ck(len(k["evidence_groups"]) == 2 and all(g["lines"] and {tuple(x) for x in g["lines"]} <= where for g in k["evidence_groups"]), "evidence groups")
-        ck(not {tuple(x) for x in k["evidence_groups"][0]["lines"]} & {tuple(x) for x in k["evidence_groups"][1]["lines"]}, "one line satisfies two evidence groups")
-    else:
-        ck(ans["variant"] == "clean" and ans["finding"] is None and not hits, "clean twin has findings: %s" % hits)
-    owed = still_owed(f, hits)
-    ck((None if owed is None else owed / 1000) == ans["patient_should_owe"], "balance in key %s, from documents %s" % (ans["patient_should_owe"], owed))
-    ck(ans["sources"] == sources.sources_for(pair) and ans["sources"], "sources")
+    wrong = check_key(f, ans, fresh)
+    ck(not wrong, "; ".join(wrong))
+    ck(ans["variant"] == ("error" if err else "clean") and bool(key_findings(ans)) == err, "variant and findings disagree")
+    ids = sorted({k["rule"] for k in spec["findings"]}) if "findings" in spec else [pair]
+    ck(ans["sources"] == sources.sources_for(*ids) and ans["sources"], "sources")
     return bad, n
 
 

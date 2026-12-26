@@ -24,7 +24,7 @@ Answer with one JSON object and nothing else:
 
 Rules for the answer:
 - List a finding only when the papers and the rules that apply to them support it. If nothing is wrong, "findings" is an empty list.
-- Give each problem once. Cite the lines that prove it, 12 at most. One line per evidence entry.
+- Give each problem once. If two problems touch the same dollars, count those dollars only once in "patient_should_owe". Cite the lines that prove it, 12 at most. One line per evidence entry.
 - "amount_usd" is the dollar effect of that problem for the patient, not the size of the whole bill. Use 0 with "none" if the problem does not change a dollar amount.
 - "amount_kind": "not_owed" means the patient does not have to pay it. "refund_due" means it was paid and should come back. "can_dispute" means the patient has a right to challenge it but it is not cancelled automatically.
 - "patient_should_owe" is the total the patient still has to pay on all of these papers together if everything is put right.

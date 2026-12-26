@@ -23,7 +23,32 @@ def dump(path, obj):
         f.write("\n")
 
 
+def answer_many(cid, pair, err, c, export):
+    """Answer key of a case that can have several findings. A case with "findings" gets this format, a pilot case the older one."""
+    where = {f["name"]: [f["document"], f["line"]] for f in export["facts"]}
+    lines = lambda names: sorted({tuple(where[n]) for n in names})
+    found = []
+    for k in c["findings"] if err else []:
+        x = {"rule": k["rule"], "at": k.get("at", ["", 0]), "what_is_wrong": k["what"], "amount_usd": k["amount"], "also_accepted_usd": k.get("also", []), "accepted_kinds": k["kinds"], "math": k["math"],
+             "evidence_groups": [{"about": " or ".join(g), "lines": lines(g)} for g in k["must_cite"]], "relevant_lines": lines(where)}
+        if "concepts" in k:
+            x["concepts"] = k["concepts"]
+        found.append(x)
+    return {"case_id": cid, "format": "fairbill-v4-answer-2", "pair": pair, "variant": "error" if err else "clean", "documents": [d["id"] for d in c["docs"]],
+            "patient_should_owe": c["owes"], "accepted_balances_usd": c.get("owes_any", [c["owes"]]), "findings": found,
+            "absorbed": [{"rule": k["rule"], "at": k["at"], "amount_alone_usd": k["amount"], "evidence_groups": [{"about": " or ".join(g), "lines": lines(g)} for g in k["must_cite"]], "why": k["why"]} for k in (c.get("absorbed", []) if err else [])],
+            "hard_negatives": [{"about": h["about"], "lines": lines(h["facts"])} for h in c.get("hard_negatives", [])],
+            "total_not_owed_usd": round(sum(k["amount"] for k in found_kind(c, err, False)), 2), "total_disputable_usd": round(sum(k["amount"] for k in found_kind(c, err, True)), 2),
+            "sources": sources_for(*sorted({k["rule"] for k in c["findings"]}))}
+
+
+def found_kind(c, err, disputed):
+    return [k for k in (c["findings"] if err else []) if (k["kinds"] == ["can_dispute"]) is disputed]
+
+
 def answer(cid, pair, err, c, export):
+    if "findings" in c:
+        return answer_many(cid, pair, err, c, export)
     where = {f["name"]: [f["document"], f["line"]] for f in export["facts"]}
     k = c["finding"]
     out = {"case_id": cid, "pair": pair, "variant": "error" if err else "clean", "documents": [d["id"] for d in c["docs"]],
@@ -37,12 +62,13 @@ def answer(cid, pair, err, c, export):
     return out
 
 
-def build(out):
+def build(out, specs=None):
+    """specs: [(case_id, pair, is_error, case)], the pilot cases if not given."""
     for sub in ("cases", "facts", "answers"):
         shutil.rmtree(os.path.join(out, sub), ignore_errors=True)
         os.makedirs(os.path.join(out, sub))
     pairs = {}
-    for cid, pair, err, c in all_cases():
+    for cid, pair, err, c in specs or all_cases():
         d = os.path.join(out, "cases", cid)
         os.makedirs(d)
         for x in c["docs"]:
@@ -57,8 +83,10 @@ def build(out):
         p = pairs.setdefault(pair, {"pair": pair, "title": c["title"]})
         p["error_case" if err else "clean_case"] = cid
         p.update(deciding_facts=c["deciding"], facts_that_follow=c["follows"])
-    dump(os.path.join(out, "pairs.json"), [pairs[p] for p in PAIRS])
-    return len(pairs) * 2
+        if "findings" in c:
+            p["rules"] = sorted({k["rule"] for k in c["findings"]})
+    dump(os.path.join(out, "pairs.json"), [pairs[p] for p in (PAIRS if specs is None else sorted(pairs))])
+    return len(specs) if specs else 2 * len(pairs)
 
 
 if __name__ == "__main__":

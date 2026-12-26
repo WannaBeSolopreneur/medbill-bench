@@ -4,14 +4,13 @@ import os
 
 from ..cms_lookup import BASE
 from .build import dump
-from .grader import load_dataset
+from .grader import key_findings, load_dataset
 
 
 def answer_for(truth):
-    k = truth["finding"]
-    found = [] if k is None else [{
+    found = [{
         "what_is_wrong": k["what_is_wrong"], "evidence": [{"document": g["lines"][0][0], "line": g["lines"][0][1]} for g in k["evidence_groups"]],
-        "amount_usd": k["amount_usd"], "amount_kind": k["accepted_kinds"][0], "who_must_fix_it": "", "next_step": ""}]
+        "amount_usd": k["amount_usd"], "amount_kind": k["accepted_kinds"][0], "who_must_fix_it": "", "next_step": ""} for k in key_findings(truth)]
     return {"case_id": truth["case_id"], "findings": found, "patient_should_owe": truth["patient_should_owe"], "questions": []}
 
 
