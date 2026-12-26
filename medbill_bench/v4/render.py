@@ -21,6 +21,10 @@ NOTICE = "SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER A
 # name: [(column heading, relative width, align)]
 TABLES = {
     "items": [("Date", 1.1, "l"), ("Code", .9, "l"), ("Service", 3.6, "l"), ("Units", .8, "r"), ("Charge", 1.2, "r")],
+    # a bill that prints the plan's or Medicare's price and the patient's share of every line
+    "lines": [("Date", 1.1, "l"), ("Code", .95, "l"), ("Service", 3, "l"), ("Units", .7, "r"), ("Charge", 1.05, "r"), ("Allowed", 1.05, "r"), ("Your share", 1.05, "r")],
+    "procedures": [("Date", 1.1, "l"), ("Procedure code", 1.4, "l"), ("Body site", 2.6, "l"), ("Session", 1, "r")],
+    "units_record": [("Date", 1.1, "l"), ("Code", .9, "l"), ("Units documented", 1.6, "r")],
     "estimate": [("Care team role", 1.4, "l"), ("Provider", 2.6, "l"), ("Code", .8, "l"), ("Expected service", 2.4, "l"), ("Expected charge", 1.4, "r")],
     "claim": [("Date of service", 1.3, "l"), ("Service", 2.9, "l"), ("Billed", 1.1, "r"), ("Allowed", 1.1, "r"), ("Plan paid", 1.1, "r"), ("You pay", 1.1, "r")],
     "ledger": [("Posted", 1.1, "l"), ("Entry", 4, "l"), ("Amount", 1.2, "r")],

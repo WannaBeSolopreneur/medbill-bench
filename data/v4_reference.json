@@ -1,0 +1,4270 @@
+{
+ "built_by": "scripts/build_v4_reference.py",
+ "codes": [
+  "01400",
+  "10060",
+  "11042",
+  "11055",
+  "11102",
+  "11720",
+  "11721",
+  "12001",
+  "17000",
+  "17110",
+  "20610",
+  "27447",
+  "29515",
+  "29580",
+  "29805",
+  "29827",
+  "29870",
+  "29880",
+  "29881",
+  "31622",
+  "31623",
+  "31624",
+  "31625",
+  "36415",
+  "43235",
+  "43239",
+  "43248",
+  "43249",
+  "43251",
+  "45378",
+  "45380",
+  "45385",
+  "47562",
+  "49505",
+  "52000",
+  "52005",
+  "52204",
+  "52332",
+  "70450",
+  "71046",
+  "72148",
+  "73110",
+  "73610",
+  "74177",
+  "76700",
+  "76705",
+  "77067",
+  "80048",
+  "80053",
+  "85025",
+  "85027",
+  "93000",
+  "93005",
+  "93010",
+  "96360",
+  "96361",
+  "96365",
+  "96372",
+  "96374",
+  "97110",
+  "97140",
+  "97530",
+  "97597",
+  "99202",
+  "99203",
+  "99204",
+  "99205",
+  "99211",
+  "99212",
+  "99213",
+  "99214",
+  "99215",
+  "99281",
+  "99282",
+  "99283",
+  "99284",
+  "99285",
+  "G0378",
+  "J0897",
+  "J1100",
+  "J1885",
+  "J2405"
+ ],
+ "conversion_factor": 334009,
+ "database": "data/cms_reference_2026q4.db",
+ "gpci": {
+  "01112-05": [
+   "SAN FRANCISCO-OAKLAND-BERKELEY (SAN FRANCISCO/SAN MATEO/ALAMEDA/CONTRA COSTA CNTY)",
+   1095,
+   1410,
+   425
+  ],
+  "01112-09": [
+   "SAN JOSE-SUNNYVALE-SANTA CLARA (SANTA CLARA CNTY)",
+   1110,
+   1442,
+   397
+  ],
+  "01112-51": [
+   "NAPA",
+   1063,
+   1318,
+   508
+  ],
+  "01112-52": [
+   "SAN FRANCISCO-OAKLAND-BERKELEY (MARIN CNTY)",
+   1095,
+   1410,
+   459
+  ],
+  "01112-53": [
+   "VALLEJO",
+   1063,
+   1318,
+   459
+  ],
+  "01112-54": [
+   "BAKERSFIELD",
+   1019,
+   1096,
+   609
+  ],
+  "01112-55": [
+   "CHICO",
+   1017,
+   1096,
+   536
+  ],
+  "01112-56": [
+   "FRESNO",
+   1017,
+   1096,
+   536
+  ],
+  "01112-57": [
+   "HANFORD-CORCORAN",
+   1017,
+   1096,
+   536
+  ],
+  "01112-58": [
+   "MADERA",
+   1017,
+   1096,
+   536
+  ],
+  "01112-59": [
+   "MERCED",
+   1017,
+   1096,
+   536
+  ],
+  "01112-60": [
+   "MODESTO",
+   1017,
+   1096,
+   536
+  ],
+  "01112-61": [
+   "REDDING",
+   1017,
+   1096,
+   536
+  ],
+  "01112-62": [
+   "RIVERSIDE-SAN BERNARDINO-ONTARIO",
+   1018,
+   1096,
+   853
+  ],
+  "01112-63": [
+   "SACRAMENTO-ROSEVILLE-FOLSOM",
+   1036,
+   1163,
+   536
+  ],
+  "01112-64": [
+   "SALINAS",
+   1031,
+   1159,
+   536
+  ],
+  "01112-65": [
+   "SAN JOSE-SUNNYVALE-SANTA CLARA (SAN BENITO CNTY)",
+   1110,
+   1442,
+   536
+  ],
+  "01112-66": [
+   "SANTA CRUZ-WATSONVILLE",
+   1021,
+   1215,
+   536
+  ],
+  "01112-67": [
+   "SANTA ROSA-PETALUMA",
+   1030,
+   1228,
+   536
+  ],
+  "01112-68": [
+   "STOCKTON",
+   1017,
+   1096,
+   536
+  ],
+  "01112-69": [
+   "VISALIA",
+   1017,
+   1096,
+   536
+  ],
+  "01112-70": [
+   "YUBA CITY",
+   1017,
+   1096,
+   536
+  ],
+  "01112-75": [
+   "REST OF CALIFORNIA",
+   1017,
+   1096,
+   536
+  ],
+  "01182-17": [
+   "OXNARD-THOUSAND OAKS-VENTURA",
+   1028,
+   1182,
+   623
+  ],
+  "01182-18": [
+   "LOS ANGELES-LONG BEACH-ANAHEIM (LOS ANGELES/ORANGE CNTY)",
+   1041,
+   1183,
+   664
+  ],
+  "01182-71": [
+   "EL CENTRO",
+   1017,
+   1096,
+   541
+  ],
+  "01182-72": [
+   "SAN DIEGO-CHULA VISTA-CARLSBAD",
+   1030,
+   1196,
+   542
+  ],
+  "01182-73": [
+   "SAN LUIS OBISPO-PASO ROBLES",
+   1017,
+   1139,
+   536
+  ],
+  "01182-74": [
+   "SANTA MARIA-SANTA BARBARA",
+   1028,
+   1166,
+   536
+  ],
+  "01212-01": [
+   "HAWAII, GUAM",
+   1000,
+   1137,
+   579
+  ],
+  "01312-00": [
+   "NEVADA**",
+   1000,
+   1001,
+   833
+  ],
+  "02102-01": [
+   "ALASKA*",
+   1500,
+   1065,
+   551
+  ],
+  "02202-00": [
+   "IDAHO",
+   1000,
+   920,
+   473
+  ],
+  "02302-01": [
+   "PORTLAND",
+   1016,
+   1111,
+   744
+  ],
+  "02302-99": [
+   "REST OF OREGON",
+   1000,
+   996,
+   703
+  ],
+  "02402-02": [
+   "SEATTLE (KING CNTY)",
+   1050,
+   1227,
+   817
+  ],
+  "02402-99": [
+   "REST OF WASHINGTON",
+   1013,
+   1053,
+   761
+  ],
+  "03102-00": [
+   "ARIZONA",
+   1000,
+   969,
+   856
+  ],
+  "03202-01": [
+   "MONTANA**",
+   1000,
+   1000,
+   998
+  ],
+  "03302-01": [
+   "NORTH DAKOTA**",
+   1000,
+   1000,
+   406
+  ],
+  "03402-02": [
+   "SOUTH DAKOTA**",
+   1000,
+   1000,
+   336
+  ],
+  "03502-09": [
+   "UTAH",
+   1000,
+   940,
+   898
+  ],
+  "03602-21": [
+   "WYOMING**",
+   1000,
+   1000,
+   740
+  ],
+  "04112-01": [
+   "COLORADO",
+   1012,
+   1064,
+   781
+  ],
+  "04212-05": [
+   "NEW MEXICO",
+   1000,
+   917,
+   1201
+  ],
+  "04312-00": [
+   "OKLAHOMA",
+   1000,
+   893,
+   777
+  ],
+  "04412-09": [
+   "BRAZORIA",
+   1008,
+   991,
+   780
+  ],
+  "04412-11": [
+   "DALLAS",
+   1009,
+   996,
+   858
+  ],
+  "04412-15": [
+   "GALVESTON",
+   1008,
+   993,
+   828
+  ],
+  "04412-18": [
+   "HOUSTON",
+   1008,
+   993,
+   1376
+  ],
+  "04412-20": [
+   "BEAUMONT",
+   1000,
+   910,
+   929
+  ],
+  "04412-28": [
+   "FORT WORTH",
+   1009,
+   986,
+   871
+  ],
+  "04412-31": [
+   "AUSTIN",
+   1002,
+   1058,
+   886
+  ],
+  "04412-99": [
+   "REST OF TEXAS",
+   1000,
+   949,
+   903
+  ],
+  "05102-00": [
+   "IOWA",
+   1000,
+   915,
+   397
+  ],
+  "05202-00": [
+   "KANSAS",
+   1000,
+   904,
+   504
+  ],
+  "05302-01": [
+   "METROPOLITAN ST. LOUIS",
+   1000,
+   952,
+   1002
+  ],
+  "05302-02": [
+   "METROPOLITAN KANSAS CITY",
+   1000,
+   939,
+   977
+  ],
+  "05302-99": [
+   "REST OF MISSOURI",
+   1000,
+   862,
+   974
+  ],
+  "05402-00": [
+   "NEBRASKA",
+   1000,
+   923,
+   378
+  ],
+  "06102-12": [
+   "EAST ST. LOUIS",
+   1000,
+   920,
+   2014
+  ],
+  "06102-15": [
+   "SUBURBAN CHICAGO",
+   1007,
+   1027,
+   1772
+  ],
+  "06102-16": [
+   "CHICAGO",
+   1007,
+   1005,
+   2295
+  ],
+  "06102-99": [
+   "REST OF ILLINOIS",
+   1000,
+   913,
+   1563
+  ],
+  "06202-00": [
+   "MINNESOTA",
+   1000,
+   1029,
+   296
+  ],
+  "06302-00": [
+   "WISCONSIN",
+   1000,
+   958,
+   308
+  ],
+  "07102-13": [
+   "ARKANSAS",
+   1000,
+   859,
+   515
+  ],
+  "07202-01": [
+   "NEW ORLEANS",
+   1000,
+   941,
+   1136
+  ],
+  "07202-99": [
+   "REST OF LOUISIANA",
+   1000,
+   885,
+   958
+  ],
+  "07302-00": [
+   "MISSISSIPPI",
+   1000,
+   861,
+   739
+  ],
+  "08102-00": [
+   "INDIANA",
+   1000,
+   927,
+   486
+  ],
+  "08202-01": [
+   "DETROIT",
+   1000,
+   965,
+   1686
+  ],
+  "08202-99": [
+   "REST OF MICHIGAN",
+   1000,
+   913,
+   1129
+  ],
+  "09102-03": [
+   "FORT LAUDERDALE",
+   1000,
+   1013,
+   1808
+  ],
+  "09102-04": [
+   "MIAMI",
+   1000,
+   1041,
+   2529
+  ],
+  "09102-99": [
+   "REST OF FLORIDA",
+   1000,
+   956,
+   1503
+  ],
+  "09202-20": [
+   "PUERTO RICO",
+   1000,
+   1011,
+   985
+  ],
+  "09202-50": [
+   "VIRGIN ISLANDS",
+   1000,
+   1011,
+   985
+  ],
+  "10112-00": [
+   "ALABAMA",
+   1000,
+   875,
+   566
+  ],
+  "10212-01": [
+   "ATLANTA",
+   1003,
+   1016,
+   1201
+  ],
+  "10212-99": [
+   "REST OF GEORGIA",
+   1000,
+   892,
+   1192
+  ],
+  "10312-35": [
+   "TENNESSEE",
+   1000,
+   909,
+   537
+  ],
+  "11202-01": [
+   "SOUTH CAROLINA",
+   1000,
+   924,
+   850
+  ],
+  "11302-00": [
+   "VIRGINIA",
+   1000,
+   983,
+   706
+  ],
+  "11402-16": [
+   "WEST VIRGINIA",
+   1000,
+   869,
+   1431
+  ],
+  "11502-00": [
+   "NORTH CAROLINA",
+   1000,
+   933,
+   639
+  ],
+  "12102-01": [
+   "DELAWARE",
+   1005,
+   988,
+   899
+  ],
+  "12202-01": [
+   "DC + MD/VA SUBURBS",
+   1054,
+   1178,
+   1113
+  ],
+  "12302-01": [
+   "BALTIMORE/SURR. CNTYS",
+   1016,
+   1073,
+   1237
+  ],
+  "12302-99": [
+   "REST OF MARYLAND",
+   1010,
+   1012,
+   918
+  ],
+  "12402-01": [
+   "NORTHERN NJ",
+   1063,
+   1160,
+   1068
+  ],
+  "12402-99": [
+   "REST OF NEW JERSEY",
+   1040,
+   1092,
+   1097
+  ],
+  "12502-01": [
+   "METROPOLITAN PHILADELPHIA",
+   1018,
+   1041,
+   1193
+  ],
+  "12502-99": [
+   "REST OF PENNSYLVANIA",
+   1000,
+   918,
+   945
+  ],
+  "13102-00": [
+   "CONNECTICUT",
+   1020,
+   1077,
+   1210
+  ],
+  "13202-01": [
+   "MANHATTAN",
+   1064,
+   1162,
+   1586
+  ],
+  "13202-02": [
+   "NYC SUBURBS/LONG ISLAND",
+   1064,
+   1189,
+   1857
+  ],
+  "13202-03": [
+   "POUGHKPSIE/N NYC SUBURBS",
+   1045,
+   1095,
+   1210
+  ],
+  "13282-99": [
+   "REST OF NEW YORK",
+   1000,
+   950,
+   703
+  ],
+  "13292-04": [
+   "QUEENS",
+   1064,
+   1182,
+   1442
+  ],
+  "14112-03": [
+   "SOUTHERN MAINE",
+   1000,
+   991,
+   631
+  ],
+  "14112-99": [
+   "REST OF MAINE",
+   1000,
+   920,
+   622
+  ],
+  "14212-01": [
+   "METROPOLITAN BOSTON",
+   1041,
+   1194,
+   890
+  ],
+  "14212-99": [
+   "REST OF MASSACHUSETTS",
+   1016,
+   1053,
+   797
+  ],
+  "14312-40": [
+   "NEW HAMPSHIRE",
+   1000,
+   1041,
+   875
+  ],
+  "14412-01": [
+   "RHODE ISLAND",
+   1019,
+   1033,
+   892
+  ],
+  "14512-50": [
+   "VERMONT",
+   1000,
+   990,
+   506
+  ],
+  "15102-00": [
+   "KENTUCKY",
+   1000,
+   889,
+   915
+  ],
+  "15202-00": [
+   "OHIO",
+   1000,
+   913,
+   1008
+  ]
+ },
+ "mue": {
+  "outpatient_hospital": {
+   "10060": [
+    1,
+    2
+   ],
+   "11042": [
+    1,
+    2
+   ],
+   "11055": [
+    1,
+    2
+   ],
+   "11102": [
+    1,
+    2
+   ],
+   "11720": [
+    1,
+    2
+   ],
+   "11721": [
+    1,
+    2
+   ],
+   "12001": [
+    1,
+    2
+   ],
+   "17000": [
+    1,
+    2
+   ],
+   "17110": [
+    1,
+    2
+   ],
+   "20610": [
+    2,
+    3
+   ],
+   "27447": [
+    1,
+    2
+   ],
+   "29515": [
+    1,
+    2
+   ],
+   "29580": [
+    1,
+    2
+   ],
+   "29805": [
+    1,
+    2
+   ],
+   "29827": [
+    1,
+    2
+   ],
+   "29870": [
+    1,
+    2
+   ],
+   "29880": [
+    1,
+    2
+   ],
+   "29881": [
+    1,
+    2
+   ],
+   "31622": [
+    1,
+    3
+   ],
+   "31623": [
+    1,
+    3
+   ],
+   "31624": [
+    1,
+    3
+   ],
+   "31625": [
+    1,
+    2
+   ],
+   "36415": [
+    2,
+    3
+   ],
+   "43235": [
+    1,
+    3
+   ],
+   "43239": [
+    1,
+    2
+   ],
+   "43248": [
+    1,
+    3
+   ],
+   "43249": [
+    1,
+    3
+   ],
+   "43251": [
+    1,
+    2
+   ],
+   "45378": [
+    1,
+    3
+   ],
+   "45380": [
+    1,
+    2
+   ],
+   "45385": [
+    1,
+    2
+   ],
+   "47562": [
+    1,
+    2
+   ],
+   "49505": [
+    1,
+    2
+   ],
+   "52000": [
+    1,
+    3
+   ],
+   "52005": [
+    1,
+    3
+   ],
+   "52204": [
+    1,
+    2
+   ],
+   "52332": [
+    1,
+    2
+   ],
+   "70450": [
+    3,
+    3
+   ],
+   "71046": [
+    3,
+    3
+   ],
+   "72148": [
+    1,
+    3
+   ],
+   "73110": [
+    3,
+    3
+   ],
+   "73610": [
+    3,
+    3
+   ],
+   "74177": [
+    2,
+    3
+   ],
+   "76700": [
+    1,
+    3
+   ],
+   "76705": [
+    2,
+    3
+   ],
+   "77067": [
+    1,
+    2
+   ],
+   "80048": [
+    2,
+    3
+   ],
+   "80053": [
+    1,
+    3
+   ],
+   "85025": [
+    4,
+    3
+   ],
+   "85027": [
+    4,
+    3
+   ],
+   "93000": [
+    3,
+    3
+   ],
+   "93005": [
+    5,
+    3
+   ],
+   "93010": [
+    5,
+    3
+   ],
+   "96360": [
+    2,
+    3
+   ],
+   "96361": [
+    24,
+    3
+   ],
+   "96365": [
+    2,
+    3
+   ],
+   "96372": [
+    5,
+    3
+   ],
+   "96374": [
+    1,
+    3
+   ],
+   "97110": [
+    8,
+    3
+   ],
+   "97140": [
+    6,
+    3
+   ],
+   "97530": [
+    6,
+    3
+   ],
+   "97597": [
+    1,
+    3
+   ],
+   "99202": [
+    1,
+    2
+   ],
+   "99203": [
+    1,
+    2
+   ],
+   "99204": [
+    1,
+    2
+   ],
+   "99205": [
+    1,
+    2
+   ],
+   "99211": [
+    2,
+    3
+   ],
+   "99212": [
+    2,
+    3
+   ],
+   "99213": [
+    2,
+    3
+   ],
+   "99214": [
+    2,
+    3
+   ],
+   "99215": [
+    2,
+    3
+   ],
+   "99281": [
+    2,
+    3
+   ],
+   "99282": [
+    2,
+    3
+   ],
+   "99283": [
+    2,
+    3
+   ],
+   "99284": [
+    2,
+    3
+   ],
+   "99285": [
+    2,
+    3
+   ],
+   "G0378": [
+    72,
+    3
+   ],
+   "J0897": [
+    120,
+    3
+   ],
+   "J1100": [
+    120,
+    3
+   ],
+   "J1885": [
+    8,
+    3
+   ],
+   "J2405": [
+    64,
+    3
+   ]
+  },
+  "practitioner": {
+   "10060": [
+    1,
+    2
+   ],
+   "11042": [
+    1,
+    2
+   ],
+   "11055": [
+    1,
+    2
+   ],
+   "11102": [
+    1,
+    2
+   ],
+   "11720": [
+    1,
+    2
+   ],
+   "11721": [
+    1,
+    2
+   ],
+   "12001": [
+    1,
+    2
+   ],
+   "17000": [
+    1,
+    2
+   ],
+   "17110": [
+    1,
+    2
+   ],
+   "20610": [
+    2,
+    3
+   ],
+   "27447": [
+    1,
+    2
+   ],
+   "29515": [
+    1,
+    2
+   ],
+   "29580": [
+    1,
+    2
+   ],
+   "29805": [
+    1,
+    2
+   ],
+   "29827": [
+    1,
+    2
+   ],
+   "29870": [
+    1,
+    2
+   ],
+   "29880": [
+    1,
+    2
+   ],
+   "29881": [
+    1,
+    2
+   ],
+   "31622": [
+    1,
+    3
+   ],
+   "31623": [
+    1,
+    3
+   ],
+   "31624": [
+    1,
+    3
+   ],
+   "31625": [
+    1,
+    2
+   ],
+   "36415": [
+    2,
+    3
+   ],
+   "43235": [
+    1,
+    3
+   ],
+   "43239": [
+    1,
+    2
+   ],
+   "43248": [
+    1,
+    3
+   ],
+   "43249": [
+    1,
+    3
+   ],
+   "43251": [
+    1,
+    2
+   ],
+   "45378": [
+    1,
+    3
+   ],
+   "45380": [
+    1,
+    2
+   ],
+   "45385": [
+    1,
+    2
+   ],
+   "47562": [
+    1,
+    2
+   ],
+   "49505": [
+    1,
+    2
+   ],
+   "52000": [
+    1,
+    3
+   ],
+   "52005": [
+    1,
+    3
+   ],
+   "52204": [
+    1,
+    2
+   ],
+   "52332": [
+    1,
+    2
+   ],
+   "70450": [
+    3,
+    3
+   ],
+   "71046": [
+    2,
+    3
+   ],
+   "72148": [
+    1,
+    3
+   ],
+   "73110": [
+    3,
+    3
+   ],
+   "73610": [
+    3,
+    3
+   ],
+   "74177": [
+    2,
+    3
+   ],
+   "76700": [
+    1,
+    3
+   ],
+   "76705": [
+    2,
+    3
+   ],
+   "77067": [
+    1,
+    2
+   ],
+   "80048": [
+    2,
+    3
+   ],
+   "80053": [
+    1,
+    3
+   ],
+   "85025": [
+    2,
+    3
+   ],
+   "85027": [
+    2,
+    3
+   ],
+   "93000": [
+    3,
+    3
+   ],
+   "93005": [
+    3,
+    3
+   ],
+   "93010": [
+    5,
+    3
+   ],
+   "96360": [
+    1,
+    3
+   ],
+   "96361": [
+    8,
+    3
+   ],
+   "96365": [
+    1,
+    3
+   ],
+   "96372": [
+    4,
+    3
+   ],
+   "96374": [
+    1,
+    3
+   ],
+   "97110": [
+    6,
+    3
+   ],
+   "97140": [
+    6,
+    3
+   ],
+   "97530": [
+    6,
+    3
+   ],
+   "97597": [
+    1,
+    3
+   ],
+   "99202": [
+    1,
+    2
+   ],
+   "99203": [
+    1,
+    2
+   ],
+   "99204": [
+    1,
+    2
+   ],
+   "99205": [
+    1,
+    2
+   ],
+   "99211": [
+    1,
+    3
+   ],
+   "99212": [
+    2,
+    3
+   ],
+   "99213": [
+    2,
+    3
+   ],
+   "99214": [
+    2,
+    3
+   ],
+   "99215": [
+    1,
+    3
+   ],
+   "99281": [
+    1,
+    3
+   ],
+   "99282": [
+    1,
+    3
+   ],
+   "99283": [
+    1,
+    3
+   ],
+   "99284": [
+    1,
+    3
+   ],
+   "99285": [
+    1,
+    3
+   ],
+   "G0378": [
+    0,
+    3
+   ],
+   "J0897": [
+    120,
+    3
+   ],
+   "J1100": [
+    120,
+    3
+   ],
+   "J1885": [
+    8,
+    3
+   ],
+   "J2405": [
+    64,
+    3
+   ]
+  }
+ },
+ "opps": {
+  "01400": [
+   "N",
+   null
+  ],
+  "10060": [
+   "T",
+   204980
+  ],
+  "11042": [
+   "T",
+   415320
+  ],
+  "11055": [
+   "Q1",
+   204980
+  ],
+  "11102": [
+   "T",
+   415320
+  ],
+  "11720": [
+   "Q1",
+   60270
+  ],
+  "11721": [
+   "Q1",
+   60270
+  ],
+  "12001": [
+   "Q1",
+   204980
+  ],
+  "17000": [
+   "Q1",
+   204980
+  ],
+  "17110": [
+   "Q1",
+   204980
+  ],
+  "20610": [
+   "T",
+   313600
+  ],
+  "27447": [
+   "J1",
+   13116760
+  ],
+  "29515": [
+   "T",
+   166020
+  ],
+  "29580": [
+   "T",
+   166020
+  ],
+  "29805": [
+   "J1",
+   3342870
+  ],
+  "29827": [
+   "J1",
+   7413380
+  ],
+  "29870": [
+   "J1",
+   3342870
+  ],
+  "29880": [
+   "J1",
+   3342870
+  ],
+  "29881": [
+   "J1",
+   3342870
+  ],
+  "31622": [
+   "J1",
+   1818450
+  ],
+  "31623": [
+   "J1",
+   1818450
+  ],
+  "31624": [
+   "J1",
+   1818450
+  ],
+  "31625": [
+   "J1",
+   1818450
+  ],
+  "36415": [
+   "Q4",
+   null
+  ],
+  "43235": [
+   "T",
+   926630
+  ],
+  "43239": [
+   "T",
+   926630
+  ],
+  "43248": [
+   "T",
+   926630
+  ],
+  "43249": [
+   "J1",
+   1960470
+  ],
+  "43251": [
+   "J1",
+   1960470
+  ],
+  "45378": [
+   "T",
+   950100
+  ],
+  "45380": [
+   "T",
+   1222560
+  ],
+  "45385": [
+   "T",
+   1222560
+  ],
+  "47562": [
+   "J1",
+   6176470
+  ],
+  "49505": [
+   "J1",
+   3657950
+  ],
+  "52000": [
+   "J1",
+   712400
+  ],
+  "52005": [
+   "J1",
+   2135660
+  ],
+  "52204": [
+   "J1",
+   2135660
+  ],
+  "52332": [
+   "J1",
+   3601330
+  ],
+  "70450": [
+   "Q3",
+   106810
+  ],
+  "71046": [
+   "Q3",
+   88910
+  ],
+  "72148": [
+   "Q3",
+   243770
+  ],
+  "73110": [
+   "Q1",
+   88910
+  ],
+  "73610": [
+   "Q1",
+   88910
+  ],
+  "74177": [
+   "Q3",
+   356430
+  ],
+  "76700": [
+   "Q3",
+   106810
+  ],
+  "76705": [
+   "Q3",
+   106810
+  ],
+  "77067": [
+   "A",
+   null
+  ],
+  "80048": [
+   "Q4",
+   null
+  ],
+  "80053": [
+   "Q4",
+   null
+  ],
+  "85025": [
+   "Q4",
+   null
+  ],
+  "85027": [
+   "Q4",
+   null
+  ],
+  "93000": [
+   "M",
+   null
+  ],
+  "93005": [
+   "Q1",
+   60270
+  ],
+  "93010": [
+   "M",
+   null
+  ],
+  "96360": [
+   "S",
+   217310
+  ],
+  "96361": [
+   "S",
+   47840
+  ],
+  "96365": [
+   "S",
+   217310
+  ],
+  "96372": [
+   "Q1",
+   73560
+  ],
+  "96374": [
+   "S",
+   217310
+  ],
+  "97110": [
+   "A",
+   null
+  ],
+  "97140": [
+   "A",
+   null
+  ],
+  "97530": [
+   "A",
+   null
+  ],
+  "97597": [
+   "T",
+   204980
+  ],
+  "99202": [
+   "B",
+   null
+  ],
+  "99203": [
+   "B",
+   null
+  ],
+  "99204": [
+   "B",
+   null
+  ],
+  "99205": [
+   "B",
+   null
+  ],
+  "99211": [
+   "B",
+   null
+  ],
+  "99212": [
+   "B",
+   null
+  ],
+  "99213": [
+   "B",
+   null
+  ],
+  "99214": [
+   "B",
+   null
+  ],
+  "99215": [
+   "B",
+   null
+  ],
+  "99281": [
+   "J2",
+   86150
+  ],
+  "99282": [
+   "J2",
+   156870
+  ],
+  "99283": [
+   "J2",
+   278890
+  ],
+  "99284": [
+   "J2",
+   426300
+  ],
+  "99285": [
+   "J2",
+   608430
+  ],
+  "G0378": [
+   "N",
+   null
+  ],
+  "J0897": [
+   "K",
+   29856
+  ],
+  "J1100": [
+   "N",
+   null
+  ],
+  "J1885": [
+   "K1",
+   569
+  ],
+  "J2405": [
+   "N",
+   null
+  ]
+ },
+ "ownership": {
+  "Department of Defense": false,
+  "Government - Federal": false,
+  "Government - Hospital District or Authority": false,
+  "Government - Local": false,
+  "Government - State": false,
+  "Physician": false,
+  "Proprietary": false,
+  "Tribal": false,
+  "Veterans Health Administration": false,
+  "Voluntary non-profit - Church": true,
+  "Voluntary non-profit - Other": true,
+  "Voluntary non-profit - Private": true
+ },
+ "pfs": {
+  "01400": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "J",
+   "work": 0
+  },
+  "10060": {
+   "endoscopy_base": null,
+   "facility_pe": 169,
+   "global_days": "010",
+   "malpractice": 13,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 253,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 119
+  },
+  "11042": {
+   "endoscopy_base": null,
+   "facility_pe": 56,
+   "global_days": "000",
+   "malpractice": 13,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 286,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 98
+  },
+  "11055": {
+   "endoscopy_base": null,
+   "facility_pe": 4,
+   "global_days": "000",
+   "malpractice": 3,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 173,
+   "pc_tc": "0",
+   "status": "R",
+   "work": 34
+  },
+  "11102": {
+   "endoscopy_base": null,
+   "facility_pe": 20,
+   "global_days": "000",
+   "malpractice": 6,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 216,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 64
+  },
+  "11720": {
+   "endoscopy_base": null,
+   "facility_pe": 4,
+   "global_days": "000",
+   "malpractice": 3,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 64,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 31
+  },
+  "11721": {
+   "endoscopy_base": null,
+   "facility_pe": 6,
+   "global_days": "000",
+   "malpractice": 5,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 77,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 53
+  },
+  "12001": {
+   "endoscopy_base": null,
+   "facility_pe": 32,
+   "global_days": "000",
+   "malpractice": 18,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 241,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 82
+  },
+  "17000": {
+   "endoscopy_base": null,
+   "facility_pe": 78,
+   "global_days": "010",
+   "malpractice": 6,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 134,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 59
+  },
+  "17110": {
+   "endoscopy_base": null,
+   "facility_pe": 112,
+   "global_days": "010",
+   "malpractice": 7,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 258,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 68
+  },
+  "20610": {
+   "endoscopy_base": null,
+   "facility_pe": 29,
+   "global_days": "000",
+   "malpractice": 13,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 116,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 77
+  },
+  "27447": {
+   "endoscopy_base": null,
+   "facility_pe": 1158,
+   "global_days": "090",
+   "malpractice": 402,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 1158,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 1911
+  },
+  "29515": {
+   "endoscopy_base": null,
+   "facility_pe": 66,
+   "global_days": "000",
+   "malpractice": 12,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 164,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 71
+  },
+  "29580": {
+   "endoscopy_base": null,
+   "facility_pe": 9,
+   "global_days": "000",
+   "malpractice": 7,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 128,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 54
+  },
+  "29805": {
+   "endoscopy_base": null,
+   "facility_pe": 635,
+   "global_days": "090",
+   "malpractice": 121,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 635,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 588
+  },
+  "29827": {
+   "endoscopy_base": "29805",
+   "facility_pe": 1098,
+   "global_days": "090",
+   "malpractice": 305,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 1098,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 1520
+  },
+  "29870": {
+   "endoscopy_base": null,
+   "facility_pe": 588,
+   "global_days": "090",
+   "malpractice": 103,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 1196,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 506
+  },
+  "29880": {
+   "endoscopy_base": "29870",
+   "facility_pe": 728,
+   "global_days": "090",
+   "malpractice": 147,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 728,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 721
+  },
+  "29881": {
+   "endoscopy_base": "29870",
+   "facility_pe": 719,
+   "global_days": "090",
+   "malpractice": 140,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 719,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 685
+  },
+  "31622": {
+   "endoscopy_base": null,
+   "facility_pe": 83,
+   "global_days": "000",
+   "malpractice": 30,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 568,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 247
+  },
+  "31623": {
+   "endoscopy_base": "31622",
+   "facility_pe": 77,
+   "global_days": "000",
+   "malpractice": 24,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 627,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 256
+  },
+  "31624": {
+   "endoscopy_base": "31622",
+   "facility_pe": 82,
+   "global_days": "000",
+   "malpractice": 24,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 577,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 256
+  },
+  "31625": {
+   "endoscopy_base": "31622",
+   "facility_pe": 88,
+   "global_days": "000",
+   "malpractice": 30,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 817,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 303
+  },
+  "36415": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "43235": {
+   "endoscopy_base": null,
+   "facility_pe": 103,
+   "global_days": "000",
+   "malpractice": 24,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 738,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 204
+  },
+  "43239": {
+   "endoscopy_base": "43235",
+   "facility_pe": 110,
+   "global_days": "000",
+   "malpractice": 27,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 994,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 233
+  },
+  "43248": {
+   "endoscopy_base": "43235",
+   "facility_pe": 125,
+   "global_days": "000",
+   "malpractice": 34,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 1053,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 284
+  },
+  "43249": {
+   "endoscopy_base": "43235",
+   "facility_pe": 118,
+   "global_days": "000",
+   "malpractice": 30,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 3244,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 260
+  },
+  "43251": {
+   "endoscopy_base": "43235",
+   "facility_pe": 141,
+   "global_days": "000",
+   "malpractice": 39,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 1257,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 338
+  },
+  "45378": {
+   "endoscopy_base": null,
+   "facility_pe": 134,
+   "global_days": "000",
+   "malpractice": 41,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 773,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 318
+  },
+  "45378-53": {
+   "endoscopy_base": null,
+   "facility_pe": 67,
+   "global_days": "000",
+   "malpractice": 21,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 387,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 159
+  },
+  "45380": {
+   "endoscopy_base": "45378",
+   "facility_pe": 143,
+   "global_days": "000",
+   "malpractice": 42,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 1048,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 347
+  },
+  "45385": {
+   "endoscopy_base": "45378",
+   "facility_pe": 172,
+   "global_days": "000",
+   "malpractice": 51,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 1000,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 446
+  },
+  "47562": {
+   "endoscopy_base": null,
+   "facility_pe": 604,
+   "global_days": "090",
+   "malpractice": 267,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 604,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 1021
+  },
+  "49505": {
+   "endoscopy_base": null,
+   "facility_pe": 540,
+   "global_days": "090",
+   "malpractice": 205,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 540,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 776
+  },
+  "52000": {
+   "endoscopy_base": null,
+   "facility_pe": 44,
+   "global_days": "000",
+   "malpractice": 20,
+   "multiple_procedure": "2",
+   "nonfacility_pe": 477,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 149
+  },
+  "52005": {
+   "endoscopy_base": "52000",
+   "facility_pe": 98,
+   "global_days": "000",
+   "malpractice": 29,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 580,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 231
+  },
+  "52204": {
+   "endoscopy_base": "52000",
+   "facility_pe": 93,
+   "global_days": "000",
+   "malpractice": 34,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 777,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 253
+  },
+  "52332": {
+   "endoscopy_base": "52000",
+   "facility_pe": 107,
+   "global_days": "000",
+   "malpractice": 36,
+   "multiple_procedure": "3",
+   "nonfacility_pe": 805,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 275
+  },
+  "70450": {
+   "endoscopy_base": null,
+   "facility_pe": 230,
+   "global_days": "XXX",
+   "malpractice": 6,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 230,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 83
+  },
+  "70450-26": {
+   "endoscopy_base": null,
+   "facility_pe": 30,
+   "global_days": "XXX",
+   "malpractice": 5,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 30,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 83
+  },
+  "70450-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 200,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 200,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "71046": {
+   "endoscopy_base": null,
+   "facility_pe": 76,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 76,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 21
+  },
+  "71046-26": {
+   "endoscopy_base": null,
+   "facility_pe": 8,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 8,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 21
+  },
+  "71046-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 68,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 68,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "72148": {
+   "endoscopy_base": null,
+   "facility_pe": 420,
+   "global_days": "XXX",
+   "malpractice": 10,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 420,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 144
+  },
+  "72148-26": {
+   "endoscopy_base": null,
+   "facility_pe": 53,
+   "global_days": "XXX",
+   "malpractice": 8,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 53,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 144
+  },
+  "72148-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 367,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 367,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "73110": {
+   "endoscopy_base": null,
+   "facility_pe": 109,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 109,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 17
+  },
+  "73110-26": {
+   "endoscopy_base": null,
+   "facility_pe": 8,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 8,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 17
+  },
+  "73110-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 101,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 101,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "73610": {
+   "endoscopy_base": null,
+   "facility_pe": 92,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 92,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 17
+  },
+  "73610-26": {
+   "endoscopy_base": null,
+   "facility_pe": 7,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 7,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 17
+  },
+  "73610-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 85,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 85,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "74177": {
+   "endoscopy_base": null,
+   "facility_pe": 709,
+   "global_days": "XXX",
+   "malpractice": 13,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 709,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 177
+  },
+  "74177-26": {
+   "endoscopy_base": null,
+   "facility_pe": 63,
+   "global_days": "XXX",
+   "malpractice": 11,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 63,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 177
+  },
+  "74177-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 646,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 646,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "76700": {
+   "endoscopy_base": null,
+   "facility_pe": 257,
+   "global_days": "XXX",
+   "malpractice": 6,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 257,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 79
+  },
+  "76700-26": {
+   "endoscopy_base": null,
+   "facility_pe": 29,
+   "global_days": "XXX",
+   "malpractice": 4,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 29,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 79
+  },
+  "76700-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 228,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 228,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "76705": {
+   "endoscopy_base": null,
+   "facility_pe": 196,
+   "global_days": "XXX",
+   "malpractice": 4,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 196,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 58
+  },
+  "76705-26": {
+   "endoscopy_base": null,
+   "facility_pe": 21,
+   "global_days": "XXX",
+   "malpractice": 3,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 21,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 58
+  },
+  "76705-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 175,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "4",
+   "nonfacility_pe": 175,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "77067": {
+   "endoscopy_base": null,
+   "facility_pe": 299,
+   "global_days": "XXX",
+   "malpractice": 5,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 299,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 74
+  },
+  "77067-26": {
+   "endoscopy_base": null,
+   "facility_pe": 27,
+   "global_days": "XXX",
+   "malpractice": 4,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 27,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 74
+  },
+  "77067-TC": {
+   "endoscopy_base": null,
+   "facility_pe": 272,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 272,
+   "pc_tc": "1",
+   "status": "A",
+   "work": 0
+  },
+  "80048": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "80053": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "85025": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "85027": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "93000": {
+   "endoscopy_base": null,
+   "facility_pe": 27,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "6",
+   "nonfacility_pe": 27,
+   "pc_tc": "4",
+   "status": "A",
+   "work": 17
+  },
+  "93005": {
+   "endoscopy_base": null,
+   "facility_pe": 20,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "6",
+   "nonfacility_pe": 20,
+   "pc_tc": "3",
+   "status": "A",
+   "work": 0
+  },
+  "93010": {
+   "endoscopy_base": null,
+   "facility_pe": 7,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 7,
+   "pc_tc": "2",
+   "status": "A",
+   "work": 17
+  },
+  "96360": {
+   "endoscopy_base": null,
+   "facility_pe": 82,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 82,
+   "pc_tc": "5",
+   "status": "A",
+   "work": 17
+  },
+  "96361": {
+   "endoscopy_base": null,
+   "facility_pe": 29,
+   "global_days": "ZZZ",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 29,
+   "pc_tc": "5",
+   "status": "A",
+   "work": 9
+  },
+  "96365": {
+   "endoscopy_base": null,
+   "facility_pe": 176,
+   "global_days": "XXX",
+   "malpractice": 4,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 176,
+   "pc_tc": "5",
+   "status": "A",
+   "work": 21
+  },
+  "96372": {
+   "endoscopy_base": null,
+   "facility_pe": 28,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 28,
+   "pc_tc": "5",
+   "status": "A",
+   "work": 17
+  },
+  "96374": {
+   "endoscopy_base": null,
+   "facility_pe": 93,
+   "global_days": "XXX",
+   "malpractice": 2,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 93,
+   "pc_tc": "5",
+   "status": "A",
+   "work": 18
+  },
+  "97110": {
+   "endoscopy_base": null,
+   "facility_pe": 41,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "5",
+   "nonfacility_pe": 41,
+   "pc_tc": "7",
+   "status": "A",
+   "work": 45
+  },
+  "97140": {
+   "endoscopy_base": null,
+   "facility_pe": 39,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "5",
+   "nonfacility_pe": 39,
+   "pc_tc": "7",
+   "status": "A",
+   "work": 43
+  },
+  "97530": {
+   "endoscopy_base": null,
+   "facility_pe": 60,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "5",
+   "nonfacility_pe": 60,
+   "pc_tc": "7",
+   "status": "A",
+   "work": 44
+  },
+  "97597": {
+   "endoscopy_base": null,
+   "facility_pe": 13,
+   "global_days": "000",
+   "malpractice": 5,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 224,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 75
+  },
+  "99202": {
+   "endoscopy_base": null,
+   "facility_pe": 23,
+   "global_days": "XXX",
+   "malpractice": 7,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 125,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 93
+  },
+  "99203": {
+   "endoscopy_base": null,
+   "facility_pe": 38,
+   "global_days": "XXX",
+   "malpractice": 16,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 176,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 160
+  },
+  "99204": {
+   "endoscopy_base": null,
+   "facility_pe": 66,
+   "global_days": "XXX",
+   "malpractice": 24,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 247,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 260
+  },
+  "99205": {
+   "endoscopy_base": null,
+   "facility_pe": 94,
+   "global_days": "XXX",
+   "malpractice": 36,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 323,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 350
+  },
+  "99211": {
+   "endoscopy_base": null,
+   "facility_pe": 4,
+   "global_days": "XXX",
+   "malpractice": 1,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 54,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 18
+  },
+  "99212": {
+   "endoscopy_base": null,
+   "facility_pe": 17,
+   "global_days": "XXX",
+   "malpractice": 6,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 102,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 70
+  },
+  "99213": {
+   "endoscopy_base": null,
+   "facility_pe": 33,
+   "global_days": "XXX",
+   "malpractice": 9,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 146,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 130
+  },
+  "99214": {
+   "endoscopy_base": null,
+   "facility_pe": 47,
+   "global_days": "XXX",
+   "malpractice": 14,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 200,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 192
+  },
+  "99215": {
+   "endoscopy_base": null,
+   "facility_pe": 75,
+   "global_days": "XXX",
+   "malpractice": 21,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 275,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 280
+  },
+  "99281": {
+   "endoscopy_base": null,
+   "facility_pe": 5,
+   "global_days": "XXX",
+   "malpractice": 3,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 5,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 25
+  },
+  "99282": {
+   "endoscopy_base": null,
+   "facility_pe": 17,
+   "global_days": "XXX",
+   "malpractice": 11,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 17,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 93
+  },
+  "99283": {
+   "endoscopy_base": null,
+   "facility_pe": 28,
+   "global_days": "XXX",
+   "malpractice": 20,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 28,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 160
+  },
+  "99284": {
+   "endoscopy_base": null,
+   "facility_pe": 45,
+   "global_days": "XXX",
+   "malpractice": 35,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 45,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 274
+  },
+  "99285": {
+   "endoscopy_base": null,
+   "facility_pe": 65,
+   "global_days": "XXX",
+   "malpractice": 48,
+   "multiple_procedure": "0",
+   "nonfacility_pe": 65,
+   "pc_tc": "0",
+   "status": "A",
+   "work": 400
+  },
+  "G0378": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "X",
+   "work": 0
+  },
+  "J0897": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "E",
+   "work": 0
+  },
+  "J1100": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "E",
+   "work": 0
+  },
+  "J1885": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "E",
+   "work": 0
+  },
+  "J2405": {
+   "endoscopy_base": null,
+   "facility_pe": 0,
+   "global_days": "XXX",
+   "malpractice": 0,
+   "multiple_procedure": "9",
+   "nonfacility_pe": 0,
+   "pc_tc": "9",
+   "status": "E",
+   "work": 0
+  }
+ },
+ "poverty": {
+  "48_states_dc": {
+   "by_size": {
+    "1": 15960,
+    "2": 21640,
+    "3": 27320,
+    "4": 33000,
+    "5": 38680,
+    "6": 44360,
+    "7": 50040,
+    "8": 55720
+   },
+   "each_additional": 5680
+  },
+  "AK": {
+   "by_size": {
+    "1": 19950,
+    "2": 27050,
+    "3": 34150,
+    "4": 41250,
+    "5": 48350,
+    "6": 55450,
+    "7": 62550,
+    "8": 69650
+   },
+   "each_additional": 7100
+  },
+  "HI": {
+   "by_size": {
+    "1": 18360,
+    "2": 24890,
+    "3": 31420,
+    "4": 37950,
+    "5": 44480,
+    "6": 51010,
+    "7": 57540,
+    "8": 64070
+   },
+   "each_additional": 6530
+  }
+ },
+ "ptp": {
+  "hospital_outpatient": {
+   "01400|31622": 1,
+   "01400|93000": 1,
+   "01400|93005": 1,
+   "01400|93010": 1,
+   "01400|96360": 1,
+   "01400|96365": 1,
+   "01400|96372": 1,
+   "01400|96374": 1,
+   "01400|99202": 1,
+   "01400|99203": 1,
+   "01400|99204": 1,
+   "01400|99205": 1,
+   "01400|99211": 1,
+   "01400|99212": 1,
+   "01400|99213": 1,
+   "01400|99214": 1,
+   "01400|99215": 1,
+   "01400|99281": 1,
+   "01400|99282": 1,
+   "01400|99283": 1,
+   "01400|99284": 1,
+   "01400|99285": 1,
+   "10060|11055": 1,
+   "10060|11720": 1,
+   "10060|11721": 1,
+   "10060|12001": 1,
+   "10060|29580": 1,
+   "10060|93000": 1,
+   "10060|93005": 1,
+   "10060|93010": 1,
+   "10060|96360": 1,
+   "10060|96361": 1,
+   "10060|96365": 1,
+   "10060|96372": 1,
+   "10060|96374": 1,
+   "10060|97597": 1,
+   "11042|10060": 1,
+   "11042|11102": 1,
+   "11042|11720": 1,
+   "11042|11721": 1,
+   "11042|17000": 1,
+   "11042|29515": 1,
+   "11042|29580": 1,
+   "11042|93000": 1,
+   "11042|93005": 1,
+   "11042|93010": 1,
+   "11042|96360": 1,
+   "11042|96361": 1,
+   "11042|96365": 1,
+   "11042|96372": 1,
+   "11042|96374": 1,
+   "11042|97597": 1,
+   "11055|11042": 1,
+   "11055|11102": 1,
+   "11055|11720": 1,
+   "11055|11721": 1,
+   "11055|17110": 1,
+   "11055|93000": 1,
+   "11055|93005": 1,
+   "11055|93010": 1,
+   "11055|96360": 1,
+   "11055|96361": 1,
+   "11055|96365": 1,
+   "11055|96372": 1,
+   "11055|96374": 1,
+   "11055|97597": 1,
+   "11102|12001": 1,
+   "11102|17000": 1,
+   "11102|93000": 1,
+   "11102|93005": 1,
+   "11102|93010": 1,
+   "11102|96360": 1,
+   "11102|96361": 1,
+   "11102|96365": 1,
+   "11102|96372": 1,
+   "11102|96374": 1,
+   "11102|97597": 1,
+   "11102|99211": 1,
+   "11102|99212": 1,
+   "11102|99213": 1,
+   "11102|99214": 1,
+   "11102|99215": 1,
+   "11720|12001": 1,
+   "11720|29515": 1,
+   "11720|93000": 1,
+   "11720|93005": 1,
+   "11720|93010": 1,
+   "11720|96360": 1,
+   "11720|96361": 1,
+   "11720|96365": 1,
+   "11720|96372": 1,
+   "11720|96374": 1,
+   "11720|99203": 1,
+   "11720|99204": 1,
+   "11720|99205": 1,
+   "11720|99211": 1,
+   "11720|99212": 1,
+   "11720|99213": 1,
+   "11720|99214": 1,
+   "11720|99215": 1,
+   "11720|99281": 1,
+   "11720|99282": 1,
+   "11720|99283": 1,
+   "11720|99284": 1,
+   "11720|99285": 1,
+   "11721|11720": 0,
+   "11721|12001": 1,
+   "11721|29515": 1,
+   "11721|93000": 1,
+   "11721|93005": 1,
+   "11721|93010": 1,
+   "11721|96360": 1,
+   "11721|96361": 1,
+   "11721|96365": 1,
+   "11721|96372": 1,
+   "11721|96374": 1,
+   "11721|99203": 1,
+   "11721|99204": 1,
+   "11721|99205": 1,
+   "11721|99211": 1,
+   "11721|99212": 1,
+   "11721|99213": 1,
+   "11721|99214": 1,
+   "11721|99215": 1,
+   "11721|99281": 1,
+   "11721|99282": 1,
+   "11721|99283": 1,
+   "11721|99284": 1,
+   "11721|99285": 1,
+   "12001|11042": 1,
+   "12001|11055": 1,
+   "12001|93000": 1,
+   "12001|93005": 1,
+   "12001|93010": 1,
+   "12001|96360": 1,
+   "12001|96361": 1,
+   "12001|96365": 1,
+   "12001|96372": 1,
+   "12001|96374": 1,
+   "12001|97597": 1,
+   "17000|11055": 1,
+   "17000|12001": 1,
+   "17000|93000": 1,
+   "17000|93005": 1,
+   "17000|93010": 1,
+   "17000|96360": 1,
+   "17000|96361": 1,
+   "17000|96365": 1,
+   "17000|96372": 1,
+   "17000|96374": 1,
+   "17000|97597": 1,
+   "17110|11102": 1,
+   "17110|12001": 1,
+   "17110|17000": 1,
+   "17110|93000": 1,
+   "17110|93005": 1,
+   "17110|93010": 1,
+   "17110|96360": 1,
+   "17110|96361": 1,
+   "17110|96365": 1,
+   "17110|96372": 1,
+   "17110|96374": 1,
+   "17110|97597": 1,
+   "20610|10060": 1,
+   "20610|12001": 1,
+   "20610|29515": 1,
+   "20610|29580": 1,
+   "20610|93000": 1,
+   "20610|93005": 1,
+   "20610|93010": 1,
+   "20610|96360": 1,
+   "20610|96361": 1,
+   "20610|96365": 1,
+   "20610|96372": 1,
+   "20610|96374": 1,
+   "27447|11042": 1,
+   "27447|12001": 1,
+   "27447|20610": 1,
+   "27447|29870": 1,
+   "27447|29880": 1,
+   "27447|29881": 1,
+   "27447|93000": 1,
+   "27447|93005": 1,
+   "27447|93010": 1,
+   "27447|96360": 1,
+   "27447|96361": 1,
+   "27447|96365": 1,
+   "27447|96372": 1,
+   "27447|96374": 1,
+   "27447|97597": 1,
+   "29515|11055": 1,
+   "29515|12001": 1,
+   "29515|29580": 1,
+   "29515|93000": 1,
+   "29515|93005": 1,
+   "29515|93010": 1,
+   "29515|96360": 1,
+   "29515|96361": 1,
+   "29515|96365": 1,
+   "29515|96372": 1,
+   "29515|96374": 1,
+   "29580|12001": 1,
+   "29580|93000": 1,
+   "29580|93005": 1,
+   "29580|93010": 1,
+   "29580|96360": 1,
+   "29580|96361": 1,
+   "29580|96365": 1,
+   "29580|96372": 1,
+   "29580|96374": 1,
+   "29805|12001": 1,
+   "29805|20610": 1,
+   "29805|93000": 1,
+   "29805|93005": 1,
+   "29805|93010": 1,
+   "29805|96360": 1,
+   "29805|96361": 1,
+   "29805|96365": 1,
+   "29805|96372": 1,
+   "29805|96374": 1,
+   "29827|12001": 1,
+   "29827|20610": 1,
+   "29827|29805": 1,
+   "29827|93000": 1,
+   "29827|93005": 1,
+   "29827|93010": 1,
+   "29827|96360": 1,
+   "29827|96361": 1,
+   "29827|96365": 1,
+   "29827|96372": 1,
+   "29827|96374": 1,
+   "29870|12001": 1,
+   "29870|20610": 1,
+   "29870|93000": 1,
+   "29870|93005": 1,
+   "29870|93010": 1,
+   "29870|96360": 1,
+   "29870|96361": 1,
+   "29870|96365": 1,
+   "29870|96372": 1,
+   "29870|96374": 1,
+   "29880|11042": 1,
+   "29880|12001": 1,
+   "29880|20610": 1,
+   "29880|29870": 1,
+   "29880|29881": 1,
+   "29880|93000": 1,
+   "29880|93005": 1,
+   "29880|93010": 1,
+   "29880|96360": 1,
+   "29880|96361": 1,
+   "29880|96365": 1,
+   "29880|96372": 1,
+   "29880|96374": 1,
+   "29880|97597": 1,
+   "29881|11042": 1,
+   "29881|12001": 1,
+   "29881|20610": 1,
+   "29881|29870": 1,
+   "29881|93000": 1,
+   "29881|93005": 1,
+   "29881|93010": 1,
+   "29881|96360": 1,
+   "29881|96361": 1,
+   "29881|96365": 1,
+   "29881|96372": 1,
+   "29881|96374": 1,
+   "29881|97597": 1,
+   "31622|12001": 1,
+   "31622|93000": 1,
+   "31622|93005": 1,
+   "31622|93010": 1,
+   "31622|96360": 1,
+   "31622|96361": 1,
+   "31622|96365": 1,
+   "31622|96372": 1,
+   "31622|96374": 1,
+   "31623|12001": 1,
+   "31623|31622": 0,
+   "31623|93000": 1,
+   "31623|93005": 1,
+   "31623|93010": 1,
+   "31623|96360": 1,
+   "31623|96361": 1,
+   "31623|96365": 1,
+   "31623|96372": 1,
+   "31623|96374": 1,
+   "31624|12001": 1,
+   "31624|31622": 0,
+   "31624|93000": 1,
+   "31624|93005": 1,
+   "31624|93010": 1,
+   "31624|96360": 1,
+   "31624|96361": 1,
+   "31624|96365": 1,
+   "31624|96372": 1,
+   "31624|96374": 1,
+   "31625|12001": 1,
+   "31625|31622": 0,
+   "31625|93000": 1,
+   "31625|93005": 1,
+   "31625|93010": 1,
+   "31625|96360": 1,
+   "31625|96361": 1,
+   "31625|96365": 1,
+   "31625|96372": 1,
+   "31625|96374": 1,
+   "36415|99211": 1,
+   "43235|12001": 1,
+   "43235|93000": 1,
+   "43235|93005": 1,
+   "43235|93010": 1,
+   "43235|96360": 1,
+   "43235|96361": 1,
+   "43235|96365": 1,
+   "43235|96372": 1,
+   "43235|96374": 1,
+   "43239|12001": 1,
+   "43239|43235": 0,
+   "43239|93000": 1,
+   "43239|93005": 1,
+   "43239|93010": 1,
+   "43239|96360": 1,
+   "43239|96361": 1,
+   "43239|96365": 1,
+   "43239|96372": 1,
+   "43239|96374": 1,
+   "43248|11042": 1,
+   "43248|12001": 1,
+   "43248|43235": 0,
+   "43248|43239": 1,
+   "43248|93000": 1,
+   "43248|93005": 1,
+   "43248|93010": 1,
+   "43248|96360": 1,
+   "43248|96361": 1,
+   "43248|96365": 1,
+   "43248|96372": 1,
+   "43248|96374": 1,
+   "43248|97597": 1,
+   "43249|12001": 1,
+   "43249|43235": 0,
+   "43249|43239": 1,
+   "43249|93000": 1,
+   "43249|93005": 1,
+   "43249|93010": 1,
+   "43249|96360": 1,
+   "43249|96361": 1,
+   "43249|96365": 1,
+   "43249|96372": 1,
+   "43249|96374": 1,
+   "43251|11042": 1,
+   "43251|12001": 1,
+   "43251|43235": 0,
+   "43251|43239": 1,
+   "43251|93000": 1,
+   "43251|93005": 1,
+   "43251|93010": 1,
+   "43251|96360": 1,
+   "43251|96361": 1,
+   "43251|96365": 1,
+   "43251|96372": 1,
+   "43251|96374": 1,
+   "43251|97597": 1,
+   "45378|12001": 1,
+   "45378|93000": 1,
+   "45378|93005": 1,
+   "45378|93010": 1,
+   "45378|96360": 1,
+   "45378|96361": 1,
+   "45378|96365": 1,
+   "45378|96372": 1,
+   "45378|96374": 1,
+   "45380|12001": 1,
+   "45380|45378": 0,
+   "45380|93000": 1,
+   "45380|93005": 1,
+   "45380|93010": 1,
+   "45380|96360": 1,
+   "45380|96361": 1,
+   "45380|96365": 1,
+   "45380|96372": 1,
+   "45380|96374": 1,
+   "45385|11042": 1,
+   "45385|12001": 1,
+   "45385|45378": 0,
+   "45385|45380": 1,
+   "45385|93000": 1,
+   "45385|93005": 1,
+   "45385|93010": 1,
+   "45385|96360": 1,
+   "45385|96361": 1,
+   "45385|96365": 1,
+   "45385|96372": 1,
+   "45385|96374": 1,
+   "45385|97597": 1,
+   "47562|11042": 1,
+   "47562|12001": 1,
+   "47562|93000": 1,
+   "47562|93005": 1,
+   "47562|93010": 1,
+   "47562|96360": 1,
+   "47562|96361": 1,
+   "47562|96365": 1,
+   "47562|96372": 1,
+   "47562|96374": 1,
+   "47562|97597": 1,
+   "49505|12001": 1,
+   "49505|93000": 1,
+   "49505|93005": 1,
+   "49505|93010": 1,
+   "49505|96360": 1,
+   "49505|96361": 1,
+   "49505|96365": 1,
+   "49505|96372": 1,
+   "49505|96374": 1,
+   "52000|12001": 1,
+   "52000|93000": 1,
+   "52000|93005": 1,
+   "52000|93010": 1,
+   "52000|96360": 1,
+   "52000|96361": 1,
+   "52000|96365": 1,
+   "52000|96372": 1,
+   "52000|96374": 1,
+   "52005|12001": 1,
+   "52005|52000": 0,
+   "52005|93000": 1,
+   "52005|93005": 1,
+   "52005|93010": 1,
+   "52005|96360": 1,
+   "52005|96361": 1,
+   "52005|96365": 1,
+   "52005|96372": 1,
+   "52005|96374": 1,
+   "52204|12001": 1,
+   "52204|52000": 0,
+   "52204|52005": 1,
+   "52204|93000": 1,
+   "52204|93005": 1,
+   "52204|93010": 1,
+   "52204|96360": 1,
+   "52204|96361": 1,
+   "52204|96365": 1,
+   "52204|96372": 1,
+   "52204|96374": 1,
+   "52332|11042": 1,
+   "52332|12001": 1,
+   "52332|52000": 0,
+   "52332|52005": 1,
+   "52332|52204": 1,
+   "52332|93000": 1,
+   "52332|93005": 1,
+   "52332|93010": 1,
+   "52332|96360": 1,
+   "52332|96361": 1,
+   "52332|96365": 1,
+   "52332|96372": 1,
+   "52332|96374": 1,
+   "52332|97597": 1,
+   "74177|96360": 1,
+   "74177|96365": 1,
+   "74177|96374": 1,
+   "76700|76705": 1,
+   "80053|80048": 0,
+   "85025|85027": 1,
+   "93000|93005": 1,
+   "93000|93010": 1,
+   "93000|99211": 1,
+   "93005|99211": 1,
+   "93010|99211": 1,
+   "96360|96372": 1,
+   "96360|96374": 1,
+   "96360|99202": 1,
+   "96360|99203": 1,
+   "96360|99204": 1,
+   "96360|99205": 1,
+   "96360|99211": 1,
+   "96360|99212": 1,
+   "96360|99213": 1,
+   "96360|99214": 1,
+   "96360|99215": 1,
+   "96365|96360": 1,
+   "96365|96372": 1,
+   "96365|96374": 1,
+   "96365|99202": 1,
+   "96365|99203": 1,
+   "96365|99204": 1,
+   "96365|99205": 1,
+   "96365|99211": 1,
+   "96365|99212": 1,
+   "96365|99213": 1,
+   "96365|99214": 1,
+   "96365|99215": 1,
+   "96372|99202": 1,
+   "96372|99203": 1,
+   "96372|99204": 1,
+   "96372|99205": 1,
+   "96372|99211": 1,
+   "96372|99212": 1,
+   "96372|99213": 1,
+   "96372|99214": 1,
+   "96372|99215": 1,
+   "96374|96372": 1,
+   "96374|99202": 1,
+   "96374|99203": 1,
+   "96374|99204": 1,
+   "96374|99205": 1,
+   "96374|99211": 1,
+   "96374|99212": 1,
+   "96374|99213": 1,
+   "96374|99214": 1,
+   "96374|99215": 1,
+   "97597|11720": 1,
+   "97597|11721": 1,
+   "97597|29515": 1,
+   "97597|29580": 1,
+   "97597|93000": 1,
+   "97597|93005": 1,
+   "97597|93010": 1,
+   "97597|96360": 1,
+   "97597|96361": 1,
+   "97597|96365": 1,
+   "97597|96372": 1,
+   "97597|96374": 1,
+   "99202|99211": 1,
+   "99202|99212": 1,
+   "99202|99213": 1,
+   "99202|99214": 1,
+   "99202|99215": 1,
+   "99203|99202": 1,
+   "99203|99211": 1,
+   "99203|99212": 1,
+   "99203|99213": 1,
+   "99203|99214": 1,
+   "99203|99215": 1,
+   "99204|99202": 1,
+   "99204|99203": 1,
+   "99204|99211": 1,
+   "99204|99212": 1,
+   "99204|99213": 1,
+   "99204|99214": 1,
+   "99204|99215": 1,
+   "99205|99202": 1,
+   "99205|99203": 1,
+   "99205|99204": 1,
+   "99205|99211": 1,
+   "99205|99212": 1,
+   "99205|99213": 1,
+   "99205|99214": 1,
+   "99205|99215": 1,
+   "99212|99211": 1,
+   "99213|99211": 1,
+   "99213|99212": 1,
+   "99214|99211": 1,
+   "99214|99212": 1,
+   "99214|99213": 1,
+   "99215|99211": 1,
+   "99215|99212": 1,
+   "99215|99213": 1,
+   "99215|99214": 1,
+   "99282|99281": 1,
+   "99283|99281": 1,
+   "99283|99282": 1,
+   "99284|99281": 1,
+   "99284|99282": 1,
+   "99284|99283": 1,
+   "99285|99281": 1,
+   "99285|99282": 1,
+   "99285|99283": 1,
+   "99285|99284": 1
+  },
+  "practitioner": {
+   "01400|31622": 1,
+   "01400|93000": 1,
+   "01400|93005": 1,
+   "01400|93010": 1,
+   "01400|96360": 0,
+   "01400|96365": 0,
+   "01400|96372": 0,
+   "01400|96374": 0,
+   "01400|99202": 0,
+   "01400|99203": 0,
+   "01400|99204": 0,
+   "01400|99205": 0,
+   "01400|99211": 0,
+   "01400|99212": 0,
+   "01400|99213": 0,
+   "01400|99214": 0,
+   "01400|99215": 0,
+   "01400|99281": 0,
+   "01400|99282": 0,
+   "01400|99283": 0,
+   "01400|99284": 0,
+   "01400|99285": 0,
+   "10060|11055": 1,
+   "10060|11720": 1,
+   "10060|11721": 1,
+   "10060|12001": 1,
+   "10060|29580": 1,
+   "10060|93000": 1,
+   "10060|93005": 1,
+   "10060|93010": 1,
+   "10060|96360": 1,
+   "10060|96361": 1,
+   "10060|96365": 1,
+   "10060|96372": 1,
+   "10060|96374": 1,
+   "10060|97597": 1,
+   "10060|99211": 1,
+   "10060|99212": 1,
+   "10060|99213": 1,
+   "10060|99214": 1,
+   "10060|99215": 1,
+   "11042|10060": 1,
+   "11042|11720": 1,
+   "11042|11721": 1,
+   "11042|17000": 1,
+   "11042|29515": 1,
+   "11042|29580": 1,
+   "11042|93000": 1,
+   "11042|93005": 1,
+   "11042|93010": 1,
+   "11042|96360": 1,
+   "11042|96361": 1,
+   "11042|96365": 1,
+   "11042|96372": 1,
+   "11042|96374": 1,
+   "11042|97597": 1,
+   "11042|99211": 1,
+   "11042|99212": 1,
+   "11042|99213": 1,
+   "11042|99214": 1,
+   "11042|99215": 1,
+   "11055|11042": 1,
+   "11055|11720": 1,
+   "11055|11721": 1,
+   "11055|17110": 1,
+   "11055|93000": 1,
+   "11055|93005": 1,
+   "11055|93010": 1,
+   "11055|96360": 1,
+   "11055|96361": 1,
+   "11055|96365": 1,
+   "11055|96372": 1,
+   "11055|96374": 1,
+   "11055|97597": 1,
+   "11055|99211": 1,
+   "11055|99212": 1,
+   "11055|99213": 1,
+   "11055|99214": 1,
+   "11055|99215": 1,
+   "11102|11042": 1,
+   "11102|11055": 1,
+   "11102|12001": 1,
+   "11102|17000": 1,
+   "11102|93000": 1,
+   "11102|93005": 1,
+   "11102|93010": 1,
+   "11102|96360": 1,
+   "11102|96361": 1,
+   "11102|96365": 1,
+   "11102|96372": 1,
+   "11102|96374": 1,
+   "11102|97597": 1,
+   "11102|99211": 1,
+   "11102|99212": 1,
+   "11102|99213": 1,
+   "11102|99214": 1,
+   "11102|99215": 1,
+   "11720|12001": 1,
+   "11720|29515": 1,
+   "11720|93000": 1,
+   "11720|93005": 1,
+   "11720|93010": 1,
+   "11720|96360": 1,
+   "11720|96361": 1,
+   "11720|96365": 1,
+   "11720|96372": 1,
+   "11720|96374": 1,
+   "11720|99203": 1,
+   "11720|99204": 1,
+   "11720|99205": 1,
+   "11720|99211": 1,
+   "11720|99212": 1,
+   "11720|99213": 1,
+   "11720|99214": 1,
+   "11720|99215": 1,
+   "11720|99281": 1,
+   "11720|99282": 1,
+   "11720|99283": 1,
+   "11720|99284": 1,
+   "11720|99285": 1,
+   "11721|11720": 0,
+   "11721|12001": 1,
+   "11721|29515": 1,
+   "11721|93000": 1,
+   "11721|93005": 1,
+   "11721|93010": 1,
+   "11721|96360": 1,
+   "11721|96361": 1,
+   "11721|96365": 1,
+   "11721|96372": 1,
+   "11721|96374": 1,
+   "11721|99203": 1,
+   "11721|99204": 1,
+   "11721|99205": 1,
+   "11721|99211": 1,
+   "11721|99212": 1,
+   "11721|99213": 1,
+   "11721|99214": 1,
+   "11721|99215": 1,
+   "11721|99281": 1,
+   "11721|99282": 1,
+   "11721|99283": 1,
+   "11721|99284": 1,
+   "11721|99285": 1,
+   "12001|11042": 1,
+   "12001|11055": 1,
+   "12001|93000": 1,
+   "12001|93005": 1,
+   "12001|93010": 1,
+   "12001|96360": 1,
+   "12001|96361": 1,
+   "12001|96365": 1,
+   "12001|96372": 1,
+   "12001|96374": 1,
+   "12001|97597": 1,
+   "12001|99211": 1,
+   "12001|99212": 1,
+   "12001|99213": 1,
+   "12001|99214": 1,
+   "12001|99215": 1,
+   "17000|11055": 1,
+   "17000|12001": 1,
+   "17000|93000": 1,
+   "17000|93005": 1,
+   "17000|93010": 1,
+   "17000|96360": 1,
+   "17000|96361": 1,
+   "17000|96365": 1,
+   "17000|96372": 1,
+   "17000|96374": 1,
+   "17000|97597": 1,
+   "17000|99211": 1,
+   "17000|99212": 1,
+   "17000|99213": 1,
+   "17000|99214": 1,
+   "17000|99215": 1,
+   "17110|11102": 1,
+   "17110|12001": 1,
+   "17110|17000": 1,
+   "17110|93000": 1,
+   "17110|93005": 1,
+   "17110|93010": 1,
+   "17110|96360": 1,
+   "17110|96361": 1,
+   "17110|96365": 1,
+   "17110|96372": 1,
+   "17110|96374": 1,
+   "17110|97597": 1,
+   "17110|99211": 1,
+   "17110|99212": 1,
+   "17110|99213": 1,
+   "17110|99214": 1,
+   "17110|99215": 1,
+   "20610|10060": 1,
+   "20610|12001": 1,
+   "20610|29515": 1,
+   "20610|29580": 1,
+   "20610|93000": 1,
+   "20610|93005": 1,
+   "20610|93010": 1,
+   "20610|96360": 1,
+   "20610|96361": 1,
+   "20610|96365": 1,
+   "20610|96372": 1,
+   "20610|96374": 1,
+   "20610|99211": 1,
+   "20610|99212": 1,
+   "20610|99213": 1,
+   "20610|99214": 1,
+   "20610|99215": 1,
+   "27447|11042": 1,
+   "27447|12001": 1,
+   "27447|20610": 1,
+   "27447|29870": 1,
+   "27447|29880": 1,
+   "27447|29881": 1,
+   "27447|93000": 1,
+   "27447|93005": 1,
+   "27447|93010": 1,
+   "27447|96360": 1,
+   "27447|96361": 1,
+   "27447|96365": 1,
+   "27447|96372": 1,
+   "27447|96374": 1,
+   "27447|97597": 1,
+   "27447|99211": 1,
+   "27447|99212": 1,
+   "27447|99213": 1,
+   "27447|99214": 1,
+   "27447|99215": 1,
+   "29515|11055": 1,
+   "29515|12001": 1,
+   "29515|29580": 1,
+   "29515|93000": 1,
+   "29515|93005": 1,
+   "29515|93010": 1,
+   "29515|96360": 1,
+   "29515|96361": 1,
+   "29515|96365": 1,
+   "29515|96372": 1,
+   "29515|96374": 1,
+   "29515|99211": 1,
+   "29515|99212": 1,
+   "29515|99213": 1,
+   "29515|99214": 1,
+   "29515|99215": 1,
+   "29515|99281": 1,
+   "29515|99282": 1,
+   "29515|99283": 1,
+   "29515|99284": 1,
+   "29515|99285": 1,
+   "29580|12001": 1,
+   "29580|93000": 1,
+   "29580|93005": 1,
+   "29580|93010": 1,
+   "29580|96360": 1,
+   "29580|96361": 1,
+   "29580|96365": 1,
+   "29580|96372": 1,
+   "29580|96374": 1,
+   "29580|99211": 1,
+   "29580|99212": 1,
+   "29580|99213": 1,
+   "29580|99214": 1,
+   "29580|99215": 1,
+   "29580|99281": 1,
+   "29580|99282": 1,
+   "29580|99283": 1,
+   "29580|99284": 1,
+   "29580|99285": 1,
+   "29805|12001": 1,
+   "29805|20610": 1,
+   "29805|93000": 1,
+   "29805|93005": 1,
+   "29805|93010": 1,
+   "29805|96360": 1,
+   "29805|96361": 1,
+   "29805|96365": 1,
+   "29805|96372": 1,
+   "29805|96374": 1,
+   "29805|99211": 1,
+   "29805|99212": 1,
+   "29805|99213": 1,
+   "29805|99214": 1,
+   "29805|99215": 1,
+   "29827|12001": 1,
+   "29827|20610": 1,
+   "29827|29805": 1,
+   "29827|93000": 1,
+   "29827|93005": 1,
+   "29827|93010": 1,
+   "29827|96360": 1,
+   "29827|96361": 1,
+   "29827|96365": 1,
+   "29827|96372": 1,
+   "29827|96374": 1,
+   "29827|99211": 1,
+   "29827|99212": 1,
+   "29827|99213": 1,
+   "29827|99214": 1,
+   "29827|99215": 1,
+   "29870|01400": 0,
+   "29870|12001": 1,
+   "29870|20610": 1,
+   "29870|93000": 1,
+   "29870|93005": 1,
+   "29870|93010": 1,
+   "29870|96360": 1,
+   "29870|96361": 1,
+   "29870|96365": 1,
+   "29870|96372": 1,
+   "29870|96374": 1,
+   "29870|99211": 1,
+   "29870|99212": 1,
+   "29870|99213": 1,
+   "29870|99214": 1,
+   "29870|99215": 1,
+   "29880|01400": 0,
+   "29880|11042": 1,
+   "29880|12001": 1,
+   "29880|20610": 1,
+   "29880|29870": 1,
+   "29880|29881": 1,
+   "29880|93000": 1,
+   "29880|93005": 1,
+   "29880|93010": 1,
+   "29880|96360": 1,
+   "29880|96361": 1,
+   "29880|96365": 1,
+   "29880|96372": 1,
+   "29880|96374": 1,
+   "29880|97597": 1,
+   "29880|99211": 1,
+   "29880|99212": 1,
+   "29880|99213": 1,
+   "29880|99214": 1,
+   "29880|99215": 1,
+   "29881|01400": 0,
+   "29881|11042": 1,
+   "29881|12001": 1,
+   "29881|20610": 1,
+   "29881|29870": 1,
+   "29881|93000": 1,
+   "29881|93005": 1,
+   "29881|93010": 1,
+   "29881|96360": 1,
+   "29881|96361": 1,
+   "29881|96365": 1,
+   "29881|96372": 1,
+   "29881|96374": 1,
+   "29881|97597": 1,
+   "29881|99211": 1,
+   "29881|99212": 1,
+   "29881|99213": 1,
+   "29881|99214": 1,
+   "29881|99215": 1,
+   "31622|12001": 1,
+   "31622|93000": 1,
+   "31622|93005": 1,
+   "31622|93010": 1,
+   "31622|96360": 1,
+   "31622|96361": 1,
+   "31622|96365": 1,
+   "31622|96372": 1,
+   "31622|96374": 1,
+   "31622|99211": 1,
+   "31622|99212": 1,
+   "31622|99213": 1,
+   "31622|99214": 1,
+   "31622|99215": 1,
+   "31623|12001": 1,
+   "31623|31622": 0,
+   "31623|93000": 1,
+   "31623|93005": 1,
+   "31623|93010": 1,
+   "31623|96360": 1,
+   "31623|96361": 1,
+   "31623|96365": 1,
+   "31623|96372": 1,
+   "31623|96374": 1,
+   "31623|99211": 1,
+   "31623|99212": 1,
+   "31623|99213": 1,
+   "31623|99214": 1,
+   "31623|99215": 1,
+   "31624|12001": 1,
+   "31624|31622": 0,
+   "31624|93000": 1,
+   "31624|93005": 1,
+   "31624|93010": 1,
+   "31624|96360": 1,
+   "31624|96361": 1,
+   "31624|96365": 1,
+   "31624|96372": 1,
+   "31624|96374": 1,
+   "31624|99211": 1,
+   "31624|99212": 1,
+   "31624|99213": 1,
+   "31624|99214": 1,
+   "31624|99215": 1,
+   "31625|12001": 1,
+   "31625|31622": 0,
+   "31625|93000": 1,
+   "31625|93005": 1,
+   "31625|93010": 1,
+   "31625|96360": 1,
+   "31625|96361": 1,
+   "31625|96365": 1,
+   "31625|96372": 1,
+   "31625|96374": 1,
+   "31625|99211": 1,
+   "31625|99212": 1,
+   "31625|99213": 1,
+   "31625|99214": 1,
+   "31625|99215": 1,
+   "36415|99211": 1,
+   "43235|12001": 1,
+   "43235|93000": 1,
+   "43235|93005": 1,
+   "43235|93010": 1,
+   "43235|96360": 1,
+   "43235|96361": 1,
+   "43235|96365": 1,
+   "43235|96372": 1,
+   "43235|96374": 1,
+   "43235|99211": 1,
+   "43235|99212": 1,
+   "43235|99213": 1,
+   "43235|99214": 1,
+   "43235|99215": 1,
+   "43239|12001": 1,
+   "43239|43235": 0,
+   "43239|93000": 1,
+   "43239|93005": 1,
+   "43239|93010": 1,
+   "43239|96360": 1,
+   "43239|96361": 1,
+   "43239|96365": 1,
+   "43239|96372": 1,
+   "43239|96374": 1,
+   "43239|99211": 1,
+   "43239|99212": 1,
+   "43239|99213": 1,
+   "43239|99214": 1,
+   "43239|99215": 1,
+   "43248|11042": 1,
+   "43248|12001": 1,
+   "43248|43235": 0,
+   "43248|43239": 1,
+   "43248|93000": 1,
+   "43248|93005": 1,
+   "43248|93010": 1,
+   "43248|96360": 1,
+   "43248|96361": 1,
+   "43248|96365": 1,
+   "43248|96372": 1,
+   "43248|96374": 1,
+   "43248|97597": 1,
+   "43248|99211": 1,
+   "43248|99212": 1,
+   "43248|99213": 1,
+   "43248|99214": 1,
+   "43248|99215": 1,
+   "43249|12001": 1,
+   "43249|43235": 0,
+   "43249|43239": 1,
+   "43249|93000": 1,
+   "43249|93005": 1,
+   "43249|93010": 1,
+   "43249|96360": 1,
+   "43249|96361": 1,
+   "43249|96365": 1,
+   "43249|96372": 1,
+   "43249|96374": 1,
+   "43249|99211": 1,
+   "43249|99212": 1,
+   "43249|99213": 1,
+   "43249|99214": 1,
+   "43249|99215": 1,
+   "43251|11042": 1,
+   "43251|12001": 1,
+   "43251|43235": 0,
+   "43251|43239": 1,
+   "43251|93000": 1,
+   "43251|93005": 1,
+   "43251|93010": 1,
+   "43251|96360": 1,
+   "43251|96361": 1,
+   "43251|96365": 1,
+   "43251|96372": 1,
+   "43251|96374": 1,
+   "43251|97597": 1,
+   "43251|99211": 1,
+   "43251|99212": 1,
+   "43251|99213": 1,
+   "43251|99214": 1,
+   "43251|99215": 1,
+   "45378|12001": 1,
+   "45378|93000": 1,
+   "45378|93005": 1,
+   "45378|93010": 1,
+   "45378|96360": 1,
+   "45378|96361": 1,
+   "45378|96365": 1,
+   "45378|96372": 1,
+   "45378|96374": 1,
+   "45378|99211": 1,
+   "45378|99212": 1,
+   "45378|99213": 1,
+   "45378|99214": 1,
+   "45378|99215": 1,
+   "45380|12001": 1,
+   "45380|45378": 0,
+   "45380|93000": 1,
+   "45380|93005": 1,
+   "45380|93010": 1,
+   "45380|96360": 1,
+   "45380|96361": 1,
+   "45380|96365": 1,
+   "45380|96372": 1,
+   "45380|96374": 1,
+   "45380|99211": 1,
+   "45380|99212": 1,
+   "45380|99213": 1,
+   "45380|99214": 1,
+   "45380|99215": 1,
+   "45385|11042": 1,
+   "45385|12001": 1,
+   "45385|45378": 0,
+   "45385|45380": 1,
+   "45385|93000": 1,
+   "45385|93005": 1,
+   "45385|93010": 1,
+   "45385|96360": 1,
+   "45385|96361": 1,
+   "45385|96365": 1,
+   "45385|96372": 1,
+   "45385|96374": 1,
+   "45385|97597": 1,
+   "45385|99211": 1,
+   "45385|99212": 1,
+   "45385|99213": 1,
+   "45385|99214": 1,
+   "45385|99215": 1,
+   "47562|11042": 1,
+   "47562|12001": 1,
+   "47562|93000": 1,
+   "47562|93005": 1,
+   "47562|93010": 1,
+   "47562|96360": 1,
+   "47562|96361": 1,
+   "47562|96365": 1,
+   "47562|96372": 1,
+   "47562|96374": 1,
+   "47562|97597": 1,
+   "47562|99211": 1,
+   "47562|99212": 1,
+   "47562|99213": 1,
+   "47562|99214": 1,
+   "47562|99215": 1,
+   "49505|12001": 1,
+   "49505|93000": 1,
+   "49505|93005": 1,
+   "49505|93010": 1,
+   "49505|96360": 1,
+   "49505|96361": 1,
+   "49505|96365": 1,
+   "49505|96372": 1,
+   "49505|96374": 1,
+   "49505|99211": 1,
+   "49505|99212": 1,
+   "49505|99213": 1,
+   "49505|99214": 1,
+   "49505|99215": 1,
+   "52000|12001": 1,
+   "52000|93000": 1,
+   "52000|93005": 1,
+   "52000|93010": 1,
+   "52000|96360": 1,
+   "52000|96361": 1,
+   "52000|96365": 1,
+   "52000|96372": 1,
+   "52000|96374": 1,
+   "52000|99211": 1,
+   "52000|99212": 1,
+   "52000|99213": 1,
+   "52000|99214": 1,
+   "52000|99215": 1,
+   "52005|12001": 1,
+   "52005|52000": 0,
+   "52005|93000": 1,
+   "52005|93005": 1,
+   "52005|93010": 1,
+   "52005|96360": 1,
+   "52005|96361": 1,
+   "52005|96365": 1,
+   "52005|96372": 1,
+   "52005|96374": 1,
+   "52005|99211": 1,
+   "52005|99212": 1,
+   "52005|99213": 1,
+   "52005|99214": 1,
+   "52005|99215": 1,
+   "52204|12001": 1,
+   "52204|52000": 0,
+   "52204|52005": 1,
+   "52204|93000": 1,
+   "52204|93005": 1,
+   "52204|93010": 1,
+   "52204|96360": 1,
+   "52204|96361": 1,
+   "52204|96365": 1,
+   "52204|96372": 1,
+   "52204|96374": 1,
+   "52204|99211": 1,
+   "52204|99212": 1,
+   "52204|99213": 1,
+   "52204|99214": 1,
+   "52204|99215": 1,
+   "52332|11042": 1,
+   "52332|12001": 1,
+   "52332|52000": 0,
+   "52332|52005": 1,
+   "52332|52204": 1,
+   "52332|93000": 1,
+   "52332|93005": 1,
+   "52332|93010": 1,
+   "52332|96360": 1,
+   "52332|96361": 1,
+   "52332|96365": 1,
+   "52332|96372": 1,
+   "52332|96374": 1,
+   "52332|97597": 1,
+   "52332|99211": 1,
+   "52332|99212": 1,
+   "52332|99213": 1,
+   "52332|99214": 1,
+   "52332|99215": 1,
+   "74177|96360": 1,
+   "74177|96365": 1,
+   "74177|96374": 1,
+   "76700|76705": 1,
+   "80053|80048": 0,
+   "85025|85027": 1,
+   "93000|93005": 1,
+   "93000|93010": 1,
+   "93000|99211": 1,
+   "93005|99211": 1,
+   "93010|99211": 1,
+   "96360|96372": 1,
+   "96360|96374": 1,
+   "96360|99202": 1,
+   "96360|99203": 1,
+   "96360|99204": 1,
+   "96360|99205": 1,
+   "96360|99211": 0,
+   "96360|99212": 1,
+   "96360|99213": 1,
+   "96360|99214": 1,
+   "96360|99215": 1,
+   "96365|96360": 1,
+   "96365|96372": 1,
+   "96365|96374": 1,
+   "96365|99202": 1,
+   "96365|99203": 1,
+   "96365|99204": 1,
+   "96365|99205": 1,
+   "96365|99211": 0,
+   "96365|99212": 1,
+   "96365|99213": 1,
+   "96365|99214": 1,
+   "96365|99215": 1,
+   "96372|99202": 1,
+   "96372|99203": 1,
+   "96372|99204": 1,
+   "96372|99205": 1,
+   "96372|99211": 0,
+   "96372|99212": 1,
+   "96372|99213": 1,
+   "96372|99214": 1,
+   "96372|99215": 1,
+   "96374|96372": 1,
+   "96374|99202": 1,
+   "96374|99203": 1,
+   "96374|99204": 1,
+   "96374|99205": 1,
+   "96374|99211": 0,
+   "96374|99212": 1,
+   "96374|99213": 1,
+   "96374|99214": 1,
+   "96374|99215": 1,
+   "97597|01400": 0,
+   "97597|11720": 1,
+   "97597|11721": 1,
+   "97597|29515": 1,
+   "97597|29580": 1,
+   "97597|93000": 1,
+   "97597|93005": 1,
+   "97597|93010": 1,
+   "97597|96360": 1,
+   "97597|96361": 1,
+   "97597|96365": 1,
+   "97597|96372": 1,
+   "97597|96374": 1,
+   "97597|99211": 1,
+   "97597|99212": 1,
+   "97597|99213": 1,
+   "97597|99214": 1,
+   "97597|99215": 1,
+   "99202|99211": 1,
+   "99202|99212": 1,
+   "99202|99213": 1,
+   "99202|99214": 1,
+   "99202|99215": 1,
+   "99203|99202": 0,
+   "99203|99211": 1,
+   "99203|99212": 1,
+   "99203|99213": 1,
+   "99203|99214": 1,
+   "99203|99215": 1,
+   "99204|99202": 0,
+   "99204|99203": 0,
+   "99204|99211": 1,
+   "99204|99212": 1,
+   "99204|99213": 1,
+   "99204|99214": 1,
+   "99204|99215": 1,
+   "99205|99202": 0,
+   "99205|99203": 0,
+   "99205|99204": 0,
+   "99205|99211": 1,
+   "99205|99212": 1,
+   "99205|99213": 1,
+   "99205|99214": 1,
+   "99205|99215": 1,
+   "99212|99211": 1,
+   "99213|99211": 1,
+   "99213|99212": 1,
+   "99214|99211": 1,
+   "99214|99212": 1,
+   "99214|99213": 1,
+   "99215|99211": 1,
+   "99215|99212": 1,
+   "99215|99213": 1,
+   "99215|99214": 1,
+   "99281|96360": 1,
+   "99281|96365": 1,
+   "99281|96372": 1,
+   "99281|96374": 1,
+   "99282|96360": 1,
+   "99282|96365": 1,
+   "99282|96372": 1,
+   "99282|96374": 1,
+   "99282|99281": 1,
+   "99283|96360": 1,
+   "99283|96365": 1,
+   "99283|96372": 1,
+   "99283|96374": 1,
+   "99283|99281": 1,
+   "99283|99282": 1,
+   "99284|96360": 1,
+   "99284|96365": 1,
+   "99284|96372": 1,
+   "99284|96374": 1,
+   "99284|99281": 1,
+   "99284|99282": 1,
+   "99284|99283": 1,
+   "99285|96360": 1,
+   "99285|96365": 1,
+   "99285|96372": 1,
+   "99285|96374": 1,
+   "99285|99281": 1,
+   "99285|99282": 1,
+   "99285|99283": 1,
+   "99285|99284": 1
+  }
+ },
+ "tables": {
+  "conversion_factor": "conversion_factors (standard_non_qp)",
+  "gpci": "gpci",
+  "mue": "ncci_mue",
+  "opps": "opps_addendum_b",
+  "ownership": "hospitals (hospital_ownership, is_nonprofit)",
+  "pfs": "pfs_rvu",
+  "poverty": "data/v3fix_reference.json, fpl_2026 (Federal Register 2026-00755)",
+  "ptp": "ncci_ptp, rows with active_2026q4 = 1"
+ },
+ "units": {
+  "conversion_factor": "ten-thousandths of a dollar",
+  "gpci": "thousandths",
+  "opps rate": "mills",
+  "pfs work, nonfacility_pe, facility_pe, malpractice": "hundredths of an RVU",
+  "poverty": "dollars"
+ },
+ "valid": {
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31"
+ }
+}
