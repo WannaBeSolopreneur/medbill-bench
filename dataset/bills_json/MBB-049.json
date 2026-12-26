@@ -29,7 +29,7 @@
       "revenue_code": "0450",
       "hcpcs": "12002",
       "modifier": null,
-      "description": "Simple skin wound repair, 2.6 to 7.5 cm",
+      "description": "Simple stitches, cut of 2.6 to 7.5 cm",
       "units": 1,
       "unit_price": 657.0,
       "line_total": 657.0
@@ -49,7 +49,7 @@
       "revenue_code": "0450",
       "hcpcs": "12001",
       "modifier": null,
-      "description": "Simple skin wound repair, 2.5 cm or less",
+      "description": "Simple stitches, cut up to 2.5 cm",
       "units": 1,
       "unit_price": 676.0,
       "line_total": 676.0

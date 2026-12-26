@@ -11,7 +11,7 @@ STATEMENT DATE            11/14/2026                           29 PAYMENTS      
 24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
 
 1       10/19/2026       23      99284              ER VISIT LEVEL 4                                  1     1366              $627.85
-2       10/19/2026       23      71046              XR CHEST 2 VIEWS                                  1     1366               $43.71
+2       10/19/2026       23      71046              XR CHEST FRONT + SIDE                             1     1366               $43.71
 
 28 TOTAL CHARGE                                                                                                             $671.56
 

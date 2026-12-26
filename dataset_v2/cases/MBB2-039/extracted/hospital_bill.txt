@@ -31,7 +31,7 @@ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL 
 DETAIL OF CHARGES
 LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
 
-1     10/23/2026        0510        SHAVE SKIN LESION TRUNK/ARM/LEG                    11300      1    $1,278.69
+1     10/23/2026        0510        SHAVE OFF SKIN SPOT BODY/LIMB                      11300      1    $1,278.69
 2     10/23/2026        0510        SKIN BX TANGENTIAL 1ST LESION                      11102-59   1    $1,123.36
 3     10/23/2026        0250        LIDOCAINE 1% 10ML                                             1       $68.44
 4     10/23/2026        0310        SURG PATH TISSUE EXAM LVL IV                       88305      1     $238.70

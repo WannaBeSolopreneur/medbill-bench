@@ -15,9 +15,9 @@ LN     FL42    FL43 DESCRIPTION                                         FL44 HCP
 01     0250    NITROGLYCERIN IV DRIP                                                   10/22/2026    1           98.89      0.00
 02     0250    ASPIRIN 81MG CHEW X4                                                    10/22/2026    1           42.53      0.00
 03     0300    VENIPUNCTURE                                             36415          10/22/2026    2           80.20      0.00
-04     0301    TROPONIN QUANT                                           84484-91       10/22/2026    1          119.36      0.00
-05     0301    TROPONIN QUANT                                           84484          10/22/2026    1          119.36      0.00
-06     0301    COMPREHENSIVE METABOLIC PNL                              80053          10/22/2026    1          284.75      0.00
+04     0301    TROPONIN HEART TEST                                      84484-91       10/22/2026    1          119.36      0.00
+05     0301    TROPONIN HEART TEST                                      84484          10/22/2026    1          119.36      0.00
+06     0301    FULL CHEMISTRY BLOOD PNL                                 80053          10/22/2026    1          284.75      0.00
 07     0305    CBC W/ AUTO DIFF                                         85025          10/22/2026    1          141.51      0.00
 08     0350    CT ANGIO CHEST W/WO CONTRAST                             71275          10/22/2026    1          629.91      0.00
 09     0450    ER VISIT LEVEL 5                                         99285          10/22/2026    1        2,140.76      0.00

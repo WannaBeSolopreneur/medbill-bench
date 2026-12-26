@@ -40,8 +40,8 @@ LN    DATE              REV         DESCRIPTION                                 
 1     10/14/2026        0450        ER VISIT LEVEL 3                                   99283      1     $925.52
 2     10/14/2026        0306        FLU RAPID TEST                                     87804      1      $71.50
 3     10/14/2026        0250        COUGH SYRUP DOSE                                              1      $38.14
-4     10/14/2026        0972        XR CHEST 2 VIEWS READ                              71046-26   1      $25.86
-5     10/14/2026        0324        XR CHEST 2 VIEWS                                   71046      1     $324.03
+4     10/14/2026        0972        XR CHEST FRONT + SIDE READ                         71046-26   1      $25.86
+5     10/14/2026        0324        XR CHEST FRONT + SIDE                              71046      1     $324.03
                                     PAGE SUBTOTAL                                                     $1,385.05
                                     RUNNING TOTAL OF CHARGES                                          $1,385.05
 

@@ -14,7 +14,7 @@ LN   FL42      FL43 DESCRIPTION                                         FL44 HCP
 
 01   0260      IV HYDRATION FIRST HOUR                                  96360          10/27/2026   1            659.58      0.00
 02   0300      VENIPUNCTURE                                             36415          10/27/2026   1             38.67      0.00
-03   0301      COMPREHENSIVE METABOLIC PNL                              80053          10/27/2026   1            281.48      0.00
+03   0301      FULL CHEMISTRY BLOOD PNL                                 80053          10/27/2026   1            281.48      0.00
 04   0305      CBC W/ AUTO DIFF                                         85025          10/27/2026   1            143.96      0.00
 05   0450      ER VISIT LEVEL 4                                         99284-25       10/27/2026   1          2,002.67      0.00
 06   0460      PULSE OXIMETRY SPOT CHECK                                94760          10/27/2026   1             75.42      0.00

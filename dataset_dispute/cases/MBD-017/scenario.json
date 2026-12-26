@@ -27,7 +27,7 @@
    "name": "insurer_eob",
    "pdf": "dataset_v3/cases/MBB3-019/insurer_eob.pdf",
    "text": "dataset_v3/cases/MBB3-019/extracted/insurer_eob.txt",
-   "sha256": "381d6b9aa95b942ecf6938f04cb5249142adcdac36708ea88d7dc36e1ef35dff"
+   "sha256": "f00278cfa7fa0a1a7f594d8d53e21f8e02c1eb9ac14fadeceb49a39db1bfae52"
   },
   {
    "name": "physician_bill",

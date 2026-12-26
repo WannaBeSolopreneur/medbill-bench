@@ -37,7 +37,7 @@ LN    DATE              REV         DESCRIPTION                                 
 1     10/21/2026        0710        RECOVERY RM 1ST HR                                            1     $614.54
 2     10/21/2026        0750        COLONOSCOPY POLYP SNARE REMOVAL                    45385      1    $3,230.49
 3     10/21/2026        0310        SURG PATH TISSUE EXAM LVL IV                       88305      1     $201.45
-4     10/21/2026        0750        COLONOSCOPY DIAGNOSTIC                             45378-59   1    $3,419.03
+4     10/21/2026        0750        COLON SCOPE EXAM ONLY                              45378-59   1    $3,419.03
                                     PAGE SUBTOTAL                                                     $7,465.51
                                     RUNNING TOTAL OF CHARGES                                          $7,465.51
 

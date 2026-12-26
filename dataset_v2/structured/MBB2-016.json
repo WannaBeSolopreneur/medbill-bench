@@ -40,7 +40,7 @@
      "rev": "0351",
      "code": "70450",
      "mods": [],
-     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "desc": "CT HEAD NO CONTRAST",
      "units": 1,
      "unit_price": 479.56,
      "amount": 479.56,
@@ -170,7 +170,7 @@
      "rev": "0351",
      "code": "70450",
      "mods": [],
-     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "desc": "CT HEAD NO CONTRAST",
      "units": 1,
      "unit_price": 479.56,
      "amount": 479.56,
@@ -204,7 +204,7 @@
      "mods": [
       "26"
      ],
-     "desc": "CT HEAD/BRAIN NO CONTRAST",
+     "desc": "CT HEAD NO CONTRAST",
      "units": 1,
      "unit_price": 166.49,
      "amount": 166.49,

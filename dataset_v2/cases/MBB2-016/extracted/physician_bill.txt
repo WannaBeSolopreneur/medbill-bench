@@ -10,7 +10,7 @@ STATEMENT DATE            11/28/2026                                       29 PA
 
 24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI            F CHARGES
 
-1       11/02/2026       23      70450-26           CT HEAD/BRAIN NO CONTRAST                         1     7390               $166.49
+1       11/02/2026       23      70450-26           CT HEAD NO CONTRAST                               1     7390               $166.49
 
 28 TOTAL CHARGE                                                                                                               $166.49
 

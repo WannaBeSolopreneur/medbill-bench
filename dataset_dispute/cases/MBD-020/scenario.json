@@ -21,13 +21,13 @@
    "name": "hospital_bill",
    "pdf": "dataset_v2/cases/MBB2-012/hospital_bill.pdf",
    "text": "dataset_v2/cases/MBB2-012/extracted/hospital_bill.txt",
-   "sha256": "84816fd4f70acac9422452f8ae3b21aeb5fda36e3ff997e654aaf0609c1f04ab"
+   "sha256": "915d2158558f4d3d0d34f12df178805605de2a7a3efc5297235ca322870313f7"
   },
   {
    "name": "insurer_eob",
    "pdf": "dataset_v2/cases/MBB2-012/insurer_eob.pdf",
    "text": "dataset_v2/cases/MBB2-012/extracted/insurer_eob.txt",
-   "sha256": "577a54f868a781a91bef32af0c4e853ddcae00e0e3b820c4dcf0476ee6855100"
+   "sha256": "5843cd8bfe2d9ff1031b9b567366315f94320f61130c45ebc28b48d499cfc34a"
   },
   {
    "name": "physician_bill",

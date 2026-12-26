@@ -85,7 +85,7 @@
      "mods": [
       "59"
      ],
-     "desc": "DESTRUCT PREMALIG LESION 1ST",
+     "desc": "FREEZE PRECANCER SPOT 1ST",
      "units": 1,
      "unit_price": 131.4,
      "amount": 131.4,
@@ -213,7 +213,7 @@
        "date": "2026-10-28",
        "code": "17000",
        "rev": null,
-       "desc": "DESTRUCT PREMALIG LESION 1ST",
+       "desc": "FREEZE PRECANCER SPOT 1ST",
        "billed": 131.4,
        "discount": 64.47,
        "allowed": 66.93,
@@ -276,7 +276,7 @@
        "date": "2026-10-28",
        "code": "17000",
        "rev": null,
-       "desc": "DESTRUCT PREMALIG LESION 1ST",
+       "desc": "FREEZE PRECANCER SPOT 1ST",
        "billed": 131.4,
        "discount": 64.47,
        "allowed": 66.93,

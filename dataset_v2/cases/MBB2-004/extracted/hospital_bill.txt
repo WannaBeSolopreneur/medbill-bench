@@ -16,7 +16,7 @@ Outpatient procedure visit | 10/20/2026 - 10/20/2026 | Columbus, OH
 1     10/20/2026      Recovery RM 1ST HR                                                                     1                $635.24
 2     10/20/2026      Surg Path Tissue Exam LVL IV                                                           1                $211.83
 3     10/20/2026      Colon Scope With Biopsy                                                                1               $4,333.21
-4     10/20/2026      Colonoscopy Diagnostic                                                                 1               $3,008.11
+4     10/20/2026      Colon Scope Exam Only                                                                  1               $3,008.11
 5     10/20/2026      Propofol 200MG Vial                                                                    1                  $90.71
 Procedure codes are not shown online. Contact us for a coded statement.
 

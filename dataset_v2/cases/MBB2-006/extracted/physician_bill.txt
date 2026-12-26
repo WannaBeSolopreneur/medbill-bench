@@ -10,7 +10,7 @@ STATEMENT DATE            11/24/2026                                       29 PA
 
 24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
 
-1       10/28/2026       22      17000-59           DESTRUCT PREMALIG LESION 1ST                      1     1642             $131.40
+1       10/28/2026       22      17000-59           FREEZE PRECANCER SPOT 1ST                         1     1642             $131.40
 2       10/28/2026       22      11102              SKIN BX TANGENTIAL 1ST LESION                     1     1642              $79.27
 
 28 TOTAL CHARGE                                                                                                             $210.67

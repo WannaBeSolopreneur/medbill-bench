@@ -34,7 +34,7 @@ SYNTHETIC SAMPLE FOR MEDBILL BENCH V2 - FICTIONAL PATIENT AND PLAN - NOT A REAL 
 DETAIL OF CHARGES
 LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
 
-1     10/23/2026        0351        CT HEAD/BRAIN NO CONTRAST                          70450      1     $398.78
+1     10/23/2026        0351        CT HEAD NO CONTRAST                                70450      1     $398.78
 2     10/23/2026        0250        ACETAMINOPHEN 500MG X2                                        1       $24.03
 3     10/23/2026        0450        ER VISIT LEVEL 4                                   99284      1    $1,465.32
                                     PAGE SUBTOTAL                                                     $1,888.13

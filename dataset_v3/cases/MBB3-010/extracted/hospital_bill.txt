@@ -11,8 +11,8 @@ LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                 
 
 001    10/21/2026     509129         0450    HC ER VISIT LEVEL 4                               99284-25    1            1,401.21
 002    10/21/2026     820104         0250    HC PIPERACILLIN-TAZO IV BAG                                   1              205.24
-003    10/21/2026     458125         0301    HC COMPREHENSIVE METABOLIC PNL                                1              264.26
-004    10/21/2026     993950         0352    HC CT ABD + PELVIS WITH CONTRAST                              1            1,202.49
+003    10/21/2026     458125         0301    HC FULL CHEMISTRY BLOOD PNL                                   1              264.26
+004    10/21/2026     993950         0352    HC CT BELLY + PELVIS WITH CONTRAST                            1            1,202.49
 005    10/21/2026     811076         0300    HC VENIPUNCTURE                                               1               35.63
 006    10/21/2026     247399         0762    HC OBSERVATION PER HOUR                           G0378      18            1,449.54
 

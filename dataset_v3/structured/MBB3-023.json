@@ -81,7 +81,7 @@
      "mods": [
       "59"
      ],
-     "desc": "COLONOSCOPY DIAGNOSTIC",
+     "desc": "COLON SCOPE EXAM ONLY",
      "units": 1,
      "unit_price": 3419.03,
      "amount": 3419.03,
@@ -194,7 +194,7 @@
        "date": "2026-10-21",
        "code": "45378",
        "rev": "0750",
-       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "desc": "COLON SCOPE EXAM ONLY",
        "billed": 3419.03,
        "discount": 1756.35,
        "allowed": 1662.68,
@@ -299,7 +299,7 @@
        "date": "2026-10-21",
        "code": "45378",
        "rev": "0750",
-       "desc": "COLONOSCOPY DIAGNOSTIC",
+       "desc": "COLON SCOPE EXAM ONLY",
        "billed": 3419.03,
        "discount": 1756.35,
        "allowed": 1662.68,

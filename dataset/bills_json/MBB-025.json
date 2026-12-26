@@ -29,7 +29,7 @@
       "revenue_code": null,
       "hcpcs": "93000",
       "modifier": null,
-      "description": "Electrocardiogram with interpretation",
+      "description": "Heart rhythm tracing with reading",
       "units": 1,
       "unit_price": 26.0,
       "line_total": 26.0
@@ -39,7 +39,7 @@
       "revenue_code": null,
       "hcpcs": "93000",
       "modifier": "77",
-      "description": "Electrocardiogram with interpretation",
+      "description": "Heart rhythm tracing with reading",
       "units": 1,
       "unit_price": 26.0,
       "line_total": 26.0

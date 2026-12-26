@@ -9,7 +9,7 @@ Primary payer:       SELF-PAY / UNINSURED                                       
 
 LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
 
-001    10/30/2026     417740         0301    HC COMPREHENSIVE METABOLIC PNL                               1              264.21
+001    10/30/2026     417740         0301    HC FULL CHEMISTRY BLOOD PNL                                  1              264.21
 002    10/30/2026     574689         0636    HC ONDANSETRON INJ PER 1MG                                   4               83.76
 003    10/30/2026     468161         0300    HC VENIPUNCTURE                                              1               33.16
 004    10/30/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            2,203.59

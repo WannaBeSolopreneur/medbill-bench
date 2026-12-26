@@ -19,7 +19,7 @@
       "revenue_code": "0320",
       "hcpcs": "71045",
       "modifier": null,
-      "description": "Chest X-ray, single view",
+      "description": "Chest X-ray, one picture",
       "units": 1,
       "unit_price": 286.0,
       "line_total": 286.0
@@ -29,7 +29,7 @@
       "revenue_code": "0450",
       "hcpcs": "12002",
       "modifier": null,
-      "description": "Simple skin wound repair, 2.6 to 7.5 cm",
+      "description": "Simple stitches, cut of 2.6 to 7.5 cm",
       "units": 1,
       "unit_price": 404.0,
       "line_total": 404.0
@@ -39,7 +39,7 @@
       "revenue_code": "0450",
       "hcpcs": "12001",
       "modifier": null,
-      "description": "Simple skin wound repair, 2.5 cm or less",
+      "description": "Simple stitches, cut up to 2.5 cm",
       "units": 1,
       "unit_price": 2348.0,
       "line_total": 2348.0
@@ -69,7 +69,7 @@
       "revenue_code": "0301",
       "hcpcs": "80053",
       "modifier": null,
-      "description": "Comprehensive metabolic blood panel",
+      "description": "Full blood chemistry tests",
       "units": 1,
       "unit_price": 110.0,
       "line_total": 110.0

@@ -34,7 +34,7 @@ SYNTHETIC SAMPLE FOR MEDBILL BENCH V3 - FICTIONAL PATIENT AND PLAN - NOT A REAL 
 DETAIL OF CHARGES
 LN    DATE              REV         DESCRIPTION                                        CPT/HCPCSQTY   AMOUNT
 
-1     10/05/2026        0301        COMPREHENSIVE METABOLIC PNL                        80053      1     $260.75
+1     10/05/2026        0301        FULL CHEMISTRY BLOOD PNL                           80053      1     $260.75
 2     10/05/2026        0402        US ABDOMEN LIMITED                                 76705      1     $325.58
 3     10/05/2026        0450        ER VISIT LEVEL 4                                   99284      1    $1,521.55
 4     10/05/2026        0300        VENIPUNCTURE                                       36415      1       $36.46

@@ -14,7 +14,7 @@ LN   FL42      FL43 DESCRIPTION                                         FL44 HCP
 
 01   0300      VENIPUNCTURE                                             36415             10/19/2026   1             37.22      0.00
 02   0305      CBC W/ AUTO DIFF                                         85025             10/19/2026   1            139.06      0.00
-03   0324      XR CHEST 2 VIEWS                                         71046             10/19/2026   1            332.51      0.00
+03   0324      XR CHEST FRONT + SIDE                                    71046             10/19/2026   1            332.51      0.00
 04   0450      ER VISIT LEVEL 4                                         99284             10/19/2026   1          1,618.49      0.00
 
      0001      TOTAL CHARGES                                                                                      2,127.28      0.00

@@ -10,7 +10,7 @@ Primary payer:       UnitedChoice Health - UnitedChoice HDHP 4000               
 LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
 
 001    10/27/2026     574689         0636    HC ONDANSETRON INJ PER 1MG                                   4               85.72
-002    10/27/2026     837705         0301    HC BASIC METABOLIC PNL                                       1              167.62
+002    10/27/2026     837705         0301    HC BASIC CHEMISTRY BLOOD PNL                                 1              167.62
 003    10/27/2026     468161         0300    HC VENIPUNCTURE                                              1               38.49
 004    10/27/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                               1              973.68
 005    10/27/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,234.27

@@ -29,7 +29,7 @@
       "revenue_code": null,
       "hcpcs": "97110",
       "modifier": null,
-      "description": "Therapeutic exercise, each 15 minutes",
+      "description": "Guided exercise therapy, per 15 minutes",
       "units": 2,
       "unit_price": 53.0,
       "line_total": 106.0

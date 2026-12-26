@@ -35,8 +35,8 @@ LN    DATE              REV         DESCRIPTION                                 
 
 1     10/26/2026        0450        ER VISIT LEVEL 4                                   99284-25   1    $1,327.33
 2     10/26/2026        0250        METHYLPREDNISOLONE IV DOSE                                    1       $58.64
-3     10/26/2026        0324        XR CHEST 2 VIEWS                                   71046      1     $361.85
-4     10/26/2026        0972        XR CHEST 2 VIEWS READ                              71046-26   1       $64.78
+3     10/26/2026        0324        XR CHEST FRONT + SIDE                              71046      1     $361.85
+4     10/26/2026        0972        XR CHEST FRONT + SIDE READ                         71046-26   1       $64.78
 5     10/26/2026        0260        INJECTION IM/SUBQ                                  96372-59   1     $257.83
 6     10/26/2026        0260        IV PUSH SINGLE/INITIAL DRUG                        96374      1     $728.08
                                     PAGE SUBTOTAL                                                     $2,798.51

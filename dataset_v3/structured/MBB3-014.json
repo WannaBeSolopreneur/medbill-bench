@@ -68,7 +68,7 @@
      "rev": "0324",
      "code": "71046",
      "mods": [],
-     "desc": "XR CHEST 2 VIEWS",
+     "desc": "XR CHEST FRONT + SIDE",
      "units": 1,
      "unit_price": 361.85,
      "amount": 361.85,
@@ -83,7 +83,7 @@
      "mods": [
       "26"
      ],
-     "desc": "XR CHEST 2 VIEWS READ",
+     "desc": "XR CHEST FRONT + SIDE READ",
      "units": 1,
      "unit_price": 64.78,
      "amount": 64.78,

@@ -21,7 +21,7 @@
    "name": "hospital_bill",
    "pdf": "dataset_v2/cases/MBB2-011/hospital_bill.pdf",
    "text": "dataset_v2/cases/MBB2-011/extracted/hospital_bill.txt",
-   "sha256": "3f3bd63ded2093b0375491d978f8c5a1ddf6d00cc0df7e4c59b22cb7fe18dc09"
+   "sha256": "64a3ec7c8dc470ba5df78841f6678d3d6803aa1385fb0879c138c3bd843e1cce"
   },
   {
    "name": "patient_context",

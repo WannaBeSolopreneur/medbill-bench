@@ -27,7 +27,7 @@
    "name": "insurer_eob",
    "pdf": "dataset_v3/cases/MBB3-003/insurer_eob.pdf",
    "text": "dataset_v3/cases/MBB3-003/extracted/insurer_eob.txt",
-   "sha256": "00f65048591cb21ce725fde97c2e89c07e11116feacd7d98c241bf4513eaa25d"
+   "sha256": "184f879136ced2c4290351c4875fc5b37dc7a6c446ac0d850c5d3da164b82ce0"
   },
   {
    "name": "patient_context",

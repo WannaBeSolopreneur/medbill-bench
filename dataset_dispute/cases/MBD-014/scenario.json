@@ -27,7 +27,7 @@
    "name": "insurer_eob",
    "pdf": "dataset_v3/cases/MBB3-006/insurer_eob.pdf",
    "text": "dataset_v3/cases/MBB3-006/extracted/insurer_eob.txt",
-   "sha256": "bf4e5a05b0c94562f35c2846ce94e860f7272311c08b9f91873506ca98ef5025"
+   "sha256": "94ebc0635f7f9200a0c155455a79bb22a81eb87961ccbe91450cbd5cb5213ccb"
   },
   {
    "name": "payment_receipt",

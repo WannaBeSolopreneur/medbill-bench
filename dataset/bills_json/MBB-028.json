@@ -29,7 +29,7 @@
       "revenue_code": "0320",
       "hcpcs": "71045",
       "modifier": null,
-      "description": "Chest X-ray, single view",
+      "description": "Chest X-ray, one picture",
       "units": 1,
       "unit_price": 235.0,
       "line_total": 235.0

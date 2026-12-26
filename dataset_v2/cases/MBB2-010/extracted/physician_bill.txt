@@ -10,7 +10,7 @@ STATEMENT DATE            11/05/2026                                       29 PA
 
 24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI          F CHARGES
 
-1       10/08/2026       23      71046              XR CHEST 2 VIEWS                                  1     4292                  $82.56
+1       10/08/2026       23      71046              XR CHEST FRONT + SIDE                             1     4292                  $82.56
 
 28 TOTAL CHARGE                                                                                                               $82.56
     11/02/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                                 -$46.77

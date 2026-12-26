@@ -14,7 +14,7 @@ LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                 
 003    10/16/2026     209620         0305    HC CBC W/ AUTO DIFF                                           1              135.42
 004    10/16/2026     772396         0730    HC EKG TRACING ONLY                                           1              250.86
 005    10/16/2026     811076         0300    HC VENIPUNCTURE                                               1               36.06
-006    10/16/2026     458125         0301    HC COMPREHENSIVE METABOLIC PNL                                1              282.48
+006    10/16/2026     458125         0301    HC FULL CHEMISTRY BLOOD PNL                                   1              282.48
 007    10/16/2026     246710         0350    HC CT ANGIO HEAD                                              1              596.77
 008    10/16/2026     589500         0450    HC ER VISIT LEVEL 5                               99285-25    1            1,945.88
 

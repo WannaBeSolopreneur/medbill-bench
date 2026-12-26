@@ -14,10 +14,10 @@ LN   FL42      FL43 DESCRIPTION                                         FL44 HCP
 
 01   0250      ACETAMINOPHEN 500MG X2                                                   10/12/2026   1             27.59      0.00
 02   0300      VENIPUNCTURE                                             36415           10/12/2026   1             42.49      0.00
-03   0301      COMPREHENSIVE METABOLIC PNL                              80053           10/12/2026   1          1,197.12      0.00
+03   0301      FULL CHEMISTRY BLOOD PNL                                 80053           10/12/2026   1          1,197.12      0.00
 04   0305      CBC W/ AUTO DIFF                                         85025           10/12/2026   1            170.11      0.00
-05   0351      CT HEAD/BRAIN NO CONTRAST                                70450           10/12/2026   1            429.02      0.00
-06   0351      CT HEAD/BRAIN NO CONTRAST                                70450           10/12/2026   1            429.02      0.00
+05   0351      CT HEAD NO CONTRAST                                      70450           10/12/2026   1            429.02      0.00
+06   0351      CT HEAD NO CONTRAST                                      70450           10/12/2026   1            429.02      0.00
 07   0450      ER VISIT LEVEL 4                                         99284           10/12/2026   1          1,615.72      0.00
 
      0001      TOTAL CHARGES                                                                                    3,911.07      0.00

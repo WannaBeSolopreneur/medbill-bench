@@ -39,7 +39,7 @@
       "revenue_code": "0301",
       "hcpcs": "80053",
       "modifier": null,
-      "description": "Comprehensive metabolic blood panel",
+      "description": "Full blood chemistry tests",
       "units": 1,
       "unit_price": 48.0,
       "line_total": 48.0

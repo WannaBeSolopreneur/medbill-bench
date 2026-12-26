@@ -19,7 +19,7 @@
       "revenue_code": null,
       "hcpcs": "71046",
       "modifier": null,
-      "description": "Chest X-ray, two views",
+      "description": "Chest X-ray, front and side",
       "units": 1,
       "unit_price": 78.0,
       "line_total": 78.0
@@ -39,7 +39,7 @@
       "revenue_code": null,
       "hcpcs": "71046",
       "modifier": "76",
-      "description": "Chest X-ray, two views",
+      "description": "Chest X-ray, front and side",
       "units": 1,
       "unit_price": 78.0,
       "line_total": 78.0

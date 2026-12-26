@@ -19,7 +19,7 @@
       "revenue_code": null,
       "hcpcs": "71046",
       "modifier": null,
-      "description": "Chest X-ray, two views",
+      "description": "Chest X-ray, front and side",
       "units": 1,
       "unit_price": 57.0,
       "line_total": 57.0
@@ -49,7 +49,7 @@
       "revenue_code": null,
       "hcpcs": "93010",
       "modifier": null,
-      "description": "Electrocardiogram, interpretation only",
+      "description": "Reading of a heart rhythm tracing",
       "units": 1,
       "unit_price": 14.39,
       "line_total": 14.39

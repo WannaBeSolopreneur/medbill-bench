@@ -10,7 +10,7 @@ STATEMENT DATE            11/07/2026                                       29 PA
 
 24      A DATE           B POS D CPT/MOD            DESCRIPTION                                  G UNITS    J NPI         F CHARGES
 
-1       10/12/2026       81      80053              COMPREHENSIVE METABOLIC PNL                       1     6716               $95.02
+1       10/12/2026       81      80053              FULL CHEMISTRY BLOOD PNL                          1     6716               $95.02
 
 28 TOTAL CHARGE                                                                                                              $95.02
     11/04/2026       INSURANCE PAYMENT - PRAIRIE BLUECROSS MUTUAL                                                             -$25.85

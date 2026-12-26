@@ -9,7 +9,7 @@ Primary payer:       SELF-PAY / UNINSURED                                       
 
 LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
 
-001   11/02/2026      204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                 1              479.56
+001   11/02/2026      204914         0351    HC CT HEAD NO CONTRAST                                       1              479.56
 002   11/02/2026      559917         0270    HC ICE PACK INSTANT                                          1               18.18
 003   11/02/2026      358937         0250    HC IBUPROFEN 600MG TAB                                       1               36.83
 004   11/02/2026      642809         0250    HC ACETAMINOPHEN 500MG X2                                    1               24.29
@@ -19,7 +19,7 @@ LN    SVC DATE        CDM#           REV     CHARGE DESCRIPTION                 
 008   11/02/2026      560747         0250    HC ONDANSETRON ODT 4MG                                       1               45.30
 009   11/02/2026      320424         0270    HC CERVICAL COLLAR TEMP                                      1               90.13
 010   11/02/2026      570642         0270    HC GAUZE 4X4 STERILE                                         1               12.06
-011   11/03/2026      204914         0351    HC CT HEAD/BRAIN NO CONTRAST                                 1              479.56
+011   11/03/2026      204914         0351    HC CT HEAD NO CONTRAST                                       1              479.56
 
 TOTAL CHARGES                                                                                                        3,735.80
 

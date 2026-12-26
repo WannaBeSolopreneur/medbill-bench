@@ -9,14 +9,14 @@ Primary payer:       UnitedChoice Health - UnitedChoice HDHP 4000               
 
 LN     SVC DATE       CDM#           REV     CHARGE DESCRIPTION                                CODE      QTY             CHARGE
 
-001    09/30/2026     249093         0300    HC URINALYSIS AUTO NO SCOPE                                  1               58.08
+001    09/30/2026     249093         0300    HC URINE TEST AUTO STRIP                                     1               58.08
 002    09/30/2026     468161         0300    HC VENIPUNCTURE                                              1               35.76
 003    09/30/2026     747650         0450    HC ER VISIT LEVEL 4                               99284      1            1,376.65
-004    09/30/2026     215295         0352    HC CT ABD + PELVIS NO CONTRAST                               1              704.37
+004    09/30/2026     215295         0352    HC CT BELLY + PELVIS NO CONTRAST                             1              704.37
 005    09/30/2026     687858         0260    HC IV PUSH SINGLE/INITIAL DRUG                               1              993.13
 006    09/30/2026     666545         0305    HC CBC W/ AUTO DIFF                                          1              133.54
 007    09/30/2026     478577         0305    HC CBC NO DIFF                                               1              102.15
-008    09/30/2026     837705         0301    HC BASIC METABOLIC PNL                                       1              172.69
+008    09/30/2026     837705         0301    HC BASIC CHEMISTRY BLOOD PNL                                 1              172.69
 009    09/30/2026     349964         0636    HC KETOROLAC INJ PER 15MG                                    2               61.92
 
 TOTAL CHARGES                                                                                                        3,638.29

@@ -13,7 +13,7 @@ Visit details
 Outpatient imaging visit | 10/20/2026 - 10/20/2026 | Crossville, TN
 
 #     Date            Description                                                                          Qty              Amount
-1     10/20/2026      US Pelvis Complete                                                                     1              $512.42
+1     10/20/2026      US Pelvis Full Study                                                                   1              $512.42
 2     10/20/2026      Venipuncture                                                                           1               $33.93
 3     10/20/2026      HCG Qual Serum                                                                         1               $90.38
 Procedure codes are not shown online. Contact us for a coded statement.

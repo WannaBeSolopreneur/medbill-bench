@@ -16,7 +16,7 @@ LN     FL42    FL43 DESCRIPTION                                         FL44 HCP
 02     0300    VENIPUNCTURE                                             36415          10/18/2026   1            40.19      0.00
 03     0305    CBC W/ AUTO DIFF                                         85025          10/18/2026   1           152.64      0.00
 04     0305    CBC W/ AUTO DIFF                                         85025          10/18/2026   1           152.64      0.00
-05     0324    XR CHEST 2 VIEWS                                         71046          10/18/2026   1           332.94      0.00
+05     0324    XR CHEST FRONT + SIDE                                    71046          10/18/2026   1           332.94      0.00
 06     0450    ER VISIT LEVEL 4                                         99284          10/18/2026   1         1,587.54      0.00
 07     0636    ONDANSETRON INJ PER 1MG                                  J2405          10/18/2026   4            78.76      0.00
 

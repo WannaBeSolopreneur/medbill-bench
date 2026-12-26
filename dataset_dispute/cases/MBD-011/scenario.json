@@ -21,19 +21,19 @@
    "name": "hospital_bill",
    "pdf": "dataset_v2/cases/MBB2-010/hospital_bill.pdf",
    "text": "dataset_v2/cases/MBB2-010/extracted/hospital_bill.txt",
-   "sha256": "b779873d06d883939070dc60412753898067c51e52420d4405c718e5a677bc20"
+   "sha256": "28b15aff18e139b9f461a822634523a28a09e995fb1897396195febdef4b5e84"
   },
   {
    "name": "insurer_eob",
    "pdf": "dataset_v2/cases/MBB2-010/insurer_eob.pdf",
    "text": "dataset_v2/cases/MBB2-010/extracted/insurer_eob.txt",
-   "sha256": "f04387f9f090f1fcc1163794eed097016bb4c0baafafcf8310bf037d5bd07c12"
+   "sha256": "8005cf2a0c658c807badd95bc7682365155ef74774d97df2e665516680871c3c"
   },
   {
    "name": "physician_bill",
    "pdf": "dataset_v2/cases/MBB2-010/physician_bill.pdf",
    "text": "dataset_v2/cases/MBB2-010/extracted/physician_bill.txt",
-   "sha256": "b85722777f2940f55278f441d3becf0b18841ff30e47049194ac9ffd0858330d"
+   "sha256": "bd4e3085e739f0bfd72429987d178b2e50bca781ba8c13852d7b417ad29a1395"
   },
   {
    "name": "patient_context",

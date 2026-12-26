@@ -13,7 +13,7 @@ LN   FL42      FL43 DESCRIPTION                                         FL44 HCP
                                                                                                FL46 UN     FL47 TOT CHG   FL48 NC
 
 01   0300      VENIPUNCTURE                                             36415          10/25/2026   1             33.89      0.00
-02   0301      BASIC METABOLIC PNL                                      80048          10/25/2026   1            168.20      0.00
+02   0301      BASIC CHEMISTRY BLOOD PNL                                80048          10/25/2026   1            168.20      0.00
 03   0450      ER VISIT LEVEL 3                                         99283-25       10/25/2026   1            964.79      0.00
 04   0730      EKG TRACING ONLY                                         93005          10/25/2026   1            245.17      0.00
 

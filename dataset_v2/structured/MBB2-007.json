@@ -40,7 +40,7 @@
      "rev": "0352",
      "code": "74177",
      "mods": [],
-     "desc": "CT ABD + PELVIS WITH CONTRAST",
+     "desc": "CT BELLY + PELVIS WITH CONTRAST",
      "units": 1,
      "unit_price": 1959.87,
      "amount": 1959.87,
@@ -53,7 +53,7 @@
      "rev": "0301",
      "code": "80048",
      "mods": [],
-     "desc": "BASIC METABOLIC PNL",
+     "desc": "BASIC CHEMISTRY BLOOD PNL",
      "units": 1,
      "unit_price": 168.14,
      "amount": 168.14,
@@ -108,13 +108,13 @@
      "items": [
       [
        "74177",
-       "CT abdomen and pelvis with contrast",
+       "CT scan of belly and pelvis, contrast",
        1,
        1575.0
       ],
       [
        "80048",
-       "Basic metabolic panel",
+       "Basic blood chemistry tests",
        1,
        168.14
       ],

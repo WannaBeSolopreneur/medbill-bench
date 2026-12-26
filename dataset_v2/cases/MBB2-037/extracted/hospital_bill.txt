@@ -13,7 +13,7 @@ Visit details
 Outpatient laboratory visit | 10/12/2026 - 10/12/2026 | Columbus, OH
 
 #     Date            Description                                                                          Qty             Amount
-1     10/12/2026      Comprehensive Metabolic PNL                                                            1             $279.92
+1     10/12/2026      Full Chemistry Blood PNL                                                               1             $279.92
 2     10/12/2026      Venipuncture                                                                           1              $39.92
 3     10/12/2026      CBC W/ Auto Diff                                                                       1             $138.73
 Procedure codes are not shown online. Contact us for a coded statement.

@@ -49,7 +49,7 @@
       "revenue_code": "0260",
       "hcpcs": "96360",
       "modifier": null,
-      "description": "IV fluid infusion, first hour",
+      "description": "IV fluids, first hour",
       "units": 1,
       "unit_price": 341.0,
       "line_total": 341.0

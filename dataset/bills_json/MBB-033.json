@@ -19,7 +19,7 @@
       "revenue_code": null,
       "hcpcs": "96360",
       "modifier": null,
-      "description": "IV fluid infusion, first hour",
+      "description": "IV fluids, first hour",
       "units": 1,
       "unit_price": 119.0,
       "line_total": 119.0
@@ -39,7 +39,7 @@
       "revenue_code": null,
       "hcpcs": "93010",
       "modifier": null,
-      "description": "Electrocardiogram, interpretation only",
+      "description": "Reading of a heart rhythm tracing",
       "units": 1,
       "unit_price": 16.52,
       "line_total": 22.02
