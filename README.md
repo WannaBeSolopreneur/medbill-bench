@@ -21,6 +21,7 @@ The long-term goal is a truly 100% offline, open-source consumer bill auditor an
 | v1 | `dataset/` | 50 synthetic UB-04 and CMS-1500 style bills, including phone-photo versions |
 | v2 Hard Mode | `dataset_v2/` | 40 multi-document cases (bill, EOB, doctor bill, estimate, consent) with 66 traps and 10 clean controls |
 | v3 Harness-Breaker | `dataset_v3/` | 30 cases built to break the CMS lookup harness, with 31 traps, 39 hard negatives and 8 clean controls |
+| v4 pilot | `dataset_v4/` | 20 cases in 10 twin pairs that differ in one fact, graded on cited evidence. No model has been run on it yet. See [`docs/v4_pilot.md`](docs/v4_pilot.md) |
 | Dispute Coach | `dataset_dispute/` | 20 two-turn scenarios where the model writes a dispute email, then answers a hospital denial |
 | CMS harness | `medbill_bench/v3/` | Deterministic lookups and checks for rates, NCCI, MUE, EOB math, payments and the No Surprises Act |
 | Landing page | `site/` | Static 3D interactive page with the leaderboards |
@@ -95,6 +96,8 @@ Validate the datasets and run the answer-key and baseline checks:
 python3 -m medbill_bench.v2.validate
 python3 -m medbill_bench.v3.validate
 python3 -m medbill_bench.dispute.validate
+python3 -m medbill_bench.v4.validate
+python3 -m medbill_bench.v4.selftest
 python3 scripts/verify_v3_harness.py
 
 python3 scripts/run_v2_naive_harness_baseline.py

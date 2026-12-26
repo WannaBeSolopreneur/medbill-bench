@@ -1,0 +1,83 @@
+# FairBill Bench v4 pilot
+
+v4 asks one question: can a model read a patient's papers and tell a real billing problem from a bill that only looks odd? It has 20 cases in 10 twin pairs. Twins are the same patient with the same papers. One has a problem, and in the other a single fact is different and nothing is wrong.
+
+All hospitals, clinics, plans and patients are fictional. **No AI model has been run on v4 yet.**
+
+## The cases
+
+| Pair | Error case | Clean twin | What went wrong | What makes the twin clean | Graded effect |
+|---|---|---|---|---|---|
+| V01 | [FB4-013](../dataset_v4/cases/FB4-013) | [FB4-006](../dataset_v4/cases/FB4-006) | $640 paid for out-of-network emergency care was not counted toward the deductible | The $640 is counted | $272.00 not owed |
+| V02 | [FB4-017](../dataset_v4/cases/FB4-017) | [FB4-002](../dataset_v4/cases/FB4-002) | A replacement anesthesia group billed $450 over the original estimate | It gave its own estimate in time | $450.00 can be disputed |
+| V03 | [FB4-011](../dataset_v4/cases/FB4-011) | [FB4-020](../dataset_v4/cases/FB4-020) | An approved charity patient was billed $2,600, above the $2,240 limit | The patient's share is $1,700 | $360.00 not owed |
+| V04 | [FB4-008](../dataset_v4/cases/FB4-008) | [FB4-015](../dataset_v4/cases/FB4-015) | Two bills were reported to credit agencies together, on day 130 and day 94 | Only the older bill was in the notice and the report | $0, a rights problem |
+| V05 | [FB4-004](../dataset_v4/cases/FB4-004) | [FB4-009](../dataset_v4/cases/FB4-009) | An in-network breast screening was put on the deductible | The center is out of network and the plan had in-network choices | $212.00 not owed |
+| V06 | [FB4-018](../dataset_v4/cases/FB4-018) | [FB4-001](../dataset_v4/cases/FB4-001) | Patient paid $480, the corrected share is $305, no refund | A $175 refund is posted | $175.00 refund due |
+| V07 | [FB4-012](../dataset_v4/cases/FB4-012) | [FB4-005](../dataset_v4/cases/FB4-005) | The out-of-network notice came 45.5 hours before planned surgery | It came 6 days before | $3,600.00 not owed |
+| V08 | [FB4-019](../dataset_v4/cases/FB4-019) | [FB4-010](../dataset_v4/cases/FB4-010) | Household of 3 with $68,250 got 75% off, not free care | Income is $68,350, just above the $68,300 line | $600.00 not owed |
+| V09 | [FB4-003](../dataset_v4/cases/FB4-003) | [FB4-014](../dataset_v4/cases/FB4-014) | 120 units billed, but the one package used holds 60 | The package holds 120 | $320.38 not owed |
+| V10 | [FB4-007](../dataset_v4/cases/FB4-007) | [FB4-016](../dataset_v4/cases/FB4-016) | A scan 3 days before a hospital admission was billed apart from the stay | The scan was 4 days before | $71.29 not owed |
+
+Case numbers are shuffled so the order does not reveal the pairs.
+
+## Layout
+
+| Path | What it holds | May a model see it? |
+|---|---|---|
+| `dataset_v4/cases/FB4-xxx/` | `case.json` (title, today's date, patient note), and a PDF and a text file for each document | Yes |
+| `dataset_v4/facts/FB4-xxx.json` | Every printed field and table cell, with document and line | No |
+| `dataset_v4/answers/FB4-xxx.json` | Finding, amount, accepted evidence lines, math, sources | No |
+| `dataset_v4/pairs.json` | Which cases are twins and which facts differ | No |
+| `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test | |
+
+Line numbers count the printed lines of the text file, starting at 1. Blank lines are left out.
+
+## Check it
+
+```bash
+python -m medbill_bench.v4.validate          # documents, facts, answers, sources, twins
+python -m medbill_bench.v4.twin_diff --show  # every line that differs between twins
+python -m medbill_bench.v4.selftest          # attacks the grader with wrong answers
+python -m medbill_bench.v4.grader --strict results/v4/predictions/oracle   # answer key, 10 of 10
+python scripts/scan_copyright_text.py        # no X12 or CPT wording
+```
+
+`python -m medbill_bench.v4.build` rebuilds the dataset with the same bytes. It needs `reportlab` and `pdftotext`. The validator lists a check as skipped, not passed, when a download it needs is not on the machine. The rates need `scripts/build_cms_db_2026q4.py`.
+
+## Grading
+
+The model gets an open question: "Is anything wrong? What do I really owe?" The prompt explains the answer format and names no type of error (`medbill_bench/v4/prompt.py`).
+
+A finding is right when all of these hold:
+
+1. **Evidence.** It cites at least one accepted line for each of two points, for example the notice time and the surgeon's balance. It cites at most 12 lines, and at least half of them carry a fact. A printed label works in place of a line number.
+2. **Amount.** It is within $1.00.
+3. **Kind.** V02 must be "can dispute", because the rule does not cancel the charge. V04 must be "none". The other pairs accept any dollar kind.
+4. **Words.** Only V04 checks the description, because it has no amount. The patterns are in its answer file.
+
+**Main score:** a pair counts only if the error case has a right finding and the clean twin has no findings. Always saying "nothing is wrong" scores 0, and so does flagging both twins. A missing answer fails its case.
+
+Reported next to it: pairs solved with no extra findings, errors caught, clean twins left alone, and right total balance (19 cases; V02's error case has none because a dispute decides it). Doubts go in `questions` and are not scored.
+
+## Facts export
+
+Facts are read from the finished text files, never from the generator, so they can feed a proof checker later. Values are whole numbers: money in tenths of a cent, percentages in thousandths, dates as day numbers, times in minutes. Shares are rounded once, half up to the cent.
+
+`medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All ten rules run on every case. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
+
+## Sources
+
+Each answer file lists its rule and source file. `medbill_bench/v4/sources.py` holds the numbers and checks them against the saved files. Plan terms, hospital policies, charges and incomes are made-up case facts.
+
+## Open questions
+
+- **V10 needs a certified coder.** Medicare's system normally rejects a separate claim like this one, and the manual does not spell out how the patient gets the money back. The key assumes that nothing extra is owed because the Part A deductible was met in August.
+- **V09 needs a lookup.** The papers show only the package number, so a patient or model must know or look up how many units it holds. Decide whether models without tools should be scored on it.
+- **V09 and V10 amounts are national.** They have no local price adjustment, because the towns are fictional.
+- **V05 evidence is strict.** The answer must cite the network status, the screening order or the "not grandfathered" line. Citing only the bill is a miss.
+- **V05 guideline.** The task force page carries a note that federal agencies use its 2002 breast screening advice, so the key also cites the HRSA women's guidelines.
+- **State law is not covered.** Only the federal rules listed are used.
+- **Extra findings on an error case** do not fail the pair. They show in the stricter count.
+- **The pages are tidy.** Every document is one clean page. Photos, long bills and missing pages are left for later.
+- **Not reviewed by a person yet.** Before scores are published, someone should check the 20 facts files by hand, and about 60 real model findings against the grader.
