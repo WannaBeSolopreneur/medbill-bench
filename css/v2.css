@@ -257,13 +257,18 @@ p { text-wrap: pretty; }
 .hero { display: flex; flex-direction: column; height: 100svh; min-height: 560px; padding: max(24px, 3.2svh) 22px 18px; }
 .hero > * { pointer-events: auto; }
 .eyebrow { font-size: 13px; font-weight: 600; line-height: 1.4; color: var(--amber); }
-.eyebrow i { font-style: normal; opacity: .6; }
 h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px); font-weight: 700; line-height: 1.03; letter-spacing: -.03em; }
 .lead { max-width: 34em; font-size: clamp(14.5px, 1.88svh, 16.5px); line-height: 1.5; color: #ddd3c4; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(12px, 1.9svh, 18px); }
+.jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 9px 16px; font-size: 15px; font-weight: 650; line-height: 1.2; white-space: nowrap; text-decoration: none; color: var(--cream); background: rgba(24,20,17,.55); border: 1.5px solid rgba(246,241,230,.5); border-radius: 8px; }
+.jump a:hover { border-color: var(--cream); }
+.jump .main { color: #2a1b04; background: var(--amber); border-color: var(--amber); }
+.jump .main:hover { background: #f7c46e; border-color: #f7c46e; }
+/* the buttons move the focus to these sections, which need no ring of their own */
+#cases:focus, #leaderboard:focus { outline: none; }
 .cue { margin-top: auto; }
 .cue p { font-size: 14.5px; font-weight: 600; }
 .cue span { display: inline-block; color: var(--amber); }
-.cue small { font-size: 12.5px; color: var(--soft); }
 .beat { position: relative; }
 .hero + .beat { margin-top: 72svh; }
 /* phones show the strip instead. The beats keep their heading and summary for screen readers, and never take a tap. */
@@ -337,6 +342,7 @@ h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px);
 @media (max-width: 374px) { :root { --say: 18px; } } /* keeps the longest sentence to three lines */
 @media (max-width: 359px) {
   :root { --say: 15.5px; }
+  .jump { gap: 8px; } .jump a { padding: 9px 11px; font-size: 14px; } /* one row, clear of the hair */
   #hint { top: 4px; translate: none; padding: 1px 6px 2px; font-size: 11px; }
   #codeTag { left: 0; right: 0; top: auto; bottom: -1px; text-align: center; }
   .visit .who { padding-bottom: 26px; } .visit .tag { top: auto; left: 16px; right: auto; translate: 0 -23px; }
@@ -380,8 +386,9 @@ h1 { margin: 1.5svh 0 1.7svh; font-size: clamp(31px, min(9.6vw, 4.75svh), 42px);
   .eyebrow { font-size: 15px; }
   h1 { max-width: 11.5em; margin: 18px 0 20px; font-size: clamp(44px, min(4.9vw, 8.4svh), 68px); }
   .lead { max-width: 32em; font-size: 18px; }
+  .jump { gap: 14px; margin-top: 28px; } .jump a { min-height: 50px; padding: 11px 22px; font-size: 17px; }
   .cue { margin-top: 34px; }
-  .cue p { font-size: 16px; } .cue small { font-size: 14px; }
+  .cue p { font-size: 16px; }
   .beat { display: flex; flex-direction: column; justify-content: flex-end; padding: 0 max(48px, calc(50vw - 590px)) 14svh; }
   .card { position: sticky; top: auto; left: auto; bottom: 14svh; width: 460px; height: auto; clip-path: none; overflow: visible; padding: 20px 24px 24px; background: #1b1512; border: 1px solid rgba(246,241,230,.13); border-radius: 12px; }
   .card h2 { margin-top: 12px; font-size: 25px; font-weight: 650; line-height: 1.18; color: var(--cream); }
