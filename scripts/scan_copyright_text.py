@@ -127,6 +127,14 @@ def cpt_hits():
         for c in codes:
             for d in texts:
                 pairs[c, d].add(os.path.relpath(f, BASE))
+    # the test fixtures of v4 are code, not files: every line of every bill
+    from medbill_bench.v4.fixtures import PAIRS
+    for make in PAIRS.values():
+        for doc in make(True)["docs"] + make(False)["docs"]:
+            for block in doc["blocks"]:
+                if block[0] == "table" and block[1] in ("items", "lines"):
+                    for row in block[2]:
+                        pairs[row[1].split("-")[0], row[2]].add("medbill_bench/v4/fixtures.py")
     n, bad = 0, []
     for (c, d), fs in sorted(pairs.items()):
         if c in short:

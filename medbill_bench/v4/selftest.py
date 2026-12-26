@@ -3,18 +3,23 @@ import argparse
 import copy
 import json
 import os
+import random
 import shutil
 import sys
 import tempfile
 from datetime import date
 
 from ..cms_lookup import BASE
-from . import rules, twin_diff
+from . import fixtures, reference, rules, twin_diff
+from .build import build
 from .holidays import business_days_before, federal_holidays, is_business_day, observed
-from .facts import Facts, typed
+from .facts import Facts, read_document, typed
 from .grader import MAX_LINES, grade, load_dataset, parse_reply
 from .oracle import answer_for
 from .prompt import build_prompt
+from .reference import OutOfScope
+from .render import TABLES
+from .validate import LEAK, check_case
 
 results = []
 
@@ -23,6 +28,274 @@ def ck(name, ok):
     results.append((name, bool(ok)))
     if not ok:
         print("FAIL", name)
+
+
+def facts_of(docs):
+    """Facts of unrendered documents, through the same reader."""
+    out = []
+    for d in docs:
+        lines = []
+        for b in d["blocks"]:
+            if b[0] == "kv":
+                lines += ["%s: %s" % x for x in b[1]]
+            elif b[0] == "table":
+                lines += ["   ".join(c[0] for c in TABLES[b[1]])] + ["   ".join(r) for r in b[2]]
+        out += read_document(d["id"], lines)
+    return Facts({"facts": out})
+
+
+def found(f):
+    return {(x.rule, x.doc, x.row): x.mills for x in rules.run(f).found}
+
+
+def rule_tests():
+    """V11 to V24 at their edges, by changing facts of a fixture. want: {rule: mills}, or None if the rules must stop."""
+    def edge(name, p, changes, want, err=True, drop=()):
+        f = facts_of(fixtures.PAIRS[p](err)["docs"])
+        unknown = [k for k in list(drop) if k not in f]
+        f.update(changes)
+        for k in drop:
+            f.pop(k, None)
+        try:
+            got = {r: a for r, (a, _) in rules.findings(f).items()}
+        except OutOfScope:
+            got = None
+        ck("%s: %s" % (p, name), got == want and not unknown)
+
+    day, op = lambda s: typed(s)[1], typed("10/01/2026")[1]
+    line, seen = "doctor_bill.lines.1.", "visit_record.visit_date"
+    ck("the manual's example: surgery January 5, last day April 5", date(2026, 1, 5).toordinal() + 90 == date(2026, 4, 5).toordinal())
+    for n, want in ((-2, {}), (-1, {"V11": 18190}), (0, {"V11": 18190}), (1, {"V11": 18190}), (89, {"V11": 18190}), (90, {"V11": 18190}), (91, {})):
+        edge("visit on day %d" % n, "T11", {line + "date": op + n, seen: op + n}, want)
+    edge("a new problem", "T11", {"visit_record.reason_for_visit": "New problem, not related to the surgery"}, {})
+    edge("the visit that decided on surgery, the day before", "T11", {line + "date": op - 1, seen: op - 1, "visit_record.reason_for_visit": "Visit to decide on the surgery"}, {})
+    edge("a reason the rule does not know", "T11", {"visit_record.reason_for_visit": "Other"}, None)
+    edge("another practice", "T11", {"surgery_record.practice": "Another Clinic"}, {})
+    edge("aftercare handed to another practice", "T11", {"surgery_record.aftercare_given_to_another_practice": True}, {})
+    edge("a 10-day procedure is out of scope", "T11", {"surgery_record.procedure_code": "10060"}, None)
+    edge("not a Medicare bill", "T11", {"doctor_bill.insurance": "Fernhill Test Health Plan"}, {})
+
+    for code, want in ((11, {"V12": 14030}), (22, {"V12": 14030}), (19, {"V12": 14030})):
+        edge("hospital patient, place code %d" % code, "T12", {"doctor_bill.place_of_service_code": code}, want)
+    edge("off campus department", "T12", {"visit_record.place_of_care": "Hospital outpatient department, off campus"}, {"V12": 14030})
+    edge("no visit record, the bill says 22", "T12", {"doctor_bill.place_of_service_code": 22}, {"V12": 14030}, drop=["visit_record.place_of_care"])
+    edge("no visit record, the bill says 19", "T12", {"doctor_bill.place_of_service_code": 19}, {"V12": 14030}, drop=["visit_record.place_of_care"])
+    edge("no visit record, the bill says 11", "T12", {}, {}, drop=["visit_record.place_of_care"])
+    edge("already at the hospital price", "T12", {line + "allowed": 54190, line + "your_share": 10840}, {})
+    edge("unknown locality", "T12", {"doctor_bill.medicare_payment_locality": "00000-00"}, None)
+
+    edge("scopes of two families", "T13", {"doctor_bill.lines.2.code": "52204", "visit_record.procedures.2.procedure_code": "52204"}, {})
+    edge("same site, so the second scope is not separate at all", "T13", {"visit_record.procedures.2.body_site": "Stomach, upper part"}, {"V14": 24090})
+    edge("scopes on two days", "T13", {"doctor_bill.lines.2.date": op}, {})
+
+    edge("same site, separate session", "T14", {"visit_record.procedures.2.session": 2}, {})
+    edge("XS with only a separate session", "T14", {"visit_record.procedures.2.session": 2, "doctor_bill.lines.2.code": "97597-XS"}, {"V14": 19010})
+    edge("XS with a separate site", "T14", {"doctor_bill.lines.2.code": "97597-XS"}, {}, err=False)
+    edge("XE with only a separate site", "T14", {"doctor_bill.lines.2.code": "97597-XE"}, {"V14": 19010}, err=False)
+    edge("no modifier at all", "T14", {"doctor_bill.lines.2.code": "97597"}, {"V19": 19010})
+    edge("no record of the sites", "T14", {}, None, drop=["visit_record.procedures.2." + c for c in ("date", "procedure_code", "body_site", "session")])
+    record = {"visit_record.procedures.%d.%s" % (i, c): v for i, code in ((1, "80053"), (2, "80048")) for c, v in (("date", typed("11/03/2026")[1]), ("procedure_code", code), ("body_site", "Arm %d" % i), ("session", i))}
+    edge("indicator 0 stays bundled with a separate site and session", "T14b", record, {"V14": 160000})
+    edge("indicator 0 without a modifier", "T14b", {"hospital_bill.items.2.code": "80048"}, {"V19": 160000})
+
+    start = typed("November 3, 2026 at 8:00 AM")[1]
+    edge("96 minutes are 6.4 units, 97 are 6.5", "T15", {"anesthesia_record.anesthesia_end": start + 97}, {"V15": 90000})
+    edge("half price is right for a directed case", "T15b", {}, {}, err=False)
+    for n, want in ((0, {}), (1, None), (2, {"V15": 312000}), (4, {"V15": 312000}), (5, None)):
+        edge("%d directed cases" % n, "T15b", {"anesthesia_record.cases_directed_at_the_same_time": n}, want)
+
+    edge("one cent above the plan's statement", "T16", {"hospital_bill.your_balance": 140010}, {"V16": 10})
+    edge("out of network, not an emergency", "T16", {"insurer_eob.network_status": "Out of network"}, {})
+    edge("the statement names no known account", "T16", {"insurer_eob.patient_account": "Z-9"}, None)
+    edge("limit already met", "T17", {"insurer_eob.counted_toward_the_yearly_limit_before_this_claim": 6000000}, {"V17": 480000})
+    edge("out of network, not an emergency", "T17", {"insurer_eob.network_status": "Out of network"}, {})
+
+    edge("the hospital's own reader", "T18", {"reading_report.read_by": "Ashgrove Test Hospital"}, {"V18": 150000})
+    edge("no report says who read it", "T18", {}, None, drop=["reading_report.read_by"])
+    edge("two tests on two days", "T18", {"doctor_bill.items.1.date": op}, {})
+    edge("no Medicare coding rules on the bill", "T19", {}, {}, drop=["hospital_bill.coding_rules"])
+    edge("modifier 59 without a record", "T19", {"hospital_bill.items.2.code": "85027-59"}, None)
+    edge("modifier 91 separates the pair", "T19", {"hospital_bill.items.2.code": "85027-91"}, {})
+    edge("on two days", "T19", {"hospital_bill.items.2.date": op}, {})
+    edge("a code that is not in the reference file", "T19", {"hospital_bill.items.2.code": "99999"}, None)
+
+    edge("the record shows 8 units, indicator 3", "T20", {"visit_record.units_record.1.units_documented": 8}, {})
+    edge("7 units", "T20", {"doctor_bill.items.1.units": 7, "doctor_bill.items.1.charge": 315000, "doctor_bill.your_balance": 315000}, {"V20": 45000})
+    edge("over the limit at two unit prices: which units come off is not known", "T20", {"doctor_bill.items.2.date": typed("11/03/2026")[1], "doctor_bill.items.2.code": facts_of(fixtures.PAIRS["T20"](True)["docs"])["doctor_bill.items.1.code"], "doctor_bill.items.2.service": "Second line", "doctor_bill.items.2.units": 1, "doctor_bill.items.2.charge": 10000}, None)
+    edge("the hospital limit is 8", "T20", {"doctor_bill.bill_type": "Hospital outpatient"}, {})
+    for mod in ("77", "RT", "59", "91"):
+        edge("second line with modifier " + mod, "T21", {"hospital_bill.items.2.code": "73110-" + mod}, {})
+    edge("the record shows two", "T21", {"r.units_record.1.date": typed("11/03/2026")[1], "r.units_record.1.code": "73110", "r.units_record.1.units_documented": 2}, {})
+    edge("another day", "T21", {"hospital_bill.items.2.date": op}, {})
+    c = "hospital_bill.items.1.charge"
+    edge("exactly five times", "T22", {c: 534050, "hospital_bill.your_balance": 534050}, {"V22": 427240})
+    edge("one cent below five times", "T22", {c: 534040, "hospital_bill.your_balance": 534040}, {})
+    edge("a patient with insurance", "T22", {"hospital_bill.insurance": "Fernhill Test Health Plan"}, {})
+
+    edge("in network", "T23", {"insurer_eob.network_status": "In network", "insurer_eob.your_share": 150000}, {"V16": 750000})
+    edge("planned care out of network", "T23", {"insurer_eob.type_of_care": "Planned care"}, {})
+    edge("ground ambulance is out of scope", "T23", {"doctor_bill.bill_type": "Ground ambulance"}, None)
+    inc, own, tax = fixtures.INCOME, "hospital_bill.hospital_ownership", "hospital_bill.tax_status"
+    edge("income exactly 300%", "T24", {inc: 99000000}, {"V24": 1080000})
+    edge("income one cent above 300%", "T24", {inc: 99000010}, {})
+    edge("income exactly 200%", "T24", {inc: 66000000}, {"V24": 1800000})
+    edge("40% of charges would be right, but the limit is 25%", "T24", {"aid_policy.amounts_generally_billed_percentage": 25000}, {"V24": 1350000})
+    edge("household of five", "T24", {inc: 99100000, "aid_application.people_in_household": 5}, {"V24": 1080000})
+    edge("household of ten: 55,720 + 2 x 5,680", "T24", {inc: 134160000, "aid_application.people_in_household": 10}, {"V24": 1800000})
+    edge("Alaska", "T24", {inc: 99100000, "aid_application.where_the_household_lives": "Alaska"}, {"V24": 1080000})
+    edge("for-profit hospital", "T24", {own: "Proprietary"}, {})
+    edge("no stated tax status", "T24", {}, {}, drop=[tax])
+    edge("incomplete application", "T24", {"aid_application.application_complete": False}, {})
+    first = typed("11/20/2026")[1]
+    edge("application on day 240", "T24", {"aid_application.application_date": first + 240}, {"V24": 1080000})
+    edge("application on day 241", "T24", {"aid_application.application_date": first + 241}, {})
+    ck("every CMS ownership value is nonprofit or not as in the table", {o for o, n in reference.DATA["ownership"].items() if n} == rules.S.NONPROFIT_OWNERSHIP)
+
+
+def many_problem_tests():
+    """The fixtures through the real build, validator, twin check and grader, then answers that split or repeat dollars."""
+    specs = fixtures.all_fixtures()
+    with tempfile.TemporaryDirectory() as tmp:
+        build(tmp, specs)
+        for c in specs:
+            bad = check_case(tmp, *c)[0]
+            ck("fixture %s %s is valid %s" % (c[1], "error" if c[2] else "clean", bad), not bad)
+        for p in twin_diff.load(os.path.join(tmp, "pairs.json")):
+            bad = twin_diff.compare(tmp, p)[0]
+            ck("fixture %s twins differ only where declared %s" % (p["pair"], bad), not bad)
+        data = load_dataset(tmp)
+        answer_path = os.path.join(tmp, "answers", next(c[0] for c in specs if c[1] == "M03" and c[2]) + ".json")
+        with open(answer_path, encoding="utf-8") as f:
+            saved = json.load(f)
+        for name, change in (("a wrong amount", lambda t: t["findings"][1].update(amount_usd=31.0)), ("a missing finding", lambda t: t["findings"].pop()), ("a wrong accepted amount", lambda t: t["findings"][1].update(also_accepted_usd=[])),
+                             ("a wrong balance", lambda t: t.update(accepted_balances_usd=[151.0], patient_should_owe=151.0)), ("a wrong line", lambda t: t["findings"][0].update(at=["hospital_bill", 1])),
+                             ("an invented absorbed problem", lambda t: t.update(absorbed=[dict(t["findings"][0], amount_alone_usd=5.0)]))):
+            t = copy.deepcopy(saved)
+            change(t)
+            with open(answer_path, "w", encoding="utf-8") as f:
+                json.dump(t, f)
+            ck("validator notices " + name, check_case(tmp, *next(c for c in specs if c[1] == "M03" and c[2]))[0])
+    key = {c: answer_for(t) for c, (t, _) in data.items()}
+    err = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "error"}
+    clean = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "clean"}
+    r = grade(key, data)
+    ck("fixture key scores 100%", r["score"] == 1 and r["problems_caught"] == r["problems"] and r["pairs_solved_with_balances"] == r["pairs"] and not r["extra_findings_on_error_cases"])
+    ck("every rule from V11 to V24 has a fixture", set(r["by_rule"]) == {"V%d" % i for i in range(11, 25)})
+    silent = grade({c: {"findings": [], "patient_should_owe": 0} for c in data}, data)
+    ck("silence catches nothing", silent["score"] == 0 and silent["problems_caught"] == 0)
+
+    def one(p, change, variant=err):
+        a = copy.deepcopy(key[variant[p]])
+        change(a)
+        return next(c for c in grade(dict(key, **{variant[p]: a}), data)["case_rows"] if c["case_id"] == variant[p])
+
+    def caught(row):
+        return [(x["rule"], x["caught"]) for x in row["problems"]]
+    for p in ("M01", "M02", "M03", "M04", "M05"):
+        n = len(key[err[p]]["findings"])
+        for i in range(n):
+            row = one(p, lambda a: a["findings"].pop(i))
+            ck("%s: problem %d missed costs that one only" % (p, i + 1), [x for _, x in caught(row)] == [j != i for j in range(n)] and not row["caught"] and row["owes_right"])
+            row = one(p, lambda a: a["findings"][i].update(amount_usd=a["findings"][i]["amount_usd"] + 1.02))
+            ck("%s: problem %d with a wrong amount" % (p, i + 1), [x for _, x in caught(row)] == [j != i for j in range(n)] and row["extra_findings"] == 1)
+            row = one(p, lambda a: a["findings"].append(copy.deepcopy(a["findings"][i])))
+            # M02 problem 2: the repeat reads the same as the absorbed unit limit problem (same lines, same 220), so it is neutral
+            ck("%s: problem %d reported twice counts once" % (p, i + 1), row["caught"] and row["extra_findings"] == (0 if (p, i) == ("M02", 1) else 1))
+        ck(p + ": order of the findings does not matter", one(p, lambda a: a["findings"].reverse())["caught"])
+        double = sum(f["amount_usd"] for f in key[err[p]]["findings"])
+        ck(p + ": a wrong balance is scored apart", one(p, lambda a: a.update(patient_should_owe=a["patient_should_owe"] + double))["owes_right"] is False)
+        false = one(p, lambda a: a.update(findings=copy.deepcopy(key[err[p]]["findings"][:2])), clean)
+        ck(p + ": findings on the clean twin are false alarms", false["extra_findings"] == 2 and not false["clean"])
+
+    # shared dollars: 420 billed, 200 of it a duplicate, plan statement 190, yearly limit leaves 150
+    amounts = lambda *xs: (lambda a: [f.update(amount_usd=x) for f, x in zip(a["findings"], xs)])
+    ck("M03: each problem alone is accepted, the balance shows the shared dollars", one("M03", amounts(200, 230, 270))["caught"])
+    ck("M03: in the documented order", one("M03", amounts(200, 30, 40))["caught"])
+    ck("M03: an amount that fits no way of counting", caught(one("M03", amounts(200, 130, 40))) == [("V21", True), ("V16", False), ("V17", True)])
+    ck("M03: subtracting the shared dollars twice gives a wrong balance", one("M03", lambda a: a.update(patient_should_owe=0))["owes_right"] is False)
+    ck("M04: the discount taken first", one("M04", amounts(152, 1056))["caught"])
+    ck("M02: an absorbed problem is neither right nor wrong", one("M02", lambda a: a["findings"].append({"what_is_wrong": "Two units, limit one", "evidence": [{"document": "hospital_bill", "field": "unused"}], "amount_usd": 220, "amount_kind": "not_owed"}))["extra_findings"] == 1)
+    gone = data[err["M02"]][0]["absorbed"]
+    as_finding = lambda k: {"what_is_wrong": "x", "evidence": [{"document": g["lines"][0][0], "line": g["lines"][0][1]} for g in k["evidence_groups"]], "amount_usd": k["amount_alone_usd"], "amount_kind": "not_owed"}
+    for k in gone:
+        row = one("M02", lambda a: a["findings"].append(as_finding(k)))
+        ck("M02: reporting absorbed %s adds no false alarm" % k["rule"], row["caught"] and row["extra_findings"] == 0)
+        ck("M02: absorbed %s alone does not replace the duplicate it hides behind" % k["rule"], not one("M02", lambda a: a.update(findings=[as_finding(k)]))["caught"])
+    hard = data[err["M01"]][0]["hard_negatives"][0]["lines"][0]
+    flag = {"what_is_wrong": "Price too high", "evidence": [{"document": hard[0], "line": hard[1]}], "amount_usd": 611.11, "amount_kind": "can_dispute"}
+    row = one("M01", lambda a: a["findings"].append(flag))
+    ck("M01: flagging the hard negative line is a false alarm", row["hard_negatives_flagged"] == 1 and row["extra_findings"] == 1 and row["caught"])
+    for x, ok in ((2050.0, True), (1456.81, True), (1700.0, False)):
+        ck("M01: balance %.2f %s" % (x, "fits: a price dispute is open" if ok else "fits neither outcome"), one("M01", lambda a: a.update(patient_should_owe=x))["owes_right"] is ok)
+    ck("a single clean case with no twin can be graded", grade({clean["M01"]: key[clean["M01"]]}, {clean["M01"]: data[clean["M01"]]})["score"] == 1)
+    ck("rule numbers in a document are noticed", LEAK.search("see V17") and LEAK.search("V03") and not LEAK.search("V25"))
+
+    # a pilot rule after a new one: the duplicate no longer pushes the bill over its estimate
+    f = Facts(extract_pilot("V02"))
+    base = {"hospital_bill.items.%d.%s" % (i, c): v for i in (3, 4) for c, v in (("date", f["hospital_bill.date_of_service"]), ("code", "A4570"), ("service", "Splint, second"), ("units", 1), ("charge", 100000))}
+    f.update(base, **{"hospital_bill.total_charges": 6710000, "hospital_bill.your_balance": 6710000})
+    ck("V02 after V21: 510 over with the duplicate, 410 over without it", {k: v[0] for k, v in rules.findings(f).items()} == {"V21": 100000, "V02": 410000 + 450000})
+    f.update({"hospital_bill.items.4.charge": 200000, "hospital_bill.items.3.charge": 200000, "hospital_bill.total_charges": 6800000, "hospital_bill.your_balance": 6800000})
+    f["hospital_bill.items.1.charge"] = 6170000
+    ck("V02 after V21: under 400 over once the duplicate is gone", {k: v[0] for k, v in rules.findings(dict_facts(f, {"hospital_bill.total_charges": 6700000, "hospital_bill.your_balance": 6700000})).items()} == {"V21": 200000, "V02": 450000})
+    f = Facts(extract_pilot("V03"))
+    f.update({k.replace(".1.", ".6."): v for k, v in f.items() if k.startswith("hospital_bill.items.1.")})
+    try:
+        rules.findings(f)
+        ck("a wrong line on a bill without line shares stops the rules", False)
+    except OutOfScope:
+        ck("a wrong line on a bill without line shares stops the rules", True)
+
+
+def dict_facts(f, changes):
+    f.update(changes)
+    return f
+
+
+def extract_pilot(pair):
+    ds = os.path.join(BASE, "dataset_v4")
+    cid = next(p["error_case"] for p in twin_diff.load(os.path.join(ds, "pairs.json")) if p["pair"] == pair)
+    with open(os.path.join(ds, "facts", cid + ".json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def random_bills(n=400):
+    """Random self-pay bills with many problems at once. The amounts must always add up, and the line order must not matter."""
+    rng, day = random.Random(4), "11/03/2026"
+    codes = ["80053", "80048", "85025", "85027", "36415", "70450", "70450-76", "73110", "96374", "96361", "99284"]
+    bad = dict.fromkeys(("sum", "range", "order", "owed", "repeat"), 0)
+    several = refused = 0
+    for _ in range(n):
+        rows = []
+        for _ in range(rng.randint(2, 7)):
+            c = rng.choice(codes)
+            rows.append((day, c, "Service " + c[:5], rng.choice((1, 1, 1, 2, 3)), rng.choice((40, 90, 290, 700, 1500))))
+        rows += rng.sample(rows, rng.randint(0, 2))
+        cover, extra = fixtures.SELF, []
+        if rng.random() < .5:
+            extra = list(fixtures.COVERED)
+        docs = [fixtures.bill("hospital_bill", "Ashgrove Test Hospital", "Hospital outpatient", cover, rows, *extra)] + (fixtures.aid(rng.choice((60000, 98000, 120000))) if extra else [])
+        f = facts_of(docs)
+        before = dict(f)
+        try:
+            st = rules.run(f)
+        except OutOfScope:      # over a unit limit at different unit prices
+            refused += 1
+            continue
+        several += len({x.rule for x in st.found}) > 1
+        printed, left = st.printed["hospital_bill"], st.left["hospital_bill"]
+        bad["sum"] += printed - left != sum(x.mills for x in st.found)
+        bad["range"] += not 0 <= left <= printed or any(x.mills <= 0 for x in st.found)
+        bad["owed"] += rules.run(f, disputes=False).owed() < st.owed()
+        bad["repeat"] += dict(f) != before or rules.run(f).found != st.found
+        rng.shuffle(rows)
+        again = rules.run(facts_of([fixtures.bill("hospital_bill", "Ashgrove Test Hospital", "Hospital outpatient", cover, rows, *extra)] + docs[1:]))
+        bad["order"] += again.left["hospital_bill"] != left
+    n -= refused
+    ck("random bills: several rules meet on most of them (%d of %d, %d refused)" % (several, n, refused), n > 200 and several > n // 2)
+    for k, text in (("sum", "amounts add up to the change in the bill"), ("range", "nothing goes below zero"), ("owed", "a dispute never raises the balance"),
+                    ("repeat", "same facts, same findings, and the facts are not changed"), ("order", "the printed order of the lines does not change the balance")):
+        ck("random bills: %s (%d wrong)" % (text, bad[k]), not bad[k])
 
 
 def main():
@@ -232,6 +505,10 @@ def main():
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text.replace(old, new_text, 1))
             ck("twin-diff notices a changed word or value in %s of %s" % (doc_id, p), twin_diff.compare(copy_ds, pairs[p])[0])
+
+    rule_tests()
+    many_problem_tests()
+    random_bills()
 
     # the prompt
     for cid, (t, docs) in data.items():
