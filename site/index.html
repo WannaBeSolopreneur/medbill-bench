@@ -169,16 +169,12 @@
         <p id="promptLabel">Copy this prompt and give it to a coding agent such as Claude Code, Cursor, or Codex.</p>
         <button type="button" class="copy" id="copyPrompt">Copy prompt</button>
       </div>
-      <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and read README.md.
+      <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and follow README.md to run the v3 benchmark from memory on the model I pick (using OPENROUTERKEY).
 
-Set up the project with Python 3.10 or newer. Before running any model, verify the grader on the answer key.
+Check the grader on the answer key first, and move any saved files in results/v3/predictions for that model before re-running.
 
-Then run the version 3 benchmark from memory on the model I choose. From memory means the model sees only the patient's documents and the instructions, with no Medicare lookup tools. Read the OpenRouter key from the OPENROUTERKEY environment variable.
-
-If that model already has saved predictions in results/v3/predictions, move those files aside before running it again. Otherwise the runner reuses the saved predictions.
-
-When the run finishes, report how many of the 31 planted mistakes the model found and how many false alarms it raised.</pre>
-      <p class="copied" id="copyStatus" role="status" aria-live="polite"></p>
+Report how many of the 31 planted mistakes it found and how many false alarms it raised.</pre>
+      <p class="copied sr" id="copyStatus" role="status" aria-live="polite"></p>
     </div>
     <dl class="method">
       <div><dt>Medicare prices</dt><dd>The 2027 Physician Fee Schedule for doctors and October 2026 outpatient rates (OPPS) for hospitals. Both show what Medicare pays.</dd></div>

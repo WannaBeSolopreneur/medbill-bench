@@ -444,7 +444,7 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* prompt to give a coding agent */
-.agent { margin-top: 32px; border: 1px solid var(--rule); background: var(--sheet); }
+.agent { position: relative; margin-top: 32px; border: 1px solid var(--rule); background: var(--sheet); }
 .agent-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
 .agent-head p { max-width: 560px; color: var(--ink-2); }
 .copy { min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 8px; color: var(--ink); background: none; font: 500 14px/20px var(--font); cursor: pointer; }
