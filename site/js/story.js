@@ -10,8 +10,6 @@
   const ramp = (t, a, b) => ease(clamp((t - a) / (b - a)));
   const mix = (a, b, k) => a + (b - a) * k;
   const money = V2Bill.money;
-  const TICK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.6 3.8L13.5 4"/></svg>';
-  const CROSS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>';
 
   /* build the bill, then add the parts only the story uses */
   const ID = 'MBB3-022', bill = $('bill'), due = D.cases[ID].balance.amt;
@@ -20,9 +18,11 @@
   rows.forEach((r) => r.querySelector('small').insertAdjacentHTML('afterend', '<em>False alarm</em>'));
   const xray = rows[D.cases[ID].lines.findIndex((l) => l.status.includes('gap'))];
   xray.querySelector('.d').insertAdjacentHTML('beforeend', '<i class="tag" id="codeTag">Ask for the code</i>');
-  bill.querySelector('header').insertAdjacentHTML('beforeend', '<i class="tag" id="hint">Tap any row</i>');
+  bill.querySelector('header').insertAdjacentHTML('beforeend', '<i class="tag" id="hint">Select any row</i>');
   bal.querySelector('.bl').innerHTML = '<span>Balance due</span><i class="tag" id="sawTag">What the AI saw</i>';
-  const total = bal.querySelector('b');
+  /* beat 5 strikes the billed amount and shows the right one beside it */
+  bal.querySelector('b').outerHTML = `<b class="cut">${money(due)}</b><b class="fix" id="fixed">${money(D.corrected)}</b>`;
+  const total = bal.querySelector('.cut'), fixed = $('fixed');
   const badges = [...rows, bal, bill.querySelector('.help')].map((r) => r.querySelector('.badge'));
 
   /* page one shows totals only. This cover lies over the rows and the sums until the itemized bill arrives */
@@ -34,11 +34,11 @@
   const folds = { sums: wrap(bill.querySelector('.sums')), help: wrap(bill.querySelector('.help')) }, foldH = {};
   const MODELS = [['opus', 'Claude Opus 5.6', 'with lookup tools'], ['ministral', 'Ministral 3B', 'with lookup tools'], ['gemma', 'Gemma 3 12B', 'from memory']];
   bal.insertAdjacentHTML('afterend', `
-    <div class="fold" id="overFold"><p class="after"><i class="tag red">$1,066.83 above the share</i><b>$349.42</b></p></div>
+    <div class="fold" id="overFold"><p class="after"><span>Billed above the share</span><b class="tag red">$1,066.83</b></p></div>
     <div class="fold" id="modelFold"><div class="models">
       <div class="pick" role="group" aria-label="Choose a model to see its saved result on this bill">${MODELS.map(([k, name, setup]) => {
         const m = D.models[k], ok = m.state === 'ok';
-        return `<button type="button" data-model="${k}"><b>${name}</b><span>${setup}</span><strong class="${ok ? 'is-ok' : 'is-issue'}">${ok ? TICK + 'Caught' : CROSS + 'Missed'}</strong><span>said Avery owes</span><b class="owed">${m.owed}</b></button>`;
+        return `<button type="button" data-model="${k}"><b>${name}</b><span>${setup}</span><strong>${ok ? 'Caught' : 'Missed'}</strong><span>said Avery owes</span><b class="owed${ok ? ' is-ok' : ''}">${m.owed}</b></button>`;
       }).join('')}</div>
       <button type="button" class="detail-btn" data-doc="model" aria-haspopup="dialog"><span id="mMore"></span><svg class="go" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.5 1.5L6.5 7l-5 5.5"/></svg></button>
     </div></div>`);
@@ -56,7 +56,7 @@
   const fan = $('fan');
   fan.querySelector('.hand').innerHTML = ['MBB3-008', 'MBB3-012', 'MBB3-005', 'MBB3-009'].map((id) => { const c = D.cases[id];
     return `<button type="button" class="mini" data-goto="${id}"><i>Synthetic sample bill</i><b>${c.tab[0]}</b><span>${c.tab[1]}</span><em><span>Balance</span>${money(c.balance.amt)}</em></button>`; }).join('');
-  const minis = [...fan.querySelectorAll('.mini')], TILT = [-2.2, 1.6, 1.4, -1.8];
+  const minis = [...fan.querySelectorAll('.mini')];
   fan.addEventListener('click', (e) => { const b = e.target.closest('[data-goto]'); if (b) V2Bill.goTo(b.dataset.goto); });
   const ticks = [...$('visit').querySelectorAll('.got .tick')];
 
@@ -83,9 +83,9 @@
   V2Bill.docs.model = () => {
     const m = D.models[model], [, name, setup] = MODELS.find((x) => x[0] === model);
     return { tone: m.state === 'ok' ? 'is-ok' : 'is-issue', kicker: `Saved result, ${setup}`, title: name,
-      body: `<section><dl class="facts"><div><dt>Trap found</dt><dd>${m.found}</dd></div><div><dt>False alarms</dt><dd>${m.alarms}</dd></div><div><dt>Said Avery owes</dt><dd>${m.owed}</dd></div></dl></section>
+      body: `<section><dl class="facts"><div><dt>Mistake found</dt><dd>${m.found}</dd></div><div><dt>False alarms</dt><dd>${m.alarms}</dd></div><div><dt>Said Avery owes</dt><dd>${m.owed}</dd></div></dl></section>
         <section><h4>What it did</h4><p>${m.text}</p>${m.note ? `<p class="proof">${m.note}</p>` : ''}</section>
-        <section><h4>All models on this bill</h4><p>This bill has one scored trap. All three large models caught it, with or without tools. The two small models shown here missed it.</p></section>` };
+        <section><h4>All models on this bill</h4><p>This bill has one scored mistake. All three large models caught it, with or without tools. The two small models shown here missed it.</p></section>` };
   };
 
   /* model selector */
@@ -206,6 +206,7 @@
     const balTop = bal.offsetTop;
     /* the cover ends above the rule of the balance */ cover.style.top = lines.offsetTop + 'px'; cover.style.height = folds.sums.offsetTop + foldH.sums - lines.offsetTop + 'px';
     [$('eob'), $('share'), $('act')].forEach((s) => { s.style.top = Math.max(2, balTop - 9 - s.offsetHeight) + 'px'; });
+    bal.style.setProperty('--shift', fixed.offsetWidth + 10 + 'px');
     /* the line that joins the same amount on both papers */
     const at = (el) => { let x = 0, y = 0; for (let e = el; e && e !== $('desk'); e = e.offsetParent) { x += e.offsetLeft; y += e.offsetTop; } return [x + el.offsetWidth / 2, y, el.offsetHeight]; };
     const [x1, y1, h1] = at($('eobDue')), [x2, y2] = at(total), a = y1 + h1 + 1, b = y2 - 2;
@@ -236,7 +237,7 @@
 
     /* visit notes. They rise behind the dip to dark and are fully gone at 2.93, before any part of the bill shows. */
     const vIn = big ? ramp(t, 2.06, 2.34) : t > 2 ? 1 : 0, vOut = ramp(t, 2.87, 2.93);
-    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, -0.7, vIn) : 0, (big ? 1 : ramp(t, 2, 2.05)) * (1 - vOut));
+    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, 0, vIn) : 0, (big ? 1 : ramp(t, 2, 2.05)) * (1 - vOut));
     const wrap = ramp(t, 2.26, 2.64); // the splint goes on, and its tick follows
     [ramp(t, 2.24, 2.32), ramp(t, 2.36, 2.44), ramp(t, 2.62, 2.7)].forEach((k, i) => pop(ticks[i], k));
     pop($('writeTag'), ramp(t, 2.7, 2.78));
@@ -245,7 +246,7 @@
     const gone = ramp(t, 6.93, 6.99), bIn = ramp(t, 3.04, 3.28), close = ramp(t, 4.5, 4.75) * (1 - ramp(t, 5, 5.2));
     /* on phones it fades in where it stands, attached under the strip, right after the notes are gone */
     const shown = (big ? 1 : ramp(t, 2.985, 3.03)) * (1 - gone);
-    place(bill, big ? bIn : shown, 0, big ? (1 - bIn) * off : 0, big ? mix(-4, 0.4, bIn) : 0, shown);
+    place(bill, big ? bIn : shown, 0, big ? (1 - bIn) * off : 0, big ? mix(-4, 0, bIn) : 0, shown);
     const lift = ramp(t, 4.01, 4.07);
     cover.style.opacity = 1 - lift; cover.style.visibility = lift > 0.98 ? 'hidden' : '';
     /* one paper at a time: the rows come back only after the cover or a slip has faded, so two texts never mix */
@@ -295,10 +296,12 @@
     join.firstChild.style.strokeDashoffset = 1 - joined;
     join.children[1].style.opacity = joined > 0 ? 1 : 0; join.children[2].style.opacity = joined >= 0.98 ? 1 : 0;
 
-    /* the in-network share. The billed amount is struck and the lawful share appears under it. */
+    /* the in-network share. The billed amount is struck and the lawful share appears beside it. */
     const share = ramp(t, 5.16, 5.34), shareOut = ramp(t, 5.62, 5.7);
     place($('share'), share, 0, (1 - share) * svh * 0.6 - shareOut * 26, mix(5, 0, share), ramp(t, 5.16, 5.2) * (1 - shareOut));
-    total.style.setProperty('--strike', ramp(t, 5.36, 5.46) * (1 - ramp(t, 5.98, 6.06)));
+    const strike = ramp(t, 5.36, 5.46) * (1 - ramp(t, 5.98, 6.06));
+    bal.style.setProperty('--strike', strike);
+    fixed.style.visibility = strike < 0.02 ? 'hidden' : '';
 
     /* the dispute steps follow, while the struck balance and the share stay in sight under them */
     const act = ramp(t, 5.7, 5.84), actOut = ramp(t, 6, 6.08);
@@ -310,7 +313,7 @@
     /* four sample bills fan out from one stack */
     const deal = ramp(t, 7.1, 7.32), fanIn = ramp(t, 7.02, 7.1);
     place(fan, fanIn, 0, 0, 0, fanIn);
-    minis.forEach((m, i) => { m.style.transform = `translate(${(1 - deal) * (i % 2 ? -52 : 52)}%, ${(1 - deal) * (i > 1 ? -52 : 52)}%) rotate(${mix((i - 1.5) * 3, TILT[i], deal)}deg)`; });
+    minis.forEach((m, i) => { m.style.transform = `translate(${(1 - deal) * (i % 2 ? -52 : 52)}%, ${(1 - deal) * (i > 1 ? -52 : 52)}%) rotate(${mix((i - 1.5) * 3, 0, deal)}deg)`; });
     if (fan.inert !== fanIn < 0.5) fan.inert = fanIn < 0.5;
 
     /* lines under another paper, or on a bill that is not there yet, cannot be tapped or reached by keyboard.
@@ -339,10 +342,6 @@
     /* 3D */
     const s = big ? sample(large, t) : sample(small, t, free);
     s.ay = s.ay * svh / stageH;
-    const fscale = big ? 1 : svh / stageH;
-    stage.style.setProperty('--fade0', s.f0 * fscale * 100 + '%');
-    stage.style.setProperty('--fade1', s.f1 * fscale * 100 + '%');
-    stage.style.setProperty('--glow', s.ay * 100 + '%');
     stage.style.setProperty('--side', 1 - ramp(t, 0.1, 0.7));
     $('cool').style.opacity = s.cool * 0.16;
     /* the sets change at 2 and 3 behind a short dip to dark. With reduced motion they just change. */

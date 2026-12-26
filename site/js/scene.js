@@ -5,7 +5,7 @@
 window.V2Scene = (() => {
   const scene = window.MedBillScene3D, canvas = document.getElementById('scene');
   const api = { ready: false, set() {}, resize() {}, render() {} };
-  const fail = (why) => { // the page keeps its plain warm background and every paper still works
+  const fail = (why) => { // the page keeps its plain dark background and every paper still works
     canvas.remove(); console.info('3D scene not shown:', why);
     window.__v2SceneFailed = String(why);
   };

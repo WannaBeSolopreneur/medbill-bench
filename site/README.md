@@ -35,4 +35,4 @@ Serve this folder with GitHub Pages. All paths are relative and `.nojekyll` is i
 ## Vendor files
 
 * `vendor/three.classic.min.js`: Three.js 0.160.0 (MIT). It is `three.module.min.js` with its last export line turned into `window.THREE`, so it also loads from file://.
-* `vendor/fonts/`: Bricolage Grotesque, Instrument Sans and IBM Plex Mono (SIL OFL 1.1). License texts sit next to them.
+* `vendor/fonts/`: Atkinson Hyperlegible Next, weights 400 and 500, from the fontsource npm package 6.0.0 (SIL OFL 1.1). The license text sits next to them.

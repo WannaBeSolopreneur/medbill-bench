@@ -2,7 +2,7 @@
    Bills and answer keys: dataset_v3/cases/MBB3-0xx/{ground_truth.json,patient_context.txt,extracted/*.txt}
    Model results on MBB3-022: results/v3/predictions/openrouter_<model>/MBB3-022.json
    What to say: dataset_dispute/cases/MBD-009/oracle.json
-   Row badges come from status: trap (planted in the answer key) and gap (a real gap on the paper, not in the answer key) are red Issue. Everything else is green OK.
+   Row badges come from status: trap (planted in the answer key) and gap (a real gap on the paper, not in the answer key) show a red Issue. Everything else is OK, which only screen readers hear.
    Each line: n, name, code, amt, status[], mean, why, proof, ask. Names are our own plain words. */
 window.V2_DATA = (() => {
   const ER = 'Rule: 45 CFR 149.410 limits what an out-of-network ER can bill a patient. Case MBB3-022.';
@@ -52,7 +52,7 @@ window.V2_DATA = (() => {
       },
 
       'MBB3-008': {
-        tab: ['Unbundling', 'Two tests, one night'],
+        tab: ['Unbundling', 'Two tests, one night'], corrected: 140.37, // shown beside the struck balance
         hospital: 'Insight Hospital And Medical Center Trumbull', place: 'Warren, OH', date: '10/13/2026', patient: 'Taylor Notreal',
         head: 'Two tests billed for one night', text: 'Taylor slept one night at the sleep center. The bill also charges for a home sleep test. Medicare\'s pair rule said these codes should not be billed together.',
         from: ['Patient share billed', '$175.67'], to: ['Correct share', '$140.37'],
