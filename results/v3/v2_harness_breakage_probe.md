@@ -714,7 +714,7 @@ Way around it: The group code is enough for this case.
 `adjustment_code_lookup(code='CO-197')`
 
 ```json
-{"code": "CO-197", "kind": "group+CARC", "group": "CO", "group_text": "Contractual Obligation", "carc": "197", "carc_text": null, "patient_owes": false, "source": "https://x12.org/codes/claim-adjustment-reason-codes"}
+{"code": "CO-197", "kind": "group+CARC", "group": "CO", "group_text": "Provider write-off", "carc": "197", "carc_text": null, "patient_owes": false, "source": "https://x12.org/codes/claim-adjustment-reason-codes"}
 ```
 
 ## Checks without a case
@@ -758,7 +758,7 @@ RAISED AttributeError: 'NoneType' object has no attribute 'replace'
 `adjustment_code_lookup(code='CO-18')`
 
 ```json
-{"code": "CO-18", "kind": "group+CARC", "group": "OA", "group_text": "Other Adjustment", "carc": "18", "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)", "patient_owes": false, "source": "https://x12.org/codes/claim-adjustment-reason-codes"}
+{"code": "CO-18", "kind": "group+CARC", "group": "OA", "group_text": "Other change, not put on the patient", "carc": "18", "carc_text": "The plan has already received this same charge", "patient_owes": false, "source": "https://x12.org/codes/claim-adjustment-reason-codes"}
 ```
 
 **HB01** confirmed: Hospital name plus full state name finds nothing

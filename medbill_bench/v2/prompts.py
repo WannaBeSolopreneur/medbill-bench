@@ -35,7 +35,7 @@ Line numbers are the LN / # / 24 line numbers printed on that bill. correct_pati
 - null when it cannot be known: a bill with an upcoded visit, or a doctor bill that should have been read-only (modifier 26)."""
 
 TOOLS_ADDENDUM = """
-You have deterministic lookup tools (CMS OPPS/PFS rates, NCCI PTP edits, MUE limits, CMS hospital ownership, Medicare locality, 2026 FPL calculator, X12 CARC/RARC text). The tools do not read the documents for you. Use them to ground every CMS fact you rely on."""
+You have deterministic lookup tools (CMS OPPS/PFS rates, NCCI PTP edits, MUE limits, CMS hospital ownership, Medicare locality, 2026 FPL calculator, CARC/RARC code meanings). The tools do not read the documents for you. Use them to ground every CMS fact you rely on."""
 
 NAKED_ADDENDUM = """
 You have no tools. Use your own knowledge of CMS rates, NCCI edits, MUE limits, hospital ownership and poverty guidelines."""

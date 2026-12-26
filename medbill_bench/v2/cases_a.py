@@ -180,7 +180,7 @@ def case07(c):
     l3 = c.hb_line("36415", price=36.00)
     c.hb_line(None, price=226.00, desc="IOHEXOL 350 CONTRAST 100ML", rev="0255")
     est = float(round(c.line("hospital_bill", l1)["amount"] - 385))
-    items = [("74177", "CT abdomen and pelvis with contrast", 1, est), ("80048", "Basic metabolic panel", 1, c.line("hospital_bill", l2)["amount"]),
+    items = [("74177", "CT scan of belly and pelvis, contrast", 1, est), ("80048", "Basic blood chemistry tests", 1, c.line("hospital_bill", l2)["amount"]),
              ("36415", "Blood draw", 1, c.line("hospital_bill", l3)["amount"]), ("", "Contrast agent", 1, 150.00)]
     blk = gfe_block(c.h["facility_name"], "facility", items)
     c.gfe = dict(issued="2026-09-24", scheduled="2026-10-02", blocks=[blk], diagnosis="Abdominal pain follow-up")

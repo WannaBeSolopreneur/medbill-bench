@@ -69,7 +69,7 @@ ITEMS = {
     "HB10": ("`mue_lookup` says if the limit is per line (indicator 1) or per date (2 and 3).", [("mue_lookup", dict(hcpcs="97110", claim_type="hospital"), None)]),
     "HB11": ("Unknown claim types are errors. Common names such as professional and CMS-1500 are accepted.",
              [("mue_lookup", dict(hcpcs="82962", claim_type="professional"), None), ("mue_lookup", dict(hcpcs="82962", claim_type="banana"), None)]),
-    "HB12": ("New tool `code_search` goes from a description or revenue code to candidate codes, from our own list of 84 common codes in plain words.", [("code_search", dict(description="CT ABD + PELVIS WITH CONTRAST", revenue_code="0352"), None)]),
+    "HB12": ("New tool `code_search` goes from a description or revenue code to candidate codes, from our own list of 84 common codes in plain words.", [("code_search", dict(description="CT BELLY + PELVIS WITH CONTRAST", revenue_code="0352"), None)]),
     "HB13": ("`service_date` picks the edits in force that day. With no date, a pair that changed since 2025 gives `depends_on_service_date`.",
              [("ncci_ptp_lookup", dict(code_a="95810", code_b="95806", claim_type="hospital"), dict(code_a="95810", code_b="95806", claim_type="hospital", service_date="2026-10-14"))]),
     "HB14": ("Pass both lines' modifiers and the tool judges them. Opposite sides pass. The same side does not. Indicator 0 can never be overridden. 59 always needs facts from the records.",
@@ -84,7 +84,7 @@ ITEMS = {
     "HB20": ("The cutoff test uses exact income and exact limits. Rounding is only for display.", [("fpl_calculator", dict(household_size=1, annual_income=31925), None)]),
     "HB21": ("The official Alaska and Hawaii tables were added. Territories with no guideline give an error.", [("fpl_calculator", dict(household_size=1, annual_income=31925), dict(household_size=1, annual_income=31925, state="AK"))]),
     "HB22": ("Bad arguments return a clear error. `V3Tools.call` never raised in 4,806 junk calls.", [("fpl_calculator", dict(household_size=4, annual_income="$65,000"), None), ("fpl_calculator", dict(household_size=0, annual_income=1000), None)]),
-    "HB23": ("The full X12 lists were added (408 CARC, 1,225 RARC, all groups). The printed group is kept.", [("adjustment_code_lookup", dict(code="CO-197"), None), ("adjustment_code_lookup", dict(code="CO-18"), None)]),
+    "HB23": ("All published code numbers were added (408 CARC, 1,225 RARC, all groups), with our own short wording for the common ones. The printed group is kept.", [("adjustment_code_lookup", dict(code="CO-197"), None), ("adjustment_code_lookup", dict(code="CO-18"), None)]),
     "HB25": ("New tool `recompute_eob_cost_sharing` redoes deductible, copay, coinsurance and out-of-pocket limit line by line.", [("recompute_eob_cost_sharing", eob1, None)]),
 }
 

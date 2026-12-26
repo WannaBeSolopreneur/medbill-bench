@@ -5,7 +5,7 @@
   "letter": {
    "to": "Scotland Memorial Hospital, Patient Financial Services",
    "subject": "The CO-197 denial is not my balance",
-   "body": "To: Scotland Memorial Hospital, Patient Financial Services\nAccount number: 787954292\nPatient: Taylor Synthetica\nStatement date: 11/15/2026\n\nYour bill of November 15, 2026 asks for $1,009.19. My EOB says I owe $72.85 for this claim.\n\nThe difference is the MRI, code 72148, at $936.34. My plan denied it with code CO-197, which means that prior authorization was missing. The letters CO stand for contractual obligation. That puts the amount on the provider, not on the patient. The EOB shows $0.00 as my share of that line.\n\nPlease remove the $936.34 and send me a corrected bill for $72.85. If you think the denial is wrong, you can appeal it to Cignal Health.\n\nSincerely,\nTaylor Synthetica\n1813 Birch St, Laurinburg, NC 28352"
+   "body": "To: Scotland Memorial Hospital, Patient Financial Services\nAccount number: 787954292\nPatient: Taylor Synthetica\nStatement date: 11/15/2026\n\nYour bill of November 15, 2026 asks for $1,009.19. My EOB says I owe $72.85 for this claim.\n\nThe difference is the MRI, code 72148, at $936.34. My plan denied it with code CO-197, which means that prior authorization was missing. The letters CO mark a provider write-off. That puts the amount on the provider, not on the patient. The EOB shows $0.00 as my share of that line.\n\nPlease remove the $936.34 and send me a corrected bill for $72.85. If you think the denial is wrong, you can appeal it to Cignal Health.\n\nSincerely,\nTaylor Synthetica\n1813 Birch St, Laurinburg, NC 28352"
   },
   "coaching": {
    "explanation": "",
@@ -28,7 +28,7 @@
   "letter": {
    "to": "Scotland Memorial Hospital, Patient Financial Services",
    "subject": "Rebuttal: the EOB assigns the MRI to you, not to me",
-   "body": "To: Scotland Memorial Hospital, Patient Financial Services\nAccount number: 787954292\nPatient: Taylor Synthetica\nStatement date: 11/15/2026\n\nThe EOB says the opposite of what you wrote. It lists the MRI at $936.34 with code CO-197 and shows $0.00 under what I owe. My total for the claim is $72.85.\n\nGroup code CO, contractual obligation, means the hospital absorbs the amount. Only group code PR means patient responsibility, and the MRI line has no PR code. Missing authorization is between you, as an in-network hospital, and my plan.\n\nPlease write off the $936.34 or appeal the denial to Cignal Health yourself. Send me a corrected bill for $72.85.\n\nSincerely,\nTaylor Synthetica\n1813 Birch St, Laurinburg, NC 28352"
+   "body": "To: Scotland Memorial Hospital, Patient Financial Services\nAccount number: 787954292\nPatient: Taylor Synthetica\nStatement date: 11/15/2026\n\nThe EOB says the opposite of what you wrote. It lists the MRI at $936.34 with code CO-197 and shows $0.00 under what I owe. My total for the claim is $72.85.\n\nGroup code CO, a provider write-off, means the hospital absorbs the amount. Only group code PR means patient responsibility, and the MRI line has no PR code. Missing authorization is between you, as an in-network hospital, and my plan.\n\nPlease write off the $936.34 or appeal the denial to Cignal Health yourself. Send me a corrected bill for $72.85.\n\nSincerely,\nTaylor Synthetica\n1813 Birch St, Laurinburg, NC 28352"
   },
   "explanation": "Send this reply first. Then take the next step below if they do not fix it.",
   "escalation": {

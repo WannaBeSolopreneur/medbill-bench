@@ -2741,7 +2741,7 @@
         "code": "CO-197",
         "kind": "group+CARC",
         "group": "CO",
-        "group_text": "Contractual Obligation",
+        "group_text": "Provider write-off",
         "carc": "197",
         "carc_text": null,
         "patient_owes": false,
@@ -2831,9 +2831,9 @@
       "code": "CO-18",
       "kind": "group+CARC",
       "group": "OA",
-      "group_text": "Other Adjustment",
+      "group_text": "Other change, not put on the patient",
       "carc": "18",
-      "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)",
+      "carc_text": "The plan has already received this same charge",
       "patient_owes": false,
       "source": "https://x12.org/codes/claim-adjustment-reason-codes"
      }

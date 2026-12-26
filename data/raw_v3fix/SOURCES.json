@@ -14,14 +14,14 @@
  "cms_nosurprises_help/help.html": {
   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights",
   "fetched_on": "2026-12-24",
-  "bytes": 204335,
-  "sha256": "76bd7c9676108e7c362778016582c01821729facb79c2fd0e75fb45a9d48c1aa"
+  "bytes": 204274,
+  "sha256": "d6ab6b429f66f7c7832b50bc0c4d1b7e38192094f753d9a3db2b0190b0f1bb81"
  },
  "cms_nosurprises_help2/dispute-bill.html": {
   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/submit-complaint",
   "fetched_on": "2026-12-24",
-  "bytes": 199307,
-  "sha256": "07147c465d0680d6fbf089d0139cecd6f8f53710dc94235fb1c4553040573f5b"
+  "bytes": 199246,
+  "sha256": "bf32dff1aa6e5ce1952beb2eca28c661bc29ff8dcfa9ab6d04554294aa8de130"
  },
  "cms_opps_addenda_2026/2026-NFRM-Addendum-D1.csv": {
   "url": "https://www.cms.gov/files/zip/2026-nfrm-opps-addenda.zip (member: Addendum D1 csv; the rest of the zip was not kept because it holds AMA descriptors)",
@@ -130,23 +130,5 @@
   "fetched_on": "2026-12-24",
   "bytes": 11666,
   "sha256": "307da664c933f82b944c2eab55555ee957325bb931f97762a5cad094b005c93c"
- },
- "x12_carc/claim-adjustment-reason-codes.html": {
-  "url": "https://x12.org/codes/claim-adjustment-reason-codes",
-  "fetched_on": "2026-12-24",
-  "bytes": 230060,
-  "sha256": "1be3448b2aa6af87f3cb32b192f65ca8dc3e0fa11da6bbfa15e0b8d9fbcfe450"
- },
- "x12_group/claim-adjustment-group-codes.html": {
-  "url": "https://x12.org/codes/claim-adjustment-group-codes",
-  "fetched_on": "2026-12-24",
-  "bytes": 106596,
-  "sha256": "eda763d51fe1fa2bfa86b59bb41d44bf14bfd60395fb6081ecf57df77030f94a"
- },
- "x12_rarc/remittance-advice-remark-codes.html": {
-  "url": "https://x12.org/codes/remittance-advice-remark-codes",
-  "fetched_on": "2026-12-24",
-  "bytes": 513218,
-  "sha256": "79039eaf6389f542f6f9ba34ef2e1e44413d3363de9de68da40e674c5aad88da"
  }
 }

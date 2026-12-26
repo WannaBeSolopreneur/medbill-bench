@@ -17,7 +17,7 @@ def plain_legend(codes):
     for code in codes:
         n = code.split("-", 1)[1] if "-" in code else None
         if n and n not in v2c.CARC:
-            v2c.CARC[n] = "description not printed, see the code list on x12.org"
+            v2c.CARC[n] = "meaning not printed on this statement"
             added.append(n)
     try:
         yield

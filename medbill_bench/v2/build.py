@@ -13,11 +13,14 @@ import shutil
 import subprocess
 from datetime import datetime, timedelta
 
+from reportlab import rl_config
+
 from . import cases_a, cases_b, render
 from .core import Case, SEED, r2, PLANS
 from .constants import TRAP_TYPES, CMS_LOOKUP_TRAPS, EXTREME_MARKUP_MULTIPLE
 from ..cms_lookup import BASE
 
+rl_config.invariant = 1  # no timestamps, so the same input gives the same PDF bytes
 # n: (title, facility_id, coverage, date of service, layout, setting)
 REGISTRY = {
     1: ("ER ankle sprain billed Level 5, duplicate supply, contractual adj missing", "450021", "BCBS", "2026-10-03", "ub04"),

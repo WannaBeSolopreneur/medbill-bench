@@ -3,7 +3,8 @@
 
 Holds what the fixed v3 tools need and data/cms_reference.db does not have:
   * 2026 HHS poverty guidelines for the 48 states + DC, Alaska and Hawaii (Federal Register 2026-00755)
-  * the X12 claim adjustment group codes, reason codes (CARC) and remark codes (RARC)
+  * claim adjustment group, reason (CARC) and remark (RARC) code numbers with OUR OWN short wording, from
+    data/adjustment_codes_plain.json. The X12 wording is copyrighted, so neither it nor the X12 pages are kept here.
   * the OPPS status letters that exist in CY 2026 (CMS Addendum D1). Only the letters are kept.
   * county names per state (Census 2020), used only to tell a real county from a typo
 Also writes data/raw_v3fix/SOURCES.json with the URL, size and sha256 of every saved page.
@@ -19,16 +20,15 @@ import re
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(BASE, "data", "raw_v3fix")
+CODES = os.path.join(BASE, "data", "adjustment_codes_plain.json")
 OUT = os.path.join(BASE, "data", "v3fix_reference.json")
 FETCHED = "2026-12-24"
+X12 = "code numbers checked on https://x12.org/codes/%s, wording is our own (data/adjustment_codes_plain.json)"
 ECFR = "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-%s.xml?part=%s&section=%s"
 
 URLS = {
     "fpl_fr_2026_00755/2026-00755.htm": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
     "fpl_aspe/poverty-guidelines.html": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
-    "x12_carc/claim-adjustment-reason-codes.html": "https://x12.org/codes/claim-adjustment-reason-codes",
-    "x12_rarc/remittance-advice-remark-codes.html": "https://x12.org/codes/remittance-advice-remark-codes",
-    "x12_group/claim-adjustment-group-codes.html": "https://x12.org/codes/claim-adjustment-group-codes",
     "cms_nosurprises_help/help.html": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights",
     "cms_nosurprises_help2/dispute-bill.html": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/submit-complaint",
     "cms_opps_addenda_2026/2026-NFRM-Addendum-D1.csv": "https://www.cms.gov/files/zip/2026-nfrm-opps-addenda.zip (member: Addendum D1 csv; the rest of the zip was not kept because it holds AMA descriptors)",
@@ -64,13 +64,9 @@ def fpl():
     return out
 
 
-def x12(rel):
-    out = {}
-    for status, code, body in re.findall(r'<tr class="prod-set ([a-z]+)[^"]*"><td class="code">([^<]+)</td><td class="description">(.*?)</td></tr>', read(rel), re.S):
-        text, _, dates = body.partition('<span class="dates">')
-        stop = re.search(r"Stop: ([0-9/]+)", dates)
-        out[code.strip()] = dict(text=clean(text), status=status, **({"stop": stop.group(1)} if stop else {}))
-    return out
+def adjustment_codes():
+    with open(CODES, encoding="utf-8") as f:
+        return json.load(f)
 
 
 def status_letters():
@@ -86,12 +82,10 @@ def counties():
 
 
 def main():
-    ref = dict(fetched_on=FETCHED, fpl_2026=fpl(), group_codes=x12("x12_group/claim-adjustment-group-codes.html"),
-               carc=x12("x12_carc/claim-adjustment-reason-codes.html"), rarc=x12("x12_rarc/remittance-advice-remark-codes.html"),
-               opps_status_letters=status_letters(), counties=counties(),
-               sources={k: URLS[v] for k, v in dict(fpl="fpl_fr_2026_00755/2026-00755.htm", group="x12_group/claim-adjustment-group-codes.html", carc="x12_carc/claim-adjustment-reason-codes.html",
-                                                    rarc="x12_rarc/remittance-advice-remark-codes.html", opps_status="cms_opps_addenda_2026/2026-NFRM-Addendum-D1.csv",
-                                                    counties="census_counties/national_county2020.txt").items()})
+    codes = adjustment_codes()
+    ref = dict(fetched_on=FETCHED, fpl_2026=fpl(), group_codes=codes["group_codes"], carc=codes["carc"], rarc=codes["rarc"], opps_status_letters=status_letters(), counties=counties(),
+               sources=dict(fpl=URLS["fpl_fr_2026_00755/2026-00755.htm"], group=X12 % "claim-adjustment-group-codes", carc=X12 % "claim-adjustment-reason-codes", rarc=X12 % "remittance-advice-remark-codes",
+                            opps_status=URLS["cms_opps_addenda_2026/2026-NFRM-Addendum-D1.csv"], counties=URLS["census_counties/national_county2020.txt"]))
     with open(OUT, "w") as f:
         json.dump(ref, f, indent=1)
     src = {}

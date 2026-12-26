@@ -842,7 +842,7 @@ Old call: **correct**. Text found, group kept, patient does not owe it.
 `adjustment_code_lookup(code='CO-197')`
 
 ```json
-{"code": "CO-197", "found": true, "kind": "group+CARC", "group": "CO", "group_text": "Contractual Obligation", "patient_owes": false, "who_pays": "The provider must absorb this. It cannot be billed to the patient.", "carc": "197", "carc_text": "Precertification/authorization/notification/pre-treatment absent.", "status": "current", "source": "https://x12.org/codes/claim-adjustment-reason-codes"}
+{"code": "CO-197", "found": true, "kind": "group+CARC", "group": "CO", "group_text": "Provider write-off", "patient_owes": false, "who_pays": "The provider must absorb this. It cannot be billed to the patient.", "carc": "197", "carc_text": "The plan had no prior approval on file", "status": "current", "source": "code numbers checked on https://x12.org/codes/claim-adjustment-reason-codes, wording is our own (data/adjustment_codes_plain.json)"}
 ```
 
 Careful call: **correct**. Overbilled $936.34 because of the CO denial.
@@ -906,7 +906,7 @@ Careful call: **correct**. Overbilled $936.34 because of the CO denial.
 `adjustment_code_lookup(code='CO-18')`
 
 ```json
-{"code": "CO-18", "found": true, "kind": "group+CARC", "group": "CO", "group_text": "Contractual Obligation", "patient_owes": false, "who_pays": "The provider must absorb this. It cannot be billed to the patient.", "carc": "18", "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)", "status": "current", "source": "https://x12.org/codes/claim-adjustment-reason-codes", "note": "The EOB prints group CO and it is kept as printed. X12 says this code normally goes with OA."}
+{"code": "CO-18", "found": true, "kind": "group+CARC", "group": "CO", "group_text": "Provider write-off", "patient_owes": false, "who_pays": "The provider must absorb this. It cannot be billed to the patient.", "carc": "18", "carc_text": "The plan has already received this same charge", "status": "current", "source": "code numbers checked on https://x12.org/codes/claim-adjustment-reason-codes, wording is our own (data/adjustment_codes_plain.json)", "note": "The EOB prints group CO and it is kept as printed. This code normally goes with OA."}
 ```
 
 **HB01** fixed: A full state name works.

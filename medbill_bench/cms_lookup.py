@@ -22,7 +22,9 @@ import sqlite3
 from decimal import Decimal, ROUND_HALF_UP
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_DB = os.path.join(BASE, "data", "cms_reference.db")
+# MEDBILL_CMS_DB points the builders at another copy. The published v2 and v3 datasets were priced from
+# data/cms_reference.v2_original.db, so use that copy to rebuild them byte for byte.
+DEFAULT_DB = os.environ.get("MEDBILL_CMS_DB") or os.path.join(BASE, "data", "cms_reference.db")
 DEFAULT_RULES = os.path.join(BASE, "data", "nsa_501r_rules.json")
 
 REPEAT_MODIFIERS = {"76", "77", "59", "XE", "XS", "XP", "XU"}

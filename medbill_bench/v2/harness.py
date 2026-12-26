@@ -12,7 +12,7 @@ Tools (OpenAI function-calling schemas in TOOL_SCHEMAS, dispatch with V2Tools().
   hospital_lookup        CMS Hospital General Information search (ownership, nonprofit proxy, county)
   medicare_locality      PFS locality for a state + county
   fpl_calculator         2026 HHS poverty guideline and income as % of FPL (48 states + DC)
-  adjustment_code_lookup official X12 group / CARC / RARC text
+  adjustment_code_lookup plain-English meaning of a group / CARC / RARC code
 """
 import json
 
@@ -142,7 +142,7 @@ TOOL_SCHEMAS = [
                                         "parameters": {"type": "object", "properties": {"state": {"type": "string"}, "county": {"type": "string"}}, "required": ["state"]}}},
     {"type": "function", "function": {"name": "fpl_calculator", "description": "2026 HHS poverty guideline (48 contiguous states + DC) and income as a percent of FPL.",
                                         "parameters": {"type": "object", "properties": {"household_size": {"type": "integer"}, "annual_income": {"type": "number"}}, "required": ["household_size", "annual_income"]}}},
-    {"type": "function", "function": {"name": "adjustment_code_lookup", "description": "Official X12 text for an EOB remark: group+CARC like 'CO-45' or 'PR-204', a bare CARC, a group code, or a RARC like 'M15'.",
+    {"type": "function", "function": {"name": "adjustment_code_lookup", "description": "Plain-English meaning of an EOB remark: group+CARC like 'CO-45' or 'PR-204', a bare CARC, a group code, or a RARC like 'M15'.",
                                         "parameters": {"type": "object", "properties": {"code": {"type": "string"}}, "required": ["code"]}}},
 ]
 

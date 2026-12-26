@@ -64,33 +64,35 @@ NSA_CONSENT_MIN_HOURS = 72
 NSA_ANCILLARY_SPECIALTIES = {"emergency medicine", "anesthesiology", "pathology", "radiology", "neonatology",
                              "assistant surgeon", "hospitalist", "intensivist", "laboratory"}
 
-# Official X12 code text, verified on x12.org 2026-12-24.
+# Adjustment codes. The numbers are the public ones. The wording is our own plain English, because the X12
+# wording is copyrighted. Same texts as data/adjustment_codes_plain.json.
 GROUP_CODES = {
-    "CO": "Contractual Obligation",
-    "OA": "Other Adjustment",
-    "PI": "Payor Initiated Reduction",
-    "PR": "Patient Responsibility",
+    "CO": "Provider write-off",
+    "OA": "Other change, not put on the patient",
+    "PI": "Cut made by the plan",
+    "PR": "Your share",
 }
 CARC = {
-    "1": "Deductible Amount",
-    "2": "Coinsurance Amount",
-    "3": "Co-payment Amount",
-    "16": "Claim/service lacks information or has submission/billing error(s).",
-    "18": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)",
-    "45": "Charge exceeds fee schedule/maximum allowable or contracted/legislated fee arrangement.",
-    "96": "Non-covered charge(s).",
-    "97": "The benefit for this service is included in the payment/allowance for another service/procedure that has already been adjudicated.",
-    "204": "This service/equipment/drug is not covered under the patient's current benefit plan",
-    "236": "This procedure or procedure/modifier combination is not compatible with another procedure or procedure/modifier combination provided on the same day according to the National Correct Coding Initiative or workers compensation state regulations/ fee schedule requirements.",
-    "242": "Services not provided by network/primary care providers.",
+    "1": "Counts toward your plan deductible",
+    "2": "Your percentage share of the plan's price",
+    "3": "Your flat copay for this service",
+    "16": "The plan needs missing or corrected details before it can pay",
+    "18": "The plan has already received this same charge",
+    "45": "Part of the charge above the plan's price",
+    "96": "The plan does not pay for this item",
+    "97": "The plan counts this as part of another service it paid",
+    "204": "Your plan does not include this benefit",
+    "236": "Conflicts with another code billed that day under the coding pair rules",
+    "242": "The provider is outside the plan's network",
 }
 RARC = {
-    "M15": "Separately billed services/tests have been bundled as they are considered components of the same procedure. Separate payment is not allowed.",
-    "N20": "Service not payable with other service rendered on the same date.",
-    "M86": "Service denied because payment already made for same/similar procedure within set time frame.",
-    "N130": "Consult plan benefit documents/guidelines for information about restrictions for this service.",
-    "MA01": "Alert: If you do not agree with what we approved for these services, you may appeal our decision.",
+    "M15": "The plan combined this with a related service and pays once",
+    "N20": "Cannot be paid together with another service from that day",
+    "M86": "The plan already paid for a like service not long ago",
+    "N130": "See your plan booklet for limits on this service",
+    "MA01": "You may ask the plan to review this decision",
 }
+# where the code numbers are published
 CODE_SOURCES = {
     "group": "https://x12.org/codes/claim-adjustment-group-codes",
     "carc": "https://x12.org/codes/claim-adjustment-reason-codes",

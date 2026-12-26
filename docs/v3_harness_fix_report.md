@@ -244,7 +244,7 @@ After:
 
 Changed: New tool `code_search` goes from a description or revenue code to candidate codes, from our own list of 84 common codes in plain words.
 
-`code_search({"description": "CT ABD + PELVIS WITH CONTRAST", "revenue_code": "0352"})`
+`code_search({"description": "CT BELLY + PELVIS WITH CONTRAST", "revenue_code": "0352"})`
 
 Before:
 ```json
@@ -429,7 +429,7 @@ After:
 
 ### HB23 Adjustment code table has 11 codes, returns blank text for the rest and rewrites CO-18
 
-Changed: The full X12 lists were added (408 CARC, 1,225 RARC, all groups). The printed group is kept.
+Changed: All published code numbers were added (408 CARC, 1,225 RARC, all groups), with our own short wording for the common ones. The printed group is kept.
 
 `adjustment_code_lookup({"code": "CO-197"})`
 
@@ -439,18 +439,18 @@ Before:
 ```
 After:
 ```json
-{"found": true, "group": "CO", "patient_owes": false, "carc_text": "Precertification/authorization/notification/pre-treatment absent."}
+{"found": true, "group": "CO", "patient_owes": false, "carc_text": "The plan had no prior approval on file"}
 ```
 
 `adjustment_code_lookup({"code": "CO-18"})`
 
 Before:
 ```json
-{"group": "OA", "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)", "patient_owes": false}
+{"group": "OA", "carc_text": "The plan has already received this same charge", "patient_owes": false}
 ```
 After:
 ```json
-{"found": true, "group": "CO", "patient_owes": false, "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)", "note": "The EOB prints group CO and it is kept as printed. X12 says this code normally goes with OA."}
+{"found": true, "group": "CO", "patient_owes": false, "carc_text": "The plan has already received this same charge", "note": "The EOB prints group CO and it is kept as printed. This code normally goes with OA."}
 ```
 
 ### HB24 No fee schedule for labs, drugs, therapy, anesthesia or ambulance

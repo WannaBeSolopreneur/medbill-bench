@@ -43,6 +43,7 @@ PFS_STATUS = {"C": "priced by the local contractor, no national amount", "X": "n
               "T": "paid only when nothing else is billed that day, not priced here", "J": "anesthesia, priced with units and time, not priced here"}
 MUE_NOTE = "MUE table effective 2027-01-01. It is the only quarter in the database, so a visit in another quarter could have a different limit."
 DEFAULT_CUTOFFS = (200, 400)
+NO_WORDING = "This is a real published code, but no plain wording is stored for it here."
 RECENT = "2025-01-01"     # a call without a date is only decided when the pair did not change after this day
 
 
@@ -306,19 +307,24 @@ class V3Tools:
                    "OA": "Not assigned to the patient by this code. Look at the 'you owe' column."}[g]
             out = dict(code="%s-%s" % (g, n), found=bool(e), kind="group+CARC", group=g, group_text=ref["group_codes"][g]["text"], patient_owes=g == "PR", who_pays=who, carc=n)
             if not e:
-                return dict(out, carc_text=None, note="CARC %s is not in the X12 list. Only the group part is explained." % n)
-            out.update(carc_text=e["text"], **state(e), source=ref["sources"]["carc"])
-            need = re.search(r"Use only with Group Codes? ([A-Z]{2}(?: or [A-Z]{2})*)", e["text"])
-            if need and g not in need.group(1).split(" or "):
-                out["note"] = "The EOB prints group %s and it is kept as printed. X12 says this code normally goes with %s." % (g, need.group(1))
+                return dict(out, carc_text=None, note="CARC %s is not on the published code list. Only the group part is explained." % n)
+            out.update(carc_text=e.get("text"), **state(e), source=ref["sources"]["carc"])
+            need, notes = e.get("usual_groups"), []
+            if not e.get("text"):
+                notes.append(NO_WORDING)
+            if need and g not in need:
+                notes.append("The EOB prints group %s and it is kept as printed. This code normally goes with %s." % (g, " or ".join(need)))
+            if notes:
+                out["note"] = " ".join(notes)
             return out
         if c in ref["group_codes"]:
             return dict(code=c, found=True, kind="group", text=ref["group_codes"][c]["text"], patient_owes=c == "PR", source=ref["sources"]["group"])
         for kind in ("rarc", "carc"):
             if c in ref[kind]:
-                return dict(code=c, found=True, kind=kind.upper(), text=ref[kind][c]["text"], **state(ref[kind][c]), source=ref["sources"][kind],
-                            **({"note": "The group letters in front of it (CO, PR, OA, PI) decide who pays."} if kind == "carc" else {}))
-        return dict(code=c, found=False, note="Not an X12 group, CARC or RARC code. Pass one code at a time, such as CO-45, PR-204, 197 or M15. Plans also print their own local codes.")
+                e = ref[kind][c]
+                notes = ([] if e.get("text") else [NO_WORDING]) + (["The group letters in front of it (CO, PR, OA, PI) decide who pays."] if kind == "carc" else [])
+                return dict(code=c, found=True, kind=kind.upper(), text=e.get("text"), **state(e), source=ref["sources"][kind], **({"note": " ".join(notes)} if notes else {}))
+        return dict(code=c, found=False, note="Not a published group, CARC or RARC code. Pass one code at a time, such as CO-45, PR-204, 197 or M15. Plans also print their own local codes.")
 
     # ------------------------------------------------------------ description to code
     def code_search(self, description=None, revenue_code=None, limit=8):
@@ -414,7 +420,7 @@ TOOL_SCHEMAS = [
     _tool("medicare_locality", "Medicare physician payment locality and GPCIs for a state and county.", dict(state="s", county="s"), ["state"]),
     _tool("fpl_calculator", "2026 HHS poverty guideline and exact income percent, with a yes or no for each cutoff. Alaska and Hawaii have their own tables, so pass the state.",
           dict(household_size="i", annual_income="n", state="s", cutoffs={"type": "array", "items": {"type": "number"}, "description": "Percent limits in the hospital's policy, such as [200, 400]"}), ["household_size", "annual_income"]),
-    _tool("adjustment_code_lookup", "X12 text for one EOB code: group plus reason such as CO-45 or PR-204, a reason code alone, a group, or a remark code such as M15. Says whether the patient owes it.", dict(code="s"), ["code"]),
+    _tool("adjustment_code_lookup", "Plain meaning of one EOB code: group plus reason such as CO-45 or PR-204, a reason code alone, a group, or a remark code such as M15. Says whether the patient owes it.", dict(code="s"), ["code"]),
     _tool("code_search", "Candidate codes for a bill line that prints only a description or a revenue code.", dict(description="s", revenue_code="s", limit="i"), []),
     _tool("check_no_surprises_act", "Federal No Surprises Act check. Insured: out-of-network emergency care, out-of-network providers at in-network facilities, air ambulance, and whether a signed consent form counts. Self-pay: bill $400 or more over the Good Faith Estimate.",
           dict(coverage=_d("", enum=["insured", "self_pay"]), service_type=_d("", enum=["emergency", "post_stabilization", "non_emergency", "air_ambulance", "ground_ambulance"]),

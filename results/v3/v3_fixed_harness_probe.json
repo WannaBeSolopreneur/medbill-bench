@@ -4726,13 +4726,13 @@
          "found": true,
          "kind": "group+CARC",
          "group": "CO",
-         "group_text": "Contractual Obligation",
+         "group_text": "Provider write-off",
          "patient_owes": false,
          "who_pays": "The provider must absorb this. It cannot be billed to the patient.",
          "carc": "197",
-         "carc_text": "Precertification/authorization/notification/pre-treatment absent.",
+         "carc_text": "The plan had no prior approval on file",
          "status": "current",
-         "source": "https://x12.org/codes/claim-adjustment-reason-codes"
+         "source": "code numbers checked on https://x12.org/codes/claim-adjustment-reason-codes, wording is our own (data/adjustment_codes_plain.json)"
         }
        }
       },
@@ -4935,14 +4935,14 @@
       "found": true,
       "kind": "group+CARC",
       "group": "CO",
-      "group_text": "Contractual Obligation",
+      "group_text": "Provider write-off",
       "patient_owes": false,
       "who_pays": "The provider must absorb this. It cannot be billed to the patient.",
       "carc": "18",
-      "carc_text": "Exact duplicate claim/service (Use only with Group Code OA except where state workers' compensation regulations requires CO)",
+      "carc_text": "The plan has already received this same charge",
       "status": "current",
-      "source": "https://x12.org/codes/claim-adjustment-reason-codes",
-      "note": "The EOB prints group CO and it is kept as printed. X12 says this code normally goes with OA."
+      "source": "code numbers checked on https://x12.org/codes/claim-adjustment-reason-codes, wording is our own (data/adjustment_codes_plain.json)",
+      "note": "The EOB prints group CO and it is kept as printed. This code normally goes with OA."
      }
     }
    ]
