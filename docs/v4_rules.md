@@ -68,6 +68,8 @@ A case can hold 2 to 5 problems. The rules run in one fixed order, and each work
 
 A problem's amount is what its step removes, so the amounts add up to the full correction and no dollar is counted twice.
 
+Lines, units and self-pay anesthesia charges that come off in steps 1 and 2 also lower the bill's total charges. V02 compares that lower total with the estimate, so the overrun must still be at least $400 after the earlier corrections.
+
 **Example (fixture M03).** A $420 bill holds a $200 duplicate. The plan's statement says the share is $190, and $150 is left of the yearly limit.
 
 | Problem | Removes | Left |
@@ -88,7 +90,7 @@ A problem's amount is what its step removes, so the amounts add up to the full c
 ## Adding cases
 
 1. Add new codes to `CODES` in `scripts/build_v4_reference.py` and run it. `--check` compares the file with the database.
-2. Write the case in the format of `fixtures.py`. The validator needs `Bill type` on each bill.
+2. Write the case in the format of `fixtures.py`, or add to a family in `families.py` (see [`v4_dataset.md`](v4_dataset.md)). The validator needs `Bill type` on each bill.
 3. Print the fields the rules read:
 
 | Rule | Fields besides the bill lines |
@@ -117,4 +119,4 @@ V20 refuses a bill whose lines for the same code have different unit prices, bec
 - **V18's citation is narrow.** The manual wording is about hearing tests. No general rule on one reading per test was found in the saved files.
 - **V20 removes only the extra units.** Medicare first denies every unit on the line until the claim is corrected.
 - **V22 and V10 use national hospital rates** with no local wage adjustment.
-- **V11 to V24 are not proved in Lean yet.** The Lean check covers V01 to V10.
+- **V11 to V24 are not proved in Lean yet.** The Lean check covers V01 to V10 on the 20 pilot cases. V09 for drugs other than J0897 is checked in Python only.
