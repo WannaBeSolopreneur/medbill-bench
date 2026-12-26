@@ -352,7 +352,7 @@ class V3Tools:
                     note="Candidates only, from our own list of %d common codes. Not finding a code proves nothing. Confirm with an estimate, the EOB or a coded itemized bill." % len(PLAIN))
 
     # ------------------------------------------------------------ rule checkers
-    def check_no_surprises_act(self, coverage, service_type=None, provider_network=None, facility_network=None, provider_specialty=None, consent_signed_at=None, appointment_scheduled_date=None,
+    def check_no_surprises_act(self, coverage, service_type=None, provider_network=None, facility_network=None, provider_specialty=None, consent_signed_at=None, notice_given_at=None, appointment_scheduled_date=None,
                                service_date=None, billed_to_patient=None, in_network_cost_share=None, urgent_unforeseen=None, no_in_network_provider_available=None,
                                good_faith_estimate_total=None, total_billed_charges=None, initial_bill_date=None, today=None):
         a = dict(locals())
@@ -425,7 +425,7 @@ TOOL_SCHEMAS = [
     _tool("check_no_surprises_act", "Federal No Surprises Act check. Insured: out-of-network emergency care, out-of-network providers at in-network facilities, air ambulance, and whether a signed consent form counts. Self-pay: bill $400 or more over the Good Faith Estimate.",
           dict(coverage=_d("", enum=["insured", "self_pay"]), service_type=_d("", enum=["emergency", "post_stabilization", "non_emergency", "air_ambulance", "ground_ambulance"]),
                provider_network=_d("Network status of whoever sent the bill", enum=["in-network", "out-of-network", "unknown"]), facility_network=_d("Network status of the hospital", enum=["in-network", "out-of-network", "unknown"]),
-               provider_specialty=_d("Such as anesthesiology, hospitalist, assistant surgeon"), consent_signed_at=_d("YYYY-MM-DD HH:MM"), appointment_scheduled_date="s", service_date="s", billed_to_patient="n",
+               provider_specialty=_d("Such as anesthesiology, hospitalist, assistant surgeon"), consent_signed_at=_d("YYYY-MM-DD HH:MM"), notice_given_at=_d("When the patient got the written notice, YYYY-MM-DD HH:MM. The 72 hours run from this, not from the signature"), appointment_scheduled_date="s", service_date="s", billed_to_patient="n",
                in_network_cost_share="n", urgent_unforeseen="b", no_in_network_provider_available="b", good_faith_estimate_total=_d("Estimate total of this one provider", "number"), total_billed_charges="n",
                initial_bill_date="s", today="s"), ["coverage"]),
     _tool("reconcile_eob_and_payments", "What the patient still owes after the plan, a second insurer and every payment or deposit, and why the bill differs.",

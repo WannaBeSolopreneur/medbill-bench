@@ -12,8 +12,9 @@ import shutil
 import tempfile
 
 from ..cms_lookup import BASE
+from .checks import consent_check, nsa
 from .grader import grade
-from .validate import validate
+from .validate import consent_valid, validate
 
 DS = os.path.join(BASE, "dataset_v3")
 GT = {}
@@ -182,9 +183,61 @@ def validator_checks():
         yield "validator catches: " + what, any(e.startswith(cid) for e in errs)
 
 
+# (notice, signed, booked, service, does the form waive the protection), 45 CFR 149.420(c)(1)(iii) and (e)
+CONSENT = [("late notice, signature the next day", "2026-10-12 09:00", "2026-10-13 09:00", "2026-09-20", "2026-10-14", False),
+           ("early notice, same late signature", "2026-10-08 09:00", "2026-10-13 09:00", "2026-09-20", "2026-10-14", True),
+           ("notice exactly 72 hours before the date", "2026-10-11 00:00", "2026-10-13 09:00", "2026-09-20", "2026-10-14", True),
+           ("notice one minute late", "2026-10-11 00:01", "2026-10-13 09:00", "2026-09-20", "2026-10-14", False),
+           ("signed before the notice", "2026-10-08 09:00", "2026-10-07 09:00", "2026-09-20", "2026-10-14", False),
+           ("signed after the care", "2026-10-08 09:00", "2026-10-15 09:00", "2026-09-20", "2026-10-14", False),
+           ("no notice time, early signature proves an early notice", None, "2026-10-06 10:15", "2026-09-28", "2026-10-14", True),
+           ("no notice time, late signature settles nothing", None, "2026-10-13 09:00", "2026-09-20", "2026-10-14", None),
+           ("booked within 72 hours, notice that day", "2026-10-12 09:00", "2026-10-13 09:00", "2026-10-12", "2026-10-14", True),
+           ("booked within 72 hours, notice a day later", "2026-10-13 09:00", "2026-10-13 10:00", "2026-10-12", "2026-10-14", False),
+           ("booked and given on the day of care", "2026-10-14 07:00", "2026-10-14 07:05", "2026-10-14", "2026-10-14", None)]
+
+
+def rule_checks():
+    for what, notice, signed, booked, service, want in CONSENT:
+        yield "consent timing, checker: " + what, consent_check(None, None, None, notice, signed, booked, service)[0] is want
+        yield "consent timing, validator: " + what, consent_valid(dict(notice=notice, signed=signed, scheduled=booked, service=service)) is want
+    yield "consent timing, ancillary care is never waived", consent_check("anesthesiology", None, None, "2026-10-01 09:00", "2026-10-02 09:00", "2026-09-20", "2026-10-14")[0] is False
+    ask = lambda notice: nsa({}, "insured", "non_emergency", "out", "in", "orthopedic surgery", "2026-10-13 09:00", notice, "2026-09-20", "2026-10-14", 5000, 1400)
+    a, b = ask("2026-10-12 09:00"), ask("2026-10-08 09:00")
+    yield "same signature, only the notice date decides", (a["protected"], a["billed_above_limit"], b["protected"]) == (True, 3600.0, False)
+
+
+def redate(gt, st):
+    """Move the second CT to the next day and drop its label. Same service on two days is not a repeated charge."""
+    st["payload"]["hospital_bill"]["lines"][5]["date"] = "2026-10-13"
+    drop("duplicate_charge")(gt, st)
+
+
+def proper_59(gt, st):
+    """Turn the labeled modifier 59 abuse into a labeled look-alike, as in a case where two sites really were treated."""
+    t = next(t for t in gt["traps"] if t["trap_type"] == "modifier_59_abuse")
+    gt["traps"].remove(t)
+    gt["hard_negatives"].append(dict(looks_like="modifier_59_abuse", document=t["document"], line_refs=t["line_refs"], harness_failure_mode=[], why="planted"))
+
+
+def scan_fix_checks():
+    """The validator must stay quiet on two things it used to flag, and still catch the real problem next to each."""
+    plans = [("MBB3-002", redate, "UNLABELED duplicate", False, "same service on two dates is not an unlabeled duplicate"),
+             ("MBB3-002", drop("duplicate_charge"), "UNLABELED duplicate", True, "same service twice on one date still is"),
+             ("MBB3-001", proper_59, "UNLABELED NCCI", False, "a labeled modifier 59 look-alike does not trip the unlabeled pair check"),
+             ("MBB3-001", drop("modifier_59_abuse"), "UNLABELED NCCI", True, "a pair with modifier 59 and no label at all still does")]
+    for cid, fn, text, want, what in plans:
+        with tempfile.TemporaryDirectory() as td:
+            ds = os.path.join(td, "ds")
+            shutil.copytree(DS, ds)
+            edit(cid, ds, fn)
+            hit = any(e.startswith(cid) and text in e for e in validate(ds)["errors"])
+        yield "validator scan: " + what, hit is want
+
+
 def main():
     bad = 0
-    for name, ok in list(grader_checks()) + list(validator_checks()):
+    for name, ok in list(grader_checks()) + list(validator_checks()) + list(rule_checks()) + list(scan_fix_checks()):
         print("%s  %s" % ("ok  " if ok else "FAIL", name))
         bad += not ok
     raise SystemExit(1 if bad else 0)

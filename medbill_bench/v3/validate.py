@@ -58,6 +58,26 @@ def medicare(cms, h, doc, l):
     return cms.opps_rate(l["code"])
 
 
+def consent_valid(cf):
+    """Timing of a notice and consent form, 45 CFR 149.420(c)(1)(iii) and (e). True, False, or None when the form does not say enough.
+
+    The clock runs from the notice. A form without a notice time still proves the notice came no later than the signature.
+    """
+    at = lambda k: datetime.strptime(cf[k], "%Y-%m-%d %H:%M" if " " in cf[k] else "%Y-%m-%d") if cf.get(k) else None
+    service, signed, booked = at("service"), at("signed"), at("scheduled")
+    notice = at("notice")
+    if signed.date() > service.date() or (notice and notice > signed):
+        return False
+    hours_before = lambda t: (service - t).total_seconds() / 3600
+    if booked is None or hours_before(booked) >= NSA_CONSENT_MIN_HOURS:
+        ok = hours_before(notice or signed) >= NSA_CONSENT_MIN_HOURS
+    else:
+        ok = (notice or signed).date() == booked.date() < service.date()
+        if (notice or signed).date() == booked.date() == service.date():
+            return None     # needs 3 hours before the service, and the form does not print the hour of the service
+    return True if ok else False if notice else None
+
+
 def check_insured(E, gt, st):
     pl = st["payload"]
     traps = {(t["trap_type"], t["document"]): t for t in gt["traps"]}
@@ -93,8 +113,10 @@ def check_insured(E, gt, st):
         if cl["network"] == "Out-of-network":
             cf, valid = pl.get("consent_form"), False
             if cf and doc == "physician_bill" and bill["specialty"] not in NSA_ANCILLARY_SPECIALTIES:
-                hours = (datetime.strptime(cf["service"], "%Y-%m-%d") - datetime.strptime(cf["signed"], "%Y-%m-%d %H:%M")).total_seconds() / 3600
-                valid = hours >= NSA_CONSENT_MIN_HOURS
+                valid = consent_valid(cf)
+                if valid is None:
+                    E("consent form does not show when the notice was given, so its timing cannot be settled")
+                    valid = False
             over = 0.0 if valid else bill["balance"] - (recompute(cl, plan, "in") - paid)
             if abs(over - (nsa["overcharge_usd"] if nsa else 0.0)) > 0.03:
                 E("NSA excess is $%.2f but label says %s" % (over, nsa and nsa["overcharge_usd"]))
@@ -130,7 +152,8 @@ def check_bill_lines(E, cms, raw, h, gt, pl, doc, lines, trap_refs, hn_refs):
                 abuse, unb = key in trap_refs["modifier_59_abuse"], key in trap_refs["ncci_unbundling"]
                 hn_ok = key in hn_refs["ncci_unbundling"] or key in hn_refs["modifier_59_abuse"]
                 what = "%s/%s indicator %s on %s line %d %s" % (e["column1"], e["column2"], mi, doc, col2["ln"], sorted(mods))
-                if not (abuse or unb or valid):
+                bypassed_ok = hn_ok and mi == 1 and bool(mods & BYPASS)     # a labeled look-alike: 59 or X{EPSU} used properly
+                if not (abuse or unb or valid or bypassed_ok):
                     E("UNLABELED NCCI pair " + what)
                 if hn_ok and not (valid or (mi == 1 and mods & BYPASS)):
                     E("hard negative is really a violation: " + what)
@@ -162,13 +185,13 @@ def check_bill_lines(E, cms, raw, h, gt, pl, doc, lines, trap_refs, hn_refs):
             excess = round((sum(l["units"] for l in ls) - m["mue_value"]) * ls[0]["unit_price"], 2)
             if t["mue_limit"] != m["mue_value"] or labeled != keys or abs(excess - t["overcharge_usd"]) > 0.011 or len({l["unit_price"] for l in ls}) != 1:
                 E("mue label does not match the bill and the CMS limit for " + code)
-    # repeated charges: same code, wording, modifiers, units and price
+    # repeated charges: same date, code, wording, modifiers, units and price. The same service on two days is not a repeat.
     seen = defaultdict(list)
     for l in live:
-        seen[(l["code"], l["desc"], tuple(l["mods"]), l["units"], l["unit_price"])].append((doc, l["ln"]))
+        seen[(l["date"], l["code"], l["desc"], tuple(l["mods"]), l["units"], l["unit_price"])].append((doc, l["ln"]))
     for k, ks in seen.items():
         if len(ks) > 1 and not set(ks) & trap_refs["duplicate_charge"]:
-            E("UNLABELED duplicate %s %s" % (doc, k[1]))
+            E("UNLABELED duplicate %s %s" % (doc, k[2]))
     for t in gt["traps"]:
         if t["trap_type"] == "duplicate_charge" and t["document"] == doc and not any(len(k) > 1 and refs(t) <= set(k) for k in seen.values()):
             E("duplicate label without two equal lines")

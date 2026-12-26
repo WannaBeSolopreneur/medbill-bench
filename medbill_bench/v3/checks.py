@@ -103,8 +103,14 @@ def stamp(x, field):
     return datetime.strptime(parse_date(s, field), "%Y-%m-%d"), False
 
 
-def consent_check(kind, urgent, no_in_network, signed_at, scheduled, service):
-    """(can a signed form waive the protection, reasons). None means more facts are needed."""
+def consent_check(kind, urgent, no_in_network, notice_at, signed_at, scheduled, service):
+    """(can a signed form waive the protection, reasons). None means more facts are needed.
+
+    Two separate tests. The NOTICE must be given early enough (45 CFR 149.420(c)(1)(iii)). The CONSENT must be signed after
+    getting the notice and before the care (149.420(e)). The 72 hours never run from the signature. The form records the time the
+    notice was received and the time it was signed (149.420(e)(3)). If only the signature is known, it shows the latest
+    moment the notice can have been given, so an early signature settles the timing and a late one does not.
+    """
     if kind:
         return False, ["%s is an ancillary service. Notice and consent can never waive the protection (45 CFR 149.420(b)(1)%s)." % (kind.capitalize(), ANCILLARY[kind])]
     if no_in_network:
@@ -115,28 +121,38 @@ def consent_check(kind, urgent, no_in_network, signed_at, scheduled, service):
         return False, ["No signed notice and consent form was given, so nothing was waived (45 CFR 149.420(c))."]
     if service is None:
         return None, ["The service date is needed to test the timing of the form (45 CFR 149.420(c)(1)(iii))."]
-    signed, has_time = stamp(signed_at, "consent_signed_at")
-    day = datetime.strptime(service, "%Y-%m-%d")
+    signed, signed_has_time = stamp(signed_at, "consent_signed_at")
+    given, given_has_time = stamp(notice_at, "notice_given_at") if notice_at not in (None, "") else (None, False)
+    day, h72 = datetime.strptime(service, "%Y-%m-%d"), timedelta(hours=72)
     late = lambda why: (False, [why + " The form does not waive the protection."])
     if signed.date() > day.date():
         return late("The form was signed after the service date, but consent must come before the service (45 CFR 149.420(e)).")
-    if scheduled is not None:
-        sch = datetime.strptime(parse_date(scheduled, "appointment_scheduled_date"), "%Y-%m-%d")
-        if day - sch >= timedelta(hours=72):
-            if day - signed >= timedelta(hours=72):
-                return True, ["The form was signed at least 72 hours before the date of service, which meets the timing rule (45 CFR 149.420(c)(1)(iii)(A)). The other form rules still apply: separate document, estimate, free choice, copy to the patient."]
-            return late("The visit was booked at least 72 hours ahead, but the form was signed less than 72 hours before the date of service (45 CFR 149.420(c)(1)(iii)(A)).")
-        if signed.date() != sch.date():
-            return late("The visit was booked within 72 hours, so the notice had to be given on the day it was booked (45 CFR 149.420(c)(1)(iii)(B)).")
-        if signed.date() == day.date():
-            return None, ["Booked and signed on the day of care. The notice must come at least 3 hours before the service (45 CFR 149.420(c)(1)(iii)(B)). The hour of the service is needed to decide."]
-        return True, ["Booked within 72 hours and the form was given on the booking day, which meets the timing rule (45 CFR 149.420(c)(1)(iii)(B))."]
-    if day - signed >= timedelta(hours=72):
-        return True, ["The form was signed at least 72 hours before the date of service (45 CFR 149.420(c)(1)(iii)(A))."]
-    return None, ["The form was signed less than 72 hours before the date of service. That is only allowed when the visit was booked within 72 hours. Pass appointment_scheduled_date."]
+    if given and (given > signed if given_has_time and signed_has_time else given.date() > signed.date()):
+        return late("The form was signed before the notice was given, so the patient could not consent to it (45 CFR 149.420(c)(2) and (e)).")
+    notice = given or signed        # the notice cannot be later than the signature
+    ask = "Only the signature time is known. The 72 hours run from when the notice was given, not from the signature. Pass notice_given_at (45 CFR 149.420(c)(1)(iii) and (e)(3))."
+    in_time = "The notice was given at least 72 hours before the date of service (45 CFR 149.420(c)(1)(iii)(A))."
+    sch = datetime.strptime(parse_date(scheduled, "appointment_scheduled_date"), "%Y-%m-%d") if scheduled is not None else None
+    if sch is None:
+        if day - notice >= h72:
+            return True, [in_time]
+        return None, [ask if given is None else "The notice was given less than 72 hours before the date of service. That is only allowed when the visit was booked within 72 hours. Pass appointment_scheduled_date."]
+    if day - sch >= h72:
+        if day - notice >= h72:
+            return True, [in_time + " The other form rules still apply: separate document, estimate, free choice, copy to the patient."]
+        if given is None:
+            return None, [ask]
+        return late("The visit was booked at least 72 hours ahead, but the notice was given less than 72 hours before the date of service (45 CFR 149.420(c)(1)(iii)(A)). A signature in time does not cure a late notice.")
+    if given is None and signed.date() != sch.date():
+        return None, [ask]
+    if notice.date() != sch.date():
+        return late("The visit was booked within 72 hours, so the notice had to be given on the day it was booked (45 CFR 149.420(c)(1)(iii)(B)).")
+    if notice.date() == day.date():
+        return None, ["Booked and given on the day of care. The notice must come at least 3 hours before the service (45 CFR 149.420(c)(1)(iii)(B)). The hour of the service is needed to decide."]
+    return True, ["Booked within 72 hours and the notice was given on the booking day, which meets the timing rule (45 CFR 149.420(c)(1)(iii)(B))."]
 
 
-def nsa(rules, coverage, service_type=None, provider_network=None, facility_network=None, provider_specialty=None, consent_signed_at=None, appointment_scheduled_date=None, service_date=None,
+def nsa(rules, coverage, service_type=None, provider_network=None, facility_network=None, provider_specialty=None, consent_signed_at=None, notice_given_at=None, appointment_scheduled_date=None, service_date=None,
         billed_to_patient=None, in_network_cost_share=None, urgent_unforeseen=None, no_in_network_provider_available=None, good_faith_estimate_total=None, total_billed_charges=None, initial_bill_date=None, today=None):
     cov = norm(coverage).replace(" ", "_").lower()
     if cov in ("uninsured", "self_pay", "selfpay", "self_pay_uninsured"):
@@ -169,7 +185,7 @@ def nsa(rules, coverage, service_type=None, provider_network=None, facility_netw
         why = ["Emergency care. An out-of-network hospital or doctor may only bill the in-network cost share. No form can waive this for the emergency care itself."]
         cites = ["45 CFR 149.410(a)", "45 CFR 149.110(b)(3)"]
     elif svc == "post_stabilization" or fn == "in":
-        waive, why = consent_check(kind, urgent, none_avail, consent_signed_at, appointment_scheduled_date, dos)
+        waive, why = consent_check(kind, urgent, none_avail, notice_given_at, consent_signed_at, appointment_scheduled_date, dos)
         protected = None if waive is None else not waive
         cites = ["45 CFR 149.410(b)", "45 CFR 149.110(c)(2)(ii)"] if svc == "post_stabilization" else []
         cites += ["45 CFR 149.420(a)", "45 CFR 149.420(b)" if waive is False and (kind or urgent or none_avail) else "45 CFR 149.420(c)"]

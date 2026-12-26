@@ -232,8 +232,10 @@ def spot():
          ("HB23 CO-18 keeps its group", r("adjustment_code_lookup", code="CO-18")["group"] == "CO"), ("HB23 CO45", r("adjustment_code_lookup", code="CO45")["found"]), ("HB23 unknown", r("adjustment_code_lookup", code="CO-999")["found"] is False),
          ("HB17 consent 72 hours ahead", r("check_no_surprises_act", coverage="insured", service_type="non_emergency", provider_network="out-of-network", facility_network="in-network", provider_specialty="orthopedic surgery",
                                            consent_signed_at="2026-10-01 10:00", appointment_scheduled_date="2026-09-20", service_date="2026-10-14")["protected"] is False),
-         ("HB17 consent 48 hours ahead", r("check_no_surprises_act", coverage="insured", service_type="non_emergency", provider_network="out-of-network", facility_network="in-network", provider_specialty="orthopedic surgery",
-                                           consent_signed_at="2026-10-12 00:00", appointment_scheduled_date="2026-09-20", service_date="2026-10-14")["protected"] is True),
+         ("HB17 notice 48 hours ahead", r("check_no_surprises_act", coverage="insured", service_type="non_emergency", provider_network="out-of-network", facility_network="in-network", provider_specialty="orthopedic surgery",
+                                           notice_given_at="2026-10-12 00:00", consent_signed_at="2026-10-12 00:00", appointment_scheduled_date="2026-09-20", service_date="2026-10-14")["protected"] is True),
+         ("HB17 late signature alone does not settle it", r("check_no_surprises_act", coverage="insured", service_type="non_emergency", provider_network="out-of-network", facility_network="in-network", provider_specialty="orthopedic surgery",
+                                           consent_signed_at="2026-10-12 00:00", appointment_scheduled_date="2026-09-20", service_date="2026-10-14")["protected"] is None),
          ("HB17 $399.99 and $400 over", [r("check_no_surprises_act", coverage="self_pay", good_faith_estimate_total=1000, total_billed_charges=x)["violation"] for x in (1399.99, 1400)] == [False, True]),
          ("schemas match the methods", all(set(t["function"]["parameters"]["properties"]) <= set(V3Tools.__dict__[t["function"]["name"]].__code__.co_varnames) for t in TOOL_SCHEMAS) and d)]
     ok("single checks per audit id", [n for n, good in c if not good], len(c))
