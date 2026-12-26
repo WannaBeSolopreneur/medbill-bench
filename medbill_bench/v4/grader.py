@@ -17,7 +17,7 @@ the problems before it, or its effect after all others (docs/v4_rules.md), becau
 either way. The total to pay is scored apart, so counting shared dollars twice costs the balance point.
 A problem whose dollars another finding already removed is "absorbed": reporting it is neither right nor wrong.
 
-A pair counts only if the error case has every finding right AND the clean twin has zero findings. A missing or unreadable
+A case without a twin counts on its own. A pair counts only if the error case has every finding right AND the clean twin has zero findings. A missing or unreadable
 answer fails its case, so silence can never count as a clean result.
 """
 import argparse
@@ -217,12 +217,22 @@ def grade(answers, data):
             got = by_rule.setdefault(x["rule"], {"caught": 0, "problems": 0})
             got["problems"] += 1
             got["caught"] += x["caught"]
+    by_size = {}
+    for c in cases:
+        k = len(c["problems"])
+        got = by_size.setdefault("clean" if not k else str(k) if k < 3 else "3-5", {"cases": 0, "right": 0, "right_balance": 0, "balance_cases": 0})
+        got["cases"] += 1
+        got["right"] += c["clean"] if not k else c["caught"]
+        got["balance_cases"] += c["scored_balance"]
+        got["right_balance"] += bool(c["owes_right"] and c["scored_balance"])
     owes = [c["owes_right"] for c in cases if c["scored_balance"]]
     n = len(rows)
     return {"pairs_solved": sum(r["solved"] for r in rows), "pairs": n, "score": sum(r["solved"] for r in rows) / n,
             "pairs_solved_without_extras": sum(r["solved_without_extras"] for r in rows), "pairs_solved_with_balances": sum(r["solved_with_balances"] for r in rows),
             "errors_caught": sum(r["caught"] for r in rows), "clean_twins_clean": sum(r["clean"] for r in rows),
             "problems_caught": sum(x["caught"] for x in by_rule.values()), "problems": sum(x["problems"] for x in by_rule.values()), "by_rule": dict(sorted(by_rule.items())),
+            "by_number_of_problems": {k: by_size[k] for k in ("clean", "1", "2", "3-5") if k in by_size},
+            "twin_pairs_solved": sum(r["solved"] for r in rows if r["error_case"] and r["clean_case"]), "twin_pairs": sum(bool(r["error_case"] and r["clean_case"]) for r in rows),
             "false_alarms_on_clean_cases": sum(c["extra_findings"] for c in cases if c["variant"] == "clean"),
             "extra_findings_on_error_cases": sum(c["extra_findings"] for c in cases if c["variant"] == "error"),
             "hard_negatives_flagged": sum(c["hard_negatives_flagged"] for c in cases),
@@ -243,14 +253,24 @@ def read_answers(folder, ids):
     return out
 
 
+def subset(data, names):
+    """The cases of a list file such as dataset_v4/lite.json."""
+    with open(names, encoding="utf-8") as f:
+        ids = json.load(f)["cases"]
+    return {c: data[c] for c in ids}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("predictions")
+    ap.add_argument("--only", help="grade only the cases of this list, for example dataset_v4/lite.json")
     ap.add_argument("--dataset", default=os.path.join(BASE, "dataset_v4"))
     ap.add_argument("--strict", action="store_true")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     data = load_dataset(a.dataset)
+    if a.only:
+        data = subset(data, a.only)
     r = grade(read_answers(a.predictions, data), data)
     if a.json:
         print(json.dumps(r, indent=1))
@@ -260,7 +280,8 @@ def main():
         for c in r["case_rows"]:
             for w in c["why"]:
                 print("  %s: %s" % (c["case_id"], w))
-        print("Twin-pair score: %d/%d (%.1f%%)" % (r["pairs_solved"], r["pairs"], 100 * r["score"]))
+        print("Score: %d/%d (%.1f%%), twin pairs count once   Twin pairs: %d/%d" % (r["pairs_solved"], r["pairs"], 100 * r["score"], r["twin_pairs_solved"], r["twin_pairs"]))
+        print("By number of problems: " + "   ".join("%s %d/%d, balance %d/%d" % (k, x["right"], x["cases"], x["right_balance"], x["balance_cases"]) for k, x in r["by_number_of_problems"].items()))
         print("Problems caught: %d/%d   %s" % (r["problems_caught"], r["problems"], "  ".join("%s %d/%d" % (k, x["caught"], x["problems"]) for k, x in r["by_rule"].items())))
         print("False alarms on clean cases: %d   Extra findings on error cases: %d   Hard negatives flagged: %d   Pairs solved with every balance right: %d/%d"
               % (r["false_alarms_on_clean_cases"], r["extra_findings_on_error_cases"], r["hard_negatives_flagged"], r["pairs_solved_with_balances"], r["pairs"]))

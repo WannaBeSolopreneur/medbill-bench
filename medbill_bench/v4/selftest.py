@@ -1,4 +1,8 @@
-"""Self-test of the v4 grader, rules and fact reader: python -m medbill_bench.v4.selftest     No network, no model."""
+"""Self-test of the v4 grader, rules and fact reader: python -m medbill_bench.v4.selftest     No network, no model.
+
+--dataset dataset_v4_private runs the tests of a whole dataset on another folder. The tests of the rules and of the 20 pilot
+cases always use dataset_v4 and the fixtures, so they run only for the public set.
+"""
 import argparse
 import copy
 import json
@@ -14,11 +18,12 @@ from . import fixtures, reference, rules, twin_diff
 from .build import build
 from .holidays import business_days_before, federal_holidays, is_business_day, observed
 from .facts import Facts, read_document, typed
-from .grader import MAX_LINES, grade, load_dataset, parse_reply
+from .grader import MAX_LINES, grade, grade_case, key_findings, load_dataset, parse_reply
 from .oracle import answer_for
 from .prompt import build_prompt
 from .reference import OutOfScope
 from .render import TABLES
+from .roster import is_private, private_specs, read_seed
 from .validate import LEAK, check_case
 
 results = []
@@ -36,7 +41,7 @@ def facts_of(docs):
     for d in docs:
         lines = []
         for b in d["blocks"]:
-            if b[0] == "kv":
+            if b[0] in ("kv", "kv2"):
                 lines += ["%s: %s" % x for x in b[1]]
             elif b[0] == "table":
                 lines += ["   ".join(c[0] for c in TABLES[b[1]])] + ["   ".join(r) for r in b[2]]
@@ -302,7 +307,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default=os.path.join(BASE, "dataset_v4"))
     ds = ap.parse_args().dataset
-    data = load_dataset(ds)
+    whole = load_dataset(ds)
+    dataset_tests(ds, whole)
+    if not is_private(ds):
+        pilot_tests(ds, {c: v for c, v in whole.items() if v[0]["pair"].startswith("V")})
+        rule_tests()
+        many_problem_tests()
+        random_bills()
+    bad = sum(not ok for _, ok in results)
+    print("v4 self-test, %s: %d checks, %d ok, %d FAIL" % ("private" if is_private(ds) else "public", len(results), len(results) - bad, bad))
+    sys.exit(1 if bad else 0)
+
+
+def pilot_tests(ds, data):
+    """Attacks on the 20 pilot cases, V01 to V10 with a clean twin each."""
     key = {c: answer_for(t) for c, (t, _) in data.items()}
     err = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "error"}
     clean = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "clean"}
@@ -506,21 +524,71 @@ def main():
                 f.write(text.replace(old, new_text, 1))
             ck("twin-diff notices a changed word or value in %s of %s" % (doc_id, p), twin_diff.compare(copy_ds, pairs[p])[0])
 
-    rule_tests()
-    many_problem_tests()
-    random_bills()
+
+def dataset_tests(ds, data):
+    """Every case of a dataset: the key, the key with one thing wrong, false alarms, shared dollars, the prompt and the roster."""
+    key = {c: answer_for(t) for c, (t, _) in data.items()}
+    one = lambda cid, ans: grade_case(ans, data[cid][0], data[cid][1])
+    r = grade(key, data)
+    ck("key: every problem, pair and balance right", r["score"] == 1 and r["problems_caught"] == r["problems"] and r["right_balance"] == r["balance_cases"] and r["pairs_solved_with_balances"] == r["pairs"])
+    ck("key: no false alarm and no extra finding", not r["false_alarms_on_clean_cases"] and not r["extra_findings_on_error_cases"] and not r["hard_negatives_flagged"])
+    ck("key: every group by number of problems is right", all(g["right"] == g["cases"] for g in r["by_number_of_problems"].values()) and sum(g["cases"] for g in r["by_number_of_problems"].values()) == len(data))
+    r = grade({}, data)
+    ck("no answers score 0", r["score"] == 0 and r["invalid_answers"] == len(data))
+    r = grade({c: {"findings": [], "patient_should_owe": 0} for c in data}, data)
+    ck("saying nothing solves only the clean cases without a twin", r["problems_caught"] == 0 and r["pairs_solved"] == sum(not x["error_case"] for x in r["pair_rows"]))
+    anything = {}
+    for c, (t, docs) in data.items():
+        d, lines = max(docs.items(), key=lambda x: len(x[1]))
+        anything[c] = {"findings": [{"what_is_wrong": "This looks wrong", "evidence": [{"document": d, "line": n}], "amount_usd": 100, "amount_kind": "can_dispute"} for n in range(1, len(lines) + 1)], "patient_should_owe": 0}
+    r = grade(anything, data)
+    ck("flagging every line solves nothing", r["pairs_solved"] == 0 and r["false_alarms_on_clean_cases"] > 0)
+
+    for cid, (t, docs) in data.items():
+        rules_of = [k["rule"] for k in key_findings(t)]
+        right = lambda ans: [p["caught"] for p in one(cid, ans)["problems"]]
+        for i, k in enumerate(key_findings(t)):
+            others = [j != i for j in range(len(rules_of))]
+            a = copy.deepcopy(key[cid])
+            del a["findings"][i]
+            ck("%s %s: left out, only this problem is lost" % (cid, k["rule"]), right(a) == others)
+            a = copy.deepcopy(key[cid])
+            a["findings"][i]["amount_usd"] = max([k["amount_usd"]] + k.get("also_accepted_usd", [])) + 37
+            ck("%s %s: a wrong amount loses only this problem" % (cid, k["rule"]), right(a) == others)
+            a = copy.deepcopy(key[cid])
+            d, lines = next(iter(docs.items()))
+            a["findings"][i]["evidence"] = [{"document": d, "line": len(lines)}]
+            ck("%s %s: the right amount without the evidence loses only this problem" % (cid, k["rule"]), right(a) == others)
+            if k["rule"] == "V02":
+                ck(cid + ": an overrun that is a finding is still at least $400 after the earlier corrections", k["amount_usd"] >= 400)
+            for v in k.get("also_accepted_usd", []):
+                a = copy.deepcopy(key[cid])
+                a["findings"][i]["amount_usd"] = v
+                ck("%s %s: shared dollars counted another way" % (cid, k["rule"]), all(right(a)))
+        twice = sum(max([0.0] + [v - k["amount_usd"] for v in k.get("also_accepted_usd", [])]) for k in key_findings(t))
+        if twice > 2 and len(t.get("accepted_balances_usd", [])) == 1:
+            a = dict(key[cid], patient_should_owe=t["patient_should_owe"] - twice)
+            ck(cid + ": taking shared dollars off twice gives a wrong balance", one(cid, a)["owes_right"] is False)
+        for n, h in enumerate(t.get("hard_negatives", [])):
+            a = copy.deepcopy(key[cid])
+            a["findings"].append({"what_is_wrong": "This looks wrong", "evidence": [{"document": x[0], "line": x[1]} for x in h["lines"]], "amount_usd": 12345.0, "amount_kind": "not_owed"})
+            got = one(cid, a)
+            ck("%s: flagging look-alike %d counts as a false alarm" % (cid, n + 1), got["hard_negatives_flagged"] == 1 and got["extra_findings"] == 1 and not got["clean"])
+    if is_private(ds):
+        public = load_dataset(os.path.join(BASE, "dataset_v4"))
+        patients = lambda sets: {s.split("Patient: ")[1].split("   ")[0].strip() for _, docs in sets.values() for lines in docs.values() for s in lines if "Patient: " in s}
+        ck("no patient is in both sets", patients(data) and not patients(data) & patients(public))
+        seed = read_seed(ds)
+        ck("the private seed gives the same cases every time", private_specs(seed) == private_specs(seed))
+        ck("another seed gives other cases", private_specs(seed) != private_specs("another seed for this test, 32 characters"))
 
     # the prompt
     for cid, (t, docs) in data.items():
         system, user = build_prompt(os.path.join(ds, "cases", cid))
         ck(cid + ": prompt holds every numbered line and no answer", all("%3d  %s" % (i, s) in user for x in docs.values() for i, s in enumerate(x, 1))
-           and t["pair"] not in user and cid not in user and (not t["finding"] or t["finding"]["what_is_wrong"] not in user))
+           and t["pair"] not in user and cid not in user and not any(k["what_is_wrong"] in user for k in key_findings(t)))
     hints = ("deductible", "estimate", "charity", "assistance", "credit", "screening", "preventive", "consent", "72", "window", "units", "duplicate", "unbundl", "network", "emergency", "medicare", "120")
     ck("prompt names no kind of error", not [h for h in hints if h in system.lower()])
-
-    bad = sum(not ok for _, ok in results)
-    print("v4 self-test: %d checks, %d ok, %d FAIL" % (len(results), len(results) - bad, bad))
-    sys.exit(1 if bad else 0)
 
 
 if __name__ == "__main__":
