@@ -1,0 +1,1344 @@
+{
+ "case_id": "FB4-062",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "imaging_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "imaging_bill",
+   "line": 4
+  },
+  {
+   "name": "imaging_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "HC-12770",
+   "printed": "HC-12770",
+   "document": "imaging_bill",
+   "line": 4
+  },
+  {
+   "name": "imaging_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 721080,
+   "printed": "April 2, 1975",
+   "document": "imaging_bill",
+   "line": 5,
+   "iso": "1975-04-02"
+  },
+  {
+   "name": "imaging_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "imaging_bill",
+   "line": 5,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "imaging_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "October 20, 2026",
+   "document": "imaging_bill",
+   "line": 6,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "imaging_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "imaging_bill",
+   "line": 6
+  },
+  {
+   "name": "imaging_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emberholt Shared Health Plan",
+   "printed": "Emberholt Shared Health Plan",
+   "document": "imaging_bill",
+   "line": 7
+  },
+  {
+   "name": "imaging_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "imaging_bill",
+   "line": 9,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "imaging_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "77067",
+   "printed": "77067",
+   "document": "imaging_bill",
+   "line": 9
+  },
+  {
+   "name": "imaging_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray, both sides",
+   "printed": "Screening breast X-ray, both sides",
+   "document": "imaging_bill",
+   "line": 9
+  },
+  {
+   "name": "imaging_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "imaging_bill",
+   "line": 9
+  },
+  {
+   "name": "imaging_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "301.00",
+   "document": "imaging_bill",
+   "line": 9
+  },
+  {
+   "name": "imaging_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "$301.00",
+   "document": "imaging_bill",
+   "line": 10
+  },
+  {
+   "name": "imaging_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "$301.00",
+   "document": "imaging_bill",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MD-391663",
+   "printed": "MD-391663",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C7177482",
+   "printed": "C7177482",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "November 9, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray",
+   "printed": "Screening breast X-ray",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbeck Breast Imaging Center",
+   "printed": "Lindenbeck Breast Imaging Center",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray, all lines",
+   "printed": "Screening breast X-ray, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "301.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "301.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "0.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "301.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "$301.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 301000,
+   "printed": "$301.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "imaging_order.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "imaging_order",
+   "line": 4
+  },
+  {
+   "name": "imaging_order.order_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "October 8, 2026",
+   "document": "imaging_order",
+   "line": 5,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "imaging_order.test_ordered",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray, both sides",
+   "printed": "Screening breast X-ray, both sides",
+   "document": "imaging_order",
+   "line": 6
+  },
+  {
+   "name": "imaging_order.reason",
+   "kind": "text",
+   "unit": "text",
+   "value": "Routine screening",
+   "printed": "Routine screening",
+   "document": "imaging_order",
+   "line": 7
+  },
+  {
+   "name": "imaging_order.symptoms",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "imaging_order",
+   "line": 8
+  },
+  {
+   "name": "imaging_order.risk_level",
+   "kind": "text",
+   "unit": "text",
+   "value": "Average",
+   "printed": "Average",
+   "document": "imaging_order",
+   "line": 9
+  },
+  {
+   "name": "imaging_order.last_screening",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739028,
+   "printed": "May 22, 2024",
+   "document": "imaging_order",
+   "line": 10,
+   "iso": "2024-05-22"
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "NE-47565",
+   "printed": "NE-47565",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 721080,
+   "printed": "April 2, 1975",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1975-04-02"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739951,
+   "printed": "December 1, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-12-01"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Pebblestead Regional Hospital",
+   "printed": "Pebblestead Regional Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emberholt Shared Health Plan",
+   "printed": "Emberholt Shared Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99284",
+   "printed": "99284",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, higher level",
+   "printed": "Emergency visit, higher level",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1074000,
+   "printed": "1,074.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 579000,
+   "printed": "579.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 57900,
+   "printed": "57.90",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "70450",
+   "printed": "70450",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Head CT, no dye",
+   "printed": "Head CT, no dye",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 308000,
+   "printed": "308.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 135000,
+   "printed": "135.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13500,
+   "printed": "13.50",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "70450-26",
+   "printed": "70450-26",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 70450",
+   "printed": "Doctor's reading, test 70450",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 156000,
+   "printed": "156.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 93000,
+   "printed": "93.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "9.30",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 311000,
+   "printed": "311.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 183000,
+   "printed": "183.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18300,
+   "printed": "18.30",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "83036",
+   "printed": "83036",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Three-month blood sugar test",
+   "printed": "Three-month blood sugar test",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 98000,
+   "printed": "98.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 53000,
+   "printed": "53.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5300,
+   "printed": "5.30",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 167000,
+   "printed": "167.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 93000,
+   "printed": "93.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "9.30",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.lines.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Heart damage blood test",
+   "printed": "Heart damage blood test",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 283000,
+   "printed": "283.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 135000,
+   "printed": "135.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13500,
+   "printed": "13.50",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2397000,
+   "printed": "$2,397.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127100,
+   "printed": "$127.10",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127100,
+   "printed": "$127.10",
+   "document": "hospital_bill",
+   "line": 19
+  },
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "JG-12584",
+   "printed": "JG-12584",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739950,
+   "printed": "November 30, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-30"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 5
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbeck Radiology Group",
+   "printed": "Lindenbeck Radiology Group",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emberholt Shared Health Plan",
+   "printed": "Emberholt Shared Health Plan",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "11402-16",
+   "printed": "11402-16",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "doctor_bill",
+   "line": 9,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "70450-26",
+   "printed": "70450-26",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 70450",
+   "printed": "Doctor's reading, test 70450",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 165000,
+   "printed": "165.00",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 93000,
+   "printed": "93.00",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "9.30",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 165000,
+   "printed": "$165.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "$9.30",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "$9.30",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "reading_report.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "reading_report",
+   "line": 4
+  },
+  {
+   "name": "reading_report.test_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "reading_report",
+   "line": 5,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "reading_report.test_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "70450",
+   "printed": "70450",
+   "document": "reading_report",
+   "line": 6
+  },
+  {
+   "name": "reading_report.report_signed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739926,
+   "printed": "November 6, 2026",
+   "document": "reading_report",
+   "line": 7,
+   "iso": "2026-11-06"
+  },
+  {
+   "name": "reading_report.read_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbeck Radiology Group",
+   "printed": "Lindenbeck Radiology Group",
+   "document": "reading_report",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MD-391663",
+   "printed": "MD-391663",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C3075502",
+   "printed": "C3075502",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739945,
+   "printed": "November 25, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-25"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Pebblestead Regional Hospital",
+   "printed": "Pebblestead Regional Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "NE-47565",
+   "printed": "NE-47565",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2397000,
+   "printed": "2,397.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1271000,
+   "printed": "1,271.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1143900,
+   "printed": "1,143.90",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127100,
+   "printed": "127.10",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6940000,
+   "printed": "$6,940.00",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127100,
+   "printed": "$127.10",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial HMO",
+   "printed": "Commercial HMO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.outpatient_hospital_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Coinsurance only, the deductible does not apply",
+   "printed": "Coinsurance only, the deductible does not apply",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.grandfathered_plan",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "plan_summary",
+   "line": 8
+  },
+  {
+   "name": "plan_summary.deductible_in_network",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1800000,
+   "printed": "$1,800.00",
+   "document": "plan_summary",
+   "line": 9
+  },
+  {
+   "name": "plan_summary.in_network_locations_within_15_miles",
+   "kind": "count",
+   "unit": "whole",
+   "value": 5,
+   "printed": "5",
+   "document": "plan_summary",
+   "line": 10
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 7000000,
+   "printed": "$7,000.00",
+   "document": "plan_summary",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 12
+  }
+ ]
+}

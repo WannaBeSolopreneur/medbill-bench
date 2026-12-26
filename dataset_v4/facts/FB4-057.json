@@ -1,0 +1,1155 @@
+{
+ "case_id": "FB4-057",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-196671",
+   "printed": "ME-196671",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "R712855-1",
+   "printed": "R712855-1",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "October 23, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Flintwold General Hospital",
+   "printed": "Flintwold General Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "insurer_eob",
+   "line": 8,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient surgery",
+   "printed": "Outpatient surgery",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2534000,
+   "printed": "2,534.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1400000,
+   "printed": "1,400.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 864000,
+   "printed": "864.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 536000,
+   "printed": "536.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 320000,
+   "printed": "$320.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 216000,
+   "printed": "$216.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 536000,
+   "printed": "$536.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "payment_receipt.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "payment_receipt",
+   "line": 4
+  },
+  {
+   "name": "payment_receipt.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FB-93895",
+   "printed": "FB-93895",
+   "document": "payment_receipt",
+   "line": 5
+  },
+  {
+   "name": "payment_receipt.payment_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "November 1, 2026",
+   "document": "payment_receipt",
+   "line": 6,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "payment_receipt.amount_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 536000,
+   "printed": "$536.00",
+   "document": "payment_receipt",
+   "line": 7
+  },
+  {
+   "name": "payment_receipt.method",
+   "kind": "text",
+   "unit": "text",
+   "value": "Credit card",
+   "printed": "Credit card",
+   "document": "payment_receipt",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-196671",
+   "printed": "ME-196671",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "R712855-2",
+   "printed": "R712855-2",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Flintwold General Hospital",
+   "printed": "Flintwold General Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "insurer_eob_2",
+   "line": 8,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient surgery",
+   "printed": "Outpatient surgery",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2534000,
+   "printed": "2,534.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1400000,
+   "printed": "1,400.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1026760,
+   "printed": "1,026.76",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 373240,
+   "printed": "373.24",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 116550,
+   "printed": "$116.55",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 256690,
+   "printed": "$256.69",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 373240,
+   "printed": "$373.24",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FB-93895",
+   "printed": "FB-93895",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "October 9, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "account_ledger.printed_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739964,
+   "printed": "December 14, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-12-14"
+  },
+  {
+   "name": "account_ledger.ledger.1.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "account_ledger",
+   "line": 7,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "account_ledger.ledger.1.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Total charges, outpatient surgery 66984",
+   "printed": "Total charges, outpatient surgery 66984",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.1.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2534000,
+   "printed": "2,534.00",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.2.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739914,
+   "printed": "10/25/2026",
+   "document": "account_ledger",
+   "line": 8,
+   "iso": "2026-10-25"
+  },
+  {
+   "name": "account_ledger.ledger.2.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reduction to plan price",
+   "printed": "Reduction to plan price",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.2.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -1134000,
+   "printed": "-1,134.00",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.3.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739914,
+   "printed": "10/25/2026",
+   "document": "account_ledger",
+   "line": 9,
+   "iso": "2026-10-25"
+  },
+  {
+   "name": "account_ledger.ledger.3.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Plan payment, claim R712855-1",
+   "printed": "Plan payment, claim R712855-1",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.3.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -864000,
+   "printed": "-864.00",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.4.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "account_ledger",
+   "line": 10,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "account_ledger.ledger.4.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Patient payment",
+   "printed": "Patient payment",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.4.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -536000,
+   "printed": "-536.00",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.5.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "11/23/2026",
+   "document": "account_ledger",
+   "line": 11,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "account_ledger.ledger.5.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Additional plan payment, claim R712855-2",
+   "printed": "Additional plan payment, claim R712855-2",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.5.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -162760,
+   "printed": "-162.76",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.6.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739953,
+   "printed": "12/03/2026",
+   "document": "account_ledger",
+   "line": 12,
+   "iso": "2026-12-03"
+  },
+  {
+   "name": "account_ledger.ledger.6.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Refund to patient, check 42077",
+   "printed": "Refund to patient, check 42077",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.ledger.6.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 43000,
+   "printed": "43.00",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.amount_due_from_patient",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "account_ledger",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CN-94931",
+   "printed": "CN-94931",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 718833,
+   "printed": "February 5, 1969",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1969-02-05"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739967,
+   "printed": "December 17, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-12-17"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "November 14, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Flintwold General Hospital",
+   "printed": "Flintwold General Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sparrowcote Family Health Plan",
+   "printed": "Sparrowcote Family Health Plan",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1073000,
+   "printed": "1,073.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 665000,
+   "printed": "665.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 133000,
+   "printed": "133.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 232000,
+   "printed": "232.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 141000,
+   "printed": "141.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 28200,
+   "printed": "28.20",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Heart damage blood test",
+   "printed": "Heart damage blood test",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 5,
+   "printed": "5",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 740000,
+   "printed": "740.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 420000,
+   "printed": "420.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 84000,
+   "printed": "84.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73630",
+   "printed": "73630",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the foot, full set",
+   "printed": "X-ray of the foot, full set",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 255000,
+   "printed": "255.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 112000,
+   "printed": "112.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 22400,
+   "printed": "22.40",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2300000,
+   "printed": "$2,300.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 267600,
+   "printed": "$267.60",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 267600,
+   "printed": "$267.60",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "November 14, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "visit_record.units_record.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "visit_record",
+   "line": 7,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "visit_record.units_record.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.units_record.1.units_documented",
+   "kind": "count",
+   "unit": "whole",
+   "value": 4,
+   "printed": "4",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clementine Hoshino-Reed",
+   "printed": "Clementine Hoshino-Reed",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-196671",
+   "printed": "ME-196671",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C8698161",
+   "printed": "C8698161",
+   "document": "insurer_eob_3",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_3.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739954,
+   "printed": "December 4, 2026",
+   "document": "insurer_eob_3",
+   "line": 5,
+   "iso": "2026-12-04"
+  },
+  {
+   "name": "insurer_eob_3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Flintwold General Hospital",
+   "printed": "Flintwold General Hospital",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CN-94931",
+   "printed": "CN-94931",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "11/14/2026",
+   "document": "insurer_eob_3",
+   "line": 9,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "insurer_eob_3.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2300000,
+   "printed": "2,300.00",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1338000,
+   "printed": "1,338.00",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1070400,
+   "printed": "1,070.40",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 267600,
+   "printed": "267.60",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5904000,
+   "printed": "$5,904.00",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 267600,
+   "printed": "$267.60",
+   "document": "insurer_eob_3",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Employer plan, self-funded PPO",
+   "printed": "Employer plan, self-funded PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6250000,
+   "printed": "$6,250.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

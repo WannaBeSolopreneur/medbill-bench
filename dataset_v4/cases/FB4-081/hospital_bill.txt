@@ -1,0 +1,21 @@
+Driftbeck Medical Center
+913 Church Street, Driftbeck, RI Billing 555-0131
+Hospital outpatient statement, UB-04 claim detail
+Patient: Corentin Northrup                                              Account: DA-64083
+Date of birth: January 12, 1985                                         Statement date: December 27, 2026
+Date of care: November 9, 2026                                          Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                           Units    Charge
+ 11/09/2026           99285            Emergency visit, highest level                                       1    1,752.00
+ 11/09/2026           87086            Urine culture                                                        1     103.00
+ 11/09/2026           84484            Heart damage blood test                                              1     270.00
+ 11/09/2026           71046            Chest pictures, front and side                                       1     179.00
+ 11/09/2026           85025            Blood cell count with white cell types                               1      80.00
+ 11/09/2026           85730            Second clotting test                                                 1     189.00
+ 11/09/2026           85610            Clotting time test                                                   1     243.00
+ 11/09/2026           71046-76         Chest pictures, front and side                                       1     179.00
+Total charges: $2,995.00
+Financial assistance adjustment: -$2,246.25
+Your balance: $748.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

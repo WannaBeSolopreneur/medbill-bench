@@ -1,0 +1,15 @@
+Brindlecroft Community Hospital
+722 Orchard Lane, Brindlecroft, KS Billing 555-0176
+Hospital outpatient statement, UB-04 claim detail
+Patient: Quentin Wainscott                                              Account: LA-61906
+Date of birth: January 28, 1967                                         First bill date: November 22, 2026
+Date of care: November 12, 2026                                         Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Tax status: 501(c)(3) tax-exempt
+Billed by: Brindlecroft Community Hospital
+Hospital ownership: Voluntary non-profit - Other
+ Date                 Code             Service                                                           Units   Charge
+ 11/12/2026           99282            Emergency visit, lower level                                          1   500.00
+ 11/12/2026           80053            Blood chemistry group of 14 tests                                     1   116.00
+Total charges: $616.00
+Your balance: $616.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

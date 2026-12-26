@@ -1,0 +1,12 @@
+Lindenbeck Breast Imaging Center
+284 Station Road, Lindenbeck, WV               Billing 555-0137
+Professional statement, CMS-1500 claim detail
+Patient: Seraphina Albescu                                              Account: HC-12770
+Date of birth: April 2, 1975                                            Statement date: November 18, 2026
+Date of care: October 20, 2026                                          Bill type: Professional
+Insurance: Emberholt Shared Health Plan
+ Date                 Code             Service                                                      Units   Charge
+ 10/20/2026           77067            Screening breast X-ray, both sides                              1    301.00
+Total charges: $301.00
+Your balance: $301.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

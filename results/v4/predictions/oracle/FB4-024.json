@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-024",
+ "findings": [
+  {
+   "what_is_wrong": "Code 28285 was billed apart from code 28296 with modifier 59, but the record shows the same body site and the same session.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 2268.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 1636.5,
+ "questions": []
+}

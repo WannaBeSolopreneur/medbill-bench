@@ -1,0 +1,12 @@
+Brindlewold Mutual Health Plan
+PO Box 4287 Member help 555-0106
+Corrected explanation of benefits - replaces claim R887858-1
+Patient: Xiomara Grimaldi                                               Member ID: MD-538042
+Claim number: R887858-2                                                 Date processed: November 11, 2026
+Provider: Yarrowcroft General Hospital                                  Network status: In network
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/02/2026           Outpatient surgery                                     4,008.00             2,400.00   1,887.68     512.32
+Deductible left before this claim: $40.40
+Coinsurance at 20%: $471.92
+Your share: $512.32
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

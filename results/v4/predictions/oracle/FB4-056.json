@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-056",
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill has 6.5 time units. The record shows 58 minutes, which is 3.9 units.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    }
+   ],
+   "amount_usd": 22.88,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 1783.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 744.52,
+ "questions": []
+}

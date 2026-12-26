@@ -1,0 +1,13 @@
+Dapplemoor Shared Health Plan
+PO Box 2125 Member help 555-0181
+Explanation of benefits - this is not a bill
+Patient: Tamsin Hoshino-Reed                                            Member ID: MH-400513
+Claim number: C7180713                                                  Date processed: November 22, 2026
+Provider: Brambourne Surgery Group                                      Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/29/2026           Scheduled surgery, all lines                           5,413.00             1,614.00   1,452.60     161.40
+Place of care: Bramcote Medical Center
+Place of care network status: In network
+Your in-network share: $161.40
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

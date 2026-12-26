@@ -1,0 +1,75 @@
+{
+ "case_id": "FB4-065",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 17.79,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Code 97597 was billed apart from code 11042 with modifier 59, but the record shows the same body site and the same session.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    }
+   ],
+   "amount_usd": 5.94,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The packages used hold 10 units of the drug, but 40 units were billed.",
+   "evidence": [
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 452.95,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Two scopes of the same family were done on one day and both were charged at the full price. The second is payable only for what it adds to the base scope.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 20.56,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 220.28,
+ "questions": []
+}

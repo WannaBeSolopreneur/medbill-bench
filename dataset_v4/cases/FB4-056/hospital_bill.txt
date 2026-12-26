@@ -1,0 +1,15 @@
+Hollyholt Medical Center
+144 Harbor Avenue, Hollyholt, GA Billing 555-0109
+Hospital outpatient statement, UB-04 claim detail
+Patient: Henrietta Akinwale                                             Account: RT-99305
+Date of service: October 23, 2026                                       Statement date: November 20, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Mallowshaw Shared Health Plan
+ Date             Code            Service                                            Units          Charge    Allowed    Your share
+ 10/23/2026       28296           Operating room and recovery                            1        10,162.00   6,097.00      609.70
+ 10/23/2026       85025           Blood cell count with white cell types                 1          217.00      95.00          9.50
+Total charges: $10,379.00
+Your coinsurance rate: 10%
+Your share: $619.20
+Your balance: $619.20
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

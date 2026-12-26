@@ -1,0 +1,658 @@
+{
+ "case_id": "FB4-081",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Corentin Northrup",
+   "printed": "Corentin Northrup",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DA-64083",
+   "printed": "DA-64083",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 724653,
+   "printed": "January 12, 1985",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1985-01-12"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739977,
+   "printed": "December 27, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-12-27"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "November 9, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nonprofit, tax-exempt",
+   "printed": "Nonprofit, tax-exempt",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99285",
+   "printed": "99285",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, highest level",
+   "printed": "Emergency visit, highest level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1752000,
+   "printed": "1,752.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "87086",
+   "printed": "87086",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Urine culture",
+   "printed": "Urine culture",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 103000,
+   "printed": "103.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Heart damage blood test",
+   "printed": "Heart damage blood test",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 270000,
+   "printed": "270.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 179000,
+   "printed": "179.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 80000,
+   "printed": "80.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 189000,
+   "printed": "189.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 16,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85610",
+   "printed": "85610",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clotting time test",
+   "printed": "Clotting time test",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 243000,
+   "printed": "243.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.8.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "11/09/2026",
+   "document": "hospital_bill",
+   "line": 17,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "hospital_bill.items.8.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046-76",
+   "printed": "71046-76",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.items.8.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.items.8.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.items.8.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 179000,
+   "printed": "179.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2995000,
+   "printed": "$2,995.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.financial_assistance_adjustment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -2246250,
+   "printed": "-$2,246.25",
+   "document": "hospital_bill",
+   "line": 19
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 748750,
+   "printed": "$748.75",
+   "document": "hospital_bill",
+   "line": 20
+  },
+  {
+   "name": "assistance_application.applicant",
+   "kind": "text",
+   "unit": "text",
+   "value": "Corentin Northrup",
+   "printed": "Corentin Northrup",
+   "document": "assistance_application",
+   "line": 4
+  },
+  {
+   "name": "assistance_application.application_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "November 27, 2026",
+   "document": "assistance_application",
+   "line": 5,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "assistance_application.people_in_household",
+   "kind": "count",
+   "unit": "whole",
+   "value": 3,
+   "printed": "3",
+   "document": "assistance_application",
+   "line": 6
+  },
+  {
+   "name": "assistance_application.household_income_for_the_last_12_months",
+   "kind": "money",
+   "unit": "mills",
+   "value": 68315000,
+   "printed": "$68,315.00",
+   "document": "assistance_application",
+   "line": 7
+  },
+  {
+   "name": "assistance_application.income_proof_attached",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "assistance_application",
+   "line": 8
+  },
+  {
+   "name": "assistance_application.lives_in_the_48_states_or_dc",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "assistance_application",
+   "line": 9
+  },
+  {
+   "name": "assistance_application.other_coverage",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "assistance_application",
+   "line": 10
+  },
+  {
+   "name": "assistance_letter.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Corentin Northrup",
+   "printed": "Corentin Northrup",
+   "document": "assistance_letter",
+   "line": 4
+  },
+  {
+   "name": "assistance_letter.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DA-64083",
+   "printed": "DA-64083",
+   "document": "assistance_letter",
+   "line": 5
+  },
+  {
+   "name": "assistance_letter.letter_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739965,
+   "printed": "December 15, 2026",
+   "document": "assistance_letter",
+   "line": 6,
+   "iso": "2026-12-15"
+  },
+  {
+   "name": "assistance_letter.decision",
+   "kind": "text",
+   "unit": "text",
+   "value": "Approved",
+   "printed": "Approved",
+   "document": "assistance_letter",
+   "line": 7
+  },
+  {
+   "name": "assistance_letter.discount_given",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 75000,
+   "printed": "75%",
+   "document": "assistance_letter",
+   "line": 8
+  },
+  {
+   "name": "assistance_policy.tiers.1.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Up to 250% of the guideline",
+   "printed": "Up to 250% of the guideline",
+   "document": "assistance_policy",
+   "line": 7
+  },
+  {
+   "name": "assistance_policy.tiers.1.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "assistance_policy",
+   "line": 7
+  },
+  {
+   "name": "assistance_policy.tiers.2.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Above 250% and up to 300% of the guideline",
+   "printed": "Above 250% and up to 300% of the guideline",
+   "document": "assistance_policy",
+   "line": 8
+  },
+  {
+   "name": "assistance_policy.tiers.2.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 75000,
+   "printed": "75%",
+   "document": "assistance_policy",
+   "line": 8
+  },
+  {
+   "name": "assistance_policy.tiers.3.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Above 300% of the guideline",
+   "printed": "Above 300% of the guideline",
+   "document": "assistance_policy",
+   "line": 9
+  },
+  {
+   "name": "assistance_policy.tiers.3.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 0,
+   "printed": "0%",
+   "document": "assistance_policy",
+   "line": 9
+  },
+  {
+   "name": "assistance_policy.amounts_generally_billed_percentage",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 30000,
+   "printed": "30% of gross charges",
+   "document": "assistance_policy",
+   "line": 10
+  }
+ ]
+}

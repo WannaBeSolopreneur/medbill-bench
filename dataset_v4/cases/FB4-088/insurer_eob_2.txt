@@ -1,0 +1,12 @@
+Dapplemoor Shared Health Plan
+PO Box 2125 Member help 555-0181
+Explanation of benefits - this is not a bill
+Patient: Tamsin Hoshino-Reed                                            Member ID: MH-400513
+Claim number: C3279528                                                  Date processed: November 18, 2026
+Provider: Bramcote Medical Center                                       Patient account: LR-77752
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/29/2026           Outpatient care, all lines                           27,906.00          10,202.00     9,181.80    1,020.20
+Counted toward the yearly limit before this claim: $3,786.00
+Your share: $1,020.20
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

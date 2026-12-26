@@ -1,0 +1,364 @@
+{
+ "case_id": "FB4-055",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Elowen Ibarra-Quill",
+   "printed": "Elowen Ibarra-Quill",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "HR-33058",
+   "printed": "HR-33058",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 708542,
+   "printed": "December 3, 1940",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1940-12-03"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739928,
+   "printed": "November 8, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-08"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "11302-00",
+   "printed": "11302-00",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Juniperwold Multispecialty Clinic",
+   "printed": "Juniperwold Multispecialty Clinic",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 251000,
+   "printed": "251.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 129700,
+   "printed": "129.70",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 25940,
+   "printed": "25.94",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "doctor_bill",
+   "line": 12,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "doctor_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 181000,
+   "printed": "181.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 99780,
+   "printed": "99.78",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 19960,
+   "printed": "19.96",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 432000,
+   "printed": "$432.00",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 45900,
+   "printed": "$45.90",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 45900,
+   "printed": "$45.90",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Elowen Ibarra-Quill",
+   "printed": "Elowen Ibarra-Quill",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "October 23, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Physician office",
+   "printed": "Physician office",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "visit_record",
+   "line": 8,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "visit_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lower back",
+   "printed": "Lower back",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "visit_record",
+   "line": 9,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "visit_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lower back",
+   "printed": "Lower back",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 9
+  }
+ ]
+}

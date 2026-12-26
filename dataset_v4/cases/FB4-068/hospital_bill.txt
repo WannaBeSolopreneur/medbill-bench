@@ -1,0 +1,23 @@
+Marlmere Memorial Hospital
+5 Church Street, Marlmere, AK Billing 555-0110
+Hospital outpatient statement, UB-04 claim detail
+Patient: Giacomo Schaumburg                                             Account: MF-80089
+Date of birth: February 26, 1967                                        Statement date: December 12, 2026
+Date of care: November 12, 2026                                         Bill type: Hospital outpatient
+Billed by: Marlmere Memorial Hospital                                   Coding rules: Medicare (CMS)
+Insurance: Lindenbourne Employee Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/12/2026       99283           Emergency visit, middle level                          1         875.00     586.00      175.80
+ 11/12/2026       73562           Knee pictures, set of three                            1         294.00     123.00       36.90
+ 11/12/2026       73562-76        Knee pictures, set of three                            1         294.00     123.00       36.90
+ 11/12/2026       71046           Chest pictures, front and side                         1         304.00     176.00       52.80
+ 11/12/2026       73562-26        Doctor's reading, test 73562                           1         204.00     122.00       36.60
+ 11/12/2026       97597-59        Wound cleaning, surface                                1         477.00     262.00       78.60
+ 11/12/2026       11042           Wound cleaning, deeper layer                           1        1,287.00    810.00      243.00
+ 11/12/2026       85730           Second clotting test                                   1         152.00      72.00       21.60
+Total charges: $3,887.00
+Your coinsurance rate: 30%
+Your share: $682.20
+Your balance: $682.20
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

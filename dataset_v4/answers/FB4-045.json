@@ -1,0 +1,172 @@
+{
+ "case_id": "FB4-045",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P06",
+ "variant": "error",
+ "documents": [
+  "doctor_bill",
+  "visit_record"
+ ],
+ "patient_should_owe": 17.56,
+ "accepted_balances_usd": [
+  17.56
+ ],
+ "findings": [
+  {
+   "rule": "V12",
+   "at": [
+    "doctor_bill",
+    0
+   ],
+   "what_is_wrong": "The patient was treated in a hospital outpatient department, but the doctor charged the higher office price.",
+   "amount_usd": 10.96,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The hospital setting pays the lower facility amount of the fee schedule. The patient's 20% of the difference is 10.96.",
+   "evidence_groups": [
+    {
+     "about": "visit_record.place_of_care",
+     "lines": [
+      [
+       "visit_record",
+       6
+      ]
+     ]
+    },
+    {
+     "about": "doctor_bill.lines.1.allowed",
+     "lines": [
+      [
+       "doctor_bill",
+       11
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "doctor_bill",
+     15
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [],
+ "total_not_owed_usd": 10.96,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Hospital outpatients are paid at the facility rate",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 20.4.2",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Place codes 19 and 22 are the minimum for hospital outpatients",
+   "citation": "Medicare Claims Processing Manual, chapter 26, section 10.5",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c26.txt"
+  },
+  {
+   "supports": "Both amounts: RVUs x GPCIs x conversion factor",
+   "citation": "Q4 2026 fee schedule, pfs_rvu, gpci and conversion_factors",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V12"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "12302-01",
+   "value": [
+    1016,
+    1073,
+    1237
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    47,
+    14
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    200,
+    14
+   ]
+  }
+ ]
+}

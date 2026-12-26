@@ -1,0 +1,23 @@
+Quillshaw Regional Hospital
+689 Foundry Lane, Quillshaw, NH Billing 555-0182
+Hospital outpatient statement, UB-04 claim detail
+Patient: Seraphina Jankowiak                                            Account: FJ-21205
+Date of birth: May 27, 1989                                             Statement date: November 5, 2026
+Date of care: October 6, 2026                                           Bill type: Hospital outpatient
+Billed by: Quillshaw Regional Hospital                                  Insurance: Cinderdale Mutual Health Plan
+Coding rules: Medicare (CMS)
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/06/2026       99283           Emergency visit, middle level                          1        716.00    379.00       37.90
+ 10/06/2026       84443           Thyroid blood test                                     1        155.00     91.00         9.10
+ 10/06/2026       80053           Blood chemistry group of 14 tests                      1         59.00     25.00         2.50
+ 10/06/2026       83036           Three-month blood sugar test                           1        253.00    123.00       12.30
+ 10/06/2026       73110           X-ray of the wrist, full set                           1        303.00    206.00       20.60
+ 10/06/2026       71046           Chest pictures, front and side                         1        258.00    136.00       13.60
+ 10/06/2026       85025           Blood cell count with white cell types                 1        184.00    104.00       10.40
+ 10/06/2026       73110-76        X-ray of the wrist, full set                           1        303.00    206.00       20.60
+Total charges: $2,231.00
+Your coinsurance rate: 10%
+Your share: $127.00
+Your balance: $127.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

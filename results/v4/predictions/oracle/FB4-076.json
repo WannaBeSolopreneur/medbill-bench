@@ -1,0 +1,37 @@
+{
+ "case_id": "FB4-076",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charges a self-pay patient $2,064.00 for code 73721. That is 8.5 times the national Medicare rate of $243.77, so the price can be challenged.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1820.23,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital reported two bills to credit agencies together, 88 days after the first bill for the newer visit. It must wait 120 days from that bill.",
+   "evidence": [
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 5556.0,
+ "questions": []
+}

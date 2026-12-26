@@ -1,0 +1,12 @@
+Osierfold Employee Health Plan
+PO Box 7816 Member help 555-0134
+Explanation of benefits - this is not a bill
+Patient: Hadrian Akinwale                                               Member ID: MH-242648
+Claim number: C6541323                                                  Date processed: November 6, 2026
+Provider: Dapplecroft Community Hospital                                Patient account: WE-13083
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/17/2026           Outpatient care, all lines                             1,778.00              997.00     797.60     199.40
+Counted toward the yearly limit before this claim: $5,026.00
+Your share: $199.40
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

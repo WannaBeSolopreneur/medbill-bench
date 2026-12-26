@@ -1,0 +1,715 @@
+{
+ "case_id": "FB4-069",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-069",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "visit_record",
+  "insurer_eob",
+  "plan_summary",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 365.1,
+ "accepted_balances_usd": [
+  365.1
+ ],
+ "findings": [
+  {
+   "rule": "V19",
+   "at": [
+    "hospital_bill",
+    6
+   ],
+   "what_is_wrong": "Code 85027 was billed next to code 85025 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "amount_usd": 94.8,
+   "also_accepted_usd": [
+    40.5
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 94.80. This problem shares dollars with another one. In the fixed order it removes 94.80. Counted another way it is 40.50.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.lines.6.code or hospital_bill.lines.6.charge",
+     "lines": [
+      [
+       "hospital_bill",
+       16
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.lines.5.code",
+     "lines": [
+      [
+       "hospital_bill",
+       15
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "rule": "V17",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient had only $504.00 left before the plan's yearly limit, but is asked to pay more.",
+   "amount_usd": 238.4,
+   "also_accepted_usd": [
+    333.2
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "4,500.00 - 3,996.00 = 504.00 left of the yearly limit. The rest, 238.40, is not owed. This problem shares dollars with another one. In the fixed order it removes 238.40. Counted another way it is 333.20.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
+     "lines": [
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "plan_summary",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       21
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "rule": "V03",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient was approved for financial assistance, but the bill is above the hospital's own limit of 15% of gross charges.",
+   "amount_usd": 138.9,
+   "also_accepted_usd": [
+    431.6
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The limit is 15% of the gross charges that are right. The bill is 138.90 above it. What the plan paid does not count toward the limit. This problem shares dollars with another one. In the fixed order it removes 138.90. Counted another way it is 431.60.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance or insurer_eob.your_share",
+     "lines": [
+      [
+       "hospital_bill",
+       21
+      ],
+      [
+       "insurer_eob",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "assistance_policy.amounts_generally_billed_percentage",
+     "lines": [
+      [
+       "assistance_policy",
+       7
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 472.1,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The limit applies to the patient's own share after insurance",
+   "citation": "26 CFR 1.501(r)-5(b)(2)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V03",
+  "V17",
+  "V19",
+  "V20"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 85025|85027",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73110",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "96374",
+   "value": 217310
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 96374",
+   "value": 1
+  }
+ ]
+}

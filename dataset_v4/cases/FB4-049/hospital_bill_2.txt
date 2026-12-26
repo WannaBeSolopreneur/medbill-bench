@@ -1,0 +1,14 @@
+Otterwold Imaging Hospital
+878 Bridge Street, Otterwold, NC Billing 555-0139
+Hospital outpatient statement, UB-04 claim detail
+Patient: Saoirse Goossens                                               Account: KN-32231
+Date of birth: November 27, 1973                                        Statement date: November 20, 2026
+Date of care: October 29, 2026                                          Bill type: Hospital outpatient
+Insurance: Heathergarth Family Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 10/29/2026           73721            MRI of a leg joint, no dye                                           1    1,691.00
+Total charges: $1,691.00
+Reduction to plan price: -$610.00
+Plan payment: $0.00
+Your balance: $1,081.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,962 @@
+{
+ "case_id": "FB4-024",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "LK-18561",
+   "printed": "LK-18561",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728201,
+   "printed": "September 30, 1994",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1994-09-30"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "December 2, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "October 30, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Osierlea Surgery Group",
+   "printed": "Osierlea Surgery Group",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollybrae Mutual Health Plan",
+   "printed": "Hollybrae Mutual Health Plan",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "surgeon_bill",
+   "line": 10,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28296",
+   "printed": "28296",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bunion repair",
+   "printed": "Bunion repair",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2466000,
+   "printed": "2,466.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "surgeon_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28285-59",
+   "printed": "28285-59",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bent small toe straightened",
+   "printed": "Bent small toe straightened",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 765000,
+   "printed": "765.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3231000,
+   "printed": "$3,231.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3231000,
+   "printed": "$3,231.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "operation_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "operation_record",
+   "line": 4
+  },
+  {
+   "name": "operation_record.date_of_operation",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "October 30, 2026",
+   "document": "operation_record",
+   "line": 5,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "operation_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "operation_record",
+   "line": 7,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "operation_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28296",
+   "printed": "28296",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left foot, big toe",
+   "printed": "Left foot, big toe",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "operation_record",
+   "line": 8,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "operation_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28285",
+   "printed": "28285",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "operation_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left foot, big toe",
+   "printed": "Left foot, big toe",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "operation_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MB-327175",
+   "printed": "MB-327175",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C4123687",
+   "printed": "C4123687",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Osierlea Surgery Group",
+   "printed": "Osierlea Surgery Group",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery",
+   "printed": "Scheduled surgery",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery, all lines",
+   "printed": "Scheduled surgery, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3231000,
+   "printed": "3,231.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 789000,
+   "printed": "789.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 591750,
+   "printed": "591.75",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 197250,
+   "printed": "197.25",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rushcote Regional Hospital",
+   "printed": "Rushcote Regional Hospital",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.place_of_care_network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 197250,
+   "printed": "$197.25",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "consent_form.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "consent_form",
+   "line": 7
+  },
+  {
+   "name": "consent_form.out_of_network_provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Osierlea Surgery Group",
+   "printed": "Osierlea Surgery Group",
+   "document": "consent_form",
+   "line": 8
+  },
+  {
+   "name": "consent_form.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rushcote Regional Hospital",
+   "printed": "Rushcote Regional Hospital",
+   "document": "consent_form",
+   "line": 9
+  },
+  {
+   "name": "consent_form.appointment_made_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739890,
+   "printed": "October 1, 2026",
+   "document": "consent_form",
+   "line": 10,
+   "iso": "2026-10-01"
+  },
+  {
+   "name": "consent_form.date_and_time_of_surgery",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065484125,
+   "printed": "October 30, 2026 at 12:45 PM",
+   "document": "consent_form",
+   "line": 11,
+   "iso": "2026-10-30T12:45"
+  },
+  {
+   "name": "consent_form.good_faith_estimate_of_the_surgeon_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2466000,
+   "printed": "$2,466.00",
+   "document": "consent_form",
+   "line": 12
+  },
+  {
+   "name": "consent_form.in_network_surgeons_available_at_this_facility",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "consent_form",
+   "line": 13
+  },
+  {
+   "name": "consent_form.notice_received_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065480090,
+   "printed": "October 27, 2026 at 5:30 PM",
+   "document": "consent_form",
+   "line": 16,
+   "iso": "2026-10-27T17:30"
+  },
+  {
+   "name": "consent_form.signed_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065483015,
+   "printed": "October 29, 2026 at 6:15 PM",
+   "document": "consent_form",
+   "line": 17,
+   "iso": "2026-10-29T18:15"
+  },
+  {
+   "name": "consent_form.signature",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "consent_form",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "HK-14586",
+   "printed": "HK-14586",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "October 30, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "November 27, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollybrae Mutual Health Plan",
+   "printed": "Hollybrae Mutual Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28296",
+   "printed": "28296",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13605000,
+   "printed": "13,605.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5714000,
+   "printed": "5,714.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1428500,
+   "printed": "1,428.50",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 86000,
+   "printed": "86.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 43000,
+   "printed": "43.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10750,
+   "printed": "10.75",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13691000,
+   "printed": "$13,691.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 25000,
+   "printed": "25%",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1439250,
+   "printed": "$1,439.25",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1439250,
+   "printed": "$1,439.25",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dashiell Cavendish",
+   "printed": "Dashiell Cavendish",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MB-327175",
+   "printed": "MB-327175",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C3280842",
+   "printed": "C3280842",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739939,
+   "printed": "November 19, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-19"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rushcote Regional Hospital",
+   "printed": "Rushcote Regional Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "HK-14586",
+   "printed": "HK-14586",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13691000,
+   "printed": "13,691.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5757000,
+   "printed": "5,757.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4317750,
+   "printed": "4,317.75",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1439250,
+   "printed": "1,439.25",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5289000,
+   "printed": "$5,289.00",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1439250,
+   "printed": "$1,439.25",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial PPO",
+   "printed": "Commercial PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 25000,
+   "printed": "25%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6750000,
+   "printed": "$6,750.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

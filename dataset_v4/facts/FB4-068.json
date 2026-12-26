@@ -1,0 +1,1668 @@
+{
+ "case_id": "FB4-068",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-348702",
+   "printed": "MH-348702",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "R441287-1",
+   "printed": "R441287-1",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "October 20, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marlmere Memorial Hospital",
+   "printed": "Marlmere Memorial Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "insurer_eob",
+   "line": 8,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient surgery",
+   "printed": "Outpatient surgery",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2490000,
+   "printed": "2,490.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1500000,
+   "printed": "1,500.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 720000,
+   "printed": "720.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 780000,
+   "printed": "780.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 600000,
+   "printed": "$600.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 180000,
+   "printed": "$180.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 780000,
+   "printed": "$780.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "payment_receipt.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "payment_receipt",
+   "line": 4
+  },
+  {
+   "name": "payment_receipt.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "PE-51912",
+   "printed": "PE-51912",
+   "document": "payment_receipt",
+   "line": 5
+  },
+  {
+   "name": "payment_receipt.payment_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "October 29, 2026",
+   "document": "payment_receipt",
+   "line": 6,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "payment_receipt.amount_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 780000,
+   "printed": "$780.00",
+   "document": "payment_receipt",
+   "line": 7
+  },
+  {
+   "name": "payment_receipt.method",
+   "kind": "text",
+   "unit": "text",
+   "value": "Debit card",
+   "printed": "Debit card",
+   "document": "payment_receipt",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-348702",
+   "printed": "MH-348702",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "R441287-2",
+   "printed": "R441287-2",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739935,
+   "printed": "November 15, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-15"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marlmere Memorial Hospital",
+   "printed": "Marlmere Memorial Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "insurer_eob_2",
+   "line": 8,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient surgery",
+   "printed": "Outpatient surgery",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2490000,
+   "printed": "2,490.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1500000,
+   "printed": "1,500.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1132240,
+   "printed": "1,132.24",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 367760,
+   "printed": "367.76",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 84700,
+   "printed": "$84.70",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 283060,
+   "printed": "$283.06",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 367760,
+   "printed": "$367.76",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "PE-51912",
+   "printed": "PE-51912",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "October 6, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "account_ledger.printed_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739961,
+   "printed": "December 11, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-12-11"
+  },
+  {
+   "name": "account_ledger.ledger.1.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "account_ledger",
+   "line": 7,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "account_ledger.ledger.1.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Total charges, outpatient surgery 49505",
+   "printed": "Total charges, outpatient surgery 49505",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.1.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2490000,
+   "printed": "2,490.00",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.2.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739911,
+   "printed": "10/22/2026",
+   "document": "account_ledger",
+   "line": 8,
+   "iso": "2026-10-22"
+  },
+  {
+   "name": "account_ledger.ledger.2.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reduction to plan price",
+   "printed": "Reduction to plan price",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.2.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -990000,
+   "printed": "-990.00",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.3.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739911,
+   "printed": "10/22/2026",
+   "document": "account_ledger",
+   "line": 9,
+   "iso": "2026-10-22"
+  },
+  {
+   "name": "account_ledger.ledger.3.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Plan payment, claim R441287-1",
+   "printed": "Plan payment, claim R441287-1",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.3.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -720000,
+   "printed": "-720.00",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.4.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "account_ledger",
+   "line": 10,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "account_ledger.ledger.4.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Patient payment",
+   "printed": "Patient payment",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.4.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -780000,
+   "printed": "-780.00",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.5.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739940,
+   "printed": "11/20/2026",
+   "document": "account_ledger",
+   "line": 11,
+   "iso": "2026-11-20"
+  },
+  {
+   "name": "account_ledger.ledger.5.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Additional plan payment, claim R441287-2",
+   "printed": "Additional plan payment, claim R441287-2",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.5.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -412240,
+   "printed": "-412.24",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.6.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739950,
+   "printed": "11/30/2026",
+   "document": "account_ledger",
+   "line": 12,
+   "iso": "2026-11-30"
+  },
+  {
+   "name": "account_ledger.ledger.6.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Refund to patient, none issued",
+   "printed": "Refund to patient, none issued",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.ledger.6.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "0.00",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.amount_due_from_patient",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "account_ledger",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "MF-80089",
+   "printed": "MF-80089",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 718123,
+   "printed": "February 26, 1967",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1967-02-26"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739962,
+   "printed": "December 12, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-12-12"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marlmere Memorial Hospital",
+   "printed": "Marlmere Memorial Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbourne Employee Health Plan",
+   "printed": "Lindenbourne Employee Health Plan",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 875000,
+   "printed": "875.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 586000,
+   "printed": "586.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 175800,
+   "printed": "175.80",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562",
+   "printed": "73562",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee pictures, set of three",
+   "printed": "Knee pictures, set of three",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 294000,
+   "printed": "294.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 123000,
+   "printed": "123.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36900,
+   "printed": "36.90",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562-76",
+   "printed": "73562-76",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee pictures, set of three",
+   "printed": "Knee pictures, set of three",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 294000,
+   "printed": "294.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 123000,
+   "printed": "123.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36900,
+   "printed": "36.90",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 304000,
+   "printed": "304.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 176000,
+   "printed": "176.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 52800,
+   "printed": "52.80",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562-26",
+   "printed": "73562-26",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 73562",
+   "printed": "Doctor's reading, test 73562",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 204000,
+   "printed": "204.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 122000,
+   "printed": "122.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36600,
+   "printed": "36.60",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 477000,
+   "printed": "477.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 262000,
+   "printed": "262.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 78600,
+   "printed": "78.60",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 16,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1287000,
+   "printed": "1,287.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 810000,
+   "printed": "810.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 243000,
+   "printed": "243.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.8.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill",
+   "line": 17,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.lines.8.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 152000,
+   "printed": "152.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 72000,
+   "printed": "72.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 21600,
+   "printed": "21.60",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3887000,
+   "printed": "$3,887.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 30000,
+   "printed": "30%",
+   "document": "hospital_bill",
+   "line": 19
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 682200,
+   "printed": "$682.20",
+   "document": "hospital_bill",
+   "line": 20
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 682200,
+   "printed": "$682.20",
+   "document": "hospital_bill",
+   "line": 21
+  },
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WG-99368",
+   "printed": "WG-99368",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739955,
+   "printed": "December 5, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-12-05"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 5
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cranestead Radiology Group",
+   "printed": "Cranestead Radiology Group",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "02102-01",
+   "printed": "02102-01",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbourne Employee Health Plan",
+   "printed": "Lindenbourne Employee Health Plan",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "doctor_bill",
+   "line": 10,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562-26",
+   "printed": "73562-26",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 73562",
+   "printed": "Doctor's reading, test 73562",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "212.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 122000,
+   "printed": "122.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36600,
+   "printed": "36.60",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "$212.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 30000,
+   "printed": "30%",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36600,
+   "printed": "$36.60",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 36600,
+   "printed": "$36.60",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "reading_report.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "reading_report",
+   "line": 4
+  },
+  {
+   "name": "reading_report.test_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "reading_report",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "reading_report.test_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562",
+   "printed": "73562",
+   "document": "reading_report",
+   "line": 6
+  },
+  {
+   "name": "reading_report.report_signed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739933,
+   "printed": "November 13, 2026",
+   "document": "reading_report",
+   "line": 7,
+   "iso": "2026-11-13"
+  },
+  {
+   "name": "reading_report.read_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cranestead Radiology Group",
+   "printed": "Cranestead Radiology Group",
+   "document": "reading_report",
+   "line": 8
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "visit_record",
+   "line": 7,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left heel",
+   "printed": "Left heel",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "visit_record",
+   "line": 8,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right shin",
+   "printed": "Right shin",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Giacomo Schaumburg",
+   "printed": "Giacomo Schaumburg",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-348702",
+   "printed": "MH-348702",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C2430392",
+   "printed": "C2430392",
+   "document": "insurer_eob_3",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_3.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "December 2, 2026",
+   "document": "insurer_eob_3",
+   "line": 5,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "insurer_eob_3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marlmere Memorial Hospital",
+   "printed": "Marlmere Memorial Hospital",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "MF-80089",
+   "printed": "MF-80089",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "insurer_eob_3",
+   "line": 9,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "insurer_eob_3.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3887000,
+   "printed": "3,887.00",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1183000,
+   "printed": "1,183.00",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 828100,
+   "printed": "828.10",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 354900,
+   "printed": "354.90",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 354900,
+   "printed": "$354.90",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial PPO",
+   "printed": "Commercial PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 30000,
+   "printed": "30%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6000000,
+   "printed": "$6,000.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+Hazelcote Employee Health Plan
+PO Box 1351 Member help 555-0152
+Explanation of benefits - this is not a bill
+Patient: Zenobia Rosencrantz                                            Member ID: MA-135918
+Claim number: C8153625                                                  Date processed: October 25, 2026
+Network status: In network                                              Type of care: Screening breast X-ray
+Provider: Dapplefold Breast Imaging Center
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/05/2026           Screening breast X-ray, all lines                        271.00              271.00       0.00     271.00
+Applied to deductible: $271.00
+Your share: $271.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

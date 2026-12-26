@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-038",
+ "title": "Hospital visit without insurance",
+ "today": "2027-04-01",
+ "patient_note": "I had to go to the hospital this fall and have no insurance. I want to know what I should pay.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Nettlefell Memorial Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Nettlefell Memorial Hospital"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Nettlefell Memorial Hospital"
+  },
+  {
+   "id": "collection_notice",
+   "title": "Notice before collection action",
+   "from": "Nettlefell Memorial Hospital"
+  },
+  {
+   "id": "credit_report_letter",
+   "title": "Confirmation of credit reporting",
+   "from": "Nettlefell Memorial Hospital"
+  }
+ ]
+}

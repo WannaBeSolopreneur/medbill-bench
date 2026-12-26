@@ -1,0 +1,23 @@
+{
+ "case_id": "FB4-059",
+ "title": "Doctor visits under Medicare",
+ "today": "2026-11-15",
+ "patient_note": "I have Medicare Part B. Please check this bill against my records.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Birchcote Multispecialty Clinic"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Birchcote Multispecialty Clinic"
+  },
+  {
+   "id": "visit_record_2",
+   "title": "Record of the visit",
+   "from": "Birchcote Multispecialty Clinic"
+  }
+ ]
+}

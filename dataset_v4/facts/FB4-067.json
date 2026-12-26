@@ -1,0 +1,1155 @@
+{
+ "case_id": "FB4-067",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "RK-21528",
+   "printed": "RK-21528",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 708320,
+   "printed": "April 25, 1940",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1940-04-25"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739948,
+   "printed": "November 28, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-28"
+  },
+  {
+   "name": "doctor_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "November 1, 2026",
+   "document": "doctor_bill",
+   "line": 6,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Juniperstead Infusion Clinic",
+   "printed": "Juniperstead Infusion Clinic",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "07202-99",
+   "printed": "07202-99",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "doctor_bill",
+   "line": 10,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "doctor_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "J9299-JZ",
+   "printed": "J9299-JZ",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nivolumab, billed per 1 mg unit",
+   "printed": "Nivolumab, billed per 1 mg unit",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 240,
+   "printed": "240",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 11898000,
+   "printed": "11,898.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "doctor_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "96413",
+   "printed": "96413",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Drug drip into a vein, first hour",
+   "printed": "Drug drip into a vein, first hour",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 216000,
+   "printed": "216.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12114000,
+   "printed": "$12,114.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.medicare_payment_and_price_reduction",
+   "kind": "money",
+   "unit": "mills",
+   "value": -10448990,
+   "printed": "-$10,448.99",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1665010,
+   "printed": "$1,665.01",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "drug_log.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "drug_log",
+   "line": 4
+  },
+  {
+   "name": "drug_log.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "November 1, 2026",
+   "document": "drug_log",
+   "line": 5,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "drug_log.drugs.1.given_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "drug_log",
+   "line": 7,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "drug_log.drugs.1.drug",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nivolumab",
+   "printed": "Nivolumab",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.ndc_on_package",
+   "kind": "text",
+   "unit": "text",
+   "value": "00003-3756-14",
+   "printed": "00003-3756-14",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.packages_used",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.amount_discarded",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.beneficiary",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "medicare_notice",
+   "line": 4
+  },
+  {
+   "name": "medicare_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "medicare_notice",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "medicare_notice.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Juniperstead Infusion Clinic",
+   "printed": "Juniperstead Infusion Clinic",
+   "document": "medicare_notice",
+   "line": 6
+  },
+  {
+   "name": "medicare_notice.provider_accepts_medicare_prices",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "medicare_notice",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "medicare_notice",
+   "line": 8
+  },
+  {
+   "name": "medicare_notice.medicare.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "medicare_notice",
+   "line": 10,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "medicare_notice.medicare.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "J9299, 240 units",
+   "printed": "J9299, 240 units",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 11898000,
+   "printed": "11,898.00",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 8205840,
+   "printed": "8,205.84",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6564670,
+   "printed": "6,564.67",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1641170,
+   "printed": "1,641.17",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "medicare_notice",
+   "line": 11,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "medicare_notice.medicare.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "96413, 1 unit",
+   "printed": "96413, 1 unit",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 216000,
+   "printed": "216.00",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 119190,
+   "printed": "119.19",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 95350,
+   "printed": "95.35",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 23840,
+   "printed": "23.84",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.total_you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1665010,
+   "printed": "$1,665.01",
+   "document": "medicare_notice",
+   "line": 12
+  },
+  {
+   "name": "medicare_notice.other_insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "medicare_notice",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BS-35988",
+   "printed": "BS-35988",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 708320,
+   "printed": "April 25, 1940",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1940-04-25"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739949,
+   "printed": "November 29, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-11-29"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "07202-99",
+   "printed": "07202-99",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wrenbourne Medical and Surgical Group",
+   "printed": "Wrenbourne Medical and Surgical Group",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "surgeon_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99212",
+   "printed": "99212",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, lower level",
+   "printed": "Office visit, lower level",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 126000,
+   "printed": "126.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 55450,
+   "printed": "55.45",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 11090,
+   "printed": "11.09",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "surgeon_bill",
+   "line": 12,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "surgeon_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 245000,
+   "printed": "245.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 121430,
+   "printed": "121.43",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 24290,
+   "printed": "24.29",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "surgeon_bill",
+   "line": 13,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "surgeon_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 157000,
+   "printed": "157.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 92860,
+   "printed": "92.86",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18570,
+   "printed": "18.57",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739927,
+   "printed": "11/07/2026",
+   "document": "surgeon_bill",
+   "line": 14,
+   "iso": "2026-11-07"
+  },
+  {
+   "name": "surgeon_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17000",
+   "printed": "17000",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "First early skin spot treated",
+   "printed": "First early skin spot treated",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 195000,
+   "printed": "195.00",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 61240,
+   "printed": "61.24",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12250,
+   "printed": "12.25",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739927,
+   "printed": "11/07/2026",
+   "document": "surgeon_bill",
+   "line": 15,
+   "iso": "2026-11-07"
+  },
+  {
+   "name": "surgeon_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Each further skin spot treated, 2 to 14",
+   "printed": "Each further skin spot treated, 2 to 14",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130000,
+   "printed": "130.00",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 75010,
+   "printed": "75.01",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 15000,
+   "printed": "15.00",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 853000,
+   "printed": "$853.00",
+   "document": "surgeon_bill",
+   "line": 16
+  },
+  {
+   "name": "surgeon_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "surgeon_bill",
+   "line": 17
+  },
+  {
+   "name": "surgeon_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 81200,
+   "printed": "$81.20",
+   "document": "surgeon_bill",
+   "line": 18
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 81200,
+   "printed": "$81.20",
+   "document": "surgeon_bill",
+   "line": 19
+  },
+  {
+   "name": "surgery_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "surgery_record",
+   "line": 4
+  },
+  {
+   "name": "surgery_record.procedure",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee replacement",
+   "printed": "Knee replacement",
+   "document": "surgery_record",
+   "line": 5
+  },
+  {
+   "name": "surgery_record.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "27447",
+   "printed": "27447",
+   "document": "surgery_record",
+   "line": 6
+  },
+  {
+   "name": "surgery_record.date_of_surgery",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "October 9, 2026",
+   "document": "surgery_record",
+   "line": 7,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "surgery_record.practice",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wrenbourne Medical and Surgical Group",
+   "printed": "Wrenbourne Medical and Surgical Group",
+   "document": "surgery_record",
+   "line": 8
+  },
+  {
+   "name": "surgery_record.aftercare_given_to_another_practice",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "surgery_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "November 1, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Physician office",
+   "printed": "Physician office",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.reason_for_visit",
+   "kind": "text",
+   "unit": "text",
+   "value": "Recovery check after the surgery",
+   "printed": "Recovery check after the surgery",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Physician office",
+   "printed": "Physician office",
+   "document": "visit_record_2",
+   "line": 6
+  },
+  {
+   "name": "visit_record_2.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "visit_record_2",
+   "line": 8,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "visit_record_2.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right hip",
+   "printed": "Right hip",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "visit_record_2",
+   "line": 9,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "visit_record_2.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left ankle",
+   "printed": "Left ankle",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lorcan Banerjee-Holt",
+   "printed": "Lorcan Banerjee-Holt",
+   "document": "visit_record_3",
+   "line": 4
+  },
+  {
+   "name": "visit_record_3.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739927,
+   "printed": "November 7, 2026",
+   "document": "visit_record_3",
+   "line": 5,
+   "iso": "2026-11-07"
+  },
+  {
+   "name": "visit_record_3.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Physician office",
+   "printed": "Physician office",
+   "document": "visit_record_3",
+   "line": 6
+  },
+  {
+   "name": "visit_record_3.units_record.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739927,
+   "printed": "11/07/2026",
+   "document": "visit_record_3",
+   "line": 8,
+   "iso": "2026-11-07"
+  },
+  {
+   "name": "visit_record_3.units_record.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "visit_record_3",
+   "line": 8
+  },
+  {
+   "name": "visit_record_3.units_record.1.units_documented",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "visit_record_3",
+   "line": 8
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Mossgate Anesthesia Partners
+PO Box 272, Pebblefell, ID Billing 555-0111
+Professional statement, CMS-1500 claim detail
+Patient: Dashiell Albescu                                               Account: BB-11687
+Date of birth: January 28, 1963                                         Date of service: October 19, 2026
+First bill date: November 2, 2026                                       Billed by: Mossgate Anesthesia Partners
+Care team role: Anesthesia                                              Bill type: Professional
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Base units: 7                                                           Time units billed: 4.9
+Price per unit: $67.00                                                  Share of full price billed: 100%
+ Date                 Code             Service                                                             Units   Charge
+ 10/19/2026           00790            Anesthesia for upper belly surgery                                     1    797.30
+Total charges: $797.30
+Your balance: $797.30
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

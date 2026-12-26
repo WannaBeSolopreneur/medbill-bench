@@ -1,0 +1,14 @@
+Mosscombe Surgical Group
+490 Harbor Avenue, Mosscombe, NJ               Billing 555-0123
+Professional statement, CMS-1500 claim detail
+Patient: Vivienne Nakashima                                             Account: PG-81366
+Date of birth: May 6, 1965                                              Date of service: November 16, 2026
+First bill date: December 5, 2026                                       Billed by: Mosscombe Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 12402-01
+ Date                 Code             Service                                                      Units       Charge
+ 11/16/2026           29827            Shoulder scope, tendon repair                                    1     2,534.00
+Total charges: $2,534.00
+Your balance: $2,534.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

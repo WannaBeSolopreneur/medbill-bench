@@ -1,0 +1,16 @@
+Kestrelwold Anesthesia Partners
+PO Box 388, Copperham, CT Billing 555-0185
+Professional statement, CMS-1500 claim detail
+Patient: Marguerite Dimitriou                                           Account: PG-16187
+Date of birth: February 19, 1996                                        Date of service: October 26, 2026
+First bill date: November 9, 2026                                       Care team role: Anesthesia
+Bill type: Professional                                                 Insurance: None, self-pay
+Coding rules: Medicare (CMS)                                            Base units: 5
+Time units billed: 9.0                                                  Price per unit: $75.00
+Share of full price billed: 100%
+Billed by: Kestrelwold Anesthesia Partners
+ Date                 Code             Service                                                         Units     Charge
+ 10/26/2026           01630            Anesthesia for shoulder surgery                                      1   1,050.00
+Total charges: $1,050.00
+Your balance: $1,050.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,829 @@
+{
+ "case_id": "FB4-061",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Jankowiak",
+   "printed": "Seraphina Jankowiak",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FJ-21205",
+   "printed": "FJ-21205",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 726249,
+   "printed": "May 27, 1989",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1989-05-27"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "October 6, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Quillshaw Regional Hospital",
+   "printed": "Quillshaw Regional Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cinderdale Mutual Health Plan",
+   "printed": "Cinderdale Mutual Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 716000,
+   "printed": "716.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 379000,
+   "printed": "379.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 37900,
+   "printed": "37.90",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84443",
+   "printed": "84443",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Thyroid blood test",
+   "printed": "Thyroid blood test",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 155000,
+   "printed": "155.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 91000,
+   "printed": "91.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9100,
+   "printed": "9.10",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "80053",
+   "printed": "80053",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood chemistry group of 14 tests",
+   "printed": "Blood chemistry group of 14 tests",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 59000,
+   "printed": "59.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 25000,
+   "printed": "25.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2500,
+   "printed": "2.50",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "83036",
+   "printed": "83036",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Three-month blood sugar test",
+   "printed": "Three-month blood sugar test",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 253000,
+   "printed": "253.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 123000,
+   "printed": "123.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12300,
+   "printed": "12.30",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73110",
+   "printed": "73110",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the wrist, full set",
+   "printed": "X-ray of the wrist, full set",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 303000,
+   "printed": "303.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 206000,
+   "printed": "206.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 20600,
+   "printed": "20.60",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.lines.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 258000,
+   "printed": "258.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 136000,
+   "printed": "136.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.6.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 13600,
+   "printed": "13.60",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.lines.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 16,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 184000,
+   "printed": "184.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 104000,
+   "printed": "104.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.7.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10400,
+   "printed": "10.40",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.lines.8.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 17,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.lines.8.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73110-76",
+   "printed": "73110-76",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the wrist, full set",
+   "printed": "X-ray of the wrist, full set",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 303000,
+   "printed": "303.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 206000,
+   "printed": "206.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.lines.8.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 20600,
+   "printed": "20.60",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2231000,
+   "printed": "$2,231.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "hospital_bill",
+   "line": 19
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127000,
+   "printed": "$127.00",
+   "document": "hospital_bill",
+   "line": 20
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127000,
+   "printed": "$127.00",
+   "document": "hospital_bill",
+   "line": 21
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Jankowiak",
+   "printed": "Seraphina Jankowiak",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-948236",
+   "printed": "ME-948236",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C9177150",
+   "printed": "C9177150",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Quillshaw Regional Hospital",
+   "printed": "Quillshaw Regional Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FJ-21205",
+   "printed": "FJ-21205",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2231000,
+   "printed": "2,231.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1270000,
+   "printed": "1,270.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1143000,
+   "printed": "1,143.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127000,
+   "printed": "127.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4567000,
+   "printed": "$4,567.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127000,
+   "printed": "$127.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Employer plan, self-funded PPO",
+   "printed": "Employer plan, self-funded PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4750000,
+   "printed": "$4,750.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

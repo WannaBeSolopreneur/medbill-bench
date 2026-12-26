@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-032",
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill has 9.3 time units. The record shows 93 minutes, which is 6.2 units.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 4188.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient had only $631.00 left before the plan's yearly limit, but is asked to pay more.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 284.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 880.56,
+ "questions": []
+}

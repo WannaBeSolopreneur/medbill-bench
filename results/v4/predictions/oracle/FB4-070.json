@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-070",
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's practice billed a recovery visit 65 days after major surgery. Visits about the recovery are part of the surgery price for 90 days.",
+   "evidence": [
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 18.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient was treated in a hospital outpatient department, but the doctor charged the higher office price.",
+   "evidence": [
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 10.04,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 12.38,
+ "questions": []
+}

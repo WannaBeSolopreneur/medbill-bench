@@ -1,0 +1,155 @@
+{
+ "case_id": "FB4-060",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-060",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "doctor_bill",
+  "reading_report",
+  "insurer_eob",
+  "plan_summary"
+ ],
+ "patient_should_owe": 474.1,
+ "accepted_balances_usd": [
+  474.1
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Readings of two different tests, one billed by the hospital and one by the radiology group",
+   "lines": [
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     12
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     10
+    ]
+   ]
+  },
+  {
+   "about": "Out-of-network emergency care billed at the in-network share",
+   "lines": [
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "insurer_eob",
+     7
+    ]
+   ]
+  },
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob",
+     12
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 30.3",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Codes that are a reading only",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.pctc_ind",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "An out-of-network emergency facility or provider may not bill more than the cost sharing",
+   "citation": "45 CFR 149.410(a)(1)-(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.410/section-149.410.xml"
+  }
+ ],
+ "rules_tested": [
+  "V17",
+  "V18",
+  "V23"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "14212-99",
+   "value": [
+    1016,
+    1053,
+    797
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73562",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "71046-26",
+   "value": [
+    21,
+    8,
+    1
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "73562-26",
+   "value": [
+    18,
+    9,
+    1
+   ]
+  }
+ ]
+}

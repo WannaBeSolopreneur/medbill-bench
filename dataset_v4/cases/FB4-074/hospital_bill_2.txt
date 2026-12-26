@@ -1,0 +1,14 @@
+Hazelstead Imaging Hospital
+844 Quarry Road, Hazelstead, MA Billing 555-0135
+Hospital outpatient statement, UB-04 claim detail
+Patient: Magdalena Sorensen-Bly                                         Account: MJ-67982
+Date of birth: December 26, 1991                                        Statement date: December 9, 2026
+Date of care: November 17, 2026                                         Bill type: Hospital outpatient
+Insurance: Sparrowwick Mutual Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 11/17/2026           73221            MRI of an arm joint, no dye                                          1    1,477.00
+Total charges: $1,477.00
+Reduction to plan price: -$569.00
+Plan payment: $0.00
+Your balance: $908.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

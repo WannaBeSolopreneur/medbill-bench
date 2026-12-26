@@ -1,0 +1,37 @@
+{
+ "case_id": "FB4-080",
+ "findings": [
+  {
+   "what_is_wrong": "The bill has 5 units of code 84484 for one day. Medicare allows at most 4.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 286.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital billed at least $400 more than its good faith estimate, so the bill can go to patient-provider dispute resolution.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 450.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 10908.8,
+ "questions": []
+}

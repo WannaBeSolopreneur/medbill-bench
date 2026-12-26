@@ -1,0 +1,16 @@
+Pebblethwaite Community Hospital
+873 Meadow Road, Pebblethwaite, OK Billing 555-0165
+Inpatient statement, UB-04 claim detail
+Patient: Araminta Cieslak                                               Account: JP-10334
+Date of birth: July 29, 1948                                            Statement date: November 26, 2026
+Admission date: October 19, 2026                                        Discharge date: October 22, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/19/2026           -                Room and nursing care, per day                                       3    6,960.00
+ 10/19/2026           -                Operating room                                                       1   15,940.00
+ 10/19/2026           -                Medicines                                                            1    1,700.00
+Total charges: $24,600.00
+Medicare payment and price reduction: -$24,600.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

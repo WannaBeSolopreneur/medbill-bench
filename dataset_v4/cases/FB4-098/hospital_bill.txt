@@ -1,0 +1,21 @@
+Pewterthwaite General Hospital
+308 Harbor Avenue, Pewterthwaite, IL Billing 555-0111
+Hospital outpatient statement, UB-04 claim detail
+Patient: Philippa Dalgaard                                              Account: KD-84932
+Date of birth: March 1, 1960                                            Statement date: December 9, 2026
+Date of care: November 7, 2026                                          Bill type: Hospital outpatient
+Insurance: Hazelfell Mutual Health Plan                                 Coding rules: Medicare (CMS)
+Billed by: Pewterthwaite General Hospital
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/07/2026       99284           Emergency visit, higher level                          1        1,091.00    654.00      130.80
+ 11/07/2026       85730           Second clotting test                                   1         121.00      76.00       15.20
+ 11/07/2026       73610           X-ray of the ankle, full set                           1         300.00     141.00       28.20
+ 11/07/2026       73610-76        X-ray of the ankle, full set                           1         300.00     141.00       28.20
+ 11/07/2026       97597-59        Wound cleaning, surface                                1         627.00     382.00       76.40
+ 11/07/2026       11042           Wound cleaning, deeper layer                           1        1,503.00    691.00      138.20
+Total charges: $3,942.00
+Your coinsurance rate: 20%
+Your share: $417.00
+Your balance: $417.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

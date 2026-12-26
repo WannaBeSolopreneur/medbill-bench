@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-040",
+ "findings": [
+  {
+   "what_is_wrong": "The same service, code 73562 on October 29, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 64.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The bill has 3 units of code 36415 for one day. Medicare allows at most 2, and the record shows 2.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "visit_record",
+     "line": 10
+    }
+   ],
+   "amount_usd": 50.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Household income falls in the 100% tier of the hospital's policy, but the patient got 75%.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 1140.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": []
+}

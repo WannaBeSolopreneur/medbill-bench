@@ -1,0 +1,24 @@
+Lindencroft General Hospital
+68 Foundry Lane, Lindencroft, MT Billing 555-0135
+Hospital outpatient statement, UB-04 claim detail
+Patient: Indira Grimaldi                                                Account: EF-54127
+Date of birth: December 2, 1973                                         First bill date: November 16, 2026
+Date of care: November 5, 2026                                          Bill type: Hospital outpatient
+Billed by: Lindencroft General Hospital                                 Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                        Medicare payment locality: 03202-01
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units    Charge
+ 11/05/2026           99283            Emergency visit, middle level                                         1   1,073.00
+ 11/05/2026           85025            Blood cell count with white cell types                                1    271.00
+ 11/05/2026           71046            Chest pictures, front and side                                        1    342.00
+ 11/05/2026           84484            Heart damage blood test                                               1    247.00
+ 11/05/2026           73562-26         Doctor's reading, test 73562                                          1     34.00
+ 11/05/2026           73562            Knee pictures, set of three                                           1    267.00
+ 11/05/2026           93970            Leg vein ultrasound, both sides                                       1   1,165.00
+ 11/05/2026           73562            Knee pictures, set of three                                           1    267.00
+ 11/05/2026           85730            Second clotting test                                                  1    161.00
+Total charges: $3,827.00
+Your balance: $3,827.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

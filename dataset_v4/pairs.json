@@ -122,5 +122,152 @@
   ],
   "facts_that_follow": [],
   "clean_case": "FB4-016"
+ },
+ {
+  "pair": "P01",
+  "title": "Hospital visit without insurance",
+  "error_case": "FB4-031",
+  "deciding_facts": [
+   "hospital_bill.items.6.code"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V21"
+  ],
+  "clean_case": "FB4-053"
+ },
+ {
+  "pair": "P02",
+  "title": "Doctor visits under Medicare",
+  "error_case": "FB4-022",
+  "deciding_facts": [
+   "doctor_bill.lines.2.allowed",
+   "doctor_bill.lines.2.your_share"
+  ],
+  "facts_that_follow": [
+   "doctor_bill.your_share",
+   "doctor_bill.your_balance"
+  ],
+  "rules": [
+   "V13"
+  ],
+  "clean_case": "FB4-082"
+ },
+ {
+  "pair": "P03",
+  "title": "Planned surgery without insurance",
+  "clean_case": "FB4-051",
+  "deciding_facts": [
+   "anesthesia_bill.items.1.charge",
+   "anesthesia_bill.time_units_billed"
+  ],
+  "facts_that_follow": [
+   "anesthesia_bill.total_charges",
+   "anesthesia_bill.your_balance"
+  ],
+  "rules": [
+   "V15"
+  ],
+  "error_case": "FB4-099"
+ },
+ {
+  "pair": "P04",
+  "title": "Doctor visits under Medicare",
+  "error_case": "FB4-055",
+  "deciding_facts": [
+   "visit_record.procedures.2.body_site"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V14"
+  ],
+  "clean_case": "FB4-063"
+ },
+ {
+  "pair": "P05",
+  "title": "Hospital visit with insurance",
+  "clean_case": "FB4-085",
+  "deciding_facts": [
+   "hospital_bill.lines.4.code"
+  ],
+  "facts_that_follow": [
+   "hospital_bill.lines.4.service"
+  ],
+  "rules": [
+   "V19"
+  ],
+  "error_case": "FB4-087"
+ },
+ {
+  "pair": "P06",
+  "title": "Doctor visits under Medicare",
+  "clean_case": "FB4-021",
+  "deciding_facts": [
+   "visit_record.place_of_care"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V12"
+  ],
+  "error_case": "FB4-045"
+ },
+ {
+  "pair": "P07",
+  "title": "Hospital visit without insurance",
+  "error_case": "FB4-073",
+  "deciding_facts": [
+   "hospital_bill.items.4.units",
+   "hospital_bill.items.4.charge",
+   "hospital_bill.your_balance"
+  ],
+  "facts_that_follow": [
+   "hospital_bill.total_charges"
+  ],
+  "rules": [
+   "V20"
+  ],
+  "clean_case": "FB4-092"
+ },
+ {
+  "pair": "P08",
+  "title": "Hospital visit without insurance",
+  "clean_case": "FB4-026",
+  "deciding_facts": [
+   "hospital_bill.items.4.charge",
+   "hospital_bill.total_charges",
+   "hospital_bill.your_balance"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V22"
+  ],
+  "error_case": "FB4-029"
+ },
+ {
+  "pair": "P09",
+  "title": "Hospital visit with insurance",
+  "clean_case": "FB4-061",
+  "deciding_facts": [
+   "insurer_eob.counted_toward_the_yearly_limit_before_this_claim"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V17"
+  ],
+  "error_case": "FB4-095"
+ },
+ {
+  "pair": "P10",
+  "title": "Doctor visits under Medicare",
+  "error_case": "FB4-028",
+  "deciding_facts": [
+   "doctor_bill.lines.1.date",
+   "visit_record.visit_date"
+  ],
+  "facts_that_follow": [],
+  "rules": [
+   "V11"
+  ],
+  "clean_case": "FB4-042"
  }
 ]

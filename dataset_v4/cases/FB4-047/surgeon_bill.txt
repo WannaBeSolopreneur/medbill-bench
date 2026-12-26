@@ -1,0 +1,14 @@
+Glimmerbourne Surgical Group
+521 Orchard Lane, Glimmerbourne, RI                Billing 555-0128
+Professional statement, CMS-1500 claim detail
+Patient: Umberto Akinwale                                               Account: KW-79647
+Date of birth: April 28, 1970                                           Date of service: October 26, 2026
+First bill date: November 8, 2026                                       Billed by: Glimmerbourne Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 14412-01
+ Date                 Code             Service                                                      Units           Charge
+ 10/26/2026           28296            Bunion repair                                                    1         1,857.00
+Total charges: $1,857.00
+Your balance: $1,857.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

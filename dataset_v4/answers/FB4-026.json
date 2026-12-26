@@ -1,0 +1,145 @@
+{
+ "case_id": "FB4-026",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P08",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "aid_application",
+  "aid_policy"
+ ],
+ "patient_should_owe": 4361.0,
+ "accepted_balances_usd": [
+  4361.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Two tests of a similar kind that do not include each other",
+   "lines": [
+    [
+     "hospital_bill",
+     16
+    ]
+   ]
+  },
+  {
+   "about": "A high price that is still under five times the Medicare rate",
+   "lines": [
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  },
+  {
+   "about": "An application to a for-profit hospital, which the federal charity care rules do not cover",
+   "lines": [
+    [
+     "aid_application",
+     9
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Medicare rate of the line. The five-times line is this benchmark's own, not a law",
+   "citation": "OPPS Addendum B October 2026 for hospitals, Q4 2026 fee schedule for doctors",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "An eligible patient is not charged more than the amounts generally billed",
+   "citation": "26 CFR 1.501(r)-5(a)(1)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  },
+  {
+   "supports": "An application counts up to day 240 after the first bill",
+   "citation": "26 CFR 1.501(r)-1(b)(3)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
+   "supports": "A complete application must be decided",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(iii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "2026 poverty guidelines",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  }
+ ],
+ "rules_tested": [
+  "V19",
+  "V22",
+  "V24"
+ ],
+ "reference_values": [
+  {
+   "what": "2026 poverty guideline in dollars",
+   "table": "poverty",
+   "key": "48_states_dc 7",
+   "value": 50040
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 76770|76775",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73562",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "76770",
+   "value": 106810
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "76775",
+   "value": 106810
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "93306",
+   "value": 558250
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Ownership value found in this state",
+   "table": "hospitals",
+   "key": "NV Proprietary",
+   "value": false
+  }
+ ]
+}

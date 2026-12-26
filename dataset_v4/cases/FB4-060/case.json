@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-060",
+ "title": "Emergency visit away from home",
+ "today": "2026-12-11",
+ "patient_note": "I was taken to the nearest emergency room. These are the papers I got afterwards.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Emergency department statement, UB-04 claim detail",
+   "from": "Hollywold Memorial Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Barrowstead Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Barrowstead Radiology Group"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Sorrelcombe Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Sorrelcombe Mutual Health Plan"
+  }
+ ]
+}

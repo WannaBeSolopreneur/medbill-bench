@@ -1,0 +1,65 @@
+{
+ "case_id": "FB4-053",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P01",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill"
+ ],
+ "patient_should_owe": 1659.0,
+ "accepted_balances_usd": [
+  1659.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A repeated test, marked with the repeat modifier",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     9
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73610",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  }
+ ]
+}

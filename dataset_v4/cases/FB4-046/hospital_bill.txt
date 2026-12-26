@@ -1,0 +1,25 @@
+Osierthwaite Memorial Hospital
+28 Foundry Lane, Osierthwaite, TX Billing 555-0124
+Hospital outpatient statement, UB-04 claim detail
+Patient: Eamon Galbraith-Lund                                           Account: BB-15674
+Date of birth: October 3, 1965                                          Statement date: November 3, 2026
+Date of care: October 10, 2026                                          Bill type: Hospital outpatient
+Coding rules: Medicare (CMS)
+Billed by: Osierthwaite Memorial Hospital
+Insurance: Ambershaw Employee Health Plan
+Hospital ownership: Nonprofit, tax-exempt
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/10/2026       99283           Emergency visit, middle level                          1        956.00    688.00      275.20
+ 10/10/2026       80053           Blood chemistry group of 14 tests                      1        197.00    159.00       63.60
+ 10/10/2026       84484           Heart damage blood test                                1        115.00     95.00       38.00
+ 10/10/2026       85025           Blood cell count with white cell types                 1         92.00     78.00       31.20
+ 10/10/2026       73562-LT        Knee pictures, set of three                            1        303.00    248.00       99.20
+ 10/10/2026       71046           Chest pictures, front and side                         1        293.00    249.00       99.60
+ 10/10/2026       85027           Blood cell count                                       1        220.00    178.00       71.20
+ 10/10/2026       73562-RT        Knee pictures, set of three                            1        303.00    248.00       99.20
+Total charges: $2,479.00
+Your coinsurance rate: 40%
+Your share: $777.20
+Your balance: $777.20
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

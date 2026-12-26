@@ -1,0 +1,38 @@
+{
+ "case_id": "FB4-049",
+ "title": "Emergency visit and a later scan",
+ "today": "2026-12-05",
+ "patient_note": "I went to the closest hospital in an emergency. Please tell me what I still owe.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Emergency department statement, UB-04 claim detail",
+   "from": "Copperfell Memorial Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Copperfell Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Heathergarth Family Health Plan"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Otterwold Imaging Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Heathergarth Family Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Heathergarth Family Health Plan"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-022",
+ "findings": [
+  {
+   "what_is_wrong": "Two scopes of the same family were done on one day and both were charged at the full price. The second is payable only for what it adds to the base scope.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 32.51,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 77.47,
+ "questions": []
+}

@@ -1,0 +1,139 @@
+{
+ "case_id": "FB4-031",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P01",
+ "variant": "error",
+ "documents": [
+  "hospital_bill"
+ ],
+ "patient_should_owe": 1459.0,
+ "accepted_balances_usd": [
+  1459.0
+ ],
+ "findings": [
+  {
+   "rule": "V21",
+   "at": [
+    "hospital_bill",
+    6
+   ],
+   "what_is_wrong": "The same service, code 73610 on November 2, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "amount_usd": 200.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The second line of code 73610 comes off. It adds 200.00 to what the patient is asked to pay.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.5.code",
+     "lines": [
+      [
+       "hospital_bill",
+       13
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.items.6.code",
+     "lines": [
+      [
+       "hospital_bill",
+       14
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     9
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 200.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73610",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  }
+ ]
+}

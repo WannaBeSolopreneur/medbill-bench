@@ -1,0 +1,14 @@
+Bramstead Employee Health Plan
+PO Box 5931 Member help 555-0171
+Explanation of benefits - this is not a bill
+Patient: Amabel Haverford                                               Member ID: MF-232265
+Claim number: C5316569                                                  Date processed: November 16, 2026
+Provider: Osierbrae Imaging Hospital                                    Patient account: KP-14363
+Network status: In network                                              Type of care: Outpatient imaging
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 11/01/2026           Outpatient imaging, all lines                          1,947.00              950.00       0.00     950.00
+Deductible met before this claim: $0.00
+Applied to deductible: $950.00
+Coinsurance: $0.00
+Your share: $950.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

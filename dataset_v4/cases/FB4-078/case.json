@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-078",
+ "title": "Care under Medicare this fall",
+ "today": "2026-12-18",
+ "patient_note": "I am on Medicare. Several bills came at once and I have not paid any of them.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Kestrelstead Medical Center"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Inpatient statement, UB-04 claim detail",
+   "from": "Kestrelstead Medical Center"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your outpatient claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "medicare_notice_2",
+   "title": "Your inpatient claims for Part A",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Heatherstead Infusion Clinic"
+  },
+  {
+   "id": "drug_log",
+   "title": "Record of medicine given",
+   "from": "Heatherstead Infusion Clinic"
+  },
+  {
+   "id": "medicare_notice_3",
+   "title": "Your claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Quillwick Medical and Surgical Group"
+  },
+  {
+   "id": "surgery_record",
+   "title": "Surgery summary",
+   "from": "Quillwick Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Quillwick Medical and Surgical Group"
+  }
+ ]
+}

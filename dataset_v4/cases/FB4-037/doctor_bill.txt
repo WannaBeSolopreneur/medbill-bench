@@ -1,0 +1,12 @@
+Heroncroft Radiology Group
+129 Station Road, Heroncroft, DC               Billing 555-0150
+Professional statement, CMS-1500 claim detail
+Patient: Evander Fairweather                                            Account: NR-61082
+Statement date: November 5, 2026                                        Bill type: Professional
+Billed by: Heroncroft Radiology Group                                   Insurance: Sorrelwick Mutual Health Plan
+Place of service code: 22                                               Medicare payment locality: 12202-01
+ Date                 Code             Service                                                      Units          Charge
+ 10/17/2026           70450-26         Doctor's reading, test 70450                                     1          23.00
+Total charges: $23.00
+Your balance: $23.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

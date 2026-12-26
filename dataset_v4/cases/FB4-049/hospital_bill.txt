@@ -1,0 +1,22 @@
+Copperfell Memorial Hospital
+408 Quarry Road, Copperfell, NC Billing 555-0192
+Emergency department statement, UB-04 claim detail
+Patient: Saoirse Goossens                                               Account: AM-17755
+Date of birth: November 27, 1973                                        Statement date: November 1, 2026
+Date of care: October 2, 2026                                           Bill type: Hospital outpatient
+Billed by: Copperfell Memorial Hospital                                 Coding rules: Medicare (CMS)
+Insurance: Heathergarth Family Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 10/02/2026           99284            Emergency visit, higher level                                        1    1,713.00
+ 10/02/2026           29515            Short leg splint put on                                              1     356.00
+ 10/02/2026           71046            Chest pictures, front and side                                       1     304.00
+ 10/02/2026           85730            Second clotting test                                                 1     140.00
+ 10/02/2026           70450            Head CT, no dye                                                      1     222.00
+ 10/02/2026           12001-59         Small cut closed with stitches                                       1     567.00
+ 10/02/2026           83036            Three-month blood sugar test                                         1      93.00
+Total charges: $3,395.00
+Reduction to plan price: $0.00
+Plan payment: $0.00
+Patient payment: -$882.00
+Your balance: $2,513.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

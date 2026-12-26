@@ -1,0 +1,794 @@
+{
+ "case_id": "FB4-075",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Amabel Haverford",
+   "printed": "Amabel Haverford",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DJ-24381",
+   "printed": "DJ-24381",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 720979,
+   "printed": "December 22, 1974",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1974-12-22"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739924,
+   "printed": "November 4, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-04"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "October 5, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Glimmerbeck Regional Hospital",
+   "printed": "Glimmerbeck Regional Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramstead Employee Health Plan",
+   "printed": "Bramstead Employee Health Plan",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "10/05/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 981000,
+   "printed": "981.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "10/05/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73630",
+   "printed": "73630",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the foot, full set",
+   "printed": "X-ray of the foot, full set",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 354000,
+   "printed": "354.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "10/05/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 145000,
+   "printed": "145.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1480000,
+   "printed": "$1,480.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.reduction_to_plan_price",
+   "kind": "money",
+   "unit": "mills",
+   "value": -222000,
+   "printed": "-$222.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.patient_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -325000,
+   "printed": "-$325.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 933000,
+   "printed": "$933.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Amabel Haverford",
+   "printed": "Amabel Haverford",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MF-232265",
+   "printed": "MF-232265",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C6436522",
+   "printed": "C6436522",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739914,
+   "printed": "October 25, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-10-25"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Glimmerbeck Regional Hospital",
+   "printed": "Glimmerbeck Regional Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DJ-24381",
+   "printed": "DJ-24381",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency",
+   "printed": "Emergency",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "10/05/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency, all lines",
+   "printed": "Emergency, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1480000,
+   "printed": "1,480.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 325000,
+   "printed": "325.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "0.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 325000,
+   "printed": "325.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 325000,
+   "printed": "$325.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.coinsurance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 325000,
+   "printed": "$325.00",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 325000,
+   "printed": "$325.00",
+   "document": "insurer_eob",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Amabel Haverford",
+   "printed": "Amabel Haverford",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "KP-14363",
+   "printed": "KP-14363",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 720979,
+   "printed": "December 22, 1974",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "1974-12-22"
+  },
+  {
+   "name": "hospital_bill_2.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "hospital_bill_2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "November 1, 2026",
+   "document": "hospital_bill_2",
+   "line": 6,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "hospital_bill_2.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill_2",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill_2.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramstead Employee Health Plan",
+   "printed": "Bramstead Employee Health Plan",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "hospital_bill_2",
+   "line": 9,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "hospital_bill_2.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73221",
+   "printed": "73221",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "MRI of an arm joint, no dye",
+   "printed": "MRI of an arm joint, no dye",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1947000,
+   "printed": "1,947.00",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1947000,
+   "printed": "$1,947.00",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.reduction_to_plan_price",
+   "kind": "money",
+   "unit": "mills",
+   "value": -997000,
+   "printed": "-$997.00",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 950000,
+   "printed": "$950.00",
+   "document": "hospital_bill_2",
+   "line": 13
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Amabel Haverford",
+   "printed": "Amabel Haverford",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MF-232265",
+   "printed": "MF-232265",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C5316569",
+   "printed": "C5316569",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Osierbrae Imaging Hospital",
+   "printed": "Osierbrae Imaging Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "KP-14363",
+   "printed": "KP-14363",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient imaging",
+   "printed": "Outpatient imaging",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739921,
+   "printed": "11/01/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-11-01"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient imaging, all lines",
+   "printed": "Outpatient imaging, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1947000,
+   "printed": "1,947.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 950000,
+   "printed": "950.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "0.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 950000,
+   "printed": "950.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.deductible_met_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 950000,
+   "printed": "$950.00",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob_2.coinsurance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "insurer_eob_2",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 950000,
+   "printed": "$950.00",
+   "document": "insurer_eob_2",
+   "line": 13
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial HMO",
+   "printed": "Commercial HMO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1200000,
+   "printed": "$1,200.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4250000,
+   "printed": "$4,250.00",
+   "document": "plan_summary",
+   "line": 8
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 9
+  }
+ ]
+}

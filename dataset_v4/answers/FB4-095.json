@@ -1,0 +1,265 @@
+{
+ "case_id": "FB4-095",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P09",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "plan_summary"
+ ],
+ "patient_should_owe": 69.0,
+ "accepted_balances_usd": [
+  69.0
+ ],
+ "findings": [
+  {
+   "rule": "V17",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient had only $69.00 left before the plan's yearly limit, but is asked to pay more.",
+   "amount_usd": 58.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "4,750.00 - 4,681.00 = 69.00 left of the yearly limit. The rest, 58.00, is not owed.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
+     "lines": [
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "plan_summary",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       21
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A repeated test, marked with the repeat modifier",
+   "lines": [
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     17
+    ]
+   ]
+  },
+  {
+   "about": "Two tests of a similar kind that do not include each other",
+   "lines": [
+    [
+     "hospital_bill",
+     11
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 58.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V17",
+  "V19",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 85025|85027",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73110",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

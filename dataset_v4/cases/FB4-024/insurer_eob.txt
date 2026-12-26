@@ -1,0 +1,13 @@
+Hollybrae Mutual Health Plan
+PO Box 5633 Member help 555-0142
+Explanation of benefits - this is not a bill
+Patient: Dashiell Cavendish                                             Member ID: MB-327175
+Claim number: C4123687                                                  Date processed: November 23, 2026
+Provider: Osierlea Surgery Group                                        Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/30/2026           Scheduled surgery, all lines                           3,231.00              789.00     591.75     197.25
+Place of care: Rushcote Regional Hospital
+Place of care network status: In network
+Your in-network share: $197.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

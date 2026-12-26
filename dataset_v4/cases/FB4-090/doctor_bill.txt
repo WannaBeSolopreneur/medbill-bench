@@ -1,0 +1,14 @@
+Thornwick Radiology Group
+759 Station Road, Thornwick, KY              Billing 555-0196
+Professional statement, CMS-1500 claim detail
+Patient: Xiomara Vandersteen                                            Account: TM-96314
+Statement date: December 27, 2026                                       Bill type: Professional
+Billed by: Thornwick Radiology Group                                    Insurance: Thorngarth Family Health Plan
+Place of service code: 22                                               Medicare payment locality: 15102-00
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 12/01/2026       70450-26        Doctor's reading, test 70450                           1        147.00    84.00         8.40
+Total charges: $147.00
+Your coinsurance rate: 10%
+Your share: $8.40
+Your balance: $8.40
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

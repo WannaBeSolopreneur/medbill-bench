@@ -1,0 +1,1705 @@
+{
+ "case_id": "FB4-065",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-065",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "hospital_bill_2",
+  "medicare_notice",
+  "medicare_notice_2",
+  "doctor_bill",
+  "drug_log",
+  "medicare_notice_3",
+  "surgeon_bill",
+  "visit_record",
+  "visit_record_2"
+ ],
+ "patient_should_owe": 220.28,
+ "accepted_balances_usd": [
+  220.28
+ ],
+ "findings": [
+  {
+   "rule": "V10",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "amount_usd": 17.79,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "October 12, 2026 is 2 days before the admission on October 14, 2026. The Part A deductible is already met, so the copay of 17.79 is not owed.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
+     "lines": [
+      [
+       "hospital_bill",
+       6
+      ],
+      [
+       "hospital_bill",
+       9
+      ],
+      [
+       "medicare_notice",
+       9
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from",
+     "lines": [
+      [
+       "hospital_bill_2",
+       6
+      ],
+      [
+       "medicare_notice_2",
+       7
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     4
+    ],
+    [
+     "medicare_notice_3",
+     5
+    ],
+    [
+     "medicare_notice_3",
+     6
+    ],
+    [
+     "medicare_notice_3",
+     7
+    ],
+    [
+     "medicare_notice_3",
+     8
+    ],
+    [
+     "medicare_notice_3",
+     10
+    ],
+    [
+     "medicare_notice_3",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     12
+    ],
+    [
+     "medicare_notice_3",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgeon_bill",
+     18
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     8
+    ],
+    [
+     "visit_record",
+     9
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V14",
+   "at": [
+    "surgeon_bill",
+    4
+   ],
+   "what_is_wrong": "Code 97597 was billed apart from code 11042 with modifier 59, but the record shows the same body site and the same session.",
+   "amount_usd": 5.94,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "97597 is not payable next to 11042 here. The patient's part of that line is 5.94.",
+   "evidence_groups": [
+    {
+     "about": "surgeon_bill.lines.4.code",
+     "lines": [
+      [
+       "surgeon_bill",
+       14
+      ]
+     ]
+    },
+    {
+     "about": "visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site",
+     "lines": [
+      [
+       "visit_record_2",
+       8
+      ],
+      [
+       "visit_record_2",
+       9
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     4
+    ],
+    [
+     "medicare_notice_3",
+     5
+    ],
+    [
+     "medicare_notice_3",
+     6
+    ],
+    [
+     "medicare_notice_3",
+     7
+    ],
+    [
+     "medicare_notice_3",
+     8
+    ],
+    [
+     "medicare_notice_3",
+     10
+    ],
+    [
+     "medicare_notice_3",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     12
+    ],
+    [
+     "medicare_notice_3",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgeon_bill",
+     18
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     8
+    ],
+    [
+     "visit_record",
+     9
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V09",
+   "at": [
+    "doctor_bill",
+    0
+   ],
+   "what_is_wrong": "The packages used hold 10 units of the drug, but 40 units were billed.",
+   "amount_usd": 452.95,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "40 - 10 = 30 extra units at 75.492 per unit, of which the patient pays 20%: 452.95.",
+   "evidence_groups": [
+    {
+     "about": "drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used",
+     "lines": [
+      [
+       "drug_log",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "doctor_bill.items.1.units or medicare_notice_3.medicare.1.service",
+     "lines": [
+      [
+       "doctor_bill",
+       10
+      ],
+      [
+       "medicare_notice_3",
+       10
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     4
+    ],
+    [
+     "medicare_notice_3",
+     5
+    ],
+    [
+     "medicare_notice_3",
+     6
+    ],
+    [
+     "medicare_notice_3",
+     7
+    ],
+    [
+     "medicare_notice_3",
+     8
+    ],
+    [
+     "medicare_notice_3",
+     10
+    ],
+    [
+     "medicare_notice_3",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     12
+    ],
+    [
+     "medicare_notice_3",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgeon_bill",
+     18
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     8
+    ],
+    [
+     "visit_record",
+     9
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V13",
+   "at": [
+    "surgeon_bill",
+    0
+   ],
+   "what_is_wrong": "Two scopes of the same family were done on one day and both were charged at the full price. The second is payable only for what it adds to the base scope.",
+   "amount_usd": 20.56,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The base scope is 43235, 102.80 in a hospital. The second scope is reduced by that fee, and the patient's 20% of it is 20.56.",
+   "evidence_groups": [
+    {
+     "about": "surgeon_bill.lines.1.code",
+     "lines": [
+      [
+       "surgeon_bill",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "surgeon_bill.lines.2.allowed",
+     "lines": [
+      [
+       "surgeon_bill",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     4
+    ],
+    [
+     "medicare_notice_3",
+     5
+    ],
+    [
+     "medicare_notice_3",
+     6
+    ],
+    [
+     "medicare_notice_3",
+     7
+    ],
+    [
+     "medicare_notice_3",
+     8
+    ],
+    [
+     "medicare_notice_3",
+     10
+    ],
+    [
+     "medicare_notice_3",
+     11
+    ],
+    [
+     "medicare_notice_3",
+     12
+    ],
+    [
+     "medicare_notice_3",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgeon_bill",
+     18
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     8
+    ],
+    [
+     "visit_record",
+     9
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [],
+ "total_not_owed_usd": 497.24,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Payment limit, coinsurance and billing units per package of the drug",
+   "citation": "CMS October 2026 Part B limits and NDC crosswalk",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Only the admitting hospital, or an entity it wholly owns or operates",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Tests within 3 days before admission are part of the inpatient stay",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Rate and copay of the test",
+   "citation": "CMS October 2026 OPPS Addendum B",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Full value of the highest scope plus the next highest less the base scope",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.6.C.13",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Base scope and rates",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.endo_base and mult_proc",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V09",
+  "V10",
+  "V13",
+  "V14"
+ ],
+ "reference_values": [
+  {
+   "what": "Base scope",
+   "table": "pfs_rvu endo_base",
+   "key": "43239",
+   "value": "43235"
+  },
+  {
+   "what": "Billing units per package",
+   "table": "ndc_hcpcs",
+   "key": "J9035 50242-0060-01",
+   "value": 10
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "practitioner 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "practitioner 43251|43239",
+   "value": 1
+  },
+  {
+   "what": "Coinsurance, thousandths of a percent",
+   "table": "asp_payment_limit coinsurance_pct_thousandths",
+   "key": "J9035",
+   "value": 20000
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "Copay in mills",
+   "table": "opps_addendum_b min_unadjusted_copayment",
+   "key": "71046",
+   "value": 17790
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "05102-00",
+   "value": [
+    1000,
+    915,
+    397
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "Payment limit in mills per unit",
+   "table": "asp_payment_limit",
+   "key": "J9035",
+   "value": 75492
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    56,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "43235",
+   "value": [
+    204,
+    103,
+    24
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "43239",
+   "value": [
+    233,
+    110,
+    27
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "43251",
+   "value": [
+    338,
+    141,
+    39
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    13,
+    5
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    286,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "43239",
+   "value": [
+    233,
+    994,
+    27
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "43251",
+   "value": [
+    338,
+    1257,
+    39
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "96413",
+   "value": [
+    28,
+    364,
+    7
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    224,
+    5
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "practitioner J9035",
+   "value": 230
+  }
+ ]
+}

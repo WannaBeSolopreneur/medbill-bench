@@ -1,0 +1,16 @@
+Kestrelstead Medical Center
+769 Harbor Avenue, Kestrelstead, MT Billing 555-0162
+Inpatient statement, UB-04 claim detail
+Patient: Mirela Amberley                                                Account: TG-23262
+Date of birth: July 23, 1939                                            Statement date: November 17, 2026
+Admission date: October 10, 2026                                        Discharge date: October 13, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/10/2026           -                Room and nursing care, per day                                       3    5,670.00
+ 10/10/2026           -                Operating room                                                       1   10,930.00
+ 10/10/2026           -                Medicines                                                            1    1,790.00
+Total charges: $18,390.00
+Medicare payment and price reduction: -$18,390.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

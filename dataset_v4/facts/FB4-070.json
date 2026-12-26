@@ -1,0 +1,382 @@
+{
+ "case_id": "FB4-070",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Zoltan Rautenberg",
+   "printed": "Zoltan Rautenberg",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CA-47946",
+   "printed": "CA-47946",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 713136,
+   "printed": "July 2, 1953",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1953-07-02"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739970,
+   "printed": "December 20, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-12-20"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramrigg Medical Associates",
+   "printed": "Bramrigg Medical Associates",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "06202-00",
+   "printed": "06202-00",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739949,
+   "printed": "11/29/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-11-29"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99213",
+   "printed": "99213",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, low complexity",
+   "printed": "Office visit, low complexity",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 230000,
+   "printed": "230.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 94490,
+   "printed": "94.49",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18900,
+   "printed": "18.90",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739953,
+   "printed": "12/03/2026",
+   "document": "doctor_bill",
+   "line": 12,
+   "iso": "2026-12-03"
+  },
+  {
+   "name": "doctor_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17110",
+   "printed": "17110",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Skin growths treated, up to 14",
+   "printed": "Skin growths treated, up to 14",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 353000,
+   "printed": "353.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 112080,
+   "printed": "112.08",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 22420,
+   "printed": "22.42",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 583000,
+   "printed": "$583.00",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 41320,
+   "printed": "$41.32",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 41320,
+   "printed": "$41.32",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "surgery_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Zoltan Rautenberg",
+   "printed": "Zoltan Rautenberg",
+   "document": "surgery_record",
+   "line": 4
+  },
+  {
+   "name": "surgery_record.procedure",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cataract removed, lens placed",
+   "printed": "Cataract removed, lens placed",
+   "document": "surgery_record",
+   "line": 5
+  },
+  {
+   "name": "surgery_record.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "66984",
+   "printed": "66984",
+   "document": "surgery_record",
+   "line": 6
+  },
+  {
+   "name": "surgery_record.date_of_surgery",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739884,
+   "printed": "September 25, 2026",
+   "document": "surgery_record",
+   "line": 7,
+   "iso": "2026-09-25"
+  },
+  {
+   "name": "surgery_record.practice",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramrigg Medical Associates",
+   "printed": "Bramrigg Medical Associates",
+   "document": "surgery_record",
+   "line": 8
+  },
+  {
+   "name": "surgery_record.aftercare_given_to_another_practice",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "surgery_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Zoltan Rautenberg",
+   "printed": "Zoltan Rautenberg",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739949,
+   "printed": "November 29, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-29"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.reason_for_visit",
+   "kind": "text",
+   "unit": "text",
+   "value": "Recovery check after the surgery",
+   "printed": "Recovery check after the surgery",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Zoltan Rautenberg",
+   "printed": "Zoltan Rautenberg",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739953,
+   "printed": "December 3, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-12-03"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_2",
+   "line": 6
+  }
+ ]
+}

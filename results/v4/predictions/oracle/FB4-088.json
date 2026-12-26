@@ -1,0 +1,92 @@
+{
+ "case_id": "FB4-088",
+ "findings": [
+  {
+   "what_is_wrong": "Code 29805 was billed on the same day as code 29827, which already includes it, and no modifier says otherwise.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 928.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The anesthesia doctor directed 2 cases at the same time but billed the full price. Directed cases are paid at half.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 4323.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient had only $714.00 left before the plan's yearly limit, but is asked to pay more.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 306.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 940.65,
+ "questions": []
+}

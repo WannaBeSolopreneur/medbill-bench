@@ -1,0 +1,19 @@
+Larchcroft Memorial Hospital
+907 Orchard Lane, Larchcroft, RI Billing 555-0182
+Hospital outpatient statement, UB-04 claim detail
+Patient: Umberto Akinwale                                               Account: MM-95402
+Date of birth: April 28, 1970                                           Date of service: October 26, 2026
+First bill date: November 12, 2026                                      Billed by: Larchcroft Memorial Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units      Charge
+ 10/26/2026           28296            Bunion repair                                                        1     10,496.00
+ 10/26/2026           83036            Three-month blood sugar test                                         1       120.00
+ 10/26/2026           84484            Heart damage blood test                                              6      1,740.00
+ 10/26/2026           85025            Blood cell count with white cell types                               1       188.00
+ 10/26/2026           85610            Clotting time test                                                   1       201.00
+ 10/26/2026           85025-76         Blood cell count with white cell types                               1       188.00
+ 10/26/2026           80053            Blood chemistry group of 14 tests                                    1       127.00
+Total charges: $13,060.00
+Your balance: $13,060.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

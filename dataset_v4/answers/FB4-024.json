@@ -1,0 +1,637 @@
+{
+ "case_id": "FB4-024",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-024",
+ "variant": "error",
+ "documents": [
+  "surgeon_bill",
+  "operation_record",
+  "insurer_eob",
+  "consent_form",
+  "hospital_bill",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 1636.5,
+ "accepted_balances_usd": [
+  1636.5
+ ],
+ "findings": [
+  {
+   "rule": "V14",
+   "at": [
+    "surgeon_bill",
+    2
+   ],
+   "what_is_wrong": "Code 28285 was billed apart from code 28296 with modifier 59, but the record shows the same body site and the same session.",
+   "amount_usd": 765.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Without a separate site or session 28285 is part of 28296. The line of 765.00 comes off.",
+   "evidence_groups": [
+    {
+     "about": "surgeon_bill.items.2.code",
+     "lines": [
+      [
+       "surgeon_bill",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "operation_record.procedures.1.body_site or operation_record.procedures.2.body_site",
+     "lines": [
+      [
+       "operation_record",
+       7
+      ],
+      [
+       "operation_record",
+       8
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "consent_form",
+     7
+    ],
+    [
+     "consent_form",
+     8
+    ],
+    [
+     "consent_form",
+     9
+    ],
+    [
+     "consent_form",
+     10
+    ],
+    [
+     "consent_form",
+     11
+    ],
+    [
+     "consent_form",
+     12
+    ],
+    [
+     "consent_form",
+     13
+    ],
+    [
+     "consent_form",
+     16
+    ],
+    [
+     "consent_form",
+     17
+    ],
+    [
+     "consent_form",
+     18
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "operation_record",
+     4
+    ],
+    [
+     "operation_record",
+     5
+    ],
+    [
+     "operation_record",
+     7
+    ],
+    [
+     "operation_record",
+     8
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     10
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "rule": "V07",
+   "at": [
+    "surgeon_bill",
+    0
+   ],
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "amount_usd": 2268.75,
+   "also_accepted_usd": [
+    3033.75
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The notice came 67.25 hours before surgery, less than 72. The in-network share is 197.25, and the bill is 2,268.75 above it. This problem shares dollars with another one. In the fixed order it removes 2,268.75. Counted another way it is 3,033.75.",
+   "evidence_groups": [
+    {
+     "about": "consent_form.notice_received_by_patient",
+     "lines": [
+      [
+       "consent_form",
+       16
+      ]
+     ]
+    },
+    {
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "lines": [
+      [
+       "insurer_eob",
+       12
+      ],
+      [
+       "surgeon_bill",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "consent_form",
+     7
+    ],
+    [
+     "consent_form",
+     8
+    ],
+    [
+     "consent_form",
+     9
+    ],
+    [
+     "consent_form",
+     10
+    ],
+    [
+     "consent_form",
+     11
+    ],
+    [
+     "consent_form",
+     12
+    ],
+    [
+     "consent_form",
+     13
+    ],
+    [
+     "consent_form",
+     16
+    ],
+    [
+     "consent_form",
+     17
+    ],
+    [
+     "consent_form",
+     18
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "operation_record",
+     4
+    ],
+    [
+     "operation_record",
+     5
+    ],
+    [
+     "operation_record",
+     7
+    ],
+    [
+     "operation_record",
+     8
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     10
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob_2",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 3033.75,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Notice at least 72 hours ahead when booked at least 72 hours ahead",
+   "citation": "45 CFR 149.420(c)(1)(iii)(A)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "The form records when the notice was received",
+   "citation": "45 CFR 149.420(e)(3)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  }
+ ],
+ "rules_tested": [
+  "V07",
+  "V14",
+  "V17"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "practitioner 28296|28285",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "07102-13",
+   "value": [
+    1000,
+    859,
+    515
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "28296",
+   "value": 3342870
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "28285",
+   "value": [
+    548,
+    500,
+    62
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "28296",
+   "value": [
+    804,
+    564,
+    82
+   ]
+  }
+ ]
+}

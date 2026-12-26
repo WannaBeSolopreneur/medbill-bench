@@ -1,0 +1,18 @@
+Umberstead Medical Center
+661 Foundry Lane, Umberstead, OH Billing 555-0167
+Hospital outpatient statement, UB-04 claim detail
+Patient: Mirela Akinwale                                                Account: HT-33235
+Date of birth: October 3, 1973                                          Statement date: December 26, 2026
+Date of care: November 27, 2026                                         Bill type: Hospital outpatient
+Billed by: Umberstead Medical Center                                    Insurance: Sorrelfold Family Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/27/2026       99283           Emergency visit, middle level                          1        1,031.00    597.00      179.10
+ 11/27/2026       73630-LT        X-ray of the foot, full set                            1         195.00     122.00       36.60
+ 11/27/2026       85610           Clotting time test                                     1          71.00      36.00       10.80
+ 11/27/2026       73630-RT        X-ray of the foot, full set                            1         195.00     122.00       36.60
+Total charges: $1,492.00
+Your coinsurance rate: 30%
+Your share: $263.10
+Your balance: $263.10
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

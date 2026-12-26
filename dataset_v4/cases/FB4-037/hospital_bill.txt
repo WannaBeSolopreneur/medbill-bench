@@ -1,0 +1,23 @@
+Quillbeck Memorial Hospital
+514 Foundry Lane, Quillbeck, DC Billing 555-0175
+Emergency department statement, UB-04 claim detail
+Patient: Evander Fairweather                                            Account: ML-44207
+Date of birth: March 10, 1986                                           Statement date: November 16, 2026
+Date of care: October 17, 2026                                          Bill type: Hospital outpatient
+Billed by: Quillbeck Memorial Hospital                                  Insurance: Sorrelwick Mutual Health Plan
+Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units      Charge
+ 10/17/2026           99284            Emergency visit, higher level                                        1      1,598.00
+ 10/17/2026           71046-26         Doctor's reading, test 71046                                         1        23.00
+ 10/17/2026           70450            Head CT, no dye                                                      1       294.00
+ 10/17/2026           70450            Head CT, no dye                                                      1       294.00
+ 10/17/2026           11042            Wound cleaning, deeper layer                                         1      1,507.00
+ 10/17/2026           84484            Heart damage blood test                                              1        77.00
+ 10/17/2026           71046            Chest pictures, front and side                                       1       290.00
+ 10/17/2026           97597-59         Wound cleaning, surface                                              1       799.00
+Total charges: $4,882.00
+Reduction to plan price: $0.00
+Plan payment: $0.00
+Patient payment: -$1,101.00
+Your balance: $3,781.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

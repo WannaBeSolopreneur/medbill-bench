@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-097",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital and Fernhurst Radiology Group both billed the reading of the same test, code 73562. The report shows that Fernhurst Radiology Group read it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 22.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 100% discount under the hospital's policy, but the bill shows no assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 2623.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 22.0,
+ "questions": []
+}

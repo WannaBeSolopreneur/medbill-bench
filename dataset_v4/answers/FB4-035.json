@@ -1,0 +1,171 @@
+{
+ "case_id": "FB4-035",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-035",
+ "variant": "clean",
+ "documents": [
+  "insurer_eob",
+  "payment_receipt",
+  "insurer_eob_2",
+  "account_ledger",
+  "hospital_bill",
+  "visit_record",
+  "insurer_eob_3",
+  "plan_summary"
+ ],
+ "patient_should_owe": 549.0,
+ "accepted_balances_usd": [
+  549.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A corrected claim whose refund is already posted",
+   "lines": [
+    [
+     "account_ledger",
+     12
+    ]
+   ]
+  },
+  {
+   "about": "The same test twice, one for each side of the body",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  },
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     15
+    ]
+   ]
+  },
+  {
+   "about": "A bill that matches the plan's statement",
+   "lines": [
+    [
+     "hospital_bill",
+     22
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The plan's corrected claim sets the share. The refund follows from the payment record",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The plan's statement sets the share for in-network care",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V06",
+  "V14",
+  "V16",
+  "V20",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 29515|12001",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "12001",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "29515",
+   "value": 166020
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73110",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-062",
+ "title": "Screening and other care in one plan year",
+ "today": "2027-01-09",
+ "patient_note": "These are my medical papers for this fall. I have not paid any of the open bills.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Lindenbeck Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Emberholt Shared Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Brindlebeck Family Practice"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Pebblestead Regional Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Lindenbeck Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Lindenbeck Radiology Group"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Emberholt Shared Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Emberholt Shared Health Plan"
+  }
+ ]
+}

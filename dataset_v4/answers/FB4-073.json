@@ -1,0 +1,168 @@
+{
+ "case_id": "FB4-073",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P07",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "visit_record"
+ ],
+ "patient_should_owe": 3176.0,
+ "accepted_balances_usd": [
+  3176.0
+ ],
+ "findings": [
+  {
+   "rule": "V20",
+   "at": [
+    "hospital_bill",
+    4
+   ],
+   "what_is_wrong": "The bill has 5 units of code 84484 for one day. Medicare allows at most 4, and the record shows 4.",
+   "amount_usd": 279.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "1 of 5 units come off. The patient's part of them is 279.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.4.units",
+     "lines": [
+      [
+       "hospital_bill",
+       13
+      ]
+     ]
+    },
+    {
+     "about": "visit_record.units_record.1.units_documented",
+     "lines": [
+      [
+       "visit_record",
+       7
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [],
+ "total_not_owed_usd": 279.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V20"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73030",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

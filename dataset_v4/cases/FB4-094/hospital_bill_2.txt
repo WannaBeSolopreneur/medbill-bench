@@ -1,0 +1,16 @@
+Mosswold General Hospital
+819 Canal Street, Mosswold, MD Billing 555-0107
+Inpatient statement, UB-04 claim detail
+Patient: Zenobia Balakrishnan                                           Account: TK-58579
+Date of birth: May 17, 1951                                             Statement date: November 17, 2026
+Admission date: October 10, 2026                                        Discharge date: October 13, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/10/2026           -                Room and nursing care, per day                                       3    7,590.00
+ 10/10/2026           -                Operating room                                                       1   12,620.00
+ 10/10/2026           -                Medicines                                                            1    1,650.00
+Total charges: $21,860.00
+Medicare payment and price reduction: -$21,860.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

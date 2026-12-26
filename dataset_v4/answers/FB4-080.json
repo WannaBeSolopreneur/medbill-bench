@@ -1,0 +1,580 @@
+{
+ "case_id": "FB4-080",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-080",
+ "variant": "error",
+ "documents": [
+  "good_faith_estimate",
+  "hospital_bill",
+  "surgeon_bill",
+  "anesthesia_bill",
+  "anesthesia_record"
+ ],
+ "patient_should_owe": 10908.8,
+ "accepted_balances_usd": [
+  10458.8,
+  10908.8
+ ],
+ "findings": [
+  {
+   "rule": "V20",
+   "at": [
+    "hospital_bill",
+    5
+   ],
+   "what_is_wrong": "The bill has 5 units of code 84484 for one day. Medicare allows at most 4.",
+   "amount_usd": 286.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "1 of 5 units come off. The patient's part of them is 286.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.5.units",
+     "lines": [
+      [
+       "hospital_bill",
+       14
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "anesthesia_bill",
+     4
+    ],
+    [
+     "anesthesia_bill",
+     5
+    ],
+    [
+     "anesthesia_bill",
+     6
+    ],
+    [
+     "anesthesia_bill",
+     7
+    ],
+    [
+     "anesthesia_bill",
+     8
+    ],
+    [
+     "anesthesia_bill",
+     9
+    ],
+    [
+     "anesthesia_bill",
+     10
+    ],
+    [
+     "anesthesia_bill",
+     11
+    ],
+    [
+     "anesthesia_bill",
+     13
+    ],
+    [
+     "anesthesia_bill",
+     14
+    ],
+    [
+     "anesthesia_bill",
+     15
+    ],
+    [
+     "anesthesia_record",
+     4
+    ],
+    [
+     "anesthesia_record",
+     5
+    ],
+    [
+     "anesthesia_record",
+     6
+    ],
+    [
+     "anesthesia_record",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     4
+    ],
+    [
+     "good_faith_estimate",
+     5
+    ],
+    [
+     "good_faith_estimate",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     8
+    ],
+    [
+     "good_faith_estimate",
+     9
+    ],
+    [
+     "good_faith_estimate",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "rule": "V02",
+   "at": [
+    "",
+    0
+   ],
+   "what_is_wrong": "The hospital billed at least $400 more than its good faith estimate, so the bill can go to patient-provider dispute resolution.",
+   "amount_usd": 450.0,
+   "also_accepted_usd": [
+    736.0
+   ],
+   "accepted_kinds": [
+    "can_dispute"
+   ],
+   "math": "The charges that remain after the other corrections, less the estimate: 450.00, which is at least 400.00. This problem shares dollars with another one. In the fixed order it removes 450.00. Counted another way it is 736.00.",
+   "evidence_groups": [
+    {
+     "about": "good_faith_estimate.estimate.1.expected_charge",
+     "lines": [
+      [
+       "good_faith_estimate",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.total_charges or hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       18
+      ],
+      [
+       "hospital_bill",
+       19
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "anesthesia_bill",
+     4
+    ],
+    [
+     "anesthesia_bill",
+     5
+    ],
+    [
+     "anesthesia_bill",
+     6
+    ],
+    [
+     "anesthesia_bill",
+     7
+    ],
+    [
+     "anesthesia_bill",
+     8
+    ],
+    [
+     "anesthesia_bill",
+     9
+    ],
+    [
+     "anesthesia_bill",
+     10
+    ],
+    [
+     "anesthesia_bill",
+     11
+    ],
+    [
+     "anesthesia_bill",
+     13
+    ],
+    [
+     "anesthesia_bill",
+     14
+    ],
+    [
+     "anesthesia_bill",
+     15
+    ],
+    [
+     "anesthesia_record",
+     4
+    ],
+    [
+     "anesthesia_record",
+     5
+    ],
+    [
+     "anesthesia_record",
+     6
+    ],
+    [
+     "anesthesia_record",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     4
+    ],
+    [
+     "good_faith_estimate",
+     5
+    ],
+    [
+     "good_faith_estimate",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     8
+    ],
+    [
+     "good_faith_estimate",
+     9
+    ],
+    [
+     "good_faith_estimate",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Two tests of a similar kind that do not include each other",
+   "lines": [
+    [
+     "hospital_bill",
+     12
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 286.0,
+ "total_disputable_usd": 450.0,
+ "sources": [
+  {
+   "supports": "$400 threshold",
+   "citation": "45 CFR 149.620(a)(2)(ii)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A replacement provider is measured against the original estimate unless it gave its own",
+   "citation": "45 CFR 149.620(b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A new estimate is due 1 business day before the service",
+   "citation": "45 CFR 149.610(b)(1)(vii), (b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.610/section-149.610.xml"
+  },
+  {
+   "supports": "Business days leave out weekends and federal holidays",
+   "citation": "5 U.S.C. 6103(a)-(b), dates worked out in medbill_bench/v4/holidays.py",
+   "file": null
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V02",
+  "V19",
+  "V20"
+ ],
+ "reference_values": [
+  {
+   "what": "Anesthesia base units, printed on the bill as a case fact",
+   "table": "anesthesia_base_units",
+   "key": "01480",
+   "value": 3
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 81001|81003",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "09102-99",
+   "value": [
+    1000,
+    956,
+    1503
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "28296",
+   "value": 3342870
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "28296",
+   "value": [
+    804,
+    564,
+    82
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

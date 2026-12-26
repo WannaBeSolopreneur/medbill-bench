@@ -1,0 +1,1061 @@
+{
+ "case_id": "FB4-032",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "JT-65794",
+   "printed": "JT-65794",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 724476,
+   "printed": "July 19, 1984",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1984-07-19"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739955,
+   "printed": "December 5, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-12-05"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "November 2, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mossbrae Surgery Group",
+   "printed": "Mossbrae Surgery Group",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramgarth Mutual Health Plan",
+   "printed": "Bramgarth Mutual Health Plan",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "surgeon_bill",
+   "line": 10,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4367000,
+   "printed": "4,367.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4367000,
+   "printed": "$4,367.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4367000,
+   "printed": "$4,367.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-848504",
+   "printed": "ME-848504",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C1289553",
+   "printed": "C1289553",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739946,
+   "printed": "November 26, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-26"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mossbrae Surgery Group",
+   "printed": "Mossbrae Surgery Group",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery",
+   "printed": "Scheduled surgery",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery, all lines",
+   "printed": "Scheduled surgery, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4367000,
+   "printed": "4,367.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1790000,
+   "printed": "1,790.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1611000,
+   "printed": "1,611.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 179000,
+   "printed": "179.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Fernshaw Medical Center",
+   "printed": "Fernshaw Medical Center",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.place_of_care_network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 179000,
+   "printed": "$179.00",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "consent_form.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "consent_form",
+   "line": 7
+  },
+  {
+   "name": "consent_form.out_of_network_provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mossbrae Surgery Group",
+   "printed": "Mossbrae Surgery Group",
+   "document": "consent_form",
+   "line": 8
+  },
+  {
+   "name": "consent_form.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Fernshaw Medical Center",
+   "printed": "Fernshaw Medical Center",
+   "document": "consent_form",
+   "line": 9
+  },
+  {
+   "name": "consent_form.appointment_made_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "October 17, 2026",
+   "document": "consent_form",
+   "line": 10,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "consent_form.date_and_time_of_surgery",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065488100,
+   "printed": "November 2, 2026 at 7:00 AM",
+   "document": "consent_form",
+   "line": 11,
+   "iso": "2026-11-02T07:00"
+  },
+  {
+   "name": "consent_form.good_faith_estimate_of_the_surgeon_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4367000,
+   "printed": "$4,367.00",
+   "document": "consent_form",
+   "line": 12
+  },
+  {
+   "name": "consent_form.in_network_surgeons_available_at_this_facility",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "consent_form",
+   "line": 13
+  },
+  {
+   "name": "consent_form.notice_received_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065484395,
+   "printed": "October 30, 2026 at 5:15 PM",
+   "document": "consent_form",
+   "line": 16,
+   "iso": "2026-10-30T17:15"
+  },
+  {
+   "name": "consent_form.signed_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065487335,
+   "printed": "November 1, 2026 at 6:15 PM",
+   "document": "consent_form",
+   "line": 17,
+   "iso": "2026-11-01T18:15"
+  },
+  {
+   "name": "consent_form.signature",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "consent_form",
+   "line": 18
+  },
+  {
+   "name": "anesthesia_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WH-39871",
+   "printed": "WH-39871",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "November 2, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "anesthesia_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "anesthesia_bill",
+   "line": 5
+  },
+  {
+   "name": "anesthesia_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramgarth Mutual Health Plan",
+   "printed": "Bramgarth Mutual Health Plan",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.base_units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 5,
+   "printed": "5",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.time_units_billed",
+   "kind": "text",
+   "unit": "text",
+   "value": "9.3",
+   "printed": "9.3",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.price_per_unit",
+   "kind": "money",
+   "unit": "mills",
+   "value": 63000,
+   "printed": "$63.00",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.share_of_full_price_billed",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Yarrowcombe Anesthesia Partners",
+   "printed": "Yarrowcombe Anesthesia Partners",
+   "document": "anesthesia_bill",
+   "line": 10
+  },
+  {
+   "name": "anesthesia_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "anesthesia_bill",
+   "line": 12,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "anesthesia_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01630",
+   "printed": "01630",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for shoulder surgery",
+   "printed": "Anesthesia for shoulder surgery",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1171170,
+   "printed": "1,171.17",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 900900,
+   "printed": "900.90",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 90090,
+   "printed": "90.09",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1171170,
+   "printed": "$1,171.17",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "anesthesia_bill",
+   "line": 14
+  },
+  {
+   "name": "anesthesia_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 90090,
+   "printed": "$90.09",
+   "document": "anesthesia_bill",
+   "line": 15
+  },
+  {
+   "name": "anesthesia_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 90090,
+   "printed": "$90.09",
+   "document": "anesthesia_bill",
+   "line": 16
+  },
+  {
+   "name": "anesthesia_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "anesthesia_record",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_record.anesthesia_start",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065488100,
+   "printed": "November 2, 2026 at 7:00 AM",
+   "document": "anesthesia_record",
+   "line": 5,
+   "iso": "2026-11-02T07:00"
+  },
+  {
+   "name": "anesthesia_record.anesthesia_end",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065488193,
+   "printed": "November 2, 2026 at 8:33 AM",
+   "document": "anesthesia_record",
+   "line": 6,
+   "iso": "2026-11-02T08:33"
+  },
+  {
+   "name": "anesthesia_record.cases_directed_at_the_same_time",
+   "kind": "count",
+   "unit": "whole",
+   "value": 0,
+   "printed": "0",
+   "document": "anesthesia_record",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "TN-49219",
+   "printed": "TN-49219",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "November 2, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739950,
+   "printed": "November 30, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-30"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramgarth Mutual Health Plan",
+   "printed": "Bramgarth Mutual Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18459000,
+   "printed": "18,459.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9044000,
+   "printed": "9,044.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 904400,
+   "printed": "904.40",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 194000,
+   "printed": "194.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 108000,
+   "printed": "108.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10800,
+   "printed": "10.80",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18653000,
+   "printed": "$18,653.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 915200,
+   "printed": "$915.20",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 915200,
+   "printed": "$915.20",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Calliope Abernathy-Cole",
+   "printed": "Calliope Abernathy-Cole",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-848504",
+   "printed": "ME-848504",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C9985552",
+   "printed": "C9985552",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739942,
+   "printed": "November 22, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-22"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Fernshaw Medical Center",
+   "printed": "Fernshaw Medical Center",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "TN-49219",
+   "printed": "TN-49219",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739922,
+   "printed": "11/02/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-11-02"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18653000,
+   "printed": "18,653.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9152000,
+   "printed": "9,152.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 8236800,
+   "printed": "8,236.80",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 915200,
+   "printed": "915.20",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6869000,
+   "printed": "$6,869.00",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 915200,
+   "printed": "$915.20",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial HMO",
+   "printed": "Commercial HMO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 7500000,
+   "printed": "$7,500.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

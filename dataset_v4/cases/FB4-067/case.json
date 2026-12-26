@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-067",
+ "title": "Care under Medicare this fall",
+ "today": "2026-12-17",
+ "patient_note": "I have Medicare Parts A and B. I kept the notices and the records.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Juniperstead Infusion Clinic"
+  },
+  {
+   "id": "drug_log",
+   "title": "Record of medicine given",
+   "from": "Juniperstead Infusion Clinic"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Wrenbourne Medical and Surgical Group"
+  },
+  {
+   "id": "surgery_record",
+   "title": "Surgery summary",
+   "from": "Wrenbourne Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Wrenbourne Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record_2",
+   "title": "Record of the visit",
+   "from": "Wrenbourne Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record_3",
+   "title": "Record of the visit",
+   "from": "Wrenbourne Medical and Surgical Group"
+  }
+ ]
+}

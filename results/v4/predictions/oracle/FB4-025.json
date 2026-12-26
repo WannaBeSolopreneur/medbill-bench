@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-025",
+ "findings": [
+  {
+   "what_is_wrong": "The same service, code 73562 on November 5, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 267.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital and Glimmerhurst Radiology Group both billed the reading of the same test, code 73562. The report shows that Glimmerhurst Radiology Group read it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 34.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 100% discount under the hospital's policy, but the bill shows no assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 3526.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 38.0,
+ "questions": []
+}

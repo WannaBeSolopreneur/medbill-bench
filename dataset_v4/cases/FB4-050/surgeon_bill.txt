@@ -1,0 +1,14 @@
+Ottershaw Surgical Group
+235 Station Road, Ottershaw, ID              Billing 555-0131
+Professional statement, CMS-1500 claim detail
+Patient: Dashiell Albescu                                               Account: LR-61840
+Date of birth: January 28, 1963                                         Date of service: October 19, 2026
+First bill date: November 2, 2026                                       Billed by: Ottershaw Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 02202-00
+ Date                 Code             Service                                                      Units       Charge
+ 10/19/2026           47562            Gallbladder removed through small cuts                           1     1,535.00
+Total charges: $1,535.00
+Your balance: $1,535.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

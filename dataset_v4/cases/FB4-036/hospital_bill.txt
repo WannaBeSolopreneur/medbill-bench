@@ -1,0 +1,21 @@
+Cloverham General Hospital
+391 Mill Street, Cloverham, DE Billing 555-0124
+Hospital outpatient statement, UB-04 claim detail
+Patient: Gwendolyn Zielinski                                             Account: GE-78224
+Date of birth: October 15, 1993                                          First bill date: October 19, 2026
+Date of care: October 10, 2026                                           Bill type: Hospital outpatient
+Billed by: Cloverham General Hospital                                    Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                         Coding rules: Medicare (CMS)
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                            Units    Charge
+ 10/10/2026           99284            Emergency visit, higher level                                         1    1,521.00
+ 10/10/2026           12001-59         Small cut closed with stitches                                        1     489.00
+ 10/10/2026           29515            Short leg splint put on                                               1     335.00
+ 10/10/2026           71250            Chest CT, no dye                                                      1     761.00
+ 10/10/2026           73030            X-ray of the shoulder, full set                                       1     224.00
+ 10/10/2026           83036            Three-month blood sugar test                                          1      97.00
+Total charges: $3,427.00
+Your balance: $3,427.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

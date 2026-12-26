@@ -1,0 +1,16 @@
+Dapplefell Regional Hospital
+514 Foundry Lane, Dapplefell, PA Billing 555-0110
+Inpatient statement, UB-04 claim detail
+Patient: Silvester Zielinski                                            Account: PM-80161
+Date of birth: February 3, 1951                                         Statement date: November 22, 2026
+Admission date: October 15, 2026                                        Discharge date: October 18, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/15/2026           -                Room and nursing care, per day                                       3    6,690.00
+ 10/15/2026           -                Operating room                                                       1   12,290.00
+ 10/15/2026           -                Medicines                                                            1    1,060.00
+Total charges: $20,040.00
+Medicare payment and price reduction: -$20,040.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

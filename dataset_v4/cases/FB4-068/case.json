@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-068",
+ "title": "A corrected claim and a newer visit",
+ "today": "2027-01-09",
+ "patient_note": "The plan changed its mind about my first claim after I had paid. These are all my papers.",
+ "documents": [
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Lindenbourne Employee Health Plan"
+  },
+  {
+   "id": "payment_receipt",
+   "title": "Payment receipt",
+   "from": "Marlmere Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Corrected explanation of benefits - replaces claim R441287-1",
+   "from": "Lindenbourne Employee Health Plan"
+  },
+  {
+   "id": "account_ledger",
+   "title": "Account history",
+   "from": "Marlmere Memorial Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Marlmere Memorial Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Cranestead Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Cranestead Radiology Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Marlmere Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob_3",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Lindenbourne Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Lindenbourne Employee Health Plan"
+  }
+ ]
+}

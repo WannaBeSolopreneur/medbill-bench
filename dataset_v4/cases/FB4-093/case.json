@@ -1,0 +1,38 @@
+{
+ "case_id": "FB4-093",
+ "title": "Screening and other care in one plan year",
+ "today": "2026-12-30",
+ "patient_note": "My plan sent a statement for my screening. I thought it was routine.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Amberhurst Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Driftdale Employee Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Fernbrae Family Practice"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Gablegarth Medical Center"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Driftdale Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Driftdale Employee Health Plan"
+  }
+ ]
+}

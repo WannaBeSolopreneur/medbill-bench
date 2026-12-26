@@ -1,0 +1,22 @@
+Mallowcombe Memorial Hospital
+451 Meadow Road, Mallowcombe, MO Billing 555-0120
+Hospital outpatient statement, UB-04 claim detail
+Patient: Clementine Oyelaran                                            Account: ST-28011
+Date of birth: September 15, 1995                                       Statement date: November 3, 2026
+Date of care: October 9, 2026                                           Bill type: Hospital outpatient
+Billed by: Mallowcombe Memorial Hospital                                Coding rules: Medicare (CMS)
+Insurance: Clovergate Employee Health Plan
+Hospital ownership: Nonprofit, tax-exempt
+ Date             Code            Service                                            Units         Charge    Allowed    Your share
+ 10/09/2026       99285           Emergency visit, highest level                         1        1,441.00   1,095.00      547.50
+ 10/09/2026       85025           Blood cell count with white cell types                 1         103.00      90.00        45.00
+ 10/09/2026       74177           CT of belly and pelvis with dye                        1         791.00     680.00       340.00
+ 10/09/2026       76770           Kidney ultrasound, whole area                          1         426.00     315.00       157.50
+ 10/09/2026       84443           Thyroid blood test                                     1         444.00     377.00       188.50
+ 10/09/2026       85730           Second clotting test                                   1         223.00     165.00        82.50
+Total charges: $3,428.00
+Your coinsurance rate: 50%
+Your share: $1,361.00
+Your balance: $1,361.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

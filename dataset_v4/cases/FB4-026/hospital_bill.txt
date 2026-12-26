@@ -1,0 +1,21 @@
+Fallowgate Memorial Hospital
+835 Station Road, Fallowgate, NV Billing 555-0110
+Hospital outpatient statement, UB-04 claim detail
+Patient: Leocadia Malinowski-Hart                                       Account: KL-68260
+Date of birth: November 6, 1997                                         First bill date: October 15, 2026
+Date of care: October 2, 2026                                           Bill type: Hospital outpatient
+Billed by: Fallowgate Memorial Hospital                                 Insurance: None, self-pay
+Hospital ownership: Proprietary                                         Tax status: For-profit corporation
+Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units    Charge
+ 10/02/2026           99283            Emergency visit, middle level                                         1    621.00
+ 10/02/2026           85610            Clotting time test                                                    1    145.00
+ 10/02/2026           73562            Knee pictures, set of three                                           1    310.00
+ 10/02/2026           93306            Heart ultrasound, full study                                          1   2,618.00
+ 10/02/2026           76770            Kidney ultrasound, whole area                                         1    315.00
+ 10/02/2026           84443            Thyroid blood test                                                    1    352.00
+Total charges: $4,361.00
+Your balance: $4,361.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

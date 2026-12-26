@@ -1,0 +1,16 @@
+Osierhurst Anesthesia Partners
+PO Box 724, Ashlea, FL Billing 555-0165
+Professional statement, CMS-1500 claim detail
+Patient: Rosamund Zielinski                                             Account: BJ-90217
+Date of birth: December 4, 1978                                         Date of service: October 19, 2026
+First bill date: October 30, 2026                                       Care team role: Anesthesia
+Bill type: Professional                                                 Insurance: None, self-pay
+Coding rules: Medicare (CMS)                                            Base units: 3
+Time units billed: 5.8                                                  Price per unit: $82.00
+Share of full price billed: 50%
+Billed by: Osierhurst Anesthesia Partners
+ Date                 Code             Service                                                         Units    Charge
+ 10/19/2026           01480            Anesthesia for foot surgery                                          1   360.80
+Total charges: $360.80
+Your balance: $360.80
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

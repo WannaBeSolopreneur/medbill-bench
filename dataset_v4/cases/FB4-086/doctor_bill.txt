@@ -1,0 +1,14 @@
+Thornstead Radiology Group
+146 Bridge Street, Thornstead, CA               Billing 555-0184
+Professional statement, CMS-1500 claim detail
+Patient: Beatrix Silvestri                                              Account: BL-75509
+Statement date: November 5, 2026                                        Bill type: Professional
+Billed by: Thornstead Radiology Group                                   Insurance: Marlgate Employee Health Plan
+Place of service code: 22                                               Medicare payment locality: 01112-65
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/12/2026       70450-26        Doctor's reading, test 70450                           1        106.00    61.00        18.30
+Total charges: $106.00
+Your coinsurance rate: 30%
+Your share: $18.30
+Your balance: $18.30
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

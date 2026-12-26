@@ -1,0 +1,238 @@
+{
+ "case_id": "FB4-087",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P05",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "plan_summary"
+ ],
+ "patient_should_owe": 175.4,
+ "accepted_balances_usd": [
+  175.4
+ ],
+ "findings": [
+  {
+   "rule": "V19",
+   "at": [
+    "hospital_bill",
+    4
+   ],
+   "what_is_wrong": "Code 81003 was billed next to code 81001 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "amount_usd": 24.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Medicare pays 81001 and denies 81003 on the same day. The patient's part of that line is 24.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.lines.4.code or hospital_bill.lines.4.charge",
+     "lines": [
+      [
+       "hospital_bill",
+       14
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.lines.5.code",
+     "lines": [
+      [
+       "hospital_bill",
+       15
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 24.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V17",
+  "V19"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 81001|81003",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73562",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

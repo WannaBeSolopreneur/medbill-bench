@@ -1,0 +1,54 @@
+{
+ "case_id": "FB4-034",
+ "findings": [
+  {
+   "what_is_wrong": "The same service, code 73110 on October 9, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 290.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital charges a self-pay patient $1,901.00 for code 72148. That is 7.8 times the national Medicare rate of $243.77, so the price can be challenged.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1657.23,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital reported two bills to credit agencies together, 90 days after the first bill for the newer visit. It must wait 120 days from that bill.",
+   "evidence": [
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 4824.0,
+ "questions": []
+}

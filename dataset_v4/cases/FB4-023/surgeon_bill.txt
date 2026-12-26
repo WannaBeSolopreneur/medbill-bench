@@ -1,0 +1,20 @@
+Fernmoor Medical and Surgical Group
+315 Mill Street, Fernmoor, CT               Billing 555-0165
+Professional statement, CMS-1500 claim detail
+Patient: Cressida Schaumburg                                            Account: HA-72130
+Date of birth: July 5, 1951                                             Statement date: November 30, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 13102-00
+Billed by: Fernmoor Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/11/2026       99213           Office visit, low complexity                           1        254.00   100.45        20.09
+ 11/13/2026       11042           Wound cleaning, deeper layer                           1        254.00   141.52        28.30
+ 11/13/2026       97597-59        Wound cleaning, surface                                1        251.00   108.15        21.63
+Total charges: $759.00
+Your coinsurance rate: 20%
+Your share: $70.02
+Your balance: $70.02
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

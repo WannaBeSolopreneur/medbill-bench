@@ -1,0 +1,12 @@
+Hazelcote Employee Health Plan
+PO Box 1351 Member help 555-0152
+Explanation of benefits - this is not a bill
+Patient: Zenobia Rosencrantz                                            Member ID: MA-135918
+Claim number: C7810495                                                  Date processed: November 6, 2026
+Provider: Cinderholt Memorial Hospital                                  Patient account: NW-64109
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/17/2026           Outpatient care, all lines                             3,578.00             1,347.00   1,010.25     336.75
+Counted toward the yearly limit before this claim: $7,825.00
+Your share: $336.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

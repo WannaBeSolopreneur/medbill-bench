@@ -1,0 +1,22 @@
+Quillfell Medical Center
+844 Ridge Road, Quillfell, CO Billing 555-0103
+Hospital outpatient statement, UB-04 claim detail
+Patient: Benedikt Eisenhart                                             Account: PB-15381
+Date of birth: March 14, 1973                                           First bill date: October 27, 2026
+Date of care: October 16, 2026                                          Bill type: Hospital outpatient
+Billed by: Quillfell Medical Center                                     Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                        Medicare payment locality: 04112-01
+Coding rules: Medicare (CMS)
+Hospital ownership: Voluntary non-profit - Church
+ Date                 Code             Service                                                           Units    Charge
+ 10/16/2026           99284            Emergency visit, higher level                                        1    1,240.00
+ 10/16/2026           80053            Blood chemistry group of 14 tests                                    1     106.00
+ 10/16/2026           36415            Blood draw                                                           3     552.00
+ 10/16/2026           71046            Chest pictures, front and side                                       1     329.00
+ 10/16/2026           73610-26         Doctor's reading, test 73610                                         1      19.00
+ 10/16/2026           73610            X-ray of the ankle, full set                                         1     301.00
+Total charges: $2,547.00
+Your balance: $2,547.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

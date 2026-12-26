@@ -1,0 +1,20 @@
+Otterfold Medical Center
+775 Harbor Avenue, Otterfold, ND Billing 555-0194
+Hospital outpatient statement, UB-04 claim detail
+Patient: Nadezhda Bellweather                                           Account: PR-59191
+Date of birth: June 10, 1962                                            Statement date: December 2, 2026
+Date of care: November 4, 2026                                          Bill type: Hospital outpatient
+Billed by: Otterfold Medical Center                                     Coding rules: Medicare (CMS)
+Insurance: Gorsebourne Employee Health Plan
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/04/2026       99283           Emergency visit, middle level                          1        744.00    498.00       49.80
+ 11/04/2026       84484           Heart damage blood test                                4        320.00    188.00       18.80
+ 11/04/2026       71046           Chest pictures, front and side                         1        204.00     95.00         9.50
+ 11/04/2026       73630           X-ray of the foot, full set                            1        342.00    184.00       18.40
+ 11/04/2026       73630-76        X-ray of the foot, full set                            1        342.00    184.00       18.40
+Total charges: $1,952.00
+Your coinsurance rate: 10%
+Your share: $114.90
+Your balance: $114.90
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,14 @@
+Brambourne Surgery Group
+594 Foundry Lane, Brambourne, NE               Billing 555-0182
+Professional statement, CMS-1500 claim detail
+Patient: Tamsin Hoshino-Reed                                            Account: FC-55511
+Date of birth: May 4, 1995                                              Statement date: December 1, 2026
+Date of service: October 29, 2026                                       Bill type: Professional
+Billed by: Brambourne Surgery Group                                     Insurance: Dapplemoor Shared Health Plan
+Place of service code: 22                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                         Units         Charge
+ 10/29/2026           29827            Shoulder scope, tendon repair                                       1       4,485.00
+ 10/29/2026           29805            Shoulder scope, look only                                           1         928.00
+Total charges: $5,413.00
+Your balance: $5,413.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

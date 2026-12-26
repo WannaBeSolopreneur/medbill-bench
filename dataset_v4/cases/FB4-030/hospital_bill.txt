@@ -1,0 +1,15 @@
+Ottermoor Regional Hospital
+155 Harbor Avenue, Ottermoor, TN Billing 555-0198
+Hospital outpatient statement, UB-04 claim detail
+Patient: Emeric Nakashima                                               Account: BM-88207
+Date of service: October 19, 2026                                       Statement date: November 16, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Glimmerdale Shared Health Plan
+ Date             Code            Service                                            Units          Charge    Allowed    Your share
+ 10/19/2026       29881           Operating room and recovery                            1        11,332.00   7,025.00     1,405.00
+ 10/19/2026       85025           Blood cell count with white cell types                 1          257.00     118.00        23.60
+Total charges: $11,589.00
+Your coinsurance rate: 20%
+Your share: $1,428.60
+Your balance: $1,428.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

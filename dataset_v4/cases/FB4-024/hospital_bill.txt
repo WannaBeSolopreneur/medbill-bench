@@ -1,0 +1,15 @@
+Rushcote Regional Hospital
+292 Church Street, Rushcote, AR Billing 555-0136
+Hospital outpatient statement, UB-04 claim detail
+Patient: Dashiell Cavendish                                             Account: HK-14586
+Date of service: October 30, 2026                                       Statement date: November 27, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Hollybrae Mutual Health Plan
+ Date             Code            Service                                            Units          Charge    Allowed    Your share
+ 10/30/2026       28296           Operating room and recovery                            1        13,605.00   5,714.00     1,428.50
+ 10/30/2026       85025           Blood cell count with white cell types                 1           86.00      43.00        10.75
+Total charges: $13,691.00
+Your coinsurance rate: 25%
+Your share: $1,439.25
+Your balance: $1,439.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

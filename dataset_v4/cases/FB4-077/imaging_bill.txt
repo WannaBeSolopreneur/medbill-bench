@@ -1,0 +1,12 @@
+Thornham Breast Imaging Center
+395 Station Road, Thornham, ND              Billing 555-0143
+Professional statement, CMS-1500 claim detail
+Patient: Nadezhda Bellweather                                           Account: NF-32126
+Date of birth: June 10, 1962                                            Statement date: November 21, 2026
+Date of care: October 23, 2026                                          Bill type: Professional
+Insurance: Gorsebourne Employee Health Plan
+ Date                 Code             Service                                                      Units   Charge
+ 10/23/2026           77067            Screening breast X-ray, both sides                              1    252.00
+Total charges: $252.00
+Your balance: $252.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

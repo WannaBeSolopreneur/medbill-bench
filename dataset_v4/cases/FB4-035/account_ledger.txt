@@ -1,0 +1,14 @@
+Yarrowcroft General Hospital
+273 Quarry Road, Yarrowcroft, UT Billing 555-0176
+Account history
+Patient: Xiomara Grimaldi                                               Account: JR-12041
+Date of care: October 2, 2026                                           Printed on: December 7, 2026
+ Posted                   Entry                                                                         Amount
+ 10/02/2026               Total charges, outpatient surgery 49505                                      4,008.00
+ 10/18/2026               Reduction to plan price                                                      -1,608.00
+ 10/18/2026               Plan payment, claim R887858-1                                                -1,424.00
+ 10/25/2026               Patient payment                                                               -976.00
+ 11/16/2026               Additional plan payment, claim R887858-2                                      -463.68
+ 11/26/2026               Refund to patient, check 30229                                                 463.68
+Amount due from patient: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

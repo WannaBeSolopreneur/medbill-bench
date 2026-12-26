@@ -1,0 +1,20 @@
+Gablegarth Medical Center
+649 Station Road, Gablegarth, ND Billing 555-0129
+Hospital outpatient statement, UB-04 claim detail
+Patient: Kaveri Dimitriou                                               Account: WP-49682
+Date of birth: May 3, 1960                                              Statement date: December 4, 2026
+Date of care: November 1, 2026                                          Bill type: Hospital outpatient
+Billed by: Gablegarth Medical Center
+Insurance: Driftdale Employee Health Plan
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/01/2026       99283           Emergency visit, middle level                          1        792.00    332.00       99.60
+ 11/01/2026       85610           Clotting time test                                     1        275.00    170.00       51.00
+ 11/01/2026       85730           Second clotting test                                   1        270.00    143.00       42.90
+ 11/01/2026       71046           Chest pictures, front and side                         1        344.00    216.00       64.80
+ 11/01/2026       72100           Lower back pictures, short set                         1        378.00    245.00       73.50
+Total charges: $2,059.00
+Your coinsurance rate: 30%
+Your share: $331.80
+Your balance: $331.80
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

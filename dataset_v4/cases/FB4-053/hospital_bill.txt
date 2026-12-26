@@ -1,0 +1,19 @@
+Fernlea Community Hospital
+425 Foundry Lane, Fernlea, FL Billing 555-0129
+Hospital outpatient statement, UB-04 claim detail
+Patient: Mateus Marchetti                                               Account: BA-98090
+Date of birth: July 2, 1997                                             First bill date: November 17, 2026
+Date of care: November 2, 2026                                          Bill type: Hospital outpatient
+Billed by: Fernlea Community Hospital                                   Insurance: None, self-pay
+ Date                 Code             Service                                                           Units   Charge
+ 11/02/2026           99284            Emergency visit, higher level                                         1   844.00
+ 11/02/2026           80053            Blood chemistry group of 14 tests                                     1   180.00
+ 11/02/2026           85025            Blood cell count with white cell types                                1    66.00
+ 11/02/2026           83036            Three-month blood sugar test                                          1   169.00
+ 11/02/2026           73610            X-ray of the ankle, full set                                          1   200.00
+ 11/02/2026           73610-76         X-ray of the ankle, full set                                          1   200.00
+Total charges: $1,659.00
+Your balance: $1,659.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

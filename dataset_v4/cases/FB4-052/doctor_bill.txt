@@ -1,0 +1,15 @@
+Sorreldale Infusion Clinic
+74 Quarry Road, Sorreldale, AZ              Billing 555-0169
+Professional statement, CMS-1500 claim detail
+Patient: Alarice Rautenberg                                             Account: GF-83663
+Date of birth: August 12, 1950                                          Statement date: December 13, 2026
+Date of care: November 16, 2026                                         Bill type: Professional
+Billed by: Sorreldale Infusion Clinic                                   Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 03102-00
+ Date                 Code             Service                                                       Units      Charge
+ 11/16/2026           J1745-JZ         Infliximab, billed per 10 mg unit                               50     2,089.00
+ 11/16/2026           96413            Drug drip into a vein, first hour                                1       242.00
+Total charges: $2,331.00
+Medicare payment and price reduction: -$2,006.61
+Your balance: $324.39
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-055",
+ "findings": [
+  {
+   "what_is_wrong": "Code 97597 was billed apart from code 11042 with modifier 59, but the record shows the same body site and the same session.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 19.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 25.94,
+ "questions": []
+}

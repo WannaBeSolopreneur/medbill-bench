@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-058",
+ "findings": [
+  {
+   "what_is_wrong": "Code 76775 was billed next to code 76770 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 235.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Household income falls in the 75% tier of the hospital's policy, but the patient got 40%.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 780.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 557.5,
+ "questions": []
+}

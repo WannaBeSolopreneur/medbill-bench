@@ -1,0 +1,711 @@
+{
+ "case_id": "FB4-079",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-079",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "hospital_bill_2",
+  "medicare_notice",
+  "medicare_notice_2",
+  "surgeon_bill",
+  "surgery_record",
+  "visit_record"
+ ],
+ "patient_should_owe": 6.36,
+ "accepted_balances_usd": [
+  6.36
+ ],
+ "findings": [
+  {
+   "rule": "V10",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "amount_usd": 111.65,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "October 13, 2026 is 2 days before the admission on October 15, 2026. The Part A deductible is already met, so the copay of 111.65 is not owed.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
+     "lines": [
+      [
+       "hospital_bill",
+       6
+      ],
+      [
+       "hospital_bill",
+       9
+      ],
+      [
+       "medicare_notice",
+       9
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from",
+     "lines": [
+      [
+       "hospital_bill_2",
+       6
+      ],
+      [
+       "medicare_notice_2",
+       7
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgery_record",
+     4
+    ],
+    [
+     "surgery_record",
+     5
+    ],
+    [
+     "surgery_record",
+     6
+    ],
+    [
+     "surgery_record",
+     7
+    ],
+    [
+     "surgery_record",
+     8
+    ],
+    [
+     "surgery_record",
+     9
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "rule": "V11",
+   "at": [
+    "surgeon_bill",
+    1
+   ],
+   "what_is_wrong": "The surgeon's practice billed a recovery visit 19 days after major surgery. Visits about the recovery are part of the surgery price for 90 days.",
+   "amount_usd": 12.33,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "November 3, 2026 is day 19 after the surgery. The patient's part of the visit is 12.33.",
+   "evidence_groups": [
+    {
+     "about": "surgery_record.date_of_surgery",
+     "lines": [
+      [
+       "surgery_record",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge",
+     "lines": [
+      [
+       "surgeon_bill",
+       11
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "hospital_bill_2",
+     15
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     9
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice_2",
+     4
+    ],
+    [
+     "medicare_notice_2",
+     5
+    ],
+    [
+     "medicare_notice_2",
+     6
+    ],
+    [
+     "medicare_notice_2",
+     7
+    ],
+    [
+     "medicare_notice_2",
+     8
+    ],
+    [
+     "medicare_notice_2",
+     9
+    ],
+    [
+     "medicare_notice_2",
+     10
+    ],
+    [
+     "medicare_notice_2",
+     11
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgery_record",
+     4
+    ],
+    [
+     "surgery_record",
+     5
+    ],
+    [
+     "surgery_record",
+     6
+    ],
+    [
+     "surgery_record",
+     7
+    ],
+    [
+     "surgery_record",
+     8
+    ],
+    [
+     "surgery_record",
+     9
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A repeated service, marked with the repeat modifier",
+   "lines": [
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 123.98,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Only the admitting hospital, or an entity it wholly owns or operates",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Tests within 3 days before admission are part of the inpatient stay",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Rate and copay of the test",
+   "citation": "CMS October 2026 OPPS Addendum B",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Major surgery includes related visits from the day before to 90 days after. The day of surgery is day 0",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.E",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Follow-up visits about recovery are in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.A",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Unrelated visits are not in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Included visits may not be billed",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.2.A.1",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Global days of the procedure",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.global_days",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V10",
+  "V11",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "Copay in mills",
+   "table": "opps_addendum_b min_unadjusted_copayment",
+   "key": "93306",
+   "value": 111650
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "12502-01",
+   "value": [
+    1018,
+    1041,
+    1193
+   ]
+  },
+  {
+   "what": "Global days",
+   "table": "pfs_rvu global_days",
+   "key": "27447",
+   "value": "090"
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "93306",
+   "value": 558250
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "96372",
+   "value": [
+    17,
+    28,
+    1
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99212",
+   "value": [
+    70,
+    17,
+    6
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "96372",
+   "value": [
+    17,
+    28,
+    1
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99212",
+   "value": [
+    70,
+    102,
+    6
+   ]
+  }
+ ]
+}

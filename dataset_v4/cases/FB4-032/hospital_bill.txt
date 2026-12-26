@@ -1,0 +1,15 @@
+Fernshaw Medical Center
+934 Meadow Road, Fernshaw, MS Billing 555-0157
+Hospital outpatient statement, UB-04 claim detail
+Patient: Calliope Abernathy-Cole                                        Account: TN-49219
+Date of service: November 2, 2026                                       Statement date: November 30, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Bramgarth Mutual Health Plan
+ Date             Code            Service                                            Units          Charge    Allowed    Your share
+ 11/02/2026       29827           Operating room and recovery                            1        18,459.00   9,044.00      904.40
+ 11/02/2026       85025           Blood cell count with white cell types                 1          194.00     108.00        10.80
+Total charges: $18,653.00
+Your coinsurance rate: 10%
+Your share: $915.20
+Your balance: $915.20
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

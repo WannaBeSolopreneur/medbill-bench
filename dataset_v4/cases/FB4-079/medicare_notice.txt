@@ -1,0 +1,12 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your outpatient claims for Part B
+Beneficiary: Silvester Zielinski
+Notice date: November 18, 2026
+Facility: Dapplefell Regional Hospital
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 10/13/2026       Outpatient test (93306)                            1,825.00            558.25          446.60              111.65
+Total you may be billed: $111.65
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

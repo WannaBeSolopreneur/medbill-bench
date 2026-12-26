@@ -1,0 +1,21 @@
+Otterfell Medical and Surgical Group
+796 Meadow Road, Otterfell, MD              Billing 555-0130
+Professional statement, CMS-1500 claim detail
+Patient: Zenobia Balakrishnan                                           Account: KJ-75081
+Date of birth: May 17, 1951                                             Statement date: November 16, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 12302-99
+Billed by: Otterfell Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/26/2026       17000           First early skin spot treated                          1        207.00    67.04        13.41
+ 10/26/2026       17003           Each further skin spot treated, 2 to 14               13        208.00    83.46        16.69
+ 10/31/2026       20610           Needle into a large joint                              1        208.00    69.17        13.83
+ 10/31/2026       20610-76        Needle into a large joint                              1        208.00    69.17        13.83
+Total charges: $831.00
+Your coinsurance rate: 20%
+Your share: $57.76
+Your balance: $57.76
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

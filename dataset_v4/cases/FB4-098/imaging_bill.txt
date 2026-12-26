@@ -1,0 +1,12 @@
+Wrencroft Breast Imaging Center
+260 Foundry Lane, Wrencroft, IL              Billing 555-0134
+Professional statement, CMS-1500 claim detail
+Patient: Philippa Dalgaard                                              Account: CH-12086
+Date of birth: March 1, 1960                                            Statement date: November 15, 2026
+Date of care: October 17, 2026                                          Bill type: Professional
+Insurance: Hazelfell Mutual Health Plan
+ Date                 Code             Service                                                      Units   Charge
+ 10/17/2026           77067            Screening breast X-ray, both sides                              1    246.00
+Total charges: $246.00
+Your balance: $246.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

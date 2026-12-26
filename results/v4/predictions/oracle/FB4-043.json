@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-043",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Two scopes of the same family were done on one day and both were charged at the full price. The second is payable only for what it adds to the base scope.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 21.02,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 982.97,
+ "questions": []
+}

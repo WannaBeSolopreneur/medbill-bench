@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-070",
+ "title": "Doctor visits under Medicare",
+ "today": "2027-01-04",
+ "patient_note": "I have Medicare Part B. Please check this bill against my records.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Bramrigg Medical Associates"
+  },
+  {
+   "id": "surgery_record",
+   "title": "Surgery summary",
+   "from": "Bramrigg Medical Associates"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Bramrigg Medical Associates"
+  },
+  {
+   "id": "visit_record_2",
+   "title": "Record of the visit",
+   "from": "Bramrigg Medical Associates"
+  }
+ ]
+}

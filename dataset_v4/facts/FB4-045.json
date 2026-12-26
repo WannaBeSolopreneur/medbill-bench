@@ -1,0 +1,226 @@
+{
+ "case_id": "FB4-045",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Northrup",
+   "printed": "Marguerite Northrup",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "MN-39424",
+   "printed": "MN-39424",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 707336,
+   "printed": "August 15, 1937",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1937-08-15"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Eldercote Medical Associates",
+   "printed": "Eldercote Medical Associates",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "12302-01",
+   "printed": "12302-01",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "10/21/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99214",
+   "printed": "99214",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, middle complexity",
+   "printed": "Office visit, middle complexity",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 349000,
+   "printed": "349.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 142620,
+   "printed": "142.62",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 28520,
+   "printed": "28.52",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 349000,
+   "printed": "$349.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 28520,
+   "printed": "$28.52",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 28520,
+   "printed": "$28.52",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Northrup",
+   "printed": "Marguerite Northrup",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  }
+ ]
+}

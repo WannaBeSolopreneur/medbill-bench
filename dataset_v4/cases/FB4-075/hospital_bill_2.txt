@@ -1,0 +1,14 @@
+Osierbrae Imaging Hospital
+687 Station Road, Osierbrae, PR Billing 555-0102
+Hospital outpatient statement, UB-04 claim detail
+Patient: Amabel Haverford                                               Account: KP-14363
+Date of birth: December 22, 1974                                        Statement date: November 23, 2026
+Date of care: November 1, 2026                                          Bill type: Hospital outpatient
+Insurance: Bramstead Employee Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 11/01/2026           73221            MRI of an arm joint, no dye                                          1    1,947.00
+Total charges: $1,947.00
+Reduction to plan price: -$997.00
+Plan payment: $0.00
+Your balance: $950.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

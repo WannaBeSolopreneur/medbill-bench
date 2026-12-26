@@ -1,0 +1,12 @@
+Fernhurst Radiology Group
+539 Garden Avenue, Fernhurst, VA               Billing 555-0197
+Professional statement, CMS-1500 claim detail
+Patient: Alarice Lindholm-Ayer                                          Account: JG-79694
+Statement date: November 7, 2026                                        Bill type: Professional
+Billed by: Fernhurst Radiology Group                                    Insurance: None, self-pay
+Place of service code: 22                                               Medicare payment locality: 11302-00
+ Date                 Code             Service                                                      Units     Charge
+ 10/15/2026           73562-26         Doctor's reading, test 73562                                     1     22.00
+Total charges: $22.00
+Your balance: $22.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,13 @@
+Fernthwaite Shared Health Plan
+PO Box 592 Member help 555-0132
+Explanation of benefits - this is not a bill
+Patient: Yevgenia Boateng                                               Member ID: MA-583240
+Claim number: C5957700                                                  Date processed: December 10, 2026
+Provider: Fallowstead Surgery Group                                     Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 11/16/2026           Scheduled surgery, all lines                           1,734.00              537.00     402.75     134.25
+Place of care: Fallowbrae Medical Center
+Place of care network status: In network
+Your in-network share: $134.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

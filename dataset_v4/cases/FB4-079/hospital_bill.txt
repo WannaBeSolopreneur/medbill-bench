@@ -1,0 +1,13 @@
+Dapplefell Regional Hospital
+514 Foundry Lane, Dapplefell, PA Billing 555-0110
+Hospital outpatient statement, UB-04 claim detail
+Patient: Silvester Zielinski                                            Account: CM-31287
+Date of birth: February 3, 1951                                         Statement date: November 22, 2026
+Date of care: October 13, 2026                                          Bill type: Hospital outpatient
+Insurance: Medicare Parts A and B
+ Date                 Code             Service                                                           Units    Charge
+ 10/13/2026           93306            Heart ultrasound, full study                                         1    1,825.00
+Total charges: $1,825.00
+Medicare payment and price reduction: -$1,713.35
+Your balance: $111.65
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

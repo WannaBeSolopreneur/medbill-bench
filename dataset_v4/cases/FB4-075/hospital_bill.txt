@@ -1,0 +1,18 @@
+Glimmerbeck Regional Hospital
+793 Harbor Avenue, Glimmerbeck, PR Billing 555-0166
+Emergency department statement, UB-04 claim detail
+Patient: Amabel Haverford                                               Account: DJ-24381
+Date of birth: December 22, 1974                                        Statement date: November 4, 2026
+Date of care: October 5, 2026                                           Bill type: Hospital outpatient
+Billed by: Glimmerbeck Regional Hospital
+Insurance: Bramstead Employee Health Plan
+ Date                 Code             Service                                                           Units   Charge
+ 10/05/2026           99283            Emergency visit, middle level                                        1    981.00
+ 10/05/2026           73630            X-ray of the foot, full set                                          1    354.00
+ 10/05/2026           85025            Blood cell count with white cell types                               1    145.00
+Total charges: $1,480.00
+Reduction to plan price: -$222.00
+Plan payment: $0.00
+Patient payment: -$325.00
+Your balance: $933.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

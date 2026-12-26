@@ -1,0 +1,38 @@
+{
+ "case_id": "FB4-047",
+ "title": "Planned surgery without insurance",
+ "today": "2026-12-17",
+ "patient_note": "I do not have insurance. I had a planned operation and got three bills. I also kept the estimate.",
+ "documents": [
+  {
+   "id": "good_faith_estimate",
+   "title": "Good faith estimate for scheduled care",
+   "from": "Larchcroft Memorial Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Larchcroft Memorial Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Larchcroft Memorial Hospital"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Glimmerbourne Surgical Group"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Ravenmere Anesthesia Partners"
+  },
+  {
+   "id": "anesthesia_record",
+   "title": "Anesthesia record",
+   "from": "Ravenmere Anesthesia Partners"
+  }
+ ]
+}

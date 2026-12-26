@@ -1,0 +1,75 @@
+{
+ "case_id": "FB4-074",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital and Hazelstead Radiology Group both billed the reading of the same test, code 71046. The report shows that Hazelstead Radiology Group read it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 21.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "This was emergency care at an out-of-network hospital. The hospital may not bill more than the patient's in-network share of $762.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    }
+   ],
+   "amount_usd": 2705.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 208.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The plan did not count the $762.00 paid for out-of-network emergency care toward the in-network deductible, so the later claim cost too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 46.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 683.5,
+ "questions": []
+}

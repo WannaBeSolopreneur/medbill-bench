@@ -1,0 +1,96 @@
+{
+ "case_id": "FB4-085",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P05",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "plan_summary"
+ ],
+ "patient_should_owe": 199.4,
+ "accepted_balances_usd": [
+  199.4
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Two tests of a similar kind that do not include each other",
+   "lines": [
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  },
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V17",
+  "V19"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 81001|81003",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73562",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

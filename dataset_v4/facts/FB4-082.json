@@ -1,0 +1,778 @@
+{
+ "case_id": "FB4-082",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Jacinta Villaverde",
+   "printed": "Jacinta Villaverde",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "JM-50472",
+   "printed": "JM-50472",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 710055,
+   "printed": "January 24, 1945",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1945-01-24"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739956,
+   "printed": "December 6, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-12-06"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "05302-01",
+   "printed": "05302-01",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Ambercote Medical and Surgical Group",
+   "printed": "Ambercote Medical and Surgical Group",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739930,
+   "printed": "11/10/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-11-10"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "45385",
+   "printed": "45385",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Colon scope, growth removed with a loop",
+   "printed": "Colon scope, growth removed with a loop",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1393000,
+   "printed": "1,393.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 220730,
+   "printed": "220.73",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 44150,
+   "printed": "44.15",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739930,
+   "printed": "11/10/2026",
+   "document": "doctor_bill",
+   "line": 12,
+   "iso": "2026-11-10"
+  },
+  {
+   "name": "doctor_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "45381",
+   "printed": "45381",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Colon scope, injection under the lining",
+   "printed": "Colon scope, injection under the lining",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 965000,
+   "printed": "965.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12880,
+   "printed": "12.88",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2580,
+   "printed": "2.58",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "doctor_bill",
+   "line": 13,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "doctor_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 337000,
+   "printed": "337.00",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 54890,
+   "printed": "54.89",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10980,
+   "printed": "10.98",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "doctor_bill",
+   "line": 14,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "doctor_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 231000,
+   "printed": "231.00",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 30860,
+   "printed": "30.86",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6170,
+   "printed": "6.17",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739937,
+   "printed": "11/17/2026",
+   "document": "doctor_bill",
+   "line": 15,
+   "iso": "2026-11-17"
+  },
+  {
+   "name": "doctor_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17000",
+   "printed": "17000",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "First early skin spot treated",
+   "printed": "First early skin spot treated",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 189000,
+   "printed": "189.00",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 46520,
+   "printed": "46.52",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "9.30",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739937,
+   "printed": "11/17/2026",
+   "document": "doctor_bill",
+   "line": 16,
+   "iso": "2026-11-17"
+  },
+  {
+   "name": "doctor_bill.lines.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Each further skin spot treated, 2 to 14",
+   "printed": "Each further skin spot treated, 2 to 14",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 156000,
+   "printed": "156.00",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 21450,
+   "printed": "21.45",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4290,
+   "printed": "4.29",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3271000,
+   "printed": "$3,271.00",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 77470,
+   "printed": "$77.47",
+   "document": "doctor_bill",
+   "line": 19
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 77470,
+   "printed": "$77.47",
+   "document": "doctor_bill",
+   "line": 20
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Jacinta Villaverde",
+   "printed": "Jacinta Villaverde",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739930,
+   "printed": "November 10, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-10"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739930,
+   "printed": "11/10/2026",
+   "document": "visit_record",
+   "line": 8,
+   "iso": "2026-11-10"
+  },
+  {
+   "name": "visit_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "45385",
+   "printed": "45385",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right colon",
+   "printed": "Right colon",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739930,
+   "printed": "11/10/2026",
+   "document": "visit_record",
+   "line": 9,
+   "iso": "2026-11-10"
+  },
+  {
+   "name": "visit_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "45381",
+   "printed": "45381",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left colon",
+   "printed": "Left colon",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Jacinta Villaverde",
+   "printed": "Jacinta Villaverde",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_2",
+   "line": 6
+  },
+  {
+   "name": "visit_record_2.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "visit_record_2",
+   "line": 8,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record_2.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left heel",
+   "printed": "Left heel",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "visit_record_2",
+   "line": 9,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "visit_record_2.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right shin",
+   "printed": "Right shin",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Jacinta Villaverde",
+   "printed": "Jacinta Villaverde",
+   "document": "visit_record_3",
+   "line": 4
+  },
+  {
+   "name": "visit_record_3.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739937,
+   "printed": "November 17, 2026",
+   "document": "visit_record_3",
+   "line": 5,
+   "iso": "2026-11-17"
+  },
+  {
+   "name": "visit_record_3.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_3",
+   "line": 6
+  },
+  {
+   "name": "visit_record_3.units_record.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739937,
+   "printed": "11/17/2026",
+   "document": "visit_record_3",
+   "line": 8,
+   "iso": "2026-11-17"
+  },
+  {
+   "name": "visit_record_3.units_record.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "visit_record_3",
+   "line": 8
+  },
+  {
+   "name": "visit_record_3.units_record.1.units_documented",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "visit_record_3",
+   "line": 8
+  }
+ ]
+}

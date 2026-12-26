@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-041",
+ "title": "Hospital visit without insurance",
+ "today": "2027-01-04",
+ "patient_note": "I do not have insurance. These are the papers I have from my hospital visit.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Hollycroft Community Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Hollycroft Community Hospital"
+  },
+  {
+   "id": "aid_application",
+   "title": "Financial assistance application",
+   "from": "Hollycroft Community Hospital"
+  },
+  {
+   "id": "aid_policy",
+   "title": "Financial assistance policy",
+   "from": "Hollycroft Community Hospital"
+  }
+ ]
+}

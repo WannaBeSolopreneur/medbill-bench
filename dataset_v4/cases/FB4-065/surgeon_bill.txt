@@ -1,0 +1,21 @@
+Sorrelcote Medical and Surgical Group
+842 Orchard Lane, Sorrelcote, IA               Billing 555-0196
+Professional statement, CMS-1500 claim detail
+Patient: Valentina Abernathy-Cole                                       Account: NW-23004
+Date of birth: June 8, 1945                                             Statement date: November 23, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 22                                               Medicare payment locality: 05102-00
+Billed by: Sorrelcote Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/30/2026       43251           Upper scope, growth removed with a loop                1        858.00   161.16        32.23
+ 10/30/2026       43239-59        Upper scope, tissue sample                             1        912.00   115.02        23.00
+ 11/03/2026       11042           Wound cleaning, deeper layer                           1        283.00    51.57        10.31
+ 11/03/2026       97597-59        Wound cleaning, surface                                1        161.00    29.69         5.94
+Total charges: $2,214.00
+Your coinsurance rate: 20%
+Your share: $71.48
+Your balance: $71.48
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

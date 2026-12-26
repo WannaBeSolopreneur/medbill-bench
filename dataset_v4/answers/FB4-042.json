@@ -1,0 +1,219 @@
+{
+ "case_id": "FB4-042",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P10",
+ "variant": "clean",
+ "documents": [
+  "doctor_bill",
+  "surgery_record",
+  "visit_record",
+  "visit_record_2"
+ ],
+ "patient_should_owe": 82.85,
+ "accepted_balances_usd": [
+  82.85
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A recovery visit on day 91, one day after the surgery package ends",
+   "lines": [
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "doctor_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "about": "A repeated service, marked with the repeat modifier",
+   "lines": [
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "doctor_bill",
+     15
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Major surgery includes related visits from the day before to 90 days after. The day of surgery is day 0",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.E",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Follow-up visits about recovery are in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.A",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Unrelated visits are not in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Included visits may not be billed",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.2.A.1",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Global days of the procedure",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.global_days",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V11",
+  "V20",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "14112-03",
+   "value": [
+    1000,
+    991,
+    631
+   ]
+  },
+  {
+   "what": "Global days",
+   "table": "pfs_rvu global_days",
+   "key": "47562",
+   "value": "090"
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "17000",
+   "value": [
+    59,
+    78,
+    6
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "17003",
+   "value": [
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "20610",
+   "value": [
+    77,
+    29,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    47,
+    14
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "17000",
+   "value": [
+    59,
+    134,
+    6
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "17003",
+   "value": [
+    4,
+    15,
+    0
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "20610",
+   "value": [
+    77,
+    116,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    200,
+    14
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "practitioner 17003",
+   "value": 13
+  }
+ ]
+}

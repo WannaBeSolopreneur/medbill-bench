@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-037",
+ "title": "Emergency visit and a later scan",
+ "today": "2026-12-22",
+ "patient_note": "I was taken to the nearest emergency room. These are the papers I got afterwards.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Emergency department statement, UB-04 claim detail",
+   "from": "Quillbeck Memorial Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Heroncroft Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Heroncroft Radiology Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Quillbeck Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Sorrelwick Mutual Health Plan"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Heroncroft Imaging Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Sorrelwick Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Sorrelwick Mutual Health Plan"
+  }
+ ]
+}

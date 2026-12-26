@@ -1,0 +1,14 @@
+Larchmere Mutual Health Plan
+PO Box 2411 Member help 555-0153
+Explanation of benefits - this is not a bill
+Patient: Indira Eisenhart                                               Member ID: MD-720402
+Claim number: C2547591                                                  Date processed: November 9, 2026
+Provider: Cranemere Regional Hospital                                   Patient account: AB-10083
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/20/2026           Emergency, all lines                                   1,394.00              238.00       0.00     238.00
+Applied to deductible: $238.00
+Coinsurance: $0.00
+Your in-network share: $238.00
+Your share: $238.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

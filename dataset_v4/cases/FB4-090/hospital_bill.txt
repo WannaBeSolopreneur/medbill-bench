@@ -1,0 +1,20 @@
+Heronbrae Memorial Hospital
+333 Harbor Avenue, Heronbrae, KY Billing 555-0110
+Hospital outpatient statement, UB-04 claim detail
+Patient: Xiomara Vandersteen                                            Account: WM-36489
+Date of birth: April 15, 2002                                           Statement date: December 29, 2026
+Date of care: December 1, 2026                                          Bill type: Hospital outpatient
+Billed by: Heronbrae Memorial Hospital                                  Insurance: Thorngarth Family Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 12/01/2026       99284           Emergency visit, higher level                          1        1,342.00    724.00       72.40
+ 12/01/2026       70450           Head CT, no dye                                        1         412.00     181.00       18.10
+ 12/01/2026       71046           Chest pictures, front and side                         1         284.00     181.00       18.10
+ 12/01/2026       70450-26        Doctor's reading, test 70450                           1         141.00      84.00         8.40
+ 12/01/2026       70450-76        Head CT, no dye                                        1         412.00     181.00       18.10
+ 12/01/2026       83036           Three-month blood sugar test                           1         113.00      49.00         4.90
+Total charges: $2,704.00
+Your coinsurance rate: 10%
+Your share: $140.00
+Your balance: $140.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

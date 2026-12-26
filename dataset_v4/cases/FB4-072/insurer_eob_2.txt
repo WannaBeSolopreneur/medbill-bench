@@ -1,0 +1,12 @@
+Fernthwaite Shared Health Plan
+PO Box 592 Member help 555-0132
+Explanation of benefits - this is not a bill
+Patient: Yevgenia Boateng                                               Member ID: MA-583240
+Claim number: C1351277                                                  Date processed: December 6, 2026
+Provider: Fallowbrae Medical Center                                     Patient account: MB-91956
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 11/16/2026           Outpatient care, all lines                             7,859.00             4,771.00   3,578.25    1,192.75
+Counted toward the yearly limit before this claim: $7,487.00
+Your share: $1,192.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

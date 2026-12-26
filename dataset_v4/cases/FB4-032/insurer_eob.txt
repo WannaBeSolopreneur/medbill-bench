@@ -1,0 +1,13 @@
+Bramgarth Mutual Health Plan
+PO Box 1801 Member help 555-0178
+Explanation of benefits - this is not a bill
+Patient: Calliope Abernathy-Cole                                        Member ID: ME-848504
+Claim number: C1289553                                                  Date processed: November 26, 2026
+Provider: Mossbrae Surgery Group                                        Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 11/02/2026           Scheduled surgery, all lines                           4,367.00             1,790.00   1,611.00     179.00
+Place of care: Fernshaw Medical Center
+Place of care network status: In network
+Your in-network share: $179.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,804 @@
+{
+ "case_id": "FB4-060",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Benedikt Thistlewood",
+   "printed": "Benedikt Thistlewood",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BS-38375",
+   "printed": "BS-38375",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 730704,
+   "printed": "August 7, 2001",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2001-08-07"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "October 17, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollywold Memorial Hospital",
+   "printed": "Hollywold Memorial Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorrelcombe Mutual Health Plan",
+   "printed": "Sorrelcombe Mutual Health Plan",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1048000,
+   "printed": "1,048.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85610",
+   "printed": "85610",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Clotting time test",
+   "printed": "Clotting time test",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 280000,
+   "printed": "280.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046-26",
+   "printed": "71046-26",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 71046",
+   "printed": "Doctor's reading, test 71046",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 25000,
+   "printed": "25.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562",
+   "printed": "73562",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee pictures, set of three",
+   "printed": "Knee pictures, set of three",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 270000,
+   "printed": "270.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 238000,
+   "printed": "238.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "hospital_bill.items.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 166000,
+   "printed": "166.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2027000,
+   "printed": "$2,027.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.reduction_to_plan_price",
+   "kind": "money",
+   "unit": "mills",
+   "value": -994000,
+   "printed": "-$994.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -585900,
+   "printed": "-$585.90",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 447100,
+   "printed": "$447.10",
+   "document": "hospital_bill",
+   "line": 19
+  },
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Benedikt Thistlewood",
+   "printed": "Benedikt Thistlewood",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "AL-28010",
+   "printed": "AL-28010",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 5
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Barrowstead Radiology Group",
+   "printed": "Barrowstead Radiology Group",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "14212-99",
+   "printed": "14212-99",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorrelcombe Mutual Health Plan",
+   "printed": "Sorrelcombe Mutual Health Plan",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "doctor_bill",
+   "line": 10,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "doctor_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562-26",
+   "printed": "73562-26",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Doctor's reading, test 73562",
+   "printed": "Doctor's reading, test 73562",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27000,
+   "printed": "27.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27000,
+   "printed": "$27.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27000,
+   "printed": "$27.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "reading_report.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Benedikt Thistlewood",
+   "printed": "Benedikt Thistlewood",
+   "document": "reading_report",
+   "line": 4
+  },
+  {
+   "name": "reading_report.test_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "October 17, 2026",
+   "document": "reading_report",
+   "line": 5,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "reading_report.test_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73562",
+   "printed": "73562",
+   "document": "reading_report",
+   "line": 6
+  },
+  {
+   "name": "reading_report.report_signed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739907,
+   "printed": "October 18, 2026",
+   "document": "reading_report",
+   "line": 7,
+   "iso": "2026-10-18"
+  },
+  {
+   "name": "reading_report.read_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Barrowstead Radiology Group",
+   "printed": "Barrowstead Radiology Group",
+   "document": "reading_report",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Benedikt Thistlewood",
+   "printed": "Benedikt Thistlewood",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "ME-528223",
+   "printed": "ME-528223",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C1294212",
+   "printed": "C1294212",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739926,
+   "printed": "November 6, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-06"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollywold Memorial Hospital",
+   "printed": "Hollywold Memorial Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BS-38375",
+   "printed": "BS-38375",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency",
+   "printed": "Emergency",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency, all lines",
+   "printed": "Emergency, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2027000,
+   "printed": "2,027.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1033000,
+   "printed": "1,033.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 585900,
+   "printed": "585.90",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 447100,
+   "printed": "447.10",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 196000,
+   "printed": "$196.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.coinsurance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 251100,
+   "printed": "$251.10",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3714900,
+   "printed": "$3,714.90",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 447100,
+   "printed": "$447.10",
+   "document": "insurer_eob",
+   "line": 13
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 447100,
+   "printed": "$447.10",
+   "document": "insurer_eob",
+   "line": 14
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial PPO",
+   "printed": "Commercial PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 30000,
+   "printed": "30%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2000000,
+   "printed": "$2,000.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4250000,
+   "printed": "$4,250.00",
+   "document": "plan_summary",
+   "line": 8
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 9
+  }
+ ]
+}

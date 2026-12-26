@@ -1,0 +1,20 @@
+Cranemere Regional Hospital
+766 Church Street, Cranemere, NM Billing 555-0116
+Emergency department statement, UB-04 claim detail
+Patient: Indira Eisenhart                                               Account: AB-10083
+Date of birth: November 19, 1996                                        Statement date: November 19, 2026
+Date of care: October 20, 2026                                          Bill type: Hospital outpatient
+Billed by: Cranemere Regional Hospital                                  Insurance: Larchmere Mutual Health Plan
+Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units    Charge
+ 10/20/2026           99283            Emergency visit, middle level                                        1     588.00
+ 10/20/2026           84484            Heart damage blood test                                              1     122.00
+ 10/20/2026           83036            Three-month blood sugar test                                         1      79.00
+ 10/20/2026           85025            Blood cell count with white cell types                               1     173.00
+ 10/20/2026           73110            X-ray of the wrist, full set                                         1     362.00
+ 10/20/2026           85027            Blood cell count                                                     1      70.00
+Total charges: $1,394.00
+Reduction to plan price: $0.00
+Plan payment: $0.00
+Your balance: $1,394.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

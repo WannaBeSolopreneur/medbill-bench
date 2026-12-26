@@ -1,0 +1,14 @@
+Heathergarth Family Health Plan
+PO Box 8766 Member help 555-0108
+Explanation of benefits - this is not a bill
+Patient: Saoirse Goossens                                               Member ID: MD-501025
+Claim number: C3008874                                                  Date processed: October 22, 2026
+Provider: Copperfell Memorial Hospital                                  Patient account: AM-17755
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/02/2026           Emergency, all lines                                   3,395.00              882.00       0.00     882.00
+Applied to deductible: $882.00
+Coinsurance: $0.00
+Your in-network share: $882.00
+Your share: $882.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,14 @@
+Osierlea Surgery Group
+332 Orchard Lane, Osierlea, AR              Billing 555-0148
+Professional statement, CMS-1500 claim detail
+Patient: Dashiell Cavendish                                             Account: LK-18561
+Date of birth: September 30, 1994                                       Statement date: December 2, 2026
+Date of service: October 30, 2026                                       Bill type: Professional
+Billed by: Osierlea Surgery Group                                       Insurance: Hollybrae Mutual Health Plan
+Place of service code: 22                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                         Units        Charge
+ 10/30/2026           28296            Bunion repair                                                       1      2,466.00
+ 10/30/2026           28285-59         Bent small toe straightened                                         1        765.00
+Total charges: $3,231.00
+Your balance: $3,231.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

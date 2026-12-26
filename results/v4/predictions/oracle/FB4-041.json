@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-041",
+ "findings": [
+  {
+   "what_is_wrong": "The same service, code 73610 on October 26, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 363.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 60% discount under the hospital's policy, but the bill shows no assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 2086.56,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 937.44,
+ "questions": []
+}

@@ -1,0 +1,20 @@
+Hollycroft Community Hospital
+208 Harbor Avenue, Hollycroft, AL Billing 555-0159
+Hospital outpatient statement, UB-04 claim detail
+Patient: Genevieve Pemberton                                            Account: DG-81558
+Date of birth: November 23, 1996                                        First bill date: November 6, 2026
+Date of care: October 26, 2026                                          Bill type: Hospital outpatient
+Billed by: Hollycroft Community Hospital                                Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                        Coding rules: Medicare (CMS)
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units    Charge
+ 10/26/2026           99284            Emergency visit, higher level                                        1    1,389.00
+ 10/26/2026           73610            X-ray of the ankle, full set                                         1     363.00
+ 10/26/2026           84484            Heart damage blood test                                              4     944.00
+ 10/26/2026           73610            X-ray of the ankle, full set                                         1     363.00
+ 10/26/2026           71046            Chest pictures, front and side                                       1     328.00
+Total charges: $3,387.00
+Your balance: $3,387.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

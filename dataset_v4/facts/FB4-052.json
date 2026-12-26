@@ -1,0 +1,971 @@
+{
+ "case_id": "FB4-052",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "GF-83663",
+   "printed": "GF-83663",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712081,
+   "printed": "August 12, 1950",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1950-08-12"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739963,
+   "printed": "December 13, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-12-13"
+  },
+  {
+   "name": "doctor_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "doctor_bill",
+   "line": 6,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorreldale Infusion Clinic",
+   "printed": "Sorreldale Infusion Clinic",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "03102-00",
+   "printed": "03102-00",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "11/16/2026",
+   "document": "doctor_bill",
+   "line": 10,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "doctor_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "J1745-JZ",
+   "printed": "J1745-JZ",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Infliximab, billed per 10 mg unit",
+   "printed": "Infliximab, billed per 10 mg unit",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 50,
+   "printed": "50",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2089000,
+   "printed": "2,089.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "11/16/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "doctor_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "96413",
+   "printed": "96413",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Drug drip into a vein, first hour",
+   "printed": "Drug drip into a vein, first hour",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 242000,
+   "printed": "242.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2331000,
+   "printed": "$2,331.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.medicare_payment_and_price_reduction",
+   "kind": "money",
+   "unit": "mills",
+   "value": -2006610,
+   "printed": "-$2,006.61",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 324390,
+   "printed": "$324.39",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "drug_log.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "drug_log",
+   "line": 4
+  },
+  {
+   "name": "drug_log.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "drug_log",
+   "line": 5,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "drug_log.drugs.1.given_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "11/16/2026",
+   "document": "drug_log",
+   "line": 7,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "drug_log.drugs.1.drug",
+   "kind": "text",
+   "unit": "text",
+   "value": "Infliximab",
+   "printed": "Infliximab",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.ndc_on_package",
+   "kind": "text",
+   "unit": "text",
+   "value": "57894-0030-01",
+   "printed": "57894-0030-01",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.packages_used",
+   "kind": "count",
+   "unit": "whole",
+   "value": 4,
+   "printed": "4",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.amount_discarded",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.beneficiary",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "medicare_notice",
+   "line": 4
+  },
+  {
+   "name": "medicare_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739958,
+   "printed": "December 8, 2026",
+   "document": "medicare_notice",
+   "line": 5,
+   "iso": "2026-12-08"
+  },
+  {
+   "name": "medicare_notice.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorreldale Infusion Clinic",
+   "printed": "Sorreldale Infusion Clinic",
+   "document": "medicare_notice",
+   "line": 6
+  },
+  {
+   "name": "medicare_notice.provider_accepts_medicare_prices",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "medicare_notice",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "medicare_notice",
+   "line": 8
+  },
+  {
+   "name": "medicare_notice.medicare.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "11/16/2026",
+   "document": "medicare_notice",
+   "line": 10,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "medicare_notice.medicare.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "J1745, 50 units",
+   "printed": "J1745, 50 units",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2089000,
+   "printed": "2,089.00",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1492800,
+   "printed": "1,492.80",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1194240,
+   "printed": "1,194.24",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 298560,
+   "printed": "298.56",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "11/16/2026",
+   "document": "medicare_notice",
+   "line": 11,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "medicare_notice.medicare.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "96413, 1 unit",
+   "printed": "96413, 1 unit",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 242000,
+   "printed": "242.00",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 129160,
+   "printed": "129.16",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 103330,
+   "printed": "103.33",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 25830,
+   "printed": "25.83",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.total_you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 324390,
+   "printed": "$324.39",
+   "document": "medicare_notice",
+   "line": 12
+  },
+  {
+   "name": "medicare_notice.other_insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "medicare_notice",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "AC-74026",
+   "printed": "AC-74026",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712081,
+   "printed": "August 12, 1950",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1950-08-12"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739970,
+   "printed": "December 20, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-12-20"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "03102-00",
+   "printed": "03102-00",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Ottermere Medical and Surgical Group",
+   "printed": "Ottermere Medical and Surgical Group",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "11/23/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "surgeon_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99212-24",
+   "printed": "99212-24",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, lower level",
+   "printed": "Office visit, lower level",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 118000,
+   "printed": "118.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 58110,
+   "printed": "58.11",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 11620,
+   "printed": "11.62",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "11/27/2026",
+   "document": "surgeon_bill",
+   "line": 12,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "surgeon_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 357000,
+   "printed": "357.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 129010,
+   "printed": "129.01",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 25800,
+   "printed": "25.80",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "11/27/2026",
+   "document": "surgeon_bill",
+   "line": 13,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "surgeon_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 178000,
+   "printed": "178.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 98980,
+   "printed": "98.98",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 19800,
+   "printed": "19.80",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 653000,
+   "printed": "$653.00",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 57220,
+   "printed": "$57.22",
+   "document": "surgeon_bill",
+   "line": 16
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 57220,
+   "printed": "$57.22",
+   "document": "surgeon_bill",
+   "line": 17
+  },
+  {
+   "name": "surgery_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "surgery_record",
+   "line": 4
+  },
+  {
+   "name": "surgery_record.procedure",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee replacement",
+   "printed": "Knee replacement",
+   "document": "surgery_record",
+   "line": 5
+  },
+  {
+   "name": "surgery_record.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "27447",
+   "printed": "27447",
+   "document": "surgery_record",
+   "line": 6
+  },
+  {
+   "name": "surgery_record.date_of_surgery",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "October 15, 2026",
+   "document": "surgery_record",
+   "line": 7,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "surgery_record.practice",
+   "kind": "text",
+   "unit": "text",
+   "value": "Ottermere Medical and Surgical Group",
+   "printed": "Ottermere Medical and Surgical Group",
+   "document": "surgery_record",
+   "line": 8
+  },
+  {
+   "name": "surgery_record.aftercare_given_to_another_practice",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "surgery_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.reason_for_visit",
+   "kind": "text",
+   "unit": "text",
+   "value": "New problem, not related to the surgery",
+   "printed": "New problem, not related to the surgery",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Alarice Rautenberg",
+   "printed": "Alarice Rautenberg",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "November 27, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_2",
+   "line": 6
+  },
+  {
+   "name": "visit_record_2.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "11/27/2026",
+   "document": "visit_record_2",
+   "line": 8,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "visit_record_2.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lower back",
+   "printed": "Lower back",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "11/27/2026",
+   "document": "visit_record_2",
+   "line": 9,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "visit_record_2.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right heel",
+   "printed": "Right heel",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 9
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+Rushfold Memorial Hospital
+82 Orchard Lane, Rushfold, GA Billing 555-0155
+Hospital outpatient statement, UB-04 claim detail
+Patient: Clementine Banerjee-Holt                                       Account: JB-48781
+Date of birth: August 18, 1963                                          Date of service: November 16, 2026
+First bill date: December 6, 2026                                       Billed by: Rushfold Memorial Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units    Charge
+ 11/16/2026           28296            Bunion repair                                                        1    6,852.00
+ 11/16/2026           71046            Chest pictures, front and side                                       1     340.00
+ 11/16/2026           84484            Heart damage blood test                                              1     275.00
+ 11/16/2026           80053            Blood chemistry group of 14 tests                                    1     145.00
+ 11/16/2026           85025            Blood cell count with white cell types                               1     241.00
+ 11/16/2026           36415            Blood draw                                                           2     540.00
+Total charges: $8,393.00
+Your balance: $8,393.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,18 @@
+Eldercote Medical Associates
+774 Canal Street, Eldercote, MD              Billing 555-0115
+Professional statement, CMS-1500 claim detail
+Patient: Marguerite Northrup                                            Account: MN-39424
+Date of birth: August 15, 1937                                          Statement date: November 12, 2026
+Bill type: Professional                                                 Billed by: Eldercote Medical Associates
+Insurance: Medicare Part B                                              Place of service code: 11
+Medicare payment locality: 12302-01
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/21/2026       99214           Office visit, middle complexity                        1        349.00   142.62        28.52
+Total charges: $349.00
+Your coinsurance rate: 20%
+Your share: $28.52
+Your balance: $28.52
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-040",
+ "title": "Hospital visit with a charity discount",
+ "today": "2027-01-11",
+ "patient_note": "The hospital approved my application. I want to be sure the new bill is right.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Lindenmere Medical Center"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Lindenmere Medical Center"
+  },
+  {
+   "id": "assistance_application",
+   "title": "Financial assistance application",
+   "from": "Lindenmere Medical Center"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Lindenmere Medical Center"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, discount table",
+   "from": "Lindenmere Medical Center"
+  }
+ ]
+}

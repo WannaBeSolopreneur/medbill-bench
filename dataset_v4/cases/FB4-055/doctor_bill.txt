@@ -1,0 +1,19 @@
+Juniperwold Multispecialty Clinic
+428 Church Street, Juniperwold, VA               Billing 555-0164
+Professional statement, CMS-1500 claim detail
+Patient: Elowen Ibarra-Quill                                            Account: HR-33058
+Date of birth: December 3, 1940                                         Statement date: November 8, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 11302-00
+Billed by: Juniperwold Multispecialty Clinic
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/23/2026       11042           Wound cleaning, deeper layer                           1        251.00   129.70        25.94
+ 10/23/2026       97597-59        Wound cleaning, surface                                1        181.00    99.78        19.96
+Total charges: $432.00
+Your coinsurance rate: 20%
+Your share: $45.90
+Your balance: $45.90
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

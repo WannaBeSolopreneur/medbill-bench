@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-046",
+ "title": "Hospital visit with insurance",
+ "today": "2026-12-13",
+ "patient_note": "I have insurance and the hospital also approved me for financial assistance. I have not paid yet.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Osierthwaite Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Ambershaw Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Ambershaw Employee Health Plan"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Osierthwaite Memorial Hospital"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, charge limit",
+   "from": "Osierthwaite Memorial Hospital"
+  }
+ ]
+}

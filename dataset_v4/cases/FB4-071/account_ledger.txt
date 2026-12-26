@@ -1,0 +1,14 @@
+Umberstead Medical Center
+661 Foundry Lane, Umberstead, OH Billing 555-0167
+Account history
+Patient: Mirela Akinwale                                                Account: PF-11082
+Date of care: October 15, 2026                                          Printed on: December 20, 2026
+ Posted                   Entry                                                                          Amount
+ 10/15/2026               Total charges, outpatient surgery 66984                                       2,300.00
+ 10/31/2026               Reduction to plan price                                                       -1,050.00
+ 10/31/2026               Plan payment, claim R890539-1                                                  -728.00
+ 11/07/2026               Patient payment                                                                -522.00
+ 11/29/2026               Additional plan payment, claim R890539-2                                       -169.76
+ 12/09/2026               Refund to patient, none issued                                                    0.00
+Amount due from patient: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

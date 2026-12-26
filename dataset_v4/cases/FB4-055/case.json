@@ -1,0 +1,18 @@
+{
+ "case_id": "FB4-055",
+ "title": "Doctor visits under Medicare",
+ "today": "2026-12-05",
+ "patient_note": "I have Medicare and no other insurance. This is the bill from my doctor's practice and the records I asked for.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Juniperwold Multispecialty Clinic"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Juniperwold Multispecialty Clinic"
+  }
+ ]
+}

@@ -1,0 +1,939 @@
+{
+ "case_id": "FB4-036",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Gwendolyn Zielinski",
+   "printed": "Gwendolyn Zielinski",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "GE-78224",
+   "printed": "GE-78224",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 727851,
+   "printed": "October 15, 1993",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1993-10-15"
+  },
+  {
+   "name": "hospital_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739908,
+   "printed": "October 19, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-19"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "October 10, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cloverham General Hospital",
+   "printed": "Cloverham General Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.tax_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "501(c)(3) tax-exempt",
+   "printed": "501(c)(3) tax-exempt",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Voluntary non-profit - Private",
+   "printed": "Voluntary non-profit - Private",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99284",
+   "printed": "99284",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, higher level",
+   "printed": "Emergency visit, higher level",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1521000,
+   "printed": "1,521.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "12001-59",
+   "printed": "12001-59",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Small cut closed with stitches",
+   "printed": "Small cut closed with stitches",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 489000,
+   "printed": "489.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29515",
+   "printed": "29515",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Short leg splint put on",
+   "printed": "Short leg splint put on",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 335000,
+   "printed": "335.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71250",
+   "printed": "71250",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest CT, no dye",
+   "printed": "Chest CT, no dye",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 761000,
+   "printed": "761.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73030",
+   "printed": "73030",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the shoulder, full set",
+   "printed": "X-ray of the shoulder, full set",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 224000,
+   "printed": "224.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "hospital_bill",
+   "line": 16,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "hospital_bill.items.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "83036",
+   "printed": "83036",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Three-month blood sugar test",
+   "printed": "Three-month blood sugar test",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 97000,
+   "printed": "97.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3427000,
+   "printed": "$3,427.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3427000,
+   "printed": "$3,427.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Gwendolyn Zielinski",
+   "printed": "Gwendolyn Zielinski",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "October 10, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "visit_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "visit_record",
+   "line": 7,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "visit_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29515",
+   "printed": "29515",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right lower leg",
+   "printed": "Right lower leg",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "visit_record",
+   "line": 8,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "visit_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "12001",
+   "printed": "12001",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right lower leg",
+   "printed": "Right lower leg",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Gwendolyn Zielinski",
+   "printed": "Gwendolyn Zielinski",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FM-60776",
+   "printed": "FM-60776",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 727851,
+   "printed": "October 15, 1993",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "1993-10-15"
+  },
+  {
+   "name": "hospital_bill_2.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739946,
+   "printed": "November 26, 2026",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "2026-11-26"
+  },
+  {
+   "name": "hospital_bill_2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "hospital_bill_2",
+   "line": 6,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "hospital_bill_2.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill_2",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill_2.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cloverham General Hospital",
+   "printed": "Cloverham General Hospital",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.tax_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "501(c)(3) tax-exempt",
+   "printed": "501(c)(3) tax-exempt",
+   "document": "hospital_bill_2",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill_2.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Voluntary non-profit - Private",
+   "printed": "Voluntary non-profit - Private",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "11/18/2026",
+   "document": "hospital_bill_2",
+   "line": 11,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "hospital_bill_2.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99282",
+   "printed": "99282",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, lower level",
+   "printed": "Emergency visit, lower level",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 651000,
+   "printed": "651.00",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "11/18/2026",
+   "document": "hospital_bill_2",
+   "line": 12,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "hospital_bill_2.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 127000,
+   "printed": "127.00",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 778000,
+   "printed": "$778.00",
+   "document": "hospital_bill_2",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill_2.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 778000,
+   "printed": "$778.00",
+   "document": "hospital_bill_2",
+   "line": 14
+  },
+  {
+   "name": "collection_notice.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Gwendolyn Zielinski",
+   "printed": "Gwendolyn Zielinski",
+   "document": "collection_notice",
+   "line": 4
+  },
+  {
+   "name": "collection_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739992,
+   "printed": "January 11, 2027",
+   "document": "collection_notice",
+   "line": 5,
+   "iso": "2027-01-11"
+  },
+  {
+   "name": "collection_notice.accounts.1.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "GE-78224",
+   "printed": "GE-78224",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.1.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "collection_notice",
+   "line": 9,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "collection_notice.accounts.1.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3427000,
+   "printed": "3,427.00",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.1.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FM-60776",
+   "printed": "FM-60776",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.accounts.2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "11/18/2026",
+   "document": "collection_notice",
+   "line": 10,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "collection_notice.accounts.2.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 778000,
+   "printed": "778.00",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.accounts.2.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.total_covered_by_this_notice",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4205000,
+   "printed": "$4,205.00",
+   "document": "collection_notice",
+   "line": 11
+  },
+  {
+   "name": "collection_notice.earliest_reporting_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 740022,
+   "printed": "February 10, 2027",
+   "document": "collection_notice",
+   "line": 12,
+   "iso": "2027-02-10"
+  },
+  {
+   "name": "collection_notice.plain_language_summary_enclosed",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 13
+  },
+  {
+   "name": "credit_report_letter.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Gwendolyn Zielinski",
+   "printed": "Gwendolyn Zielinski",
+   "document": "credit_report_letter",
+   "line": 4
+  },
+  {
+   "name": "credit_report_letter.date_reported",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 740029,
+   "printed": "February 17, 2027",
+   "document": "credit_report_letter",
+   "line": 5,
+   "iso": "2027-02-17"
+  },
+  {
+   "name": "credit_report_letter.reported_to",
+   "kind": "text",
+   "unit": "text",
+   "value": "Consumer credit reporting agencies",
+   "printed": "Consumer credit reporting agencies",
+   "document": "credit_report_letter",
+   "line": 6
+  },
+  {
+   "name": "credit_report_letter.accounts.1.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "GE-78224",
+   "printed": "GE-78224",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.1.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739899,
+   "printed": "10/10/2026",
+   "document": "credit_report_letter",
+   "line": 8,
+   "iso": "2026-10-10"
+  },
+  {
+   "name": "credit_report_letter.accounts.1.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3427000,
+   "printed": "3,427.00",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.1.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FM-60776",
+   "printed": "FM-60776",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.accounts.2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "11/18/2026",
+   "document": "credit_report_letter",
+   "line": 9,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "credit_report_letter.accounts.2.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 778000,
+   "printed": "778.00",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.accounts.2.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.total_reported",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4205000,
+   "printed": "$4,205.00",
+   "document": "credit_report_letter",
+   "line": 10
+  },
+  {
+   "name": "credit_report_letter.assistance_application_on_file",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "credit_report_letter",
+   "line": 11
+  }
+ ]
+}

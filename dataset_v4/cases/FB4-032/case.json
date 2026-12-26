@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-032",
+ "title": "Planned surgery with an outside surgeon",
+ "today": "2026-12-28",
+ "patient_note": "I got several papers after my operation. I remember signing a form for the surgeon.",
+ "documents": [
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Mossbrae Surgery Group"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Bramgarth Mutual Health Plan"
+  },
+  {
+   "id": "consent_form",
+   "title": "Surprise billing protection notice and consent",
+   "from": "Mossbrae Surgery Group"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Yarrowcombe Anesthesia Partners"
+  },
+  {
+   "id": "anesthesia_record",
+   "title": "Anesthesia record",
+   "from": "Yarrowcombe Anesthesia Partners"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Fernshaw Medical Center"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Bramgarth Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Bramgarth Mutual Health Plan"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "case_id": "FB4-054",
+ "title": "Hospital visit with insurance",
+ "today": "2027-01-20",
+ "patient_note": "I have insurance and the hospital also approved me for financial assistance. I have not paid yet.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Yarrowmere Memorial Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Quillrigg Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Quillrigg Radiology Group"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Birchmoor Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Birchmoor Employee Health Plan"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Yarrowmere Memorial Hospital"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, charge limit",
+   "from": "Yarrowmere Memorial Hospital"
+  }
+ ]
+}

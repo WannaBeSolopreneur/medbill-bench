@@ -1,0 +1,38 @@
+{
+ "case_id": "FB4-091",
+ "title": "Hospital visit with insurance",
+ "today": "2026-12-22",
+ "patient_note": "I have insurance and the hospital also approved me for financial assistance. I have not paid yet.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Coppercombe Medical Center"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Coppercombe Medical Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Amberwick Shared Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Amberwick Shared Health Plan"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Coppercombe Medical Center"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, charge limit",
+   "from": "Coppercombe Medical Center"
+  }
+ ]
+}

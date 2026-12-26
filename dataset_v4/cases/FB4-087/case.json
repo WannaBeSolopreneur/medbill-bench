@@ -1,0 +1,23 @@
+{
+ "case_id": "FB4-087",
+ "title": "Hospital visit with insurance",
+ "today": "2026-12-10",
+ "patient_note": "I have insurance through my job. This is what the hospital and the plan sent me.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Dapplecroft Community Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Osierfold Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Osierfold Employee Health Plan"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Rowangate Surgical Group
+932 Bridge Street, Rowangate, CT               Billing 555-0117
+Professional statement, CMS-1500 claim detail
+Patient: Marguerite Dimitriou                                           Account: BH-56400
+Date of birth: February 19, 1996                                        Date of service: October 26, 2026
+First bill date: November 13, 2026                                      Billed by: Rowangate Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 13102-00
+ Date                 Code             Service                                                      Units       Charge
+ 10/26/2026           29827            Shoulder scope, tendon repair                                    1     3,377.00
+Total charges: $3,377.00
+Your balance: $3,377.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

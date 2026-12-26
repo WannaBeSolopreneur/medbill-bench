@@ -1,0 +1,15 @@
+Embergate Anesthesia Partners
+PO Box 482, Rushfold, GA Billing 555-0106
+Professional statement, CMS-1500 claim detail
+Patient: Clementine Banerjee-Holt                                       Account: KW-47928
+Date of birth: August 18, 1963                                          Date of service: November 16, 2026
+First bill date: November 29, 2026                                      Billed by: Embergate Anesthesia Partners
+Care team role: Anesthesia                                              Bill type: Professional
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Base units: 3                                                           Time units billed: 11.0
+Price per unit: $82.00                                                  Share of full price billed: 100%
+ Date                 Code             Service                                                             Units    Charge
+ 11/16/2026           01480            Anesthesia for foot surgery                                            1    1,148.00
+Total charges: $1,148.00
+Your balance: $1,148.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

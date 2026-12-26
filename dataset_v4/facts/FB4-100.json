@@ -1,0 +1,952 @@
+{
+ "case_id": "FB4-100",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BF-16000",
+   "printed": "BF-16000",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 715649,
+   "printed": "May 19, 1960",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1960-05-19"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739985,
+   "printed": "January 4, 2027",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2027-01-04"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "10312-35",
+   "printed": "10312-35",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nettlefold Multispecialty Clinic",
+   "printed": "Nettlefold Multispecialty Clinic",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "11/27/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99213",
+   "printed": "99213",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, low complexity",
+   "printed": "Office visit, low complexity",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 164000,
+   "printed": "164.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 89360,
+   "printed": "89.36",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 17870,
+   "printed": "17.87",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "12/02/2026",
+   "document": "doctor_bill",
+   "line": 12,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "doctor_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43270",
+   "printed": "43270",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Upper scope, growth destroyed",
+   "printed": "Upper scope, growth destroyed",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2163000,
+   "printed": "2,163.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 736000,
+   "printed": "736.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 147200,
+   "printed": "147.20",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "12/02/2026",
+   "document": "doctor_bill",
+   "line": 13,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "doctor_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43239-59",
+   "printed": "43239-59",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Upper scope, tissue sample",
+   "printed": "Upper scope, tissue sample",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 815000,
+   "printed": "815.00",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 384460,
+   "printed": "384.46",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 76890,
+   "printed": "76.89",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739958,
+   "printed": "12/08/2026",
+   "document": "doctor_bill",
+   "line": 14,
+   "iso": "2026-12-08"
+  },
+  {
+   "name": "doctor_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17000",
+   "printed": "17000",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "First early skin spot treated",
+   "printed": "First early skin spot treated",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 151000,
+   "printed": "151.00",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 61470,
+   "printed": "61.47",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12290,
+   "printed": "12.29",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739958,
+   "printed": "12/08/2026",
+   "document": "doctor_bill",
+   "line": 15,
+   "iso": "2026-12-08"
+  },
+  {
+   "name": "doctor_bill.lines.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Each further skin spot treated, 2 to 14",
+   "printed": "Each further skin spot treated, 2 to 14",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 195000,
+   "printed": "195.00",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 76570,
+   "printed": "76.57",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.5.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 15310,
+   "printed": "15.31",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.lines.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739964,
+   "printed": "12/14/2026",
+   "document": "doctor_bill",
+   "line": 16,
+   "iso": "2026-12-14"
+  },
+  {
+   "name": "doctor_bill.lines.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "20610",
+   "printed": "20610",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Needle into a large joint",
+   "printed": "Needle into a large joint",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 183000,
+   "printed": "183.00",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 63270,
+   "printed": "63.27",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.6.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12650,
+   "printed": "12.65",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.lines.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739964,
+   "printed": "12/14/2026",
+   "document": "doctor_bill",
+   "line": 17,
+   "iso": "2026-12-14"
+  },
+  {
+   "name": "doctor_bill.lines.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "20610-76",
+   "printed": "20610-76",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Needle into a large joint",
+   "printed": "Needle into a large joint",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 183000,
+   "printed": "183.00",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.7.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 63270,
+   "printed": "63.27",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.7.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12650,
+   "printed": "12.65",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.lines.8.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739965,
+   "printed": "12/15/2026",
+   "document": "doctor_bill",
+   "line": 18,
+   "iso": "2026-12-15"
+  },
+  {
+   "name": "doctor_bill.lines.8.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11102",
+   "printed": "11102",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.lines.8.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Skin sample shaved, first spot",
+   "printed": "Skin sample shaved, first spot",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.lines.8.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.lines.8.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 245000,
+   "printed": "245.00",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.lines.8.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 88030,
+   "printed": "88.03",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.lines.8.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 17610,
+   "printed": "17.61",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4099000,
+   "printed": "$4,099.00",
+   "document": "doctor_bill",
+   "line": 19
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 20
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 312470,
+   "printed": "$312.47",
+   "document": "doctor_bill",
+   "line": 21
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 312470,
+   "printed": "$312.47",
+   "document": "doctor_bill",
+   "line": 22
+  },
+  {
+   "name": "surgery_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "surgery_record",
+   "line": 4
+  },
+  {
+   "name": "surgery_record.procedure",
+   "kind": "text",
+   "unit": "text",
+   "value": "Cataract removed, lens placed",
+   "printed": "Cataract removed, lens placed",
+   "document": "surgery_record",
+   "line": 5
+  },
+  {
+   "name": "surgery_record.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "66984",
+   "printed": "66984",
+   "document": "surgery_record",
+   "line": 6
+  },
+  {
+   "name": "surgery_record.date_of_surgery",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739859,
+   "printed": "August 31, 2026",
+   "document": "surgery_record",
+   "line": 7,
+   "iso": "2026-08-31"
+  },
+  {
+   "name": "surgery_record.practice",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nettlefold Multispecialty Clinic",
+   "printed": "Nettlefold Multispecialty Clinic",
+   "document": "surgery_record",
+   "line": 8
+  },
+  {
+   "name": "surgery_record.aftercare_given_to_another_practice",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "surgery_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "November 27, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.reason_for_visit",
+   "kind": "text",
+   "unit": "text",
+   "value": "Recovery check after the surgery",
+   "printed": "Recovery check after the surgery",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "December 2, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_2",
+   "line": 6
+  },
+  {
+   "name": "visit_record_2.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "12/02/2026",
+   "document": "visit_record_2",
+   "line": 8,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "visit_record_2.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43270",
+   "printed": "43270",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Food pipe",
+   "printed": "Food pipe",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739952,
+   "printed": "12/02/2026",
+   "document": "visit_record_2",
+   "line": 9,
+   "iso": "2026-12-02"
+  },
+  {
+   "name": "visit_record_2.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43239",
+   "printed": "43239",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Stomach, upper part",
+   "printed": "Stomach, upper part",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "visit_record_3",
+   "line": 4
+  },
+  {
+   "name": "visit_record_3.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739958,
+   "printed": "December 8, 2026",
+   "document": "visit_record_3",
+   "line": 5,
+   "iso": "2026-12-08"
+  },
+  {
+   "name": "visit_record_3.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_3",
+   "line": 6
+  },
+  {
+   "name": "visit_record_3.units_record.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739958,
+   "printed": "12/08/2026",
+   "document": "visit_record_3",
+   "line": 8,
+   "iso": "2026-12-08"
+  },
+  {
+   "name": "visit_record_3.units_record.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "17003",
+   "printed": "17003",
+   "document": "visit_record_3",
+   "line": 8
+  },
+  {
+   "name": "visit_record_3.units_record.1.units_documented",
+   "kind": "count",
+   "unit": "whole",
+   "value": 13,
+   "printed": "13",
+   "document": "visit_record_3",
+   "line": 8
+  },
+  {
+   "name": "visit_record_4.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "visit_record_4",
+   "line": 4
+  },
+  {
+   "name": "visit_record_4.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739964,
+   "printed": "December 14, 2026",
+   "document": "visit_record_4",
+   "line": 5,
+   "iso": "2026-12-14"
+  },
+  {
+   "name": "visit_record_4.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_4",
+   "line": 6
+  },
+  {
+   "name": "visit_record_5.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reinhold Goossens",
+   "printed": "Reinhold Goossens",
+   "document": "visit_record_5",
+   "line": 4
+  },
+  {
+   "name": "visit_record_5.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739965,
+   "printed": "December 15, 2026",
+   "document": "visit_record_5",
+   "line": 5,
+   "iso": "2026-12-15"
+  },
+  {
+   "name": "visit_record_5.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_5",
+   "line": 6
+  }
+ ]
+}

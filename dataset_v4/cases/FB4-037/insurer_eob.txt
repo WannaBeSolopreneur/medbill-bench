@@ -1,0 +1,14 @@
+Sorrelwick Mutual Health Plan
+PO Box 6921 Member help 555-0191
+Explanation of benefits - this is not a bill
+Patient: Evander Fairweather                                            Member ID: MH-144939
+Claim number: C2147243                                                  Date processed: November 6, 2026
+Provider: Quillbeck Memorial Hospital                                   Patient account: ML-44207
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/17/2026           Emergency, all lines                                   4,882.00             1,101.00       0.00    1,101.00
+Applied to deductible: $1,101.00
+Coinsurance: $0.00
+Your in-network share: $1,101.00
+Your share: $1,101.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

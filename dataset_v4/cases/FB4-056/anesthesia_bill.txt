@@ -1,0 +1,16 @@
+Ravenwold Anesthesia Partners
+55 Station Road, Ravenwold, GA Billing 555-0136
+Professional statement, CMS-1500 claim detail
+Patient: Henrietta Akinwale                                             Account: SE-14942
+Date of service: October 23, 2026                                       Bill type: Professional
+Billed by: Ravenwold Anesthesia Partners                                Insurance: Mallowshaw Shared Health Plan
+Network status: In network                                              Coding rules: Medicare (CMS)
+Base units: 3                                                           Time units billed: 6.5
+Price per unit: $88.00                                                  Share of full price billed: 100%
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 10/23/2026       01480           Anesthesia for foot surgery                            1        1,086.80    836.00       83.60
+Total charges: $1,086.80
+Your coinsurance rate: 10%
+Your share: $83.60
+Your balance: $83.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

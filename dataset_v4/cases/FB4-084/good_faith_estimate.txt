@@ -1,0 +1,14 @@
+Saffronwick Regional Hospital
+57 Orchard Lane, Saffronwick, NJ Billing 555-0171
+Good faith estimate for scheduled care
+Patient: Vivienne Nakashima                                             Estimate date: October 22, 2026
+Scheduled date: November 16, 2026                                       Insurance: None, self-pay
+ Care team role         Provider                                    Code         Expected service                  Expected charge
+ Hospital               Saffronwick Regional Hospital               29827        Operating room and recovery             29,346.00
+ Surgeon                Mosscombe Surgical Group                    29827        Shoulder scope, tendon repair            2,534.00
+ Anesthesia             Ottergate Anesthesia Partners               01630        Anesthesia for shoulder surgery          1,036.00
+Total expected charges: $32,916.00
+This estimate shows the costs that are reasonably expected for the care listed. Actual charges
+could differ. You have the right to start a dispute process if your bill is substantially higher
+than this estimate.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

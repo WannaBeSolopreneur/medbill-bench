@@ -1,0 +1,14 @@
+Sparrowwick Mutual Health Plan
+PO Box 2636 Member help 555-0145
+Explanation of benefits - this is not a bill
+Patient: Magdalena Sorensen-Bly                                         Member ID: MG-856518
+Claim number: C7917752                                                  Date processed: November 7, 2026
+Provider: Rowanbeck Medical Center                                      Patient account: CH-24881
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/18/2026           Emergency, all lines                                   3,488.00              762.00       0.00     762.00
+Applied to deductible: $762.00
+Coinsurance: $0.00
+Your in-network share: $762.00
+Your share: $762.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

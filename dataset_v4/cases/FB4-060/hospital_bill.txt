@@ -1,0 +1,20 @@
+Hollywold Memorial Hospital
+894 Ridge Road, Hollywold, MA Billing 555-0191
+Emergency department statement, UB-04 claim detail
+Patient: Benedikt Thistlewood                                           Account: BS-38375
+Date of birth: August 7, 2001                                           Statement date: November 16, 2026
+Date of care: October 17, 2026                                          Bill type: Hospital outpatient
+Billed by: Hollywold Memorial Hospital
+Insurance: Sorrelcombe Mutual Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 10/17/2026           99283            Emergency visit, middle level                                        1    1,048.00
+ 10/17/2026           85610            Clotting time test                                                   1     280.00
+ 10/17/2026           71046-26         Doctor's reading, test 71046                                         1      25.00
+ 10/17/2026           73562            Knee pictures, set of three                                          1     270.00
+ 10/17/2026           71046            Chest pictures, front and side                                       1     238.00
+ 10/17/2026           85730            Second clotting test                                                 1     166.00
+Total charges: $2,027.00
+Reduction to plan price: -$994.00
+Plan payment: -$585.90
+Your balance: $447.10
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

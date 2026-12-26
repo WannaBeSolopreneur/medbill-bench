@@ -1,0 +1,17 @@
+Fallowmoor Anesthesia Partners
+756 Canal Street, Fallowmoor, NH Billing 555-0139
+Professional statement, CMS-1500 claim detail
+Patient: Benedikt Corrigan-Vale                                         Account: MB-26706
+Date of service: November 13, 2026                                      Bill type: Professional
+Insurance: Ferngarth Shared Health Plan                                 Network status: In network
+Coding rules: Medicare (CMS)                                            Base units: 4
+Time units billed: 8.0                                                  Price per unit: $82.00
+Share of full price billed: 100%
+Billed by: Fallowmoor Anesthesia Partners
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/13/2026       01400           Anesthesia for knee scope                              1        1,279.20    984.00      246.00
+Total charges: $1,279.20
+Your coinsurance rate: 25%
+Your share: $246.00
+Your balance: $246.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

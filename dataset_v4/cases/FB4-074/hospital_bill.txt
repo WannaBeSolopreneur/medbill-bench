@@ -1,0 +1,22 @@
+Rowanbeck Medical Center
+49 Foundry Lane, Rowanbeck, MA Billing 555-0121
+Emergency department statement, UB-04 claim detail
+Patient: Magdalena Sorensen-Bly                                          Account: CH-24881
+Date of birth: December 26, 1991                                         Statement date: November 17, 2026
+Date of care: October 18, 2026                                           Bill type: Hospital outpatient
+Billed by: Rowanbeck Medical Center
+Insurance: Sparrowwick Mutual Health Plan
+ Date                 Code             Service                                                            Units    Charge
+ 10/18/2026           99285            Emergency visit, highest level                                        1    2,518.00
+ 10/18/2026           83036            Three-month blood sugar test                                          1     104.00
+ 10/18/2026           85610            Clotting time test                                                    1     164.00
+ 10/18/2026           85025            Blood cell count with white cell types                                1     195.00
+ 10/18/2026           73030            X-ray of the shoulder, full set                                       1     187.00
+ 10/18/2026           71046            Chest pictures, front and side                                        1     299.00
+ 10/18/2026           71046-26         Doctor's reading, test 71046                                          1      21.00
+Total charges: $3,488.00
+Reduction to plan price: $0.00
+Plan payment: $0.00
+Patient payment: -$762.00
+Your balance: $2,726.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

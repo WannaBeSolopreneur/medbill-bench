@@ -1,0 +1,23 @@
+{
+ "case_id": "FB4-029",
+ "title": "Hospital visit without insurance",
+ "today": "2026-12-15",
+ "patient_note": "I do not have insurance. These are the papers I have from my hospital visit.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Fallowgate Memorial Hospital"
+  },
+  {
+   "id": "aid_application",
+   "title": "Financial assistance application",
+   "from": "Fallowgate Memorial Hospital"
+  },
+  {
+   "id": "aid_policy",
+   "title": "Financial assistance policy",
+   "from": "Fallowgate Memorial Hospital"
+  }
+ ]
+}

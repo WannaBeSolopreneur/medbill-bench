@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-095",
+ "findings": [
+  {
+   "what_is_wrong": "The patient had only $69.00 left before the plan's yearly limit, but is asked to pay more.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 58.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 69.0,
+ "questions": []
+}

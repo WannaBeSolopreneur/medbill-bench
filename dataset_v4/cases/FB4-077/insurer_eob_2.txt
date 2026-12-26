@@ -1,0 +1,12 @@
+Gorsebourne Employee Health Plan
+PO Box 6392 Member help 555-0151
+Explanation of benefits - this is not a bill
+Patient: Nadezhda Bellweather                                           Member ID: MD-157235
+Claim number: C8265176                                                  Date processed: November 24, 2026
+Provider: Otterfold Medical Center                                      Patient account: PR-59191
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 11/04/2026           Outpatient care, all lines                             1,952.00              735.00     661.50      73.50
+Counted toward the yearly limit before this claim: $8,201.00
+Your share: $73.50
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

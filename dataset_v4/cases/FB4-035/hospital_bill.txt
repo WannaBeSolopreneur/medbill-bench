@@ -1,0 +1,24 @@
+Yarrowcroft General Hospital
+273 Quarry Road, Yarrowcroft, UT Billing 555-0176
+Hospital outpatient statement, UB-04 claim detail
+Patient: Xiomara Grimaldi                                               Account: MD-73110
+Date of birth: July 24, 1970                                            Statement date: December 11, 2026
+Date of care: November 12, 2026                                         Bill type: Hospital outpatient
+Billed by: Yarrowcroft General Hospital                                 Coding rules: Medicare (CMS)
+Insurance: Brindlewold Mutual Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/12/2026       99283           Emergency visit, middle level                          1        1,137.00    670.00      167.50
+ 11/12/2026       85730           Second clotting test                                   1         269.00     180.00       45.00
+ 11/12/2026       80053           Blood chemistry group of 14 tests                      1          93.00      41.00       10.25
+ 11/12/2026       73110-LT        X-ray of the wrist, full set                           1         184.00      86.00       21.50
+ 11/12/2026       73110-RT        X-ray of the wrist, full set                           1         184.00      86.00       21.50
+ 11/12/2026       84484           Heart damage blood test                                4         992.00     416.00      104.00
+ 11/12/2026       83036           Three-month blood sugar test                           1         190.00     106.00       26.50
+ 11/12/2026       29515           Short leg splint put on                                1         421.00     202.00       50.50
+ 11/12/2026       12001-59        Small cut closed with stitches                         1         621.00     409.00      102.25
+Total charges: $4,091.00
+Your coinsurance rate: 25%
+Your share: $549.00
+Your balance: $549.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

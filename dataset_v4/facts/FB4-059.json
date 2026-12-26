@@ -1,0 +1,594 @@
+{
+ "case_id": "FB4-059",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mirela Abernathy-Cole",
+   "printed": "Mirela Abernathy-Cole",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CF-50539",
+   "printed": "CF-50539",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 715018,
+   "printed": "August 27, 1958",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1958-08-27"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "doctor_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "03602-21",
+   "printed": "03602-21",
+   "document": "doctor_bill",
+   "line": 7
+  },
+  {
+   "name": "doctor_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Birchcote Multispecialty Clinic",
+   "printed": "Birchcote Multispecialty Clinic",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "doctor_bill",
+   "line": 11,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "doctor_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43255",
+   "printed": "43255",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Upper scope, bleeding stopped",
+   "printed": "Upper scope, bleeding stopped",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1659000,
+   "printed": "1,659.00",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 685670,
+   "printed": "685.67",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 137130,
+   "printed": "137.13",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "doctor_bill",
+   "line": 12,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "doctor_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43239-59",
+   "printed": "43239-59",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Upper scope, tissue sample",
+   "printed": "Upper scope, tissue sample",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1120000,
+   "printed": "1,120.00",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 416500,
+   "printed": "416.50",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 83300,
+   "printed": "83.30",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "doctor_bill",
+   "line": 13,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "doctor_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, deeper layer",
+   "printed": "Wound cleaning, deeper layer",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 307000,
+   "printed": "307.00",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 131470,
+   "printed": "131.47",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 26290,
+   "printed": "26.29",
+   "document": "doctor_bill",
+   "line": 13
+  },
+  {
+   "name": "doctor_bill.lines.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "doctor_bill",
+   "line": 14,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "doctor_bill.lines.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597-59",
+   "printed": "97597-59",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Wound cleaning, surface",
+   "printed": "Wound cleaning, surface",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 249000,
+   "printed": "249.00",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 101100,
+   "printed": "101.10",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.lines.4.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 20220,
+   "printed": "20.22",
+   "document": "doctor_bill",
+   "line": 14
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3335000,
+   "printed": "$3,335.00",
+   "document": "doctor_bill",
+   "line": 15
+  },
+  {
+   "name": "doctor_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "doctor_bill",
+   "line": 16
+  },
+  {
+   "name": "doctor_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 266940,
+   "printed": "$266.94",
+   "document": "doctor_bill",
+   "line": 17
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 266940,
+   "printed": "$266.94",
+   "document": "doctor_bill",
+   "line": 18
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mirela Abernathy-Cole",
+   "printed": "Mirela Abernathy-Cole",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "October 14, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "visit_record",
+   "line": 8,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "visit_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43255",
+   "printed": "43255",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Stomach, lower part",
+   "printed": "Stomach, lower part",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 8
+  },
+  {
+   "name": "visit_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "visit_record",
+   "line": 9,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "visit_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "43239",
+   "printed": "43239",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Food pipe",
+   "printed": "Food pipe",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mirela Abernathy-Cole",
+   "printed": "Mirela Abernathy-Cole",
+   "document": "visit_record_2",
+   "line": 4
+  },
+  {
+   "name": "visit_record_2.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "October 17, 2026",
+   "document": "visit_record_2",
+   "line": 5,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "visit_record_2.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient department, on campus",
+   "printed": "Hospital outpatient department, on campus",
+   "document": "visit_record_2",
+   "line": 6
+  },
+  {
+   "name": "visit_record_2.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "visit_record_2",
+   "line": 8,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "visit_record_2.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "11042",
+   "printed": "11042",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right hip",
+   "printed": "Right hip",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 8
+  },
+  {
+   "name": "visit_record_2.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739906,
+   "printed": "10/17/2026",
+   "document": "visit_record_2",
+   "line": 9,
+   "iso": "2026-10-17"
+  },
+  {
+   "name": "visit_record_2.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "97597",
+   "printed": "97597",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Left ankle",
+   "printed": "Left ankle",
+   "document": "visit_record_2",
+   "line": 9
+  },
+  {
+   "name": "visit_record_2.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "visit_record_2",
+   "line": 9
+  }
+ ]
+}

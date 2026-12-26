@@ -1,0 +1,18 @@
+{
+ "case_id": "FB4-045",
+ "title": "Doctor visits under Medicare",
+ "today": "2026-11-24",
+ "patient_note": "I have Medicare Part B. Please check this bill against my records.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Eldercote Medical Associates"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Eldercote Medical Associates"
+  }
+ ]
+}

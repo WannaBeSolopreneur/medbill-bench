@@ -1,0 +1,13 @@
+Larchgarth General Hospital
+340 Garden Avenue, Larchgarth, IA Billing 555-0129
+Hospital outpatient statement, UB-04 claim detail
+Patient: Valentina Abernathy-Cole                                       Account: HK-52311
+Date of birth: June 8, 1945                                             Statement date: November 21, 2026
+Date of care: October 12, 2026                                          Bill type: Hospital outpatient
+Insurance: Medicare Parts A and B
+ Date                 Code             Service                                                           Units   Charge
+ 10/12/2026           71046            Chest pictures, front and side                                       1    366.00
+Total charges: $366.00
+Medicare payment and price reduction: -$348.21
+Your balance: $17.79
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,19 @@
+Bramrigg Medical Associates
+609 Mill Street, Bramrigg, MN               Billing 555-0198
+Professional statement, CMS-1500 claim detail
+Patient: Zoltan Rautenberg                                              Account: CA-47946
+Date of birth: July 2, 1953                                             Statement date: December 20, 2026
+Bill type: Professional                                                 Billed by: Bramrigg Medical Associates
+Insurance: Medicare Part B                                              Place of service code: 11
+Medicare payment locality: 06202-00
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/29/2026       99213           Office visit, low complexity                           1        230.00    94.49        18.90
+ 12/03/2026       17110           Skin growths treated, up to 14                         1        353.00   112.08        22.42
+Total charges: $583.00
+Your coinsurance rate: 20%
+Your share: $41.32
+Your balance: $41.32
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

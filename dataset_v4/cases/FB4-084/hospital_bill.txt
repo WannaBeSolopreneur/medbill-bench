@@ -1,0 +1,20 @@
+Saffronwick Regional Hospital
+57 Orchard Lane, Saffronwick, NJ Billing 555-0171
+Hospital outpatient statement, UB-04 claim detail
+Patient: Vivienne Nakashima                                             Account: PB-39887
+Date of birth: May 6, 1965                                              Date of service: November 16, 2026
+First bill date: December 6, 2026                                       Billed by: Saffronwick Regional Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units       Charge
+ 11/16/2026           29827            Shoulder scope, tendon repair                                        1      28,689.00
+ 11/16/2026           87086            Urine culture                                                        1        174.00
+ 11/16/2026           81001            Urine test with microscope                                           1        271.00
+ 11/16/2026           85025            Blood cell count with white cell types                               1        280.00
+ 11/16/2026           83036            Three-month blood sugar test                                         1         84.00
+ 11/16/2026           80053            Blood chemistry group of 14 tests                                    1        145.00
+ 11/16/2026           84484            Heart damage blood test                                              4        516.00
+ 11/16/2026           85610            Clotting time test                                                   1        137.00
+Total charges: $30,296.00
+Your balance: $30,296.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,12 @@
+Clovershaw Radiology Group
+467 Quarry Road, Clovershaw, CO              Billing 555-0144
+Professional statement, CMS-1500 claim detail
+Patient: Benedikt Eisenhart                                             Account: PE-39240
+Statement date: November 11, 2026                                       Bill type: Professional
+Billed by: Clovershaw Radiology Group                                   Insurance: None, self-pay
+Place of service code: 22                                               Medicare payment locality: 04112-01
+ Date                 Code             Service                                                      Units     Charge
+ 10/16/2026           73610-26         Doctor's reading, test 73610                                     1     28.00
+Total charges: $28.00
+Your balance: $28.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

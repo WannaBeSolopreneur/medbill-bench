@@ -1,0 +1,14 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your claims for Part B
+Beneficiary: Araminta Cieslak
+Notice date: December 4, 2026
+Provider: Junipermere Infusion Clinic
+Provider accepts Medicare prices: Yes
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 11/12/2026       J0129, 100 units                                   6,477.00          4,593.70         3,674.96             918.74
+ 11/12/2026       96413, 1 unit                                        186.00            119.74            95.79              23.95
+Total you may be billed: $942.69
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

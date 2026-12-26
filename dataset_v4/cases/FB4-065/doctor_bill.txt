@@ -1,0 +1,15 @@
+Aldercroft Infusion Clinic
+546 Garden Avenue, Aldercroft, IA                Billing 555-0157
+Professional statement, CMS-1500 claim detail
+Patient: Valentina Abernathy-Cole                                       Account: NB-46266
+Date of birth: June 8, 1945                                             Statement date: December 2, 2026
+Date of care: November 5, 2026                                          Bill type: Professional
+Billed by: Aldercroft Infusion Clinic                                   Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 05102-00
+ Date                 Code             Service                                                       Units       Charge
+ 11/05/2026           J9035-JZ         Bevacizumab, billed per 10 mg unit                              40      4,740.00
+ 11/05/2026           96413            Drug drip into a vein, first hour                                   1     173.00
+Total charges: $4,913.00
+Medicare payment and price reduction: -$4,284.75
+Your balance: $628.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

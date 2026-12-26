@@ -1,0 +1,736 @@
+{
+ "case_id": "FB4-052",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-052",
+ "variant": "error",
+ "documents": [
+  "doctor_bill",
+  "drug_log",
+  "medicare_notice",
+  "surgeon_bill",
+  "surgery_record",
+  "visit_record",
+  "visit_record_2"
+ ],
+ "patient_should_owe": 287.85,
+ "accepted_balances_usd": [
+  287.85
+ ],
+ "findings": [
+  {
+   "rule": "V09",
+   "at": [
+    "doctor_bill",
+    0
+   ],
+   "what_is_wrong": "The packages used hold 40 units of the drug, but 50 units were billed.",
+   "amount_usd": 59.71,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "50 - 40 = 10 extra units at 29.856 per unit, of which the patient pays 20%: 59.71.",
+   "evidence_groups": [
+    {
+     "about": "drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used",
+     "lines": [
+      [
+       "drug_log",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "doctor_bill.items.1.units or medicare_notice.medicare.1.service",
+     "lines": [
+      [
+       "doctor_bill",
+       10
+      ],
+      [
+       "medicare_notice",
+       10
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     8
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice",
+     12
+    ],
+    [
+     "medicare_notice",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgery_record",
+     4
+    ],
+    [
+     "surgery_record",
+     5
+    ],
+    [
+     "surgery_record",
+     6
+    ],
+    [
+     "surgery_record",
+     7
+    ],
+    [
+     "surgery_record",
+     8
+    ],
+    [
+     "surgery_record",
+     9
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V12",
+   "at": [
+    "surgeon_bill",
+    0
+   ],
+   "what_is_wrong": "The patient was treated in a hospital outpatient department, but the doctor charged the higher office price.",
+   "amount_usd": 34.05,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The hospital setting pays the lower facility amount of the fee schedule. The patient's 20% of the difference is 34.05.",
+   "evidence_groups": [
+    {
+     "about": "visit_record.place_of_care or visit_record_2.place_of_care",
+     "lines": [
+      [
+       "visit_record",
+       6
+      ],
+      [
+       "visit_record_2",
+       6
+      ]
+     ]
+    },
+    {
+     "about": "surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed",
+     "lines": [
+      [
+       "surgeon_bill",
+       11
+      ],
+      [
+       "surgeon_bill",
+       12
+      ],
+      [
+       "surgeon_bill",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     8
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "doctor_bill",
+     13
+    ],
+    [
+     "doctor_bill",
+     14
+    ],
+    [
+     "drug_log",
+     4
+    ],
+    [
+     "drug_log",
+     5
+    ],
+    [
+     "drug_log",
+     7
+    ],
+    [
+     "medicare_notice",
+     4
+    ],
+    [
+     "medicare_notice",
+     5
+    ],
+    [
+     "medicare_notice",
+     6
+    ],
+    [
+     "medicare_notice",
+     7
+    ],
+    [
+     "medicare_notice",
+     8
+    ],
+    [
+     "medicare_notice",
+     10
+    ],
+    [
+     "medicare_notice",
+     11
+    ],
+    [
+     "medicare_notice",
+     12
+    ],
+    [
+     "medicare_notice",
+     13
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "surgeon_bill",
+     14
+    ],
+    [
+     "surgeon_bill",
+     15
+    ],
+    [
+     "surgeon_bill",
+     16
+    ],
+    [
+     "surgeon_bill",
+     17
+    ],
+    [
+     "surgery_record",
+     4
+    ],
+    [
+     "surgery_record",
+     5
+    ],
+    [
+     "surgery_record",
+     6
+    ],
+    [
+     "surgery_record",
+     7
+    ],
+    [
+     "surgery_record",
+     8
+    ],
+    [
+     "surgery_record",
+     9
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     6
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record_2",
+     4
+    ],
+    [
+     "visit_record_2",
+     5
+    ],
+    [
+     "visit_record_2",
+     6
+    ],
+    [
+     "visit_record_2",
+     8
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A visit soon after surgery for a problem that has nothing to do with it",
+   "lines": [
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "about": "Modifier 59 on a wound treatment at a separate site",
+   "lines": [
+    [
+     "surgeon_bill",
+     13
+    ],
+    [
+     "visit_record_2",
+     9
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 93.76,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Payment limit, coinsurance and billing units per package of the drug",
+   "citation": "CMS October 2026 Part B limits and NDC crosswalk",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Major surgery includes related visits from the day before to 90 days after. The day of surgery is day 0",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.E",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Follow-up visits about recovery are in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.A",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Unrelated visits are not in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Included visits may not be billed",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.2.A.1",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Global days of the procedure",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.global_days",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Hospital outpatients are paid at the facility rate",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 20.4.2",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Place codes 19 and 22 are the minimum for hospital outpatients",
+   "citation": "Medicare Claims Processing Manual, chapter 26, section 10.5",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c26.txt"
+  },
+  {
+   "supports": "Both amounts: RVUs x GPCIs x conversion factor",
+   "citation": "Q4 2026 fee schedule, pfs_rvu, gpci and conversion_factors",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V09",
+  "V11",
+  "V12",
+  "V14"
+ ],
+ "reference_values": [
+  {
+   "what": "Billing units per package",
+   "table": "ndc_hcpcs",
+   "key": "J1745 57894-0030-01",
+   "value": 10
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "practitioner 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "Coinsurance, thousandths of a percent",
+   "table": "asp_payment_limit coinsurance_pct_thousandths",
+   "key": "J1745",
+   "value": 20000
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "03102-00",
+   "value": [
+    1000,
+    969,
+    856
+   ]
+  },
+  {
+   "what": "Global days",
+   "table": "pfs_rvu global_days",
+   "key": "27447",
+   "value": "090"
+  },
+  {
+   "what": "Payment limit in mills per unit",
+   "table": "asp_payment_limit",
+   "key": "J1745",
+   "value": 29856
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    56,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    13,
+    5
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99212",
+   "value": [
+    70,
+    17,
+    6
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    286,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "96413",
+   "value": [
+    28,
+    364,
+    7
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    224,
+    5
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99212",
+   "value": [
+    70,
+    102,
+    6
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "practitioner J1745",
+   "value": 150
+  }
+ ]
+}

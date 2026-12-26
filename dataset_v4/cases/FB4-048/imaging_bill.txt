@@ -1,0 +1,12 @@
+Dapplefold Breast Imaging Center
+322 Orchard Lane, Dapplefold, HI               Billing 555-0167
+Professional statement, CMS-1500 claim detail
+Patient: Zenobia Rosencrantz                                            Account: LH-90260
+Date of birth: February 22, 1978                                        Statement date: November 3, 2026
+Date of care: October 5, 2026                                           Bill type: Professional
+Insurance: Hazelcote Employee Health Plan
+ Date                 Code             Service                                                      Units      Charge
+ 10/05/2026           77067            Screening breast X-ray, both sides                                  1   271.00
+Total charges: $271.00
+Your balance: $271.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

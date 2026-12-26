@@ -1,0 +1,15 @@
+Bramcote Medical Center
+433 Church Street, Bramcote, NE Billing 555-0168
+Hospital outpatient statement, UB-04 claim detail
+Patient: Tamsin Hoshino-Reed                                            Account: LR-77752
+Date of service: October 29, 2026                                       Statement date: November 26, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Dapplemoor Shared Health Plan
+ Date             Code            Service                                            Units          Charge     Allowed    Your share
+ 10/29/2026       29827           Operating room and recovery                            1        27,651.00   16,314.00     1,631.40
+ 10/29/2026       85025           Blood cell count with white cell types                 1          255.00      142.00        14.20
+Total charges: $27,906.00
+Your coinsurance rate: 10%
+Your share: $1,645.60
+Your balance: $1,645.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

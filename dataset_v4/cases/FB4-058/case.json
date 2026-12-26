@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-058",
+ "title": "Hospital visit with a charity discount",
+ "today": "2026-12-20",
+ "patient_note": "The hospital approved my application. I want to be sure the new bill is right.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Tansyhurst Community Hospital"
+  },
+  {
+   "id": "assistance_application",
+   "title": "Financial assistance application",
+   "from": "Tansyhurst Community Hospital"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Tansyhurst Community Hospital"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, discount table",
+   "from": "Tansyhurst Community Hospital"
+  }
+ ]
+}

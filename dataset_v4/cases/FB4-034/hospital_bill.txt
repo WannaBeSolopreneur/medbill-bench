@@ -1,0 +1,22 @@
+Ravendale General Hospital
+863 Garden Avenue, Ravendale, SC Billing 555-0162
+Hospital outpatient statement, UB-04 claim detail
+Patient: Genevieve Lindholm-Ayer                                        Account: EP-35609
+Date of birth: January 18, 2003                                         First bill date: October 23, 2026
+Date of care: October 9, 2026                                           Bill type: Hospital outpatient
+Billed by: Ravendale General Hospital                                   Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                        Coding rules: Medicare (CMS)
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units    Charge
+ 10/09/2026           99283            Emergency visit, middle level                                        1     538.00
+ 10/09/2026           73110            X-ray of the wrist, full set                                         1     290.00
+ 10/09/2026           72148            MRI of the lower back, no dye                                        1    1,901.00
+ 10/09/2026           29515            Short leg splint put on                                              1     642.00
+ 10/09/2026           80053            Blood chemistry group of 14 tests                                    1     245.00
+ 10/09/2026           73110            X-ray of the wrist, full set                                         1     290.00
+ 10/09/2026           12001-59         Small cut closed with stitches                                       1     682.00
+Total charges: $4,588.00
+Your balance: $4,588.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,20 @@
+Ashlea Community Hospital
+616 Mill Street, Ashlea, FL Billing 555-0141
+Hospital outpatient statement, UB-04 claim detail
+Patient: Rosamund Zielinski                                             Account: CG-44061
+Date of birth: December 4, 1978                                         Date of service: October 19, 2026
+First bill date: October 29, 2026                                       Billed by: Ashlea Community Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units    Charge
+ 10/19/2026           28296            Bunion repair                                                        1    6,852.00
+ 10/19/2026           80053            Blood chemistry group of 14 tests                                    1     247.00
+ 10/19/2026           84443            Thyroid blood test                                                   1     140.00
+ 10/19/2026           85730            Second clotting test                                                 1     239.00
+ 10/19/2026           84484            Heart damage blood test                                              5    1,430.00
+ 10/19/2026           71046            Chest pictures, front and side                                       1     284.00
+ 10/19/2026           85025            Blood cell count with white cell types                               1      89.00
+ 10/19/2026           81001            Urine test with microscope                                           1     148.00
+Total charges: $9,429.00
+Your balance: $9,429.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-087",
+ "findings": [
+  {
+   "what_is_wrong": "Code 81003 was billed next to code 81001 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 24.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 175.4,
+ "questions": []
+}

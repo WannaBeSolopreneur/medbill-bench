@@ -1,0 +1,185 @@
+{
+ "case_id": "FB4-066",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-066",
+ "variant": "clean",
+ "documents": [
+  "good_faith_estimate",
+  "hospital_bill",
+  "surgeon_bill",
+  "anesthesia_bill",
+  "anesthesia_record"
+ ],
+ "patient_should_owe": 28337.0,
+ "accepted_balances_usd": [
+  28337.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Two tests of a similar kind that do not include each other",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     15
+    ]
+   ]
+  },
+  {
+   "about": "Time units that match the record to one decimal",
+   "lines": [
+    [
+     "anesthesia_bill",
+     9
+    ]
+   ]
+  },
+  {
+   "about": "A bill less than $400 over its estimate",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "$400 threshold",
+   "citation": "45 CFR 149.620(a)(2)(ii)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A replacement provider is measured against the original estimate unless it gave its own",
+   "citation": "45 CFR 149.620(b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A new estimate is due 1 business day before the service",
+   "citation": "45 CFR 149.610(b)(1)(vii), (b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.610/section-149.610.xml"
+  },
+  {
+   "supports": "Business days leave out weekends and federal holidays",
+   "citation": "5 U.S.C. 6103(a)-(b), dates worked out in medbill_bench/v4/holidays.py",
+   "file": null
+  },
+  {
+   "supports": "One time unit is 15 minutes, to one decimal place",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 50.G",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Directing two to four cases is paid at half",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 50.C",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V02",
+  "V15",
+  "V19",
+  "V20"
+ ],
+ "reference_values": [
+  {
+   "what": "Anesthesia base units, printed on the bill as a case fact",
+   "table": "anesthesia_base_units",
+   "key": "01630",
+   "value": 5
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 81001|81003",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "13102-00",
+   "value": [
+    1020,
+    1077,
+    1210
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "29827",
+   "value": 7413380
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "29827",
+   "value": [
+    1520,
+    1098,
+    305
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 36415",
+   "value": 2
+  }
+ ]
+}

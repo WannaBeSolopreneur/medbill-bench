@@ -1,0 +1,17 @@
+Driftwick Anesthesia Partners
+353 Church Street, Driftwick, TN Billing 555-0143
+Professional statement, CMS-1500 claim detail
+Patient: Emeric Nakashima                                               Account: FN-80370
+Date of service: October 19, 2026                                       Bill type: Professional
+Billed by: Driftwick Anesthesia Partners                                Network status: In network
+Coding rules: Medicare (CMS)                                            Base units: 4
+Time units billed: 7.9                                                  Price per unit: $84.00
+Share of full price billed: 100%
+Insurance: Glimmerdale Shared Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 10/19/2026       01400           Anesthesia for knee scope                              1        1,299.48    999.60      199.92
+Total charges: $1,299.48
+Your coinsurance rate: 20%
+Your share: $199.92
+Your balance: $199.92
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

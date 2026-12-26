@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-064",
+ "findings": [
+  {
+   "what_is_wrong": "Code 12001 was billed apart from code 29515 with modifier 59, but the record shows the same body site and the same session.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 417.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Household income falls in the 75% tier of the hospital's policy, but the patient got 40%.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 895.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 639.5,
+ "questions": []
+}

@@ -1,0 +1,12 @@
+Amberhurst Breast Imaging Center
+110 Meadow Road, Amberhurst, ND              Billing 555-0192
+Professional statement, CMS-1500 claim detail
+Patient: Kaveri Dimitriou                                               Account: JM-97592
+Date of birth: May 3, 1960                                              Statement date: November 11, 2026
+Date of care: October 13, 2026                                          Bill type: Professional
+Insurance: Driftdale Employee Health Plan
+ Date                 Code             Service                                                      Units   Charge
+ 10/13/2026           77067            Screening breast X-ray, both sides                              1    311.00
+Total charges: $311.00
+Your balance: $311.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

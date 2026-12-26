@@ -1,0 +1,43 @@
+{
+ "case_id": "FB4-048",
+ "title": "Screening and other care in one plan year",
+ "today": "2026-12-14",
+ "patient_note": "My plan sent a statement for my screening. I thought it was routine.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Dapplefold Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hazelcote Employee Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Ambergate Family Practice"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Cinderholt Memorial Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Cinderholt Memorial Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hazelcote Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Hazelcote Employee Health Plan"
+  }
+ ]
+}

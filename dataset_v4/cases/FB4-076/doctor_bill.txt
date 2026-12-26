@@ -1,0 +1,12 @@
+Heatherwold Radiology Group
+490 Ridge Road, Heatherwold, KS              Billing 555-0194
+Professional statement, CMS-1500 claim detail
+Patient: Quentin Wainscott                                              Account: RS-37133
+Statement date: October 24, 2026                                        Bill type: Professional
+Billed by: Heatherwold Radiology Group                                  Insurance: None, self-pay
+Place of service code: 22                                               Medicare payment locality: 05202-00
+ Date                 Code             Service                                                      Units     Charge
+ 10/01/2026           73110-26         Doctor's reading, test 73110                                     1     27.00
+Total charges: $27.00
+Your balance: $27.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

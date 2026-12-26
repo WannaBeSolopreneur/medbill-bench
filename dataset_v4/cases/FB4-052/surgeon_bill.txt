@@ -1,0 +1,20 @@
+Ottermere Medical and Surgical Group
+724 Garden Avenue, Ottermere, AZ               Billing 555-0184
+Professional statement, CMS-1500 claim detail
+Patient: Alarice Rautenberg                                             Account: AC-74026
+Date of birth: August 12, 1950                                          Statement date: December 20, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 03102-00
+Billed by: Ottermere Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/23/2026       99212-24        Office visit, lower level                              1        118.00    58.11        11.62
+ 11/27/2026       11042           Wound cleaning, deeper layer                           1        357.00   129.01        25.80
+ 11/27/2026       97597-59        Wound cleaning, surface                                1        178.00    98.98        19.80
+Total charges: $653.00
+Your coinsurance rate: 20%
+Your share: $57.22
+Your balance: $57.22
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

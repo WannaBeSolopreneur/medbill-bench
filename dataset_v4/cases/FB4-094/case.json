@@ -1,0 +1,53 @@
+{
+ "case_id": "FB4-094",
+ "title": "Care under Medicare this fall",
+ "today": "2026-12-06",
+ "patient_note": "I am on Medicare. Several bills came at once and I have not paid any of them.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Mosswold General Hospital"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Inpatient statement, UB-04 claim detail",
+   "from": "Mosswold General Hospital"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your outpatient claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "medicare_notice_2",
+   "title": "Your inpatient claims for Part A",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Mallowrigg Infusion Clinic"
+  },
+  {
+   "id": "drug_log",
+   "title": "Record of medicine given",
+   "from": "Mallowrigg Infusion Clinic"
+  },
+  {
+   "id": "medicare_notice_3",
+   "title": "Your claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Otterfell Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Otterfell Medical and Surgical Group"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Pebblefell Memorial Hospital
+163 Station Road, Pebblefell, ID Billing 555-0188
+Good faith estimate for scheduled care
+Patient: Dashiell Albescu                                               Estimate date: September 29, 2026
+Scheduled date: October 19, 2026                                        Insurance: None, self-pay
+ Care team role         Provider                                    Code         Expected service                     Expected charge
+ Hospital               Pebblefell Memorial Hospital                47562        Operating room and recovery                12,152.00
+ Surgeon                Ottershaw Surgical Group                    47562        Gallbladder removed through small cuts      1,535.00
+ Anesthesia             Mossgate Anesthesia Partners                00790        Anesthesia for upper belly surgery            703.00
+Total expected charges: $14,390.00
+This estimate shows the costs that are reasonably expected for the care listed. Actual charges
+could differ. You have the right to start a dispute process if your bill is substantially higher
+than this estimate.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

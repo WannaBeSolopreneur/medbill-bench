@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-094",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The packages used hold 10 units of the drug, but 50 units were billed.",
+   "evidence": [
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 576.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 228.88,
+ "questions": []
+}

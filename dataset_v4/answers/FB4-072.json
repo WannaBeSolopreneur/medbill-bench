@@ -1,0 +1,552 @@
+{
+ "case_id": "FB4-072",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-072",
+ "variant": "error",
+ "documents": [
+  "surgeon_bill",
+  "insurer_eob",
+  "consent_form",
+  "hospital_bill",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 897.25,
+ "accepted_balances_usd": [
+  897.25
+ ],
+ "findings": [
+  {
+   "rule": "V07",
+   "at": [
+    "surgeon_bill",
+    0
+   ],
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
+   "amount_usd": 1599.75,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The notice came 64.25 hours before surgery, less than 72. The in-network share is 134.25, and the bill is 1,599.75 above it.",
+   "evidence_groups": [
+    {
+     "about": "consent_form.notice_received_by_patient",
+     "lines": [
+      [
+       "consent_form",
+       16
+      ]
+     ]
+    },
+    {
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "lines": [
+      [
+       "insurer_eob",
+       12
+      ],
+      [
+       "surgeon_bill",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "consent_form",
+     7
+    ],
+    [
+     "consent_form",
+     8
+    ],
+    [
+     "consent_form",
+     9
+    ],
+    [
+     "consent_form",
+     10
+    ],
+    [
+     "consent_form",
+     11
+    ],
+    [
+     "consent_form",
+     12
+    ],
+    [
+     "consent_form",
+     13
+    ],
+    [
+     "consent_form",
+     16
+    ],
+    [
+     "consent_form",
+     17
+    ],
+    [
+     "consent_form",
+     18
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     10
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ]
+   ]
+  },
+  {
+   "rule": "V17",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient had only $763.00 left before the plan's yearly limit, but is asked to pay more.",
+   "amount_usd": 429.75,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "8,250.00 - 7,487.00 = 763.00 left of the yearly limit. The rest, 429.75, is not owed.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
+     "lines": [
+      [
+       "insurer_eob_2",
+       10
+      ],
+      [
+       "plan_summary",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       14
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "consent_form",
+     7
+    ],
+    [
+     "consent_form",
+     8
+    ],
+    [
+     "consent_form",
+     9
+    ],
+    [
+     "consent_form",
+     10
+    ],
+    [
+     "consent_form",
+     11
+    ],
+    [
+     "consent_form",
+     12
+    ],
+    [
+     "consent_form",
+     13
+    ],
+    [
+     "consent_form",
+     16
+    ],
+    [
+     "consent_form",
+     17
+    ],
+    [
+     "consent_form",
+     18
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     10
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [],
+ "total_not_owed_usd": 2029.5,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Notice at least 72 hours ahead when booked at least 72 hours ahead",
+   "citation": "45 CFR 149.420(c)(1)(iii)(A)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "The form records when the notice was received",
+   "citation": "45 CFR 149.420(e)(3)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  }
+ ],
+ "rules_tested": [
+  "V07",
+  "V17"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "06302-00",
+   "value": [
+    1000,
+    958,
+    308
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "64721",
+   "value": 1995020
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "64721",
+   "value": [
+    485,
+    683,
+    99
+   ]
+  }
+ ]
+}

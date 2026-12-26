@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-048",
+ "findings": [
+  {
+   "what_is_wrong": "This in-network screening is preventive care that a plan that is not grandfathered must cover with no deductible or other cost to the patient.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    }
+   ],
+   "amount_usd": 271.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 144.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 336.75,
+ "questions": []
+}

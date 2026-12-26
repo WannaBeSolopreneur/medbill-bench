@@ -1,0 +1,18 @@
+{
+ "case_id": "FB4-092",
+ "title": "Hospital visit without insurance",
+ "today": "2027-01-12",
+ "patient_note": "I had to go to the hospital this fall and have no insurance. I want to know what I should pay.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Cindercote Medical Center"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Cindercote Medical Center"
+  }
+ ]
+}

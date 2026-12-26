@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-057",
+ "title": "A corrected claim and a newer visit",
+ "today": "2027-01-11",
+ "patient_note": "I paid the hospital in the fall. The hospital says I owe nothing on that account.",
+ "documents": [
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Sparrowcote Family Health Plan"
+  },
+  {
+   "id": "payment_receipt",
+   "title": "Payment receipt",
+   "from": "Flintwold General Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Corrected explanation of benefits - replaces claim R712855-1",
+   "from": "Sparrowcote Family Health Plan"
+  },
+  {
+   "id": "account_ledger",
+   "title": "Account history",
+   "from": "Flintwold General Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Flintwold General Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Flintwold General Hospital"
+  },
+  {
+   "id": "insurer_eob_3",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Sparrowcote Family Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Sparrowcote Family Health Plan"
+  }
+ ]
+}

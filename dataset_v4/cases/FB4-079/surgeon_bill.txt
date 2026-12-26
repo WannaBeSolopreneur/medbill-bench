@@ -1,0 +1,20 @@
+Sorrelwold Medical and Surgical Group
+521 Station Road, Sorrelwold, PA               Billing 555-0107
+Professional statement, CMS-1500 claim detail
+Patient: Silvester Zielinski                                            Account: WD-94790
+Date of birth: February 3, 1951                                         Statement date: November 23, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 12502-01
+Billed by: Sorrelwold Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/03/2026       99212           Office visit, lower level                              1        143.00    61.66        12.33
+ 11/04/2026       96372           Shot given under the skin                              1         40.00    15.91         3.18
+ 11/04/2026       96372-76        Shot given under the skin                              1         40.00    15.91         3.18
+Total charges: $223.00
+Your coinsurance rate: 20%
+Your share: $18.69
+Your balance: $18.69
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,215 @@
+{
+ "case_id": "FB4-038",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-038",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "visit_record",
+  "hospital_bill_2",
+  "collection_notice",
+  "credit_report_letter"
+ ],
+ "patient_should_owe": 7345.0,
+ "accepted_balances_usd": [
+  7345.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "The same test twice, one for each side of the body",
+   "lines": [
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  },
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     20
+    ]
+   ]
+  },
+  {
+   "about": "A high price that is still under five times the Medicare rate",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     11
+    ]
+   ]
+  },
+  {
+   "about": "Credit reporting after the waiting time",
+   "lines": [
+    [
+     "credit_report_letter",
+     5
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The rule binds 501(c)(3) organizations that operate a hospital",
+   "citation": "26 CFR 1.501(r)-1(b)(18)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
+   "supports": "Reporting to credit agencies is an extraordinary collection action",
+   "citation": "26 CFR 1.501(r)-6(b)(1)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "120 days from the first bill",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "30 days of written notice",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "Combined bills use the newest bill",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  },
+  {
+   "supports": "Medicare rate of the line. The five-times line is this benchmark's own, not a law",
+   "citation": "OPPS Addendum B October 2026 for hospitals, Q4 2026 fee schedule for doctors",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V04",
+  "V14",
+  "V20",
+  "V21",
+  "V22"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "11042",
+   "value": 415320
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "72148",
+   "value": 243770
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73030",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "97597",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99282",
+   "value": 156870
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  },
+  {
+   "what": "Ownership value found in this state",
+   "table": "hospitals",
+   "key": "DE Voluntary non-profit - Private",
+   "value": true
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

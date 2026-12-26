@@ -1,0 +1,15 @@
+Junipermere Infusion Clinic
+230 Station Road, Junipermere, OK                Billing 555-0183
+Professional statement, CMS-1500 claim detail
+Patient: Araminta Cieslak                                               Account: GJ-40123
+Date of birth: July 29, 1948                                            Statement date: December 9, 2026
+Date of care: November 12, 2026                                         Bill type: Professional
+Billed by: Junipermere Infusion Clinic                                  Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 04312-00
+ Date                 Code             Service                                                       Units       Charge
+ 11/12/2026           J0129-JZ         Abatacept, billed per 10 mg unit                               100      6,477.00
+ 11/12/2026           96413            Drug drip into a vein, first hour                                   1     186.00
+Total charges: $6,663.00
+Medicare payment and price reduction: -$5,720.31
+Your balance: $942.69
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

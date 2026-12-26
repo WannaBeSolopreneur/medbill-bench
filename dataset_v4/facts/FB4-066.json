@@ -1,0 +1,1018 @@
+{
+ "case_id": "FB4-066",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "good_faith_estimate.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Dimitriou",
+   "printed": "Marguerite Dimitriou",
+   "document": "good_faith_estimate",
+   "line": 4
+  },
+  {
+   "name": "good_faith_estimate.estimate_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "October 8, 2026",
+   "document": "good_faith_estimate",
+   "line": 4,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "good_faith_estimate.scheduled_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "good_faith_estimate",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "good_faith_estimate.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "good_faith_estimate",
+   "line": 5
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital",
+   "printed": "Hospital",
+   "document": "good_faith_estimate",
+   "line": 7
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Copperham General Hospital",
+   "printed": "Copperham General Hospital",
+   "document": "good_faith_estimate",
+   "line": 7
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "good_faith_estimate",
+   "line": 7
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "good_faith_estimate",
+   "line": 7
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 23528000,
+   "printed": "23,528.00",
+   "document": "good_faith_estimate",
+   "line": 7
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Surgeon",
+   "printed": "Surgeon",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rowangate Surgical Group",
+   "printed": "Rowangate Surgical Group",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3377000,
+   "printed": "3,377.00",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Kestrelwold Anesthesia Partners",
+   "printed": "Kestrelwold Anesthesia Partners",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01630",
+   "printed": "01630",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for shoulder surgery",
+   "printed": "Anesthesia for shoulder surgery",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1050000,
+   "printed": "1,050.00",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.total_expected_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27955000,
+   "printed": "$27,955.00",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Dimitriou",
+   "printed": "Marguerite Dimitriou",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "TD-16731",
+   "printed": "TD-16731",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728708,
+   "printed": "February 19, 1996",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1996-02-19"
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739934,
+   "printed": "November 14, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-11-14"
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Copperham General Hospital",
+   "printed": "Copperham General Hospital",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital",
+   "printed": "Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 22462000,
+   "printed": "22,462.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 132000,
+   "printed": "132.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "81001",
+   "printed": "81001",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Urine test with microscope",
+   "printed": "Urine test with microscope",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 166000,
+   "printed": "166.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "87086",
+   "printed": "87086",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Urine culture",
+   "printed": "Urine culture",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 231000,
+   "printed": "231.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 213000,
+   "printed": "213.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.6.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.6.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "36415",
+   "printed": "36415",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood draw",
+   "printed": "Blood draw",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 2,
+   "printed": "2",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.6.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 508000,
+   "printed": "508.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.7.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 16,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.7.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85730",
+   "printed": "85730",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Second clotting test",
+   "printed": "Second clotting test",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.items.7.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 198000,
+   "printed": "198.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 23910000,
+   "printed": "$23,910.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 23910000,
+   "printed": "$23,910.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Dimitriou",
+   "printed": "Marguerite Dimitriou",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BH-56400",
+   "printed": "BH-56400",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728708,
+   "printed": "February 19, 1996",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1996-02-19"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "surgeon_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739933,
+   "printed": "November 13, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-11-13"
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rowangate Surgical Group",
+   "printed": "Rowangate Surgical Group",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Surgeon",
+   "printed": "Surgeon",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "13102-00",
+   "printed": "13102-00",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3377000,
+   "printed": "3,377.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3377000,
+   "printed": "$3,377.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3377000,
+   "printed": "$3,377.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Dimitriou",
+   "printed": "Marguerite Dimitriou",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "PG-16187",
+   "printed": "PG-16187",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728708,
+   "printed": "February 19, 1996",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "1996-02-19"
+  },
+  {
+   "name": "anesthesia_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "anesthesia_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "November 9, 2026",
+   "document": "anesthesia_bill",
+   "line": 6,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "anesthesia_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.base_units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 5,
+   "printed": "5",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.time_units_billed",
+   "kind": "text",
+   "unit": "text",
+   "value": "9.0",
+   "printed": "9.0",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.price_per_unit",
+   "kind": "money",
+   "unit": "mills",
+   "value": 75000,
+   "printed": "$75.00",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.share_of_full_price_billed",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "anesthesia_bill",
+   "line": 10
+  },
+  {
+   "name": "anesthesia_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Kestrelwold Anesthesia Partners",
+   "printed": "Kestrelwold Anesthesia Partners",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "anesthesia_bill",
+   "line": 13,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "anesthesia_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01630",
+   "printed": "01630",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for shoulder surgery",
+   "printed": "Anesthesia for shoulder surgery",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1050000,
+   "printed": "1,050.00",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1050000,
+   "printed": "$1,050.00",
+   "document": "anesthesia_bill",
+   "line": 14
+  },
+  {
+   "name": "anesthesia_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1050000,
+   "printed": "$1,050.00",
+   "document": "anesthesia_bill",
+   "line": 15
+  },
+  {
+   "name": "anesthesia_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Marguerite Dimitriou",
+   "printed": "Marguerite Dimitriou",
+   "document": "anesthesia_record",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_record.anesthesia_start",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065478095,
+   "printed": "October 26, 2026 at 8:15 AM",
+   "document": "anesthesia_record",
+   "line": 5,
+   "iso": "2026-10-26T08:15"
+  },
+  {
+   "name": "anesthesia_record.anesthesia_end",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065478230,
+   "printed": "October 26, 2026 at 10:30 AM",
+   "document": "anesthesia_record",
+   "line": 6,
+   "iso": "2026-10-26T10:30"
+  },
+  {
+   "name": "anesthesia_record.cases_directed_at_the_same_time",
+   "kind": "count",
+   "unit": "whole",
+   "value": 0,
+   "printed": "0",
+   "document": "anesthesia_record",
+   "line": 7
+  }
+ ]
+}

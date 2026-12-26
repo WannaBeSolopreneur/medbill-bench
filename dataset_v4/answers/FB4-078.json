@@ -1,0 +1,201 @@
+{
+ "case_id": "FB4-078",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-078",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "hospital_bill_2",
+  "medicare_notice",
+  "medicare_notice_2",
+  "doctor_bill",
+  "drug_log",
+  "medicare_notice_3",
+  "surgeon_bill",
+  "surgery_record",
+  "visit_record"
+ ],
+ "patient_should_owe": 1758.15,
+ "accepted_balances_usd": [
+  1758.15
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A test four days before admission, one day outside the window",
+   "lines": [
+    [
+     "hospital_bill",
+     6
+    ]
+   ]
+  },
+  {
+   "about": "A large number of drug units that matches the packages used",
+   "lines": [
+    [
+     "doctor_bill",
+     10
+    ]
+   ]
+  },
+  {
+   "about": "A visit soon after surgery for a problem that has nothing to do with it",
+   "lines": [
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Payment limit, coinsurance and billing units per package of the drug",
+   "citation": "CMS October 2026 Part B limits and NDC crosswalk",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Only the admitting hospital, or an entity it wholly owns or operates",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Tests within 3 days before admission are part of the inpatient stay",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
+   "supports": "Rate and copay of the test",
+   "citation": "CMS October 2026 OPPS Addendum B",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Major surgery includes related visits from the day before to 90 days after. The day of surgery is day 0",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.E",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Follow-up visits about recovery are in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.A",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Unrelated visits are not in the package",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.1.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Included visits may not be billed",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 40.2.A.1",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Global days of the procedure",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.global_days",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V09",
+  "V10",
+  "V11"
+ ],
+ "reference_values": [
+  {
+   "what": "Billing units per package",
+   "table": "ndc_hcpcs",
+   "key": "J9299 00003-3734-13",
+   "value": 240
+  },
+  {
+   "what": "Coinsurance, thousandths of a percent",
+   "table": "asp_payment_limit coinsurance_pct_thousandths",
+   "key": "J9299",
+   "value": 20000
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "Copay in mills",
+   "table": "opps_addendum_b min_unadjusted_copayment",
+   "key": "74177",
+   "value": 71290
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "03202-01",
+   "value": [
+    1000,
+    1000,
+    998
+   ]
+  },
+  {
+   "what": "Global days",
+   "table": "pfs_rvu global_days",
+   "key": "27447",
+   "value": "090"
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "74177",
+   "value": 356430
+  },
+  {
+   "what": "Payment limit in mills per unit",
+   "table": "asp_payment_limit",
+   "key": "J9299",
+   "value": 34191
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99213",
+   "value": [
+    130,
+    33,
+    9
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "96413",
+   "value": [
+    28,
+    364,
+    7
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99213",
+   "value": [
+    130,
+    146,
+    9
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "practitioner J9299",
+   "value": 480
+  }
+ ]
+}

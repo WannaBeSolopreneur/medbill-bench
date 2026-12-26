@@ -1,0 +1,15 @@
+Mallowrigg Infusion Clinic
+493 Foundry Lane, Mallowrigg, MD               Billing 555-0180
+Professional statement, CMS-1500 claim detail
+Patient: Zenobia Balakrishnan                                           Account: CR-42346
+Date of birth: May 17, 1951                                             Statement date: December 1, 2026
+Date of care: November 4, 2026                                          Bill type: Professional
+Billed by: Mallowrigg Infusion Clinic                                   Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 12302-99
+ Date                 Code             Service                                                       Units       Charge
+ 11/04/2026           J9312-JZ         Rituximab, billed per 10 mg unit                                50      6,272.00
+ 11/04/2026           96413            Drug drip into a vein, first hour                                   1     203.00
+Total charges: $6,475.00
+Medicare payment and price reduction: -$5,727.13
+Your balance: $747.87
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

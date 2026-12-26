@@ -1,0 +1,12 @@
+Emberholt Shared Health Plan
+PO Box 6841 Member help 555-0186
+Explanation of benefits - this is not a bill
+Patient: Seraphina Albescu                                              Member ID: MD-391663
+Claim number: C3075502                                                  Date processed: November 25, 2026
+Provider: Pebblestead Regional Hospital                                 Patient account: NE-47565
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 11/05/2026           Outpatient care, all lines                             2,397.00             1,271.00   1,143.90     127.10
+Counted toward the yearly limit before this claim: $6,940.00
+Your share: $127.10
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

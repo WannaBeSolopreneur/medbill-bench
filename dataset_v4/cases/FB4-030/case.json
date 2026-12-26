@@ -1,0 +1,53 @@
+{
+ "case_id": "FB4-030",
+ "title": "Planned surgery with an outside surgeon",
+ "today": "2026-12-13",
+ "patient_note": "My hospital is in the network but the surgeon was not. I have not paid any of these bills.",
+ "documents": [
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Dappledale Surgery Group"
+  },
+  {
+   "id": "operation_record",
+   "title": "Operation record",
+   "from": "Ottermoor Regional Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Glimmerdale Shared Health Plan"
+  },
+  {
+   "id": "consent_form",
+   "title": "Surprise billing protection notice and consent",
+   "from": "Dappledale Surgery Group"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Driftwick Anesthesia Partners"
+  },
+  {
+   "id": "anesthesia_record",
+   "title": "Anesthesia record",
+   "from": "Driftwick Anesthesia Partners"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Ottermoor Regional Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Glimmerdale Shared Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Glimmerdale Shared Health Plan"
+  }
+ ]
+}

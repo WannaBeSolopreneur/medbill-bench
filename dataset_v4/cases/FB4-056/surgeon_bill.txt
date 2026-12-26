@@ -1,0 +1,13 @@
+Thornfell Surgery Group
+860 Canal Street, Thornfell, GA              Billing 555-0139
+Professional statement, CMS-1500 claim detail
+Patient: Henrietta Akinwale                                             Account: CP-96654
+Date of birth: February 21, 1981                                        Statement date: November 25, 2026
+Date of service: October 23, 2026                                       Bill type: Professional
+Billed by: Thornfell Surgery Group                                      Insurance: Mallowshaw Shared Health Plan
+Place of service code: 22
+ Date                 Code             Service                                                      Units            Charge
+ 10/23/2026           28296            Bunion repair                                                   1           1,848.00
+Total charges: $1,848.00
+Your balance: $1,848.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

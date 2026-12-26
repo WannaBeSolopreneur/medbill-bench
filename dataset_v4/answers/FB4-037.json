@@ -1,0 +1,1117 @@
+{
+ "case_id": "FB4-037",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-037",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "doctor_bill",
+  "reading_report",
+  "visit_record",
+  "insurer_eob",
+  "hospital_bill_2",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 847.1,
+ "accepted_balances_usd": [
+  847.1
+ ],
+ "findings": [
+  {
+   "rule": "V21",
+   "at": [
+    "hospital_bill",
+    4
+   ],
+   "what_is_wrong": "The same service, code 70450 on October 17, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "amount_usd": 294.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The second line of code 70450 comes off. It adds 294.00 to what the patient is asked to pay.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.3.code",
+     "lines": [
+      [
+       "hospital_bill",
+       12
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.items.4.code",
+     "lines": [
+      [
+       "hospital_bill",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "hospital_bill",
+     22
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V23",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "This was emergency care at an out-of-network hospital. The hospital may not bill more than the patient's in-network share of $1,101.00.",
+   "amount_usd": 3487.0,
+   "also_accepted_usd": [
+    3781.0
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The in-network share is 1,101.00. The bill is 3,487.00 above it. This problem shares dollars with another one. In the fixed order it removes 3,487.00. Counted another way it is 3,781.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       22
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "lines": [
+      [
+       "insurer_eob",
+       7
+      ],
+      [
+       "insurer_eob",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "hospital_bill",
+     22
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V01",
+   "at": [
+    "hospital_bill_2",
+    0
+   ],
+   "what_is_wrong": "The plan did not count the $1,101.00 paid for out-of-network emergency care toward the in-network deductible, so the later claim cost too much.",
+   "amount_usd": 225.9,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Deductible left: 1,900.00 - 1,101.00 = 799.00. Right share: 824.10. Printed 1,050.00 - 824.10 = 225.90.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible",
+     "lines": [
+      [
+       "insurer_eob_2",
+       10
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+     "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "hospital_bill",
+     22
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "Readings of two different tests, one billed by the hospital and one by the radiology group",
+   "lines": [
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 4006.9,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Emergency cost sharing counts toward the in-network deductible",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 30.3",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Codes that are a reading only",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.pctc_ind",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  },
+  {
+   "supports": "An out-of-network emergency facility or provider may not bill more than the cost sharing",
+   "citation": "45 CFR 149.410(a)(1)-(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.410/section-149.410.xml"
+  }
+ ],
+ "rules_tested": [
+  "V01",
+  "V14",
+  "V18",
+  "V21",
+  "V23"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "12202-01",
+   "value": [
+    1054,
+    1178,
+    1113
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "11042",
+   "value": 415320
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "70450",
+   "value": 106810
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "97597",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "70450-26",
+   "value": [
+    83,
+    30,
+    5
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "71046-26",
+   "value": [
+    21,
+    8,
+    1
+   ]
+  }
+ ]
+}

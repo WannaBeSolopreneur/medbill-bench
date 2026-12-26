@@ -1,0 +1,108 @@
+{
+ "case_id": "FB4-093",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-093",
+ "variant": "clean",
+ "documents": [
+  "imaging_bill",
+  "insurer_eob",
+  "imaging_order",
+  "hospital_bill",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 642.8,
+ "accepted_balances_usd": [
+  642.8
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Cost sharing for a screening out of network, when the plan has centers in its network",
+   "lines": [
+    [
+     "imaging_bill",
+     11
+    ]
+   ]
+  },
+  {
+   "about": "A bill that matches the plan's statement",
+   "lines": [
+    [
+     "hospital_bill",
+     18
+    ]
+   ]
+  },
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob_2",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "No cost sharing for listed preventive care; out-of-network care is exempt when the network has a provider",
+   "citation": "45 CFR 147.130(a)(1), (a)(3)(i)-(ii)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/ecfr_45_147.130.xml"
+  },
+  {
+   "supports": "Screening at least every two years, starting between 40 and 50",
+   "citation": "HRSA women's preventive services guidelines",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/hrsa_womens_preventive_services_guidelines.html"
+  },
+  {
+   "supports": "Breast cancer screening every two years, ages 40 to 74, grade B",
+   "citation": "USPSTF A and B list (April 2024)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/uspstf_a_and_b_recommendations.csv"
+  },
+  {
+   "supports": "The plan's statement sets the share for in-network care",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  }
+ ],
+ "rules_tested": [
+  "V05",
+  "V16",
+  "V17"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "72100",
+   "value": 106810
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

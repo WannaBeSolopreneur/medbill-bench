@@ -1,0 +1,13 @@
+Ferngarth Shared Health Plan
+PO Box 6951 Member help 555-0155
+Explanation of benefits - this is not a bill
+Patient: Benedikt Corrigan-Vale                                         Member ID: MF-042876
+Claim number: C1197243                                                  Date processed: December 7, 2026
+Provider: Ashgate Surgery Group                                         Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 11/13/2026           Scheduled surgery, all lines                           1,792.00              519.00     389.25     129.75
+Place of care: Glimmergate General Hospital
+Place of care network status: In network
+Your in-network share: $129.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

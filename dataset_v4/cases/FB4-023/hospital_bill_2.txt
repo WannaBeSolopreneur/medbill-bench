@@ -1,0 +1,16 @@
+Yarrowmoor Community Hospital
+479 Orchard Lane, Yarrowmoor, CT Billing 555-0163
+Inpatient statement, UB-04 claim detail
+Patient: Cressida Schaumburg                                            Account: CL-70773
+Date of birth: July 5, 1951                                             Statement date: November 18, 2026
+Admission date: October 11, 2026                                        Discharge date: October 13, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/11/2026           -                Room and nursing care, per day                                       2    4,660.00
+ 10/11/2026           -                Operating room                                                       1   14,130.00
+ 10/11/2026           -                Medicines                                                            1    1,520.00
+Total charges: $20,310.00
+Medicare payment and price reduction: -$20,310.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

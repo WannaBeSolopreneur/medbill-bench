@@ -1,0 +1,1052 @@
+{
+ "case_id": "FB4-056",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CP-96654",
+   "printed": "CP-96654",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 723232,
+   "printed": "February 21, 1981",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1981-02-21"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739945,
+   "printed": "November 25, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-11-25"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "October 23, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Thornfell Surgery Group",
+   "printed": "Thornfell Surgery Group",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mallowshaw Shared Health Plan",
+   "printed": "Mallowshaw Shared Health Plan",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "surgeon_bill",
+   "line": 10,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28296",
+   "printed": "28296",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bunion repair",
+   "printed": "Bunion repair",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1848000,
+   "printed": "1,848.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1848000,
+   "printed": "$1,848.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1848000,
+   "printed": "$1,848.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MG-109957",
+   "printed": "MG-109957",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C2413278",
+   "printed": "C2413278",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Thornfell Surgery Group",
+   "printed": "Thornfell Surgery Group",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery",
+   "printed": "Scheduled surgery",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery, all lines",
+   "printed": "Scheduled surgery, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1848000,
+   "printed": "1,848.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 646000,
+   "printed": "646.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 581400,
+   "printed": "581.40",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 64600,
+   "printed": "64.60",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollyholt Medical Center",
+   "printed": "Hollyholt Medical Center",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.place_of_care_network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 64600,
+   "printed": "$64.60",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "consent_form.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "consent_form",
+   "line": 7
+  },
+  {
+   "name": "consent_form.out_of_network_provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Thornfell Surgery Group",
+   "printed": "Thornfell Surgery Group",
+   "document": "consent_form",
+   "line": 8
+  },
+  {
+   "name": "consent_form.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollyholt Medical Center",
+   "printed": "Hollyholt Medical Center",
+   "document": "consent_form",
+   "line": 9
+  },
+  {
+   "name": "consent_form.appointment_made_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739883,
+   "printed": "September 24, 2026",
+   "document": "consent_form",
+   "line": 10,
+   "iso": "2026-09-24"
+  },
+  {
+   "name": "consent_form.date_and_time_of_surgery",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065473955,
+   "printed": "October 23, 2026 at 11:15 AM",
+   "document": "consent_form",
+   "line": 11,
+   "iso": "2026-10-23T11:15"
+  },
+  {
+   "name": "consent_form.good_faith_estimate_of_the_surgeon_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1848000,
+   "printed": "$1,848.00",
+   "document": "consent_form",
+   "line": 12
+  },
+  {
+   "name": "consent_form.in_network_surgeons_available_at_this_facility",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "consent_form",
+   "line": 13
+  },
+  {
+   "name": "consent_form.notice_received_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065470910,
+   "printed": "October 21, 2026 at 8:30 AM",
+   "document": "consent_form",
+   "line": 16,
+   "iso": "2026-10-21T08:30"
+  },
+  {
+   "name": "consent_form.signed_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065472935,
+   "printed": "October 22, 2026 at 6:15 PM",
+   "document": "consent_form",
+   "line": 17,
+   "iso": "2026-10-22T18:15"
+  },
+  {
+   "name": "consent_form.signature",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "consent_form",
+   "line": 18
+  },
+  {
+   "name": "anesthesia_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "SE-14942",
+   "printed": "SE-14942",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "October 23, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "anesthesia_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "anesthesia_bill",
+   "line": 5
+  },
+  {
+   "name": "anesthesia_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Ravenwold Anesthesia Partners",
+   "printed": "Ravenwold Anesthesia Partners",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mallowshaw Shared Health Plan",
+   "printed": "Mallowshaw Shared Health Plan",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.base_units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 3,
+   "printed": "3",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.time_units_billed",
+   "kind": "text",
+   "unit": "text",
+   "value": "6.5",
+   "printed": "6.5",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.price_per_unit",
+   "kind": "money",
+   "unit": "mills",
+   "value": 88000,
+   "printed": "$88.00",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.share_of_full_price_billed",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "anesthesia_bill",
+   "line": 11,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "anesthesia_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01480",
+   "printed": "01480",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for foot surgery",
+   "printed": "Anesthesia for foot surgery",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1086800,
+   "printed": "1,086.80",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 836000,
+   "printed": "836.00",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 83600,
+   "printed": "83.60",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1086800,
+   "printed": "$1,086.80",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 83600,
+   "printed": "$83.60",
+   "document": "anesthesia_bill",
+   "line": 14
+  },
+  {
+   "name": "anesthesia_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 83600,
+   "printed": "$83.60",
+   "document": "anesthesia_bill",
+   "line": 15
+  },
+  {
+   "name": "anesthesia_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "anesthesia_record",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_record.anesthesia_start",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065473955,
+   "printed": "October 23, 2026 at 11:15 AM",
+   "document": "anesthesia_record",
+   "line": 5,
+   "iso": "2026-10-23T11:15"
+  },
+  {
+   "name": "anesthesia_record.anesthesia_end",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065474013,
+   "printed": "October 23, 2026 at 12:13 PM",
+   "document": "anesthesia_record",
+   "line": 6,
+   "iso": "2026-10-23T12:13"
+  },
+  {
+   "name": "anesthesia_record.cases_directed_at_the_same_time",
+   "kind": "count",
+   "unit": "whole",
+   "value": 0,
+   "printed": "0",
+   "document": "anesthesia_record",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "RT-99305",
+   "printed": "RT-99305",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "October 23, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739940,
+   "printed": "November 20, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-20"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Mallowshaw Shared Health Plan",
+   "printed": "Mallowshaw Shared Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "28296",
+   "printed": "28296",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10162000,
+   "printed": "10,162.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6097000,
+   "printed": "6,097.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 609700,
+   "printed": "609.70",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 217000,
+   "printed": "217.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 95000,
+   "printed": "95.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9500,
+   "printed": "9.50",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10379000,
+   "printed": "$10,379.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 619200,
+   "printed": "$619.20",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 619200,
+   "printed": "$619.20",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Henrietta Akinwale",
+   "printed": "Henrietta Akinwale",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MG-109957",
+   "printed": "MG-109957",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C4800797",
+   "printed": "C4800797",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollyholt Medical Center",
+   "printed": "Hollyholt Medical Center",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "RT-99305",
+   "printed": "RT-99305",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739912,
+   "printed": "10/23/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-10-23"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10379000,
+   "printed": "10,379.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6192000,
+   "printed": "6,192.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5572800,
+   "printed": "5,572.80",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 619200,
+   "printed": "619.20",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 619200,
+   "printed": "$619.20",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Employer plan, self-funded PPO",
+   "printed": "Employer plan, self-funded PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6000000,
+   "printed": "$6,000.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

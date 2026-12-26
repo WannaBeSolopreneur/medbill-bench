@@ -1,0 +1,21 @@
+Birchcote Multispecialty Clinic
+778 Foundry Lane, Birchcote, WY              Billing 555-0160
+Professional statement, CMS-1500 claim detail
+Patient: Mirela Abernathy-Cole                                          Account: CF-50539
+Date of birth: August 27, 1958                                          Statement date: November 5, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 03602-21
+Billed by: Birchcote Multispecialty Clinic
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units          Charge   Allowed   Your share
+ 10/14/2026       43255           Upper scope, bleeding stopped                          1        1,659.00   685.67       137.13
+ 10/14/2026       43239-59        Upper scope, tissue sample                             1        1,120.00   416.50        83.30
+ 10/17/2026       11042           Wound cleaning, deeper layer                           1          307.00   131.47        26.29
+ 10/17/2026       97597-59        Wound cleaning, surface                                1          249.00   101.10        20.22
+Total charges: $3,335.00
+Your coinsurance rate: 20%
+Your share: $266.94
+Your balance: $266.94
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

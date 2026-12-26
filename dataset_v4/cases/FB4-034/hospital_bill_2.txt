@@ -1,0 +1,15 @@
+Ravendale General Hospital
+863 Garden Avenue, Ravendale, SC Billing 555-0162
+Hospital outpatient statement, UB-04 claim detail
+Patient: Genevieve Lindholm-Ayer                                        Account: JT-34456
+Date of birth: January 18, 2003                                         First bill date: November 24, 2026
+Date of care: November 12, 2026                                         Bill type: Hospital outpatient
+Billed by: Ravendale General Hospital                                   Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units   Charge
+ 11/12/2026           99282            Emergency visit, lower level                                          1   312.00
+ 11/12/2026           85025            Blood cell count with white cell types                                1   214.00
+Total charges: $526.00
+Your balance: $526.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

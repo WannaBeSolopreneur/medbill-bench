@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-065",
+ "title": "Care under Medicare this fall",
+ "today": "2026-12-11",
+ "patient_note": "I have Medicare Parts A and B. I kept the notices and the records.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Larchgarth General Hospital"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Inpatient statement, UB-04 claim detail",
+   "from": "Larchgarth General Hospital"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your outpatient claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "medicare_notice_2",
+   "title": "Your inpatient claims for Part A",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Aldercroft Infusion Clinic"
+  },
+  {
+   "id": "drug_log",
+   "title": "Record of medicine given",
+   "from": "Aldercroft Infusion Clinic"
+  },
+  {
+   "id": "medicare_notice_3",
+   "title": "Your claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Sorrelcote Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Sorrelcote Medical and Surgical Group"
+  },
+  {
+   "id": "visit_record_2",
+   "title": "Record of the visit",
+   "from": "Sorrelcote Medical and Surgical Group"
+  }
+ ]
+}

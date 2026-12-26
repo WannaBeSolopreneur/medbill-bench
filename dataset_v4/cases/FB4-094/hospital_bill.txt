@@ -1,0 +1,13 @@
+Mosswold General Hospital
+819 Canal Street, Mosswold, MD Billing 555-0107
+Hospital outpatient statement, UB-04 claim detail
+Patient: Zenobia Balakrishnan                                           Account: KA-18768
+Date of birth: May 17, 1951                                             Statement date: November 17, 2026
+Date of care: October 7, 2026                                           Bill type: Hospital outpatient
+Insurance: Medicare Parts A and B
+ Date                 Code             Service                                                           Units    Charge
+ 10/07/2026           74177            CT of belly and pelvis with dye                                      1    1,226.00
+Total charges: $1,226.00
+Medicare payment and price reduction: -$1,154.71
+Your balance: $71.29
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

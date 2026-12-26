@@ -1,0 +1,11 @@
+Mallowshaw Shared Health Plan
+PO Box 9776 Member help 555-0173
+Explanation of benefits - this is not a bill
+Patient: Henrietta Akinwale                                             Member ID: MG-109957
+Claim number: C4800797                                                  Date processed: November 12, 2026
+Provider: Hollyholt Medical Center                                      Patient account: RT-99305
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/23/2026           Outpatient care, all lines                           10,379.00              6,192.00   5,572.80     619.20
+Your share: $619.20
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,24 @@
+Cloverhurst Medical Center
+449 Ridge Road, Cloverhurst, NV Billing 555-0188
+Hospital outpatient statement, UB-04 claim detail
+Patient: Delphine Underhill                                             Account: BW-24946
+Date of birth: September 4, 1971                                        Statement date: December 10, 2026
+Date of care: October 23, 2026                                          Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                           Units    Charge
+ 10/23/2026           99284            Emergency visit, higher level                                        1    1,052.00
+ 10/23/2026           76770            Kidney ultrasound, whole area                                        1     283.00
+ 10/23/2026           71046            Chest pictures, front and side                                       1     309.00
+ 10/23/2026           85610            Clotting time test                                                   1     288.00
+ 10/23/2026           84443            Thyroid blood test                                                   1     225.00
+ 10/23/2026           29515            Short leg splint put on                                              1     501.00
+ 10/23/2026           12001-59         Small cut closed with stitches                                       1     487.00
+ 10/23/2026           73610-LT         X-ray of the ankle, full set                                         1     277.00
+ 10/23/2026           80053            Blood chemistry group of 14 tests                                    1     219.00
+ 10/23/2026           73610-RT         X-ray of the ankle, full set                                         1     277.00
+ 10/23/2026           84484            Heart damage blood test                                              4     360.00
+Total charges: $4,278.00
+Financial assistance adjustment: -$3,422.40
+Your balance: $855.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

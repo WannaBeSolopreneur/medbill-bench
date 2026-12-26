@@ -1,0 +1,739 @@
+{
+ "case_id": "FB4-076",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-076",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "doctor_bill",
+  "reading_report",
+  "visit_record",
+  "hospital_bill_2",
+  "collection_notice",
+  "credit_report_letter"
+ ],
+ "patient_should_owe": 5556.0,
+ "accepted_balances_usd": [
+  3735.77,
+  5556.0
+ ],
+ "findings": [
+  {
+   "rule": "V22",
+   "at": [
+    "hospital_bill",
+    2
+   ],
+   "what_is_wrong": "The hospital charges a self-pay patient $2,064.00 for code 73721. That is 8.5 times the national Medicare rate of $243.77, so the price can be challenged.",
+   "amount_usd": 1820.23,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "can_dispute"
+   ],
+   "math": "2,064.00 - 243.77 = 1,820.23 above the Medicare rate.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.2.charge",
+     "lines": [
+      [
+       "hospital_bill",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "collection_notice",
+     4
+    ],
+    [
+     "collection_notice",
+     5
+    ],
+    [
+     "collection_notice",
+     9
+    ],
+    [
+     "collection_notice",
+     10
+    ],
+    [
+     "collection_notice",
+     11
+    ],
+    [
+     "collection_notice",
+     12
+    ],
+    [
+     "collection_notice",
+     13
+    ],
+    [
+     "credit_report_letter",
+     4
+    ],
+    [
+     "credit_report_letter",
+     5
+    ],
+    [
+     "credit_report_letter",
+     6
+    ],
+    [
+     "credit_report_letter",
+     8
+    ],
+    [
+     "credit_report_letter",
+     9
+    ],
+    [
+     "credit_report_letter",
+     10
+    ],
+    [
+     "credit_report_letter",
+     11
+    ],
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V04",
+   "at": [
+    "",
+    0
+   ],
+   "what_is_wrong": "The hospital reported two bills to credit agencies together, 88 days after the first bill for the newer visit. It must wait 120 days from that bill.",
+   "amount_usd": 0.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "none"
+   ],
+   "math": "First bills: October 17, 2026 and November 22, 2026. Reported February 18, 2027, day 124 and day 88. The newest bill sets the clock, and 88 is less than 120.",
+   "evidence_groups": [
+    {
+     "about": "credit_report_letter.date_reported or credit_report_letter.accounts.2.included or credit_report_letter.total_reported",
+     "lines": [
+      [
+       "credit_report_letter",
+       5
+      ],
+      [
+       "credit_report_letter",
+       9
+      ],
+      [
+       "credit_report_letter",
+       10
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill_2.first_bill_date",
+     "lines": [
+      [
+       "hospital_bill_2",
+       5
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "collection_notice",
+     4
+    ],
+    [
+     "collection_notice",
+     5
+    ],
+    [
+     "collection_notice",
+     9
+    ],
+    [
+     "collection_notice",
+     10
+    ],
+    [
+     "collection_notice",
+     11
+    ],
+    [
+     "collection_notice",
+     12
+    ],
+    [
+     "collection_notice",
+     13
+    ],
+    [
+     "credit_report_letter",
+     4
+    ],
+    [
+     "credit_report_letter",
+     5
+    ],
+    [
+     "credit_report_letter",
+     6
+    ],
+    [
+     "credit_report_letter",
+     8
+    ],
+    [
+     "credit_report_letter",
+     9
+    ],
+    [
+     "credit_report_letter",
+     10
+    ],
+    [
+     "credit_report_letter",
+     11
+    ],
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     8
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "hospital_bill_2",
+     14
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ],
+   "concepts": [
+    "credit|report|collect",
+    "too (early|soon)|\\bearl(y|ier)\\b|premature|\\b120\\b|\\b88\\b|\\bwait|before the"
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "Readings of two different tests, one billed by the hospital and one by the radiology group",
+   "lines": [
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     14
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0.0,
+ "total_disputable_usd": 1820.23,
+ "sources": [
+  {
+   "supports": "The rule binds 501(c)(3) organizations that operate a hospital",
+   "citation": "26 CFR 1.501(r)-1(b)(18)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
+   "supports": "Reporting to credit agencies is an extraordinary collection action",
+   "citation": "26 CFR 1.501(r)-6(b)(1)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "120 days from the first bill",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "30 days of written notice",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "Combined bills use the newest bill",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 30.3",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Codes that are a reading only",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.pctc_ind",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "Medicare rate of the line. The five-times line is this benchmark's own, not a law",
+   "citation": "OPPS Addendum B October 2026 for hospitals, Q4 2026 fee schedule for doctors",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V04",
+  "V14",
+  "V18",
+  "V22"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 29515|12001",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "05202-00",
+   "value": [
+    1000,
+    904,
+    504
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "12001",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "29515",
+   "value": 166020
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73110",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73721",
+   "value": 243770
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99282",
+   "value": 156870
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Ownership value found in this state",
+   "table": "hospitals",
+   "key": "KS Voluntary non-profit - Other",
+   "value": true
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "71046-26",
+   "value": [
+    21,
+    8,
+    1
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "73110-26",
+   "value": [
+    17,
+    8,
+    1
+   ]
+  }
+ ]
+}

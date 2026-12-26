@@ -1,0 +1,48 @@
+{
+ "case_id": "FB4-086",
+ "title": "Screening and other care in one plan year",
+ "today": "2026-12-14",
+ "patient_note": "I had my routine screening this fall and got a bill for it. I have not paid yet.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Thornstead Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Marlgate Employee Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Birchcroft Family Practice"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Clovergarth General Hospital"
+  },
+  {
+   "id": "doctor_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Thornstead Radiology Group"
+  },
+  {
+   "id": "reading_report",
+   "title": "Test report",
+   "from": "Thornstead Radiology Group"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Marlgate Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Marlgate Employee Health Plan"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Mallowshaw Shared Health Plan
+PO Box 9776 Member help 555-0173
+Explanation of benefits - this is not a bill
+Patient: Henrietta Akinwale                                             Member ID: MG-109957
+Claim number: C2413278                                                  Date processed: November 16, 2026
+Provider: Thornfell Surgery Group                                       Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/23/2026           Scheduled surgery, all lines                           1,848.00              646.00     581.40      64.60
+Place of care: Hollyholt Medical Center
+Place of care network status: In network
+Your in-network share: $64.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

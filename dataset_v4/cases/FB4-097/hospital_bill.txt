@@ -1,0 +1,23 @@
+Saffroncote Memorial Hospital
+849 Canal Street, Saffroncote, VA Billing 555-0108
+Hospital outpatient statement, UB-04 claim detail
+Patient: Alarice Lindholm-Ayer                                          Account: SC-46872
+Date of birth: May 1, 1982                                              First bill date: October 26, 2026
+Date of care: October 15, 2026                                          Bill type: Hospital outpatient
+Billed by: Saffroncote Memorial Hospital                                Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt                                        Medicare payment locality: 11302-00
+Coding rules: Medicare (CMS)
+Hospital ownership: Voluntary non-profit - Other
+ Date                 Code             Service                                                           Units   Charge
+ 10/15/2026           99283            Emergency visit, middle level                                        1    928.00
+ 10/15/2026           73562-26         Doctor's reading, test 73562                                         1     22.00
+ 10/15/2026           80053            Blood chemistry group of 14 tests                                    1     83.00
+ 10/15/2026           84484            Heart damage blood test                                              4    944.00
+ 10/15/2026           73562            Knee pictures, set of three                                          1    326.00
+ 10/15/2026           71046            Chest pictures, front and side                                       1    242.00
+ 10/15/2026           85730            Second clotting test                                                 1    100.00
+Total charges: $2,645.00
+Your balance: $2,645.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

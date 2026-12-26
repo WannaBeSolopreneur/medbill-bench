@@ -1,0 +1,23 @@
+Ambercote Medical and Surgical Group
+192 Foundry Lane, Ambercote, MO              Billing 555-0177
+Professional statement, CMS-1500 claim detail
+Patient: Jacinta Villaverde                                             Account: JM-50472
+Date of birth: January 24, 1945                                         Statement date: December 6, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 22                                               Medicare payment locality: 05302-01
+Billed by: Ambercote Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units          Charge   Allowed   Your share
+ 11/10/2026       45385           Colon scope, growth removed with a loop                1        1,393.00   220.73        44.15
+ 11/10/2026       45381           Colon scope, injection under the lining                1          965.00   175.43        35.09
+ 11/12/2026       11042           Wound cleaning, deeper layer                           1          337.00    54.89        10.98
+ 11/12/2026       97597-59        Wound cleaning, surface                                1          231.00    30.86         6.17
+ 11/17/2026       17000           First early skin spot treated                          1          189.00    46.52         9.30
+ 11/17/2026       17003           Each further skin spot treated, 2 to 14               13          156.00    21.45         4.29
+Total charges: $3,271.00
+Your coinsurance rate: 20%
+Your share: $109.98
+Your balance: $109.98
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

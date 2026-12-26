@@ -1,0 +1,22 @@
+Dapplecroft Community Hospital
+497 Meadow Road, Dapplecroft, MN Billing 555-0181
+Hospital outpatient statement, UB-04 claim detail
+Patient: Hadrian Akinwale                                               Account: WE-13083
+Date of birth: December 3, 1983                                         Statement date: November 13, 2026
+Date of care: October 17, 2026                                          Bill type: Hospital outpatient
+Coding rules: Medicare (CMS)
+Billed by: Dapplecroft Community Hospital
+Insurance: Osierfold Employee Health Plan
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/17/2026       99283           Emergency visit, middle level                          1        585.00    321.00       64.20
+ 10/17/2026       71046           Chest pictures, front and side                         1        240.00    163.00       32.60
+ 10/17/2026       84484           Heart damage blood test                                1        261.00    151.00       30.20
+ 10/17/2026       84443           Thyroid blood test                                     1        280.00    120.00       24.00
+ 10/17/2026       81001           Urine test with microscope                             1         75.00     34.00         6.80
+ 10/17/2026       73562           Knee pictures, set of three                            1        337.00    208.00       41.60
+Total charges: $1,778.00
+Your coinsurance rate: 20%
+Your share: $199.40
+Your balance: $199.40
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

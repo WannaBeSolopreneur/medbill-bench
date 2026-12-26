@@ -1,0 +1,19 @@
+Tansyhurst Community Hospital
+654 Mill Street, Tansyhurst, NY Billing 555-0124
+Hospital outpatient statement, UB-04 claim detail
+Patient: Aurelio Sandoval-Pike                                          Account: DJ-24697
+Date of birth: December 13, 1967                                        Statement date: November 28, 2026
+Date of care: October 11, 2026                                          Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                           Units    Charge
+ 10/11/2026           99284            Emergency visit, higher level                                        1    1,240.00
+ 10/11/2026           85025            Blood cell count with white cell types                               1     173.00
+ 10/11/2026           73610            X-ray of the ankle, full set                                         1     328.00
+ 10/11/2026           85610            Clotting time test                                                   1     189.00
+ 10/11/2026           76775            Kidney ultrasound, part of the area                                  1     393.00
+ 10/11/2026           76770            Kidney ultrasound, whole area                                        1     300.00
+Total charges: $2,623.00
+Financial assistance adjustment: -$1,049.20
+Your balance: $1,573.80
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

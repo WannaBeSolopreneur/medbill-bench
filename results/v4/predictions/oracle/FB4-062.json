@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-062",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital and Lindenbeck Radiology Group both billed the reading of the same test, code 70450. The report shows that Lindenbeck Radiology Group read it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "This in-network screening is preventive care that a plan that is not grandfathered must cover with no deductible or other cost to the patient.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient had only $60.00 left before the plan's yearly limit, but is asked to pay more.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 57.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 69.3,
+ "questions": []
+}

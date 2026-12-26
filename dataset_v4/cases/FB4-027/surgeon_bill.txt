@@ -1,0 +1,13 @@
+Ashgate Surgery Group
+898 Canal Street, Ashgate, NH              Billing 555-0134
+Professional statement, CMS-1500 claim detail
+Patient: Benedikt Corrigan-Vale                                         Account: SR-42735
+Date of birth: March 10, 1972                                           Statement date: December 16, 2026
+Date of service: November 13, 2026                                      Bill type: Professional
+Billed by: Ashgate Surgery Group                                        Insurance: Ferngarth Shared Health Plan
+Place of service code: 22
+ Date                 Code             Service                                                      Units           Charge
+ 11/13/2026           29881            Knee scope, cartilage trim                                      1          1,792.00
+Total charges: $1,792.00
+Your balance: $1,792.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

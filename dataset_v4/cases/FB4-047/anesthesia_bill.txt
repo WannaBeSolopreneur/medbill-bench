@@ -1,0 +1,15 @@
+Ravenmere Anesthesia Partners
+PO Box 317, Larchcroft, RI Billing 555-0124
+Professional statement, CMS-1500 claim detail
+Patient: Umberto Akinwale                                               Account: NK-19492
+Date of birth: April 28, 1970                                           Date of service: October 26, 2026
+First bill date: November 9, 2026                                       Billed by: Ravenmere Anesthesia Partners
+Care team role: Anesthesia                                              Bill type: Professional
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Base units: 3                                                           Time units billed: 10.4
+Price per unit: $87.00                                                  Share of full price billed: 100%
+ Date                 Code             Service                                                             Units    Charge
+ 10/26/2026           01480            Anesthesia for foot surgery                                            1    1,165.80
+Total charges: $1,165.80
+Your balance: $1,165.80
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

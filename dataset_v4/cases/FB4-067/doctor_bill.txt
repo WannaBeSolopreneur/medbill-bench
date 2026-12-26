@@ -1,0 +1,15 @@
+Juniperstead Infusion Clinic
+219 Harbor Avenue, Juniperstead, LA                Billing 555-0121
+Professional statement, CMS-1500 claim detail
+Patient: Lorcan Banerjee-Holt                                           Account: RK-21528
+Date of birth: April 25, 1940                                           Statement date: November 28, 2026
+Date of care: November 1, 2026                                          Bill type: Professional
+Billed by: Juniperstead Infusion Clinic                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 07202-99
+ Date                 Code             Service                                                       Units       Charge
+ 11/01/2026           J9299-JZ         Nivolumab, billed per 1 mg unit                                240     11,898.00
+ 11/01/2026           96413            Drug drip into a vein, first hour                                1        216.00
+Total charges: $12,114.00
+Medicare payment and price reduction: -$10,448.99
+Your balance: $1,665.01
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

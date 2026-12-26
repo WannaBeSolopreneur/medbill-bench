@@ -1,0 +1,23 @@
+{
+ "case_id": "FB4-033",
+ "title": "Emergency visit away from home",
+ "today": "2026-12-28",
+ "patient_note": "It was an emergency and I could not choose the hospital. I have kept every paper.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Emergency department statement, UB-04 claim detail",
+   "from": "Cranemere Regional Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Larchmere Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Larchmere Mutual Health Plan"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-100",
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's practice billed a recovery visit 88 days after major surgery. Visits about the recovery are part of the surgery price for 90 days.",
+   "evidence": [
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 17.87,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient was treated in a hospital outpatient department, but the doctor charged the higher office price.",
+   "evidence": [
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 200.56,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "Two scopes of the same family were done on one day and both were charged at the full price. The second is payable only for what it adds to the base scope.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 20.74,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 73.3,
+ "questions": []
+}

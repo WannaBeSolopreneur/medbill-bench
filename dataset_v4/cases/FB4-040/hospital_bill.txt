@@ -1,0 +1,24 @@
+Lindenmere Medical Center
+916 Ridge Road, Lindenmere, UT Billing 555-0184
+Hospital outpatient statement, UB-04 claim detail
+Patient: Seraphina Haverford                                            Account: EN-16622
+Date of birth: February 26, 1982                                        Statement date: December 16, 2026
+Date of care: October 29, 2026                                          Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                           Units    Charge
+ 10/29/2026           99283            Emergency visit, middle level                                        1     744.00
+ 10/29/2026           36415            Blood draw                                                           3     603.00
+ 10/29/2026           73562            Knee pictures, set of three                                          1     259.00
+ 10/29/2026           84484            Heart damage blood test                                              1     102.00
+ 10/29/2026           97597-59         Wound cleaning, surface                                              1     813.00
+ 10/29/2026           85730            Second clotting test                                                 1     234.00
+ 10/29/2026           73562            Knee pictures, set of three                                          1     259.00
+ 10/29/2026           87086            Urine culture                                                        1     161.00
+ 10/29/2026           11042            Wound cleaning, deeper layer                                         1    1,466.00
+ 10/29/2026           71046            Chest pictures, front and side                                       1     256.00
+ 10/29/2026           85025            Blood cell count with white cell types                               1     126.00
+Total charges: $5,023.00
+Financial assistance adjustment: -$3,767.25
+Your balance: $1,255.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

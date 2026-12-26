@@ -1,0 +1,13 @@
+Glimmerdale Shared Health Plan
+PO Box 8660 Member help 555-0199
+Explanation of benefits - this is not a bill
+Patient: Emeric Nakashima                                               Member ID: MH-101142
+Claim number: C8590939                                                  Date processed: November 12, 2026
+Provider: Dappledale Surgery Group                                      Network status: Out of network
+Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/19/2026           Scheduled surgery, all lines                           2,935.00              968.00     774.40     193.60
+Place of care: Ottermoor Regional Hospital
+Place of care network status: In network
+Your in-network share: $193.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

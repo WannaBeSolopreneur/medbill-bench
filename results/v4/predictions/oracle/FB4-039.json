@@ -1,0 +1,54 @@
+{
+ "case_id": "FB4-039",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital and Clovershaw Radiology Group both billed the reading of the same test, code 73610. The report shows that Clovershaw Radiology Group read it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 19.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The bill has 3 units of code 36415 for one day. Medicare allows at most 2.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 184.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 100% discount under the hospital's policy, but the bill shows no assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 2344.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 28.0,
+ "questions": []
+}

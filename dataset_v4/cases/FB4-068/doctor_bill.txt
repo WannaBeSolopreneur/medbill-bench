@@ -1,0 +1,15 @@
+Cranestead Radiology Group
+274 Ridge Road, Cranestead, AK              Billing 555-0163
+Professional statement, CMS-1500 claim detail
+Patient: Giacomo Schaumburg                                             Account: WG-99368
+Statement date: December 5, 2026                                        Bill type: Professional
+Billed by: Cranestead Radiology Group                                   Place of service code: 22
+Medicare payment locality: 02102-01
+Insurance: Lindenbourne Employee Health Plan
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/12/2026       73562-26        Doctor's reading, test 73562                           1        212.00   122.00        36.60
+Total charges: $212.00
+Your coinsurance rate: 30%
+Your share: $36.60
+Your balance: $36.60
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

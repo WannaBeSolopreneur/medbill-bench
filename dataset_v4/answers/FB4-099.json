@@ -1,0 +1,330 @@
+{
+ "case_id": "FB4-099",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P03",
+ "variant": "error",
+ "documents": [
+  "good_faith_estimate",
+  "hospital_bill",
+  "surgeon_bill",
+  "anesthesia_bill",
+  "anesthesia_record"
+ ],
+ "patient_should_owe": 10577.6,
+ "accepted_balances_usd": [
+  10577.6
+ ],
+ "findings": [
+  {
+   "rule": "V15",
+   "at": [
+    "anesthesia_bill",
+    1
+   ],
+   "what_is_wrong": "The anesthesia bill has 11.0 time units. The record shows 124 minutes, which is 8.3 units.",
+   "amount_usd": 221.4,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "(3 base units + 8.3 time units) x 82.00 = 926.60. The patient's part of the difference is 221.40.",
+   "evidence_groups": [
+    {
+     "about": "anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge",
+     "lines": [
+      [
+       "anesthesia_bill",
+       9
+      ],
+      [
+       "anesthesia_bill",
+       12
+      ]
+     ]
+    },
+    {
+     "about": "anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end",
+     "lines": [
+      [
+       "anesthesia_record",
+       5
+      ],
+      [
+       "anesthesia_record",
+       6
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "anesthesia_bill",
+     4
+    ],
+    [
+     "anesthesia_bill",
+     5
+    ],
+    [
+     "anesthesia_bill",
+     6
+    ],
+    [
+     "anesthesia_bill",
+     7
+    ],
+    [
+     "anesthesia_bill",
+     8
+    ],
+    [
+     "anesthesia_bill",
+     9
+    ],
+    [
+     "anesthesia_bill",
+     10
+    ],
+    [
+     "anesthesia_bill",
+     12
+    ],
+    [
+     "anesthesia_bill",
+     13
+    ],
+    [
+     "anesthesia_bill",
+     14
+    ],
+    [
+     "anesthesia_record",
+     4
+    ],
+    [
+     "anesthesia_record",
+     5
+    ],
+    [
+     "anesthesia_record",
+     6
+    ],
+    [
+     "anesthesia_record",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     4
+    ],
+    [
+     "good_faith_estimate",
+     5
+    ],
+    [
+     "good_faith_estimate",
+     7
+    ],
+    [
+     "good_faith_estimate",
+     8
+    ],
+    [
+     "good_faith_estimate",
+     9
+    ],
+    [
+     "good_faith_estimate",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "surgeon_bill",
+     4
+    ],
+    [
+     "surgeon_bill",
+     5
+    ],
+    [
+     "surgeon_bill",
+     6
+    ],
+    [
+     "surgeon_bill",
+     7
+    ],
+    [
+     "surgeon_bill",
+     8
+    ],
+    [
+     "surgeon_bill",
+     9
+    ],
+    [
+     "surgeon_bill",
+     11
+    ],
+    [
+     "surgeon_bill",
+     12
+    ],
+    [
+     "surgeon_bill",
+     13
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     15
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 221.4,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "One time unit is 15 minutes, to one decimal place",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 50.G",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Directing two to four cases is paid at half",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 50.C",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V15",
+  "V20"
+ ],
+ "reference_values": [
+  {
+   "what": "Anesthesia base units, printed on the bill as a case fact",
+   "table": "anesthesia_base_units",
+   "key": "01480",
+   "value": 3
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "10212-01",
+   "value": [
+    1003,
+    1016,
+    1201
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "28296",
+   "value": 3342870
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "28296",
+   "value": [
+    804,
+    564,
+    82
+   ]
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 36415",
+   "value": 2
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Cloverham General Hospital
+391 Mill Street, Cloverham, DE Billing 555-0124
+Hospital outpatient statement, UB-04 claim detail
+Patient: Gwendolyn Zielinski                                            Account: FM-60776
+Date of birth: October 15, 1993                                         First bill date: November 26, 2026
+Date of care: November 18, 2026                                         Bill type: Hospital outpatient
+Billed by: Cloverham General Hospital                                   Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units   Charge
+ 11/18/2026           99282            Emergency visit, lower level                                          1   651.00
+ 11/18/2026           85025            Blood cell count with white cell types                                1   127.00
+Total charges: $778.00
+Your balance: $778.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

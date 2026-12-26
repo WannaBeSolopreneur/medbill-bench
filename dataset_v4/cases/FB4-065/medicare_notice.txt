@@ -1,0 +1,12 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your outpatient claims for Part B
+Beneficiary: Valentina Abernathy-Cole
+Notice date: November 17, 2026
+Facility: Larchgarth General Hospital
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 10/12/2026       Outpatient test (71046)                              366.00             88.91            71.12              17.79
+Total you may be billed: $17.79
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

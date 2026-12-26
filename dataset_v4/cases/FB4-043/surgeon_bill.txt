@@ -1,0 +1,19 @@
+Ashthwaite Medical and Surgical Group
+638 Quarry Road, Ashthwaite, OK              Billing 555-0155
+Professional statement, CMS-1500 claim detail
+Patient: Araminta Cieslak                                               Account: LJ-43929
+Date of birth: July 29, 1948                                            Statement date: November 20, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 22                                               Medicare payment locality: 04312-00
+Billed by: Ashthwaite Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units          Charge   Allowed   Your share
+ 11/04/2026       43270           Upper scope, growth destroyed                          1        2,063.00   188.85        37.77
+ 11/04/2026       43239-59        Upper scope, tissue sample                             1          930.00   117.64        23.53
+Total charges: $2,993.00
+Your coinsurance rate: 20%
+Your share: $61.30
+Your balance: $61.30
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

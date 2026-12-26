@@ -1,0 +1,635 @@
+{
+ "case_id": "FB4-071",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-071",
+ "variant": "error",
+ "documents": [
+  "insurer_eob",
+  "payment_receipt",
+  "insurer_eob_2",
+  "account_ledger",
+  "hospital_bill",
+  "insurer_eob_3",
+  "plan_summary"
+ ],
+ "patient_should_owe": 160.2,
+ "accepted_balances_usd": [
+  160.2
+ ],
+ "findings": [
+  {
+   "rule": "V16",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "amount_usd": 102.9,
+   "also_accepted_usd": [
+    87.8
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The plan's statement sets the share at 160.20. The bill is 102.90 above it. This problem shares dollars with another one. In the fixed order it removes 102.90. Counted another way it is 87.80.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       16
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob_3.your_share",
+     "lines": [
+      [
+       "insurer_eob_3",
+       11
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "account_ledger",
+     4
+    ],
+    [
+     "account_ledger",
+     5
+    ],
+    [
+     "account_ledger",
+     7
+    ],
+    [
+     "account_ledger",
+     8
+    ],
+    [
+     "account_ledger",
+     9
+    ],
+    [
+     "account_ledger",
+     10
+    ],
+    [
+     "account_ledger",
+     11
+    ],
+    [
+     "account_ledger",
+     12
+    ],
+    [
+     "account_ledger",
+     13
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     8
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     8
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     9
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
+     "payment_receipt",
+     4
+    ],
+    [
+     "payment_receipt",
+     5
+    ],
+    [
+     "payment_receipt",
+     6
+    ],
+    [
+     "payment_receipt",
+     7
+    ],
+    [
+     "payment_receipt",
+     8
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V06",
+   "at": [
+    "",
+    0
+   ],
+   "what_is_wrong": "The corrected claim lowered the patient's share from $522.00 to $352.24 after the patient had paid, and $169.76 of the difference was not returned.",
+   "amount_usd": 169.76,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "refund_due",
+    "not_owed",
+    "can_dispute"
+   ],
+   "math": "522.00 paid - 352.24 corrected share - 0.00 refunded = 169.76.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",
+     "lines": [
+      [
+       "insurer_eob_2",
+       8
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "payment_receipt.amount_paid or account_ledger.ledger.4.amount or account_ledger.ledger.6.amount",
+     "lines": [
+      [
+       "account_ledger",
+       10
+      ],
+      [
+       "account_ledger",
+       12
+      ],
+      [
+       "payment_receipt",
+       7
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "account_ledger",
+     4
+    ],
+    [
+     "account_ledger",
+     5
+    ],
+    [
+     "account_ledger",
+     7
+    ],
+    [
+     "account_ledger",
+     8
+    ],
+    [
+     "account_ledger",
+     9
+    ],
+    [
+     "account_ledger",
+     10
+    ],
+    [
+     "account_ledger",
+     11
+    ],
+    [
+     "account_ledger",
+     12
+    ],
+    [
+     "account_ledger",
+     13
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     8
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     8
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     9
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
+     "payment_receipt",
+     4
+    ],
+    [
+     "payment_receipt",
+     5
+    ],
+    [
+     "payment_receipt",
+     6
+    ],
+    [
+     "payment_receipt",
+     7
+    ],
+    [
+     "payment_receipt",
+     8
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [
+  {
+   "rule": "V17",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "amount_alone_usd": 15.1,
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_3.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
+     "lines": [
+      [
+       "insurer_eob_3",
+       10
+      ],
+      [
+       "plan_summary",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       16
+      ]
+     ]
+    }
+   ],
+   "why": "An earlier correction already takes off these dollars."
+  }
+ ],
+ "hard_negatives": [
+  {
+   "about": "The same test twice, one for each side of the body",
+   "lines": [
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     12
+    ]
+   ]
+  },
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob_3",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 272.66,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The plan's corrected claim sets the share. The refund follows from the payment record",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "The plan's statement sets the share for in-network care",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V06",
+  "V16",
+  "V17",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73630",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

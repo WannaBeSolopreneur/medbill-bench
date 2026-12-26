@@ -1,0 +1,14 @@
+Bramstead Employee Health Plan
+PO Box 5931 Member help 555-0171
+Explanation of benefits - this is not a bill
+Patient: Amabel Haverford                                               Member ID: MF-232265
+Claim number: C6436522                                                  Date processed: October 25, 2026
+Provider: Glimmerbeck Regional Hospital                                 Patient account: DJ-24381
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 10/05/2026           Emergency, all lines                                   1,480.00              325.00       0.00     325.00
+Applied to deductible: $325.00
+Coinsurance: $0.00
+Your in-network share: $325.00
+Your share: $325.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

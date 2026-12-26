@@ -1,0 +1,776 @@
+{
+ "case_id": "FB4-025",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-025",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "doctor_bill",
+  "reading_report",
+  "aid_application",
+  "aid_policy"
+ ],
+ "patient_should_owe": 38.0,
+ "accepted_balances_usd": [
+  38.0
+ ],
+ "findings": [
+  {
+   "rule": "V21",
+   "at": [
+    "hospital_bill",
+    8
+   ],
+   "what_is_wrong": "The same service, code 73562 on November 5, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "amount_usd": 267.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The second line of code 73562 comes off. It adds 267.00 to what the patient is asked to pay.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.6.code",
+     "lines": [
+      [
+       "hospital_bill",
+       16
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.items.8.code",
+     "lines": [
+      [
+       "hospital_bill",
+       18
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "aid_application",
+     4
+    ],
+    [
+     "aid_application",
+     5
+    ],
+    [
+     "aid_application",
+     6
+    ],
+    [
+     "aid_application",
+     7
+    ],
+    [
+     "aid_application",
+     8
+    ],
+    [
+     "aid_application",
+     9
+    ],
+    [
+     "aid_application",
+     10
+    ],
+    [
+     "aid_application",
+     11
+    ],
+    [
+     "aid_policy",
+     8
+    ],
+    [
+     "aid_policy",
+     9
+    ],
+    [
+     "aid_policy",
+     10
+    ],
+    [
+     "aid_policy",
+     11
+    ],
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V18",
+   "at": [
+    "hospital_bill",
+    5
+   ],
+   "what_is_wrong": "The hospital and Glimmerhurst Radiology Group both billed the reading of the same test, code 73562. The report shows that Glimmerhurst Radiology Group read it.",
+   "amount_usd": 34.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 34.00 comes off.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.5.code or hospital_bill.items.5.charge",
+     "lines": [
+      [
+       "hospital_bill",
+       15
+      ]
+     ]
+    },
+    {
+     "about": "doctor_bill.items.1.code or doctor_bill.items.1.charge",
+     "lines": [
+      [
+       "doctor_bill",
+       9
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "aid_application",
+     4
+    ],
+    [
+     "aid_application",
+     5
+    ],
+    [
+     "aid_application",
+     6
+    ],
+    [
+     "aid_application",
+     7
+    ],
+    [
+     "aid_application",
+     8
+    ],
+    [
+     "aid_application",
+     9
+    ],
+    [
+     "aid_application",
+     10
+    ],
+    [
+     "aid_application",
+     11
+    ],
+    [
+     "aid_policy",
+     8
+    ],
+    [
+     "aid_policy",
+     9
+    ],
+    [
+     "aid_policy",
+     10
+    ],
+    [
+     "aid_policy",
+     11
+    ],
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V24",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 100% discount under the hospital's policy, but the bill shows no assistance.",
+   "amount_usd": 3526.0,
+   "also_accepted_usd": [
+    3827.0
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Guideline for 2: 21,640.00. Income 57,648.00 is within 300% of it, so the discount is 100%, and no more than 38% of charges may be billed. 3,526.00 is not owed. This problem shares dollars with another one. In the fixed order it removes 3,526.00. Counted another way it is 3,827.00.",
+   "evidence_groups": [
+    {
+     "about": "aid_application.household_income_for_the_last_12_months or aid_application.people_in_household",
+     "lines": [
+      [
+       "aid_application",
+       8
+      ],
+      [
+       "aid_application",
+       9
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       21
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "aid_application",
+     4
+    ],
+    [
+     "aid_application",
+     5
+    ],
+    [
+     "aid_application",
+     6
+    ],
+    [
+     "aid_application",
+     7
+    ],
+    [
+     "aid_application",
+     8
+    ],
+    [
+     "aid_application",
+     9
+    ],
+    [
+     "aid_application",
+     10
+    ],
+    [
+     "aid_application",
+     11
+    ],
+    [
+     "aid_policy",
+     8
+    ],
+    [
+     "aid_policy",
+     9
+    ],
+    [
+     "aid_policy",
+     10
+    ],
+    [
+     "aid_policy",
+     11
+    ],
+    [
+     "doctor_bill",
+     4
+    ],
+    [
+     "doctor_bill",
+     5
+    ],
+    [
+     "doctor_bill",
+     6
+    ],
+    [
+     "doctor_bill",
+     7
+    ],
+    [
+     "doctor_bill",
+     9
+    ],
+    [
+     "doctor_bill",
+     10
+    ],
+    [
+     "doctor_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "reading_report",
+     4
+    ],
+    [
+     "reading_report",
+     5
+    ],
+    [
+     "reading_report",
+     6
+    ],
+    [
+     "reading_report",
+     7
+    ],
+    [
+     "reading_report",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A high price that is still under five times the Medicare rate",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     11
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 3827.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 30.3",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Codes that are a reading only",
+   "citation": "Q4 2026 fee schedule, pfs_rvu.pctc_ind",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  },
+  {
+   "supports": "Medicare rate of the line. The five-times line is this benchmark's own, not a law",
+   "citation": "OPPS Addendum B October 2026 for hospitals, Q4 2026 fee schedule for doctors",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "An eligible patient is not charged more than the amounts generally billed",
+   "citation": "26 CFR 1.501(r)-5(a)(1)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  },
+  {
+   "supports": "An application counts up to day 240 after the first bill",
+   "citation": "26 CFR 1.501(r)-1(b)(3)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
+   "supports": "A complete application must be decided",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(iii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "2026 poverty guidelines",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  }
+ ],
+ "rules_tested": [
+  "V18",
+  "V21",
+  "V22",
+  "V24"
+ ],
+ "reference_values": [
+  {
+   "what": "2026 poverty guideline in dollars",
+   "table": "poverty",
+   "key": "48_states_dc 2",
+   "value": 21640
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "03202-01",
+   "value": [
+    1000,
+    1000,
+    998
+   ]
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73562",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "93970",
+   "value": 243770
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Ownership value found in this state",
+   "table": "hospitals",
+   "key": "MT Voluntary non-profit - Private",
+   "value": true
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "71046-26",
+   "value": [
+    21,
+    8,
+    1
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "73562-26",
+   "value": [
+    18,
+    9,
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Lindenbeck Radiology Group
+60 Orchard Lane, Lindenbeck, WV              Billing 555-0190
+Professional statement, CMS-1500 claim detail
+Patient: Seraphina Albescu                                              Account: JG-12584
+Statement date: November 30, 2026                                       Bill type: Professional
+Billed by: Lindenbeck Radiology Group                                   Insurance: Emberholt Shared Health Plan
+Place of service code: 22                                               Medicare payment locality: 11402-16
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/05/2026       70450-26        Doctor's reading, test 70450                           1        165.00    93.00         9.30
+Total charges: $165.00
+Your coinsurance rate: 10%
+Your share: $9.30
+Your balance: $9.30
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

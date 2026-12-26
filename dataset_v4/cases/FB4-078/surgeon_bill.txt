@@ -1,0 +1,18 @@
+Quillwick Medical and Surgical Group
+793 Harbor Avenue, Quillwick, MT               Billing 555-0171
+Professional statement, CMS-1500 claim detail
+Patient: Mirela Amberley                                                Account: BJ-29011
+Date of birth: July 23, 1939                                            Statement date: December 8, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 03202-01
+Billed by: Quillwick Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/13/2026       99213-24        Office visit, low complexity                           1        195.00    95.19        19.04
+Total charges: $195.00
+Your coinsurance rate: 20%
+Your share: $19.04
+Your balance: $19.04
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

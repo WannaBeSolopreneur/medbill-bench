@@ -1,0 +1,14 @@
+Heroncroft Imaging Hospital
+609 Canal Street, Heroncroft, DC Billing 555-0163
+Hospital outpatient statement, UB-04 claim detail
+Patient: Evander Fairweather                                            Account: MH-24258
+Date of birth: March 10, 1986                                           Statement date: December 5, 2026
+Date of care: November 13, 2026                                         Bill type: Hospital outpatient
+Insurance: Sorrelwick Mutual Health Plan
+ Date                 Code             Service                                                           Units    Charge
+ 11/13/2026           72148            MRI of the lower back, no dye                                        1    1,995.00
+Total charges: $1,995.00
+Reduction to plan price: -$945.00
+Plan payment: $0.00
+Your balance: $1,050.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

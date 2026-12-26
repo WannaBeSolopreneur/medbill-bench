@@ -1,0 +1,14 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your claims for Part B
+Beneficiary: Lorcan Banerjee-Holt
+Notice date: November 23, 2026
+Provider: Juniperstead Infusion Clinic
+Provider accepts Medicare prices: Yes
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 11/01/2026       J9299, 240 units                                 11,898.00           8,205.84         6,564.67           1,641.17
+ 11/01/2026       96413, 1 unit                                        216.00            119.19            95.35              23.84
+Total you may be billed: $1,665.01
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

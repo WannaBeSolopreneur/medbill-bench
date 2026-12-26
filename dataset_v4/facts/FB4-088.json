@@ -1,0 +1,1209 @@
+{
+ "case_id": "FB4-088",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FC-55511",
+   "printed": "FC-55511",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728417,
+   "printed": "May 4, 1995",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1995-05-04"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739951,
+   "printed": "December 1, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-12-01"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "October 29, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Brambourne Surgery Group",
+   "printed": "Brambourne Surgery Group",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dapplemoor Shared Health Plan",
+   "printed": "Dapplemoor Shared Health Plan",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 22,
+   "printed": "22",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "surgeon_bill",
+   "line": 10,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4485000,
+   "printed": "4,485.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "surgeon_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29805",
+   "printed": "29805",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, look only",
+   "printed": "Shoulder scope, look only",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 928000,
+   "printed": "928.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5413000,
+   "printed": "$5,413.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5413000,
+   "printed": "$5,413.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "operation_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "operation_record",
+   "line": 4
+  },
+  {
+   "name": "operation_record.date_of_operation",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "October 29, 2026",
+   "document": "operation_record",
+   "line": 5,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "operation_record.procedures.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "operation_record",
+   "line": 7,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "operation_record.procedures.1.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.1.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right shoulder",
+   "printed": "Right shoulder",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.1.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "operation_record",
+   "line": 7
+  },
+  {
+   "name": "operation_record.procedures.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "operation_record",
+   "line": 8,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "operation_record.procedures.2.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29805",
+   "printed": "29805",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "operation_record.procedures.2.body_site",
+   "kind": "text",
+   "unit": "text",
+   "value": "Right shoulder",
+   "printed": "Right shoulder",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "operation_record.procedures.2.session",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "operation_record",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-400513",
+   "printed": "MH-400513",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C7180713",
+   "printed": "C7180713",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739942,
+   "printed": "November 22, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-22"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Brambourne Surgery Group",
+   "printed": "Brambourne Surgery Group",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery",
+   "printed": "Scheduled surgery",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "insurer_eob",
+   "line": 9,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery, all lines",
+   "printed": "Scheduled surgery, all lines",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 5413000,
+   "printed": "5,413.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1614000,
+   "printed": "1,614.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1452600,
+   "printed": "1,452.60",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 161400,
+   "printed": "161.40",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramcote Medical Center",
+   "printed": "Bramcote Medical Center",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.place_of_care_network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 161400,
+   "printed": "$161.40",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "consent_form.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "consent_form",
+   "line": 7
+  },
+  {
+   "name": "consent_form.out_of_network_provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Brambourne Surgery Group",
+   "printed": "Brambourne Surgery Group",
+   "document": "consent_form",
+   "line": 8
+  },
+  {
+   "name": "consent_form.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramcote Medical Center",
+   "printed": "Bramcote Medical Center",
+   "document": "consent_form",
+   "line": 9
+  },
+  {
+   "name": "consent_form.appointment_made_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739894,
+   "printed": "October 5, 2026",
+   "document": "consent_form",
+   "line": 10,
+   "iso": "2026-10-05"
+  },
+  {
+   "name": "consent_form.date_and_time_of_surgery",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065482400,
+   "printed": "October 29, 2026 at 8:00 AM",
+   "document": "consent_form",
+   "line": 11,
+   "iso": "2026-10-29T08:00"
+  },
+  {
+   "name": "consent_form.good_faith_estimate_of_the_surgeon_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4485000,
+   "printed": "$4,485.00",
+   "document": "consent_form",
+   "line": 12
+  },
+  {
+   "name": "consent_form.in_network_surgeons_available_at_this_facility",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "consent_form",
+   "line": 13
+  },
+  {
+   "name": "consent_form.notice_received_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065479760,
+   "printed": "October 27, 2026 at 12:00 PM",
+   "document": "consent_form",
+   "line": 16,
+   "iso": "2026-10-27T12:00"
+  },
+  {
+   "name": "consent_form.signed_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065481575,
+   "printed": "October 28, 2026 at 6:15 PM",
+   "document": "consent_form",
+   "line": 17,
+   "iso": "2026-10-28T18:15"
+  },
+  {
+   "name": "consent_form.signature",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "consent_form",
+   "line": 18
+  },
+  {
+   "name": "anesthesia_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "AJ-27429",
+   "printed": "AJ-27429",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "October 29, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "anesthesia_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "anesthesia_bill",
+   "line": 5
+  },
+  {
+   "name": "anesthesia_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dapplemoor Shared Health Plan",
+   "printed": "Dapplemoor Shared Health Plan",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.base_units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 5,
+   "printed": "5",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.time_units_billed",
+   "kind": "text",
+   "unit": "text",
+   "value": "9.5",
+   "printed": "9.5",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.price_per_unit",
+   "kind": "money",
+   "unit": "mills",
+   "value": 90000,
+   "printed": "$90.00",
+   "document": "anesthesia_bill",
+   "line": 8
+  },
+  {
+   "name": "anesthesia_bill.share_of_full_price_billed",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Brindledale Anesthesia Partners",
+   "printed": "Brindledale Anesthesia Partners",
+   "document": "anesthesia_bill",
+   "line": 10
+  },
+  {
+   "name": "anesthesia_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "anesthesia_bill",
+   "line": 12,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "anesthesia_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01630",
+   "printed": "01630",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for shoulder surgery",
+   "printed": "Anesthesia for shoulder surgery",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1696500,
+   "printed": "1,696.50",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1305000,
+   "printed": "1,305.00",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130500,
+   "printed": "130.50",
+   "document": "anesthesia_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1696500,
+   "printed": "$1,696.50",
+   "document": "anesthesia_bill",
+   "line": 13
+  },
+  {
+   "name": "anesthesia_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "anesthesia_bill",
+   "line": 14
+  },
+  {
+   "name": "anesthesia_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130500,
+   "printed": "$130.50",
+   "document": "anesthesia_bill",
+   "line": 15
+  },
+  {
+   "name": "anesthesia_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130500,
+   "printed": "$130.50",
+   "document": "anesthesia_bill",
+   "line": 16
+  },
+  {
+   "name": "anesthesia_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "anesthesia_record",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_record.anesthesia_start",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065482400,
+   "printed": "October 29, 2026 at 8:00 AM",
+   "document": "anesthesia_record",
+   "line": 5,
+   "iso": "2026-10-29T08:00"
+  },
+  {
+   "name": "anesthesia_record.anesthesia_end",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065482542,
+   "printed": "October 29, 2026 at 10:22 AM",
+   "document": "anesthesia_record",
+   "line": 6,
+   "iso": "2026-10-29T10:22"
+  },
+  {
+   "name": "anesthesia_record.cases_directed_at_the_same_time",
+   "kind": "count",
+   "unit": "whole",
+   "value": 2,
+   "printed": "2",
+   "document": "anesthesia_record",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "LR-77752",
+   "printed": "LR-77752",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "October 29, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739946,
+   "printed": "November 26, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-26"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dapplemoor Shared Health Plan",
+   "printed": "Dapplemoor Shared Health Plan",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "hospital_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27651000,
+   "printed": "27,651.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 16314000,
+   "printed": "16,314.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1631400,
+   "printed": "1,631.40",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "hospital_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "85025",
+   "printed": "85025",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood cell count with white cell types",
+   "printed": "Blood cell count with white cell types",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 255000,
+   "printed": "255.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 142000,
+   "printed": "142.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 14200,
+   "printed": "14.20",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27906000,
+   "printed": "$27,906.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1645600,
+   "printed": "$1,645.60",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1645600,
+   "printed": "$1,645.60",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-400513",
+   "printed": "MH-400513",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C3279528",
+   "printed": "C3279528",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Bramcote Medical Center",
+   "printed": "Bramcote Medical Center",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "LR-77752",
+   "printed": "LR-77752",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care",
+   "printed": "Outpatient care",
+   "document": "insurer_eob_2",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "insurer_eob_2",
+   "line": 9,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient care, all lines",
+   "printed": "Outpatient care, all lines",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 27906000,
+   "printed": "27,906.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 10202000,
+   "printed": "10,202.00",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9181800,
+   "printed": "9,181.80",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1020200,
+   "printed": "1,020.20",
+   "document": "insurer_eob_2",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3786000,
+   "printed": "$3,786.00",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1020200,
+   "printed": "$1,020.20",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Commercial PPO",
+   "printed": "Commercial PPO",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.your_coinsurance_after_the_deductible",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 10000,
+   "printed": "10%",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.in_network_yearly_limit_on_your_costs",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4500000,
+   "printed": "$4,500.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.persons_covered",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "plan_summary",
+   "line": 8
+  }
+ ]
+}

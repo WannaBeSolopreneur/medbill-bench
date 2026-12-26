@@ -1,0 +1,17 @@
+Pebblefell Memorial Hospital
+163 Station Road, Pebblefell, ID Billing 555-0188
+Hospital outpatient statement, UB-04 claim detail
+Patient: Dashiell Albescu                                               Account: HD-90135
+Date of birth: January 28, 1963                                         Date of service: October 19, 2026
+First bill date: November 1, 2026                                       Billed by: Pebblefell Memorial Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units      Charge
+ 10/19/2026           47562            Gallbladder removed through small cuts                               1     11,982.00
+ 10/19/2026           85610            Clotting time test                                                   1        77.00
+ 10/19/2026           76775            Kidney ultrasound, part of the area                                  1       351.00
+ 10/19/2026           85025            Blood cell count with white cell types                               1       275.00
+ 10/19/2026           76770            Kidney ultrasound, whole area                                        1       358.00
+Total charges: $13,043.00
+Your balance: $13,043.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

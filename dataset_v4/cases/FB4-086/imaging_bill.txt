@@ -1,0 +1,12 @@
+Thornstead Breast Imaging Center
+270 Garden Avenue, Thornstead, CA                Billing 555-0185
+Professional statement, CMS-1500 claim detail
+Patient: Beatrix Silvestri                                              Account: MW-40728
+Date of birth: April 7, 1966                                            Statement date: October 31, 2026
+Date of care: October 2, 2026                                           Bill type: Professional
+Insurance: Marlgate Employee Health Plan
+ Date                 Code             Service                                                      Units      Charge
+ 10/02/2026           77067            Screening breast X-ray, both sides                                  1   327.00
+Total charges: $327.00
+Your balance: $327.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

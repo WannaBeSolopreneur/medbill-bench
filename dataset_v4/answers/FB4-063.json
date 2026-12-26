@@ -1,0 +1,117 @@
+{
+ "case_id": "FB4-063",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P04",
+ "variant": "clean",
+ "documents": [
+  "doctor_bill",
+  "visit_record"
+ ],
+ "patient_should_owe": 45.9,
+ "accepted_balances_usd": [
+  45.9
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Modifier 59 on a wound treatment at a separate site",
+   "lines": [
+    [
+     "doctor_bill",
+     12
+    ],
+    [
+     "visit_record",
+     9
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V14"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "practitioner 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "11302-00",
+   "value": [
+    1000,
+    983,
+    706
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    56,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    13,
+    5
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "11042",
+   "value": [
+    98,
+    286,
+    13
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "97597",
+   "value": [
+    75,
+    224,
+    5
+   ]
+  }
+ ]
+}

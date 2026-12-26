@@ -1,0 +1,14 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your claims for Part B
+Beneficiary: Alarice Rautenberg
+Notice date: December 8, 2026
+Provider: Sorreldale Infusion Clinic
+Provider accepts Medicare prices: Yes
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 11/16/2026       J1745, 50 units                                    2,089.00          1,492.80         1,194.24             298.56
+ 11/16/2026       96413, 1 unit                                        242.00            129.16          103.33               25.83
+Total you may be billed: $324.39
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

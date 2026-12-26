@@ -1,0 +1,15 @@
+Glimmergate General Hospital
+490 Harbor Avenue, Glimmergate, NH Billing 555-0199
+Hospital outpatient statement, UB-04 claim detail
+Patient: Benedikt Corrigan-Vale                                         Account: TW-41454
+Date of service: November 13, 2026                                      Statement date: December 11, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Ferngarth Shared Health Plan
+ Date             Code            Service                                            Units          Charge    Allowed    Your share
+ 11/13/2026       29881           Operating room and recovery                            1        13,572.00   8,143.00     2,035.75
+ 11/13/2026       85025           Blood cell count with white cell types                 1          140.00      70.00        17.50
+Total charges: $13,712.00
+Your coinsurance rate: 25%
+Your share: $2,053.25
+Your balance: $2,053.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

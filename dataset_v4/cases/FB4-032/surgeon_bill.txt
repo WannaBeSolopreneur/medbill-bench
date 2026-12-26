@@ -1,0 +1,13 @@
+Mossbrae Surgery Group
+316 Station Road, Mossbrae, MS              Billing 555-0147
+Professional statement, CMS-1500 claim detail
+Patient: Calliope Abernathy-Cole                                        Account: JT-65794
+Date of birth: July 19, 1984                                            Statement date: December 5, 2026
+Date of service: November 2, 2026                                       Bill type: Professional
+Billed by: Mossbrae Surgery Group                                       Insurance: Bramgarth Mutual Health Plan
+Place of service code: 22
+ Date                 Code             Service                                                      Units           Charge
+ 11/02/2026           29827            Shoulder scope, tendon repair                                       1      4,367.00
+Total charges: $4,367.00
+Your balance: $4,367.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

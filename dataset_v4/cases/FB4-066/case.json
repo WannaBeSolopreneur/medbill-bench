@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-066",
+ "title": "Planned surgery without insurance",
+ "today": "2026-12-14",
+ "patient_note": "I do not have insurance. I had a planned operation and got three bills. I also kept the estimate.",
+ "documents": [
+  {
+   "id": "good_faith_estimate",
+   "title": "Good faith estimate for scheduled care",
+   "from": "Copperham General Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Copperham General Hospital"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Rowangate Surgical Group"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Kestrelwold Anesthesia Partners"
+  },
+  {
+   "id": "anesthesia_record",
+   "title": "Anesthesia record",
+   "from": "Kestrelwold Anesthesia Partners"
+  }
+ ]
+}

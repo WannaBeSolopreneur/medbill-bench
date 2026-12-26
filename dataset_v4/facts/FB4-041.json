@@ -1,0 +1,548 @@
+{
+ "case_id": "FB4-041",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Genevieve Pemberton",
+   "printed": "Genevieve Pemberton",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DG-81558",
+   "printed": "DG-81558",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 728986,
+   "printed": "November 23, 1996",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1996-11-23"
+  },
+  {
+   "name": "hospital_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739926,
+   "printed": "November 6, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-06"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hollycroft Community Hospital",
+   "printed": "Hollycroft Community Hospital",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.tax_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "501(c)(3) tax-exempt",
+   "printed": "501(c)(3) tax-exempt",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.coding_rules",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare (CMS)",
+   "printed": "Medicare (CMS)",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Voluntary non-profit - Private",
+   "printed": "Voluntary non-profit - Private",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99284",
+   "printed": "99284",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, higher level",
+   "printed": "Emergency visit, higher level",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1389000,
+   "printed": "1,389.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73610",
+   "printed": "73610",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the ankle, full set",
+   "printed": "X-ray of the ankle, full set",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 363000,
+   "printed": "363.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Heart damage blood test",
+   "printed": "Heart damage blood test",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 4,
+   "printed": "4",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 944000,
+   "printed": "944.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 14,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73610",
+   "printed": "73610",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the ankle, full set",
+   "printed": "X-ray of the ankle, full set",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 363000,
+   "printed": "363.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "hospital_bill",
+   "line": 15,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "71046",
+   "printed": "71046",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Chest pictures, front and side",
+   "printed": "Chest pictures, front and side",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 328000,
+   "printed": "328.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3387000,
+   "printed": "$3,387.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3387000,
+   "printed": "$3,387.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Genevieve Pemberton",
+   "printed": "Genevieve Pemberton",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "October 26, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "visit_record.units_record.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739915,
+   "printed": "10/26/2026",
+   "document": "visit_record",
+   "line": 7,
+   "iso": "2026-10-26"
+  },
+  {
+   "name": "visit_record.units_record.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "84484",
+   "printed": "84484",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "visit_record.units_record.1.units_documented",
+   "kind": "count",
+   "unit": "whole",
+   "value": 4,
+   "printed": "4",
+   "document": "visit_record",
+   "line": 7
+  },
+  {
+   "name": "aid_application.applicant",
+   "kind": "text",
+   "unit": "text",
+   "value": "Genevieve Pemberton",
+   "printed": "Genevieve Pemberton",
+   "document": "aid_application",
+   "line": 4
+  },
+  {
+   "name": "aid_application.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DG-81558",
+   "printed": "DG-81558",
+   "document": "aid_application",
+   "line": 5
+  },
+  {
+   "name": "aid_application.application_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739945,
+   "printed": "November 25, 2026",
+   "document": "aid_application",
+   "line": 6,
+   "iso": "2026-11-25"
+  },
+  {
+   "name": "aid_application.application_complete",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "aid_application",
+   "line": 7
+  },
+  {
+   "name": "aid_application.people_in_household",
+   "kind": "count",
+   "unit": "whole",
+   "value": 6,
+   "printed": "6",
+   "document": "aid_application",
+   "line": 8
+  },
+  {
+   "name": "aid_application.household_income_for_the_last_12_months",
+   "kind": "money",
+   "unit": "mills",
+   "value": 133035000,
+   "printed": "$133,035.00",
+   "document": "aid_application",
+   "line": 9
+  },
+  {
+   "name": "aid_application.income_proof_attached",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "aid_application",
+   "line": 10
+  },
+  {
+   "name": "aid_application.where_the_household_lives",
+   "kind": "text",
+   "unit": "text",
+   "value": "48 states or DC",
+   "printed": "48 states or DC",
+   "document": "aid_application",
+   "line": 11
+  },
+  {
+   "name": "aid_policy.tiers.1.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Up to 200% of the guideline",
+   "printed": "Up to 200% of the guideline",
+   "document": "aid_policy",
+   "line": 8
+  },
+  {
+   "name": "aid_policy.tiers.1.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 100000,
+   "printed": "100%",
+   "document": "aid_policy",
+   "line": 8
+  },
+  {
+   "name": "aid_policy.tiers.2.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Above 200% and up to 300% of the guideline",
+   "printed": "Above 200% and up to 300% of the guideline",
+   "document": "aid_policy",
+   "line": 9
+  },
+  {
+   "name": "aid_policy.tiers.2.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 60000,
+   "printed": "60%",
+   "document": "aid_policy",
+   "line": 9
+  },
+  {
+   "name": "aid_policy.tiers.3.household_income",
+   "kind": "text",
+   "unit": "text",
+   "value": "Above 300% of the guideline",
+   "printed": "Above 300% of the guideline",
+   "document": "aid_policy",
+   "line": 10
+  },
+  {
+   "name": "aid_policy.tiers.3.discount_on_your_balance",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 0,
+   "printed": "0%",
+   "document": "aid_policy",
+   "line": 10
+  },
+  {
+   "name": "aid_policy.amounts_generally_billed_percentage",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 31000,
+   "printed": "31% of gross charges",
+   "document": "aid_policy",
+   "line": 11
+  },
+  {
+   "name": "aid_policy.emergency_phone_line",
+   "kind": "text",
+   "unit": "text",
+   "value": "Open all day",
+   "printed": "Open all day",
+   "document": "aid_policy",
+   "line": 12
+  }
+ ]
+}

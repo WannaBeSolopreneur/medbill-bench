@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-071",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 102.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The corrected claim lowered the patient's share from $522.00 to $352.24 after the patient had paid, and $169.76 of the difference was not returned.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    }
+   ],
+   "amount_usd": 169.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 160.2,
+ "questions": []
+}

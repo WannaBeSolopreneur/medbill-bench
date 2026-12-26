@@ -1,0 +1,15 @@
+Nettlefell Memorial Hospital
+121 Bridge Street, Nettlefell, DE Billing 555-0162
+Hospital outpatient statement, UB-04 claim detail
+Patient: Saoirse Sandoval-Pike                                          Account: CD-77916
+Date of birth: August 10, 1977                                          First bill date: November 18, 2026
+Date of care: November 10, 2026                                         Bill type: Hospital outpatient
+Billed by: Nettlefell Memorial Hospital                                 Insurance: None, self-pay
+Tax status: 501(c)(3) tax-exempt
+Hospital ownership: Voluntary non-profit - Private
+ Date                 Code             Service                                                           Units   Charge
+ 11/10/2026           99282            Emergency visit, lower level                                          1   481.00
+ 11/10/2026           80053            Blood chemistry group of 14 tests                                     1   280.00
+Total charges: $761.00
+Your balance: $761.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-075",
+ "findings": [
+  {
+   "what_is_wrong": "This was emergency care at an out-of-network hospital. The hospital may not bill more than the patient's in-network share of $325.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    }
+   ],
+   "amount_usd": 933.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The plan did not count the $325.00 paid for out-of-network emergency care toward the in-network deductible, so the later claim cost too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 67.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 882.5,
+ "questions": []
+}

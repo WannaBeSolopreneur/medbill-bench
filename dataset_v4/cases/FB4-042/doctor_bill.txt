@@ -1,0 +1,22 @@
+Rowanfell Medical and Surgical Group
+773 Station Road, Rowanfell, ME              Billing 555-0162
+Professional statement, CMS-1500 claim detail
+Patient: Vivienne Kaltenbach                                            Account: TC-63175
+Date of birth: March 3, 1937                                            Statement date: December 19, 2026
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 14112-03
+Billed by: Rowanfell Medical and Surgical Group
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/24/2026       99214           Office visit, middle complexity                        1        307.00   133.28        26.66
+ 11/29/2026       17000           First early skin spot treated                          1        162.00    65.33        13.07
+ 11/29/2026       17003           Each further skin spot treated, 2 to 14               13        234.00    81.90        16.38
+ 12/03/2026       20610           Needle into a large joint                              1        144.00    66.85        13.37
+ 12/03/2026       20610-76        Needle into a large joint                              1        144.00    66.85        13.37
+Total charges: $991.00
+Your coinsurance rate: 20%
+Your share: $82.85
+Your balance: $82.85
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

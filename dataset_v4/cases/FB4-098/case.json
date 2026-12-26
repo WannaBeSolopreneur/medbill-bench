@@ -1,0 +1,43 @@
+{
+ "case_id": "FB4-098",
+ "title": "Screening and other care in one plan year",
+ "today": "2026-12-24",
+ "patient_note": "These are my medical papers for this fall. I have not paid any of the open bills.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Wrencroft Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hazelfell Mutual Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Ashdale Family Practice"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Pewterthwaite General Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Pewterthwaite General Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hazelfell Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Hazelfell Mutual Health Plan"
+  }
+ ]
+}

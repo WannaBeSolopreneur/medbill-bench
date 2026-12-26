@@ -1,0 +1,13 @@
+{
+ "case_id": "FB4-053",
+ "title": "Hospital visit without insurance",
+ "today": "2027-01-19",
+ "patient_note": "I do not have insurance. These are the papers I have from my hospital visit.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Fernlea Community Hospital"
+  }
+ ]
+}

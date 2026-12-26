@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-084",
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill has 13.4 time units. The record shows 144 minutes, which is 9.6 units.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    }
+   ],
+   "amount_usd": 269.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital billed at least $400 more than its good faith estimate, so the bill can go to patient-provider dispute resolution.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 950.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 33866.6,
+ "questions": []
+}

@@ -1,0 +1,19 @@
+Copperham General Hospital
+260 Mill Street, Copperham, CT Billing 555-0139
+Hospital outpatient statement, UB-04 claim detail
+Patient: Marguerite Dimitriou                                           Account: TD-16731
+Date of birth: February 19, 1996                                        Date of service: October 26, 2026
+First bill date: November 14, 2026                                      Billed by: Copperham General Hospital
+Care team role: Hospital                                                Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                           Units     Charge
+ 10/26/2026           29827            Shoulder scope, tendon repair                                        1    22,462.00
+ 10/26/2026           85025            Blood cell count with white cell types                               1      132.00
+ 10/26/2026           81001            Urine test with microscope                                           1      166.00
+ 10/26/2026           87086            Urine culture                                                        1      231.00
+ 10/26/2026           71046            Chest pictures, front and side                                       1      213.00
+ 10/26/2026           36415            Blood draw                                                           2      508.00
+ 10/26/2026           85730            Second clotting test                                                 1      198.00
+Total charges: $23,910.00
+Your balance: $23,910.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

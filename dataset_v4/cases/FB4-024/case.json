@@ -1,0 +1,43 @@
+{
+ "case_id": "FB4-024",
+ "title": "Planned surgery with an outside surgeon",
+ "today": "2026-12-19",
+ "patient_note": "I had planned surgery at a hospital in my network. The surgeon's group sent its own bill. I signed a form before the surgery.",
+ "documents": [
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Osierlea Surgery Group"
+  },
+  {
+   "id": "operation_record",
+   "title": "Operation record",
+   "from": "Rushcote Regional Hospital"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hollybrae Mutual Health Plan"
+  },
+  {
+   "id": "consent_form",
+   "title": "Surprise billing protection notice and consent",
+   "from": "Osierlea Surgery Group"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Rushcote Regional Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Hollybrae Mutual Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Hollybrae Mutual Health Plan"
+  }
+ ]
+}

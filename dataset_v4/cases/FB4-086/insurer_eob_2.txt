@@ -1,0 +1,12 @@
+Marlgate Employee Health Plan
+PO Box 6687 Member help 555-0155
+Explanation of benefits - this is not a bill
+Patient: Beatrix Silvestri                                              Member ID: ME-540701
+Claim number: C9029889                                                  Date processed: November 1, 2026
+Provider: Clovergarth General Hospital                                  Patient account: JA-79118
+Network status: In network                                              Type of care: Outpatient care
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/12/2026           Outpatient care, all lines                             2,366.00             1,163.00     814.10     348.90
+Counted toward the yearly limit before this claim: $7,833.00
+Your share: $348.90
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

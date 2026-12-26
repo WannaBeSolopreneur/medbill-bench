@@ -1,0 +1,23 @@
+Coppershaw Medical Center
+247 Ridge Road, Coppershaw, IN Billing 555-0108
+Hospital outpatient statement, UB-04 claim detail
+Patient: Abelard Hoshino-Reed                                           Account: LL-74829
+Date of birth: December 5, 1979                                         Statement date: November 5, 2026
+Date of care: October 3, 2026                                           Bill type: Hospital outpatient
+Billed by: Coppershaw Medical Center                                    Insurance: Mallowwick Family Health Plan
+Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 10/03/2026       99283           Emergency visit, middle level                          1        906.00    670.00      268.00
+ 10/03/2026       85610           Clotting time test                                     1        106.00     86.00       34.40
+ 10/03/2026       73110           X-ray of the wrist, full set                           1        362.00    300.00      120.00
+ 10/03/2026       84484           Heart damage blood test                                1        239.00    203.00       81.20
+ 10/03/2026       85025           Blood cell count with white cell types                 1         61.00     43.00       17.20
+ 10/03/2026       85027           Blood cell count                                       1        270.00    237.00       94.80
+ 10/03/2026       96374           Medicine pushed into a vein, first drug                1        760.00    554.00      221.60
+Total charges: $2,704.00
+Your coinsurance rate: 40%
+Your share: $837.20
+Your balance: $837.20
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

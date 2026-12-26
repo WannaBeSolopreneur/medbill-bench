@@ -1,0 +1,15 @@
+Quillrigg Radiology Group
+765 Church Street, Quillrigg, SD               Billing 555-0101
+Professional statement, CMS-1500 claim detail
+Patient: Silvester Amberley                                             Account: EC-96078
+Statement date: November 27, 2026                                       Bill type: Professional
+Billed by: Quillrigg Radiology Group                                    Place of service code: 22
+Medicare payment locality: 03402-02
+Insurance: Birchmoor Employee Health Plan
+ Date             Code            Service                                            Units        Charge   Allowed   Your share
+ 11/09/2026       73110-26        Doctor's reading, test 73110                           1        184.00   105.00        42.00
+Total charges: $184.00
+Your coinsurance rate: 40%
+Your share: $42.00
+Your balance: $42.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

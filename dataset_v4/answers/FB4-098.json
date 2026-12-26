@@ -1,0 +1,134 @@
+{
+ "case_id": "FB4-098",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-098",
+ "variant": "clean",
+ "documents": [
+  "imaging_bill",
+  "insurer_eob",
+  "imaging_order",
+  "hospital_bill",
+  "visit_record",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 663.0,
+ "accepted_balances_usd": [
+  663.0
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Cost sharing for a screening out of network, when the plan has centers in its network",
+   "lines": [
+    [
+     "imaging_bill",
+     11
+    ]
+   ]
+  },
+  {
+   "about": "A repeated test, marked with the repeat modifier",
+   "lines": [
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "No cost sharing for listed preventive care; out-of-network care is exempt when the network has a provider",
+   "citation": "45 CFR 147.130(a)(1), (a)(3)(i)-(ii)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/ecfr_45_147.130.xml"
+  },
+  {
+   "supports": "Screening at least every two years, starting between 40 and 50",
+   "citation": "HRSA women's preventive services guidelines",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/hrsa_womens_preventive_services_guidelines.html"
+  },
+  {
+   "supports": "Breast cancer screening every two years, ages 40 to 74, grade B",
+   "citation": "USPSTF A and B list (April 2024)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/uspstf_a_and_b_recommendations.csv"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V05",
+  "V14",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "11042",
+   "value": 415320
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73610",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "97597",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  }
+ ]
+}

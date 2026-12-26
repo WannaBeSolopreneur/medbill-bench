@@ -1,0 +1,692 @@
+{
+ "case_id": "FB4-044",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-044",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "visit_record",
+  "assistance_application",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 0.0,
+ "accepted_balances_usd": [
+  0.0
+ ],
+ "findings": [
+  {
+   "rule": "V14",
+   "at": [
+    "hospital_bill",
+    2
+   ],
+   "what_is_wrong": "Code 12001 was billed apart from code 29515 with modifier 59, but the record shows the same body site and the same session.",
+   "amount_usd": 153.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Without a separate site or session 12001 is part of 29515. The patient's part of that line is 153.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.2.code",
+     "lines": [
+      [
+       "hospital_bill",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "visit_record.procedures.1.body_site or visit_record.procedures.2.body_site",
+     "lines": [
+      [
+       "visit_record",
+       7
+      ],
+      [
+       "visit_record",
+       8
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_application",
+     4
+    ],
+    [
+     "assistance_application",
+     5
+    ],
+    [
+     "assistance_application",
+     6
+    ],
+    [
+     "assistance_application",
+     7
+    ],
+    [
+     "assistance_application",
+     8
+    ],
+    [
+     "assistance_application",
+     9
+    ],
+    [
+     "assistance_application",
+     10
+    ],
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "assistance_policy",
+     9
+    ],
+    [
+     "assistance_policy",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V20",
+   "at": [
+    "hospital_bill",
+    3
+   ],
+   "what_is_wrong": "The bill has 6 units of code 84484 for one day. Medicare allows at most 4.",
+   "amount_usd": 73.5,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "2 of 6 units come off. The patient's part of them is 73.50.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.3.units",
+     "lines": [
+      [
+       "hospital_bill",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_application",
+     4
+    ],
+    [
+     "assistance_application",
+     5
+    ],
+    [
+     "assistance_application",
+     6
+    ],
+    [
+     "assistance_application",
+     7
+    ],
+    [
+     "assistance_application",
+     8
+    ],
+    [
+     "assistance_application",
+     9
+    ],
+    [
+     "assistance_application",
+     10
+    ],
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "assistance_policy",
+     9
+    ],
+    [
+     "assistance_policy",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V08",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "Household income falls in the 100% tier of the hospital's policy, but the patient got 75%.",
+   "amount_usd": 748.75,
+   "also_accepted_usd": [
+    975.25
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "2026 guideline for 3 people 27,320.00. 250% of it is 68,300.00. Income 68,275.00 is not above it, so the discount is 100%. 748.75 is not owed. This problem shares dollars with another one. In the fixed order it removes 748.75. Counted another way it is 975.25.",
+   "evidence_groups": [
+    {
+     "about": "assistance_application.household_income_for_the_last_12_months",
+     "lines": [
+      [
+       "assistance_application",
+       7
+      ]
+     ]
+    },
+    {
+     "about": "assistance_letter.discount_given or hospital_bill.your_balance or hospital_bill.financial_assistance_adjustment",
+     "lines": [
+      [
+       "assistance_letter",
+       8
+      ],
+      [
+       "hospital_bill",
+       20
+      ],
+      [
+       "hospital_bill",
+       21
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "assistance_application",
+     4
+    ],
+    [
+     "assistance_application",
+     5
+    ],
+    [
+     "assistance_application",
+     6
+    ],
+    [
+     "assistance_application",
+     7
+    ],
+    [
+     "assistance_application",
+     8
+    ],
+    [
+     "assistance_application",
+     9
+    ],
+    [
+     "assistance_application",
+     10
+    ],
+    [
+     "assistance_letter",
+     4
+    ],
+    [
+     "assistance_letter",
+     5
+    ],
+    [
+     "assistance_letter",
+     6
+    ],
+    [
+     "assistance_letter",
+     7
+    ],
+    [
+     "assistance_letter",
+     8
+    ],
+    [
+     "assistance_policy",
+     7
+    ],
+    [
+     "assistance_policy",
+     8
+    ],
+    [
+     "assistance_policy",
+     9
+    ],
+    [
+     "assistance_policy",
+     10
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "hospital_bill",
+     20
+    ],
+    [
+     "hospital_bill",
+     21
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "A repeated test, marked with the repeat modifier",
+   "lines": [
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 975.25,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "2026 poverty guideline for three people, $27,320",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  }
+ ],
+ "rules_tested": [
+  "V08",
+  "V14",
+  "V20",
+  "V21"
+ ],
+ "reference_values": [
+  {
+   "what": "2026 poverty guideline in dollars",
+   "table": "poverty",
+   "key": "48_states_dc 3",
+   "value": 27320
+  },
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 29515|12001",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "12001",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "29515",
+   "value": 166020
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73630",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

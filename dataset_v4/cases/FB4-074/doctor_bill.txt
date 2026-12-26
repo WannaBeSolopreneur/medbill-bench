@@ -1,0 +1,13 @@
+Hazelstead Radiology Group
+650 Mill Street, Hazelstead, MA              Billing 555-0137
+Professional statement, CMS-1500 claim detail
+Patient: Magdalena Sorensen-Bly                                         Account: FT-79586
+Statement date: November 7, 2026                                        Bill type: Professional
+Billed by: Hazelstead Radiology Group                                   Place of service code: 22
+Medicare payment locality: 14212-01
+Insurance: Sparrowwick Mutual Health Plan
+ Date                 Code             Service                                                      Units   Charge
+ 10/18/2026           71046-26         Doctor's reading, test 71046                                    1    30.00
+Total charges: $30.00
+Your balance: $30.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

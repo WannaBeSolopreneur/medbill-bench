@@ -1,0 +1,16 @@
+Larchgarth General Hospital
+340 Garden Avenue, Larchgarth, IA Billing 555-0129
+Inpatient statement, UB-04 claim detail
+Patient: Valentina Abernathy-Cole                                       Account: AW-44059
+Date of birth: June 8, 1945                                             Statement date: November 21, 2026
+Admission date: October 14, 2026                                        Discharge date: October 16, 2026
+Bill type: Hospital inpatient                                           Insurance: Medicare Parts A and B
+Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units      Charge
+ 10/14/2026           -                Room and nursing care, per day                                       2    4,980.00
+ 10/14/2026           -                Operating room                                                       1   10,530.00
+ 10/14/2026           -                Medicines                                                            1    1,380.00
+Total charges: $16,890.00
+Medicare payment and price reduction: -$16,890.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

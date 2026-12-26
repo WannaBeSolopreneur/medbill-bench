@@ -1,0 +1,13 @@
+Fallowstead Surgery Group
+215 Quarry Road, Fallowstead, WI               Billing 555-0188
+Professional statement, CMS-1500 claim detail
+Patient: Yevgenia Boateng                                               Account: EN-16546
+Date of birth: August 26, 1974                                          Statement date: December 19, 2026
+Date of service: November 16, 2026                                      Bill type: Professional
+Billed by: Fallowstead Surgery Group                                    Place of service code: 22
+Insurance: Fernthwaite Shared Health Plan
+ Date                 Code             Service                                                      Units     Charge
+ 11/16/2026           64721            Wrist nerve freed                                               1    1,734.00
+Total charges: $1,734.00
+Your balance: $1,734.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

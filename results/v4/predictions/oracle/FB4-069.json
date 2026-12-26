@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-069",
+ "findings": [
+  {
+   "what_is_wrong": "Code 85027 was billed next to code 85025 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 94.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient had only $504.00 left before the plan's yearly limit, but is asked to pay more.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 238.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The patient was approved for financial assistance, but the bill is above the hospital's own limit of 15% of gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 138.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 365.1,
+ "questions": []
+}

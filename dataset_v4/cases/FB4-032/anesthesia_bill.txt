@@ -1,0 +1,17 @@
+Yarrowcombe Anesthesia Partners
+676 Meadow Road, Yarrowcombe, MS Billing 555-0102
+Professional statement, CMS-1500 claim detail
+Patient: Calliope Abernathy-Cole                                        Account: WH-39871
+Date of service: November 2, 2026                                       Bill type: Professional
+Insurance: Bramgarth Mutual Health Plan                                 Network status: In network
+Coding rules: Medicare (CMS)                                            Base units: 5
+Time units billed: 9.3                                                  Price per unit: $63.00
+Share of full price billed: 100%
+Billed by: Yarrowcombe Anesthesia Partners
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/02/2026       01630           Anesthesia for shoulder surgery                        1        1,171.17    900.90       90.09
+Total charges: $1,171.17
+Your coinsurance rate: 10%
+Your share: $90.09
+Your balance: $90.09
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

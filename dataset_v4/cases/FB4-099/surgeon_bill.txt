@@ -1,0 +1,14 @@
+Flintstead Surgical Group
+278 Ridge Road, Flintstead, GA              Billing 555-0144
+Professional statement, CMS-1500 claim detail
+Patient: Clementine Banerjee-Holt                                       Account: MM-94229
+Date of birth: August 18, 1963                                          Date of service: November 16, 2026
+First bill date: November 26, 2026                                      Billed by: Flintstead Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 10212-01
+ Date                 Code             Service                                                      Units        Charge
+ 11/16/2026           28296            Bunion repair                                                    1      1,258.00
+Total charges: $1,258.00
+Your balance: $1,258.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,24 @@
+Brindlecroft Community Hospital
+722 Orchard Lane, Brindlecroft, KS Billing 555-0176
+Hospital outpatient statement, UB-04 claim detail
+Patient: Quentin Wainscott                                              Account: HP-64154
+Date of birth: January 28, 1967                                         First bill date: October 17, 2026
+Date of care: October 1, 2026                                           Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Tax status: 501(c)(3) tax-exempt
+Medicare payment locality: 05202-00                                     Coding rules: Medicare (CMS)
+Billed by: Brindlecroft Community Hospital
+Hospital ownership: Voluntary non-profit - Other
+ Date                 Code             Service                                                           Units    Charge
+ 10/01/2026           99283            Emergency visit, middle level                                        1     956.00
+ 10/01/2026           73721            MRI of a leg joint, no dye                                           1    2,064.00
+ 10/01/2026           71046-26         Doctor's reading, test 71046                                         1      26.00
+ 10/01/2026           71046            Chest pictures, front and side                                       1     359.00
+ 10/01/2026           12001-59         Small cut closed with stitches                                       1     610.00
+ 10/01/2026           73110            X-ray of the wrist, full set                                         1     190.00
+ 10/01/2026           29515            Short leg splint put on                                              1     566.00
+ 10/01/2026           83036            Three-month blood sugar test                                         1     142.00
+Total charges: $4,913.00
+Your balance: $4,913.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

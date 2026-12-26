@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-084",
+ "title": "Planned surgery without insurance",
+ "today": "2027-01-11",
+ "patient_note": "I am self-pay. Before the operation I got an estimate, and now the bills are here.",
+ "documents": [
+  {
+   "id": "good_faith_estimate",
+   "title": "Good faith estimate for scheduled care",
+   "from": "Saffronwick Regional Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Saffronwick Regional Hospital"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Mosscombe Surgical Group"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Professional statement, CMS-1500 claim detail",
+   "from": "Ottergate Anesthesia Partners"
+  },
+  {
+   "id": "anesthesia_record",
+   "title": "Anesthesia record",
+   "from": "Ottergate Anesthesia Partners"
+  }
+ ]
+}

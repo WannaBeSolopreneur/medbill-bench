@@ -1,0 +1,21 @@
+Cinderholt Memorial Hospital
+559 Ridge Road, Cinderholt, HI Billing 555-0196
+Hospital outpatient statement, UB-04 claim detail
+Patient: Zenobia Rosencrantz                                            Account: NW-64109
+Date of birth: February 22, 1978                                        Statement date: November 12, 2026
+Date of care: October 17, 2026                                          Bill type: Hospital outpatient
+Billed by: Cinderholt Memorial Hospital                                 Coding rules: Medicare (CMS)
+Insurance: Hazelcote Employee Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 10/17/2026       99284           Emergency visit, higher level                          1        1,172.00    796.00      199.00
+ 10/17/2026       73610           X-ray of the ankle, full set                           1         272.00     130.00       32.50
+ 10/17/2026       85610           Clotting time test                                     1         251.00     112.00       28.00
+ 10/17/2026       80053           Blood chemistry group of 14 tests                      1         214.00     111.00       27.75
+ 10/17/2026       97597-59        Wound cleaning, surface                                1         826.00     363.00       90.75
+ 10/17/2026       11042           Wound cleaning, deeper layer                           1         843.00     413.00      103.25
+Total charges: $3,578.00
+Your coinsurance rate: 25%
+Your share: $481.25
+Your balance: $481.25
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

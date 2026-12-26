@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-044",
+ "title": "Hospital visit with a charity discount",
+ "today": "2026-12-29",
+ "patient_note": "We are three people at home. The hospital gave us a discount and sent this bill.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Mossrigg Regional Hospital"
+  },
+  {
+   "id": "visit_record",
+   "title": "Record of the visit",
+   "from": "Mossrigg Regional Hospital"
+  },
+  {
+   "id": "assistance_application",
+   "title": "Financial assistance application",
+   "from": "Mossrigg Regional Hospital"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Mossrigg Regional Hospital"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, discount table",
+   "from": "Mossrigg Regional Hospital"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+Coppercombe Medical Center
+929 Church Street, Coppercombe, NE Billing 555-0146
+Hospital outpatient statement, UB-04 claim detail
+Patient: Isolde Laskaris                                                Account: DP-71755
+Date of birth: February 6, 1994                                         Statement date: November 11, 2026
+Date of care: October 18, 2026                                          Bill type: Hospital outpatient
+Billed by: Coppercombe Medical Center                                   Insurance: Amberwick Shared Health Plan
+Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date             Code            Service                                            Units         Charge    Allowed    Your share
+ 10/18/2026       99284           Emergency visit, higher level                          1        1,764.00   1,464.00      732.00
+ 10/18/2026       85025           Blood cell count with white cell types                 1         249.00     181.00        90.50
+ 10/18/2026       97597-59        Wound cleaning, surface                                1         744.00     617.00       308.50
+ 10/18/2026       11042           Wound cleaning, deeper layer                           1        1,378.00   1,047.00      523.50
+ 10/18/2026       73030           X-ray of the shoulder, full set                        1         316.00     252.00       126.00
+Total charges: $4,451.00
+Your coinsurance rate: 50%
+Your share: $1,780.50
+Your balance: $1,780.50
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

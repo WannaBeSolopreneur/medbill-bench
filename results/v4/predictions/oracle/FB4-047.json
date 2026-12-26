@@ -1,0 +1,58 @@
+{
+ "case_id": "FB4-047",
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill has 10.4 time units. The record shows 122 minutes, which is 8.1 units.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    }
+   ],
+   "amount_usd": 200.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The bill has 6 units of code 84484 for one day. Medicare allows at most 4, and the record shows 4.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 580.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The hospital billed at least $400 more than its good faith estimate, so the bill can go to patient-provider dispute resolution.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 480.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 15302.7,
+ "questions": []
+}

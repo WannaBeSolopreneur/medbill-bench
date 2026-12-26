@@ -1,0 +1,87 @@
+{
+ "case_id": "FB4-021",
+ "format": "fairbill-v4-answer-2",
+ "pair": "P06",
+ "variant": "clean",
+ "documents": [
+  "doctor_bill",
+  "visit_record"
+ ],
+ "patient_should_owe": 28.52,
+ "accepted_balances_usd": [
+  28.52
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Office care at the office price",
+   "lines": [
+    [
+     "doctor_bill",
+     7
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Hospital outpatients are paid at the facility rate",
+   "citation": "Medicare Claims Processing Manual, chapter 12, section 20.4.2",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c12.txt"
+  },
+  {
+   "supports": "Place codes 19 and 22 are the minimum for hospital outpatients",
+   "citation": "Medicare Claims Processing Manual, chapter 26, section 10.5",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c26.txt"
+  },
+  {
+   "supports": "Both amounts: RVUs x GPCIs x conversion factor",
+   "citation": "Q4 2026 fee schedule, pfs_rvu, gpci and conversion_factors",
+   "file": "data/v4_reference.json"
+  }
+ ],
+ "rules_tested": [
+  "V12"
+ ],
+ "reference_values": [
+  {
+   "what": "Conversion factor",
+   "table": "conversion_factors",
+   "key": "standard_non_qp",
+   "value": 334009
+  },
+  {
+   "what": "GPCIs",
+   "table": "gpci",
+   "key": "12302-01",
+   "value": [
+    1016,
+    1073,
+    1237
+   ]
+  },
+  {
+   "what": "RVUs, facility setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    47,
+    14
+   ]
+  },
+  {
+   "what": "RVUs, office setting",
+   "table": "pfs_rvu",
+   "key": "99214",
+   "value": [
+    192,
+    200,
+    14
+   ]
+  }
+ ]
+}

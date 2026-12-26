@@ -1,0 +1,389 @@
+{
+ "case_id": "FB4-033",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-033",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "plan_summary"
+ ],
+ "patient_should_owe": 238.0,
+ "accepted_balances_usd": [
+  238.0
+ ],
+ "findings": [
+  {
+   "rule": "V19",
+   "at": [
+    "hospital_bill",
+    6
+   ],
+   "what_is_wrong": "Code 85027 was billed next to code 85025 on the same day. The second already includes the first, and no modifier says otherwise.",
+   "amount_usd": 70.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 70.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.6.code or hospital_bill.items.6.charge",
+     "lines": [
+      [
+       "hospital_bill",
+       15
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.items.4.code",
+     "lines": [
+      [
+       "hospital_bill",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V23",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "This was emergency care at an out-of-network hospital. The hospital may not bill more than the patient's in-network share of $238.00.",
+   "amount_usd": 1086.0,
+   "also_accepted_usd": [
+    1156.0
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The in-network share is 238.00. The bill is 1,086.00 above it. This problem shares dollars with another one. In the fixed order it removes 1,086.00. Counted another way it is 1,156.00.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       19
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "lines": [
+      [
+       "insurer_eob",
+       7
+      ],
+      [
+       "insurer_eob",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [],
+ "total_not_owed_usd": 1156.0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The column 2 code is denied unless an allowed modifier fits",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "The patient may not be billed for it",
+   "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-5",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "An out-of-network emergency facility or provider may not bill more than the cost sharing",
+   "citation": "45 CFR 149.410(a)(1)-(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.410/section-149.410.xml"
+  }
+ ],
+ "rules_tested": [
+  "V19",
+  "V23"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 85025|85027",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73110",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

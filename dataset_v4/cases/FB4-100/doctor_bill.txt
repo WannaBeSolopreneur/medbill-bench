@@ -1,0 +1,25 @@
+Nettlefold Multispecialty Clinic
+902 Station Road, Nettlefold, TN               Billing 555-0155
+Professional statement, CMS-1500 claim detail
+Patient: Reinhold Goossens                                              Account: BF-16000
+Date of birth: May 19, 1960                                             Statement date: January 4, 2027
+Bill type: Professional                                                 Insurance: Medicare Part B
+Place of service code: 11                                               Medicare payment locality: 10312-35
+Billed by: Nettlefold Multispecialty Clinic
+Part B deductible for 2026: Met before this claim
+ Date             Code            Service                                            Units          Charge   Allowed   Your share
+ 11/27/2026       99213           Office visit, low complexity                           1          164.00    89.36        17.87
+ 12/02/2026       43270           Upper scope, growth destroyed                          1        2,163.00   736.00       147.20
+ 12/02/2026       43239-59        Upper scope, tissue sample                             1          815.00   384.46        76.89
+ 12/08/2026       17000           First early skin spot treated                          1          151.00    61.47        12.29
+ 12/08/2026       17003           Each further skin spot treated, 2 to 14               13          195.00    76.57        15.31
+ 12/14/2026       20610           Needle into a large joint                              1          183.00    63.27        12.65
+ 12/14/2026       20610-76        Needle into a large joint                              1          183.00    63.27        12.65
+ 12/15/2026       11102           Skin sample shaved, first spot                         1          245.00    88.03        17.61
+Total charges: $4,099.00
+Your coinsurance rate: 20%
+Your share: $312.47
+Your balance: $312.47
+This practice accepts Medicare prices. The allowed amounts are the Medicare fee
+schedule amounts for the locality shown.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

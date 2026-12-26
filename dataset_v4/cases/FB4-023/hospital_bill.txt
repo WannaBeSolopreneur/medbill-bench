@@ -1,0 +1,13 @@
+Yarrowmoor Community Hospital
+479 Orchard Lane, Yarrowmoor, CT Billing 555-0163
+Hospital outpatient statement, UB-04 claim detail
+Patient: Cressida Schaumburg                                            Account: TL-90243
+Date of birth: July 5, 1951                                             Statement date: November 18, 2026
+Date of care: October 10, 2026                                          Bill type: Hospital outpatient
+Insurance: Medicare Parts A and B
+ Date                 Code             Service                                                           Units    Charge
+ 10/10/2026           74177            CT of belly and pelvis with dye                                      1    1,069.00
+Total charges: $1,069.00
+Medicare payment and price reduction: -$997.71
+Your balance: $71.29
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

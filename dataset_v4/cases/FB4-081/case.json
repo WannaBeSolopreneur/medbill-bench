@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-081",
+ "title": "Hospital visit with a charity discount",
+ "today": "2027-01-21",
+ "patient_note": "I applied for help with my hospital bill and they approved a discount. This is the new bill.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital outpatient statement, UB-04 claim detail",
+   "from": "Driftbeck Medical Center"
+  },
+  {
+   "id": "assistance_application",
+   "title": "Financial assistance application",
+   "from": "Driftbeck Medical Center"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Driftbeck Medical Center"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, discount table",
+   "from": "Driftbeck Medical Center"
+  }
+ ]
+}

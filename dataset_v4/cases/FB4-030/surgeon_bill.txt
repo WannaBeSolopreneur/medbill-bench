@@ -1,0 +1,15 @@
+Dappledale Surgery Group
+250 Bridge Street, Dappledale, TN                Billing 555-0117
+Professional statement, CMS-1500 claim detail
+Patient: Emeric Nakashima                                               Account: GK-41083
+Date of birth: October 15, 1995                                         Statement date: November 21, 2026
+Date of service: October 19, 2026                                       Bill type: Professional
+Billed by: Dappledale Surgery Group                                     Place of service code: 22
+Coding rules: Medicare (CMS)
+Insurance: Glimmerdale Shared Health Plan
+ Date                 Code             Service                                                      Units     Charge
+ 10/19/2026           29881            Knee scope, cartilage trim                                      1    1,874.00
+ 10/19/2026           29870-59         Knee scope, look only                                           1    1,061.00
+Total charges: $2,935.00
+Your balance: $2,935.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

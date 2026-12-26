@@ -1,0 +1,992 @@
+{
+ "case_id": "FB4-079",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CM-31287",
+   "printed": "CM-31287",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712256,
+   "printed": "February 3, 1951",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1951-02-03"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739942,
+   "printed": "November 22, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-22"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739902,
+   "printed": "October 13, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-13"
+  },
+  {
+   "name": "hospital_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital outpatient",
+   "printed": "Hospital outpatient",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Parts A and B",
+   "printed": "Medicare Parts A and B",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739902,
+   "printed": "10/13/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-13"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "93306",
+   "printed": "93306",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Heart ultrasound, full study",
+   "printed": "Heart ultrasound, full study",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1825000,
+   "printed": "1,825.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1825000,
+   "printed": "$1,825.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.medicare_payment_and_price_reduction",
+   "kind": "money",
+   "unit": "mills",
+   "value": -1713350,
+   "printed": "-$1,713.35",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 111650,
+   "printed": "$111.65",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "PM-80161",
+   "printed": "PM-80161",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712256,
+   "printed": "February 3, 1951",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "1951-02-03"
+  },
+  {
+   "name": "hospital_bill_2.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739942,
+   "printed": "November 22, 2026",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "2026-11-22"
+  },
+  {
+   "name": "hospital_bill_2.admission_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "October 15, 2026",
+   "document": "hospital_bill_2",
+   "line": 6,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "hospital_bill_2.discharge_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739907,
+   "printed": "October 18, 2026",
+   "document": "hospital_bill_2",
+   "line": 6,
+   "iso": "2026-10-18"
+  },
+  {
+   "name": "hospital_bill_2.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital inpatient",
+   "printed": "Hospital inpatient",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Parts A and B",
+   "printed": "Medicare Parts A and B",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.hospital_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Acute care, inpatient payment system",
+   "printed": "Acute care, inpatient payment system",
+   "document": "hospital_bill_2",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill_2.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "10/15/2026",
+   "document": "hospital_bill_2",
+   "line": 10,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "hospital_bill_2.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "-",
+   "printed": "-",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Room and nursing care, per day",
+   "printed": "Room and nursing care, per day",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 3,
+   "printed": "3",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6690000,
+   "printed": "6,690.00",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "10/15/2026",
+   "document": "hospital_bill_2",
+   "line": 11,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "hospital_bill_2.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "-",
+   "printed": "-",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room",
+   "printed": "Operating room",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12290000,
+   "printed": "12,290.00",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "10/15/2026",
+   "document": "hospital_bill_2",
+   "line": 12,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "hospital_bill_2.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "-",
+   "printed": "-",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicines",
+   "printed": "Medicines",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1060000,
+   "printed": "1,060.00",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 20040000,
+   "printed": "$20,040.00",
+   "document": "hospital_bill_2",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill_2.medicare_payment_and_price_reduction",
+   "kind": "money",
+   "unit": "mills",
+   "value": -20040000,
+   "printed": "-$20,040.00",
+   "document": "hospital_bill_2",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill_2.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill_2",
+   "line": 15
+  },
+  {
+   "name": "medicare_notice.beneficiary",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "medicare_notice",
+   "line": 4
+  },
+  {
+   "name": "medicare_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "medicare_notice",
+   "line": 5,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "medicare_notice.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dapplefell Regional Hospital",
+   "printed": "Dapplefell Regional Hospital",
+   "document": "medicare_notice",
+   "line": 6
+  },
+  {
+   "name": "medicare_notice.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "medicare_notice",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.medicare.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739902,
+   "printed": "10/13/2026",
+   "document": "medicare_notice",
+   "line": 9,
+   "iso": "2026-10-13"
+  },
+  {
+   "name": "medicare_notice.medicare.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient test (93306)",
+   "printed": "Outpatient test (93306)",
+   "document": "medicare_notice",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice.medicare.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1825000,
+   "printed": "1,825.00",
+   "document": "medicare_notice",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice.medicare.1.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 558250,
+   "printed": "558.25",
+   "document": "medicare_notice",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice.medicare.1.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 446600,
+   "printed": "446.60",
+   "document": "medicare_notice",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice.medicare.1.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 111650,
+   "printed": "111.65",
+   "document": "medicare_notice",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice.total_you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 111650,
+   "printed": "$111.65",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.other_insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice_2.beneficiary",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "medicare_notice_2",
+   "line": 4
+  },
+  {
+   "name": "medicare_notice_2.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "medicare_notice_2",
+   "line": 5,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "medicare_notice_2.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dapplefell Regional Hospital",
+   "printed": "Dapplefell Regional Hospital",
+   "document": "medicare_notice_2",
+   "line": 6
+  },
+  {
+   "name": "medicare_notice_2.inpatient_stay_from",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "October 15, 2026",
+   "document": "medicare_notice_2",
+   "line": 7,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "medicare_notice_2.inpatient_stay_to",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739907,
+   "printed": "October 18, 2026",
+   "document": "medicare_notice_2",
+   "line": 8,
+   "iso": "2026-10-18"
+  },
+  {
+   "name": "medicare_notice_2.part_a_deductible_for_this_benefit_period",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met during an earlier stay",
+   "printed": "Met during an earlier stay",
+   "document": "medicare_notice_2",
+   "line": 9
+  },
+  {
+   "name": "medicare_notice_2.claim_approved",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "medicare_notice_2",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice_2.total_you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "medicare_notice_2",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WD-94790",
+   "printed": "WD-94790",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712256,
+   "printed": "February 3, 1951",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1951-02-03"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "surgeon_bill.bill_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Professional",
+   "printed": "Professional",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.place_of_service_code",
+   "kind": "count",
+   "unit": "whole",
+   "value": 11,
+   "printed": "11",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.medicare_payment_locality",
+   "kind": "text",
+   "unit": "text",
+   "value": "12502-01",
+   "printed": "12502-01",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorrelwold Medical and Surgical Group",
+   "printed": "Sorrelwold Medical and Surgical Group",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.lines.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739923,
+   "printed": "11/03/2026",
+   "document": "surgeon_bill",
+   "line": 11,
+   "iso": "2026-11-03"
+  },
+  {
+   "name": "surgeon_bill.lines.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99212",
+   "printed": "99212",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Office visit, lower level",
+   "printed": "Office visit, lower level",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 143000,
+   "printed": "143.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 61660,
+   "printed": "61.66",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.1.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12330,
+   "printed": "12.33",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.lines.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739924,
+   "printed": "11/04/2026",
+   "document": "surgeon_bill",
+   "line": 12,
+   "iso": "2026-11-04"
+  },
+  {
+   "name": "surgeon_bill.lines.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "96372",
+   "printed": "96372",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shot given under the skin",
+   "printed": "Shot given under the skin",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 40000,
+   "printed": "40.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 15910,
+   "printed": "15.91",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3180,
+   "printed": "3.18",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "surgeon_bill.lines.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739924,
+   "printed": "11/04/2026",
+   "document": "surgeon_bill",
+   "line": 13,
+   "iso": "2026-11-04"
+  },
+  {
+   "name": "surgeon_bill.lines.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "96372-76",
+   "printed": "96372-76",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shot given under the skin",
+   "printed": "Shot given under the skin",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 40000,
+   "printed": "40.00",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 15910,
+   "printed": "15.91",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.lines.3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3180,
+   "printed": "3.18",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 223000,
+   "printed": "$223.00",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
+   "name": "surgeon_bill.your_coinsurance_rate",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "surgeon_bill",
+   "line": 15
+  },
+  {
+   "name": "surgeon_bill.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18690,
+   "printed": "$18.69",
+   "document": "surgeon_bill",
+   "line": 16
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 18690,
+   "printed": "$18.69",
+   "document": "surgeon_bill",
+   "line": 17
+  },
+  {
+   "name": "surgery_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "surgery_record",
+   "line": 4
+  },
+  {
+   "name": "surgery_record.procedure",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee replacement",
+   "printed": "Knee replacement",
+   "document": "surgery_record",
+   "line": 5
+  },
+  {
+   "name": "surgery_record.procedure_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "27447",
+   "printed": "27447",
+   "document": "surgery_record",
+   "line": 6
+  },
+  {
+   "name": "surgery_record.date_of_surgery",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "October 15, 2026",
+   "document": "surgery_record",
+   "line": 7,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "surgery_record.practice",
+   "kind": "text",
+   "unit": "text",
+   "value": "Sorrelwold Medical and Surgical Group",
+   "printed": "Sorrelwold Medical and Surgical Group",
+   "document": "surgery_record",
+   "line": 8
+  },
+  {
+   "name": "surgery_record.aftercare_given_to_another_practice",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "surgery_record",
+   "line": 9
+  },
+  {
+   "name": "visit_record.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Silvester Zielinski",
+   "printed": "Silvester Zielinski",
+   "document": "visit_record",
+   "line": 4
+  },
+  {
+   "name": "visit_record.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739923,
+   "printed": "November 3, 2026",
+   "document": "visit_record",
+   "line": 5,
+   "iso": "2026-11-03"
+  },
+  {
+   "name": "visit_record.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Physician office",
+   "printed": "Physician office",
+   "document": "visit_record",
+   "line": 6
+  },
+  {
+   "name": "visit_record.reason_for_visit",
+   "kind": "text",
+   "unit": "text",
+   "value": "Recovery check after the surgery",
+   "printed": "Recovery check after the surgery",
+   "document": "visit_record",
+   "line": 7
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "case_id": "FB4-079",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed a test separately that it did within 3 days before the inpatient admission. Medicare counts that test as part of the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 111.65,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  },
+  {
+   "what_is_wrong": "The surgeon's practice billed a recovery visit 19 days after major surgery. Visits about the recovery are part of the surgery price for 90 days.",
+   "evidence": [
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 12.33,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 6.36,
+ "questions": []
+}

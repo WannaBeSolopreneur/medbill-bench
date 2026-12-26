@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-028",
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's practice billed a recovery visit 83 days after major surgery. Visits about the recovery are part of the surgery price for 90 days.",
+   "evidence": [
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 26.66,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 56.19,
+ "questions": []
+}

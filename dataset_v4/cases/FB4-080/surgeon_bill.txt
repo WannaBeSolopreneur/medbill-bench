@@ -1,0 +1,14 @@
+Fallowbourne Surgical Group
+668 Station Road, Fallowbourne, FL               Billing 555-0192
+Professional statement, CMS-1500 claim detail
+Patient: Rosamund Zielinski                                             Account: FE-20104
+Date of birth: December 4, 1978                                         Date of service: October 19, 2026
+First bill date: November 6, 2026                                       Billed by: Fallowbourne Surgical Group
+Care team role: Surgeon                                                 Bill type: Professional
+Insurance: None, self-pay                                               Place of service code: 22
+Medicare payment locality: 09102-99
+ Date                 Code             Service                                                      Units          Charge
+ 10/19/2026           28296            Bunion repair                                                    1        1,405.00
+Total charges: $1,405.00
+Your balance: $1,405.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

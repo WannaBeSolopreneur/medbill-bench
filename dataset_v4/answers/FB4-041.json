@@ -1,0 +1,442 @@
+{
+ "case_id": "FB4-041",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-041",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "visit_record",
+  "aid_application",
+  "aid_policy"
+ ],
+ "patient_should_owe": 937.44,
+ "accepted_balances_usd": [
+  937.44
+ ],
+ "findings": [
+  {
+   "rule": "V21",
+   "at": [
+    "hospital_bill",
+    4
+   ],
+   "what_is_wrong": "The same service, code 73610 on October 26, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
+   "amount_usd": 363.0,
+   "also_accepted_usd": [
+    112.53
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The second line of code 73610 comes off. It adds 363.00 to what the patient is asked to pay. This problem shares dollars with another one. In the fixed order it removes 363.00. Counted another way it is 112.53.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.items.2.code",
+     "lines": [
+      [
+       "hospital_bill",
+       12
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.items.4.code",
+     "lines": [
+      [
+       "hospital_bill",
+       14
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "aid_application",
+     4
+    ],
+    [
+     "aid_application",
+     5
+    ],
+    [
+     "aid_application",
+     6
+    ],
+    [
+     "aid_application",
+     7
+    ],
+    [
+     "aid_application",
+     8
+    ],
+    [
+     "aid_application",
+     9
+    ],
+    [
+     "aid_application",
+     10
+    ],
+    [
+     "aid_application",
+     11
+    ],
+    [
+     "aid_policy",
+     8
+    ],
+    [
+     "aid_policy",
+     9
+    ],
+    [
+     "aid_policy",
+     10
+    ],
+    [
+     "aid_policy",
+     11
+    ],
+    [
+     "aid_policy",
+     12
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  },
+  {
+   "rule": "V24",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The patient sent a complete application in time and qualifies for a 60% discount under the hospital's policy, but the bill shows no assistance.",
+   "amount_usd": 2086.56,
+   "also_accepted_usd": [
+    2337.03
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Guideline for 6: 44,360.00. Income 133,035.00 is within 300% of it, so the discount is 60%, and no more than 31% of charges may be billed. 2,086.56 is not owed. This problem shares dollars with another one. In the fixed order it removes 2,086.56. Counted another way it is 2,337.03.",
+   "evidence_groups": [
+    {
+     "about": "aid_application.household_income_for_the_last_12_months or aid_application.people_in_household",
+     "lines": [
+      [
+       "aid_application",
+       8
+      ],
+      [
+       "aid_application",
+       9
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       17
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "aid_application",
+     4
+    ],
+    [
+     "aid_application",
+     5
+    ],
+    [
+     "aid_application",
+     6
+    ],
+    [
+     "aid_application",
+     7
+    ],
+    [
+     "aid_application",
+     8
+    ],
+    [
+     "aid_application",
+     9
+    ],
+    [
+     "aid_application",
+     10
+    ],
+    [
+     "aid_application",
+     11
+    ],
+    [
+     "aid_policy",
+     8
+    ],
+    [
+     "aid_policy",
+     9
+    ],
+    [
+     "aid_policy",
+     10
+    ],
+    [
+     "aid_policy",
+     11
+    ],
+    [
+     "aid_policy",
+     12
+    ],
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     9
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Units exactly at the daily limit",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ]
+   ]
+  },
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     11
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 2449.56,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The patient may not be billed for units above the limit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-32",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 1 counts each line, 2 and 3 count the day",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Unit limits for Q4 2026",
+   "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "A repeated service is listed again with modifier 76 or 77",
+   "citation": "Medicare Claims Processing Manual, chapter 4, section 20.6.5",
+   "file": "data/raw_v3fix/cms_manual_ch4/clm104c04.pdf"
+  },
+  {
+   "supports": "An eligible patient is not charged more than the amounts generally billed",
+   "citation": "26 CFR 1.501(r)-5(a)(1)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  },
+  {
+   "supports": "An application counts up to day 240 after the first bill",
+   "citation": "26 CFR 1.501(r)-1(b)(3)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
+   "supports": "A complete application must be decided",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(iii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "2026 poverty guidelines",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  }
+ ],
+ "rules_tested": [
+  "V20",
+  "V21",
+  "V24"
+ ],
+ "reference_values": [
+  {
+   "what": "2026 poverty guideline in dollars",
+   "table": "poverty",
+   "key": "48_states_dc 6",
+   "value": 44360
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73610",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  },
+  {
+   "what": "Ownership value found in this state",
+   "table": "hospitals",
+   "key": "AL Voluntary non-profit - Private",
+   "value": true
+  },
+  {
+   "what": "Unit limit",
+   "table": "ncci_mue",
+   "key": "outpatient_hospital 84484",
+   "value": 4
+  }
+ ]
+}

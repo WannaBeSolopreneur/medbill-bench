@@ -1,0 +1,20 @@
+Cindercote Medical Center
+280 Garden Avenue, Cindercote, IL Billing 555-0157
+Hospital outpatient statement, UB-04 claim detail
+Patient: Umberto Moravec                                                 Account: PD-75588
+Date of birth: May 15, 1977                                              First bill date: November 17, 2026
+Date of care: November 3, 2026                                           Bill type: Hospital outpatient
+Billed by: Cindercote Medical Center                                     Insurance: None, self-pay
+Coding rules: Medicare (CMS)
+ Date                 Code             Service                                                            Units    Charge
+ 11/03/2026           99284            Emergency visit, higher level                                          1   1,389.00
+ 11/03/2026           71046            Chest pictures, front and side                                         1    219.00
+ 11/03/2026           73030            X-ray of the shoulder, full set                                        1    235.00
+ 11/03/2026           84484            Heart damage blood test                                                4   1,116.00
+ 11/03/2026           85025            Blood cell count with white cell types                                 1    128.00
+ 11/03/2026           83036            Three-month blood sugar test                                           1     89.00
+Total charges: $3,176.00
+Your balance: $3,176.00
+Financial assistance is available for eligible patients. Ask for the policy and the application
+at any registration desk.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

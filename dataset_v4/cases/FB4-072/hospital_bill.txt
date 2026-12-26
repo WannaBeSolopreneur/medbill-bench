@@ -1,0 +1,15 @@
+Fallowbrae Medical Center
+879 Harbor Avenue, Fallowbrae, WI Billing 555-0115
+Hospital outpatient statement, UB-04 claim detail
+Patient: Yevgenia Boateng                                               Account: MB-91956
+Date of service: November 16, 2026                                      Statement date: December 14, 2026
+Bill type: Hospital outpatient                                          Network status: In network
+Insurance: Fernthwaite Shared Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed    Your share
+ 11/16/2026       64721           Operating room and recovery                            1        7,640.00   4,660.00     1,165.00
+ 11/16/2026       85025           Blood cell count with white cell types                 1         219.00     111.00        27.75
+Total charges: $7,859.00
+Your coinsurance rate: 25%
+Your share: $1,192.75
+Your balance: $1,192.75
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

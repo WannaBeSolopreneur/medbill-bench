@@ -1,0 +1,17 @@
+Brindledale Anesthesia Partners
+769 Quarry Road, Brindledale, NE Billing 555-0189
+Professional statement, CMS-1500 claim detail
+Patient: Tamsin Hoshino-Reed                                            Account: AJ-27429
+Date of service: October 29, 2026                                       Bill type: Professional
+Insurance: Dapplemoor Shared Health Plan                                Network status: In network
+Coding rules: Medicare (CMS)                                            Base units: 5
+Time units billed: 9.5                                                  Price per unit: $90.00
+Share of full price billed: 100%
+Billed by: Brindledale Anesthesia Partners
+ Date             Code            Service                                            Units         Charge    Allowed    Your share
+ 10/29/2026       01630           Anesthesia for shoulder surgery                        1        1,696.50   1,305.00      130.50
+Total charges: $1,696.50
+Your coinsurance rate: 10%
+Your share: $130.50
+Your balance: $130.50
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,119 @@
+{
+ "case_id": "FB4-091",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-091",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "visit_record",
+  "insurer_eob",
+  "plan_summary",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 1780.5,
+ "accepted_balances_usd": [
+  1780.5
+ ],
+ "findings": [],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "A bill that matches the plan's statement",
+   "lines": [
+    [
+     "hospital_bill",
+     19
+    ]
+   ]
+  },
+  {
+   "about": "A bill just under the charity care limit",
+   "lines": [
+    [
+     "hospital_bill",
+     19
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 0,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "The limit applies to the patient's own share after insurance",
+   "citation": "26 CFR 1.501(r)-5(b)(2)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The plan's statement sets the share for in-network care",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  }
+ ],
+ "rules_tested": [
+  "V03",
+  "V14",
+  "V16"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "11042",
+   "value": 415320
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73030",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "97597",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  }
+ ]
+}

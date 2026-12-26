@@ -1,0 +1,709 @@
+{
+ "case_id": "FB4-048",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-048",
+ "variant": "error",
+ "documents": [
+  "imaging_bill",
+  "insurer_eob",
+  "imaging_order",
+  "hospital_bill",
+  "visit_record",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 336.75,
+ "accepted_balances_usd": [
+  336.75
+ ],
+ "findings": [
+  {
+   "rule": "V05",
+   "at": [
+    "imaging_bill",
+    0
+   ],
+   "what_is_wrong": "This in-network screening is preventive care that a plan that is not grandfathered must cover with no deductible or other cost to the patient.",
+   "amount_usd": 271.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The right share is 0.00, so 271.00 is not owed.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance",
+     "lines": [
+      [
+       "imaging_bill",
+       11
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan",
+     "lines": [
+      [
+       "imaging_order",
+       7
+      ],
+      [
+       "insurer_eob",
+       6
+      ],
+      [
+       "plan_summary",
+       8
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "imaging_bill",
+     4
+    ],
+    [
+     "imaging_bill",
+     5
+    ],
+    [
+     "imaging_bill",
+     6
+    ],
+    [
+     "imaging_bill",
+     7
+    ],
+    [
+     "imaging_bill",
+     9
+    ],
+    [
+     "imaging_bill",
+     10
+    ],
+    [
+     "imaging_bill",
+     11
+    ],
+    [
+     "imaging_order",
+     4
+    ],
+    [
+     "imaging_order",
+     5
+    ],
+    [
+     "imaging_order",
+     6
+    ],
+    [
+     "imaging_order",
+     7
+    ],
+    [
+     "imaging_order",
+     8
+    ],
+    [
+     "imaging_order",
+     9
+    ],
+    [
+     "imaging_order",
+     10
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ],
+    [
+     "plan_summary",
+     10
+    ],
+    [
+     "plan_summary",
+     11
+    ],
+    [
+     "plan_summary",
+     12
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "rule": "V16",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
+   "amount_usd": 144.5,
+   "also_accepted_usd": [
+    88.25
+   ],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The plan's statement sets the share at 336.75. The bill is 144.50 above it. This problem shares dollars with another one. In the fixed order it removes 144.50. Counted another way it is 88.25.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       19
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob_2.your_share",
+     "lines": [
+      [
+       "insurer_eob_2",
+       11
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill",
+     18
+    ],
+    [
+     "hospital_bill",
+     19
+    ],
+    [
+     "imaging_bill",
+     4
+    ],
+    [
+     "imaging_bill",
+     5
+    ],
+    [
+     "imaging_bill",
+     6
+    ],
+    [
+     "imaging_bill",
+     7
+    ],
+    [
+     "imaging_bill",
+     9
+    ],
+    [
+     "imaging_bill",
+     10
+    ],
+    [
+     "imaging_bill",
+     11
+    ],
+    [
+     "imaging_order",
+     4
+    ],
+    [
+     "imaging_order",
+     5
+    ],
+    [
+     "imaging_order",
+     6
+    ],
+    [
+     "imaging_order",
+     7
+    ],
+    [
+     "imaging_order",
+     8
+    ],
+    [
+     "imaging_order",
+     9
+    ],
+    [
+     "imaging_order",
+     10
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ],
+    [
+     "plan_summary",
+     10
+    ],
+    [
+     "plan_summary",
+     11
+    ],
+    [
+     "plan_summary",
+     12
+    ],
+    [
+     "visit_record",
+     4
+    ],
+    [
+     "visit_record",
+     5
+    ],
+    [
+     "visit_record",
+     7
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  }
+ ],
+ "absorbed": [
+  {
+   "rule": "V17",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "amount_alone_usd": 56.25,
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
+     "lines": [
+      [
+       "insurer_eob_2",
+       10
+      ],
+      [
+       "plan_summary",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       19
+      ]
+     ]
+    }
+   ],
+   "why": "An earlier correction already takes off these dollars."
+  }
+ ],
+ "hard_negatives": [
+  {
+   "about": "Modifier 59 on a procedure at a separate body site",
+   "lines": [
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "visit_record",
+     8
+    ]
+   ]
+  },
+  {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob_2",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 415.5,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "No cost sharing for listed preventive care; out-of-network care is exempt when the network has a provider",
+   "citation": "45 CFR 147.130(a)(1), (a)(3)(i)-(ii)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/ecfr_45_147.130.xml"
+  },
+  {
+   "supports": "Screening at least every two years, starting between 40 and 50",
+   "citation": "HRSA women's preventive services guidelines",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/hrsa_womens_preventive_services_guidelines.html"
+  },
+  {
+   "supports": "Breast cancer screening every two years, ages 40 to 74, grade B",
+   "citation": "USPSTF A and B list (April 2024)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/uspstf_a_and_b_recommendations.csv"
+  },
+  {
+   "supports": "Modifiers 59 and XS need a separate site or encounter",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, pages I-17 and I-18",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Indicator 0 pairs cannot be separated by a modifier",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-14",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "Edit active in Q4 2026",
+   "citation": "NCCI PTP v32.3, ncci_ptp",
+   "file": "data/v4_reference.json"
+  },
+  {
+   "supports": "The plan's statement sets the share for in-network care",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "The yearly limit is the most a patient pays for covered care",
+   "citation": "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case",
+   "file": "data/raw/knowledge_packs/06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf"
+  },
+  {
+   "supports": "Emergency cost sharing counts toward the in-network limit",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  }
+ ],
+ "rules_tested": [
+  "V05",
+  "V14",
+  "V16",
+  "V17"
+ ],
+ "reference_values": [
+  {
+   "what": "Code pair, modifier indicator",
+   "table": "ncci_ptp",
+   "key": "hospital_outpatient 11042|97597",
+   "value": 1
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "11042",
+   "value": 415320
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73610",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "97597",
+   "value": 204980
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99284",
+   "value": 426300
+  }
+ ]
+}

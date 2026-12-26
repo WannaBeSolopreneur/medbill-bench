@@ -1,0 +1,519 @@
+{
+ "case_id": "FB4-075",
+ "format": "fairbill-v4-answer-2",
+ "pair": "FB4-075",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "hospital_bill_2",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 882.5,
+ "accepted_balances_usd": [
+  882.5
+ ],
+ "findings": [
+  {
+   "rule": "V23",
+   "at": [
+    "hospital_bill",
+    0
+   ],
+   "what_is_wrong": "This was emergency care at an out-of-network hospital. The hospital may not bill more than the patient's in-network share of $325.00.",
+   "amount_usd": 933.0,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "The in-network share is 325.00. The bill is 933.00 above it.",
+   "evidence_groups": [
+    {
+     "about": "hospital_bill.your_balance",
+     "lines": [
+      [
+       "hospital_bill",
+       17
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "lines": [
+      [
+       "insurer_eob",
+       7
+      ],
+      [
+       "insurer_eob",
+       12
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ]
+   ]
+  },
+  {
+   "rule": "V01",
+   "at": [
+    "hospital_bill_2",
+    0
+   ],
+   "what_is_wrong": "The plan did not count the $325.00 paid for out-of-network emergency care toward the in-network deductible, so the later claim cost too much.",
+   "amount_usd": 67.5,
+   "also_accepted_usd": [],
+   "accepted_kinds": [
+    "not_owed",
+    "refund_due",
+    "can_dispute"
+   ],
+   "math": "Deductible left: 1,200.00 - 325.00 = 875.00. Right share: 882.50. Printed 950.00 - 882.50 = 67.50.",
+   "evidence_groups": [
+    {
+     "about": "insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible",
+     "lines": [
+      [
+       "insurer_eob_2",
+       10
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ]
+     ]
+    },
+    {
+     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+     "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       13
+      ]
+     ]
+    }
+   ],
+   "relevant_lines": [
+    [
+     "hospital_bill",
+     4
+    ],
+    [
+     "hospital_bill",
+     5
+    ],
+    [
+     "hospital_bill",
+     6
+    ],
+    [
+     "hospital_bill",
+     7
+    ],
+    [
+     "hospital_bill",
+     8
+    ],
+    [
+     "hospital_bill",
+     10
+    ],
+    [
+     "hospital_bill",
+     11
+    ],
+    [
+     "hospital_bill",
+     12
+    ],
+    [
+     "hospital_bill",
+     13
+    ],
+    [
+     "hospital_bill",
+     14
+    ],
+    [
+     "hospital_bill",
+     15
+    ],
+    [
+     "hospital_bill",
+     16
+    ],
+    [
+     "hospital_bill",
+     17
+    ],
+    [
+     "hospital_bill_2",
+     4
+    ],
+    [
+     "hospital_bill_2",
+     5
+    ],
+    [
+     "hospital_bill_2",
+     6
+    ],
+    [
+     "hospital_bill_2",
+     7
+    ],
+    [
+     "hospital_bill_2",
+     9
+    ],
+    [
+     "hospital_bill_2",
+     10
+    ],
+    [
+     "hospital_bill_2",
+     11
+    ],
+    [
+     "hospital_bill_2",
+     12
+    ],
+    [
+     "hospital_bill_2",
+     13
+    ],
+    [
+     "insurer_eob",
+     4
+    ],
+    [
+     "insurer_eob",
+     5
+    ],
+    [
+     "insurer_eob",
+     6
+    ],
+    [
+     "insurer_eob",
+     7
+    ],
+    [
+     "insurer_eob",
+     9
+    ],
+    [
+     "insurer_eob",
+     10
+    ],
+    [
+     "insurer_eob",
+     11
+    ],
+    [
+     "insurer_eob",
+     12
+    ],
+    [
+     "insurer_eob",
+     13
+    ],
+    [
+     "insurer_eob_2",
+     4
+    ],
+    [
+     "insurer_eob_2",
+     5
+    ],
+    [
+     "insurer_eob_2",
+     6
+    ],
+    [
+     "insurer_eob_2",
+     7
+    ],
+    [
+     "insurer_eob_2",
+     9
+    ],
+    [
+     "insurer_eob_2",
+     10
+    ],
+    [
+     "insurer_eob_2",
+     11
+    ],
+    [
+     "insurer_eob_2",
+     12
+    ],
+    [
+     "insurer_eob_2",
+     13
+    ],
+    [
+     "plan_summary",
+     4
+    ],
+    [
+     "plan_summary",
+     5
+    ],
+    [
+     "plan_summary",
+     6
+    ],
+    [
+     "plan_summary",
+     7
+    ],
+    [
+     "plan_summary",
+     8
+    ],
+    [
+     "plan_summary",
+     9
+    ]
+   ]
+  }
+ ],
+ "absorbed": [],
+ "hard_negatives": [
+  {
+   "about": "An emergency visit priced above the Medicare rate, but under five times",
+   "lines": [
+    [
+     "hospital_bill",
+     10
+    ]
+   ]
+  }
+ ],
+ "total_not_owed_usd": 1000.5,
+ "total_disputable_usd": 0,
+ "sources": [
+  {
+   "supports": "Emergency cost sharing counts toward the in-network deductible",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "An out-of-network emergency facility or provider may not bill more than the cost sharing",
+   "citation": "45 CFR 149.410(a)(1)-(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.410/section-149.410.xml"
+  }
+ ],
+ "rules_tested": [
+  "V01",
+  "V23"
+ ],
+ "reference_values": [
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "73630",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
+   "key": "99283",
+   "value": 278890
+  }
+ ]
+}

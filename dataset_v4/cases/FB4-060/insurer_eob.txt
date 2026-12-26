@@ -1,0 +1,15 @@
+Sorrelcombe Mutual Health Plan
+PO Box 277 Member help 555-0132
+Explanation of benefits - this is not a bill
+Patient: Benedikt Thistlewood                                           Member ID: ME-528223
+Claim number: C1294212                                                  Date processed: November 6, 2026
+Provider: Hollywold Memorial Hospital                                   Patient account: BS-38375
+Network status: Out of network                                          Type of care: Emergency
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/17/2026           Emergency, all lines                                   2,027.00             1,033.00     585.90     447.10
+Applied to deductible: $196.00
+Coinsurance: $251.10
+Counted toward the yearly limit before this claim: $3,714.90
+Your in-network share: $447.10
+Your share: $447.10
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

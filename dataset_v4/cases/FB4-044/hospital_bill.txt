@@ -1,0 +1,22 @@
+Mossrigg Regional Hospital
+892 Station Road, Mossrigg, MI Billing 555-0152
+Hospital outpatient statement, UB-04 claim detail
+Patient: Rafaela Barrowclough                                           Account: WE-33690
+Date of birth: January 8, 1988                                          Statement date: December 8, 2026
+Date of care: October 21, 2026                                          Bill type: Hospital outpatient
+Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                           Units   Charge
+ 10/21/2026           99283            Emergency visit, middle level                                        1    800.00
+ 10/21/2026           12001-59         Small cut closed with stitches                                       1    612.00
+ 10/21/2026           84484            Heart damage blood test                                              6    882.00
+ 10/21/2026           85730            Second clotting test                                                 1    140.00
+ 10/21/2026           29515            Short leg splint put on                                              1    499.00
+ 10/21/2026           85025            Blood cell count with white cell types                               1    222.00
+ 10/21/2026           85610            Clotting time test                                                   1    164.00
+ 10/21/2026           73630            X-ray of the foot, full set                                          1    291.00
+ 10/21/2026           73630-76         X-ray of the foot, full set                                          1    291.00
+Total charges: $3,901.00
+Financial assistance adjustment: -$2,925.75
+Your balance: $975.25
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

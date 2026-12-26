@@ -1,0 +1,21 @@
+Pebblestead Regional Hospital
+853 Orchard Lane, Pebblestead, WV Billing 555-0182
+Hospital outpatient statement, UB-04 claim detail
+Patient: Seraphina Albescu                                              Account: NE-47565
+Date of birth: April 2, 1975                                            Statement date: December 1, 2026
+Date of care: November 5, 2026                                          Bill type: Hospital outpatient
+Billed by: Pebblestead Regional Hospital                                Insurance: Emberholt Shared Health Plan
+ Date             Code            Service                                            Units         Charge    Allowed   Your share
+ 11/05/2026       99284           Emergency visit, higher level                          1        1,074.00    579.00       57.90
+ 11/05/2026       70450           Head CT, no dye                                        1         308.00     135.00       13.50
+ 11/05/2026       70450-26        Doctor's reading, test 70450                           1         156.00      93.00         9.30
+ 11/05/2026       71046           Chest pictures, front and side                         1         311.00     183.00       18.30
+ 11/05/2026       83036           Three-month blood sugar test                           1          98.00      53.00         5.30
+ 11/05/2026       85730           Second clotting test                                   1         167.00      93.00         9.30
+ 11/05/2026       84484           Heart damage blood test                                1         283.00     135.00       13.50
+Total charges: $2,397.00
+Your coinsurance rate: 10%
+Your share: $127.10
+Your balance: $127.10
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL
