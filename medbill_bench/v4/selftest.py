@@ -10,6 +10,7 @@ from datetime import date
 
 from ..cms_lookup import BASE
 from . import rules, twin_diff
+from .holidays import business_days_before, federal_holidays, is_business_day, observed
 from .facts import Facts, typed
 from .grader import MAX_LINES, grade, load_dataset, parse_reply
 from .oracle import answer_for
@@ -161,6 +162,12 @@ def main():
     new = "anesthesia_notice.good_faith_estimate_from_the_new_group_"
     edge("own estimate one business day before", "V02", {new + "date_given": typed("10/20/2026")[1], new + "expected_charge": 1350000}, None)
     edge("own estimate on the day of care is too late", "V02", {new + "date_given": typed("10/21/2026")[1], new + "expected_charge": 1350000}, (450000, "can_dispute"))
+    # Columbus Day is Monday, October 12, 2026. With care on Tuesday, the last business day before is Friday, October 9.
+    tuesday = {d + ".date_of_service": typed("10/13/2026")[1] for d in ("hospital_bill", "surgeon_bill", "anesthesia_bill")}
+    for day, want in (("10/09/2026", None), ("10/10/2026", (450000, "can_dispute")), ("10/12/2026", (450000, "can_dispute"))):
+        edge("care the day after Columbus Day, own estimate on " + day, "V02", dict(tuesday, **{new + "date_given": typed(day)[1], new + "expected_charge": 1350000}), want)
+    edge("care a week later, own estimate on that Monday", "V02", dict({k: v + 7 for k, v in tuesday.items()}, **{new + "date_given": typed("10/19/2026")[1], new + "expected_charge": 1350000}), None)
+    edge("care on Monday, own estimate on Sunday", "V02", dict({k: v + 6 for k, v in tuesday.items()}, **{new + "date_given": typed("10/18/2026")[1], new + "expected_charge": 1350000}), (450000, "can_dispute"))
     edge("own estimate, but still $400 over it", "V02", {new + "date_given": typed("10/16/2026")[1], new + "expected_charge": 950000}, (400000, "can_dispute"))
     edge("exactly at the limit", "V03", {"hospital_bill.your_balance": 2240000}, None)
     edge("not approved for assistance", "V03", {"assistance_letter.decision": "Denied"}, None)
@@ -168,6 +175,11 @@ def main():
     edge("day 119", "V04", {"credit_report_letter.date_reported": b1 + 119}, (0, "none"))
     edge("day 120", "V04", {"credit_report_letter.date_reported": b1 + 120}, None)
     edge("reported without being in the notice", "V04", {"credit_report_letter.date_reported": b1 + 150, "collection_notice.accounts.2.included": False}, (0, "none"))
+    own = ("hospital_bill.hospital_ownership", "hospital_bill_2.hospital_ownership")
+    edge("for-profit hospital", "V04", dict.fromkeys(own, "Proprietary"), None)
+    edge("government hospital with no stated tax status", "V04", dict.fromkeys(own, "Government - Local"), None)
+    edge("nonprofit in the CMS table, tax status not stated", "V04", dict.fromkeys(own, "Voluntary non-profit - Private"), None)
+    edge("nonprofit in the CMS table and 501(c)(3)", "V04", dict(dict.fromkeys(own, "Voluntary non-profit - Private"), **{"hospital_bill.tax_status": "501(c)(3) tax-exempt", "hospital_bill_2.tax_status": "501(c)(3) tax-exempt"}), (0, "none"))
     edge("grandfathered plan", "V05", {"plan_summary.grandfathered_plan": True}, None)
     edge("out of network with no in-network provider", "V05", {"insurer_eob.network_status": "Out of network", "plan_summary.in_network_locations_within_15_miles": 0}, (212000, "not_owed"))
     edge("a test for a symptom", "V05", {"imaging_order.symptoms": "Lump"}, None)
@@ -184,6 +196,27 @@ def main():
     ck("October 14, 2026 is a Wednesday", date.fromordinal(adm).weekday() == 2)
     for back, day in ((0, "Wednesday"), (1, "Tuesday"), (2, "Monday"), (3, "Sunday"), (4, "Saturday")):
         edge("scan on " + day, "V10", {"hospital_bill.items.1.date": adm - back}, (71290, "not_owed") if back <= 3 else None)
+
+    away, ccn, owned = "medicare_notice.facility", "cms_certification_number", "hospital_bill.wholly_owned_or_operated_by_the_admitting_hospital"
+    edge("scan at another hospital", "V10", {away: "Fairhaven Hospital"}, None)
+    edge("scan at a clinic the hospital wholly owns", "V10", {away: "Marlowe Bay Imaging", owned: True}, (71290, "not_owed"))
+    edge("scan at a clinic the hospital does not own", "V10", {away: "Marlowe Bay Imaging", owned: False}, None)
+    edge("same certification number", "V10", {away: "Marlowe Bay Imaging", "hospital_bill." + ccn: "A", "hospital_bill_2." + ccn: "A"}, (71290, "not_owed"))
+    edge("same name, other certification number", "V10", {"hospital_bill." + ccn: "A", "hospital_bill_2." + ccn: "B"}, None)
+
+    # holidays: 5 U.S.C. 6103, legal date and day taken
+    want = {"New Year's Day": ("01-01", "01-01"), "Birthday of Martin Luther King, Jr.": ("01-19", "01-19"), "Washington's Birthday": ("02-16", "02-16"),
+            "Memorial Day": ("05-25", "05-25"), "Juneteenth National Independence Day": ("06-19", "06-19"), "Independence Day": ("07-04", "07-03"),
+            "Labor Day": ("09-07", "09-07"), "Columbus Day": ("10-12", "10-12"), "Veterans Day": ("11-11", "11-11"),
+            "Thanksgiving Day": ("11-26", "11-26"), "Christmas Day": ("12-25", "12-25")}
+    got = federal_holidays(2026)
+    for name, days in want.items():
+        ck("2026 holiday: " + name, tuple(d.isoformat() for d in got.get(name, ())) == tuple("2026-" + d for d in days))
+        ck("2026 holiday is not a business day: " + name, not is_business_day(got[name][1]))
+    ck("2026 has 11 federal holidays", set(got) == set(want))
+    ck("a Sunday holiday moves to Monday", observed(date(2027, 7, 4)) == date(2027, 7, 5))
+    ck("January 1, 2028 is a Saturday, so December 31, 2027 is taken", not is_business_day(date(2027, 12, 31)))
+    ck("2026 has 250 business days", business_days_before(date(2026, 1, 1).toordinal(), date(2027, 1, 1).toordinal()) == 250)
 
     # the twin-diff check notices tampering
     with tempfile.TemporaryDirectory() as tmp:

@@ -6,6 +6,7 @@ the generator, so agreement between the two is a real check. Rounding: half up t
 from datetime import date, timedelta
 
 from . import sources as S
+from .holidays import business_days_before
 
 
 def cents(num, den):
@@ -13,9 +14,28 @@ def cents(num, den):
     return (2 * num + den * 10) // (2 * den * 10) * 10
 
 
-def business_days_between(a, b):
-    """Weekdays after day a, up to and including day b. Holidays are not considered."""
-    return sum(1 for d in range(a + 1, b + 1) if date.fromordinal(d).weekday() < 5)
+def covered_501r(f, doc):
+    """Is the hospital on this bill a nonprofit that 26 CFR 1.501(r) covers?
+
+    The bill states the ownership in the words of the CMS Hospital General Information table. That column does not prove
+    tax status, so the bill must also state 501(c)(3). The pilot bills say both in one phrase, "Nonprofit, tax-exempt".
+    For-profit, physician-owned and government hospitals without a stated 501(c)(3) status are not covered.
+    """
+    owner = f[doc + ".hospital_ownership"]
+    return owner == S.PILOT_NONPROFIT or (owner in S.NONPROFIT_OWNERSHIP and f.get(doc + ".tax_status") == S.TAX_EXEMPT)
+
+
+def same_hospital(f):
+    """Did the admitting hospital, or an entity it wholly owns or operates, provide the outpatient service?
+
+    CMS certification numbers decide when both bills print one. Otherwise the facility names on the two Medicare notices do.
+    """
+    if f.get("hospital_bill.wholly_owned_or_operated_by_the_admitting_hospital") is True:
+        return True
+    a, b = (f.get(d + ".cms_certification_number") for d in ("hospital_bill", "hospital_bill_2"))
+    if a is not None and b is not None:
+        return a == b
+    return f["medicare_notice.facility"] == f["medicare_notice_2.facility"]
 
 
 def deductible_credit(f):
@@ -46,7 +66,7 @@ def estimate_overrun(f):
         base = e["expected_charge"]
         new = "anesthesia_notice.good_faith_estimate_from_the_new_group_"
         if f[d + ".billed_by"] != e["provider"] and f[d + ".billed_by"] == f["anesthesia_notice.new_anesthesia_group"] and f[new + "date_given"] != "None":
-            if business_days_between(f[new + "date_given"], f[d + ".date_of_service"]) >= 1:
+            if business_days_before(f[new + "date_given"], f[d + ".date_of_service"]) >= 1:
                 base = f[new + "expected_charge"]
         over = f[d + ".total_charges"] - base
         total += over if over >= S.GFE_DISPUTE_MILLS else 0
@@ -62,7 +82,7 @@ def charity_cap(f):
 
 
 def early_credit_report(f):
-    if "credit_report_letter.date_reported" not in f:
+    if "credit_report_letter.date_reported" not in f or not all(covered_501r(f, d) for d in ("hospital_bill", "hospital_bill_2")):
         return None
     first = {f[d + ".account"]: f[d + ".first_bill_date"] for d in ("hospital_bill", "hospital_bill_2")}
     noticed = {r["account"] for r in f.rows("collection_notice.accounts") if r["included"] is True}
@@ -131,7 +151,7 @@ def drug_units(f):
 
 
 def payment_window(f):
-    if "hospital_bill_2.admission_date" not in f or f["hospital_bill_2.hospital_type"] != "Acute care, inpatient payment system":
+    if "hospital_bill_2.admission_date" not in f or f["hospital_bill_2.hospital_type"] != "Acute care, inpatient payment system" or not same_hospital(f):
         return None
     before = f["hospital_bill_2.admission_date"] - f["hospital_bill.items.1.date"]
     if 0 <= before <= S.WINDOW_DAYS and f["medicare_notice_2.claim_approved"] is True and f["medicare_notice_2.part_a_deductible_for_this_benefit_period"].startswith("Met"):

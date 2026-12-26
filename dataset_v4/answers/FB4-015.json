@@ -12,6 +12,11 @@
  "finding": null,
  "sources": [
   {
+   "supports": "The rule binds 501(c)(3) organizations that operate a hospital",
+   "citation": "26 CFR 1.501(r)-1(b)(18)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-1/section-1.501r-1.xml"
+  },
+  {
    "supports": "Reporting to credit agencies is an extraordinary collection action",
    "citation": "26 CFR 1.501(r)-6(b)(1)(ii)",
    "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"

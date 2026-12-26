@@ -12,6 +12,11 @@
  "finding": null,
  "sources": [
   {
+   "supports": "Only the admitting hospital, or an entity it wholly owns or operates",
+   "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
+   "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"
+  },
+  {
    "supports": "Tests within 3 days before admission are part of the inpatient stay",
    "citation": "Medicare Claims Processing Manual, chapter 3, section 40.3.B",
    "file": "data/raw/knowledge_packs/01_claims_manuals/clm104c03.txt"

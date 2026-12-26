@@ -9,6 +9,7 @@ from datetime import date
 from decimal import Decimal
 
 from . import sources as S
+from .holidays import federal_holidays
 
 BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATASET = os.path.join(BASE, "dataset_v4")
@@ -112,6 +113,9 @@ def generate():
     out.append(block("sourceNumbers", "List (String × Int)", ["(%s, %s)" % (string(n), number(v)) for n, v in nums]))
     out.append(block("sourcePackages", "List (String × Int)", ["(%s, %s)" % (string(n), number(v)) for n, v in S.UNITS_PER_PACKAGE.items()]))
     out.append("def sourceScreeningCodes : List String := [%s]\n" % ", ".join(map(string, sorted(S.SCREENING_CODES))))
+    out.append("def sourceOwnership : List String × String × String := ([%s], %s, %s)\n" % (", ".join(map(string, sorted(S.NONPROFIT_OWNERSHIP))), string(S.TAX_EXEMPT), string(S.PILOT_NONPROFIT)))
+    out.append("/-- Days taken for federal holidays in 2026 and 2027, from `medbill_bench/v4/holidays.py`. -/")
+    out.append(block("sourceHolidays", "List Civil", ["⟨%d, %d, %d⟩" % o.timetuple()[:3] for y in (2026, 2027) for _, o in federal_holidays(y).values()]))
     out.append("end FairBill.Cases\n")
     return "\n".join(out)
 

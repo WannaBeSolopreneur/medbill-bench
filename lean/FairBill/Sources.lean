@@ -38,6 +38,12 @@ def j0897Coinsurance : Int := 17885
 /-- Medicare Claims Processing Manual, chapter 3, section 40.3.B: days before admission. -/
 def paymentWindowDays : Int := 3
 
+/-- `hospital_ownership` values flagged nonprofit in the CMS Hospital General Information table. -/
+def nonprofitOwnership : List String :=
+  ["Voluntary non-profit - Church", "Voluntary non-profit - Other", "Voluntary non-profit - Private"]
+def taxExempt : String := "501(c)(3) tax-exempt"
+def pilotNonprofit : String := "Nonprofit, tax-exempt"
+
 /-- Every number above by its name in `sources.py`, for the comparison in `Coverage.lean`. -/
 def table : List (String × Int) := [
   ("GFE_DISPUTE_MILLS", disputeThreshold), ("CREDIT_WAIT_DAYS", creditWaitDays),

@@ -26,6 +26,11 @@
    "supports": "A new estimate is due 1 business day before the service",
    "citation": "45 CFR 149.610(b)(1)(vii), (b)(2)",
    "file": "data/raw_v3fix/ecfr_45_149.610/section-149.610.xml"
+  },
+  {
+   "supports": "Business days leave out weekends and federal holidays",
+   "citation": "5 U.S.C. 6103(a)-(b), dates worked out in medbill_bench/v4/holidays.py",
+   "file": null
   }
  ]
 }

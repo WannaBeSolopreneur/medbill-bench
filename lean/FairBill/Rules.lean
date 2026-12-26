@@ -9,6 +9,21 @@ returns a finding, no finding, or the reason it could not be evaluated. No rule 
 -/
 namespace FairBill
 
+/-- A nonprofit hospital that 26 CFR 1.501(r) covers: a nonprofit ownership value of the CMS hospital table together with a
+stated 501(c)(3) status, or the pilot's one phrase for both. 26 CFR 1.501(r)-1(b)(18). -/
+def covered501r (f : Facts) (bill : String) : Read Bool := do
+  let owner ← f.text (at_ bill "hospital_ownership")
+  return owner = Sources.pilotNonprofit
+    || (Sources.nonprofitOwnership.contains owner && f.says bill "tax_status" Sources.taxExempt)
+
+/-- The admitting hospital, or an entity it wholly owns or operates, gave the outpatient service. Certification
+numbers decide when both bills print one. Otherwise the facility names on the two Medicare notices do. -/
+def sameHospital (f : Facts) : Read Bool := do
+  if f.get? (at_ "hospital_bill" "wholly_owned_or_operated_by_the_admitting_hospital") = some (.yesNo true) then return true
+  match f.get? (at_ "hospital_bill" "cms_certification_number"), f.get? (at_ "hospital_bill_2" "cms_certification_number") with
+  | some a, some b => return decide (a = b)
+  | _, _ => return decide ((← f.text (at_ "medicare_notice" "facility")) = (← f.text (at_ "medicare_notice_2" "facility")))
+
 /-- V01. Emergency cost sharing paid out of network counts toward the in-network deductible.
 45 CFR 149.110(b)(3)(v). -/
 def deductibleCredit (f : Facts) : Read (Option Finding) := do
@@ -30,7 +45,8 @@ def deductibleCredit (f : Facts) : Read (Option Finding) := do
 
 /-- V02. A self-pay bill at least $400 above the provider's good faith estimate can be disputed. A replacement
 provider is held to the original estimate unless it gave its own at least 1 business day ahead.
-45 CFR 149.620(a)(2)(ii), 149.620(b)(2), 149.610(b)(1)(vii) and (b)(2). -/
+Business days leave out weekends and federal holidays.
+45 CFR 149.620(a)(2)(ii), 149.620(b)(2), 149.610(b)(1)(vii) and (b)(2), 5 U.S.C. 6103. -/
 def estimateOverrun (f : Facts) : Read (Option Finding) := do
   unless f.has "good_faith_estimate" "total_expected_charges" do return none
   let newDay := "good_faith_estimate_from_the_new_group_date_given"
@@ -65,9 +81,10 @@ def charityCap (f : Facts) : Read (Option Finding) := do
   return owedBack (excess (← f.money (at_ "hospital_bill" "your_balance")) cap) .notOwed
 
 /-- V04. No credit report until 120 days after the first bill of every reported account, the newest included,
-and 30 days after a written notice that names it. 26 CFR 1.501(r)-6(b)(1)(ii), (c)(3)(i), (c)(4)(i), (c)(4)(ii). -/
+and 30 days after a written notice that names it. Binds only hospitals that section 501(r) covers. 26 CFR 1.501(r)-6(b)(1)(ii), (c)(3)(i), (c)(4)(i), (c)(4)(ii). -/
 def earlyCreditReport (f : Facts) : Read (Option Finding) := do
   unless f.has "credit_report_letter" "date_reported" do return none
+  unless (← covered501r f "hospital_bill") && (← covered501r f "hospital_bill_2") do return none
   let reportDay ← f.date (at_ "credit_report_letter" "date_reported")
   let noticeDay ← f.date (at_ "collection_notice" "notice_date")
   let included (doc : String) : Read (List String) := do
@@ -159,11 +176,13 @@ def drugUnits (f : Facts) : Read (Option Finding) := do
   let extra := excess (← f.count ⟨"doctor_bill", "items", 1, "units"⟩) given.sum
   return owedBack (share (extra * Sources.j0897Limit) Sources.j0897Coinsurance) .notOwed
 
-/-- V10. A hospital's outpatient tests in the 3 days before it admits the patient belong to the inpatient stay.
+/-- V10. Outpatient tests in the 3 days before an admission belong to the inpatient stay when the admitting hospital, or
+an entity it wholly owns or operates, gave them.
 Medicare Claims Processing Manual, chapter 3, section 40.3.B. -/
 def paymentWindow (f : Facts) : Read (Option Finding) := do
   unless f.has "hospital_bill_2" "admission_date"
       && f.says "hospital_bill_2" "hospital_type" "Acute care, inpatient payment system" do return none
+  unless ← sameHospital f do return none
   let admitted ← f.date (at_ "hospital_bill_2" "admission_date")
   let tested ← f.date ⟨"hospital_bill", "items", 1, "date"⟩
   unless tested ≤ admitted && admitted ≤ tested + Sources.paymentWindowDays do return none

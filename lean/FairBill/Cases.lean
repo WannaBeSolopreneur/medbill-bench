@@ -1519,4 +1519,31 @@ def sourcePackages : List (String × Int) := [
 
 def sourceScreeningCodes : List String := ["77067"]
 
+def sourceOwnership : List String × String × String := (["Voluntary non-profit - Church", "Voluntary non-profit - Other", "Voluntary non-profit - Private"], "501(c)(3) tax-exempt", "Nonprofit, tax-exempt")
+
+/-- Days taken for federal holidays in 2026 and 2027, from `medbill_bench/v4/holidays.py`. -/
+def sourceHolidays : List Civil := [
+  ⟨2026, 1, 1⟩,
+  ⟨2026, 1, 19⟩,
+  ⟨2026, 2, 16⟩,
+  ⟨2026, 5, 25⟩,
+  ⟨2026, 6, 19⟩,
+  ⟨2026, 7, 3⟩,
+  ⟨2026, 9, 7⟩,
+  ⟨2026, 10, 12⟩,
+  ⟨2026, 11, 11⟩,
+  ⟨2026, 11, 26⟩,
+  ⟨2026, 12, 25⟩,
+  ⟨2027, 1, 1⟩,
+  ⟨2027, 1, 18⟩,
+  ⟨2027, 2, 15⟩,
+  ⟨2027, 5, 31⟩,
+  ⟨2027, 6, 18⟩,
+  ⟨2027, 7, 5⟩,
+  ⟨2027, 9, 6⟩,
+  ⟨2027, 10, 11⟩,
+  ⟨2027, 11, 11⟩,
+  ⟨2027, 11, 25⟩,
+  ⟨2027, 12, 24⟩]
+
 end FairBill.Cases

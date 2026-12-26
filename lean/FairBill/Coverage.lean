@@ -12,6 +12,9 @@ theorem dates_agree : ∀ d ∈ dates, dayNumber d.2 = d.1 ∧ civil d.1 = d.2 :
 
 theorem times_agree : ∀ t ∈ times, dayNumber t.2.1 * 1440 + t.2.2 = t.1 ∧ 0 ≤ t.2.2 ∧ t.2.2 < 1440 := by decide +kernel
 
+/-- The holiday rules here and in `holidays.py` give the same days for 2026 and 2027. -/
+theorem holidays_match_sources : (federalHolidays 2026 ++ federalHolidays 2027) = sourceHolidays.map dayNumber := by decide +kernel
+
 /-! ## Coverage and constants -/
 
 theorem all_rules_listed (r : RuleId) : r ∈ RuleId.all := by cases r <;> decide
@@ -22,6 +25,7 @@ theorem fact_names_unique : ∀ p ∈ pairs, p.error.keys.Nodup ∧ p.clean.keys
 theorem keys_name_their_rule : ∀ p ∈ pairs, p.errorKey.map (·.rule) = some p.rule ∧ (p.cleanKey.map (·.rule)) = none := by
   decide +kernel
 theorem constants_match_sources : Sources.table = sourceNumbers ∧ Sources.unitsPerPackage = sourcePackages
-    ∧ Sources.screeningCodes = sourceScreeningCodes := by decide +kernel
+    ∧ Sources.screeningCodes = sourceScreeningCodes
+    ∧ (Sources.nonprofitOwnership, Sources.taxExempt, Sources.pilotNonprofit) = sourceOwnership := by decide +kernel
 
 end FairBill
