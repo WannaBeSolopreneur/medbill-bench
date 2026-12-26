@@ -30,7 +30,7 @@ Case numbers are shuffled so the order does not reveal the pairs.
 | `dataset_v4/answers/FB4-xxx.json` | Finding, amount, accepted evidence lines, math, sources | No |
 | `dataset_v4/pairs.json` | Which cases are twins and which facts differ | No |
 | `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test, Lean export and check | |
-| `lean/` | The ten rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` is generated and holds the facts and answers | No |
+| `lean/` | The ten pilot rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` is generated and holds the facts and answers | No |
 
 Line numbers count the printed lines of the text file, starting at 1. Blank lines are left out.
 
@@ -60,17 +60,19 @@ A finding is right when all of these hold:
 
 **Main score:** a pair counts only if the error case has a right finding and the clean twin has no findings. Always saying "nothing is wrong" scores 0, and so does flagging both twins. A missing answer fails its case.
 
+The grader can also score cases with several problems, see [`v4_rules.md`](v4_rules.md). Each pilot case has at most one.
+
 Reported next to it: pairs solved with no extra findings, errors caught, clean twins left alone, and right total balance (19 cases; V02's error case has none because a dispute decides it). Doubts go in `questions` and are not scored.
 
 ## Facts export
 
 Facts are read from the finished text files, never from the generator, so the Lean check below can use them. Values are whole numbers: money in tenths of a cent, percentages in thousandths, dates as day numbers, times in minutes. Shares are rounded once, half up to the cent.
 
-`medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All ten rules run on every case. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
+`medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All 24 rules run on every case, and only V01 to V10 have pilot cases. [`v4_rules.md`](v4_rules.md) lists them. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
 
 ## Lean check
 
-**Answer key arithmetic and rule logic machine-checked.** The ten rules are written a second time in Lean 4, and Lean's kernel checks their results against the answer key.
+**Answer key arithmetic and rule logic machine-checked.** The ten pilot rules, V01 to V10, are written a second time in Lean 4, and Lean's kernel checks their results against the answer key.
 
 ```bash
 python -m medbill_bench.v4.lean_check    # rebuilds and checks everything, about 25 seconds
@@ -95,8 +97,9 @@ The command fails if the generated file is out of date, on any build warning, on
 - That the facts were read correctly from the documents.
 - That the reading of the law is right. If the same mistake is in the Python rule and the Lean rule, Lean will prove the wrong answer.
 - The accepted evidence lines, the wording of a finding, or `patient_should_owe`.
+- Rules V11 to V24, which exist only in Python so far.
 
-A rule change has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
+A change to a pilot rule has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
 
 ## Sources
 
