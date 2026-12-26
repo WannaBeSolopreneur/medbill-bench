@@ -29,7 +29,8 @@ Case numbers are shuffled so the order does not reveal the pairs.
 | `dataset_v4/facts/FB4-xxx.json` | Every printed field and table cell, with document and line | No |
 | `dataset_v4/answers/FB4-xxx.json` | Finding, amount, accepted evidence lines, math, sources | No |
 | `dataset_v4/pairs.json` | Which cases are twins and which facts differ | No |
-| `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test | |
+| `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test, Lean export and check | |
+| `lean/` | The ten rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` is generated and holds the facts and answers | No |
 
 Line numbers count the printed lines of the text file, starting at 1. Blank lines are left out.
 
@@ -41,6 +42,7 @@ python -m medbill_bench.v4.twin_diff --show  # every line that differs between t
 python -m medbill_bench.v4.selftest          # attacks the grader with wrong answers
 python -m medbill_bench.v4.grader --strict results/v4/predictions/oracle   # answer key, 10 of 10
 python scripts/scan_copyright_text.py        # no X12 or CPT wording
+python -m medbill_bench.v4.lean_check        # proofs of the answer key, needs Lean (see below)
 ```
 
 `python -m medbill_bench.v4.build` rebuilds the dataset with the same bytes. It needs `reportlab` and `pdftotext`. The validator lists a check as skipped, not passed, when a download it needs is not on the machine. The rates need `scripts/build_cms_db_2026q4.py`.
@@ -62,9 +64,39 @@ Reported next to it: pairs solved with no extra findings, errors caught, clean t
 
 ## Facts export
 
-Facts are read from the finished text files, never from the generator, so they can feed a proof checker later. Values are whole numbers: money in tenths of a cent, percentages in thousandths, dates as day numbers, times in minutes. Shares are rounded once, half up to the cent.
+Facts are read from the finished text files, never from the generator, so the Lean check below can use them. Values are whole numbers: money in tenths of a cent, percentages in thousandths, dates as day numbers, times in minutes. Shares are rounded once, half up to the cent.
 
 `medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All ten rules run on every case. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
+
+## Lean check
+
+**Answer key arithmetic and rule logic machine-checked.** The ten rules are written a second time in Lean 4, and Lean's kernel checks their results against the answer key.
+
+```bash
+python -m medbill_bench.v4.lean_check    # rebuilds and checks everything, about 25 seconds
+python -m medbill_bench.v4.lean_export   # rewrites lean/FairBill/Cases.lean after a dataset change
+```
+
+It needs [elan](https://github.com/leanprover/elan), which installs the version in `lean/lean-toolchain`. There are no other Lean packages.
+
+For each of the 10 pairs, the proofs show that:
+
+- **Error case:** all ten rules run. Only the pair's own rule returns a finding, with exactly the key's amount and kind.
+- **Clean twin:** all ten rules run and none returns a finding. A missing fact counts as an error, not as "no finding".
+- **Twins:** both have the same fact names, and the values that differ are exactly the ones declared in `pairs.json`.
+- **Swap:** changing only the deciding facts removes the finding from the error case and creates it in the clean twin.
+
+General proofs cover all amounts. Rounding gives a whole cent within half a cent of the exact value, and the excess over a cap is zero exactly when the balance is at or below the cap. Other proofs match the exported day numbers to their dates and the rule numbers to `sources.py`.
+
+The command fails if the generated file is out of date, on any build warning, on an unfinished proof, or on any axiom beyond Lean's standard three (`propext`, `Classical.choice`, `Quot.sound`).
+
+**What it does not check:**
+
+- That the facts were read correctly from the documents.
+- That the reading of the law is right. If the same mistake is in the Python rule and the Lean rule, Lean will prove the wrong answer.
+- The accepted evidence lines, the wording of a finding, or `patient_should_owe`.
+
+A rule change has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
 
 ## Sources
 

@@ -98,6 +98,7 @@ python3 -m medbill_bench.v3.validate
 python3 -m medbill_bench.dispute.validate
 python3 -m medbill_bench.v4.validate
 python3 -m medbill_bench.v4.selftest
+python3 -m medbill_bench.v4.lean_check   # needs Lean 4, see docs/v4_pilot.md
 python3 scripts/verify_v3_harness.py
 
 python3 scripts/run_v2_naive_harness_baseline.py

@@ -1,0 +1,7 @@
+name = "fairbill"
+version = "0.4.0"
+defaultTargets = ["FairBill"]
+
+[[lean_lib]]
+name = "FairBill"
+leanOptions = { warningAsError = true, autoImplicit = false }

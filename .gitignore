@@ -54,3 +54,6 @@ site/preview-story/
 site/story-preview.html
 site/trap1-preview.html
 site/hayden-3d-mockup.html
+
+# Lean build output
+lean/.lake/
