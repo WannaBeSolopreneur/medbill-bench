@@ -24,8 +24,6 @@ import sqlite3
 import sys
 import zipfile
 
-import requests
-
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(BASE, "data", "raw")
 DB = os.path.join(BASE, "data", "cms_reference.db")
@@ -112,6 +110,7 @@ def sha256(path):
 
 
 def download_missing():
+    import requests   # only needed for downloads
     os.makedirs(RAW, exist_ok=True)
     for key, s in SOURCES.items():
         path = os.path.join(RAW, s["file"])

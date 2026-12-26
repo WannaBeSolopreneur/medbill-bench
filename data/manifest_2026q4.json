@@ -1,0 +1,146 @@
+{
+ "artifact": "data/cms_reference_2026q4.db",
+ "built_by": "scripts/build_cms_db_2026q4.py",
+ "valid_from": "2026-10-01",
+ "valid_to": "2026-12-31",
+ "licensing": "Descriptions, edit rationales and drug names are dropped at ingest.",
+ "tables": {
+  "pfs_rvu": 19453,
+  "conversion_factors": 2,
+  "gpci": 109,
+  "locality_counties": 110,
+  "opps_cap": 15260,
+  "opps_addendum_b": 19278,
+  "ncci_ptp": 4506527,
+  "ncci_mue": 33483,
+  "asp_payment_limit": 918,
+  "ndc_hcpcs": 7898,
+  "hospitals": 5435,
+  "sources": 16
+ },
+ "breakdown": {
+  "ncci_ptp": {
+   "hospital_outpatient": 1868882,
+   "practitioner": 2637645
+  },
+  "ncci_mue": {
+   "dme_supplier": 3109,
+   "outpatient_hospital": 15162,
+   "practitioner": 15212
+  },
+  "ndc_hcpcs": {
+   "ASP": 7403,
+   "AWP": 173,
+   "OPPS": 284,
+   "PrEP": 38
+  },
+  "ncci_ptp_active_2026q4": {
+   "hospital_outpatient": 1406699,
+   "practitioner": 1732820
+  }
+ },
+ "conversion_factors_2026": {
+  "standard_non_qp": 33.4009,
+  "qualifying_apm_participant_qp": 33.5675
+ },
+ "sources": {
+  "rvu26d": {
+   "dataset": "Medicare Physician Fee Schedule Relative Value File RVU26D, October 2026 release (released 08/26/2026)",
+   "file": "data/raw/cms_reports/tables/rvu26d-updated-08-26-2026.zip",
+   "sha256": "521ff0f4ecbf13b5d99dc1dc04d9f82e5361e55c6b4b6b3033043598bf8406e6",
+   "bytes": 6181360
+  },
+  "opps_addendum_b": {
+   "dataset": "OPPS Addendum B, October 2026 (updated 10/15/2026)",
+   "file": "data/raw/cms_reports/already_on_disk/October-2026-OPPS-Addendum-B.zip",
+   "sha256": "2fc507a1fa6715eb2c702049a18912a33017003606550f61345ae1b48b00bf5b",
+   "bytes": 1389933
+  },
+  "mue_practitioner": {
+   "dataset": "NCCI MUE Practitioner Services, effective 10-01-2026",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026-q4-practitioner-services-mue-table.zip",
+   "sha256": "4574336755ba4e49b7c8ec07de5b74d3f0b8593e3e6192013631724981180d00",
+   "bytes": 407831
+  },
+  "mue_outpatient_hospital": {
+   "dataset": "NCCI MUE Outpatient Hospital Services, effective 10-01-2026",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026-q4-facility-outpatient-hospital-services-mue-table.zip",
+   "sha256": "a45ee8194cf06a2d733850f4b694d1feca08b1b55a0121b8e86574436440b4a6",
+   "bytes": 411713
+  },
+  "mue_dme_supplier": {
+   "dataset": "NCCI MUE DME Supplier Services, effective 10-01-2026",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026-q4-dme-supplier-services-mue-table.zip",
+   "sha256": "ab0d63ff45b3855ff5b0c7afbcb8166583ea9fe50d78f7196eeea5998f5d36bd",
+   "bytes": 97578
+  },
+  "asp_payment_limit": {
+   "dataset": "Medicare Part B Payment Limit File, effective October 1 to December 31, 2026",
+   "file": "data/raw/knowledge_packs/05_drug_and_anesthesia/october-2026-medicare-part-b-payment-limit-files-final.zip",
+   "sha256": "a9b7afa80aae96c43cf84bf0b18648f1974429de2913e2e29d8342747174c417",
+   "bytes": 85594,
+   "url": "https://www.cms.gov/files/zip/october-2026-medicare-part-b-payment-limit-files-final.zip"
+  },
+  "ndc_hcpcs": {
+   "dataset": "NDC to HCPCS crosswalks (ASP, AWP, OPPS, PrEP), effective October 1 to December 31, 2026",
+   "file": "data/raw/knowledge_packs/05_drug_and_anesthesia/october-2026-ndc-hcpcs-crosswalk-final.zip",
+   "sha256": "e6bbf7c61e6d8bbbe83cac1272772ef7e5ff2ff2dc7029a75eede77201ef5ab1",
+   "bytes": 426375,
+   "url": "https://www.cms.gov/files/zip/october-2026-ndc-hcpcs-crosswalk-final.zip"
+  },
+  "hospital_general_info": {
+   "dataset": "CMS Provider Data Catalog, Hospital General Information (xubh-q36u)",
+   "file": "data/raw/cms_reports/already_on_disk/Hospital_General_Information.csv",
+   "sha256": "ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559",
+   "bytes": 1461350
+  },
+  "ptp_hospital_outpatient_f1": {
+   "dataset": "NCCI PTP edits, Hospital Outpatient, v32.3 r0, f1",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026-q4-hospital-ptp-edits-ccioph-v323r0-f1.zip",
+   "sha256": "fdf7651190e17f601e9a7112ea9a3107d078469c3bb49a42a79785afc4e83fe6",
+   "bytes": 13905034
+  },
+  "ptp_practitioner_f1": {
+   "dataset": "NCCI PTP edits, Practitioner, v32.3 r0, f1",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-practitioner-ptp-edits-ccipra-v323r0-f1.zip",
+   "sha256": "40adc15de0b5cf9470f874b4a0183a2edb285783f2c1c3db35ab27e1a0b032e2",
+   "bytes": 20238121
+  },
+  "ptp_hospital_outpatient_f2": {
+   "dataset": "NCCI PTP edits, Hospital Outpatient, v32.3 r0, f2",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-hospital-ptp-edits-ccioph-v323r0-f2.zip",
+   "sha256": "5f39fb6295824ad7199a10eb97c91d478def1ad1a06052dda4879c25efd7004f",
+   "bytes": 13785334
+  },
+  "ptp_practitioner_f2": {
+   "dataset": "NCCI PTP edits, Practitioner, v32.3 r0, f2",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-practitioner-ptp-edits-ccipra-v323r0-f2.zip",
+   "sha256": "e0c916cc5b0bf1b7d1dea454a02f024fa1f8b8c819da0f86f144ab1d6ff5343d",
+   "bytes": 19186336
+  },
+  "ptp_hospital_outpatient_f3": {
+   "dataset": "NCCI PTP edits, Hospital Outpatient, v32.3 r0, f3",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-hospital-ptp-edits-ccioph-v323r0-f3.zip",
+   "sha256": "e323c7c723c9a8ba67e01e6c82f695e2e605877f1404b4d9a02e133c16b685a9",
+   "bytes": 13776497
+  },
+  "ptp_practitioner_f3": {
+   "dataset": "NCCI PTP edits, Practitioner, v32.3 r0, f3",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-practitioner-ptp-edits-ccipra-v323r0-f3.zip",
+   "sha256": "79024324e5f2ac9666a5183c9b256a79cd217f1c495d0f69d53c2a1b9d98b208",
+   "bytes": 19812296
+  },
+  "ptp_hospital_outpatient_f4": {
+   "dataset": "NCCI PTP edits, Hospital Outpatient, v32.3 r0, f4",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-hospital-ptp-edits-ccioph-v323r0-f4.zip",
+   "sha256": "0e731c4c0f5a2150d1c7d9fced946f2ac06421a538b7a78fc093bf17eb64912b",
+   "bytes": 12964356
+  },
+  "ptp_practitioner_f4": {
+   "dataset": "NCCI PTP edits, Practitioner, v32.3 r0, f4",
+   "file": "data/raw/cms_reports/tables/medicare-ncci-2026q4-practitioner-ptp-edits-ccipra-v323r0-f4.zip",
+   "sha256": "028a6d91e27ab177a70f125db22f3f3e898f66345852e7f5470e2065796ef545",
+   "bytes": 17884951
+  }
+ }
+}
