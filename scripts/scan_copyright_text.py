@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Look for copyrighted X12 and AMA CPT wording in every tracked file. No network, no model.
+"""Look for copyrighted X12 and AMA CPT wording in every tracked file and in dataset_v4_private/. No network, no model.
 
 X12: data/x12_text_hashes.json holds hashes of every 6-word run in the X12 code lists, and of every whole text of 2 to 5
 words. Each tracked text file and the text of each tracked PDF is hashed the same way. Reported: 8 or more words in a row
@@ -44,6 +44,12 @@ def digest(ws):
 def tracked():
     out = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=BASE, capture_output=True, text=True, check=True).stdout
     return sorted({f for f in out.split("\0") if f and os.path.isfile(os.path.join(BASE, f)) and not f.endswith(SKIP) and f != "data/x12_text_hashes.json"})
+
+
+def private():
+    """The held-out v4 cases. Git ignores them, but they must be as clean as the rest."""
+    root = os.path.join(BASE, "dataset_v4_private")
+    return sorted(os.path.relpath(os.path.join(d, f), BASE) for d, _, fs in os.walk(root) for f in fs)
 
 
 def text_of(rel):
@@ -115,11 +121,11 @@ def cpt_hits():
                 pairs[o[0], o[1]].add(f)
             for v in o:
                 walk(v, f)
-    for f in glob.glob(os.path.join(BASE, "dataset*", "structured", "*.json")) + glob.glob(os.path.join(BASE, "dataset", "bills_json", "*.json")) + glob.glob(os.path.join(BASE, "dataset_v4", "**", "*.json"), recursive=True):
+    for f in glob.glob(os.path.join(BASE, "dataset*", "structured", "*.json")) + glob.glob(os.path.join(BASE, "dataset", "bills_json", "*.json")) + glob.glob(os.path.join(BASE, "dataset_v4*", "**", "*.json"), recursive=True):
         with open(f) as h:
             walk(json.load(h), os.path.relpath(f, BASE))
     # v4 facts keep codes and wording in separate fields, so every code of a case is compared with every service text of that case
-    for f in glob.glob(os.path.join(BASE, "dataset_v4", "facts", "*.json")):
+    for f in glob.glob(os.path.join(BASE, "dataset_v4*", "facts", "*.json")):
         with open(f) as h:
             facts = json.load(h)["facts"]
         codes = {w for x in facts for w in re.findall(r"\b[0-9]{4}[0-9A-Z]\b", str(x["value"])) if w in short}
@@ -127,6 +133,10 @@ def cpt_hits():
         for c in codes:
             for d in texts:
                 pairs[c, d].add(os.path.relpath(f, BASE))
+    # our wording for the codes of the 150-case set, used on a bill or not
+    from medbill_bench.v4.families import SERVICE
+    for c, d in SERVICE.items():
+        pairs[c, d].add("medbill_bench/v4/families.py")
     # the test fixtures of v4 are code, not files: every line of every bill
     from medbill_bench.v4.fixtures import PAIRS
     for make in PAIRS.values():
@@ -151,7 +161,8 @@ def main():
     with open(os.path.join(BASE, "data", "x12_text_hashes.json")) as f:
         h = json.load(f)
     runs, short = set(h["runs"]), set(h["short_texts"])
-    files = tracked()
+    held_out = private()
+    files = tracked() + held_out
     with ThreadPoolExecutor(8) as ex:
         texts = list(ex.map(text_of, files))
     copied, records, phrases, excused = {}, {}, Counter(), []
@@ -165,7 +176,7 @@ def main():
             excused.append(f)
         elif c:
             (records if RECORDS.match(f) else copied)[f] = c
-    print("X12 wording: %d tracked files scanned (PDFs included), %d with copied wording" % (len(files), len(copied)))
+    print("X12 wording: %d files scanned (PDFs included, %d of them in dataset_v4_private), %d with copied wording" % (len(files), len(held_out), len(copied)))
     print("  not counted: %d saved model answers, %d federal regulation files or this script, %d short everyday phrases" % (len(records), len(excused), len(phrases)))
     for name, group in (("FOUND", copied), ("model answer", records)):
         for f, c in list(group.items())[:None if a.list else 40]:

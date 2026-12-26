@@ -147,12 +147,21 @@ def charity_tier(f):
     return (over, "not_owed") if over > 0 else None
 
 
+def drug_units_given(f):
+    """(CMS row of the drug on the first line of the doctor's bill, billing units in the packages used). J0897 is the pilot's drug."""
+    code = f["doctor_bill.items.1.code"].split("-")[0]
+    drug = R.DATA["drugs"].get(code)
+    if drug is None:
+        raise OutOfScope("no Part B payment limit for %s in data/v4_reference.json" % code)
+    return drug, sum(known(r["ndc_on_package"], drug["packages"], "package of " + code) * r["packages_used"] for r in f.rows("drug_log.drugs"))
+
+
 def drug_units(f):
     if "drug_log.drugs.1.ndc_on_package" not in f:
         return None
-    given = sum(S.UNITS_PER_PACKAGE[r["ndc_on_package"]] * r["packages_used"] for r in f.rows("drug_log.drugs"))
+    drug, given = drug_units_given(f)
     extra = f["doctor_bill.items.1.units"] - given
-    return (cents(extra * S.J0897_LIMIT_MILLS * S.J0897_COINS, 100_000), "not_owed") if extra > 0 else None
+    return (cents(extra * drug["limit"] * drug["coinsurance"], 100_000), "not_owed") if extra > 0 else None
 
 
 def payment_window(f):
@@ -336,7 +345,8 @@ def anesthesia_units(st):
             raise OutOfScope("anesthesia time or number of directed cases")
         tenths = (2 * minutes * 10 + 15) // 30
         right = cents((10 * st[d + ".base_units"] + tenths) * st[d + ".price_per_unit"] * (1 if cases else 2), 20)
-        st.reprice("V15", x, right, x.facts("charge") + [d + ".time_units_billed", d + ".share_of_full_price_billed", r + ".anesthesia_start", r + ".anesthesia_end", r + ".cases_directed_at_the_same_time"])
+        st.reprice("V15", x, right, x.facts("charge") + [d + ".time_units_billed", d + ".share_of_full_price_billed", r + ".anesthesia_start", r + ".anesthesia_end", r + ".cases_directed_at_the_same_time"],
+                   charge=right if st.table[d] == "items" else None)      # without a plan price, the charge itself was too high
 
 
 def unit_limit(st):
@@ -532,7 +542,7 @@ def pilot_drug_units(st):
     pilot("V09", drug_units, "doctor_bill")(st)
     if len(st.found) > before:
         x = st.lines["doctor_bill"][0]
-        x.units = st[x.name + "units"] = sum(S.UNITS_PER_PACKAGE[r["ndc_on_package"]] * r["packages_used"] for r in st.rows("drug_log.drugs"))
+        x.units = st[x.name + "units"] = drug_units_given(st)[1]
 
 
 ORDER = [

@@ -14,7 +14,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from .lean_export import BASE, OUT, generate, load
+from .lean_export import BASE, OUT, generate, load, pilot_pairs
 
 LEAN = os.path.join(BASE, "lean")
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
@@ -66,7 +66,7 @@ def main():
     text = generate()
     with open(OUT, encoding="utf-8", newline="") as f:
         same = f.read() == text
-    step("Cases file matches dataset_v4", [] if same else ["lean/FairBill/Cases.lean differs. Run python -m medbill_bench.v4.lean_export and review the change."])
+    step("Cases file matches the pilot", [] if same else ["lean/FairBill/Cases.lean differs. Run python -m medbill_bench.v4.lean_export and review the change."])
 
     code, version = run("lean", "--version")
     with open(os.path.join(LEAN, "lean-toolchain")) as f:
@@ -110,7 +110,7 @@ def main():
 
     step("leanchecker replay", [out2.strip()[-500:] or "exit code %d" % code2] if code2 else [])
 
-    pairs = load("pairs.json")
+    pairs = pilot_pairs()
     proved = 0
     print("\n%-5s %-11s %-11s %s" % ("Pair", "Error case", "Clean twin", "Proved"))
     for p in pairs:

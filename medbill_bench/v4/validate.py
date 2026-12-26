@@ -1,26 +1,29 @@
-"""Validates dataset_v4: python -m medbill_bench.v4.validate [--dataset dataset_v4]
+"""Validates a v4 dataset: python -m medbill_bench.v4.validate [--dataset dataset_v4 | dataset_v4_private]
 
 Everything is re-derived from the finished documents: the text from the PDFs, the facts from the text, the findings from
-the facts. The answer key must agree with all of it.
+the facts. The answer key must agree with all of it. Which cases a folder must hold comes from roster.py. For a private folder
+the cases are drawn again from its SEED file.
 """
 import argparse
 import filecmp
 import json
 import os
 import re
+import sqlite3
 import sys
 import tempfile
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
+from datetime import date
 
 from ..cms_lookup import BASE
 from . import rules, sources, twin_diff
-from .cases import PAIRS, all_cases
 from .facts import Facts, extract
 from .grader import KINDS, TOLERANCE, grade, key_findings, load_dataset
 from .oracle import answer_for
 from .ledger import PAID_BY_PATIENT
 from .render import NOTICE, TABLES, doc_path, pdf_text, read_lines
+from .roster import BUCKETS, TARGET, is_private, specs_for
 
 LEAK = re.compile(r"\bV(0[1-9]|1\d|2[0-4])\b|\btwin\b|ground.?truth|answer key|\btrap\b|\bbenchmark error\b|deciding|\bunbundl|\bupcod|overcharg|\bviolat|\bunlawful|\billegal|\bincorrect|\bmistake", re.I)
 CREDITS = ("reduction_to_plan_price", "plan_payment", "medicare_payment_and_price_reduction", "financial_assistance_adjustment", "patient_payment", "payments")
@@ -130,6 +133,53 @@ def check_key(f, ans, fresh):
     return bad
 
 
+def bucket(ans):
+    n = len(key_findings(ans))
+    return "clean" if not n else str(n) if n < 3 else "3-5" if n <= 5 else "more"
+
+
+FUTURE = ("due_date", "earliest_reporting_date")
+
+
+def reference_problems(ans, con):
+    """Every CMS value an answer file lists, looked up in the Q4 2026 database again."""
+    bad = []
+    one = lambda q, *a: con.execute(q, a).fetchone()
+    for v in ans.get("reference_values", []):
+        t, k, want = v["table"], v["key"], v["value"]
+        code, _, mod = k.partition("-")
+        if t == "pfs_rvu":
+            side = "facility_pe_rvu" if "facility" in v["what"] else "nonfac_pe_rvu"
+            got = [round(x * 100) for x in one("SELECT work_rvu, %s, mp_rvu FROM pfs_rvu WHERE hcpcs=? AND modifier=?" % side, code, mod)]
+        elif t in ("pfs_rvu global_days", "pfs_rvu endo_base"):
+            got = one("SELECT %s FROM pfs_rvu WHERE hcpcs=? AND modifier=''" % t.split()[1], k)[0]
+        elif t == "gpci":
+            got = [round(x * 1000) for x in one("SELECT pw_gpci_with_floor, pe_gpci, mp_gpci FROM gpci WHERE TRIM(mac)=? AND TRIM(locality_number)=?", code, mod)]
+        elif t == "conversion_factors":
+            got = round(one("SELECT conversion_factor FROM conversion_factors WHERE cf_type=?", k)[0] * 10000)
+        elif t.startswith("opps_addendum_b"):
+            got = round(one("SELECT %s FROM opps_addendum_b WHERE hcpcs=?" % (t.split()[1:] or ["payment_rate"])[0], k)[0] * 1000)
+        elif t == "ncci_mue":
+            got = one("SELECT mue_value FROM ncci_mue WHERE mue_type=? AND hcpcs=?", *k.split())[0]
+        elif t == "ncci_ptp":
+            kind, pair = k.split()
+            got = one("SELECT modifier_indicator FROM ncci_ptp WHERE active_2026q4=1 AND edit_type=? AND column1=? AND column2=?", kind, *pair.split("|"))[0]
+        elif t.startswith("asp_payment_limit"):
+            got = one("SELECT %s FROM asp_payment_limit WHERE hcpcs=?" % (t.split()[1:] or ["payment_limit_mills"])[0], k)[0]
+        elif t == "ndc_hcpcs":
+            got = one("SELECT billunits_per_pkg FROM ndc_hcpcs WHERE source_list='ASP' AND hcpcs=? AND ndc=?", *k.split())[0]
+        elif t == "hospitals":
+            state, owner = k.split(" ", 1)
+            got = bool(one("SELECT is_nonprofit FROM hospitals WHERE state=? AND hospital_ownership=?", state, owner)[0])
+        elif t in ("poverty", "anesthesia_base_units"):
+            continue        # not in the database. build_v4_reference.py --check compares them with their own saved files
+        else:
+            got = "unknown table"
+        if got != want:
+            bad.append("%s %s: key %s, database %s" % (t, k, want, got))
+    return bad
+
+
 def check_case(ds, cid, pair, err, spec):
     bad, n = [], 0
 
@@ -170,14 +220,25 @@ def check_case(ds, cid, pair, err, spec):
     f = Facts(fresh)
     math = arithmetic(f, ids)
     ck(not math, "; ".join(math))
+    late = [x["name"] for x in fresh["facts"] if x["kind"] in ("date", "time") and x["iso"][:10] > case["today"] and not x["name"].endswith(FUTURE)] if "tested" in spec else []
+    ck(not late, "dates after today: %s" % late)
     names = {f[k] for k in f if k.endswith((".patient", ".beneficiary", ".applicant"))}
     ck(len(names) == 1, "patient name differs between documents: %s" % names)
     wrong = check_key(f, ans, fresh)
     ck(not wrong, "; ".join(wrong))
     ck(ans["variant"] == ("error" if err else "clean") and bool(key_findings(ans)) == err, "variant and findings disagree")
     ids = sorted({k["rule"] for k in spec["findings"]}) if "findings" in spec else [pair]
-    ck(ans["sources"] == sources.sources_for(*ids) and ans["sources"], "sources")
+    ck(ans["sources"] == (sources.sources_many(*spec["tested"]) if "tested" in spec else sources.sources_for(*ids)) and ans["sources"], "sources")
+    if ans.get("reference_values") and os.path.exists(sources.DB):
+        con = sqlite3.connect("file:%s?mode=ro" % sources.DB, uri=True)
+        off = reference_problems(ans, con)
+        con.close()
+        ck(not off, "; ".join(off))
     return bad, n
+
+
+def check_job(job):
+    return check_case(*job)
 
 
 def main():
@@ -185,19 +246,26 @@ def main():
     ap.add_argument("--dataset", default=os.path.join(BASE, "dataset_v4"))
     ds = ap.parse_args().dataset
     errors, checks, skipped = [], 0, []
-    specs = all_cases()
-    with ThreadPoolExecutor(8) as ex:
-        for bad, n in ex.map(lambda c: check_case(ds, *c), specs):
+    specs = specs_for(ds)
+    with ProcessPoolExecutor() as ex:
+        for bad, n in ex.map(check_job, [(ds, *c) for c in specs], chunksize=4):
             errors += bad
             checks += n
     ids = {c[0] for c in specs}
     for sub, ext in (("cases", ""), ("facts", ".json"), ("answers", ".json")):
         checks += 1
         if set(os.listdir(os.path.join(ds, sub))) != {i + ext for i in ids}:
-            errors.append("%s/ does not hold exactly the 20 cases" % sub)
+            errors.append("%s/ does not hold exactly the %d cases" % (sub, len(ids)))
     checks += 1
-    if Counter((p, e) for _, p, e, _ in specs) != Counter((p, e) for p in PAIRS for e in (True, False)) or len(ids) != 20:
-        errors.append("roster is not 10 pairs")
+    data = load_dataset(ds)
+    split = "private" if is_private(ds) else "public"
+    have = Counter(bucket(t) for t, _ in data.values())
+    if {b: have[b] for b in BUCKETS} != TARGET[split] or len(ids) != sum(TARGET[split].values()):
+        errors.append("the %s set should hold %s, it holds %s" % (split, TARGET[split], dict(have)))
+    twins = {p["pair"]: (p["error_case"], p["clean_case"]) for p in twin_diff.load(os.path.join(ds, "pairs.json"))}
+    checks += 1
+    if twins != {p: (next(c for c, q, e, _ in specs if (q, e) == (p, True)), next(c for c, q, e, _ in specs if (q, e) == (p, False))) for p in {q for c, q, *_ in specs if q != c}}:
+        errors.append("pairs.json does not list the twins of the roster")
     for p in twin_diff.load(os.path.join(ds, "pairs.json")):
         checks += 1
         errors += ["%s: %s" % (p["pair"], b) for b in twin_diff.compare(ds, p)[0]]
@@ -216,16 +284,15 @@ def main():
             checks += 1
             if re.sub(r"[^a-z0-9]+", " ", org.lower()).strip() in real:
                 errors.append("%s is the name of a real hospital" % org)
-    data = load_dataset(ds)
     r = grade({c: answer_for(t) for c, (t, _) in data.items()}, data)
     checks += 1
-    if (r["pairs_solved_without_extras"], r["right_balance"]) != (10, r["balance_cases"]):
-        errors.append("answer key does not score 100%%: %s" % r["pairs_solved_without_extras"])
+    if (r["pairs_solved_without_extras"], r["right_balance"], r["problems_caught"], r["false_alarms_on_clean_cases"]) != (r["pairs"], r["balance_cases"], r["problems"], 0):
+        errors.append("answer key does not score 100%%: %s of %s" % (r["pairs_solved_without_extras"], r["pairs"]))
     try:
         import reportlab  # noqa: F401
         from .build import build
         with tempfile.TemporaryDirectory() as tmp:
-            build(tmp)
+            build(tmp, specs)
             for root, _, files in os.walk(tmp):
                 for x in files:
                     checks += 1
@@ -239,7 +306,7 @@ def main():
         print("ERROR", e)
     for s in skipped:
         print("SKIPPED", s)
-    print("v4: %d cases, %d documents, %d checks, %d skipped, %d errors" % (len(data), sum(len(d) for _, d in data.values()), checks, len(skipped), len(errors)))
+    print("v4 %s: %d cases, %d documents, %d checks, %d skipped, %d errors" % (split, len(data), sum(len(d) for _, d in data.values()), checks, len(skipped), len(errors)))
     sys.exit(1 if errors else 0)
 
 

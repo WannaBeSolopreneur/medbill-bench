@@ -94,6 +94,12 @@ RULES = {
             ("A complete application must be decided", "26 CFR 1.501(r)-6(c)(3)(iii)", CFR + "ecfr_26_1.501r-6/section-1.501r-6.xml", "In the case of an individual who submits a complete FAP application during the application period, determines whether the individual is FAP-eligible for the care"),
             ("2026 poverty guidelines", "Federal Register document 2026-00755", CFR + "fpl_fr_2026_00755/2026-00755.htm", "4........................................................... 33,000")],
 }
+# The wording for the 150-case set, where V09 and V10 use more drugs and tests than the pilot. Each answer file also lists
+# every CMS value it uses under "reference_values", and the validator looks each one up in the database again.
+WIDER = {
+    "V09": [("Payment limit, coinsurance and billing units per package of the drug", "CMS October 2026 Part B limits and NDC crosswalk", REF, None)],
+    "V10": RULES["V10"][:2] + [("Rate and copay of the test", "CMS October 2026 OPPS Addendum B", REF, None)],
+}
 # National amount before local adjustment, also used on the V09 notice: 0.46 x 33.4009 = 15.36
 SHOT_RVU, SHOT_CF = 0.46, 33.4009
 
@@ -111,6 +117,11 @@ def plain(path):
 
 def sources_for(*rules):
     return [{"supports": a, "citation": b, "file": c} for r in rules for a, b, c, _ in RULES[r]]
+
+
+def sources_many(*rules):
+    """The sources of a case in the newer answer format."""
+    return [{"supports": a, "citation": b, "file": c} for r in rules for a, b, c, _ in WIDER.get(r, RULES[r])]
 
 
 def verify():

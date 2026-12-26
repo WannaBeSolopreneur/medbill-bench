@@ -120,10 +120,10 @@ class Ledger(Facts):
             self.line_to(rule, x, 0, facts, charge=0)
             x.live = False
 
-    def reprice(self, rule, x, price, facts, at=None):
-        """Bring one line down to a new price. The patient keeps the same coinsurance rate."""
+    def reprice(self, rule, x, price, facts, at=None, charge=None):
+        """Bring one line down to a new price. The patient keeps the same coinsurance rate. charge: the right charge, if that is wrong too."""
         if price < x.price:
-            self.line_to(rule, x, self.share_of(x, price), facts, price=price, at=at)
+            self.line_to(rule, x, self.share_of(x, price), facts, price=price, at=at, charge=charge)
 
     def share_of(self, x, price):
         if self.table[x.doc] == "items":

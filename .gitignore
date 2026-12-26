@@ -57,3 +57,6 @@ site/hayden-3d-mockup.html
 
 # Lean build output
 lean/.lake/
+
+# Held-out v4 cases: documents, facts, answers and the seed they are drawn from. Never commit this folder.
+dataset_v4_private/
