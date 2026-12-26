@@ -20,7 +20,7 @@
   xray.querySelector('.d').insertAdjacentHTML('beforeend', '<i class="tag" id="codeTag">Ask for the code</i>');
   bill.querySelector('header').insertAdjacentHTML('beforeend', '<i class="tag" id="hint">Select any row</i>');
   bal.querySelector('.bl').innerHTML = '<span>Balance due</span><i class="tag" id="sawTag">What the AI saw</i>';
-  /* beat 5 strikes the billed amount and shows the right one beside it */
+  /* beat 6 strikes the billed amount and shows the right one beside it */
   bal.querySelector('b').outerHTML = `<b class="cut">${money(due)}</b><b class="fix" id="fixed">${money(D.corrected)}</b>`;
   const total = bal.querySelector('.cut'), fixed = $('fixed');
   const badges = [...rows, bal, bill.querySelector('.help')].map((r) => r.querySelector('.badge'));
@@ -114,30 +114,35 @@
 
   /* camera keyframes. Between plateaus the values are eased. A repeated time is a hard cut, hidden by the dip to dark.
      beat: which desk camera to use at home after the ER (0 room, 1 reading the bill, 2 phone, 3 looking up), fractions blend two of them.
-     Before the ER and in it scene3d.js has its own cameras, so there only the framing counts.
+     Before the fall, during it and in the ER scene3d.js has its own cameras, so there only the framing counts.
      span: metres across the stage, ax and ay: where the target sits on the stage (ay in small-viewport heights).
      On phones the paper stands on the bottom edge and the scene gets the space above it. There, fit is the metres
      seen from the top of the screen to the strip, and at is where the target sits in that space (0 top, 1 strip). */
   const K = (beat, span, ax, ay, o) => ({ beat, span, ax, ay, cool: 0, f0: 0.34, f1: 0.82, ...o });
   const F = (beat, fit, at, o) => ({ beat, fit, at, cool: 0, ...o });
+  const P = (fit, at) => F(0, fit, at, { max: 6 }); // the porch reaches further to the sides than the rooms
   const hero = { f0: 0.74, f1: 1 };
   const small = [
     [0, K(0, 0.8, 0.5, 0.7, hero)],
     [0.08, K(0, 0.8, 0.5, 0.7, hero)],
     [0.95, F(0, 0.88, 0.5)],
     [2, F(0, 0.88, 0.5)],
-    [2, F(0, 1.06, 0.53)],
+    [2, P(2.95, 0.52)],
+    [2.2, P(2.95, 0.52)],
+    [2.7, P(2.05, 0.56)],
+    [3, P(1.95, 0.56)],
     [3, F(0, 1.06, 0.53)],
-    [3, F(0, 1.02, 0.58)],
-    [3.95, F(0, 1.02, 0.58)],
-    [4.3, F(1, 1.02, 0.58)],
-    [4.95, F(1, 0.98, 0.58)],
-    [5.35, F(1, 1.02, 0.58, { cool: 1 })],
-    [5.95, F(1, 1.02, 0.58, { cool: 1 })],
-    [6.3, F(2, 1.02, 0.6, { cool: 0.55 })],
-    [6.95, F(2, 1.02, 0.6, { cool: 0.55 })],
-    [7.4, F(3, 1.1, 0.6)],
-    [8, F(3, 1.16, 0.6)]
+    [4, F(0, 1.06, 0.53)],
+    [4, F(0, 1.02, 0.58)],
+    [4.95, F(0, 1.02, 0.58)],
+    [5.3, F(1, 1.02, 0.58)],
+    [5.95, F(1, 0.98, 0.58)],
+    [6.35, F(1, 1.02, 0.58, { cool: 1 })],
+    [6.95, F(1, 1.02, 0.58, { cool: 1 })],
+    [7.3, F(2, 1.02, 0.6, { cool: 0.55 })],
+    [7.95, F(2, 1.02, 0.6, { cool: 0.55 })],
+    [8.4, F(3, 1.1, 0.6)],
+    [9, F(3, 1.16, 0.6)]
   ];
   const L = (beat, span, o) => K(beat, span, 0.47, 0.5, { f0: 0.72, f1: 1, ...o });
   const large = [
@@ -145,18 +150,22 @@
     [0.08, L(0, 1.85, { ax: 0.745, ay: 0.5 })],
     [0.95, L(0, 1.75, { ax: 0.55, ay: 0.5 })],
     [2, L(0, 1.75, { ax: 0.55, ay: 0.5 })],
-    [2, L(0, 2.1, { ax: 0.42 })],
+    [2, L(0, 4.4, { ax: 0.68, ay: 0.52 })],
+    [2.2, L(0, 4.4, { ax: 0.68, ay: 0.52 })],
+    [2.7, L(0, 3.5, { ax: 0.68, ay: 0.55 })],
+    [3, L(0, 3.4, { ax: 0.68, ay: 0.55 })],
     [3, L(0, 2.1, { ax: 0.42 })],
-    [3, L(0, 2.5)],
-    [3.95, L(0, 2.5)],
-    [4.3, L(1, 2.6)],
-    [4.95, L(1, 2.4)],
-    [5.35, L(1, 2.7, { cool: 1 })],
-    [5.95, L(1, 2.7, { cool: 1 })],
-    [6.3, L(2, 2.8, { cool: 0.55 })],
-    [6.95, L(2, 2.8, { cool: 0.55 })],
-    [7.4, L(3, 2.7)],
-    [8, L(3, 2.95)]
+    [4, L(0, 2.1, { ax: 0.42 })],
+    [4, L(0, 2.5)],
+    [4.95, L(0, 2.5)],
+    [5.3, L(1, 2.6)],
+    [5.95, L(1, 2.4)],
+    [6.35, L(1, 2.7, { cool: 1 })],
+    [6.95, L(1, 2.7, { cool: 1 })],
+    [7.3, L(2, 2.8, { cool: 0.55 })],
+    [7.95, L(2, 2.8, { cool: 0.55 })],
+    [8.4, L(3, 2.7)],
+    [9, L(3, 2.95)]
   ];
   /* turns one phone key into stage units for the space that is free right now */
   function settleKey(k, free) {
@@ -164,7 +173,7 @@
     /* hero spans are set for a 390 by 844 phone. Shorter or wider screens zoom out, so the person keeps the same share of the height */
     if (k.fit === undefined) return { ...k, span: k.span * Math.max(1, w / svh / (390 / 844)) };
     /* the room is only so wide. When the space is too low for the whole view, the head stays in and the desk is cut. */
-    const span = Math.min(3.4, k.fit * w / Math.max(free, 40));
+    const span = Math.min(k.max || 3.4, k.fit * w / Math.max(free, 40));
     return { beat: k.beat, span, ax: 0.5, ay: k.at * k.fit * w / span / svh, cool: k.cool, f0: (free - 40) / svh, f1: (free + stripH) / svh };
   }
   function sample(keys, t, free) {
@@ -186,11 +195,13 @@
   inset.style.cssText = 'position:absolute;top:0;height:max(10px, env(safe-area-inset-bottom, 0px));width:0;visibility:hidden';
   document.body.appendChild(inset);
   let vh = 1, svh = 1, stageH = 1, stops = [], visitH = 1, fanH = 1, baseH = 1, stripH = 0, under = 10, floor = 0;
+  const bar = $('bar'), root = document.documentElement;
   function measure() {
     measurePage(); measurePapers(); V2Scene.resize();
   }
   function measurePage() {
     vh = innerHeight; svh = probe.offsetHeight || vh; stageH = stage.clientHeight; floor = vh;
+    root.style.setProperty('--bar', bar.offsetHeight + 'px'); // the hero gives up the height of the line above it, so the beats stay where they were
     beats.forEach((b) => { b.style.height = Math.round(b.dataset.len * svh) + 'px'; });
     const top = flow.getBoundingClientRect().top + scrollY;
     stops = [vh];
@@ -232,49 +243,52 @@
   function draw(t) {
     const big = wide.matches, off = svh * 0.9;
 
+    /* the fall takes beat 2. The papers keep their own clock, which starts one beat later */
+    const pt = t - 1;
+
     /* the strip comes in with sentence one and stands alone on the bottom edge. No paper shows before the ER. */
     const sIn = ramp(t, 0.55, 1.02);
 
-    /* visit notes. They rise behind the dip to dark and are fully gone at 2.93, before any part of the bill shows. */
-    const vIn = big ? ramp(t, 2.06, 2.34) : t > 2 ? 1 : 0, vOut = ramp(t, 2.87, 2.93);
-    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, 0, vIn) : 0, (big ? 1 : ramp(t, 2, 2.05)) * (1 - vOut));
-    const wrap = ramp(t, 2.26, 2.64); // the splint goes on, and its tick follows
-    [ramp(t, 2.24, 2.32), ramp(t, 2.36, 2.44), ramp(t, 2.62, 2.7)].forEach((k, i) => pop(ticks[i], k));
-    pop($('writeTag'), ramp(t, 2.7, 2.78));
+    /* visit notes. They rise behind the dip to dark and are fully gone at pt 2.93, before any part of the bill shows. */
+    const vIn = big ? ramp(pt, 2.06, 2.34) : pt > 2 ? 1 : 0, vOut = ramp(pt, 2.87, 2.93);
+    place($('visit'), vIn, 0, (1 - vIn) * off, big ? mix(5, 0, vIn) : 0, (big ? 1 : ramp(pt, 2, 2.05)) * (1 - vOut));
+    const wrap = ramp(pt, 2.26, 2.64); // the splint goes on, and its tick follows
+    [ramp(pt, 2.24, 2.32), ramp(pt, 2.36, 2.44), ramp(pt, 2.62, 2.7)].forEach((k, i) => pop(ticks[i], k));
+    pop($('writeTag'), ramp(pt, 2.7, 2.78));
 
-    /* the bill. In beat 3 the cover shows totals only, in beat 4 the cover lifts off the rows. */
-    const gone = ramp(t, 6.93, 6.99), bIn = ramp(t, 3.04, 3.28), close = ramp(t, 4.5, 4.75) * (1 - ramp(t, 5, 5.2));
+    /* the bill. In beat 4 the cover shows totals only, in beat 5 the cover lifts off the rows. */
+    const gone = ramp(pt, 6.93, 6.99), bIn = ramp(pt, 3.04, 3.28), close = ramp(pt, 4.5, 4.75) * (1 - ramp(pt, 5, 5.2));
     /* on phones it fades in where it stands, attached under the strip, right after the notes are gone */
-    const shown = (big ? 1 : ramp(t, 2.985, 3.03)) * (1 - gone);
+    const shown = (big ? 1 : ramp(pt, 2.985, 3.03)) * (1 - gone);
     place(bill, big ? bIn : shown, 0, big ? (1 - bIn) * off : 0, big ? mix(-4, 0, bIn) : 0, shown);
-    const lift = ramp(t, 4.01, 4.07);
+    const lift = ramp(pt, 4.01, 4.07);
     cover.style.opacity = 1 - lift; cover.style.visibility = lift > 0.98 ? 'hidden' : '';
     /* one paper at a time: the rows come back only after the cover or a slip has faded, so two texts never mix */
-    const rowsOn = ramp(t, 4.06, 4.13) - ramp(t, 4.9, 5) * (1 - ramp(t, 5.1, 5.17)) - ramp(t, 5.57, 5.62) * (1 - ramp(t, 6.05, 6.12));
+    const rowsOn = ramp(pt, 4.06, 4.13) - ramp(pt, 4.9, 5) * (1 - ramp(pt, 5.1, 5.17)) - ramp(pt, 5.57, 5.62) * (1 - ramp(pt, 6.05, 6.12));
     lines.style.opacity = rowsOn;
-    badges.forEach((b, i) => pop(b, i < rows.length ? ramp(t, 4.12 + i * 0.04, 4.19 + i * 0.04) : ramp(t, 3.2 + i * 0.02, 3.28 + i * 0.02)));
-    pop($('codeTag'), ramp(t, 4.3, 4.37) * (1 - ramp(t, 4.46, 4.52)));
-    pop($('hint'), ramp(t, 4.2, 4.27) * (1 - ramp(t, 4.46, 4.52)));
+    badges.forEach((b, i) => pop(b, i < rows.length ? ramp(pt, 4.12 + i * 0.04, 4.19 + i * 0.04) : ramp(pt, 3.2 + i * 0.02, 3.28 + i * 0.02)));
+    pop($('codeTag'), ramp(pt, 4.3, 4.37) * (1 - ramp(pt, 4.46, 4.52)));
+    pop($('hint'), ramp(pt, 4.2, 4.27) * (1 - ramp(pt, 4.46, 4.52)));
 
     /* parts under the balance. Short screens give the totals and the help notice's room to the models. */
-    const ai = ramp(t, 6.1, 6.28), rest = 1 - ramp(t, 6.08, 6.21), tight = !big || svh < 780;
+    const ai = ramp(pt, 6.1, 6.28), rest = 1 - ramp(pt, 6.08, 6.21), tight = !big || svh < 780;
     let h = baseH;
     h += setFold('sums', tight ? rest : 1); h += setFold('help', tight ? rest : 1);
     h += setFold('models', ai);
-    h += setFold('over', ramp(t, 5.44, 5.54) * (1 - ramp(t, 5.98, 6.1)));
+    h += setFold('over', ramp(pt, 5.44, 5.54) * (1 - ramp(pt, 5.98, 6.1)));
 
     /* phones: the paper stands on the bottom edge with the strip on top of it. Spare height goes to the scene.
        Paper heights change only while the paper itself is faded out, so the strip never comes off it. */
     let free;
     if (!big) {
-      const H = t < 2.5 ? mix(0, visitH, ramp(t, 2, 2.16)) : t < 5 ? mix(visitH, h, ramp(t, 2.92, 2.99)) : mix(h, fanH, ramp(t, 6.95, 7.06));
+      const H = pt < 2.5 ? mix(0, visitH, ramp(pt, 2, 2.16)) : pt < 5 ? mix(visitH, h, ramp(pt, 2.92, 2.99)) : mix(h, fanH, ramp(pt, 6.95, 7.06));
       const fit = Math.min(1, (floor - under - 4) / (Math.max(H, 1) + stripH)), top = Math.round(floor - under - H * fit);
       $('desk').style.height = H + 'px';
       $('desk').style.transform = `translateY(${top}px)` + (fit < 1 ? ` scale(${fit})` : '');
       free = top - stripH * fit;
       strip.style.visibility = sIn > 0.001 ? 'visible' : 'hidden';
       strip.style.transform = `translateY(${(1 - sIn) * off}px)`;
-      strip.classList.toggle('alone', t <= 2 || t >= 6.99);
+      strip.classList.toggle('alone', pt <= 2 || pt >= 6.99);
       const now = Math.min(beats.length, Math.max(1, Math.floor(t + 0.01))) - 1;
       says.forEach((p, i) => { p.style.opacity = i === now ? 1 : 0; });
       dots.forEach((d, i) => d.classList.toggle('on', i === now));
@@ -284,34 +298,34 @@
     }
 
     /* page one: the total lights up on its own */
-    const alone = ramp(t, 3.34, 3.48) * (1 - ramp(t, 4, 4.08));
+    const alone = ramp(pt, 3.34, 3.48) * (1 - ramp(pt, 4, 4.08));
 
     /* the insurer statement slides over the rows, and the same amount lights up on both papers */
-    const eob = ramp(t, 4.52, 4.7), eobOut = ramp(t, 5.02, 5.1), out = 1 - ramp(t, 5, 5.08);
+    const eob = ramp(pt, 4.52, 4.7), eobOut = ramp(pt, 5.02, 5.1), out = 1 - ramp(pt, 5, 5.08);
     place($('eob'), eob, (1 - eob) * innerWidth, -eobOut * 26, mix(4, 0, eob), 1 - eobOut);
-    lit($('oon'), ramp(t, 4.7, 4.77)); lit($('eobDue'), ramp(t, 4.76, 4.82));
-    lit(bal, Math.max(alone, ramp(t, 4.79, 4.85) * out));
-    const joined = ramp(t, 4.82, 4.9);
+    lit($('oon'), ramp(pt, 4.7, 4.77)); lit($('eobDue'), ramp(pt, 4.76, 4.82));
+    lit(bal, Math.max(alone, ramp(pt, 4.79, 4.85) * out));
+    const joined = ramp(pt, 4.82, 4.9);
     join.style.opacity = joined > 0 ? out : 0;
     join.firstChild.style.strokeDashoffset = 1 - joined;
     join.children[1].style.opacity = joined > 0 ? 1 : 0; join.children[2].style.opacity = joined >= 0.98 ? 1 : 0;
 
     /* the in-network share. The billed amount is struck and the lawful share appears beside it. */
-    const share = ramp(t, 5.16, 5.34), shareOut = ramp(t, 5.62, 5.7);
-    place($('share'), share, 0, (1 - share) * svh * 0.6 - shareOut * 26, mix(5, 0, share), ramp(t, 5.16, 5.2) * (1 - shareOut));
-    const strike = ramp(t, 5.36, 5.46) * (1 - ramp(t, 5.98, 6.06));
+    const share = ramp(pt, 5.16, 5.34), shareOut = ramp(pt, 5.62, 5.7);
+    place($('share'), share, 0, (1 - share) * svh * 0.6 - shareOut * 26, mix(5, 0, share), ramp(pt, 5.16, 5.2) * (1 - shareOut));
+    const strike = ramp(pt, 5.36, 5.46) * (1 - ramp(pt, 5.98, 6.06));
     bal.style.setProperty('--strike', strike);
     fixed.style.visibility = strike < 0.02 ? 'hidden' : '';
 
     /* the dispute steps follow, while the struck balance and the share stay in sight under them */
-    const act = ramp(t, 5.7, 5.84), actOut = ramp(t, 6, 6.08);
-    place($('act'), act, 0, (1 - act) * svh * 0.6 - actOut * 26, mix(5, 0, act), ramp(t, 5.68, 5.74) * (1 - actOut));
+    const act = ramp(pt, 5.7, 5.84), actOut = ramp(pt, 6, 6.08);
+    place($('act'), act, 0, (1 - act) * svh * 0.6 - actOut * 26, mix(5, 0, act), ramp(pt, 5.68, 5.74) * (1 - actOut));
 
     /* model marks */
-    setMode(t >= 6.1 && t < 7 ? 'ai-' + model : 'none');
+    setMode(pt >= 6.1 && pt < 7 ? 'ai-' + model : 'none');
 
     /* four sample bills fan out from one stack */
-    const deal = ramp(t, 7.1, 7.32), fanIn = ramp(t, 7.02, 7.1);
+    const deal = ramp(pt, 7.1, 7.32), fanIn = ramp(pt, 7.02, 7.1);
     place(fan, fanIn, 0, 0, 0, fanIn);
     minis.forEach((m, i) => { m.style.transform = `translate(${(1 - deal) * (i % 2 ? -52 : 52)}%, ${(1 - deal) * (i > 1 ? -52 : 52)}%) rotate(${mix((i - 1.5) * 3, 0, deal)}deg)`; });
     if (fan.inert !== fanIn < 0.5) fan.inert = fanIn < 0.5;
@@ -344,14 +358,14 @@
     s.ay = s.ay * svh / stageH;
     stage.style.setProperty('--side', 1 - ramp(t, 0.1, 0.7));
     $('cool').style.opacity = s.cool * 0.16;
-    /* the sets change at 2 and 3 behind a short dip to dark. With reduced motion they just change. */
+    /* the sets change at 2, 3 and 4 behind a short dip to dark. With reduced motion they just change. */
     const dip = (at) => ramp(t, at - 0.07, at - 0.015) * (1 - ramp(t, at + 0.02, at + 0.1));
-    $('dip').style.opacity = calm.matches ? 0 : Math.max(dip(2), dip(3));
-    const hurt = ramp(t, 1.45, 1.76), up = ramp(t, 7.05, 7.35);
+    $('dip').style.opacity = calm.matches ? 0 : Math.max(dip(2), dip(3), dip(4));
+    const up = ramp(t, 8.05, 8.35), fall = clamp((t - 2) / 0.95);
     Object.assign(s, {
-      set: t < 2 ? 0 : t < 3 ? 1 : 2, hurt, splint: wrap, up,
-      smile: t < 2 ? 1 - ramp(t, 1.42, 1.56) : up * 0.7,
-      wince: t < 2 ? ramp(t, 1.52, 1.72) : t < 3 ? 0.3 * (1 - ramp(t, 2.5, 2.7)) : 0
+      set: t < 2 ? 0 : t < 3 ? 3 : t < 4 ? 1 : 2, fall, splint: wrap, up,
+      smile: t < 2 ? 1 : up * 0.7,
+      wince: t < 2 ? 0 : t < 3 ? ramp(fall, 0.27, 0.42) : t < 4 ? 0.3 * (1 - ramp(t, 3.5, 3.7)) : 0
     });
     V2Scene.set(s);
   }
@@ -369,8 +383,8 @@
 
   let T = null, last = 0, raf = 0, visible = true;
   /* with reduced motion each beat jumps to finished states instead of moving with the scroll.
-     Beats that tell two things have two stills: smiling then hurt, the rows then the statement, the share then the steps */
-  const STILLS = [[0, 0], [0.6, 1.3], [1.5, 1.95], [2.02, 2.86], [3.02, 3.9], [4.02, 4.44], [4.55, 4.96], [5.02, 5.56], [5.66, 5.95], [6.02, 6.9], [7.02, 7.95]];
+     The fall is parked on the steps with the wrist held. Beats that tell two things have two stills: the rows then the statement, the share then the steps */
+  const STILLS = [[0, 0], [0.6, 1.5], [2.02, 2.81], [3.02, 3.86], [4.02, 4.9], [5.02, 5.44], [5.55, 5.96], [6.02, 6.56], [6.66, 6.95], [7.02, 7.9], [8.02, 8.95]];
   const settle = (t) => STILLS.reduce((at, [from, still]) => (t >= from ? still : at), 0);
   function frame(now) {
     raf = 0;

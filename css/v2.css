@@ -34,6 +34,12 @@ h3 { font-size: 20px; line-height: 28px; }
 .txt { display: inline-flex; align-items: center; min-height: 48px; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .txt:hover { text-decoration-thickness: 2px; }
 
+/* one sourced fact above the story. It scrolls away with the page */
+.bar { padding: 10px var(--edge); color: var(--on-dark-2); background: var(--stage); border-bottom: 1px solid var(--dark-rule); font-size: 14px; line-height: 20px; }
+.bar a { color: var(--on-dark); white-space: nowrap; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.bar a:hover { text-decoration-thickness: 2px; }
+.bar a:focus-visible { outline-color: var(--on-dark); }
+
 /* stage */
 .show { display: grid; grid-template: auto / minmax(0, 1fr); color: var(--on-dark); background: var(--stage); }
 .stage, .flow { grid-area: 1 / 1; }
@@ -43,8 +49,9 @@ h3 { font-size: 20px; line-height: 28px; }
 .cool { position: absolute; inset: 0; opacity: 0; background: #1f2830; mix-blend-mode: color; }
 /* sets change behind this */
 .dip { position: absolute; inset: 0; opacity: 0; background: #0c0c0c; }
-/* neutral scrims behind the hero text and the scroll cue. They leave with the hero. */
-.stage::before { content: ""; position: absolute; inset: 0; z-index: 1; opacity: var(--side, 0); background: linear-gradient(rgba(18,18,18,.94) 0, rgba(18,18,18,.88) 320px, rgba(18,18,18,0) 432px), linear-gradient(0deg, rgba(18,18,18,.9) 40px, rgba(18,18,18,0) 120px); }
+/* neutral scrims behind the hero text and the scroll cue. They leave with the hero.
+   The bar pushes the foot of the stage below the fold, so the lower scrim starts that much higher. */
+.stage::before { content: ""; position: absolute; inset: 0; z-index: 1; opacity: var(--side, 0); background: linear-gradient(rgba(18,18,18,.94) 0, rgba(18,18,18,.88) 320px, rgba(18,18,18,0) 432px), linear-gradient(0deg, rgba(18,18,18,.9) calc(40px + var(--bar, 0px)), rgba(18,18,18,0) calc(120px + var(--bar, 0px))); }
 .sr { position: absolute !important; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* phones: story.js stands the desk on the bottom edge and gives it the height of the paper on it */
 .desk { position: absolute; z-index: 2; left: 50%; top: 0; width: var(--pw); margin-left: calc(var(--pw) / -2); color: var(--ink); transform-origin: 50% 0; }
@@ -53,7 +60,7 @@ h3 { font-size: 20px; line-height: 28px; }
 .strip { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); padding: 8px 16px 12px; color: var(--on-dark); background: var(--stage); border-radius: 8px 8px 0 0; box-shadow: 0 0 0 1px var(--dark-rule); visibility: hidden; }
 .strip.alone { border-radius: 8px; }
 .says { display: grid; grid-template-rows: 100%; align-items: center; height: calc(3 * 1.2 * var(--say)); margin-top: 8px; }
-.says p:nth-child(3) { max-width: 13.5em; } /* the shortest sentence still takes two lines */
+.says p:nth-child(4) { max-width: 13.5em; } /* the shortest sentence still takes two lines */
 .says p { grid-area: 1 / 1; font: 500 var(--say)/1.2 var(--font); text-wrap: balance; }
 .dots { display: flex; gap: 6px; }
 .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(244,245,243,.3); }
@@ -255,7 +262,7 @@ h3 { font-size: 20px; line-height: 28px; }
 
 /* flow */
 .flow { position: relative; z-index: 2; pointer-events: none; }
-.hero { position: relative; display: flex; flex-direction: column; height: 100svh; min-height: 560px; padding: 24px var(--edge) 16px; }
+.hero { position: relative; display: flex; flex-direction: column; height: calc(100svh - var(--bar, 0px)); min-height: 460px; padding: 24px var(--edge) 16px; }
 .hero > * { pointer-events: auto; }
 h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02em; }
 .lead { max-width: 448px; margin-top: 16px; color: var(--on-dark-2); }
