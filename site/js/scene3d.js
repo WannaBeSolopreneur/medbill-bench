@@ -1,12 +1,12 @@
-/* MedBill Bench 3D scene: a patient at home before a fall, in the ER, and back at the desk with a
-   left forearm cast in a sling.
+/* MedBill Bench 3D scene: a patient at home, falling down porch steps, in the ER, and back at the desk
+   with a left forearm cast in a sling.
    Classic script. Needs the globals THREE and THREE_GLTF. Exposes window.MedBillScene3D.
 
    init(canvas, options)      build and start. glb: model path. manual: the page calls step() itself.
                               onready() and onfail(message) report the result.
    setLens({span, ax, ay})    span is the metres seen across the canvas at the target. ax and ay (0..1)
                               say where on the canvas the target lands. Without it the beats set the framing.
-   setStory({set, hurt, smile, wince, splint, up})  which set is on and the state of the person, see "the story" below.
+   setStory({set, fall, smile, wince, splint, up})  which set is on and the state of the person, see "the story" below.
    setBeat(i, p, snap)        0 room, 1 bill, 2 phone, 3 resolved. p (0..1) moves from beat i to beat i + 1.
    resize()                   call when the canvas box changes.
    pause() / play()           stop or restart the clock.
@@ -24,7 +24,7 @@ window.MedBillScene3D = (() => {
   const DESK_BACK = 0.235, DESK_FRONT = 0.99, DESK_HALF = 0.82;
   const LAMP = { x: 0.395, z: 0.38 };
 
-  let renderer, canvas, room, erRoom, front, home, papers, er, camera, envMap, coolMap, person, sitterPen, slingGroup;
+  let renderer, canvas, room, erRoom, yard, front, home, papers, er, porch, camera, envMap, coolMap, person, sitterPen, slingGroup;
   const bones = {}, rest = {};
 
   /* ---------- small tools ---------- */
@@ -448,15 +448,15 @@ window.MedBillScene3D = (() => {
        changes, because that would make the browser compile every material again in the middle of a scroll. */
     const cool = [[hemi, 0xe6f0f4, 0.95], [bulb, 0xd3e8ff, 1.5, [-0.75, 1.75, 1.15], [0, 1.3, 0.1]], [key, 0xf1f7ff, 13, [0.75, 3.1, 2.4], [0, 1.2, 0.15]],
       [dusk, 0xc4e2f2, 0.8, [-2.0, 2.6, -1.4]], [bounce, 0xbfe2ff, 0.4, [-0.42, 1.5, 0.45]], [knee, 0xcddbe2, 0.55, [0.05, FLOOR + 0.5, 1.25]]];
-    const mood = cool.map(([l, color, power, at, to]) => ({ l, color: [l.color.clone(), new THREE.Color(color)], power: [l.intensity, power],
-      at: [l.position.clone(), at ? V(...at) : l.position.clone()], to: to && [l.target.position.clone(), V(...to)] }));
-    const hemiGround = [hemi.groundColor.clone(), new THREE.Color(0x71808a)];
-    setMood = (k) => { // 0 home, 1 hospital
-      for (const m of mood) {
-        m.l.color.lerpColors(m.color[0], m.color[1], k); m.l.intensity = mix(m.power[0], m.power[1], k); m.l.position.lerpVectors(m.at[0], m.at[1], k);
-        if (m.to) m.l.target.position.lerpVectors(m.to[0], m.to[1], k);
-      }
-      hemi.groundColor.lerpColors(hemiGround[0], hemiGround[1], k);
+    /* outdoors the ceiling light becomes the low sun and the others stand in for the sky and the light off the path */
+    const sunny = [[hemi, 0xe3edf6, 1.35], [bulb, 0xcfe0f2, 2.2, [-1.5, 2.1, 1.7], [0, 0.8, 0.4]], [key, 0xffdfb0, 62, [2.3, 3.3, 3.0], [-0.1, 0.8, 0.3]],
+      [dusk, 0xc9dcf0, 0.7, [-2.2, 2.3, -1.6]], [bounce, 0xffe6c4, 0.3, [0.6, 0.5, 1.5]], [knee, 0xffe6c4, 0.4, [0.9, 0.7, 0.9]]];
+    const keep = [hemi, bulb, key, dusk, bounce, knee].map((l) => [l, l.color.getHex(), l.intensity, l.position.toArray(), l.target && l.target.position.toArray()]);
+    const moods = [keep, cool, sunny], hemiGround = [hemi.groundColor.getHex(), 0x71808a, 0xa89a7e], sunCone = [[0.42, 5], [0.42, 5], [0.6, 8]];
+    setMood = (k) => { // 0 home, 1 hospital, 2 porch
+      for (const [l, color, power, at, to] of moods[k]) { l.color.set(color); l.intensity = power; if (at) l.position.set(...at); if (to) l.target.position.set(...to); }
+      hemi.groundColor.set(hemiGround[k]);
+      [key.angle, key.shadow.camera.far] = sunCone[k]; key.shadow.camera.updateProjectionMatrix();
     };
   }
 
@@ -569,6 +569,80 @@ window.MedBillScene3D = (() => {
     erRoom.traverse((o) => { o.matrixAutoUpdate = false; o.updateMatrix(); });
   }
 
+  /* ---------- the porch: his sister's front steps, seen from the side in low afternoon sun ----------
+     Measured from the ground (y = 0) and the edge of the deck (z = 0). The steps go down along z, the way he faces. */
+  const STEP = { rise: 0.17, run: 0.32, count: 3 }, DECK = STEP.rise * (STEP.count + 1);
+  function buildPorch() {
+    porch = new THREE.Group(); porch.rotation.y = TURN; porch.visible = false; front.add(porch);
+    const wood = [0xa88b6b, 0x9f8263, 0xb09373].map((c) => std(c, { roughness: 0.8 })), white = std(0xddd8cc, { roughness: 0.7 }), shade = std(0x5f5548, { roughness: 1 });
+    const X0 = -2.6, X1 = 0.95, HALF = 0.66, RAIL_X = -0.72, HIGH = 0.86;
+    /* deck boards with thin gaps over a dark underside, and a white face board */
+    box(porch, shade, X1 - X0 - 0.04, 0.05, 1.46, (X0 + X1) / 2, DECK - 0.06, -0.77, false);
+    for (let i = 0; i < 12; i++) box(porch, wood[i % 3], X1 - X0, 0.03, 0.12, (X0 + X1) / 2, DECK - 0.015, 0.02 - 0.06 - i * 0.125);
+    box(porch, white, X1 - X0 - 0.02, 0.16, 0.024, (X0 + X1) / 2, DECK - 0.11, -0.014);
+    box(porch, shade, X1 - X0 - 0.1, DECK - 0.18, 0.02, (X0 + X1) / 2, (DECK - 0.18) / 2, -0.06, false);
+    for (const x of [X0 + 0.06, -0.74, X1 - 0.06]) box(porch, white, 0.1, DECK - 0.03, 0.1, x, (DECK - 0.03) / 2, -0.03);
+    /* steps: two boards for each tread, a white riser, and closed sides */
+    for (let i = 1; i <= STEP.count; i++) {
+      const top = DECK - i * STEP.rise, z = (i - 1) * STEP.run;
+      for (const k of [0, 1]) box(porch, wood[(i + k) % 3], HALF * 2, 0.03, STEP.run / 2 - 0.004, 0, top - 0.015, z + STEP.run * (0.25 + k * 0.5) + 0.012);
+      box(porch, white, HALF * 2 - 0.04, STEP.rise - 0.03, 0.04, 0, top + (STEP.rise - 0.03) / 2, z);
+      for (const x of [-1, 1]) box(porch, white, 0.03, top - 0.03, STEP.run, x * (HALF - 0.035), (top - 0.03) / 2, z + STEP.run / 2);
+    }
+    box(porch, white, HALF * 2 - 0.04, STEP.rise - 0.03, 0.02, 0, (STEP.rise - 0.03) / 2, STEP.count * STEP.run - 0.004);
+    /* handrail on the far side, so it never hides him, and the porch rail beyond it */
+    const post = (x, y, z, h) => { box(porch, white, 0.085, h, 0.085, x, y + h / 2, z); box(porch, white, 0.11, 0.025, 0.11, x, y + h + 0.012, z); };
+    const endZ = STEP.count * STEP.run - 0.05, drop = STEP.rise / STEP.run;
+    post(RAIL_X, DECK, -0.05, HIGH + 0.06); post(RAIL_X, 0, endZ, HIGH + STEP.rise + 0.02);
+    const slope = (y, w, h) => { const len = Math.hypot(endZ + 0.05, (endZ + 0.05) * drop), m = box(porch, white, w, h, len, RAIL_X, y - (endZ + 0.05) * drop / 2, (endZ - 0.05) / 2); m.rotation.x = Math.atan(drop); };
+    slope(DECK + HIGH - 0.02, 0.07, 0.04); slope(DECK + 0.13, 0.04, 0.035);
+    for (let z = 0.08; z < endZ - 0.06; z += 0.125) { const y = DECK - (z + 0.05) * drop; box(porch, white, 0.026, HIGH - 0.17, 0.026, RAIL_X, y + 0.13 + (HIGH - 0.17) / 2, z); }
+    box(porch, white, RAIL_X - X0, 0.04, 0.07, (RAIL_X + X0) / 2, DECK + HIGH - 0.02, -0.05); box(porch, white, RAIL_X - X0, 0.035, 0.04, (RAIL_X + X0) / 2, DECK + 0.1, -0.05);
+    for (let x = RAIL_X - 0.13; x > X0 + 0.08; x -= 0.13) box(porch, white, 0.026, HIGH - 0.13, 0.026, x, DECK + 0.1 + (HIGH - 0.13) / 2, -0.05);
+    post(X0 + 0.05, DECK, -0.05, 2.4);
+    /* the front path */
+    const stone = std(0xb7b0a2, { roughness: 0.95 });
+    for (let i = 0; i < 4; i++) box(porch, stone, 1.5, 0.03, 0.78, 0, -0.012, 1.2 + i * 0.8, false);
+    box(porch, stone, 1.5, 0.03, 0.9, 0, -0.012, 0.35, false);
+    porch.traverse((o) => { o.matrixAutoUpdate = false; o.updateMatrix(); });
+  }
+  function buildYard() { // drawn first and blurred, like the other rooms. The same kinds of lights as there, so the shaders are shared
+    yard = new THREE.Scene(); yard.environment = coolMap; yard.background = new THREE.Color(0xd8dcda);
+    const house = new THREE.Group(); house.rotation.y = TURN; yard.add(house);
+    const siding = std(0xa9b7b4, { roughness: 0.9, envMapIntensity: 0.3 }), trim = std(0xe2ddd1, { roughness: 0.7, envMapIntensity: 0.3 }), door = std(0x3e5560, { roughness: 0.55 }), glass = std(0x2c3a42, { roughness: 0.25, envMapIntensity: 0.9 });
+    const Z = -1.5, X0 = -2.75, X1 = 3.4, lap = 0.15;
+    for (let i = 0; i < 24; i++) box(house, siding, X1 - X0, lap + 0.01, 0.02, (X0 + X1) / 2, lap * (i + 0.5), Z - 0.02).rotation.x = -0.09; // lap siding
+    box(house, trim, 0.13, 3.6, 0.06, X0, 1.8, Z); box(house, siding, 0.02, 3.6, 4, X0 - 0.02, 1.8, Z - 2, false);
+    /* front door with a glass pane, and a window beside it */
+    const dx = -1.5, dy = DECK;
+    box(house, door, 0.86, 2.0, 0.05, dx, dy + 1.0, Z + 0.01); box(house, glass, 0.5, 0.72, 0.02, dx, dy + 1.45, Z + 0.035); box(house, trim, 0.02, 0.72, 0.024, dx, dy + 1.45, Z + 0.036);
+    for (const y of [0.35, 0.75]) box(house, siding, 0.56, 0.025, 0.02, dx, dy + y, Z + 0.035);
+    for (const x of [-0.49, 0.49]) box(house, trim, 0.12, 2.12, 0.07, dx + x, dy + 1.06, Z + 0.01);
+    box(house, trim, 1.16, 0.14, 0.08, dx, dy + 2.12, Z + 0.01);
+    add(house, new THREE.SphereGeometry(0.035, 16, 12), std(0xb98a44, { metalness: 0.9, roughness: 0.35 }), dx + 0.34, dy + 0.98, Z + 0.08);
+    box(house, glass, 0.9, 1.1, 0.03, 0.35, dy + 1.4, Z); for (const x of [-0.5, 0, 0.5]) box(house, trim, x ? 0.1 : 0.04, 1.2, 0.06, 0.35 + x, dy + 1.4, Z + 0.01); for (const y of [0.8, 1.4, 2.0]) box(house, trim, 1.1, y === 1.4 ? 0.04 : 0.1, 0.06, 0.35, dy + y, Z + 0.01);
+    /* lawn, a low hedge, and a painted street far behind */
+    add(yard, new THREE.PlaneGeometry(40, 40), std(0x8b9a62, { roughness: 1, envMapIntensity: 0.3 }), -6, -0.03, 0, false).rotation.x = -Math.PI / 2;
+    const leaves = std(0x66794c, { roughness: 1 }), rnd = random(12);
+    for (let i = 0; i < 9; i++) add(yard, new THREE.IcosahedronGeometry(0.3 + rnd() * 0.12, 2), leaves, -3.4 - rnd() * 0.3, 0.2 + rnd() * 0.12, 1.2 - i * 0.42);
+    const street = paint(1024, 512, (g, w, h) => {
+      const f = g.createLinearGradient(0, 0, 0, h); f.addColorStop(0, '#b9cbd8'); f.addColorStop(0.45, '#dfe0d8'); f.addColorStop(0.72, '#f0dfc2'); f.addColorStop(1, '#d9cfae');
+      g.fillStyle = f; g.fillRect(0, 0, w, h);
+      const r = random(21), trees = (base, size, color) => { g.fillStyle = color; g.fillRect(0, h * base, w, h); for (let x = -10; x < w + 20; x += size * 0.6) { g.beginPath(); g.arc(x, h * base + r() * 8, size * (0.5 + r() * 0.6), 0, 7); g.fill(); } };
+      trees(0.7, 46, '#b3bba0');
+      for (const [x, ww, c] of [[90, 170, '#cfc6b4'], [420, 200, '#c3c9c6'], [760, 170, '#d2c3ae']]) { g.fillStyle = c; g.fillRect(x, h * 0.66, ww, h); g.fillStyle = '#8d8478'; g.beginPath(); g.moveTo(x - 16, h * 0.66); g.lineTo(x + ww / 2, h * 0.66 - ww * 0.34); g.lineTo(x + ww + 16, h * 0.66); g.fill(); g.fillStyle = '#7f8c90'; g.fillRect(x + ww * 0.2, h * 0.71, 26, 34); g.fillRect(x + ww * 0.65, h * 0.71, 26, 34); }
+      trees(0.86, 30, '#93a074');
+    });
+    const far = add(yard, new THREE.PlaneGeometry(18, 9), new THREE.MeshBasicMaterial({ map: street }), -11, 2.4, -5.5, false); far.lookAt(3.2, 2.4, 2.75);
+    yard.add(new THREE.HemisphereLight(0xe3edf6, 0xa89a7e, 1.3));
+    const sun = new THREE.SpotLight(0xffdfb0, 2.6, 0, 1.0, 0.4, 0); sun.position.set(2.6, 4.4, 5.2); sun.target.position.set(-1.4, 1, -1.5);
+    sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.camera.near = 1; sun.shadow.camera.far = 14; sun.shadow.bias = -0.0008; sun.shadow.normalBias = 0.01; sun.shadow.radius = 5; sun.shadow.autoUpdate = false; sun.shadow.needsUpdate = true;
+    const soft = new THREE.SpotLight(0xe6eef6, 0.3, 0, 0.9, 1, 0); soft.position.set(-6, 4, 5); soft.target.position.set(-2, 1, -1.5);
+    const glow = new THREE.PointLight(0xffe0b0, 0.4, 2.5, 2); glow.position.set(-1.5, DECK + 2.3, -1.1);
+    yard.add(sun, sun.target, soft, soft.target, glow);
+    yard.traverse((o) => { o.matrixAutoUpdate = false; o.updateMatrix(); });
+  }
+
   /* ---------- skeleton helpers ---------- */
   const TURN = -0.1; // the sitter is turned a little, so the sling side faces the camera
   const turnQ = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), TURN);
@@ -603,6 +677,7 @@ window.MedBillScene3D = (() => {
   }
 
   /* ---------- pose ---------- */
+  const hipsHome = V(); // where the hips belong in every set except the porch
   const fixed = {}; // bones that never change relative to their parent: left arm in the sling, grip, legs
   const ARM_L = { upper: [0.2, -0.86, 0.46], fore: [-0.88, 0.17, 0.46] };
   const GRIP = { dir: [0.42, -0.3, 0.86], thumb: [0.62, 0.72, 0.2] };
@@ -611,6 +686,7 @@ window.MedBillScene3D = (() => {
 
   function spine(breath, lean) {
     for (const n in rest) { bones[n].quaternion.copy(fixed[n] || rest[n].local); }
+    bones.Hips.position.copy(hipsHome); // only the fall moves the hips
     bones.Hips.updateMatrixWorld(true);
     rotate('Abdomen', LEFT, 0.1 + lean * 0.17 - breath * 0.006);
     rotate('Torso', LEFT, 0.09);
@@ -714,38 +790,108 @@ window.MedBillScene3D = (() => {
       reach('L', body(0.185, DESK + 0.047, 0.4), [0.8, -0.35, -0.3], [-0.3, -0.1, 0.94], [-0.88, 0.45, -0.24]); fingers('L', [-0.3, -0.1, 0.94], [-0.88, 0.45, -0.24], [0.22, 0.4, 0.25], 0.8);
     });
     /* the hurt wrist drawn in to the chest, the other hand closed around it. between keeps the hand clear of the arm on the way */
-    const hold = (gap, open, lift) => () => {
+    const hold = (gap, open, lift, at0 = [0.005, 1.35, 0.32], limp = [-0.86, 0.36, 0.42]) => () => {
       rotate('Shoulder.L', FWD, 0.13 * lift); rotate('Shoulder.R', FWD, -0.07 * lift);
-      const W = body(0.005, 1.35, 0.32), limp = [-0.86, 0.36, 0.42], limpThumb = [0.35, 0.9, 0.1];
+      const W = body(...at0), limpThumb = [0.35, 0.9, 0.1];
       reach('L', W, [0.6, -0.8, 0.1], limp, limpThumb, [0.5, 0.6, 0.3]); fingers('L', limp, limpThumb, [0.4, 0.65, 0.5], 0.85, [0.05, 0.2]);
       const E = pos('LowerArm.L'), at = W.clone().lerp(E, 0.14), dir = [0.84, 0.52, 0.06], thumb = [-0.52, 0.84, 0.1];
       const d = body(...dir).normalize(), palm = body(0, 0, -1);
       reach('R', at.addScaledVector(d, -0.078).addScaledVector(palm, -0.052 - gap), [-0.7, -0.7, -0.1], dir, thumb, [-0.3, 0.9, 0.3]);
       fingers('R', dir, thumb, open ? [0.15, 0.25, 0.2] : [0.85, 1.15, 0.7], open ? 0.7 : 0.97, open ? [0, 0] : [0.25, 0.35]);
     };
-    arms.between = solve(SIT.hurt * 0.6, hold(0.09, true, 0.6));
-    arms.hurt = solve(SIT.hurt, hold(0, false, 1));
+    const low = [[0.01, 1.27, 0.34], [-0.86, 0.14, 0.46]]; // below the chin, so the face stays in sight
+    arms.between = solve(SIT.hurt * 0.6, hold(0.09, true, 0.6, ...low));
+    arms.hurt = solve(SIT.hurt, hold(0, false, 1, ...low));
     /* on the exam bed: the left arm as it will lie in the sling, on a cushion. The right hand rests on the bed */
     arms.er = solve(SIT.er, () => {
       for (const n in fixed) if (ARM_BONE.test(n) && n.endsWith('.L')) bones[n].quaternion.copy(fixed[n]);
       reach('R', body(-0.3, SEAT + 0.075, 0.1), [-0.7, 0, -0.7], [-0.1, -0.35, 0.93], [0.95, 0.1, 0.1]); fingers('R', [-0.1, -0.35, 0.93], [0.95, 0.1, 0.1], [0.12, 0.25, 0.2]);
     });
   }
-  function poseFree(s, breath) { // everything except the desk pose with the sling
-    const inER = story.set === 1, h = story.hurt, left = smooth(h, 0, 0.5), right = smooth(h, 0.18, 0.62), grab = smooth(h, 0.55, 1); // the hurt arm moves first
-    spine(breath, inER ? SIT.er : mix(SIT.calm, SIT.hurt, smooth(h, 0, 1)));
-    const map = inER ? null : arms;
-    for (const n in arms.calm) {
-      const q = bones[n].quaternion, near = n.endsWith('L') ? left : right;
-      if (!map) q.copy(arms.er[n]); else { q.copy(map.calm[n]); if (near) q.slerp(map.between[n], near); if (grab) q.slerp(map.hurt[n], grab); }
-    }
+  function poseFree(breath) { // sitting without the sling: at the desk before the fall, and on the exam bed
+    const inER = story.set === 1, map = inER ? arms.er : arms.calm;
+    spine(breath, inER ? SIT.er : SIT.calm);
+    for (const n in map) bones[n].quaternion.copy(map[n]);
     bones.Chest.updateMatrixWorld(true);
-    const w = inER ? 0 : smooth(h, 0.1, 1);
-    rotate('Neck', LEFT, 0.02 + w * 0.05);
-    rotate('Head', LEFT, (inER ? -0.12 : -0.2) + w * 0.16);
-    rotate('Head', UP, (inER ? -0.12 : 0.1) + w * 0.12);
-    rotate('Head', FWD, (inER ? 0.02 : 0.045) - w * 0.2);
+    rotate('Neck', LEFT, 0.02);
+    rotate('Head', LEFT, inER ? -0.12 : -0.2);
+    rotate('Head', UP, inER ? -0.12 : 0.1);
+    rotate('Head', FWD, inER ? 0.02 : 0.045);
   }
+
+  /* ---------- the fall on the porch steps ----------
+     One table of key moments. Each frame reads a smooth curve through them, then places the hips, bends the back and
+     solves legs and arms, so the feet and the catching hand meet the steps. A plain function of p (0..1), so it scrubs both ways.
+     Lengths are metres from the ground and the deck edge, angles are radians, positive leans forward or points the toes down.
+     hy hz hips | pitch hips, bend back, roll to his left, head | ly lz lp left ankle and foot angle | ry rz rp the right one */
+  const FALL = ['hy', 'hz', 'pitch', 'bend', 'roll', 'head', 'ly', 'lz', 'lp', 'ry', 'rz', 'rp'], FALL_KEYS = [
+    [0.00, 1.505, -0.17, 0.00, 0.06, 0.00, 0.22, 0.715, -0.08, 0.05, 0.708, -0.24, 0.00], // on the deck, looking at the steps
+    [0.10, 1.475, -0.11, 0.02, 0.06, 0.00, 0.26, 0.750, 0.08, 0.10, 0.710, -0.24, 0.02],
+    [0.20, 1.375, -0.02, 0.04, 0.08, 0.02, 0.22, 0.550, 0.17, 0.05, 0.745, -0.23, 0.18], // the front foot meets the first step
+    [0.26, 1.345, 0.02, 0.02, 0.06, 0.02, 0.12, 0.542, 0.24, -0.08, 0.772, -0.22, 0.30],
+    [0.34, 1.245, 0.08, -0.04, 0.10, 0.04, -0.05, 0.540, 0.46, -0.35, 0.792, -0.20, 0.40], // and slides off it
+    [0.43, 0.965, 0.20, 0.08, 0.30, 0.08, -0.30, 0.425, 0.76, -0.45, 0.775, -0.10, 0.45],
+    [0.52, 0.625, 0.38, 0.32, 0.70, 0.16, -0.60, 0.190, 1.02, -0.35, 0.625, 0.16, 0.35],
+    [0.58, 0.402, 0.50, 0.58, 1.02, 0.32, -0.84, 0.050, 1.14, -0.20, 0.300, 0.72, 0.15], // down on the second step, left hand on the third
+    [0.65, 0.395, 0.51, 0.55, 0.96, 0.30, -0.50, 0.032, 1.16, -0.05, 0.205, 0.77, 0.00],
+    [0.77, 0.397, 0.50, 0.16, 0.42, 0.05, -0.10, 0.031, 1.14, 0.00, 0.198, 0.77, 0.00],
+    [0.88, 0.397, 0.50, 0.10, 0.38, 0.03, 0.06, 0.031, 1.14, 0.00, 0.198, 0.77, 0.00],
+    [1.00, 0.397, 0.50, 0.12, 0.42, 0.03, 0.12, 0.031, 1.14, 0.00, 0.198, 0.77, 0.00]];
+  /* directions of upper arm and forearm before the hands take over, right then left. x points away from the body */
+  const SWING = ['rux', 'ruy', 'ruz', 'rfx', 'rfy', 'rfz', 'lux', 'luy', 'luz', 'lfx', 'lfy', 'lfz'], SWING_KEYS = [
+    [0.00, 0.22, -1, 0.05, 0.08, -1, 0.28, 0.22, -1, -0.05, 0.08, -1, 0.25],
+    [0.20, 0.28, -1, 0.22, 0.12, -0.9, 0.5, 0.26, -1, -0.2, 0.12, -1, 0.15],
+    [0.34, 0.90, -0.45, 0.1, 0.75, 0.3, 0.5, 0.50, -0.8, 0.45, 0.25, -0.4, 0.85],
+    [0.43, 1.00, 0.20, -0.1, 0.70, 0.75, 0.2, 0.45, -0.45, 0.85, 0.15, -0.35, 0.95],
+    [0.55, 0.95, 0.40, -0.3, 0.60, 0.80, 0.0, 0.30, -0.75, 0.6, 0.05, -0.95, 0.35],
+    [0.70, 0.60, -0.70, 0.3, -0.10, -0.1, 0.9, 0.30, -0.75, 0.6, 0.05, -0.95, 0.35]];
+  const CATCH = { x: 0.38, y: DECK - 3 * STEP.rise + 0.045, z: 0.86 }; // the left wrist when the palm is on the third step
+  function curve(keys, names, p) { // cubic through the keys that never swings past them
+    let i = 0; while (i < keys.length - 2 && p > keys[i + 1][0]) i++;
+    const A = keys[i], B = keys[i + 1], h = B[0] - A[0], t = THREE.MathUtils.clamp((p - A[0]) / h, 0, 1), out = {};
+    const rate = (n, c) => (keys[n + 1][c] - keys[n][c]) / (keys[n + 1][0] - keys[n][0]);
+    const tangent = (n, c) => { if (n === 0 || n === keys.length - 1) return 0; const a = rate(n - 1, c), b = rate(n, c); return a * b <= 0 ? 0 : 2 * a * b / (a + b); };
+    names.forEach((name, k) => {
+      const c = k + 1, m = tangent(i, c) * h, n = tangent(i + 1, c) * h, t2 = t * t, t3 = t2 * t;
+      out[name] = (2 * t3 - 3 * t2 + 1) * A[c] + (t3 - 2 * t2 + t) * m + (3 * t2 - 2 * t3) * B[c] + (t3 - t2) * n;
+    });
+    return out;
+  }
+  function leg(s, y, z, pitch, spread) { // two bone reach from the hip to the ankle, knee to the front. spread moves foot and knee outwards
+    const k = s === 'L' ? 1 : -1, S = pos('UpperLeg.' + s), a = rest['UpperLeg.' + s].len, b = rest['LowerLeg.' + s].len;
+    const to = body(k * (0.12 + spread * 0.04), y, z).sub(S), d = Math.min(to.length(), (a + b) * 0.995); to.normalize();
+    const pole = body(k * (0.08 + spread * 0.25), 0.5, 1), out = pole.addScaledVector(to, -pole.dot(to)).normalize(), c = (a * a + d * d - b * b) / (2 * a * d);
+    const knee = to.clone().multiplyScalar(a * c).addScaledVector(out, a * Math.sqrt(Math.max(0, 1 - c * c)));
+    aim('UpperLeg.' + s, knee); aim('LowerLeg.' + s, to.multiplyScalar(d).sub(knee));
+    setWorld('Foot.' + s, Q().setFromAxisAngle(LEFT, pitch).multiply(Q().setFromAxisAngle(UP, k * 0.12)).multiply(rest['Foot.' + s].world));
+  }
+  function poseFall(p, breath) {
+    const f = curve(FALL_KEYS, FALL, p), w = curve(SWING_KEYS, SWING, p), down = smooth(p, 0.4, 0.6);
+    for (const n in rest) bones[n].quaternion.copy(rest[n].local);
+    bones.Chest.scale.setScalar(1 + breath * 0.009 * smooth(p, 0.8, 1));
+    bones.Hips.position.copy(bones.Hips.parent.worldToLocal(body(0, f.hy, f.hz))); bones.Hips.updateMatrixWorld(true);
+    rotate('Hips', LEFT, f.pitch);
+    rotate('Abdomen', LEFT, f.bend * 0.4); rotate('Torso', LEFT, f.bend * 0.3); rotate('Chest', LEFT, f.bend * 0.3);
+    rotate('Abdomen', FWD, -f.roll * 0.5); rotate('Chest', FWD, -f.roll * 0.5);
+    rotate('Neck', LEFT, f.head * 0.35); rotate('Head', LEFT, f.head * 0.65);
+    rotate('Head', UP, 0.32 * smooth(p, 0.3, 0.7)); // the face turns a little towards the camera
+    leg('L', f.ly, f.lz, f.lp, -down); /* the left knee stays in, clear of the left arm */ leg('R', f.ry, f.rz, f.rp, down);
+    /* arms: swing freely, then the left hand meets the step, then both come in and the right hand closes around the left wrist */
+    const catching = smooth(p, 0.42, 0.55), near = smooth(p, 0.64, 0.76), grab = smooth(p, 0.72, 0.82), open = smooth(p, 0.28, 0.4);
+    for (const s of ['R', 'L']) {
+      const k = s === 'L' ? 1 : -1, c = s === 'L' ? 'l' : 'r', get = (n) => body(k * w[c + n + 'x'], w[c + n + 'y'], w[c + n + 'z']), thumb = body(-k * 0.6, 0.4, 0.7);
+      for (const n in arms.calm) if (n.endsWith(s) && !/^(Shoulder|UpperArm|LowerArm|Hand)/.test(n)) bones[n].quaternion.copy(arms.calm[n]).slerp(rest[n].local, open);
+      aim('UpperArm.' + s, get('u')); setWorld('LowerArm.' + s, frameQ('LowerArm.' + s, get('f'), thumb)); setWorld('Hand.' + s, frameQ('Hand.' + s, get('f'), thumb));
+      if (s === 'L' && catching > 0 && near < 1) {
+        const names = ['UpperArm.L', 'LowerArm.L', 'Hand.L'], free = names.map((n) => bones[n].quaternion.clone());
+        reach('L', body(CATCH.x, CATCH.y, CATCH.z), [1, 0.1, -0.4], [0.3, -0.12, 0.94], [-0.94, 0.1, 0.3], [-0.8, 0.2, 0.5]);
+        names.forEach((n, i) => bones[n].quaternion.copy(free[i].slerp(bones[n].quaternion, catching)));
+      }
+      if (near) for (const n in arms.calm) if (n.endsWith(s)) { const q = bones[n].quaternion; q.slerp(arms.between[n], near); if (grab) q.slerp(arms.hurt[n], grab); }
+    }
+    bones.Hips.updateMatrixWorld(true);
+  }
+
   function addPen(nib, axis) {
     const pen = new THREE.Group(), dark = std(0x24344a, { roughness: 0.28, envMapIntensity: 1 }), metal = std(0xc9a468, { metalness: 0.9, roughness: 0.28, envMapIntensity: 1.4 });
     add(pen, lathe([[0, 0], [0.0006, 0.0004], [0.0009, 0.003], [0.0026, 0.012], [0.0031, 0.016]], 20), metal);
@@ -1108,19 +1254,20 @@ window.MedBillScene3D = (() => {
   }
 
   /* ---------- the story: which set is on and how far each small animation has come ----------
-     set: 0 home before the fall (no cast), 1 the ER (splint, no sling), 2 home after it (cast in the sling, papers on the desk).
-     hurt, smile, wince, splint and up run from 0 to 1. Everything is a plain function of these, so it can run backwards. */
-  const story = { set: 2, hurt: 0, smile: 0, wince: 0, splint: 1, up: 0 };
+     set: 0 home before the fall (no cast), 3 the fall on the porch steps, 1 the ER (splint, no sling),
+     2 home after it (cast in the sling, papers on the desk).
+     fall, smile, wince, splint and up run from 0 to 1. Everything is a plain function of these, so it can run backwards. */
+  const story = { set: 2, fall: 0, smile: 0, wince: 0, splint: 1, up: 0 };
   let dressed = -1;
   function dress() { // swap sets. The page hides this behind a dip to dark
     if (dressed === story.set) return;
     dressed = story.set;
-    const inER = dressed === 1, after = dressed === 2;
-    home.visible = !inER; er.visible = inER; papers.visible = after; sitterPen.visible = after; slingGroup.visible = after;
-    for (const o of face.eyes) o.mat.roughness = inER ? 0.95 : 0.35; // no window glint in the eyes under the clinic lamps
-    front.environment = inER ? coolMap : envMap; setMood(inER ? 1 : 0);
-    for (const s of sleeves) s.mesh.geometry = dressed === 0 ? s.whole : s.cut;
-    if (dressed === 0) { for (const m of castParts) m.visible = false; bareArm.visible = false; } else wrapCast(1);
+    const inER = dressed === 1, after = dressed === 2, outside = dressed === 3;
+    home.visible = !inER && !outside; er.visible = inER; porch.visible = outside; papers.visible = after; sitterPen.visible = after; slingGroup.visible = after;
+    for (const o of face.eyes) o.mat.roughness = inER || outside ? 0.95 : 0.35; // no window glint in the eyes under the clinic lamps or the sun
+    front.environment = inER || outside ? coolMap : envMap; setMood(outside ? 2 : inER ? 1 : 0);
+    for (const s of sleeves) s.mesh.geometry = inER || after ? s.cut : s.whole;
+    if (!inER && !after) { for (const m of castParts) m.visible = false; bareArm.visible = false; } else wrapCast(1);
   }
 
   /* ---------- beats ---------- */
@@ -1129,6 +1276,12 @@ window.MedBillScene3D = (() => {
   /* the shots without a paper to read: face on for the opening, and the exam bed */
   const FACE = { tall: view(0.12, 1.6, 3.1, 0.0, 1.5, 0.16), wide: view(0.12, 1.6, 3.1, 0.0, 1.5, 0.16) };
   const CLINIC = { tall: view(-0.02, 1.62, 3.4, -0.09, 1.38, 0.1), wide: view(0.1, 1.62, 3.3, -0.05, 1.38, 0.1) };
+  /* the porch is seen from his left, in front of the steps. The camera sinks with him */
+  const PORCH = [view(3.2, 1.7, 2.75, 0, 1.36, 0.1), view(2.95, 1.35, 3.0, 0, 0.6, 0.7)];
+  /* on narrow screens the frame follows him to the left while he pitches forward onto his hand, and is back once he sits.
+     pan: share of the width, wide: how much more is seen. The tallest phones need more of both */
+  const FOLLOW = { pan: () => mix(0.2, 0.16, smooth(aspect, 0.45, 0.55)), wide: () => mix(0.28, 0.13, smooth(aspect, 0.45, 0.55)) };
+  const follow = (p) => smooth(p, 0.44, 0.6) * (1 - smooth(p, 0.67, 0.83)) * (1 - smooth(aspect, 0.62, 1.1));
   const BEATS = [ // span is the height in metres seen at the target
     { tall: view(0.13, 1.95, 3.6, 0.072, 1.41, 0.1, 2.52), wide: view(0.12, 1.8, 3.2, 0.02, 1.45, 0.1, 1.5), look: 0.55, lean: 0, side: 0, tilt: 0.02, phone: 0, blur: 0.8 },
     { tall: view(0.14, 1.82, 2.2, -0.015, 1.32, 0.25, 1.44), wide: view(0.3, 1.72, 2.0, 0.06, 1.36, 0.2, 0.95), look: 1, lean: 0.75, side: -0.05, tilt: 0.04, phone: 0, blur: 1.3 },
@@ -1173,24 +1326,28 @@ window.MedBillScene3D = (() => {
   function draw() {
     const s = state;
     let px = s.px, py = s.py, pz = s.pz, tx = s.tx, ty = s.ty, tz = s.tz;
-    if (story.set < 2) {
+    if (story.set === 3) {
+      const k = smooth(story.fall, 0.22, 0.72);
+      [px, py, pz, tx, ty, tz] = ['px', 'py', 'pz', 'tx', 'ty', 'tz'].map((n) => mix(PORCH[0][n], PORCH[1][n], k));
+    } else if (story.set < 2) {
       const w = smooth(aspect, 0.55, 1.35), v = story.set ? CLINIC : FACE, o = (n) => mix(v.tall[n], v.wide[n], w);
       [px, py, pz, tx, ty, tz] = ['px', 'py', 'pz', 'tx', 'ty', 'tz'].map(o);
     }
     camera.position.set(px, py, pz); camera.lookAt(tx, ty, tz);
     camera.fov = 2 * Math.atan(s.span / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
-    if (lens) camera.fov = 2 * Math.atan(lens.span / camera.aspect / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
+    const f = story.set === 3 ? follow(story.fall) : 0;
+    if (lens) camera.fov = 2 * Math.atan(lens.span * (1 + f * FOLLOW.wide()) / camera.aspect / 2 / camera.position.distanceTo(V(tx, ty, tz))) * 180 / Math.PI;
     if (shift) shift(camera);
     camera.updateProjectionMatrix(); camera.updateMatrixWorld();
     if (lens) { // moved in the projection, so the perspective stays natural
-      camera.projectionMatrix.elements[8] = 1 - lens.ax * 2; camera.projectionMatrix.elements[9] = lens.ay * 2 - 1;
+      camera.projectionMatrix.elements[8] = 1 - (lens.ax + f * FOLLOW.pan()) * 2; camera.projectionMatrix.elements[9] = lens.ay * 2 - 1;
       camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
     }
     /* nothing in the room moves, so its blurred picture is kept until the camera, the blur or the size changes */
     const key = [story.set, ...camera.matrixWorld.elements, ...camera.projectionMatrix.elements, s.blur, targets[0].width, targets[0].height].join();
     if (key !== roomKey) {
       roomKey = key;
-      renderer.setRenderTarget(targets[0]); renderer.render(story.set === 1 ? erRoom : room, camera);
+      renderer.setRenderTarget(targets[0]); renderer.render([room, erRoom, room, yard][story.set], camera);
       const texel = s.blur * 0.00115;
       quad.blur.uniforms.step.value.set(texel / camera.aspect, 0); pass(quad.blur, targets[0], targets[1]);
       quad.blur.uniforms.step.value.set(0, texel); pass(quad.blur, targets[1], targets[2]);
@@ -1218,7 +1375,8 @@ window.MedBillScene3D = (() => {
       const up = story.up; // the last beat: the head comes up from the desk and the pen rests
       if (up) i.scribble.multiplyScalar(1 - up);
       pose(up ? { ...state, look: state.look - up * 0.2, side: state.side * (1 - up) } : state, i.breath, i.glance * (1 - state.phone) * 0.8 * (1 - up), i.scribble);
-    } else poseFree(state, i.breath);
+    } else if (story.set === 3) poseFall(story.fall, i.breath);
+    else poseFree(i.breath);
     if (story.set === 1) wrapCast(story.splint);
     setFace(story.smile, story.wince);
     api._screen.emissiveIntensity = 0.4 + state.phone * 1.6;
@@ -1276,6 +1434,7 @@ window.MedBillScene3D = (() => {
       const b = bones[n], kid = b.children.find((c) => c.isBone), along = kid ? kid.getWorldPosition(V()).sub(pos(n)) : V(0, 1, 0);
       rest[n] = { local: b.quaternion.clone(), world: b.getWorldQuaternion(Q()), len: along.length(), dir: along.normalize() };
     }
+    hipsHome.copy(bones.Hips.position);
     addMouth(); addCast(); freezePose(); addSling(); solveArms();
   }
 
@@ -1288,13 +1447,13 @@ window.MedBillScene3D = (() => {
       renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95;
       renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       camera = new THREE.PerspectiveCamera(30, 1, 0.1, 20);
-      envMap = buildEnvironment(); coolMap = buildEnvironment(true); buildRoom(); buildDesk(); buildClinicRoom(); buildClinic(); buildBlur(); api.resize();
+      envMap = buildEnvironment(); coolMap = buildEnvironment(true); buildRoom(); buildDesk(); buildClinicRoom(); buildClinic(); buildYard(); buildPorch(); buildBlur(); api.resize();
       canvas.addEventListener('webglcontextrestored', () => { roomKey = ''; });
     } catch (e) { fail(e); return; }
     new THREE_GLTF.GLTFLoader().load(options.glb, (gltf) => {
       try {
         buildPerson(gltf); api.ready = true; snap();
-        for (const set of [1, 2, 0]) { story.set = set; frame(0, 0); } // draw every set once now, so no scroll has to wait for one if (options.manual) running = false; else frame(clock, 0);
+        for (const set of [1, 2, 3, 0]) { story.set = set; frame(0, 0); } // draw every set once now, so no scroll has to wait for one if (options.manual) running = false; else frame(clock, 0);
         if (window.ResizeObserver) new ResizeObserver(() => api.resize()).observe(canvas); else addEventListener('resize', api.resize);
         if (!options.manual) requestAnimationFrame(loop);
         if (options.onready) options.onready();

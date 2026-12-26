@@ -20,11 +20,12 @@
 </head>
 <body>
 <main>
+<p class="bar" id="bar">43% of US adults say they received a medical or dental bill they thought contained an error in the past five years. <a href="https://www.kff.org/policy-watch/could-consumer-assistance-be-helpful-to-people-facing-medical-debt/" target="_blank" rel="noopener noreferrer">KFF, 2022</a></p>
 <div class="show" id="show">
 
   <!-- pinned stage: 3D scene and the paper bill -->
   <div class="stage" id="stage">
-    <canvas id="scene" role="img" aria-label="Avery, an animated patient, smiles at home, hurts his left wrist, gets a splint in the ER, and then goes over the hospital bill at his desk."></canvas>
+    <canvas id="scene" role="img" aria-label="Avery, an animated patient, smiles at home, falls down porch steps and hurts his left wrist, gets a splint in the ER, and then goes over the hospital bill at his desk."></canvas>
     <div class="cool" id="cool" aria-hidden="true"></div>
     <div class="dip" id="dip" aria-hidden="true"></div>
 
@@ -93,11 +94,19 @@
       <p class="cue" id="cue">Scroll to follow one sample bill</p>
     </header>
 
-    <article class="beat" data-len="2.3">
+    <article class="beat" data-len="1.5">
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
-        <h2>Meet Avery, who has health insurance and recently hurt his wrist.</h2>
-        <p class="sr">Step 1 of 7. Avery fell on his porch steps and hurt his left wrist. He holds it against his chest.</p>
+        <h2>Meet Avery, who has health insurance.</h2>
+        <p class="sr">Step 1 of 8. Avery sits at his desk at home and smiles.</p>
+      </div>
+    </article>
+
+    <article class="beat" data-len="2.2">
+      <div class="card">
+        <p class="dots" aria-hidden="true"></p>
+        <h2>Then he fell down his sister's porch steps and hurt his left wrist.</h2>
+        <p class="sr">Step 2 of 8. Avery slipped on his sister's porch steps and put out his left hand to catch himself. He sits on the steps and holds his left wrist.</p>
       </div>
     </article>
 
@@ -105,7 +114,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>So he went to the ER, where they did an <span class="nb">X-ray</span> and put on a splint.</h2>
-        <p class="sr">Step 2 of 7. The closest ER was Cumberland Medical Center in Crossville, Tennessee. He got X-rays, pain medicine by IV, and a splint. He wrote down each test, drug, and treatment right away.</p>
+        <p class="sr">Step 3 of 8. The closest ER was Cumberland Medical Center in Crossville, Tennessee. He got X-rays, pain medicine by IV, and a splint. He wrote down each test, drug, and treatment right away.</p>
       </div>
     </article>
 
@@ -113,7 +122,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>Then he got a bill for over <span class="nb">$1,400.</span></h2>
-        <p class="sr">Step 3 of 7. The balance due is $1,416.25. The hospital charged $1,998.61 and his insurer paid $582.36. This first page shows totals only.</p>
+        <p class="sr">Step 4 of 8. The balance due is $1,416.25. The hospital charged $1,998.61 and his insurer paid $582.36. This first page shows totals only.</p>
       </div>
     </article>
 
@@ -121,7 +130,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>He asked for the itemized bill and saw his insurer treated the visit as <span class="nb">out-of-network.</span></h2>
-        <p class="sr">Step 4 of 7. Every row on the itemized bill opens an explanation. Rows marked Issue are worth asking about. The X-ray has no code on the bill, so he should ask for it. The insurer statement says out-of-network and also shows $1,416.25.</p>
+        <p class="sr">Step 5 of 8. Every row on the itemized bill opens an explanation. Rows marked Issue are worth asking about. The X-ray has no code on the bill, so he should ask for it. The insurer statement says out-of-network and also shows $1,416.25.</p>
       </div>
     </article>
 
@@ -129,7 +138,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>By law, he can only be charged his <span class="nb">in-network</span> share for emergency care, which is <span class="nb">$349.42.</span></h2>
-        <p class="sr">Step 5 of 7. His deductible was met, so his share is 30% of $1,164.74, or $349.42. The bill asks for $1,066.83 more. 45 CFR 149.410 limits what the hospital can bill. 45 CFR 149.110 sets what the plan must cover. To dispute it, he can call the insurer, write to the hospital, and call the CMS No Surprises Help Desk at 1-800-985-3059 if either refuses.</p>
+        <p class="sr">Step 6 of 8. His deductible was met, so his share is 30% of $1,164.74, or $349.42. The bill asks for $1,066.83 more. 45 CFR 149.410 limits what the hospital can bill. 45 CFR 149.110 sets what the plan must cover. To dispute it, he can call the insurer, write to the hospital, and call the CMS No Surprises Help Desk at 1-800-985-3059 if either refuses.</p>
       </div>
     </article>
 
@@ -137,7 +146,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>I want to test if AI can spot mistakes like this.</h2>
-        <p class="sr">Step 6 of 7. This bill has one scored mistake. Claude Opus 5.6 caught it and said he owes $349.42. Ministral 3B missed it and said $0.00. Gemma 3 12B missed it and said $1,416.25. Choose a model on the bill to see its saved result.</p>
+        <p class="sr">Step 7 of 8. This bill has one scored mistake. Claude Opus 5.6 caught it and said he owes $349.42. Ministral 3B missed it and said $0.00. Gemma 3 12B missed it and said $1,416.25. Choose a model on the bill to see its saved result.</p>
       </div>
     </article>
 
@@ -145,7 +154,7 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>That is why I am releasing these synthetic bills to find out.</h2>
-        <p class="sr">Step 7 of 7. Four more sample bills cover unbundling, extreme markup, a unit limit, and nonprofit charity care. Choose one to open it below.</p>
+        <p class="sr">Step 8 of 8. Four more sample bills cover unbundling, extreme markup, a unit limit, and nonprofit charity care. Choose one to open it below.</p>
       </div>
     </article>
   </div>
