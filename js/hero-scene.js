@@ -24,10 +24,10 @@
     const L = 0.2 * PX, R = (W - 0.2) * PX, y = (v) => v * PX;
     if (part === "sheet") {
       g.fillStyle = base; g.fillRect(0, 0, c.width, c.height);
-      g.fillStyle = ink; g.font = '700 62px "Bricolage", sans-serif'; g.fillText("Itemized statement", L, y(0.38));
-      g.fillStyle = dim; g.font = '400 30px "Plex Mono", monospace'; g.fillText("Made-up test bill", L, y(0.54));
+      g.fillStyle = ink; g.font = '700 62px "Atkinson Hyperlegible Next", sans-serif'; g.fillText("Itemized statement", L, y(0.38));
+      g.fillStyle = dim; g.font = '400 30px "Atkinson Hyperlegible Next", monospace'; g.fillText("Made-up test bill", L, y(0.54));
       g.fillStyle = film ? "#4f9a8d" : "#cb2f2a"; g.fillRect(L, y(0.68), R - L, 5);
-      g.font = '600 26px "Plex Mono", monospace'; g.fillStyle = dim;
+      g.font = '600 26px "Atkinson Hyperlegible Next", monospace'; g.fillStyle = dim;
       g.fillText("CODE", L + 16, y(0.85)); g.fillText("SERVICE", L + 270, y(0.85)); g.textAlign = "right"; g.fillText("CHARGE", R - 16, y(0.85)); g.textAlign = "left";
       ROWS.forEach((r, i) => { g.fillStyle = film ? "#0a2327" : "#e3ebe9"; g.fillRect(L, y(rowY(i)), R - L, y(ROW_H)); });
       g.fillStyle = rule;
@@ -38,9 +38,9 @@
         g.fillStyle = film ? (bad ? "#b32f27" : "#1a4a50") : "#ffffff"; g.fillRect(L, t, R - L, y(ROW_H));
         if (film && bad) { g.fillStyle = "#ff6a5c"; g.fillRect(L, t, 10, y(ROW_H)); }
         g.fillStyle = film && bad ? "#fff1ee" : ink;
-        g.font = '600 38px "Plex Mono", monospace'; g.fillText(r.code, L + 26, mid);
+        g.font = '600 38px "Atkinson Hyperlegible Next", monospace'; g.fillText(r.code, L + 26, mid);
         g.textAlign = "right"; g.fillText(r.amt, R - 18, mid); g.textAlign = "left";
-        g.font = '400 29px "Plex Mono", monospace'; g.fillStyle = film && bad ? "#ffd0ca" : dim;
+        g.font = '400 29px "Atkinson Hyperlegible Next", monospace'; g.fillStyle = film && bad ? "#ffd0ca" : dim;
         if (r.amt.length < 10) g.fillText(r.text, L + 270, mid - 2); else g.fillText("Knee scope", L + 270, mid - 2);
       });
     }
@@ -52,8 +52,8 @@
     const c = canvas(W * 200, H * 200), g = c.getContext("2d");
     g.fillStyle = "#c9d6d3"; g.fillRect(0, 0, c.width, c.height);
     g.fillStyle = color; g.fillRect(0, 0, c.width, 16);
-    g.fillStyle = "#2c4045"; g.font = '700 40px "Bricolage", sans-serif'; g.fillText(title, 36, 84);
-    g.font = '400 20px "Plex Mono", monospace'; g.fillText(sub, 36, 118);
+    g.fillStyle = "#2c4045"; g.font = '700 40px "Atkinson Hyperlegible Next", sans-serif'; g.fillText(title, 36, 84);
+    g.font = '400 20px "Atkinson Hyperlegible Next", monospace'; g.fillText(sub, 36, 118);
     g.fillStyle = "#a4b7b3";
     for (let i = 0; i < 15; i++) g.fillRect(36, 165 + i * 42, (c.width - 72) * [1, 0.8, 0.92, 0.66][i % 4], 12);
     return c;
@@ -207,7 +207,7 @@
     const box = document.getElementById("scanner");
     if (!hasWebGL()) return;
     try {
-      const fonts = ['700 40px "Bricolage"', '400 30px "Plex Mono"', '600 30px "Plex Mono"'].map((f) => document.fonts.load(f));
+      const fonts = ['700 40px "Atkinson Hyperlegible Next"', '400 30px "Atkinson Hyperlegible Next"', '600 30px "Atkinson Hyperlegible Next"'].map((f) => document.fonts.load(f));
       await Promise.all([loadScript("vendor/three.classic.min.js"), ...fonts]);
       build(box);
     } catch (e) { box.classList.remove("has-gl"); }
