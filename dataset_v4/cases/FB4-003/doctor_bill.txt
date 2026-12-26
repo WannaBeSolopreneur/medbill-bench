@@ -1,0 +1,14 @@
+Juniper Hollow Specialty Clinic
+27 Juniper Hollow, Easterby             Billing 555-0121
+Clinic statement
+Patient: Winifred Castellane                                            Account: JH-6630
+Date of birth: August 14, 1951                                          Statement date: November 27, 2026
+Date of care: October 20, 2026                                          Insurance: Medicare Part B
+ Date                 Code             Service                                                       Units     Charge
+ 10/20/2026           J0897-JZ         Denosumab, billed per 1 mg unit                                120    4,920.00
+ 10/20/2026           96372            Shot given under the skin                                        1       45.00
+Total charges: $4,965.00
+Medicare payment and price reduction: -$4,321.16
+Your balance: $643.84
+Due date: December 27, 2026
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

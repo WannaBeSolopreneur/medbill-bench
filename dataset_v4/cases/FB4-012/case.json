@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-012",
+ "title": "Shoulder surgery with an outside surgeon",
+ "today": "2026-12-04",
+ "patient_note": "I had planned shoulder surgery at a hospital in my network. The surgeon's group sent its own bill. I signed a form before the surgery.",
+ "documents": [
+  {
+   "id": "surgeon_bill",
+   "title": "Surgeon statement",
+   "from": "Redgate Shoulder Surgery Group"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Harborline Workers Health Plan"
+  },
+  {
+   "id": "consent_form",
+   "title": "Surprise billing protection notice and consent",
+   "from": "Redgate Shoulder Surgery Group"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital statement",
+   "from": "Pinehallow General Hospital"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Pinehallow General Hospital
+1 Pinehallow Way, Pinehallow Billing 555-0133
+Hospital statement
+Patient: Anneliese Drummond                                             Account: PG-815540
+Date of service: October 14, 2026                                       Statement date: November 12, 2026
+Network status: In network                                              Insurance: Harborline Workers Health Plan
+ Date                 Code             Service                                                         Units          Charge
+ 10/14/2026           29827            Operating room and recovery, shoulder scope                         1        14,800.00
+Total charges: $14,800.00
+Reduction to plan price: -$7,300.00
+Plan payment: -$6,000.00
+Patient payment: -$1,500.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

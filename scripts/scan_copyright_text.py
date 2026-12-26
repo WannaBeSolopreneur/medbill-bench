@@ -118,6 +118,15 @@ def cpt_hits():
     for f in glob.glob(os.path.join(BASE, "dataset*", "structured", "*.json")) + glob.glob(os.path.join(BASE, "dataset", "bills_json", "*.json")) + glob.glob(os.path.join(BASE, "dataset_v4", "**", "*.json"), recursive=True):
         with open(f) as h:
             walk(json.load(h), os.path.relpath(f, BASE))
+    # v4 facts keep codes and wording in separate fields, so every code of a case is compared with every service text of that case
+    for f in glob.glob(os.path.join(BASE, "dataset_v4", "facts", "*.json")):
+        with open(f) as h:
+            facts = json.load(h)["facts"]
+        codes = {w for x in facts for w in re.findall(r"\b[0-9]{4}[0-9A-Z]\b", str(x["value"])) if w in short}
+        texts = {x["value"] for x in facts if x["kind"] == "text" and re.search(r"service|test_ordered|entry$|\.drug$", x["name"].split(".", 1)[1])}
+        for c in codes:
+            for d in texts:
+                pairs[c, d].add(os.path.relpath(f, BASE))
     n, bad = 0, []
     for (c, d), fs in sorted(pairs.items()):
         if c in short:

@@ -1,0 +1,14 @@
+Harborline Workers Health Plan
+PO Box 6120, Pinehallow Member help 555-0132
+Explanation of benefits - this is not a bill
+Patient: Anneliese Drummond                                             Member ID: HWH-370228
+Claim number: HL-1014-7702                                              Date processed: November 9, 2026
+Provider: Redgate Shoulder Surgery Group                                Network status: Out of network
+Place of care: Pinehallow General Hospital                              Place of care network status: In network
+Plan type: Employer plan, self-funded                                   Type of care: Scheduled surgery
+ Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
+ 10/14/2026           Shoulder surgery, surgeon fee                          6,200.00             2,600.00   2,080.00     520.00
+Your in-network share: $520.00
+The provider may bill the amount above the allowed price only if you gave valid written consent
+to out-of-network care under federal rules.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,20 @@
+{
+ "case_id": "FB4-001",
+ "pair": "V06",
+ "variant": "clean",
+ "documents": [
+  "insurer_eob",
+  "payment_receipt",
+  "insurer_eob_2",
+  "account_ledger"
+ ],
+ "patient_should_owe": 0.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "The plan's corrected claim sets the share. The refund follows from the payment record",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  }
+ ]
+}

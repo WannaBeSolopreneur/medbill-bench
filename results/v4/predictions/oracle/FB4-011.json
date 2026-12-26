@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-011",
+ "findings": [
+  {
+   "what_is_wrong": "The patient was approved for financial assistance, but the balance is above the hospital's own limit of 28% of gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 360.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 2240.0,
+ "questions": []
+}

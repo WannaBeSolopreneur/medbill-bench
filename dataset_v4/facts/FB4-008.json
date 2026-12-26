@@ -1,0 +1,627 @@
+{
+ "case_id": "FB4-008",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Leopold Nakamura-Finch",
+   "printed": "Leopold Nakamura-Finch",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-30551",
+   "printed": "WR-30551",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 718705,
+   "printed": "September 30, 1968",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1968-09-30"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "October 6, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739904,
+   "printed": "October 15, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-15"
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nonprofit, tax-exempt",
+   "printed": "Nonprofit, tax-exempt",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99283",
+   "printed": "99283",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, middle level",
+   "printed": "Emergency visit, middle level",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 890000,
+   "printed": "890.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "73110",
+   "printed": "73110",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "X-ray of the wrist, full set",
+   "printed": "X-ray of the wrist, full set",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 290000,
+   "printed": "290.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1180000,
+   "printed": "$1,180.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.payments",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1180000,
+   "printed": "$1,180.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Leopold Nakamura-Finch",
+   "printed": "Leopold Nakamura-Finch",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-31874",
+   "printed": "WR-31874",
+   "document": "hospital_bill_2",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill_2.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 718705,
+   "printed": "September 30, 1968",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "1968-09-30"
+  },
+  {
+   "name": "hospital_bill_2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "hospital_bill_2",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill_2.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739940,
+   "printed": "November 20, 2026",
+   "document": "hospital_bill_2",
+   "line": 6,
+   "iso": "2026-11-20"
+  },
+  {
+   "name": "hospital_bill_2.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill_2",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill_2.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nonprofit, tax-exempt",
+   "printed": "Nonprofit, tax-exempt",
+   "document": "hospital_bill_2",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill_2.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill_2",
+   "line": 9,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill_2.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99282",
+   "printed": "99282",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, lower level",
+   "printed": "Emergency visit, lower level",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 510000,
+   "printed": "510.00",
+   "document": "hospital_bill_2",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill_2.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "hospital_bill_2",
+   "line": 10,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill_2.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "80053",
+   "printed": "80053",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood chemistry group of 14 tests",
+   "printed": "Blood chemistry group of 14 tests",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130000,
+   "printed": "130.00",
+   "document": "hospital_bill_2",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill_2.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 640000,
+   "printed": "$640.00",
+   "document": "hospital_bill_2",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill_2.payments",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill_2",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill_2.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 640000,
+   "printed": "$640.00",
+   "document": "hospital_bill_2",
+   "line": 13
+  },
+  {
+   "name": "collection_notice.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Leopold Nakamura-Finch",
+   "printed": "Leopold Nakamura-Finch",
+   "document": "collection_notice",
+   "line": 4
+  },
+  {
+   "name": "collection_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739996,
+   "printed": "January 15, 2027",
+   "document": "collection_notice",
+   "line": 5,
+   "iso": "2027-01-15"
+  },
+  {
+   "name": "collection_notice.accounts.1.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-30551",
+   "printed": "WR-30551",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.1.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "collection_notice",
+   "line": 9,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "collection_notice.accounts.1.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1180000,
+   "printed": "1,180.00",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.1.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 9
+  },
+  {
+   "name": "collection_notice.accounts.2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-31874",
+   "printed": "WR-31874",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.accounts.2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "collection_notice",
+   "line": 10,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "collection_notice.accounts.2.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 640000,
+   "printed": "640.00",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.accounts.2.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 10
+  },
+  {
+   "name": "collection_notice.total_covered_by_this_notice",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1820000,
+   "printed": "$1,820.00",
+   "document": "collection_notice",
+   "line": 11
+  },
+  {
+   "name": "collection_notice.earliest_reporting_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 740028,
+   "printed": "February 16, 2027",
+   "document": "collection_notice",
+   "line": 12,
+   "iso": "2027-02-16"
+  },
+  {
+   "name": "collection_notice.plain_language_summary_enclosed",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "collection_notice",
+   "line": 13
+  },
+  {
+   "name": "collection_notice.phone_call_about_financial_assistance",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 740000,
+   "printed": "January 19, 2027",
+   "document": "collection_notice",
+   "line": 14,
+   "iso": "2027-01-19"
+  },
+  {
+   "name": "credit_report_letter.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Leopold Nakamura-Finch",
+   "printed": "Leopold Nakamura-Finch",
+   "document": "credit_report_letter",
+   "line": 4
+  },
+  {
+   "name": "credit_report_letter.date_reported",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 740034,
+   "printed": "February 22, 2027",
+   "document": "credit_report_letter",
+   "line": 5,
+   "iso": "2027-02-22"
+  },
+  {
+   "name": "credit_report_letter.reported_to",
+   "kind": "text",
+   "unit": "text",
+   "value": "Consumer credit reporting agencies",
+   "printed": "Consumer credit reporting agencies",
+   "document": "credit_report_letter",
+   "line": 6
+  },
+  {
+   "name": "credit_report_letter.accounts.1.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-30551",
+   "printed": "WR-30551",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.1.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "10/06/2026",
+   "document": "credit_report_letter",
+   "line": 8,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "credit_report_letter.accounts.1.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1180000,
+   "printed": "1,180.00",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.1.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "credit_report_letter",
+   "line": 8
+  },
+  {
+   "name": "credit_report_letter.accounts.2.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "WR-31874",
+   "printed": "WR-31874",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.accounts.2.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "11/12/2026",
+   "document": "credit_report_letter",
+   "line": 9,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "credit_report_letter.accounts.2.balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 640000,
+   "printed": "640.00",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.accounts.2.included",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "credit_report_letter",
+   "line": 9
+  },
+  {
+   "name": "credit_report_letter.total_reported",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1820000,
+   "printed": "$1,820.00",
+   "document": "credit_report_letter",
+   "line": 10
+  },
+  {
+   "name": "credit_report_letter.assistance_application_on_file",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "credit_report_letter",
+   "line": 11
+  }
+ ]
+}

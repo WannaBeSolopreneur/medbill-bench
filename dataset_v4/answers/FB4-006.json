@@ -1,0 +1,22 @@
+{
+ "case_id": "FB4-006",
+ "pair": "V01",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "payment_receipt",
+  "hospital_bill_2",
+  "insurer_eob_2",
+  "plan_summary"
+ ],
+ "patient_should_owe": 628.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "Emergency cost sharing counts toward the in-network deductible",
+   "citation": "45 CFR 149.110(b)(3)(v)",
+   "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  }
+ ]
+}

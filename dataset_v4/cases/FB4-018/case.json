@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-018",
+ "title": "Outpatient procedure with a corrected claim",
+ "today": "2026-12-23",
+ "patient_note": "I paid my share after my procedure in October. Later the insurance company sent a second version of its paper. The hospital says I owe nothing now.",
+ "documents": [
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Meridian Trail Health"
+  },
+  {
+   "id": "payment_receipt",
+   "title": "Payment receipt",
+   "from": "Copperfield Day Surgery Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Corrected explanation of benefits - replaces claim MT-88120-1",
+   "from": "Meridian Trail Health"
+  },
+  {
+   "id": "account_ledger",
+   "title": "Account history",
+   "from": "Copperfield Day Surgery Hospital"
+  }
+ ]
+}

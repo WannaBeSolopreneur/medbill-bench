@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-012",
+ "findings": [
+  {
+   "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked weeks ahead, so the consent is not valid and only the in-network share is owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 3600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 520.0,
+ "questions": []
+}

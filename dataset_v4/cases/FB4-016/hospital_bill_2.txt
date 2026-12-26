@@ -1,0 +1,15 @@
+Marlowe Bay Hospital
+500 Harbor Terrace, Marlowe Bay Billing 555-0135
+Inpatient statement
+Patient: Bartholomew Ingersoll                                          Account: MB-I-41206
+Date of birth: February 26, 1948                                        Statement date: November 24, 2026
+Admission date: October 14, 2026                                        Discharge date: October 17, 2026
+Insurance: Medicare Parts A and B                                       Hospital type: Acute care, inpatient payment system
+ Date                 Code             Service                                                         Units           Charge
+ 10/14/2026           -                Room and nursing care, per day                                      3          6,450.00
+ 10/14/2026           -                Medicines                                                           1          1,130.00
+ 10/14/2026           -                Laboratory                                                          1           860.00
+Total charges: $8,440.00
+Medicare payment and price reduction: -$8,440.00
+Your balance: $0.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

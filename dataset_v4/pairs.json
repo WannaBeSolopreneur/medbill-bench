@@ -1,0 +1,126 @@
+[
+ {
+  "pair": "V01",
+  "title": "Emergency visit and a later scan",
+  "clean_case": "FB4-006",
+  "deciding_facts": [
+   "insurer_eob_2.deductible_met_before_this_claim"
+  ],
+  "facts_that_follow": [
+   "insurer_eob_2.applied_to_deductible",
+   "insurer_eob_2.coinsurance",
+   "insurer_eob_2.your_share",
+   "insurer_eob_2.claim.1.plan_paid",
+   "insurer_eob_2.claim.1.you_pay",
+   "hospital_bill_2.plan_payment",
+   "hospital_bill_2.your_balance"
+  ],
+  "error_case": "FB4-013"
+ },
+ {
+  "pair": "V02",
+  "title": "Self-pay knee procedure",
+  "clean_case": "FB4-002",
+  "deciding_facts": [
+   "anesthesia_notice.good_faith_estimate_from_the_new_group_date_given",
+   "anesthesia_notice.good_faith_estimate_from_the_new_group_expected_charge"
+  ],
+  "facts_that_follow": [],
+  "error_case": "FB4-017"
+ },
+ {
+  "pair": "V03",
+  "title": "Observation stay with approved assistance",
+  "error_case": "FB4-011",
+  "deciding_facts": [
+   "hospital_bill.your_balance"
+  ],
+  "facts_that_follow": [
+   "hospital_bill.plan_payment",
+   "insurer_eob.deductible_left_before_this_claim",
+   "insurer_eob.applied_to_deductible",
+   "insurer_eob.coinsurance_at_20",
+   "insurer_eob.your_share",
+   "insurer_eob.claim.1.plan_paid",
+   "insurer_eob.claim.1.you_pay"
+  ],
+  "clean_case": "FB4-020"
+ },
+ {
+  "pair": "V04",
+  "title": "Two emergency visits and a credit report",
+  "error_case": "FB4-008",
+  "deciding_facts": [
+   "collection_notice.accounts.2.included",
+   "credit_report_letter.accounts.2.included"
+  ],
+  "facts_that_follow": [
+   "collection_notice.total_covered_by_this_notice",
+   "credit_report_letter.total_reported"
+  ],
+  "clean_case": "FB4-015"
+ },
+ {
+  "pair": "V05",
+  "title": "Screening breast X-ray",
+  "error_case": "FB4-004",
+  "deciding_facts": [
+   "insurer_eob.network_status"
+  ],
+  "facts_that_follow": [],
+  "clean_case": "FB4-009"
+ },
+ {
+  "pair": "V06",
+  "title": "Outpatient procedure with a corrected claim",
+  "clean_case": "FB4-001",
+  "deciding_facts": [
+   "account_ledger.ledger.6.entry",
+   "account_ledger.ledger.6.amount"
+  ],
+  "facts_that_follow": [],
+  "error_case": "FB4-018"
+ },
+ {
+  "pair": "V07",
+  "title": "Shoulder surgery with an outside surgeon",
+  "clean_case": "FB4-005",
+  "deciding_facts": [
+   "consent_form.notice_received_by_patient"
+  ],
+  "facts_that_follow": [],
+  "error_case": "FB4-012"
+ },
+ {
+  "pair": "V08",
+  "title": "Emergency visit with financial assistance",
+  "clean_case": "FB4-010",
+  "deciding_facts": [
+   "assistance_application.household_income_for_the_last_12_months"
+  ],
+  "facts_that_follow": [],
+  "error_case": "FB4-019"
+ },
+ {
+  "pair": "V09",
+  "title": "Clinic drug visit under Medicare",
+  "error_case": "FB4-003",
+  "deciding_facts": [
+   "drug_log.drugs.1.ndc_on_package"
+  ],
+  "facts_that_follow": [],
+  "clean_case": "FB4-014"
+ },
+ {
+  "pair": "V10",
+  "title": "Scan and hospital stay under Medicare",
+  "error_case": "FB4-007",
+  "deciding_facts": [
+   "hospital_bill.date_of_care",
+   "hospital_bill.items.1.date",
+   "medicare_notice.medicare.1.date"
+  ],
+  "facts_that_follow": [],
+  "clean_case": "FB4-016"
+ }
+]

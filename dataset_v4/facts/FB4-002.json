@@ -1,0 +1,763 @@
+{
+ "case_id": "FB4-002",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "good_faith_estimate.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Desmond Achterberg",
+   "printed": "Desmond Achterberg",
+   "document": "good_faith_estimate",
+   "line": 4
+  },
+  {
+   "name": "good_faith_estimate.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 722652,
+   "printed": "July 22, 1979",
+   "document": "good_faith_estimate",
+   "line": 4,
+   "iso": "1979-07-22"
+  },
+  {
+   "name": "good_faith_estimate.estimate_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739895,
+   "printed": "October 6, 2026",
+   "document": "good_faith_estimate",
+   "line": 5,
+   "iso": "2026-10-06"
+  },
+  {
+   "name": "good_faith_estimate.scheduled_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "good_faith_estimate",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "good_faith_estimate.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "good_faith_estimate",
+   "line": 6
+  },
+  {
+   "name": "good_faith_estimate.diagnosis_code",
+   "kind": "text",
+   "unit": "text",
+   "value": "M23.221",
+   "printed": "M23.221",
+   "document": "good_faith_estimate",
+   "line": 6
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital",
+   "printed": "Hospital",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Larkmere Surgical Hospital",
+   "printed": "Larkmere Surgical Hospital",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29881",
+   "printed": "29881",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery",
+   "printed": "Operating room and recovery",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.1.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6200000,
+   "printed": "6,200.00",
+   "document": "good_faith_estimate",
+   "line": 8
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Surgeon",
+   "printed": "Surgeon",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Larkmere Bone and Joint Clinic",
+   "printed": "Larkmere Bone and Joint Clinic",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29881",
+   "printed": "29881",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee scope, cartilage trim",
+   "printed": "Knee scope, cartilage trim",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.2.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2400000,
+   "printed": "2,400.00",
+   "document": "good_faith_estimate",
+   "line": 9
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Northbank Anesthesia Partners",
+   "printed": "Northbank Anesthesia Partners",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01400",
+   "printed": "01400",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.expected_service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for knee scope",
+   "printed": "Anesthesia for knee scope",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "good_faith_estimate.estimate.3.expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 900000,
+   "printed": "900.00",
+   "document": "good_faith_estimate",
+   "line": 10
+  },
+  {
+   "name": "good_faith_estimate.total_expected_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9500000,
+   "printed": "$9,500.00",
+   "document": "good_faith_estimate",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_notice.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Desmond Achterberg",
+   "printed": "Desmond Achterberg",
+   "document": "anesthesia_notice",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739905,
+   "printed": "October 16, 2026",
+   "document": "anesthesia_notice",
+   "line": 5,
+   "iso": "2026-10-16"
+  },
+  {
+   "name": "anesthesia_notice.scheduled_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "anesthesia_notice",
+   "line": 6,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "anesthesia_notice.previous_anesthesia_group",
+   "kind": "text",
+   "unit": "text",
+   "value": "Northbank Anesthesia Partners",
+   "printed": "Northbank Anesthesia Partners",
+   "document": "anesthesia_notice",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_notice.new_anesthesia_group",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamarack Anesthesia Associates",
+   "printed": "Tamarack Anesthesia Associates",
+   "document": "anesthesia_notice",
+   "line": 10
+  },
+  {
+   "name": "anesthesia_notice.good_faith_estimate_from_the_new_group_date_given",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739905,
+   "printed": "October 16, 2026",
+   "document": "anesthesia_notice",
+   "line": 11,
+   "iso": "2026-10-16"
+  },
+  {
+   "name": "anesthesia_notice.good_faith_estimate_from_the_new_group_expected_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1350000,
+   "printed": "$1,350.00",
+   "document": "anesthesia_notice",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Desmond Achterberg",
+   "printed": "Desmond Achterberg",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "LS-60417",
+   "printed": "LS-60417",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "hospital_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739924,
+   "printed": "November 4, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-04"
+  },
+  {
+   "name": "hospital_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Larkmere Surgical Hospital",
+   "printed": "Larkmere Surgical Hospital",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Hospital",
+   "printed": "Hospital",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 722652,
+   "printed": "July 22, 1979",
+   "document": "hospital_bill",
+   "line": 7,
+   "iso": "1979-07-22"
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "10/21/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29881",
+   "printed": "29881",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery, knee scope",
+   "printed": "Operating room and recovery, knee scope",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6280000,
+   "printed": "6,280.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "10/21/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "A4570",
+   "printed": "A4570",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Splint",
+   "printed": "Splint",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 230000,
+   "printed": "230.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6510000,
+   "printed": "$6,510.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.payments",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6510000,
+   "printed": "$6,510.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Desmond Achterberg",
+   "printed": "Desmond Achterberg",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "BJ-11862",
+   "printed": "BJ-11862",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "surgeon_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "November 5, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "surgeon_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Larkmere Bone and Joint Clinic",
+   "printed": "Larkmere Bone and Joint Clinic",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Surgeon",
+   "printed": "Surgeon",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "surgeon_bill",
+   "line": 7
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 722652,
+   "printed": "July 22, 1979",
+   "document": "surgeon_bill",
+   "line": 7,
+   "iso": "1979-07-22"
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "10/21/2026",
+   "document": "surgeon_bill",
+   "line": 9,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29881",
+   "printed": "29881",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Knee scope, cartilage trim",
+   "printed": "Knee scope, cartilage trim",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2400000,
+   "printed": "2,400.00",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2400000,
+   "printed": "$2,400.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.payments",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2400000,
+   "printed": "$2,400.00",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
+   "name": "anesthesia_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Desmond Achterberg",
+   "printed": "Desmond Achterberg",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "TA-90233",
+   "printed": "TA-90233",
+   "document": "anesthesia_bill",
+   "line": 4
+  },
+  {
+   "name": "anesthesia_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "anesthesia_bill.first_bill_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739926,
+   "printed": "November 6, 2026",
+   "document": "anesthesia_bill",
+   "line": 5,
+   "iso": "2026-11-06"
+  },
+  {
+   "name": "anesthesia_bill.billed_by",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamarack Anesthesia Associates",
+   "printed": "Tamarack Anesthesia Associates",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.care_team_role",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "anesthesia_bill",
+   "line": 6
+  },
+  {
+   "name": "anesthesia_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None, self-pay",
+   "printed": "None, self-pay",
+   "document": "anesthesia_bill",
+   "line": 7
+  },
+  {
+   "name": "anesthesia_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 722652,
+   "printed": "July 22, 1979",
+   "document": "anesthesia_bill",
+   "line": 7,
+   "iso": "1979-07-22"
+  },
+  {
+   "name": "anesthesia_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "10/21/2026",
+   "document": "anesthesia_bill",
+   "line": 9,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "anesthesia_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "01400",
+   "printed": "01400",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia for knee scope",
+   "printed": "Anesthesia for knee scope",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1350000,
+   "printed": "1,350.00",
+   "document": "anesthesia_bill",
+   "line": 9
+  },
+  {
+   "name": "anesthesia_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1350000,
+   "printed": "$1,350.00",
+   "document": "anesthesia_bill",
+   "line": 10
+  },
+  {
+   "name": "anesthesia_bill.payments",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "anesthesia_bill",
+   "line": 11
+  },
+  {
+   "name": "anesthesia_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1350000,
+   "printed": "$1,350.00",
+   "document": "anesthesia_bill",
+   "line": 12
+  }
+ ]
+}

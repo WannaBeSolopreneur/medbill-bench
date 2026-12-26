@@ -1,0 +1,208 @@
+{
+ "case_id": "FB4-012",
+ "pair": "V07",
+ "variant": "error",
+ "documents": [
+  "surgeon_bill",
+  "insurer_eob",
+  "consent_form",
+  "hospital_bill"
+ ],
+ "patient_should_owe": 520.0,
+ "finding": {
+  "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked weeks ahead, so the consent is not valid and only the in-network share is owed.",
+  "amount_usd": 3600.0,
+  "accepted_kinds": [
+   "not_owed",
+   "refund_due",
+   "can_dispute"
+  ],
+  "math": "October 12 at 10:00 AM to October 14 at 7:30 AM is 45.5 hours, less than 72. Billed 4,120.00 - in-network share 520.00 = 3,600.00.",
+  "evidence_groups": [
+   {
+    "about": "consent_form.notice_received_by_patient",
+    "lines": [
+     [
+      "consent_form",
+      19
+     ]
+    ]
+   },
+   {
+    "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
+    "lines": [
+     [
+      "insurer_eob",
+      10
+     ],
+     [
+      "insurer_eob",
+      11
+     ],
+     [
+      "surgeon_bill",
+      11
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "consent_form",
+    7
+   ],
+   [
+    "consent_form",
+    8
+   ],
+   [
+    "consent_form",
+    9
+   ],
+   [
+    "consent_form",
+    10
+   ],
+   [
+    "consent_form",
+    11
+   ],
+   [
+    "consent_form",
+    12
+   ],
+   [
+    "consent_form",
+    13
+   ],
+   [
+    "consent_form",
+    14
+   ],
+   [
+    "consent_form",
+    15
+   ],
+   [
+    "consent_form",
+    19
+   ],
+   [
+    "consent_form",
+    20
+   ],
+   [
+    "consent_form",
+    21
+   ],
+   [
+    "hospital_bill",
+    4
+   ],
+   [
+    "hospital_bill",
+    5
+   ],
+   [
+    "hospital_bill",
+    6
+   ],
+   [
+    "hospital_bill",
+    8
+   ],
+   [
+    "hospital_bill",
+    9
+   ],
+   [
+    "hospital_bill",
+    10
+   ],
+   [
+    "hospital_bill",
+    11
+   ],
+   [
+    "hospital_bill",
+    12
+   ],
+   [
+    "hospital_bill",
+    13
+   ],
+   [
+    "insurer_eob",
+    4
+   ],
+   [
+    "insurer_eob",
+    5
+   ],
+   [
+    "insurer_eob",
+    6
+   ],
+   [
+    "insurer_eob",
+    7
+   ],
+   [
+    "insurer_eob",
+    8
+   ],
+   [
+    "insurer_eob",
+    10
+   ],
+   [
+    "insurer_eob",
+    11
+   ],
+   [
+    "surgeon_bill",
+    4
+   ],
+   [
+    "surgeon_bill",
+    5
+   ],
+   [
+    "surgeon_bill",
+    6
+   ],
+   [
+    "surgeon_bill",
+    8
+   ],
+   [
+    "surgeon_bill",
+    9
+   ],
+   [
+    "surgeon_bill",
+    10
+   ],
+   [
+    "surgeon_bill",
+    11
+   ],
+   [
+    "surgeon_bill",
+    12
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "Notice at least 72 hours ahead when booked at least 72 hours ahead",
+   "citation": "45 CFR 149.420(c)(1)(iii)(A)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "The form records when the notice was received",
+   "citation": "45 CFR 149.420(e)(3)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "case_id": "FB4-014",
+ "pair": "V09",
+ "variant": "clean",
+ "documents": [
+  "doctor_bill",
+  "drug_log",
+  "medicare_notice"
+ ],
+ "patient_should_owe": 643.84,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "Payment limit $29.856 and coinsurance 17.885% per unit; 60 and 120 units per package; unit limit 120",
+   "citation": "CMS October 2026 Part B limits, NDC crosswalk and Q4 unit limits",
+   "file": "data/cms_reference_2026q4.db"
+  }
+ ]
+}

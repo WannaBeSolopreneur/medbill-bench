@@ -1,0 +1,20 @@
+{
+ "case_id": "FB4-020",
+ "pair": "V03",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 1700.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "The limit applies to the patient's own share after insurance",
+   "citation": "26 CFR 1.501(r)-5(b)(2)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  }
+ ]
+}

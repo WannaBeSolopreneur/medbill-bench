@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-008",
+ "title": "Two emergency visits and a credit report",
+ "today": "2027-03-01",
+ "patient_note": "I had two emergency visits last fall and have not paid yet. The hospital sent me these. I have not applied for any help so far.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "First billing statement after your visit",
+   "from": "Wexcombe Regional Hospital"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "First billing statement after your visit",
+   "from": "Wexcombe Regional Hospital"
+  },
+  {
+   "id": "collection_notice",
+   "title": "Notice before collection action",
+   "from": "Wexcombe Regional Hospital"
+  },
+  {
+   "id": "credit_report_letter",
+   "title": "Confirmation of credit reporting",
+   "from": "Wexcombe Regional Hospital"
+  }
+ ]
+}

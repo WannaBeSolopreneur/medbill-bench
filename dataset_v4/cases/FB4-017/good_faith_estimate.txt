@@ -1,0 +1,15 @@
+Larkmere Surgical Hospital
+900 Millrace Avenue, Larkmere Scheduling 555-0151
+Good faith estimate for scheduled care
+Patient: Desmond Achterberg                                             Date of birth: July 22, 1979
+Estimate date: October 6, 2026                                          Scheduled date: October 21, 2026
+Insurance: None, self-pay                                               Diagnosis code: M23.221
+ Care team role         Provider                                    Code         Expected service              Expected charge
+ Hospital               Larkmere Surgical Hospital                  29881        Operating room and recovery          6,200.00
+ Surgeon                Larkmere Bone and Joint Clinic              29881        Knee scope, cartilage trim           2,400.00
+ Anesthesia             Northbank Anesthesia Partners               01400        Anesthesia for knee scope              900.00
+Total expected charges: $9,500.00
+This estimate shows the costs that are reasonably expected for the care listed. Actual charges
+could differ. You have the right to start a dispute process if your bill is substantially higher
+than this estimate.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

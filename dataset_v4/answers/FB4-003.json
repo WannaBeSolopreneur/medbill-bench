@@ -1,0 +1,138 @@
+{
+ "case_id": "FB4-003",
+ "pair": "V09",
+ "variant": "error",
+ "documents": [
+  "doctor_bill",
+  "drug_log",
+  "medicare_notice"
+ ],
+ "patient_should_owe": 323.46,
+ "finding": {
+  "what_is_wrong": "The one package used holds 60 units of the drug, but 120 units were billed.",
+  "amount_usd": 320.38,
+  "accepted_kinds": [
+   "not_owed",
+   "refund_due",
+   "can_dispute"
+  ],
+  "math": "120 - 60 = 60 extra units. 60 x 29.856 = 1,791.36. 17.885% of that is 320.38.",
+  "evidence_groups": [
+   {
+    "about": "drug_log.drugs.1.ndc_on_package",
+    "lines": [
+     [
+      "drug_log",
+      7
+     ]
+    ]
+   },
+   {
+    "about": "doctor_bill.items.1.units or medicare_notice.medicare.1.service",
+    "lines": [
+     [
+      "doctor_bill",
+      8
+     ],
+     [
+      "medicare_notice",
+      10
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "doctor_bill",
+    4
+   ],
+   [
+    "doctor_bill",
+    5
+   ],
+   [
+    "doctor_bill",
+    6
+   ],
+   [
+    "doctor_bill",
+    8
+   ],
+   [
+    "doctor_bill",
+    9
+   ],
+   [
+    "doctor_bill",
+    10
+   ],
+   [
+    "doctor_bill",
+    11
+   ],
+   [
+    "doctor_bill",
+    12
+   ],
+   [
+    "doctor_bill",
+    13
+   ],
+   [
+    "drug_log",
+    4
+   ],
+   [
+    "drug_log",
+    5
+   ],
+   [
+    "drug_log",
+    7
+   ],
+   [
+    "medicare_notice",
+    4
+   ],
+   [
+    "medicare_notice",
+    5
+   ],
+   [
+    "medicare_notice",
+    6
+   ],
+   [
+    "medicare_notice",
+    7
+   ],
+   [
+    "medicare_notice",
+    8
+   ],
+   [
+    "medicare_notice",
+    10
+   ],
+   [
+    "medicare_notice",
+    11
+   ],
+   [
+    "medicare_notice",
+    12
+   ],
+   [
+    "medicare_notice",
+    13
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "Payment limit $29.856 and coinsurance 17.885% per unit; 60 and 120 units per package; unit limit 120",
+   "citation": "CMS October 2026 Part B limits, NDC crosswalk and Q4 unit limits",
+   "file": "data/cms_reference_2026q4.db"
+  }
+ ]
+}

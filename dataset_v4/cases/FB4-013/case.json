@@ -1,0 +1,38 @@
+{
+ "case_id": "FB4-013",
+ "title": "Emergency visit and a later scan",
+ "today": "2026-12-08",
+ "patient_note": "I went to the nearest emergency room in October and paid what they asked. In November I had a back scan. These are my papers for the year so far.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Emergency department statement",
+   "from": "Harrow Point Medical Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Clearwell Shared Health Plan"
+  },
+  {
+   "id": "payment_receipt",
+   "title": "Payment receipt",
+   "from": "Harrow Point Medical Center"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Outpatient statement",
+   "from": "Alder Falls Imaging Hospital"
+  },
+  {
+   "id": "insurer_eob_2",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Clearwell Shared Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Clearwell Shared Health Plan"
+  }
+ ]
+}

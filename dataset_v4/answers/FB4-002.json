@@ -1,0 +1,31 @@
+{
+ "case_id": "FB4-002",
+ "pair": "V02",
+ "variant": "clean",
+ "documents": [
+  "good_faith_estimate",
+  "anesthesia_notice",
+  "hospital_bill",
+  "surgeon_bill",
+  "anesthesia_bill"
+ ],
+ "patient_should_owe": 10260.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "$400 threshold",
+   "citation": "45 CFR 149.620(a)(2)(ii)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A replacement provider is measured against the original estimate unless it gave its own",
+   "citation": "45 CFR 149.620(b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A new estimate is due 1 business day before the service",
+   "citation": "45 CFR 149.610(b)(1)(vii), (b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.610/section-149.610.xml"
+  }
+ ]
+}

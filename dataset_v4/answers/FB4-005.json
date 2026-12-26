@@ -1,0 +1,25 @@
+{
+ "case_id": "FB4-005",
+ "pair": "V07",
+ "variant": "clean",
+ "documents": [
+  "surgeon_bill",
+  "insurer_eob",
+  "consent_form",
+  "hospital_bill"
+ ],
+ "patient_should_owe": 4120.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "Notice at least 72 hours ahead when booked at least 72 hours ahead",
+   "citation": "45 CFR 149.420(c)(1)(iii)(A)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  },
+  {
+   "supports": "The form records when the notice was received",
+   "citation": "45 CFR 149.420(e)(3)",
+   "file": "data/raw_v3fix/ecfr_45_149.420/section-149.420.xml"
+  }
+ ]
+}

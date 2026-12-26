@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-004",
+ "title": "Screening breast X-ray",
+ "today": "2026-12-02",
+ "patient_note": "I had my routine screening in October and got a bill for it. I have not paid yet.",
+ "documents": [
+  {
+   "id": "imaging_bill",
+   "title": "Statement",
+   "from": "Dunmore Vale Breast Imaging Center"
+  },
+  {
+   "id": "insurer_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Beacon Ridge Employee Health Plan"
+  },
+  {
+   "id": "plan_summary",
+   "title": "Benefit summary for 2026",
+   "from": "Beacon Ridge Employee Health Plan"
+  },
+  {
+   "id": "imaging_order",
+   "title": "Imaging order",
+   "from": "Dunmore Vale Family Practice"
+  }
+ ]
+}

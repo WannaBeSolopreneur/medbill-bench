@@ -1,0 +1,35 @@
+{
+ "case_id": "FB4-015",
+ "pair": "V04",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "hospital_bill_2",
+  "collection_notice",
+  "credit_report_letter"
+ ],
+ "patient_should_owe": 1820.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "Reporting to credit agencies is an extraordinary collection action",
+   "citation": "26 CFR 1.501(r)-6(b)(1)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "120 days from the first bill",
+   "citation": "26 CFR 1.501(r)-6(c)(3)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "30 days of written notice",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(i)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  },
+  {
+   "supports": "Combined bills use the newest bill",
+   "citation": "26 CFR 1.501(r)-6(c)(4)(ii)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
+  }
+ ]
+}

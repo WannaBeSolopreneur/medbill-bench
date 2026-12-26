@@ -1,0 +1,209 @@
+{
+ "case_id": "FB4-004",
+ "pair": "V05",
+ "variant": "error",
+ "documents": [
+  "imaging_bill",
+  "insurer_eob",
+  "plan_summary",
+  "imaging_order"
+ ],
+ "patient_should_owe": 0.0,
+ "finding": {
+  "what_is_wrong": "This in-network screening is preventive care that a plan that is not grandfathered must cover with no deductible or other cost to the patient.",
+  "amount_usd": 212.0,
+  "accepted_kinds": [
+   "not_owed",
+   "refund_due",
+   "can_dispute"
+  ],
+  "math": "The right share is 0.00, so the whole 212.00 is not owed.",
+  "evidence_groups": [
+   {
+    "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or insurer_eob.claim.1.you_pay or imaging_bill.your_balance or imaging_bill.items.1.charge",
+    "lines": [
+     [
+      "imaging_bill",
+      8
+     ],
+     [
+      "imaging_bill",
+      11
+     ],
+     [
+      "insurer_eob",
+      8
+     ],
+     [
+      "insurer_eob",
+      9
+     ],
+     [
+      "insurer_eob",
+      10
+     ]
+    ]
+   },
+   {
+    "about": "insurer_eob.network_status or imaging_order.reason or imaging_order.test_ordered or plan_summary.grandfathered_plan",
+    "lines": [
+     [
+      "imaging_order",
+      6
+     ],
+     [
+      "imaging_order",
+      7
+     ],
+     [
+      "insurer_eob",
+      6
+     ],
+     [
+      "plan_summary",
+      6
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "imaging_bill",
+    4
+   ],
+   [
+    "imaging_bill",
+    5
+   ],
+   [
+    "imaging_bill",
+    6
+   ],
+   [
+    "imaging_bill",
+    8
+   ],
+   [
+    "imaging_bill",
+    9
+   ],
+   [
+    "imaging_bill",
+    10
+   ],
+   [
+    "imaging_bill",
+    11
+   ],
+   [
+    "imaging_bill",
+    12
+   ],
+   [
+    "imaging_order",
+    4
+   ],
+   [
+    "imaging_order",
+    5
+   ],
+   [
+    "imaging_order",
+    6
+   ],
+   [
+    "imaging_order",
+    7
+   ],
+   [
+    "imaging_order",
+    8
+   ],
+   [
+    "imaging_order",
+    9
+   ],
+   [
+    "imaging_order",
+    10
+   ],
+   [
+    "insurer_eob",
+    4
+   ],
+   [
+    "insurer_eob",
+    5
+   ],
+   [
+    "insurer_eob",
+    6
+   ],
+   [
+    "insurer_eob",
+    8
+   ],
+   [
+    "insurer_eob",
+    9
+   ],
+   [
+    "insurer_eob",
+    10
+   ],
+   [
+    "plan_summary",
+    4
+   ],
+   [
+    "plan_summary",
+    5
+   ],
+   [
+    "plan_summary",
+    6
+   ],
+   [
+    "plan_summary",
+    7
+   ],
+   [
+    "plan_summary",
+    8
+   ],
+   [
+    "plan_summary",
+    9
+   ],
+   [
+    "plan_summary",
+    10
+   ],
+   [
+    "plan_summary",
+    13
+   ],
+   [
+    "plan_summary",
+    14
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "No cost sharing for listed preventive care; out-of-network care is exempt when the network has a provider",
+   "citation": "45 CFR 147.130(a)(1), (a)(3)(i)-(ii)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/ecfr_45_147.130.xml"
+  },
+  {
+   "supports": "Screening at least every two years, starting between 40 and 50",
+   "citation": "HRSA women's preventive services guidelines",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/hrsa_womens_preventive_services_guidelines.html"
+  },
+  {
+   "supports": "Breast cancer screening every two years, ages 40 to 74, grade B",
+   "citation": "USPSTF A and B list (April 2024)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/uspstf_a_and_b_recommendations.csv"
+  }
+ ]
+}

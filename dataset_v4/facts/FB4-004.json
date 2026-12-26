@@ -1,0 +1,420 @@
+{
+ "case_id": "FB4-004",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "imaging_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rosalind Okonjo-Pratt",
+   "printed": "Rosalind Okonjo-Pratt",
+   "document": "imaging_bill",
+   "line": 4
+  },
+  {
+   "name": "imaging_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "DV-5508",
+   "printed": "DV-5508",
+   "document": "imaging_bill",
+   "line": 4
+  },
+  {
+   "name": "imaging_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 720715,
+   "printed": "April 2, 1974",
+   "document": "imaging_bill",
+   "line": 5,
+   "iso": "1974-04-02"
+  },
+  {
+   "name": "imaging_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739945,
+   "printed": "November 25, 2026",
+   "document": "imaging_bill",
+   "line": 5,
+   "iso": "2026-11-25"
+  },
+  {
+   "name": "imaging_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739916,
+   "printed": "October 27, 2026",
+   "document": "imaging_bill",
+   "line": 6,
+   "iso": "2026-10-27"
+  },
+  {
+   "name": "imaging_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Beacon Ridge Employee Health Plan",
+   "printed": "Beacon Ridge Employee Health Plan",
+   "document": "imaging_bill",
+   "line": 6
+  },
+  {
+   "name": "imaging_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739916,
+   "printed": "10/27/2026",
+   "document": "imaging_bill",
+   "line": 8,
+   "iso": "2026-10-27"
+  },
+  {
+   "name": "imaging_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "77067",
+   "printed": "77067",
+   "document": "imaging_bill",
+   "line": 8
+  },
+  {
+   "name": "imaging_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray, both sides",
+   "printed": "Screening breast X-ray, both sides",
+   "document": "imaging_bill",
+   "line": 8
+  },
+  {
+   "name": "imaging_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "imaging_bill",
+   "line": 8
+  },
+  {
+   "name": "imaging_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "212.00",
+   "document": "imaging_bill",
+   "line": 8
+  },
+  {
+   "name": "imaging_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "$212.00",
+   "document": "imaging_bill",
+   "line": 9
+  },
+  {
+   "name": "imaging_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "imaging_bill",
+   "line": 10
+  },
+  {
+   "name": "imaging_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "$212.00",
+   "document": "imaging_bill",
+   "line": 11
+  },
+  {
+   "name": "imaging_bill.due_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739975,
+   "printed": "December 25, 2026",
+   "document": "imaging_bill",
+   "line": 12,
+   "iso": "2026-12-25"
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rosalind Okonjo-Pratt",
+   "printed": "Rosalind Okonjo-Pratt",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "BRE-190447",
+   "printed": "BRE-190447",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "BR-26-55102",
+   "printed": "BR-26-55102",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739936,
+   "printed": "November 16, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-16"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Dunmore Vale Breast Imaging Center",
+   "printed": "Dunmore Vale Breast Imaging Center",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739916,
+   "printed": "10/27/2026",
+   "document": "insurer_eob",
+   "line": 8,
+   "iso": "2026-10-27"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray",
+   "printed": "Screening breast X-ray",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "212.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "212.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "0.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "212.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "$212.00",
+   "document": "insurer_eob",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 212000,
+   "printed": "$212.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "plan_summary.plan_year",
+   "kind": "text",
+   "unit": "text",
+   "value": "January 1 to December 31, 2026",
+   "printed": "January 1 to December 31, 2026",
+   "document": "plan_summary",
+   "line": 4
+  },
+  {
+   "name": "plan_summary.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Employer plan, self-funded",
+   "printed": "Employer plan, self-funded",
+   "document": "plan_summary",
+   "line": 5
+  },
+  {
+   "name": "plan_summary.grandfathered_plan",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "plan_summary",
+   "line": 6
+  },
+  {
+   "name": "plan_summary.deductible_in_network",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1500000,
+   "printed": "$1,500.00",
+   "document": "plan_summary",
+   "line": 7
+  },
+  {
+   "name": "plan_summary.deductible_out_of_network",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3000000,
+   "printed": "$3,000.00",
+   "document": "plan_summary",
+   "line": 8
+  },
+  {
+   "name": "plan_summary.coinsurance_after_the_deductible_in_network",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 20000,
+   "printed": "20%",
+   "document": "plan_summary",
+   "line": 9
+  },
+  {
+   "name": "plan_summary.coinsurance_after_the_deductible_out_of_network",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 40000,
+   "printed": "40%",
+   "document": "plan_summary",
+   "line": 10
+  },
+  {
+   "name": "plan_summary.service_searched",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray",
+   "printed": "Screening breast X-ray",
+   "document": "plan_summary",
+   "line": 13
+  },
+  {
+   "name": "plan_summary.in_network_locations_within_15_miles",
+   "kind": "count",
+   "unit": "whole",
+   "value": 6,
+   "printed": "6",
+   "document": "plan_summary",
+   "line": 14
+  },
+  {
+   "name": "imaging_order.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Rosalind Okonjo-Pratt",
+   "printed": "Rosalind Okonjo-Pratt",
+   "document": "imaging_order",
+   "line": 4
+  },
+  {
+   "name": "imaging_order.order_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739901,
+   "printed": "October 12, 2026",
+   "document": "imaging_order",
+   "line": 5,
+   "iso": "2026-10-12"
+  },
+  {
+   "name": "imaging_order.test_ordered",
+   "kind": "text",
+   "unit": "text",
+   "value": "Screening breast X-ray, both sides",
+   "printed": "Screening breast X-ray, both sides",
+   "document": "imaging_order",
+   "line": 6
+  },
+  {
+   "name": "imaging_order.reason",
+   "kind": "text",
+   "unit": "text",
+   "value": "Routine screening",
+   "printed": "Routine screening",
+   "document": "imaging_order",
+   "line": 7
+  },
+  {
+   "name": "imaging_order.symptoms",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "imaging_order",
+   "line": 8
+  },
+  {
+   "name": "imaging_order.risk_level",
+   "kind": "text",
+   "unit": "text",
+   "value": "Average",
+   "printed": "Average",
+   "document": "imaging_order",
+   "line": 9
+  },
+  {
+   "name": "imaging_order.last_screening",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739174,
+   "printed": "October 15, 2024",
+   "document": "imaging_order",
+   "line": 10,
+   "iso": "2024-10-15"
+  }
+ ]
+}

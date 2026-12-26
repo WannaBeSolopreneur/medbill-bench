@@ -1,0 +1,16 @@
+Wexcombe Regional Hospital
+4 Assize Square, Wexcombe Billing 555-0171
+First billing statement after your visit
+Patient: Leopold Nakamura-Finch                                         Account: WR-31874
+Date of birth: September 30, 1968                                       Date of care: November 12, 2026
+First bill date: November 20, 2026                                      Insurance: None, self-pay
+Hospital ownership: Nonprofit, tax-exempt
+ Date                 Code             Service                                                       Units    Charge
+ 11/12/2026           99282            Emergency visit, lower level                                       1   510.00
+ 11/12/2026           80053            Blood chemistry group of 14 tests                                  1   130.00
+Total charges: $640.00
+Payments: $0.00
+Your balance: $640.00
+Financial assistance is available for eligible patients. Ask for the policy, the application and
+a plain language summary at any registration desk or by phone.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

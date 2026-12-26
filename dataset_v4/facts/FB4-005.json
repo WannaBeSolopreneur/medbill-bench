@@ -1,0 +1,560 @@
+{
+ "case_id": "FB4-005",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "surgeon_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anneliese Drummond",
+   "printed": "Anneliese Drummond",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "RS-20877",
+   "printed": "RS-20877",
+   "document": "surgeon_bill",
+   "line": 4
+  },
+  {
+   "name": "surgeon_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 720238,
+   "printed": "December 11, 1972",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "1972-12-11"
+  },
+  {
+   "name": "surgeon_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739940,
+   "printed": "November 20, 2026",
+   "document": "surgeon_bill",
+   "line": 5,
+   "iso": "2026-11-20"
+  },
+  {
+   "name": "surgeon_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "October 14, 2026",
+   "document": "surgeon_bill",
+   "line": 6,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "surgeon_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Harborline Workers Health Plan",
+   "printed": "Harborline Workers Health Plan",
+   "document": "surgeon_bill",
+   "line": 6
+  },
+  {
+   "name": "surgeon_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "surgeon_bill",
+   "line": 8,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "surgeon_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder scope, tendon repair",
+   "printed": "Shoulder scope, tendon repair",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6200000,
+   "printed": "6,200.00",
+   "document": "surgeon_bill",
+   "line": 8
+  },
+  {
+   "name": "surgeon_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6200000,
+   "printed": "$6,200.00",
+   "document": "surgeon_bill",
+   "line": 9
+  },
+  {
+   "name": "surgeon_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -2080000,
+   "printed": "-$2,080.00",
+   "document": "surgeon_bill",
+   "line": 10
+  },
+  {
+   "name": "surgeon_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4120000,
+   "printed": "$4,120.00",
+   "document": "surgeon_bill",
+   "line": 11
+  },
+  {
+   "name": "surgeon_bill.due_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739970,
+   "printed": "December 20, 2026",
+   "document": "surgeon_bill",
+   "line": 12,
+   "iso": "2026-12-20"
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anneliese Drummond",
+   "printed": "Anneliese Drummond",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "HWH-370228",
+   "printed": "HWH-370228",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "HL-1014-7702",
+   "printed": "HL-1014-7702",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739929,
+   "printed": "November 9, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-09"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Redgate Shoulder Surgery Group",
+   "printed": "Redgate Shoulder Surgery Group",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "Out of network",
+   "printed": "Out of network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.place_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Pinehallow General Hospital",
+   "printed": "Pinehallow General Hospital",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.place_of_care_network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob.plan_type",
+   "kind": "text",
+   "unit": "text",
+   "value": "Employer plan, self-funded",
+   "printed": "Employer plan, self-funded",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Scheduled surgery",
+   "printed": "Scheduled surgery",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "insurer_eob",
+   "line": 10,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shoulder surgery, surgeon fee",
+   "printed": "Shoulder surgery, surgeon fee",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6200000,
+   "printed": "6,200.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2600000,
+   "printed": "2,600.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2080000,
+   "printed": "2,080.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 520000,
+   "printed": "520.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.your_in_network_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 520000,
+   "printed": "$520.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "consent_form.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anneliese Drummond",
+   "printed": "Anneliese Drummond",
+   "document": "consent_form",
+   "line": 7
+  },
+  {
+   "name": "consent_form.out_of_network_provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Redgate Shoulder Surgery Group",
+   "printed": "Redgate Shoulder Surgery Group",
+   "document": "consent_form",
+   "line": 8
+  },
+  {
+   "name": "consent_form.specialty",
+   "kind": "text",
+   "unit": "text",
+   "value": "Orthopedic surgery",
+   "printed": "Orthopedic surgery",
+   "document": "consent_form",
+   "line": 9
+  },
+  {
+   "name": "consent_form.facility",
+   "kind": "text",
+   "unit": "text",
+   "value": "Pinehallow General Hospital",
+   "printed": "Pinehallow General Hospital",
+   "document": "consent_form",
+   "line": 10
+  },
+  {
+   "name": "consent_form.appointment_made_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739887,
+   "printed": "September 28, 2026",
+   "document": "consent_form",
+   "line": 11,
+   "iso": "2026-09-28"
+  },
+  {
+   "name": "consent_form.date_and_time_of_surgery",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065460770,
+   "printed": "October 14, 2026 at 7:30 AM",
+   "document": "consent_form",
+   "line": 12,
+   "iso": "2026-10-14T07:30"
+  },
+  {
+   "name": "consent_form.good_faith_estimate_of_the_surgeon_charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 6200000,
+   "printed": "$6,200.00",
+   "document": "consent_form",
+   "line": 13
+  },
+  {
+   "name": "consent_form.in_network_surgeons_available_at_this_facility",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "consent_form",
+   "line": 14
+  },
+  {
+   "name": "consent_form.prior_approval_required_by_the_plan",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": false,
+   "printed": "No",
+   "document": "consent_form",
+   "line": 15
+  },
+  {
+   "name": "consent_form.notice_received_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065452280,
+   "printed": "October 8, 2026 at 10:00 AM",
+   "document": "consent_form",
+   "line": 19,
+   "iso": "2026-10-08T10:00"
+  },
+  {
+   "name": "consent_form.signed_by_patient",
+   "kind": "time",
+   "unit": "minute_number",
+   "value": 1065459855,
+   "printed": "October 13, 2026 at 4:15 PM",
+   "document": "consent_form",
+   "line": 20,
+   "iso": "2026-10-13T16:15"
+  },
+  {
+   "name": "consent_form.signature",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anneliese Drummond",
+   "printed": "Anneliese Drummond",
+   "document": "consent_form",
+   "line": 21
+  },
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anneliese Drummond",
+   "printed": "Anneliese Drummond",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "PG-815540",
+   "printed": "PG-815540",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "October 14, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739932,
+   "printed": "November 12, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-12"
+  },
+  {
+   "name": "hospital_bill.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Harborline Workers Health Plan",
+   "printed": "Harborline Workers Health Plan",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739903,
+   "printed": "10/14/2026",
+   "document": "hospital_bill",
+   "line": 8,
+   "iso": "2026-10-14"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "29827",
+   "printed": "29827",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Operating room and recovery, shoulder scope",
+   "printed": "Operating room and recovery, shoulder scope",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 14800000,
+   "printed": "14,800.00",
+   "document": "hospital_bill",
+   "line": 8
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 14800000,
+   "printed": "$14,800.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.reduction_to_plan_price",
+   "kind": "money",
+   "unit": "mills",
+   "value": -7300000,
+   "printed": "-$7,300.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -6000000,
+   "printed": "-$6,000.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.patient_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -1500000,
+   "printed": "-$1,500.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill",
+   "line": 13
+  }
+ ]
+}

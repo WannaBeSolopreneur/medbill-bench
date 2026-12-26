@@ -1,0 +1,20 @@
+{
+ "case_id": "FB4-010",
+ "pair": "V08",
+ "variant": "clean",
+ "documents": [
+  "hospital_bill",
+  "assistance_application",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 600.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "2026 poverty guideline for three people, $27,320",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  }
+ ]
+}

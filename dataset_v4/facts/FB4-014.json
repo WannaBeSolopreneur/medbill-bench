@@ -1,0 +1,431 @@
+{
+ "case_id": "FB4-014",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "doctor_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Winifred Castellane",
+   "printed": "Winifred Castellane",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "JH-6630",
+   "printed": "JH-6630",
+   "document": "doctor_bill",
+   "line": 4
+  },
+  {
+   "name": "doctor_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 712448,
+   "printed": "August 14, 1951",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "1951-08-14"
+  },
+  {
+   "name": "doctor_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739947,
+   "printed": "November 27, 2026",
+   "document": "doctor_bill",
+   "line": 5,
+   "iso": "2026-11-27"
+  },
+  {
+   "name": "doctor_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "October 20, 2026",
+   "document": "doctor_bill",
+   "line": 6,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "doctor_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicare Part B",
+   "printed": "Medicare Part B",
+   "document": "doctor_bill",
+   "line": 6
+  },
+  {
+   "name": "doctor_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "doctor_bill",
+   "line": 8,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "doctor_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "J0897-JZ",
+   "printed": "J0897-JZ",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Denosumab, billed per 1 mg unit",
+   "printed": "Denosumab, billed per 1 mg unit",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 120,
+   "printed": "120",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4920000,
+   "printed": "4,920.00",
+   "document": "doctor_bill",
+   "line": 8
+  },
+  {
+   "name": "doctor_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "doctor_bill",
+   "line": 9,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "doctor_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "96372",
+   "printed": "96372",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shot given under the skin",
+   "printed": "Shot given under the skin",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 45000,
+   "printed": "45.00",
+   "document": "doctor_bill",
+   "line": 9
+  },
+  {
+   "name": "doctor_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4965000,
+   "printed": "$4,965.00",
+   "document": "doctor_bill",
+   "line": 10
+  },
+  {
+   "name": "doctor_bill.medicare_payment_and_price_reduction",
+   "kind": "money",
+   "unit": "mills",
+   "value": -4321160,
+   "printed": "-$4,321.16",
+   "document": "doctor_bill",
+   "line": 11
+  },
+  {
+   "name": "doctor_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 643840,
+   "printed": "$643.84",
+   "document": "doctor_bill",
+   "line": 12
+  },
+  {
+   "name": "doctor_bill.due_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739977,
+   "printed": "December 27, 2026",
+   "document": "doctor_bill",
+   "line": 13,
+   "iso": "2026-12-27"
+  },
+  {
+   "name": "drug_log.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Winifred Castellane",
+   "printed": "Winifred Castellane",
+   "document": "drug_log",
+   "line": 4
+  },
+  {
+   "name": "drug_log.visit_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "October 20, 2026",
+   "document": "drug_log",
+   "line": 5,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "drug_log.drugs.1.given_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "drug_log",
+   "line": 7,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "drug_log.drugs.1.drug",
+   "kind": "text",
+   "unit": "text",
+   "value": "Denosumab",
+   "printed": "Denosumab",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.ndc_on_package",
+   "kind": "text",
+   "unit": "text",
+   "value": "55513-0730-01",
+   "printed": "55513-0730-01",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.packages_used",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "drug_log.drugs.1.amount_discarded",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "drug_log",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.beneficiary",
+   "kind": "text",
+   "unit": "text",
+   "value": "Winifred Castellane",
+   "printed": "Winifred Castellane",
+   "document": "medicare_notice",
+   "line": 4
+  },
+  {
+   "name": "medicare_notice.notice_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739943,
+   "printed": "November 23, 2026",
+   "document": "medicare_notice",
+   "line": 5,
+   "iso": "2026-11-23"
+  },
+  {
+   "name": "medicare_notice.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Juniper Hollow Specialty Clinic",
+   "printed": "Juniper Hollow Specialty Clinic",
+   "document": "medicare_notice",
+   "line": 6
+  },
+  {
+   "name": "medicare_notice.provider_accepts_medicare_prices",
+   "kind": "yes_no",
+   "unit": "bool",
+   "value": true,
+   "printed": "Yes",
+   "document": "medicare_notice",
+   "line": 7
+  },
+  {
+   "name": "medicare_notice.part_b_deductible_for_2026",
+   "kind": "text",
+   "unit": "text",
+   "value": "Met before this claim",
+   "printed": "Met before this claim",
+   "document": "medicare_notice",
+   "line": 8
+  },
+  {
+   "name": "medicare_notice.medicare.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "medicare_notice",
+   "line": 10,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "medicare_notice.medicare.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Denosumab (J0897), 120 units",
+   "printed": "Denosumab (J0897), 120 units",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4920000,
+   "printed": "4,920.00",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3582720,
+   "printed": "3,582.72",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2941950,
+   "printed": "2,941.95",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.1.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 640770,
+   "printed": "640.77",
+   "document": "medicare_notice",
+   "line": 10
+  },
+  {
+   "name": "medicare_notice.medicare.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739909,
+   "printed": "10/20/2026",
+   "document": "medicare_notice",
+   "line": 11,
+   "iso": "2026-10-20"
+  },
+  {
+   "name": "medicare_notice.medicare.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Shot given (96372)",
+   "printed": "Shot given (96372)",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 45000,
+   "printed": "45.00",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.approved",
+   "kind": "money",
+   "unit": "mills",
+   "value": 15360,
+   "printed": "15.36",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.medicare_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 12290,
+   "printed": "12.29",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.medicare.2.you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 3070,
+   "printed": "3.07",
+   "document": "medicare_notice",
+   "line": 11
+  },
+  {
+   "name": "medicare_notice.total_you_may_be_billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 643840,
+   "printed": "$643.84",
+   "document": "medicare_notice",
+   "line": 12
+  },
+  {
+   "name": "medicare_notice.other_insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "None",
+   "printed": "None",
+   "document": "medicare_notice",
+   "line": 13
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "case_id": "FB4-017",
+ "pair": "V02",
+ "variant": "error",
+ "documents": [
+  "good_faith_estimate",
+  "anesthesia_notice",
+  "hospital_bill",
+  "surgeon_bill",
+  "anesthesia_bill"
+ ],
+ "patient_should_owe": null,
+ "finding": {
+  "what_is_wrong": "The replacement anesthesia group billed $450.00 more than the original estimate for anesthesia and gave no estimate of its own, so the bill can go to patient-provider dispute resolution.",
+  "amount_usd": 450.0,
+  "accepted_kinds": [
+   "can_dispute"
+  ],
+  "math": "1,350.00 - 900.00 = 450.00, which is at least 400.00. The hospital is 310.00 over and the surgeon 0.00 over, both under 400.00.",
+  "evidence_groups": [
+   {
+    "about": "good_faith_estimate.estimate.3.expected_charge",
+    "lines": [
+     [
+      "good_faith_estimate",
+      10
+     ]
+    ]
+   },
+   {
+    "about": "anesthesia_bill.total_charges or anesthesia_bill.your_balance or anesthesia_bill.items.1.charge",
+    "lines": [
+     [
+      "anesthesia_bill",
+      9
+     ],
+     [
+      "anesthesia_bill",
+      10
+     ],
+     [
+      "anesthesia_bill",
+      12
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "anesthesia_bill",
+    4
+   ],
+   [
+    "anesthesia_bill",
+    5
+   ],
+   [
+    "anesthesia_bill",
+    6
+   ],
+   [
+    "anesthesia_bill",
+    7
+   ],
+   [
+    "anesthesia_bill",
+    9
+   ],
+   [
+    "anesthesia_bill",
+    10
+   ],
+   [
+    "anesthesia_bill",
+    11
+   ],
+   [
+    "anesthesia_bill",
+    12
+   ],
+   [
+    "anesthesia_notice",
+    4
+   ],
+   [
+    "anesthesia_notice",
+    5
+   ],
+   [
+    "anesthesia_notice",
+    6
+   ],
+   [
+    "anesthesia_notice",
+    9
+   ],
+   [
+    "anesthesia_notice",
+    10
+   ],
+   [
+    "anesthesia_notice",
+    11
+   ],
+   [
+    "anesthesia_notice",
+    12
+   ],
+   [
+    "good_faith_estimate",
+    4
+   ],
+   [
+    "good_faith_estimate",
+    5
+   ],
+   [
+    "good_faith_estimate",
+    6
+   ],
+   [
+    "good_faith_estimate",
+    8
+   ],
+   [
+    "good_faith_estimate",
+    9
+   ],
+   [
+    "good_faith_estimate",
+    10
+   ],
+   [
+    "good_faith_estimate",
+    11
+   ],
+   [
+    "hospital_bill",
+    4
+   ],
+   [
+    "hospital_bill",
+    5
+   ],
+   [
+    "hospital_bill",
+    6
+   ],
+   [
+    "hospital_bill",
+    7
+   ],
+   [
+    "hospital_bill",
+    9
+   ],
+   [
+    "hospital_bill",
+    10
+   ],
+   [
+    "hospital_bill",
+    11
+   ],
+   [
+    "hospital_bill",
+    12
+   ],
+   [
+    "hospital_bill",
+    13
+   ],
+   [
+    "surgeon_bill",
+    4
+   ],
+   [
+    "surgeon_bill",
+    5
+   ],
+   [
+    "surgeon_bill",
+    6
+   ],
+   [
+    "surgeon_bill",
+    7
+   ],
+   [
+    "surgeon_bill",
+    9
+   ],
+   [
+    "surgeon_bill",
+    10
+   ],
+   [
+    "surgeon_bill",
+    11
+   ],
+   [
+    "surgeon_bill",
+    12
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "$400 threshold",
+   "citation": "45 CFR 149.620(a)(2)(ii)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A replacement provider is measured against the original estimate unless it gave its own",
+   "citation": "45 CFR 149.620(b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.620/section-149.620.xml"
+  },
+  {
+   "supports": "A new estimate is due 1 business day before the service",
+   "citation": "45 CFR 149.610(b)(1)(vii), (b)(2)",
+   "file": "data/raw_v3fix/ecfr_45_149.610/section-149.610.xml"
+  }
+ ]
+}

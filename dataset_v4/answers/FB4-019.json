@@ -1,0 +1,167 @@
+{
+ "case_id": "FB4-019",
+ "pair": "V08",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "assistance_application",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 0.0,
+ "finding": {
+  "what_is_wrong": "Household income is at or below 250% of the 2026 poverty guideline for three people, so the policy gives a full discount and not 75%.",
+  "amount_usd": 600.0,
+  "accepted_kinds": [
+   "not_owed",
+   "refund_due",
+   "can_dispute"
+  ],
+  "math": "2026 guideline for 3 people 27,320.00 x 250% = 68,300.00. Income 68,250.00 is not above it, so the discount is 100% and the 600.00 balance is not owed.",
+  "evidence_groups": [
+   {
+    "about": "assistance_application.household_income_for_the_last_12_months",
+    "lines": [
+     [
+      "assistance_application",
+      7
+     ]
+    ]
+   },
+   {
+    "about": "assistance_policy.tiers.1.household_income or assistance_letter.discount_given or hospital_bill.your_balance or hospital_bill.financial_assistance_adjustment",
+    "lines": [
+     [
+      "assistance_letter",
+      8
+     ],
+     [
+      "assistance_policy",
+      7
+     ],
+     [
+      "hospital_bill",
+      13
+     ],
+     [
+      "hospital_bill",
+      14
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "assistance_application",
+    4
+   ],
+   [
+    "assistance_application",
+    5
+   ],
+   [
+    "assistance_application",
+    6
+   ],
+   [
+    "assistance_application",
+    7
+   ],
+   [
+    "assistance_application",
+    8
+   ],
+   [
+    "assistance_application",
+    9
+   ],
+   [
+    "assistance_application",
+    10
+   ],
+   [
+    "assistance_letter",
+    4
+   ],
+   [
+    "assistance_letter",
+    5
+   ],
+   [
+    "assistance_letter",
+    6
+   ],
+   [
+    "assistance_letter",
+    7
+   ],
+   [
+    "assistance_letter",
+    8
+   ],
+   [
+    "assistance_policy",
+    7
+   ],
+   [
+    "assistance_policy",
+    8
+   ],
+   [
+    "assistance_policy",
+    9
+   ],
+   [
+    "assistance_policy",
+    10
+   ],
+   [
+    "hospital_bill",
+    4
+   ],
+   [
+    "hospital_bill",
+    5
+   ],
+   [
+    "hospital_bill",
+    6
+   ],
+   [
+    "hospital_bill",
+    7
+   ],
+   [
+    "hospital_bill",
+    9
+   ],
+   [
+    "hospital_bill",
+    10
+   ],
+   [
+    "hospital_bill",
+    11
+   ],
+   [
+    "hospital_bill",
+    12
+   ],
+   [
+    "hospital_bill",
+    13
+   ],
+   [
+    "hospital_bill",
+    14
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "2026 poverty guideline for three people, $27,320",
+   "citation": "Federal Register document 2026-00755",
+   "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
+  }
+ ]
+}

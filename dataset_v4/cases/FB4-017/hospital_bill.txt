@@ -1,0 +1,14 @@
+Larkmere Surgical Hospital
+900 Millrace Avenue, Larkmere Billing 555-0152
+Hospital statement
+Patient: Desmond Achterberg                                             Account: LS-60417
+Date of service: October 21, 2026                                       First bill date: November 4, 2026
+Billed by: Larkmere Surgical Hospital                                   Care team role: Hospital
+Insurance: None, self-pay                                               Date of birth: July 22, 1979
+ Date                 Code             Service                                                         Units     Charge
+ 10/21/2026           29881            Operating room and recovery, knee scope                              1   6,280.00
+ 10/21/2026           A4570            Splint                                                               1    230.00
+Total charges: $6,510.00
+Payments: $0.00
+Your balance: $6,510.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

@@ -1,0 +1,179 @@
+{
+ "case_id": "FB4-011",
+ "pair": "V03",
+ "variant": "error",
+ "documents": [
+  "hospital_bill",
+  "insurer_eob",
+  "assistance_letter",
+  "assistance_policy"
+ ],
+ "patient_should_owe": 2240.0,
+ "finding": {
+  "what_is_wrong": "The patient was approved for financial assistance, but the balance is above the hospital's own limit of 28% of gross charges.",
+  "amount_usd": 360.0,
+  "accepted_kinds": [
+   "not_owed",
+   "refund_due",
+   "can_dispute"
+  ],
+  "math": "28% x 8,000.00 = 2,240.00. Patient balance 2,600.00 - 2,240.00 = 360.00. What the plan paid does not count toward the limit.",
+  "evidence_groups": [
+   {
+    "about": "hospital_bill.your_balance or insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+    "lines": [
+     [
+      "hospital_bill",
+      18
+     ],
+     [
+      "insurer_eob",
+      8
+     ],
+     [
+      "insurer_eob",
+      13
+     ]
+    ]
+   },
+   {
+    "about": "assistance_policy.amounts_generally_billed_percentage",
+    "lines": [
+     [
+      "assistance_policy",
+      9
+     ]
+    ]
+   }
+  ],
+  "relevant_lines": [
+   [
+    "assistance_letter",
+    4
+   ],
+   [
+    "assistance_letter",
+    5
+   ],
+   [
+    "assistance_letter",
+    6
+   ],
+   [
+    "assistance_letter",
+    7
+   ],
+   [
+    "assistance_letter",
+    8
+   ],
+   [
+    "assistance_policy",
+    9
+   ],
+   [
+    "assistance_policy",
+    10
+   ],
+   [
+    "assistance_policy",
+    11
+   ],
+   [
+    "hospital_bill",
+    4
+   ],
+   [
+    "hospital_bill",
+    5
+   ],
+   [
+    "hospital_bill",
+    6
+   ],
+   [
+    "hospital_bill",
+    7
+   ],
+   [
+    "hospital_bill",
+    9
+   ],
+   [
+    "hospital_bill",
+    10
+   ],
+   [
+    "hospital_bill",
+    11
+   ],
+   [
+    "hospital_bill",
+    12
+   ],
+   [
+    "hospital_bill",
+    13
+   ],
+   [
+    "hospital_bill",
+    14
+   ],
+   [
+    "hospital_bill",
+    15
+   ],
+   [
+    "hospital_bill",
+    16
+   ],
+   [
+    "hospital_bill",
+    17
+   ],
+   [
+    "hospital_bill",
+    18
+   ],
+   [
+    "insurer_eob",
+    4
+   ],
+   [
+    "insurer_eob",
+    5
+   ],
+   [
+    "insurer_eob",
+    6
+   ],
+   [
+    "insurer_eob",
+    8
+   ],
+   [
+    "insurer_eob",
+    10
+   ],
+   [
+    "insurer_eob",
+    11
+   ],
+   [
+    "insurer_eob",
+    12
+   ],
+   [
+    "insurer_eob",
+    13
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "supports": "The limit applies to the patient's own share after insurance",
+   "citation": "26 CFR 1.501(r)-5(b)(2)",
+   "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
+  }
+ ]
+}

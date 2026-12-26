@@ -1,0 +1,33 @@
+{
+ "case_id": "FB4-017",
+ "title": "Self-pay knee procedure",
+ "today": "2026-12-03",
+ "patient_note": "I do not have insurance. I had a knee procedure in October and got three bills. I also kept the estimate and a letter from before the procedure.",
+ "documents": [
+  {
+   "id": "good_faith_estimate",
+   "title": "Good faith estimate for scheduled care",
+   "from": "Larkmere Surgical Hospital"
+  },
+  {
+   "id": "anesthesia_notice",
+   "title": "Change to your care team",
+   "from": "Larkmere Surgical Hospital"
+  },
+  {
+   "id": "hospital_bill",
+   "title": "Hospital statement",
+   "from": "Larkmere Surgical Hospital"
+  },
+  {
+   "id": "surgeon_bill",
+   "title": "Surgeon statement",
+   "from": "Larkmere Bone and Joint Clinic"
+  },
+  {
+   "id": "anesthesia_bill",
+   "title": "Anesthesia statement",
+   "from": "Tamarack Anesthesia Associates"
+  }
+ ]
+}

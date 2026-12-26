@@ -1,0 +1,15 @@
+Thistledown Memorial Hospital
+88 Priory Road, Thistledown Billing 555-0141
+Hospital statement after assistance
+Patient: Cormac Adeyemi-Wells                                           Account: TM-109322
+Date of birth: June 5, 1986                                             Statement date: December 1, 2026
+Date of care: October 13, 2026                                          Insurance: None, self-pay
+Hospital ownership: Nonprofit, tax-exempt                               Due date: December 31, 2026
+ Date                 Code             Service                                                        Units     Charge
+ 10/13/2026           99284            Emergency visit, higher level                                       1   1,420.00
+ 10/13/2026           73610            X-ray of the ankle, full set                                        1    380.00
+ 10/13/2026           29515            Short leg splint put on                                             1    600.00
+Total charges: $2,400.00
+Financial assistance adjustment: -$1,800.00
+Your balance: $600.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

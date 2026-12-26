@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-003",
+ "findings": [
+  {
+   "what_is_wrong": "The one package used holds 60 units of the drug, but 120 units were billed.",
+   "evidence": [
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    }
+   ],
+   "amount_usd": 320.38,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 323.46,
+ "questions": []
+}

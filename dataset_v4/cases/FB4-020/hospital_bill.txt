@@ -1,0 +1,19 @@
+Saint Brannoc Community Hospital
+31 Abbey Hill, Brannoc Billing 555-0161
+Hospital statement
+Patient: Imogen Vasquez-Hale                                            Account: SB-448120
+Date of birth: January 17, 1991                                         Statement date: November 30, 2026
+Date of care: October 9, 2026                                           Insurance: Tri-County Mutual Health
+Hospital ownership: Nonprofit, tax-exempt                               Due date: December 30, 2026
+ Date                 Code             Service                                                         Units       Charge
+ 10/09/2026           99285            Emergency visit, highest level                                         1   2,100.00
+ 10/09/2026           74177            CT of belly and pelvis with dye                                        1   2,900.00
+ 10/09/2026           80053            Blood chemistry group of 14 tests                                      1    300.00
+ 10/09/2026           G0378            Observation bed, by the hour                                      20       2,000.00
+ 10/09/2026           -                Medicines given during the stay                                        1    700.00
+Total charges: $8,000.00
+Reduction to plan price: -$3,900.00
+Plan payment: -$2,400.00
+Financial assistance adjustment: $0.00
+Your balance: $1,700.00
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

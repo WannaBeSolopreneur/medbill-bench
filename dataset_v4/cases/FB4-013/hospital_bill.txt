@@ -1,0 +1,17 @@
+Harrow Point Medical Center
+200 Ferry Street, Harrow Point Billing 555-0111
+Emergency department statement
+Patient: Marisol Teague                                                 Account: HP-220918
+Date of birth: March 9, 1984                                            Statement date: October 22, 2026
+Date of care: October 5, 2026                                           Insurance: Clearwell Shared Health Plan
+ Date                 Code             Service                                                         Units       Charge
+ 10/05/2026           99284            Emergency visit, higher level                                       1      1,690.00
+ 10/05/2026           80053            Blood chemistry group of 14 tests                                   1       230.00
+ 10/05/2026           96374            Medicine pushed into a vein, first drug                             1       320.00
+ 10/05/2026           36415            Blood draw                                                          1        40.00
+Total charges: $2,280.00
+Reduction to plan price: -$1,640.00
+Plan payment: $0.00
+Your balance: $640.00
+Please pay the balance within 30 days. Payment plans are available on request.
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

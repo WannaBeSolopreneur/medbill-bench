@@ -1,0 +1,13 @@
+Marlowe Bay Hospital
+500 Harbor Terrace, Marlowe Bay Billing 555-0135
+Outpatient statement
+Patient: Bartholomew Ingersoll                                          Account: MB-O-41177
+Date of birth: February 26, 1948                                        Statement date: November 24, 2026
+Date of care: October 10, 2026                                          Insurance: Medicare Parts A and B
+ Date                 Code             Service                                                         Units     Charge
+ 10/10/2026           74177            CT of belly and pelvis with dye                                      1   2,480.00
+Total charges: $2,480.00
+Medicare payment and price reduction: -$2,408.71
+Your balance: $71.29
+Due date: December 24, 2026
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

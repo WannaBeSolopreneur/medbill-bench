@@ -1,0 +1,24 @@
+{
+ "case_id": "FB4-008",
+ "findings": [
+  {
+   "what_is_wrong": "The hospital combined two bills and reported them to credit agencies 94 days after the first bill for the newer visit. It must wait 120 days from that bill.",
+   "evidence": [
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "",
+   "next_step": ""
+  }
+ ],
+ "patient_should_owe": 1820.0,
+ "questions": []
+}

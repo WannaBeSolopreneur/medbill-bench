@@ -1,0 +1,12 @@
+Medicare Summary Notice
+Part B (medical insurance) Fictional sample notice 555-0100
+Your outpatient claims for Part B
+Beneficiary: Bartholomew Ingersoll
+Notice date: November 20, 2026
+Facility: Marlowe Bay Hospital
+Part B deductible for 2026: Met before this claim
+ Date             Service                                               Billed        Approved    Medicare share   You may be billed
+ 10/11/2026       CT of belly and pelvis (74177)                     2,480.00            356.43          285.14               71.29
+Total you may be billed: $71.29
+Other insurance: None
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

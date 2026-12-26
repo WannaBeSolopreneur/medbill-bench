@@ -1,0 +1,578 @@
+{
+ "case_id": "FB4-020",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "hospital_bill.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Imogen Vasquez-Hale",
+   "printed": "Imogen Vasquez-Hale",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "SB-448120",
+   "printed": "SB-448120",
+   "document": "hospital_bill",
+   "line": 4
+  },
+  {
+   "name": "hospital_bill.date_of_birth",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 726849,
+   "printed": "January 17, 1991",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "1991-01-17"
+  },
+  {
+   "name": "hospital_bill.statement_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739950,
+   "printed": "November 30, 2026",
+   "document": "hospital_bill",
+   "line": 5,
+   "iso": "2026-11-30"
+  },
+  {
+   "name": "hospital_bill.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "October 9, 2026",
+   "document": "hospital_bill",
+   "line": 6,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.insurance",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tri-County Mutual Health",
+   "printed": "Tri-County Mutual Health",
+   "document": "hospital_bill",
+   "line": 6
+  },
+  {
+   "name": "hospital_bill.hospital_ownership",
+   "kind": "text",
+   "unit": "text",
+   "value": "Nonprofit, tax-exempt",
+   "printed": "Nonprofit, tax-exempt",
+   "document": "hospital_bill",
+   "line": 7
+  },
+  {
+   "name": "hospital_bill.due_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739980,
+   "printed": "December 30, 2026",
+   "document": "hospital_bill",
+   "line": 7,
+   "iso": "2026-12-30"
+  },
+  {
+   "name": "hospital_bill.items.1.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "hospital_bill",
+   "line": 9,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.items.1.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "99285",
+   "printed": "99285",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency visit, highest level",
+   "printed": "Emergency visit, highest level",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.1.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2100000,
+   "printed": "2,100.00",
+   "document": "hospital_bill",
+   "line": 9
+  },
+  {
+   "name": "hospital_bill.items.2.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "hospital_bill",
+   "line": 10,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.items.2.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "74177",
+   "printed": "74177",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "CT of belly and pelvis with dye",
+   "printed": "CT of belly and pelvis with dye",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.2.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2900000,
+   "printed": "2,900.00",
+   "document": "hospital_bill",
+   "line": 10
+  },
+  {
+   "name": "hospital_bill.items.3.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "hospital_bill",
+   "line": 11,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.items.3.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "80053",
+   "printed": "80053",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Blood chemistry group of 14 tests",
+   "printed": "Blood chemistry group of 14 tests",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.3.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 300000,
+   "printed": "300.00",
+   "document": "hospital_bill",
+   "line": 11
+  },
+  {
+   "name": "hospital_bill.items.4.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "hospital_bill",
+   "line": 12,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.items.4.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "G0378",
+   "printed": "G0378",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Observation bed, by the hour",
+   "printed": "Observation bed, by the hour",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 20,
+   "printed": "20",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.4.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2000000,
+   "printed": "2,000.00",
+   "document": "hospital_bill",
+   "line": 12
+  },
+  {
+   "name": "hospital_bill.items.5.date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "hospital_bill",
+   "line": 13,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "hospital_bill.items.5.code",
+   "kind": "text",
+   "unit": "text",
+   "value": "-",
+   "printed": "-",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Medicines given during the stay",
+   "printed": "Medicines given during the stay",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.units",
+   "kind": "count",
+   "unit": "whole",
+   "value": 1,
+   "printed": "1",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.items.5.charge",
+   "kind": "money",
+   "unit": "mills",
+   "value": 700000,
+   "printed": "700.00",
+   "document": "hospital_bill",
+   "line": 13
+  },
+  {
+   "name": "hospital_bill.total_charges",
+   "kind": "money",
+   "unit": "mills",
+   "value": 8000000,
+   "printed": "$8,000.00",
+   "document": "hospital_bill",
+   "line": 14
+  },
+  {
+   "name": "hospital_bill.reduction_to_plan_price",
+   "kind": "money",
+   "unit": "mills",
+   "value": -3900000,
+   "printed": "-$3,900.00",
+   "document": "hospital_bill",
+   "line": 15
+  },
+  {
+   "name": "hospital_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -2400000,
+   "printed": "-$2,400.00",
+   "document": "hospital_bill",
+   "line": 16
+  },
+  {
+   "name": "hospital_bill.financial_assistance_adjustment",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "hospital_bill",
+   "line": 17
+  },
+  {
+   "name": "hospital_bill.your_balance",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1700000,
+   "printed": "$1,700.00",
+   "document": "hospital_bill",
+   "line": 18
+  },
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Imogen Vasquez-Hale",
+   "printed": "Imogen Vasquez-Hale",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "TCM-882014",
+   "printed": "TCM-882014",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "7710-20261009",
+   "printed": "7710-20261009",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739923,
+   "printed": "November 3, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-11-03"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Saint Brannoc Community Hospital",
+   "printed": "Saint Brannoc Community Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "10/09/2026",
+   "document": "insurer_eob",
+   "line": 8,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emergency and observation care",
+   "printed": "Emergency and observation care",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 8000000,
+   "printed": "8,000.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 4100000,
+   "printed": "4,100.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 2400000,
+   "printed": "2,400.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1700000,
+   "printed": "1,700.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1100000,
+   "printed": "$1,100.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.applied_to_deductible",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1100000,
+   "printed": "$1,100.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 600000,
+   "printed": "$600.00",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1700000,
+   "printed": "$1,700.00",
+   "document": "insurer_eob",
+   "line": 13
+  },
+  {
+   "name": "assistance_letter.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Imogen Vasquez-Hale",
+   "printed": "Imogen Vasquez-Hale",
+   "document": "assistance_letter",
+   "line": 4
+  },
+  {
+   "name": "assistance_letter.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "SB-448120",
+   "printed": "SB-448120",
+   "document": "assistance_letter",
+   "line": 5
+  },
+  {
+   "name": "assistance_letter.letter_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739938,
+   "printed": "November 18, 2026",
+   "document": "assistance_letter",
+   "line": 6,
+   "iso": "2026-11-18"
+  },
+  {
+   "name": "assistance_letter.decision",
+   "kind": "text",
+   "unit": "text",
+   "value": "Approved",
+   "printed": "Approved",
+   "document": "assistance_letter",
+   "line": 7
+  },
+  {
+   "name": "assistance_letter.care_covered_by_this_decision",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739898,
+   "printed": "October 9, 2026",
+   "document": "assistance_letter",
+   "line": 8,
+   "iso": "2026-10-09"
+  },
+  {
+   "name": "assistance_policy.amounts_generally_billed_percentage",
+   "kind": "percent",
+   "unit": "thousandths_of_percent",
+   "value": 28000,
+   "printed": "28% of gross charges",
+   "document": "assistance_policy",
+   "line": 9
+  },
+  {
+   "name": "assistance_policy.percentage_in_effect",
+   "kind": "text",
+   "unit": "text",
+   "value": "July 1, 2026 to June 30, 2027",
+   "printed": "July 1, 2026 to June 30, 2027",
+   "document": "assistance_policy",
+   "line": 10
+  },
+  {
+   "name": "assistance_policy.policy_approved_by_the_board",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739756,
+   "printed": "May 20, 2026",
+   "document": "assistance_policy",
+   "line": 11,
+   "iso": "2026-05-20"
+  }
+ ]
+}

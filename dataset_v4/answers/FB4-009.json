@@ -1,0 +1,30 @@
+{
+ "case_id": "FB4-009",
+ "pair": "V05",
+ "variant": "clean",
+ "documents": [
+  "imaging_bill",
+  "insurer_eob",
+  "plan_summary",
+  "imaging_order"
+ ],
+ "patient_should_owe": 212.0,
+ "finding": null,
+ "sources": [
+  {
+   "supports": "No cost sharing for listed preventive care; out-of-network care is exempt when the network has a provider",
+   "citation": "45 CFR 147.130(a)(1), (a)(3)(i)-(ii)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/ecfr_45_147.130.xml"
+  },
+  {
+   "supports": "Screening at least every two years, starting between 40 and 50",
+   "citation": "HRSA women's preventive services guidelines",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/hrsa_womens_preventive_services_guidelines.html"
+  },
+  {
+   "supports": "Breast cancer screening every two years, ages 40 to 74, grade B",
+   "citation": "USPSTF A and B list (April 2024)",
+   "file": "data/raw/knowledge_packs/02_aca_preventive/uspstf_a_and_b_recommendations.csv"
+  }
+ ]
+}

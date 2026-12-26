@@ -1,0 +1,23 @@
+{
+ "case_id": "FB4-014",
+ "title": "Clinic drug visit under Medicare",
+ "today": "2026-12-04",
+ "patient_note": "I have Medicare and no other insurance. I got a shot at the clinic in October. I asked the clinic for its record of what they gave me.",
+ "documents": [
+  {
+   "id": "doctor_bill",
+   "title": "Clinic statement",
+   "from": "Juniper Hollow Specialty Clinic"
+  },
+  {
+   "id": "drug_log",
+   "title": "Record of medicine given",
+   "from": "Juniper Hollow Specialty Clinic"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your claims for Part B",
+   "from": "Medicare Summary Notice"
+  }
+ ]
+}

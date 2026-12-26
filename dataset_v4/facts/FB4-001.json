@@ -1,0 +1,541 @@
+{
+ "case_id": "FB4-001",
+ "format": "fairbill-v4-facts-1",
+ "facts": [
+  {
+   "name": "insurer_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tobias Lindqvist-Moore",
+   "printed": "Tobias Lindqvist-Moore",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MTH-660931",
+   "printed": "MTH-660931",
+   "document": "insurer_eob",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "MT-88120-1",
+   "printed": "MT-88120-1",
+   "document": "insurer_eob",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739910,
+   "printed": "October 21, 2026",
+   "document": "insurer_eob",
+   "line": 5,
+   "iso": "2026-10-21"
+  },
+  {
+   "name": "insurer_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Copperfield Day Surgery Hospital",
+   "printed": "Copperfield Day Surgery Hospital",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "10/08/2026",
+   "document": "insurer_eob",
+   "line": 8,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "insurer_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient hernia repair",
+   "printed": "Outpatient hernia repair",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1900000,
+   "printed": "1,900.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1200000,
+   "printed": "1,200.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 720000,
+   "printed": "720.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 480000,
+   "printed": "480.00",
+   "document": "insurer_eob",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 300000,
+   "printed": "$300.00",
+   "document": "insurer_eob",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 180000,
+   "printed": "$180.00",
+   "document": "insurer_eob",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 480000,
+   "printed": "$480.00",
+   "document": "insurer_eob",
+   "line": 12
+  },
+  {
+   "name": "payment_receipt.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tobias Lindqvist-Moore",
+   "printed": "Tobias Lindqvist-Moore",
+   "document": "payment_receipt",
+   "line": 4
+  },
+  {
+   "name": "payment_receipt.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CD-71926",
+   "printed": "CD-71926",
+   "document": "payment_receipt",
+   "line": 5
+  },
+  {
+   "name": "payment_receipt.payment_date",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "October 30, 2026",
+   "document": "payment_receipt",
+   "line": 6,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "payment_receipt.amount_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 480000,
+   "printed": "$480.00",
+   "document": "payment_receipt",
+   "line": 7
+  },
+  {
+   "name": "payment_receipt.method",
+   "kind": "text",
+   "unit": "text",
+   "value": "Credit card",
+   "printed": "Credit card",
+   "document": "payment_receipt",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tobias Lindqvist-Moore",
+   "printed": "Tobias Lindqvist-Moore",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MTH-660931",
+   "printed": "MTH-660931",
+   "document": "insurer_eob_2",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_2.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "MT-88120-2",
+   "printed": "MT-88120-2",
+   "document": "insurer_eob_2",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_2.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739939,
+   "printed": "November 19, 2026",
+   "document": "insurer_eob_2",
+   "line": 5,
+   "iso": "2026-11-19"
+  },
+  {
+   "name": "insurer_eob_2.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Copperfield Day Surgery Hospital",
+   "printed": "Copperfield Day Surgery Hospital",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_2",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_2.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "10/08/2026",
+   "document": "insurer_eob_2",
+   "line": 8,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "insurer_eob_2.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Outpatient hernia repair",
+   "printed": "Outpatient hernia repair",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1900000,
+   "printed": "1,900.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1200000,
+   "printed": "1,200.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 895000,
+   "printed": "895.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 305000,
+   "printed": "305.00",
+   "document": "insurer_eob_2",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_2.deductible_left_before_this_claim",
+   "kind": "money",
+   "unit": "mills",
+   "value": 81250,
+   "printed": "$81.25",
+   "document": "insurer_eob_2",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_2.coinsurance_at_20",
+   "kind": "money",
+   "unit": "mills",
+   "value": 223750,
+   "printed": "$223.75",
+   "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob_2.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 305000,
+   "printed": "$305.00",
+   "document": "insurer_eob_2",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tobias Lindqvist-Moore",
+   "printed": "Tobias Lindqvist-Moore",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.account",
+   "kind": "text",
+   "unit": "text",
+   "value": "CD-71926",
+   "printed": "CD-71926",
+   "document": "account_ledger",
+   "line": 4
+  },
+  {
+   "name": "account_ledger.date_of_care",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "October 8, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "account_ledger.printed_on",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739971,
+   "printed": "December 21, 2026",
+   "document": "account_ledger",
+   "line": 5,
+   "iso": "2026-12-21"
+  },
+  {
+   "name": "account_ledger.ledger.1.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739897,
+   "printed": "10/08/2026",
+   "document": "account_ledger",
+   "line": 7,
+   "iso": "2026-10-08"
+  },
+  {
+   "name": "account_ledger.ledger.1.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Total charges, outpatient hernia repair 49505",
+   "printed": "Total charges, outpatient hernia repair 49505",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.1.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1900000,
+   "printed": "1,900.00",
+   "document": "account_ledger",
+   "line": 7
+  },
+  {
+   "name": "account_ledger.ledger.2.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739913,
+   "printed": "10/24/2026",
+   "document": "account_ledger",
+   "line": 8,
+   "iso": "2026-10-24"
+  },
+  {
+   "name": "account_ledger.ledger.2.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reduction to plan price",
+   "printed": "Reduction to plan price",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.2.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -700000,
+   "printed": "-700.00",
+   "document": "account_ledger",
+   "line": 8
+  },
+  {
+   "name": "account_ledger.ledger.3.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739913,
+   "printed": "10/24/2026",
+   "document": "account_ledger",
+   "line": 9,
+   "iso": "2026-10-24"
+  },
+  {
+   "name": "account_ledger.ledger.3.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Plan payment, claim MT-88120-1",
+   "printed": "Plan payment, claim MT-88120-1",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.3.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -720000,
+   "printed": "-720.00",
+   "document": "account_ledger",
+   "line": 9
+  },
+  {
+   "name": "account_ledger.ledger.4.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739919,
+   "printed": "10/30/2026",
+   "document": "account_ledger",
+   "line": 10,
+   "iso": "2026-10-30"
+  },
+  {
+   "name": "account_ledger.ledger.4.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Patient payment, credit card",
+   "printed": "Patient payment, credit card",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.4.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -480000,
+   "printed": "-480.00",
+   "document": "account_ledger",
+   "line": 10
+  },
+  {
+   "name": "account_ledger.ledger.5.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739944,
+   "printed": "11/24/2026",
+   "document": "account_ledger",
+   "line": 11,
+   "iso": "2026-11-24"
+  },
+  {
+   "name": "account_ledger.ledger.5.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Additional plan payment, claim MT-88120-2",
+   "printed": "Additional plan payment, claim MT-88120-2",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.5.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": -175000,
+   "printed": "-175.00",
+   "document": "account_ledger",
+   "line": 11
+  },
+  {
+   "name": "account_ledger.ledger.6.posted",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739954,
+   "printed": "12/04/2026",
+   "document": "account_ledger",
+   "line": 12,
+   "iso": "2026-12-04"
+  },
+  {
+   "name": "account_ledger.ledger.6.entry",
+   "kind": "text",
+   "unit": "text",
+   "value": "Refund to patient, check 20418",
+   "printed": "Refund to patient, check 20418",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.ledger.6.amount",
+   "kind": "money",
+   "unit": "mills",
+   "value": 175000,
+   "printed": "175.00",
+   "document": "account_ledger",
+   "line": 12
+  },
+  {
+   "name": "account_ledger.amount_due_from_patient",
+   "kind": "money",
+   "unit": "mills",
+   "value": 0,
+   "printed": "$0.00",
+   "document": "account_ledger",
+   "line": 13
+  }
+ ]
+}

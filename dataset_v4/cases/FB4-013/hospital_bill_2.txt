@@ -1,0 +1,14 @@
+Alder Falls Imaging Hospital
+75 Quarry Road, Alder Falls Billing 555-0122
+Outpatient statement
+Patient: Marisol Teague                                                 Account: AF-73550
+Date of birth: March 9, 1984                                            Statement date: December 1, 2026
+Date of care: November 10, 2026                                         Insurance: Clearwell Shared Health Plan
+ Date                 Code             Service                                                         Units       Charge
+ 11/10/2026           72148            MRI of the lower back, no dye                                       1      2,150.00
+Total charges: $2,150.00
+Reduction to plan price: -$1,250.00
+Plan payment: $0.00
+Your balance: $900.00
+Due date: December 31, 2026
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

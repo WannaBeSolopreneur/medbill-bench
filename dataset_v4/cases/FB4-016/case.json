@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-016",
+ "title": "Scan and hospital stay under Medicare",
+ "today": "2026-12-04",
+ "patient_note": "I have Medicare and no other insurance. I had a scan at the hospital and was admitted there a few days later. I got two bills and two notices.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Outpatient statement",
+   "from": "Marlowe Bay Hospital"
+  },
+  {
+   "id": "hospital_bill_2",
+   "title": "Inpatient statement",
+   "from": "Marlowe Bay Hospital"
+  },
+  {
+   "id": "medicare_notice",
+   "title": "Your outpatient claims for Part B",
+   "from": "Medicare Summary Notice"
+  },
+  {
+   "id": "medicare_notice_2",
+   "title": "Your inpatient claims for Part A",
+   "from": "Medicare Summary Notice"
+  }
+ ]
+}

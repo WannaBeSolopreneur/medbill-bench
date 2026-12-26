@@ -1,0 +1,28 @@
+{
+ "case_id": "FB4-019",
+ "title": "Emergency visit with financial assistance",
+ "today": "2026-12-07",
+ "patient_note": "I applied for help with my hospital bill and they approved a discount. This is the new bill.",
+ "documents": [
+  {
+   "id": "hospital_bill",
+   "title": "Hospital statement after assistance",
+   "from": "Thistledown Memorial Hospital"
+  },
+  {
+   "id": "assistance_application",
+   "title": "Financial assistance application",
+   "from": "Thistledown Memorial Hospital"
+  },
+  {
+   "id": "assistance_letter",
+   "title": "Financial assistance decision",
+   "from": "Thistledown Memorial Hospital"
+  },
+  {
+   "id": "assistance_policy",
+   "title": "Financial assistance policy, section 2",
+   "from": "Thistledown Memorial Hospital"
+  }
+ ]
+}
