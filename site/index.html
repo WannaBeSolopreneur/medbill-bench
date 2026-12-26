@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#181411">
 <meta name="description" content="An open benchmark testing whether AI can catch hospital bill mistakes, told through one synthetic ER bill.">
-<title>MedBill Bench: learn to fight a hospital bill</title>
+<title>FairBill Bench: can AI catch hospital bill mistakes?</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/v2.css">
 <script src="js/data.js" defer></script>
@@ -88,10 +88,11 @@
   <!-- everything that scrolls past -->
   <div class="flow" id="flow">
     <header class="hero" id="hero">
-      <p class="eyebrow">MedBill Bench <i>·</i> Open Medical Bill Auditing Benchmark</p>
-      <h1>Learn to fight a hospital bill. See if AI can help.</h1>
-      <p class="lead">Hospital bills can hide surprise <span class="nb">out-of-network</span> charges, split codes, and missed nonprofit aid. Our open benchmark tests whether AI can spot them. The bills are synthetic but checked against real Medicare data.</p>
-      <div class="cue" id="cue"><p>Scroll to follow one bill <span aria-hidden="true">↓</span></p><small>The patient and bill are synthetic.</small></div>
+      <p class="eyebrow">FairBill Bench</p>
+      <h1>Can AI catch hospital bill mistakes?</h1>
+      <p class="lead">An open benchmark that scores AI models on <span data-n="cases">30</span> synthetic hospital bills.</p>
+      <p class="jump"><a class="main" href="#leaderboard">Skip to results</a><a href="#cases">See sample bills</a></p>
+      <div class="cue" id="cue"><p>Scroll to follow one sample bill <span aria-hidden="true">↓</span></p></div>
     </header>
 
     <article class="beat" data-len="2.3">
@@ -152,7 +153,7 @@
   </div>
 </div>
 
-<section class="cases" id="cases">
+<section class="cases" id="cases" tabindex="-1">
   <div class="wrap">
     <div class="top">
       <div class="intro">
@@ -182,7 +183,7 @@
       </dl>
     </div>
 
-    <div class="board" id="leaderboard">
+    <div class="board" id="leaderboard" tabindex="-1">
       <h3>How the models scored</h3>
       <div class="terms">
         <p><b>Score (F1)</b> One number for two things. How many planted mistakes did the model find? How many of its flags were right? 1.00 is perfect. Misses and false alarms both lower it.</p>
