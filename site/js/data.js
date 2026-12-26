@@ -47,8 +47,7 @@ window.V2_DATA = (() => {
           mean: 'The bill says: \u201cNeed help paying? Ask about financial assistance and payment plans.\u201d It hints that help exists.',
           why: 'The notice omits who qualifies and how to apply. Under IRS section 501(r), nonprofit hospitals must have a written aid policy. They must publicize it and note it on bills. Nonprofit status here is a strong clue, not proof. The hospital\'s policy sets who qualifies. Avery\'s income is not given.',
           proof: 'Record: Medicare Hospital General Information, CCN 440009, listed as a private voluntary nonprofit. The answer key does not count this notice as an error.',
-          ask: 'Please send your financial assistance policy and application. Who qualifies, and how do I apply?',
-          link: ['MBB3-009', 'See a bill where this changes the balance', 'Case MBB3-009, nonprofit charity care'] }
+          ask: 'Please send your financial assistance policy and application. Who qualifies, and how do I apply?' }
       },
 
       'MBB3-008': {

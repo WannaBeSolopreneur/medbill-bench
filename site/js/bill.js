@@ -106,6 +106,7 @@ window.V2Bill = (() => {
 /* four bills behind a four-row index */
 (() => {
   const root = document.getElementById('cases'), { cases } = window.V2_DATA;
+  if (!root) return;
   const ids = ['MBB3-008', 'MBB3-012', 'MBB3-005', 'MBB3-009'];
   root.querySelector('.tabs').innerHTML = ids.map((id, i) => `<button type="button" role="tab" id="tab-${id}" aria-controls="panel-${id}" data-tab="${id}" aria-selected="${!i}" tabindex="${i ? -1 : 0}"><b>${cases[id].tab[0]}</b><span>${cases[id].tab[1]}</span></button>`).join('');
   root.querySelector('.panels').innerHTML = ids.map((id, i) => {

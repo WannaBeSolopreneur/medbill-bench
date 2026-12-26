@@ -76,7 +76,7 @@
         </div>
       </section>
 
-      <section class="fan" id="fan" aria-label="Four more sample bills">
+      <section class="fan" id="fan" aria-label="Four more sample bills in the benchmark">
         <div class="hand"></div>
         <p class="next"><a href="#leaderboard">See how the models scored</a><button type="button" data-doc="script" aria-haspopup="dialog">How to dispute a bill</button></p>
       </section>
@@ -90,7 +90,7 @@
     <header class="hero" id="hero">
       <h1>FairBill Bench tests whether AI can catch hospital bill mistakes</h1>
       <p class="lead">An open benchmark of <span data-n="cases">30</span> synthetic hospital bills with <span data-n="planted">31</span> planted mistakes</p>
-      <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#cases">Sample bills</a></p>
+      <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#benchmark">Run it yourself</a></p>
       <p class="cue" id="cue">Scroll to follow one sample bill</p>
     </header>
 
@@ -154,44 +154,45 @@
       <div class="card">
         <p class="dots" aria-hidden="true"></p>
         <h2>That is why I am releasing these synthetic bills to find out.</h2>
-        <p class="sr">Step 8 of 8. Four more sample bills cover unbundling, extreme markup, a unit limit, and nonprofit charity care. Choose one to open it below.</p>
+        <p class="sr">Step 8 of 8. Four more sample bills cover unbundling, extreme markup, a unit limit, and nonprofit charity care.</p>
       </div>
     </article>
   </div>
 </div>
 
-<section class="cases" id="cases" tabindex="-1" aria-labelledby="casesTitle">
+<section class="bench" id="benchmark" tabindex="-1" aria-labelledby="benchTitle">
   <div class="wrap">
-    <h2 id="casesTitle">Four more sample bills</h2>
-    <p class="big">Choose a bill, then select any row to see what it means and what to ask. All bills are synthetic and checked against real Medicare tables.</p>
-    <div class="browse">
-      <div class="tabs" role="tablist" aria-orientation="vertical" aria-label="Choose a sample bill"></div>
-      <div class="panels"></div>
-    </div>
-  </div>
-</section>
-
-<section class="bench" id="benchmark" aria-labelledby="benchTitle">
-  <div class="wrap">
-    <h2 id="benchTitle">How the benchmark works</h2>
+    <h2 id="benchTitle">Run the benchmark yourself</h2>
     <p class="big">Avery's bill is one of <span data-n="cases">30</span> synthetic cases in version 3. Together they hide <span data-n="planted">31</span> planted mistakes of <span data-n="types">11</span> kinds. Of the <span data-n="cases">30</span>, <span data-n="clean">8</span> are clean bills that test for false alarms.</p>
+    <div class="agent">
+      <div class="agent-head">
+        <p id="promptLabel">Copy this prompt and give it to a coding agent such as Claude Code, Cursor, or Codex.</p>
+        <button type="button" class="copy" id="copyPrompt">Copy prompt</button>
+      </div>
+      <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and read README.md.
+
+Set up the project with Python 3.10 or newer. Before running any model, verify the grader on the answer key.
+
+Then run the version 3 benchmark from memory on the model I choose. From memory means the model sees only the patient's documents and the instructions, with no Medicare lookup tools. Read the OpenRouter key from the OPENROUTERKEY environment variable.
+
+If that model already has saved predictions in results/v3/predictions, move those files aside before running it again. Otherwise the runner reuses the saved predictions.
+
+When the run finishes, report how many of the 31 planted mistakes the model found and how many false alarms it raised.</pre>
+      <p class="copied" id="copyStatus" role="status" aria-live="polite"></p>
+    </div>
     <dl class="method">
       <div><dt>Medicare prices</dt><dd>The 2027 Physician Fee Schedule for doctors and October 2026 outpatient rates (OPPS) for hospitals. Both show what Medicare pays.</dd></div>
       <div><dt>Bundling and unit limits</dt><dd>Medicare's NCCI rules list <span data-n="ptp">4,513,791</span> code pairs that usually should not be billed together. Daily unit limits flag a claim for review.</dd></div>
       <div><dt>Hospital records</dt><dd>Medicare's list of <span data-n="hospitals">5,435</span> hospitals, <span data-n="nonprofit">2,952</span> of them nonprofit. Nonprofit status is a strong clue that a financial aid policy applies.</dd></div>
       <div><dt>No Surprises Act</dt><dd>Federal rules that limit surprise <span class="nb">out-of-network</span> bills. They also protect uninsured patients who were given an estimate.</dd></div>
     </dl>
+    <p class="repo"><a href="https://github.com/WannaBeSolopreneur/medbill-bench#reproduce">Full instructions on GitHub</a></p>
 
     <div class="board" id="leaderboard" tabindex="-1" role="group" aria-labelledby="boardTitle">
       <h2 id="boardTitle">How the models scored</h2>
-      <p class="big">Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. With tables, the model could look up prices, code rules, and hospital records. From memory, it saw only the bill and the patient's note.</p>
+      <p class="big">Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. Every model worked from memory, using only the patient's documents and instructions, with no Medicare lookup tools.</p>
       <div class="chart" id="rows"></div>
-      <div class="full">
-        <h3>Full results</h3>
-        <p>The score (F1) combines how many planted mistakes the model found and how many of its flags were right. 1.00 is perfect. Misses and false alarms both lower it.</p>
-        <div class="scroll" id="table"></div>
-      </div>
-      <p class="finding">Large cloud models scored perfectly with the tables. Small models are not there yet. Ministral 3B missed the mistake on Avery's bill and scored <span data-n="ministral">0.28</span> across <span data-n="cases">30</span> cases. A rules script with no AI scored <span data-n="script">0.91</span>. That suggests a design: code checks the rules, and a small model reads and explains the bill.</p>
+      <p class="finding">Large cloud models found 26 to 30 of 31 planted mistakes, with 3 or 4 false alarms. Small open models found 6 to 18, with 57 to 81 false alarms. A plain rules script with no AI found 26 of 31, with 0 false alarms.</p>
     </div>
   </div>
 </section>
