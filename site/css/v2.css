@@ -35,10 +35,10 @@ h3 { font-size: 20px; line-height: 28px; }
 .txt:hover { text-decoration-thickness: 2px; }
 
 /* one sourced fact above the story. It scrolls away with the page */
-.bar { padding: 10px var(--edge); color: var(--on-dark-2); background: var(--stage); border-bottom: 1px solid var(--dark-rule); font-size: 14px; line-height: 20px; }
-.bar a { color: var(--on-dark); white-space: nowrap; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.bar { padding: 10px var(--edge); color: var(--ink-2); background: var(--page); border-bottom: 1px solid var(--rule); font-size: 14px; line-height: 20px; }
+.bar a { color: var(--ink); white-space: nowrap; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .bar a:hover { text-decoration-thickness: 2px; }
-.bar a:focus-visible { outline-color: var(--on-dark); }
+.bar a:focus-visible { outline-color: var(--ink); }
 
 /* stage */
 .show { display: grid; grid-template: auto / minmax(0, 1fr); color: var(--on-dark); background: var(--stage); }
