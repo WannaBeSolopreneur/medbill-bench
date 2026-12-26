@@ -55,9 +55,8 @@
   /* last beat: four small bills, dealt from one stack */
   const fan = $('fan');
   fan.querySelector('.hand').innerHTML = ['MBB3-008', 'MBB3-012', 'MBB3-005', 'MBB3-009'].map((id) => { const c = D.cases[id];
-    return `<button type="button" class="mini" data-goto="${id}"><i>Synthetic sample bill</i><b>${c.tab[0]}</b><span>${c.tab[1]}</span><em><span>Balance</span>${money(c.balance.amt)}</em></button>`; }).join('');
+    return `<div class="mini"><i>Synthetic sample bill</i><b>${c.tab[0]}</b><span>${c.tab[1]}</span><em><span>Balance</span>${money(c.balance.amt)}</em></div>`; }).join('');
   const minis = [...fan.querySelectorAll('.mini')];
-  fan.addEventListener('click', (e) => { const b = e.target.closest('[data-goto]'); if (b) V2Bill.goTo(b.dataset.goto); });
   const ticks = [...$('visit').querySelectorAll('.got .tick')];
 
   /* one line per beat: the headings of the beats, repeated on the strip above the paper on phones */
