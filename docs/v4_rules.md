@@ -119,4 +119,4 @@ V20 refuses a bill whose lines for the same code have different unit prices, bec
 - **V18's citation is narrow.** The manual wording is about hearing tests. No general rule on one reading per test was found in the saved files.
 - **V20 removes only the extra units.** Medicare first denies every unit on the line until the claim is corrected.
 - **V22 and V10 use national hospital rates** with no local wage adjustment.
-- **V11 to V24 are not proved in Lean yet.** The Lean check covers V01 to V10 on the 20 pilot cases. V09 for drugs other than J0897 is checked in Python only.
+- **Lean proves all 24 rules on all 150 cases.** See the Lean check in [`v4_pilot.md`](v4_pilot.md).

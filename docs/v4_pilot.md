@@ -32,7 +32,7 @@ Case numbers are shuffled so the order does not reveal the pairs.
 | `dataset_v4/answers/FB4-xxx.json` | Finding, amount, accepted evidence lines, math, sources | No |
 | `dataset_v4/pairs.json` | Which cases are twins and which facts differ | No |
 | `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test, Lean export and check | |
-| `lean/` | The ten pilot rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` is generated and holds the facts and answers | No |
+| `lean/` | All 24 rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` and `FairBill/Cases/` are generated and hold the facts and answers of the 100 public cases | No |
 
 Line numbers count the printed lines of the text file, starting at 1. Blank lines are left out.
 
@@ -74,35 +74,44 @@ Facts are read from the finished text files, never from the generator, so the Le
 
 ## Lean check
 
-**Answer key arithmetic and rule logic machine-checked.** The ten pilot rules, V01 to V10, are written a second time in Lean 4, and Lean's kernel checks their results against the answer key.
+**Answer key arithmetic and rule logic machine-checked.** All 24 rules, V01 to V24, are written a second time in Lean 4, and Lean's kernel checks their results against the answer key of all 150 cases. The full v4 set is described in [`v4_dataset.md`](v4_dataset.md).
 
 ```bash
-python -m medbill_bench.v4.lean_check    # rebuilds and checks everything, about 25 seconds
-python -m medbill_bench.v4.lean_export   # rewrites lean/FairBill/Cases.lean after a dataset change
+python -m medbill_bench.v4.lean_check            # the 100 public cases
+python -m medbill_bench.v4.lean_check --private  # the 50 held-out cases
+python -m medbill_bench.v4.lean_export           # rewrites the generated public Lean files after a dataset change
 ```
 
-It needs [elan](https://github.com/leanprover/elan), which installs the version in `lean/lean-toolchain`. There are no other Lean packages.
+It needs [elan](https://github.com/leanprover/elan), which installs the version in `lean/lean-toolchain`. There are no other Lean packages. `--private` writes the held-out cases to `lean/FairBillPrivate.lean` and `lean/FairBillPrivate/`, which git ignores because they hold the answers, and prints no amounts.
 
-For each of the 10 pairs, the proofs show that:
+For each case, the proof shows that all 24 rules run and that the settled result equals the answer key: each finding with its place, amount, kind and other accepted amounts, the absorbed problems, the balances and the totals. A clean case also has a proof that nothing is wrong. A missing fact counts as an error, not as "no finding".
 
-- **Error case:** all ten rules run. Only the pair's own rule returns a finding, with exactly the key's amount and kind.
-- **Clean twin:** all ten rules run and none returns a finding. A missing fact counts as an error, not as "no finding".
-- **Twins:** both have the same fact names, and the values that differ are exactly the ones declared in `pairs.json`.
-- **Swap:** changing only the deciding facts removes the finding from the error case and creates it in the clean twin.
+For each twin pair, four proofs show that the two cases give opposite results, that the values that differ are exactly the ones declared in `pairs.json`, and that changing only the deciding facts removes the finding from the error case and creates it in the clean twin.
 
-General proofs cover all amounts. Rounding gives a whole cent within half a cent of the exact value, and the excess over a cap is zero exactly when the balance is at or below the cap. Other proofs match the exported day numbers to their dates and the rule numbers to `sources.py`.
+General proofs cover all amounts. Rounding gives a whole cent within half a cent of the exact value, and the excess over a cap is zero exactly when the balance is at or below the cap. Other proofs match the exported day numbers to their dates, and the rule numbers and word lists to the Python rules. The CMS values the Lean rules look up are copied from `data/v4_reference.json` into `FairBill/ReferenceData.lean`.
 
-The command fails if the generated file is out of date, on any build warning, on an unfinished proof, or on any axiom beyond Lean's standard three (`propext`, `Classical.choice`, `Quot.sound`).
+| | Public | Held out |
+|---|---|---|
+| Cases proved | 100 of 100 | 50 of 50 |
+| Twin pairs proved | 20 of 20 | 10 of 10 |
+| Theorems | 260 (23 written by hand, 237 generated) | 135 (14 written by hand, 121 generated) |
+| Lean lines written by hand | 1,534 | 1,494 |
+| Lean lines generated | 12,276 | 6,978 |
+| `sorry`, `admit`, `axiom`, `native_decide` | 0 | 0 |
+| Axioms in use | `propext`, `Classical.choice`, `Quot.sound` | `propext`, `Classical.choice`, `Quot.sound` |
+| Files replayed by `leanchecker` | 42 | 26 |
+
+The held-out run leaves out the public case files and the proofs that are only about the public set, so its handwritten counts are smaller. Both runs also read the 21 lines of `Audit.lean`, which lists axioms and proves nothing. `leanchecker` replays one file at a time, because replaying many files at once runs out of memory on a 16 GB machine.
+
+The command fails if a generated file is out of date, on any build warning, on an unfinished proof, or on any axiom beyond Lean's standard three (`propext`, `Classical.choice`, `Quot.sound`).
 
 **What it does not check:**
 
 - That the facts were read correctly from the documents.
 - That the reading of the law is right. If the same mistake is in the Python rule and the Lean rule, Lean will prove the wrong answer.
 - The accepted evidence lines, the wording of a finding, or `patient_should_owe`.
-- Rules V11 to V24, which exist only in Python so far.
-- The cases after FB4-020, and V09 for drugs other than J0897.
 
-A change to a pilot rule has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
+A change to a rule has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
 
 ## Sources
 

@@ -1,6 +1,6 @@
-import FairBill.Rules
+import FairBill.Twins
 /-!
-# Proofs for all amounts and all dates
+# Proofs for all amounts, all dates and all cases
 -/
 namespace FairBill
 
@@ -39,6 +39,75 @@ theorem excess_restores_cap (balance cap : Int) (h : cap ≤ balance) : balance 
 /-- A charge at or below its limit never gives a finding. -/
 theorem no_finding_iff (balance cap : Int) (k : Kind) : owedBack (excess balance cap) k = none ↔ balance ≤ cap := by
   unfold owedBack excess; split <;> simp <;> omega
+
+/-! ## The ledger, for all bills -/
+
+theorem sum_minus_absent (doc : String) (m : Int) (bs : List Bill) (h : doc ∉ bs.map (·.doc)) :
+    (bs.map (Bill.minus doc m)) = bs := by
+  induction bs with
+  | nil => rfl
+  | cons b bs ih =>
+    simp only [List.map_cons, List.mem_cons, not_or] at h ⊢
+    rw [ih h.2, Bill.minus, ite_eq_right (Ne.symm h.1)]
+
+/-- Taking an amount off one bill lowers the sum of what is left on all bills by exactly that amount. -/
+theorem sum_minus (doc : String) (m : Int) (bs : List Bill) (once : (bs.map (·.doc)).Nodup) (h : doc ∈ bs.map (·.doc)) :
+    ((bs.map (Bill.minus doc m)).map (·.left)).sum = (bs.map (·.left)).sum - m := by
+  induction bs with
+  | nil => simp at h
+  | cons b bs ih =>
+    simp only [List.map_cons, List.nodup_cons, List.sum_cons, List.mem_cons] at once h ⊢
+    by_cases e : b.doc = doc
+    · rw [sum_minus_absent doc m bs (e ▸ once.1), Bill.minus, ite_eq_left e]
+      show b.left - m + _ = _
+      omega
+    · rw [ih once.2 (h.resolve_left (Ne.symm e)), Bill.minus, ite_eq_right e]
+      omega
+
+theorem total_addTaken (t : Taken) (ts : List Taken) : total (addTaken t ts) = total ts + t.mills := by
+  cases ts with
+  | nil => simp [addTaken, total]
+  | cons u ts =>
+    by_cases h : u.place = t.place <;> simp [addTaken, total, h] <;> omega
+
+/-- Whatever a finding takes comes off the bills once: findings plus what is left is the same before and after. -/
+theorem take_adds_up (st after : Ledger) (p : Place) (mills : Int) (kind : Kind) (once : st.docs.Nodup)
+    (h : st.take p mills kind = .ok after) :
+    total after.found + (after.bills.map (·.left)).sum = total st.found + (st.bills.map (·.left)).sum := by
+  unfold Ledger.take Ledger.bill at h
+  cases e : st.bills.find? (·.doc = p.doc) with
+  | none => rw [e] at h; exact nomatch h
+  | some b =>
+    rw [e] at h
+    simp only [bind, Except.bind, pure, Except.pure] at h
+    have found := List.find?_some e
+    have listed : p.doc ∈ st.bills.map (·.doc) :=
+      List.mem_map.mpr ⟨b, List.mem_of_find?_eq_some e, by simpa using found⟩
+    split at h
+    · cases h; rfl
+    · cases h
+      simp only [total_addTaken, sum_minus p.doc _ st.bills once listed]
+      omega
+
+/-- A case that is proved against a key with no findings has nothing wrong: no rule fires, alone or after the others, and
+nothing comes off any bill. -/
+theorem Proved.clean {f : Facts} {key : Answer} (h : Proved f key) (none_in_key : key.isClean = true) : NothingWrong f := by
+  obtain ⟨s, settled, agrees⟩ := h
+  suffices g : s.findings = [] ∧ s.absorbed = [] ∧ s.addsUp = true by
+    refine ⟨s, settled, g.1, g.2.1, ?_⟩
+    have sums := g.2.2
+    simpa [Settlement.addsUp, Settlement.sumOf, g.1] using sums
+  cases key with
+  | full k =>
+    simp only [Settlement.agrees, Bool.and_eq_true] at agrees
+    simp only [Answer.isClean, Bool.and_eq_true, List.isEmpty_iff] at none_in_key
+    rw [none_in_key.1, none_in_key.2] at agrees
+    exact ⟨(List.isPerm_iff.mp agrees.1.1.1.1.1.1).eq_nil, (List.isPerm_iff.mp agrees.1.1.1.1.2).eq_nil, agrees.2⟩
+  | pilot k =>
+    simp only [Settlement.agrees, Bool.and_eq_true] at agrees
+    have empty : k.finding = none := by simpa [Answer.isClean] using none_in_key
+    have nothing : s.findings = [] := by simpa [empty] using agrees.1.1.1.1
+    exact ⟨nothing, by simpa using agrees.1.1.2, agrees.2⟩
 
 /-! ## Calendar -/
 

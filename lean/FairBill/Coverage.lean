@@ -1,31 +1,37 @@
 import FairBill.Cases
+import FairBill.SourceData
 /-!
-# The exported data is complete and matches its sources
+# The rules use the same numbers and words as the Python rules, and the public set is complete
 -/
 namespace FairBill
-open Cases
-
-/-! ## Calendar -/
-
-/-- Every exported day number is the day number of its printed date, and converts back to it. -/
-theorem dates_agree : ∀ d ∈ dates, dayNumber d.2 = d.1 ∧ civil d.1 = d.2 := by decide +kernel
-
-theorem times_agree : ∀ t ∈ times, dayNumber t.2.1 * 1440 + t.2.2 = t.1 ∧ 0 ≤ t.2.2 ∧ t.2.2 < 1440 := by decide +kernel
 
 /-- The holiday rules here and in `holidays.py` give the same days for 2026 and 2027. -/
-theorem holidays_match_sources : (federalHolidays 2026 ++ federalHolidays 2027) = sourceHolidays.map dayNumber := by decide +kernel
-
-/-! ## Coverage and constants -/
+theorem holidays_match_sources :
+    (federalHolidays 2026 ++ federalHolidays 2027) = SourceData.holidays.map dayNumber := by decide +kernel
 
 theorem all_rules_listed (r : RuleId) : r ∈ RuleId.all := by cases r <;> decide
-theorem one_pair_per_rule : pairs.map (·.rule) = RuleId.all := by decide +kernel
-theorem every_case_in_one_pair : (pairs.flatMap fun p => [p.errorId, p.cleanId]).isPerm caseIds = true ∧ caseIds.length = 20 := by
-  decide +kernel
-theorem fact_names_unique : ∀ p ∈ pairs, p.error.keys.Nodup ∧ p.clean.keys.Nodup := by decide +kernel
-theorem keys_name_their_rule : ∀ p ∈ pairs, p.errorKey.map (·.rule) = some p.rule ∧ (p.cleanKey.map (·.rule)) = none := by
-  decide +kernel
-theorem constants_match_sources : Sources.table = sourceNumbers ∧ Sources.unitsPerPackage = sourcePackages
-    ∧ Sources.screeningCodes = sourceScreeningCodes
-    ∧ (Sources.nonprofitOwnership, Sources.taxExempt, Sources.pilotNonprofit) = sourceOwnership := by decide +kernel
+
+/-- Every rule runs exactly once. -/
+theorem order_has_every_rule : (order.map (·.1)).isPerm RuleId.all = true := by decide +kernel
+
+/-- The rules run in the order of `rules.py`. -/
+theorem order_matches_python : order.map (·.1.name) = SourceData.ruleOrder := by decide +kernel
+
+theorem numbers_match_sources : Sources.table = SourceData.numbers ∧ Sources.screeningCodes = SourceData.screeningCodes
+    ∧ (Sources.nonprofitOwnership, Sources.taxExempt, Sources.pilotNonprofit) = SourceData.ownership := by decide +kernel
+
+theorem words_match_python : distinctMods.isPerm SourceData.distinctWords ∧ anatomicMods.isPerm SourceData.anatomicWords
+    ∧ otherBypassMods.isPerm SourceData.otherBypassWords ∧ repeatMods.isPerm SourceData.repeatWords
+    ∧ visitCodes.isPerm SourceData.visitWords ∧ recoveryReasons.isPerm SourceData.recoveryWords
+    ∧ otherReasons.isPerm SourceData.otherWords := by decide +kernel
+
+theorem places_match_python : facilityPlaces.isPerm SourceData.facilityPlaces ∧ officePlaces.isPerm SourceData.officePlaces
+    ∧ namedPlaces.isPerm SourceData.namedPlaces ∧ regions.isPerm SourceData.regions := by decide +kernel
+
+/-- V08 and V24 use the same guideline for a household of three. -/
+theorem guideline_for_three : Reference.povertyGuideline 3 "48_states_dc" = .ok Sources.povertyGuidelineThree := by decide +kernel
+
+/-- Every rule is broken in at least one public case. -/
+theorem every_rule_has_a_case : ∀ r ∈ RuleId.all, (Cases.cases.any fun e => e.key.rules.contains r) = true := by decide +kernel
 
 end FairBill

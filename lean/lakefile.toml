@@ -5,3 +5,8 @@ defaultTargets = ["FairBill"]
 [[lean_lib]]
 name = "FairBill"
 leanOptions = { warningAsError = true, autoImplicit = false }
+
+# The held-out cases. Built only by `python -m medbill_bench.v4.lean_check --private`. Its files are in .gitignore.
+[[lean_lib]]
+name = "FairBillPrivate"
+leanOptions = { warningAsError = true, autoImplicit = false }

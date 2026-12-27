@@ -60,3 +60,7 @@ lean/.lake/
 
 # Held-out v4 cases: documents, facts, answers and the seed they are drawn from. Never commit this folder.
 dataset_v4_private/
+
+# Lean proofs of the held-out v4 cases. They hold the answers. Never commit them.
+lean/FairBillPrivate/
+lean/FairBillPrivate.lean

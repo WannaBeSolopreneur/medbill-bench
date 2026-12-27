@@ -1,7 +1,7 @@
 /-!
 # Rule numbers and their sources
 
-Each value is also recorded, with its source file, in `medbill_bench/v4/sources.py`.
+Each value is also recorded, with its source file, in `medbill_bench/v4/sources.py`. CMS rates are in `ReferenceData.lean`.
 `Coverage.lean` proves that the two lists agree.
 -/
 namespace FairBill.Sources
@@ -23,20 +23,21 @@ def screeningMaxAge : Int := 74
 /-- 45 CFR 149.420(c)(1)(iii)(A): hours of notice before the service. -/
 def consentHours : Int := 72
 
-/-- Federal Register document 2026-00755: 2026 poverty guideline for three people, $27,320, in mills. -/
+/-- Federal Register document 2026-00755: 2026 poverty guideline for three people, $27,320, in mills. V08 reads it here,
+V24 reads every household size from `ReferenceData.lean`. -/
 def povertyGuidelineThree : Int := 27320000
-
-/-- CMS NDC to HCPCS crosswalk: J0897 billing units in one package. -/
-def unitsPerPackage : List (String × Int) := [("55513-0710-01", 60), ("55513-0730-01", 120)]
-
-/-- CMS October 2026 Part B payment limit for J0897, $29.856 per unit, in mills. -/
-def j0897Limit : Int := 29856
-
-/-- CMS October 2026 Part B coinsurance for J0897, 17.885%, in thousandths of one percent. -/
-def j0897Coinsurance : Int := 17885
 
 /-- Medicare Claims Processing Manual, chapter 3, section 40.3.B: days before admission. -/
 def paymentWindowDays : Int := 3
+
+/-- Medicare Claims Processing Manual, chapter 12, section 40.1.E: days after major surgery that are in the package. -/
+def globalDays : Int := 90
+
+/-- 26 CFR 1.501(r)-1(b)(3): days from the first bill in which an application for charity care counts. -/
+def applicationDays : Int := 240
+
+/-- A self-pay price this many times the Medicare rate can be disputed. This benchmark's own line, not a law. -/
+def markupTimes : Int := 5
 
 /-- `hospital_ownership` values flagged nonprofit in the CMS Hospital General Information table. -/
 def nonprofitOwnership : List String :=
@@ -49,7 +50,7 @@ def table : List (String × Int) := [
   ("GFE_DISPUTE_MILLS", disputeThreshold), ("CREDIT_WAIT_DAYS", creditWaitDays),
   ("CREDIT_NOTICE_DAYS", creditNoticeDays), ("SCREENING_AGES.min", screeningMinAge),
   ("SCREENING_AGES.max", screeningMaxAge), ("CONSENT_HOURS", consentHours),
-  ("FPL_2026_THREE", povertyGuidelineThree), ("J0897_LIMIT_MILLS", j0897Limit),
-  ("J0897_COINS", j0897Coinsurance), ("WINDOW_DAYS", paymentWindowDays)]
+  ("FPL_2026_THREE", povertyGuidelineThree), ("WINDOW_DAYS", paymentWindowDays), ("GLOBAL_DAYS", globalDays),
+  ("APPLICATION_DAYS", applicationDays), ("MARKUP_TIMES", markupTimes)]
 
 end FairBill.Sources

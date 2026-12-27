@@ -1,11 +1,14 @@
 import FairBill.Basic
 import FairBill.Calendar
 import FairBill.Sources
+import FairBill.Reference
+import FairBill.Ledger
 /-!
-# The ten rules
+# Rules V01 to V10
 
 Written from the cited rules, not generated from `rules.py`. Each rule reads only the facts of one case and
 returns a finding, no finding, or the reason it could not be evaluated. No rule sees the answer key.
+`Settle.lean` runs them on the ledger, together with V11 to V24 from `Claims.lean`.
 -/
 namespace FairBill
 
@@ -45,10 +48,10 @@ def deductibleCredit (f : Facts) : Read (Option Finding) := do
 
 /-- V02. A self-pay bill at least $400 above the provider's good faith estimate can be disputed. A replacement
 provider is held to the original estimate unless it gave its own at least 1 business day ahead.
-Business days leave out weekends and federal holidays.
+Business days leave out weekends and federal holidays. Gives each bill over its estimate, with the overrun.
 45 CFR 149.620(a)(2)(ii), 149.620(b)(2), 149.610(b)(1)(vii) and (b)(2), 5 U.S.C. 6103. -/
-def estimateOverrun (f : Facts) : Read (Option Finding) := do
-  unless f.has "good_faith_estimate" "total_expected_charges" do return none
+def estimateOverruns (f : Facts) : Read (List (String × Int)) := do
+  unless f.has "good_faith_estimate" "total_expected_charges" do return []
   let newDay := "good_faith_estimate_from_the_new_group_date_given"
   let newCharge := "good_faith_estimate_from_the_new_group_expected_charge"
   let expected (bill : String) : Read Int := do
@@ -67,8 +70,8 @@ def estimateOverrun (f : Facts) : Read (Option Finding) := do
     f.money (at_ "anesthesia_notice" newCharge)
   let overs ← ["hospital_bill", "surgeon_bill", "anesthesia_bill"].mapM fun bill => do
     let over := (← f.money (at_ bill "total_charges")) - (← expected bill)
-    return if Sources.disputeThreshold ≤ over then over else 0
-  return owedBack overs.sum .canDispute
+    return if Sources.disputeThreshold ≤ over then [(bill, over)] else []
+  return overs.flatten
 
 /-- V03. A patient approved for charity care at a nonprofit hospital owes at most the amounts generally billed,
 measured on the patient's own share. 26 CFR 1.501(r)-5(b)(2). -/
@@ -165,16 +168,22 @@ def charityTier (f : Facts) : Read (Option Finding) := do
   let owed := gross - share gross (← f.percent (tier row "discount_on_your_balance"))
   return owedBack (excess (← f.money (at_ "hospital_bill" "your_balance")) owed) .notOwed
 
+/-- V09. The drug on the first line of the doctor's bill, and the billing units in the packages used. -/
+def drugUnitsGiven (f : Facts) : Read (Reference.Drug × Int) := do
+  let some code := (splitDash (← f.text ⟨"doctor_bill", "items", 1, "code"⟩)).head? | fail "no drug code"
+  let some drug := Reference.drugs.lookup code | fail "no payment limit for this drug"
+  let given ← (f.rows "drug_log" "drugs").mapM fun n => do
+    let some units := drug.packages.lookup (← f.text ⟨"drug_log", "drugs", n, "ndc_on_package"⟩) | fail "unknown package"
+    return units * (← f.count ⟨"drug_log", "drugs", n, "packages_used"⟩)
+  return (drug, given.sum)
+
 /-- V09. Units billed beyond the units in the packages used are not owed: the extra units at the Medicare payment
 limit, times the coinsurance. CMS October 2026 Part B payment limits and NDC crosswalk. -/
 def drugUnits (f : Facts) : Read (Option Finding) := do
-  unless f.has "drug_log" "visit_date" do return none
-  let given ← (f.rows "drug_log" "drugs").mapM fun n => do
-    let ndc ← f.text ⟨"drug_log", "drugs", n, "ndc_on_package"⟩
-    let some units := Sources.unitsPerPackage.lookup ndc | throw (.outOfScope "unknown package")
-    return units * (← f.count ⟨"drug_log", "drugs", n, "packages_used"⟩)
-  let extra := excess (← f.count ⟨"doctor_bill", "items", 1, "units"⟩) given.sum
-  return owedBack (share (extra * Sources.j0897Limit) Sources.j0897Coinsurance) .notOwed
+  unless (f.get? ⟨"drug_log", "drugs", 1, "ndc_on_package"⟩).isSome do return none
+  let (drug, given) ← drugUnitsGiven f
+  let extra := excess (← f.count ⟨"doctor_bill", "items", 1, "units"⟩) given
+  return owedBack (share (extra * drug.limit) drug.coinsurance) .notOwed
 
 /-- V10. Outpatient tests in the 3 days before an admission belong to the inpatient stay when the admitting hospital, or
 an entity it wholly owns or operates, gave them.
@@ -189,21 +198,5 @@ def paymentWindow (f : Facts) : Read (Option Finding) := do
   let deductible ← f.text (at_ "medicare_notice_2" "part_a_deductible_for_this_benefit_period")
   unless (← f.yesNo (at_ "medicare_notice_2" "claim_approved")) && startsWith deductible "Met" do return none
   return owedBack (← f.money (at_ "hospital_bill" "your_balance")) .notOwed
-
-/-! ## Running all ten -/
-
-inductive RuleId where
-  | V01 | V02 | V03 | V04 | V05 | V06 | V07 | V08 | V09 | V10
-  deriving DecidableEq
-
-def RuleId.all : List RuleId := [.V01, .V02, .V03, .V04, .V05, .V06, .V07, .V08, .V09, .V10]
-
-def RuleId.run : RuleId → Facts → Read (Option Finding)
-  | .V01 => deductibleCredit | .V02 => estimateOverrun | .V03 => charityCap | .V04 => earlyCreditReport
-  | .V05 => preventiveCare | .V06 => missingRefund | .V07 => consentTiming | .V08 => charityTier
-  | .V09 => drugUnits | .V10 => paymentWindow
-
-/-- What each of the ten rules returns, in order. -/
-def runAll (f : Facts) : List (RuleId × Read (Option Finding)) := RuleId.all.map fun r => (r, r.run f)
 
 end FairBill

@@ -37,6 +37,7 @@ python3 -m medbill_bench.v4.validate
 python3 -m medbill_bench.v4.twin_diff
 python3 -m medbill_bench.v4.selftest
 python3 -m medbill_bench.v4.composition          # --write also rewrites splits, lite and composition
+python3 -m medbill_bench.v4.lean_check           # Lean 4 proofs, add --private for the held-out set
 python3 -m medbill_bench.v4.oracle --out /tmp/oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/oracle
 python3 -m medbill_bench.v4.grader PREDICTIONS --only dataset_v4/lite.json
@@ -73,3 +74,7 @@ The grader is the one in [`v4_pilot.md`](v4_pilot.md) and [`v4_rules.md`](v4_rul
 - **Drugs:** V09 uses ten drugs with the CMS payment limit and package sizes for the quarter.
 - **Dates before October 1, 2026:** a few surgeries are earlier, but their 90-day package is looked up in the Q4 2026 file.
 - **Clean pages only.** There are no photos or distorted scans.
+
+## Lean check
+
+All 24 rules are written a second time in Lean 4. Lean proves 100 of 100 public cases and 20 of 20 public twin pairs, and 50 of 50 held-out cases and 10 of 10 held-out twin pairs, with no `sorry`, `admit` or added axiom. The held-out Lean files are in `lean/FairBillPrivate/`, which git ignores. See the Lean check in [`v4_pilot.md`](v4_pilot.md).
