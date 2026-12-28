@@ -268,10 +268,11 @@ def hospital_lines(x, b, day, rules, episode=None, records=True):
         x.looks_odd("An emergency visit priced above the Medicare rate, but under five times", (main, "charge"))
 
 
-def yearly_limit(x, b, eob_id, day, share, room, others=()):
+def yearly_limit(x, b, eob_id, share, room, others=(), most=None):
     """V17: the bills that share what is left of the yearly limit. Returns the room, in cents.
 
-    b is the bill whose plan statement prints the counter. others: (bill, plan statement, most of it that is cost sharing or
+    b is the bill whose plan statement prints the counter, and most the part of it that is cost sharing, for protected care out of
+    network. The rest of such a bill is balance billing and does not count toward the limit. others: (bill, plan statement, most of it that is cost sharing or
     None, what it asks for) of claims the plan processed later. A reading billed by a doctor gets a plan statement of its own when
     the answer could depend on it.
     """
@@ -282,9 +283,9 @@ def yearly_limit(x, b, eob_id, day, share, room, others=()):
         room = (asked // 100 + x.span("just enough", 15, 90)) * 100
     others = list(others)
     if reader and (bad or x.twin == "V17" or b.printed + reader.printed > room):
-        others.insert(0, (reader, "insurer_eob_%d" % (2 + sum(isinstance(d, dict) and d["id"].startswith("insurer_eob_") for d in x.docs) + (eob_id != "insurer_eob")), None, reader.printed))
+        others.insert(0, (reader, "reading_eob", None, reader.printed))
     x.later_statements = [(o[0], o[1]) for o in others if o[0] is reader]
-    x.share_limit(room, b, *[(o[0], o[2]) for o in others])
+    x.share_limit(room, (b, most), *[(o[0], o[2]) for o in others])
     name, top = eob_id + ".counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
     several = " The claims the plan processed from that statement on share it." if others else ""
     x.problem("V17", ("", 0), [[name, top], [f for q, e, most in [(b, eob_id, None)] + [o[:3] for o in others] for f in (q.id + ".your_balance", e + (".your_share" if most is None else ".your_in_network_share"))]],
@@ -325,7 +326,7 @@ def caps(x, b, day, eob_id, rules, network="In network", care="Outpatient care",
         room = min(base, share) * x.span("room", 35, 75) // 10000 * 100
         if not x.bad("V17"):
             room = (share // 100 + x.span("just enough", 15, 90)) * 100
-        room = yearly_limit(x, b, eob_id, day, share, room, others)
+        room = yearly_limit(x, b, eob_id, share, room, others)
         extra = [("Counted toward the yearly limit before this claim", usd(x.yearly - room))]
     eob(x, eob_id, b.org, day, network, care, b.gross, allowed, share, *extra, acct=acct)
     if extra:
@@ -790,7 +791,7 @@ def emergency_out_of_network(x):
     extra = []
     if x.has("V17"):
         room = share * x.span("room", 35, 75) // 10000 * 100 if x.bad("V17") else share + 100 * x.span("just enough", 15, 90)
-        room = yearly_limit(x, b, "insurer_eob", day, share, room)
+        room = yearly_limit(x, b, "insurer_eob", share, room, most=None if in_net else share)
         extra = [("Counted toward the yearly limit before this claim", usd(x.yearly - room))]
     acct = dict(b.fields)["Account"]
     eob(x, "insurer_eob", org, day, "In network" if in_net else "Out of network", "Emergency", b.gross, share + paid_by_plan, share, ("Applied to deductible", usd(applied)), ("Coinsurance", usd(share - applied)), *extra, ("Your in-network share", usd(share)), acct=acct)

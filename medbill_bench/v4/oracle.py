@@ -1,4 +1,4 @@
-"""Writes the answer key as model answers: python -m medbill_bench.v4.oracle [--out results/v4/predictions/oracle]"""
+"""Writes the answer key as model answers: python -m medbill_bench.v4.oracle [--out results/v4_1/predictions/oracle]"""
 import argparse
 import os
 
@@ -17,7 +17,7 @@ def answer_for(truth):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default=os.path.join(BASE, "dataset_v4"))
-    ap.add_argument("--out", default=os.path.join(BASE, "results", "v4", "predictions", "oracle"))
+    ap.add_argument("--out", default=os.path.join(BASE, "results", "v4_1", "predictions", "oracle"))
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     data = load_dataset(a.dataset)

@@ -19,7 +19,7 @@ from datetime import date
 from ..cms_lookup import BASE
 from . import rules, sources, twin_diff
 from .facts import Facts, extract
-from .grader import KINDS, TOLERANCE, grade, key_findings, load_dataset
+from .grader import KINDS, TOLERANCE, TRACKS, grade, key_findings, load_dataset, perfect
 from .oracle import answer_for
 from .ledger import PAID_BY_PATIENT
 from .render import NOTICE, TABLES, doc_path, pdf_text, read_lines
@@ -116,6 +116,21 @@ def check_key(f, ans, fresh):
     printed = ans["accepted_balances_usd"] if many else [ans["patient_should_owe"]]
     if sorted(printed, key=str) != sorted(owed, key=str) or ans["patient_should_owe"] not in printed:
         bad.append("balance in key %s, from documents %s" % (printed, owed))
+    if many:
+        if sorted(ans["accepted_balances_no_tools_usd"]) != [x / 1000 for x in rules.balances_without_lookups(f)]:
+            bad.append("balances without a fee schedule %s, rules %s" % (ans["accepted_balances_no_tools_usd"], [x / 1000 for x in rules.balances_without_lookups(f)]))
+        if any(k["needs_fee_schedule"] is not (k["rule"] in sources.NEEDS_FEE_SCHEDULE) for k in keys + ans["absorbed"]):
+            bad.append("the mark for problems that need the fee schedule")
+    covered = [d for d in rules.run(f).left if d + ".hospital_ownership" in f and rules.covered_501r(f, d)]
+    if ans.get("neutral_notice", {}).get("bills", []) != covered:
+        bad.append("the bills of 501(c)(3) hospitals without an assistance notice")
+    for k in keys:
+        for g in k["evidence_groups"]:
+            names = [n for n in line_of if line_of[n] in {tuple(y) for y in g["lines"]}]
+            for doc in {n.split(".")[0] for n in names if n.partition(".")[2] in ("your_balance", "your_share", "your_in_network_share", "claim.1.you_pay")}:
+                same = [doc + c for c in ((".your_balance", ".your_share") if doc + ".your_balance" in f else (".your_share", ".your_in_network_share", ".claim.1.you_pay") if doc + ".claim.1.you_pay" in f else ())]
+                if any(n in line_of and n not in names for n in same):
+                    bad.append("%s: %s states the same share on a line that the key does not accept" % (k["rule"], doc))
     ledger = rules.run(f)
     if sum(ledger.printed.values()) - sum(ledger.left.values()) != sum(x.mills for x in ledger.found if x.kind != "refund_due"):
         bad.append("the amounts do not add up to the change in what the patient is asked to pay")
@@ -284,10 +299,11 @@ def main():
             checks += 1
             if re.sub(r"[^a-z0-9]+", " ", org.lower()).strip() in real:
                 errors.append("%s is the name of a real hospital" % org)
-    r = grade({c: answer_for(t) for c, (t, _) in data.items()}, data)
-    checks += 1
-    if (r["pairs_solved_without_extras"], r["right_balance"], r["problems_caught"], r["false_alarms_on_clean_cases"]) != (r["pairs"], r["balance_cases"], r["problems"], 0):
-        errors.append("answer key does not score 100%%: %s of %s" % (r["pairs_solved_without_extras"], r["pairs"]))
+    for track in TRACKS:
+        r = grade({c: answer_for(t) for c, (t, _) in data.items()}, data, track)
+        checks += 1
+        if not perfect(r) or (r["right_balance"], r["problems_caught"], r["false_alarms_on_clean_cases"]) != (r["balance_cases"], r["problems"], 0):
+            errors.append("answer key does not score 100%% (%s): %s of %s" % (track, r["cases_fully_right"], r["units"]))
     try:
         import reportlab  # noqa: F401
         from .build import build

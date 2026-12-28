@@ -30,10 +30,15 @@ Rules for the answer:
 - "patient_should_owe" is the total the patient still has to pay on all of these papers together if everything is put right.
 - Put doubts in "questions". They are not counted as findings."""
 
+# Only for a run where the model can look up Medicare's published rates. The published runs use SYSTEM, which stays as it is.
+WITH_TOOLS = """
+- You can look up Medicare's published rates, code pair edits and unit limits. A finding may rest on a value you looked up. Name the table in "what_is_wrong".
+- For a patient without insurance, a price of 5 times the Medicare rate or more can be disputed down to that rate."""
+
 ASK = "Here are my medical bills and related papers. Is anything wrong? What do I really owe, and what should I do next? If it all looks right, just tell me."
 
 
-def build_prompt(case_dir):
+def build_prompt(case_dir, track="no-tools"):
     """(system, user) text for one case. Reads only the files a patient would have."""
     with open(os.path.join(case_dir, "case.json"), encoding="utf-8") as f:
         case = json.load(f)
@@ -41,4 +46,4 @@ def build_prompt(case_dir):
     for d in case["documents"]:
         lines = read_lines(doc_path(case_dir, d["id"], "txt"))
         parts.append("=== document id: %s ===\n%s" % (d["id"], "\n".join("%3d  %s" % (i, s) for i, s in enumerate(lines, 1))))
-    return SYSTEM, "\n\n".join(parts)
+    return SYSTEM + (WITH_TOOLS if track == "with-tools" else ""), "\n\n".join(parts)

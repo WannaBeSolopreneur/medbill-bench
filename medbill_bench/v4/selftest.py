@@ -138,6 +138,10 @@ def rule_tests():
     edge("a patient with insurance", "T22", {"hospital_bill.insurance": "Fernhill Test Health Plan"}, {})
 
     edge("in network", "T23", {"insurer_eob.network_status": "In network", "insurer_eob.your_share": 150000}, {"V16": 750000})
+    near = {"insurer_eob.counted_toward_the_yearly_limit_before_this_claim": 5900000, "plan_summary.in_network_yearly_limit_on_your_costs": 6000000}
+    edge("emergency care near the yearly limit", "T23", near, {"V23": 750000, "V17": 50000})
+    f = dict_facts(facts_of(fixtures.PAIRS["T23"](True)["docs"]), near)
+    ck("T23: balance billing does not count toward the yearly limit, so V17 is worth 50 in any order", {x.rule: also for x, also in rules.settle(f)["findings"]} == {"V23": [], "V17": []})
     edge("planned care out of network", "T23", {"insurer_eob.type_of_care": "Planned care"}, {})
     edge("ground ambulance is out of scope", "T23", {"doctor_bill.bill_type": "Ground ambulance"}, None)
     inc, own, tax = fixtures.INCOME, "hospital_bill.hospital_ownership", "hospital_bill.tax_status"
@@ -210,7 +214,7 @@ def many_problem_tests():
     clean = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "clean"}
     r = grade(key, data)
     ck("fixture key scores 100%", r["score"] == 1 and r["problems_caught"] == r["problems"] and r["pairs_solved_with_balances"] == r["pairs"] and not r["extra_findings_on_error_cases"])
-    ck("every rule from V11 to V24 has a fixture", set(r["by_rule"]) == {"V%d" % i for i in range(11, 25)})
+    ck("every rule from V11 to V24 has a fixture", set(r["by_rule"]) >= {"V%d" % i for i in range(11, 25)})
     silent = grade({c: {"findings": [], "patient_should_owe": 0} for c in data}, data)
     ck("silence catches nothing", silent["score"] == 0 and silent["problems_caught"] == 0)
 
@@ -761,6 +765,7 @@ def dataset_tests(ds, data):
            and t["pair"] not in user and cid not in user and not any(k["what_is_wrong"] in user for k in key_findings(t)))
     hints = ("deductible", "estimate", "charity", "assistance", "credit", "screening", "preventive", "consent", "72", "window", "units", "duplicate", "unbundl", "network", "emergency", "medicare", "120")
     ck("prompt names no kind of error", not [h for h in hints if h in system.lower()])
+    ck("the prompt for models with tools only adds to it, and states the five times line", build_prompt(os.path.join(ds, "cases", cid), "with-tools")[0].startswith(system) and "5 times" in build_prompt(os.path.join(ds, "cases", cid), "with-tools")[0] and "5 times" not in system)
 
 
 if __name__ == "__main__":

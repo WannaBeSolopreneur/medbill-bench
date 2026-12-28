@@ -282,6 +282,7 @@ def main(argv=None):
     ap.add_argument("--passes", type=int, default=3, help="extra passes over failed cases")
     ap.add_argument("--max-tokens", type=int, default=32000)
     ap.add_argument("--no-grade", action="store_true")
+    ap.add_argument("--out", default=OUT, help="results folder. Use another one, such as results/v4_1, to keep the published answers in results/v4")
     ap.add_argument("--timeout", type=int, default=1200, help="per-request HTTP timeout seconds")
     ap.add_argument("--retries", type=int, default=6, help="retries per request")
     ap.add_argument("--dry-run", action="store_true", help="build and print the requests, send nothing")
@@ -318,8 +319,8 @@ def main(argv=None):
     jobs = []
     for model in models:
         slug = slug_of(model)
-        pdir = os.path.join(OUT, "predictions", "openrouter_%s" % slug)
-        ldir = os.path.join(OUT, "logs", "openrouter_%s" % slug)
+        pdir = os.path.join(a.out, "predictions", "openrouter_%s" % slug)
+        ldir = os.path.join(a.out, "logs", "openrouter_%s" % slug)
         os.makedirs(pdir, exist_ok=True)
         os.makedirs(ldir, exist_ok=True)
         dirs[model] = (pdir, ldir)
@@ -390,12 +391,14 @@ def main(argv=None):
                         answers[cid] = parse_reply(fh.read())
             rep = grade(answers, data)
             name = "eval_v4_openrouter_%s%s.json" % (slug_of(model), "_lite" if a.which == "lite" else "")
-            atomic_dump(rep, os.path.join(OUT, name))
-            log(model, a.which, "score %d/%d" % (rep["pairs_solved"], rep["pairs"]),
+            atomic_dump(rep, os.path.join(a.out, name))
+            log(model, a.which, "fully right %d/%d" % (rep["cases_fully_right"], rep["units"]), "false alarms", rep["false_alarms"],
+                "certain dollars saved %.2f of %.2f" % (rep["money"]["certain"]["saved"], rep["money"]["certain"]["potential"]),
+                "original metric %d/%d" % (rep["pairs_solved"], rep["pairs"]),
                 "problems %d/%d" % (rep["problems_caught"], rep["problems"]),
                 "false alarms on clean cases", rep["false_alarms_on_clean_cases"],
                 "right balance %d/%d" % (rep["right_balance"], rep["balance_cases"]),
-                "unreadable", rep["invalid_answers"], "->", os.path.relpath(os.path.join(OUT, name), BASE))
+                "unreadable", rep["invalid_answers"], "->", os.path.relpath(os.path.join(a.out, name), BASE))
     return 0
 
 
