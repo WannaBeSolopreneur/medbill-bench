@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you for five heart damage blood tests (code 84484), but your visit record documents only four. You were charged for one extra test at $279.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 279.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cindercote Medical Center's billing department",
+   "next_step": "Call 555-0157 and give them account number PD-75588. Explain that your visit record documents four tests, not five. Ask them to remove the extra $279 charge, send you a corrected statement, and put collection activity on hold while they correct the bill and review your financial assistance application."
+  }
+ ],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "What is your annual household income, how many people are in your household, and are you an Illinois resident? Because you are uninsured, you may qualify for a substantial discount under the Illinois Hospital Uninsured Patient Discount Act or the hospital's financial assistance policy. Your final balance could be considerably lower than $3,176, possibly even zero.",
+  "Have you applied for financial assistance or received an uninsured patient discount? The bill says assistance is available but shows no discount. Ask the hospital for its policy and application now, before paying the remaining balance. Ask for written confirmation of your eligibility and the discounted amount."
+ ],
+ "case_id": "FB4-073"
+}

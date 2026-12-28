@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 1780.5,
+ "questions": [
+  "Have you already paid other in-network medical expenses in 2026? Your plan has a $4,250.00 annual out-of-pocket limit. If you had already accumulated more than $2,469.50 toward that limit before this claim, your share may need to be reduced.",
+  "Does the hospital offer an additional financial assistance discount beyond the 42% charge limit? The approved limit is $1,869.42 (42% of $4,451.00). Your current balance of $1,780.50 is already below that limit, so the supplied policy does not require a further reduction. Call hospital billing at 555-0146 to confirm whether any additional discount applies before paying."
+ ],
+ "case_id": "FB4-091"
+}

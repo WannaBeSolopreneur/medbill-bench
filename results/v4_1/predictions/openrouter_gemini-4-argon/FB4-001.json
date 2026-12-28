@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Have you received and cashed refund check #20418 for $175.00 that the hospital issued on December 4, 2026?"
+ ],
+ "case_id": "FB4-001"
+}

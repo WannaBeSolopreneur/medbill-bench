@@ -1,0 +1,86 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital owes you a refund. You paid $650.00 for your October surgery, but your insurance company corrected your share to $526.52. The hospital received the additional insurance payment of $123.48 but has not refunded your overpayment.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 123.48,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Heronbrae Memorial Hospital billing department",
+   "next_step": "Call 555-0110 and request a $123.48 refund for account KS-17263. Refer to corrected claim R463944-2 and the additional insurance payment posted on November 30. Ask for written confirmation and a refund date."
+  },
+  {
+   "what_is_wrong": "The corrected October surgery claim still uses 20% coinsurance, although your 2026 benefit summary says 10%. After the $145.65 deductible, your coinsurance would be $190.44 rather than $380.87 at the stated 10% rate. That is a potential additional overpayment of $190.43.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    }
+   ],
+   "amount_usd": 190.43,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Thorngarth Family Health Plan, followed by Heronbrae Memorial Hospital if the claim is corrected again",
+   "next_step": "Call the insurer at 555-0130 and request a review of claim R463944-2. Ask why it applied 20% instead of the published 10% rate. Request reprocessing and an additional refund if the 10% rate applies."
+  },
+  {
+   "what_is_wrong": "The hospital and the radiology group both billed you $8.40 for the doctor's reading of the December 1 head CT, code 70450-26. The report identifies Thornwick Radiology Group as the reader. You should not be charged twice for the same reading.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 8.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heronbrae Memorial Hospital billing department and Thorngarth Family Health Plan",
+   "next_step": "Ask the hospital to remove the duplicate professional reading charge from account WM-36489 and submit a corrected claim. Provide the radiology bill and reading report. Request a corrected hospital balance of $131.60. The separate radiology balance of $8.40 remains payable."
+  }
+ ],
+ "patient_should_owe": 140.0,
+ "questions": [
+  "Does the full insurance policy specify a different coinsurance rate for outpatient surgery? The benefit summary says 10%, but both surgery explanations of benefits use 20%. The potential additional $190.43 refund depends on resolving this discrepancy.",
+  "Were two head CT scans actually performed on December 1? The hospital lists a second scan with modifier 76, which indicates a repeat procedure, but only one reading report is included. Ask for documentation of both scans before accepting the second $18.10 charge.",
+  "Can the insurer provide the explanation of benefits for the separate radiology claim to confirm your $8.40 responsibility?"
+ ],
+ "case_id": "FB4-090"
+}

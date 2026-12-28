@@ -1,0 +1,143 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The emergency hospital is charging you $3,781 more than you owe. Federal No Surprises Act protections generally prohibit out-of-network emergency hospitals from charging more than your in-network share. Your insurer set that share at $1,101, and you have already paid it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    }
+   ],
+   "amount_usd": 3781.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital's billing department.",
+   "next_step": "Call 555-0175 and request that account ML-44207 be adjusted to a zero balance under the No Surprises Act. Send a copy of the insurer's explanation of benefits and request written confirmation. Do not pay the additional $3,781. If the hospital refuses, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The hospital listed the same $294 head CT twice, with identical codes, dates and units. There is no repeat-procedure modifier or separate report documenting a second scan. This appears to be a duplicate charge. It is already covered by the emergency bill correction, so it does not create another $294 of savings.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Quillbeck Memorial Hospital's billing and coding department.",
+   "next_step": "Ask the hospital to verify that two separate head CT scans actually occurred. If only one occurred, request removal of the duplicate and submission of a corrected insurance claim."
+  },
+  {
+   "what_is_wrong": "The insurer failed to carry forward the $1,101 emergency deductible credit when processing your November MRI. Protected out-of-network emergency cost sharing must count toward your in-network deductible. Your annual deductible is $1,900, leaving only $799 before the MRI. You should pay that $799 plus 10% of the remaining $251, which is $25.10. Your correct MRI share is $824.10, not $1,050.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 225.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwick Mutual Health Plan must correct its deductible records and reprocess the MRI claim. Heroncroft Imaging Hospital must then update its bill.",
+   "next_step": "Call the insurer at 555-0191. Ask it to apply the $1,101 deductible credit from claim C2147243 and reprocess claim C5472349. Request a corrected explanation of benefits showing $824.10 owed for the MRI. Ask the imaging hospital at 555-0163 to put account MH-24258 on hold while the claim is corrected."
+  }
+ ],
+ "patient_should_owe": 847.1,
+ "questions": [
+  "Has the insurer processed the separate $23 radiologist bill? The signed report supports a separate professional reading charge, but there is no explanation of benefits for it. The $847.10 total includes the full $23 provisionally, plus $824.10 for the MRI and nothing further for the emergency hospital. Ask the insurer to confirm your protected emergency cost share before paying the radiologist.",
+  "Were two separate head CT scans performed during the emergency visit? Only one reading report is provided.",
+  "Does the hospital have documentation supporting its separate $23 professional chest X-ray reading charge on line 11 of the hospital bill? Ask it to verify that this was properly billed separately from the chest X-ray on line 16.",
+  "The two wound-cleaning charges appear consistent with treatment of different body sites, as documented in the visit record. No correction is indicated for those charges."
+ ],
+ "case_id": "FB4-037"
+}

@@ -1,0 +1,121 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged for three blood draws on the same day. Under the Medicare coding rules the hospital uses, this blood draw code is billable only once per day. Two of the three charges should be removed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 368.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing department",
+   "next_step": "Call 555-0103 and ask the hospital to correct code 36415 from three units to one and remove the extra $368."
+  },
+  {
+   "what_is_wrong": "The hospital charged $19 for the doctor's interpretation of your ankle X-ray, but Clovershaw Radiology Group performed that interpretation and billed you separately. The signed reading report confirms who performed it. You should not pay both interpretation charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 19.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing department",
+   "next_step": "Ask the hospital to remove its $19 charge for code 73610-26. Provide a copy of the radiology report and the separate doctor's bill as proof."
+  },
+  {
+   "what_is_wrong": "You qualify for a 100% hospital financial-assistance discount under the hospital's written policy. The 2026 federal poverty guideline for a household of seven in the contiguous United States is $50,040. The hospital's 300% cutoff is therefore $150,120. Your household income of $143,214 is below that cutoff. Your application is complete and was submitted within the allowed 240 days. After removing the two billing errors above, the remaining $2,160 hospital balance should be forgiven in full.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 2160.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center financial assistance department",
+   "next_step": "Do not send the hospital any money yet. Call 555-0103 and request a decision on your November 23 application for account PB-15381. Ask for the 100% discount, a hold on collection activity while the application is reviewed, and written confirmation of a zero balance. If denied, request the reason in writing and appeal using the hospital's published income cutoff."
+  }
+ ],
+ "patient_should_owe": 28.0,
+ "questions": [
+  "Has the hospital issued a written decision on your completed financial assistance application? No approval or denial letter is included in these papers.",
+  "Does Clovershaw Radiology Group participate in the hospital's financial assistance program or offer its own assistance? Its separate $28 interpretation charge appears supported by the reading report and is the only remaining amount to pay based on these papers. Call 555-0144 to ask about assistance before paying it."
+ ],
+ "case_id": "FB4-039"
+}

@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported you to the credit agencies too early. A nonprofit, tax-exempt hospital must wait at least 120 days after the first bill before credit reporting. When it groups several visits together, the 120 days run from the first bill for the most recent visit. That bill was dated November 20, 2026, so the earliest allowed date was March 20, 2027. The hospital reported both accounts on February 22, 2027, only 94 days after that bill. The October account had passed 120 days on its own (February 12, 2027), but the hospital put both visits in one notice and one report, so the later date applies to both. This does not cancel the bills.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Wexcombe Regional Hospital's billing office, which should withdraw the report for both accounts from the credit agencies.",
+   "next_step": "Write to the hospital billing office (phone 555-0171). Say that both accounts were reported before March 20, 2027, the 120-day date for the most recent visit under the federal rules for nonprofit hospitals (26 CFR 1.501(r)-6). Ask for the report on both accounts to be withdrawn and for written confirmation. Also dispute the entries with each credit agency, attaching the two bills and the February 22 letter. At the same time, ask for the financial assistance policy and application, and apply before paying if you may qualify."
+  }
+ ],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "Could you qualify for the hospital's financial assistance? The papers do not show your income or the hospital's limits, so I cannot tell. You can still apply: the application period runs at least 240 days from each first bill, to about June 12, 2027 for the October visit and July 18, 2027 for the November visit. If you are approved, you could owe less than $1,820.00. A submitted application also requires the hospital to pause collection actions while it decides.",
+  "Do the entries actually appear on your credit reports? The letter does not name the agencies. The major credit agencies have had a voluntary policy of not listing medical debt less than one year old, so check your reports and raise this in your dispute if the entries appear.",
+  "Do the services listed match the care you received? The charges add up correctly and I see no billing error on the page, but I have no medical records to compare them with. You can ask the hospital for your records if something looks unfamiliar."
+ ],
+ "case_id": "FB4-008"
+}

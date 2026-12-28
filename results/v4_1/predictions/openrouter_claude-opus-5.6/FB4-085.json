@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 199.4,
+ "questions": [
+  "Nothing looks wrong. The six charges add up to $1,778.00 and the allowed amounts add up to $997.00. Your 20% share is $199.40, and the hospital bill and the plan's explanation of benefits agree on it.",
+  "The bill asks for payment within 30 days of November 13, 2026, which is about December 13, 2026. If you have not paid yet, pay $199.40 by then or call billing at 555-0181 to ask for a payment plan. If you have already paid some or all of it, subtract that amount.",
+  "Did you receive every service listed: the emergency visit, chest pictures, heart damage blood test, thyroid blood test, urine test and knee pictures? The papers do not include medical records, so I cannot check this. If you did not have one of them, ask the hospital to review that line.",
+  "The plan shows $5,026.00 counted toward your $5,250.00 yearly limit before this claim. Adding $199.40 brings you to $5,225.40, so you are $24.60 below the limit. If you have more covered in-network care in 2026, your share should stop once you reach $5,250.00. Has the plan processed any other 2026 claims that are missing from this total?",
+  "Doctors sometimes bill separately from the hospital for emergency care or for reading X-rays. No such bill is included here, so if one arrives, compare it with the plan's explanation of benefits before paying."
+ ],
+ "case_id": "FB4-085"
+}

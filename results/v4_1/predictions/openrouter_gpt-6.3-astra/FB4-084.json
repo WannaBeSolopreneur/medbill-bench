@@ -1,0 +1,89 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed $30,296.00, which is $950.00 more than its $29,346.00 good faith estimate. As a self-pay patient, you qualify for the federal patient-provider dispute resolution process because this provider's bill exceeds its estimate by at least $400. The extra $950.00 is disputable, but it is not automatically cancelled.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 950.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Saffronwick Regional Hospital billing department, or an independent federal dispute resolution reviewer if the hospital will not resolve it.",
+   "next_step": "Call hospital billing at 555-0171 and request a reduction to the estimated amount. Ask for an explanation of the additional laboratory charges and request a billing hold. If the hospital does not resolve it, start the federal patient-provider dispute process through CMS within 120 calendar days of the first bill, by April 5, 2027. Keep copies of the estimate and bill. You can call the No Surprises Help Desk at 1-800-985-3059 for assistance."
+  },
+  {
+   "what_is_wrong": "The anesthesia provider billed for more time than its own medical record supports. Anesthesia lasted 144 minutes, from 1:10 PM to 3:34 PM. Under the stated Medicare billing rules, that equals 9.6 time units, not 13.4. With 5 base units and a price of $71.00 per unit, the correct charge is $1,036.60 instead of $1,306.40. You were overcharged by $269.80.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 269.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ottergate Anesthesia Partners billing department.",
+   "next_step": "Call 555-0147 and request a corrected bill using 144 minutes, or 9.6 time units, plus the 5 base units. Send a copy of the anesthesia record and ask for written confirmation that your corrected balance is $1,036.60."
+  }
+ ],
+ "patient_should_owe": 33866.6,
+ "questions": [
+  "Can the hospital document why the additional laboratory tests were necessary and whether they could reasonably have been anticipated when it prepared the estimate?",
+  "Can the hospital provide the individual collection times and results for all four heart damage blood tests billed under code 84484, confirming that each was performed and separately billable?",
+  "Will the hospital agree to reduce its bill by the full $950.00? The corrected total of $33,866.60 includes that amount because the dispute outcome is not guaranteed. If the full reduction is granted, your remaining total would be $32,916.60. The surgeon's $2,534.00 bill matches the estimate."
+ ],
+ "case_id": "FB4-084"
+}

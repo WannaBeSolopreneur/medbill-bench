@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your CT scan separately when it should have been included in your inpatient hospital stay. Medicare's three-day payment window requires this type of hospital to include diagnostic tests performed during the three calendar days before admission in the inpatient claim. Your October 11 CT scan was exactly three days before your October 14 admission at the same hospital. You should not owe separate Part B coinsurance for the scan. Your Part A deductible was already met, and Medicare says you owe nothing for the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlowe Bay Hospital's billing department must correct the Medicare claims and remove the separate outpatient balance.",
+   "next_step": "Call hospital billing at 555-0135 before the December 24 due date. Give them outpatient account MB-O-41177 and inpatient account MB-I-41206. Ask them to apply Medicare's three-day payment window, cancel the separate Part B claim for the CT scan, and include it in the Part A inpatient claim. Ask them to place the bill on hold while they correct it and send you a written zero-balance statement. If they refuse, contact Medicare at 1-800-MEDICARE and request a review of the separately billed CT scan."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-007"
+}

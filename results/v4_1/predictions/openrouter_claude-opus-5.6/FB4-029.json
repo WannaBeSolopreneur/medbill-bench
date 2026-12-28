@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 5086.0,
+ "questions": [
+  "I found no errors on the bill. The six charges add up to $5,086.00, nothing is billed twice, and I see no services that should have been combined. I can't tell from these papers whether you received every service listed. If you don't recognize one, ask the hospital for an itemized bill and your medical records.",
+  "Is the income on your aid application exactly right? By my calculation, the 2026 federal poverty guideline for 7 people in the 48 states is $50,040, so the policy's 350% limit is $175,140. You listed $175,225, which is $85 over, so the policy gives a 0% discount. If your correct 12-month income is $175,140 or less, or your household is larger than 7, you could qualify for the 70% discount. Only correct the form if the facts support it.",
+  "Has the hospital answered your October 31, 2026 application? There is no decision letter in these papers. Ask for a written decision and ask which guideline year and income rules it used. The policy accepts applications for 240 days after the first bill, which is until about June 12, 2027, so there is still time to send a correction.",
+  "Did the hospital give you a written good faith estimate before your care? None is included here, and one is often not given for emergency visits. If you have one and the bill is at least $400 higher than it, you may be able to dispute the bill, generally within 120 days of the first bill.",
+  "Would a payment plan or a self-pay discount help? These papers do not promise either one, but you can call billing at 555-0110 and ask. Get any agreement in writing before you pay."
+ ],
+ "case_id": "FB4-029"
+}

@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Dapplefell Regional Hospital billed your October 13, 2026 outpatient heart ultrasound (code 93306) separately under Medicare Part B instead of bundling it into your October 15, 2026 inpatient stay. Under Medicare's 3-day payment window rule, diagnostic tests performed at the same hospital within 3 days before an inpatient admission are included in the Part A inpatient payment, and since your Part A deductible was already met, you owe nothing for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 111.65,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplefell Regional Hospital billing department",
+   "next_step": "Call Dapplefell Regional Hospital billing at 555-0110 and ask them to cancel the Part B outpatient claim for October 13, 2026 and bundle the heart ultrasound into your October 15, 2026 Part A inpatient claim under Medicare's 3-day payment window rule."
+  },
+  {
+   "what_is_wrong": "Sorrelwold Medical and Surgical Group billed you for an office visit (code 99212) on November 3, 2026 that was a routine recovery check after your October 15, 2026 knee replacement surgery (code 27447). Because a knee replacement has a 90-day Medicare global surgery period, routine post-operative follow-up visits with the same surgical practice are already included in the surgery payment and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    },
+    {
+     "document": "surgery_record",
+     "line": 5
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 12.33,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwold Medical and Surgical Group billing department",
+   "next_step": "Contact Sorrelwold Medical and Surgical Group billing at 555-0107 and ask them to remove the $143.00 charge (and your $12.33 coinsurance) for the November 3, 2026 office visit because it falls within the 90-day global surgery period for your October 15, 2026 knee replacement."
+  }
+ ],
+ "patient_should_owe": 6.36,
+ "questions": [],
+ "case_id": "FB4-079"
+}

@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "Do you qualify for the hospital's financial assistance program? Because a nonprofit hospital must accept financial assistance applications for at least 240 days after the first billing statement (which runs into June 2027 for your October visit and July 2027 for your November visit), you can still apply for help on both bills, and if you apply, the hospital must pause collection actions and work to remove the credit report entry while your application is reviewed."
+ ],
+ "case_id": "FB4-015"
+}

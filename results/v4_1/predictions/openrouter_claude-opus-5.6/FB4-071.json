@@ -1,0 +1,93 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You overpaid for your October 15, 2026 surgery. You paid $522.00 based on the insurer's first paper. The corrected version, which replaces it, lowers your share to $352.24. The plan then paid the hospital the extra $169.76, but the hospital never sent you a refund. Its account history shows $0.00 due, when the entries actually add up to a $169.76 credit in your favor.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 169.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Umberstead Medical Center billing office (555-0167)",
+   "next_step": "Call or write to the billing office about account PF-11082. Ask for a $169.76 refund, and send copies of your $522.00 receipt and the corrected insurer paper for claim R890539-2. If they refuse, ask Sorrelfold member help (555-0139) to contact the hospital."
+  },
+  {
+   "what_is_wrong": "The hospital bill for your November 27, 2026 visit asks for too much. It charges you $263.10, which is 30% of $877.00 in allowed prices. Your insurer's paper for the same visit and account sets the allowed total at $534.00 and your share at $160.20. The hospital is in network, so it should bill you only the share the plan set. The extra $102.90 is not yours to pay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    }
+   ],
+   "amount_usd": 102.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Umberstead Medical Center billing office (555-0167)",
+   "next_step": "Do not pay the $263.10. Ask the billing office to correct account HT-33235 to match claim C1592836 and send a new statement for $160.20. Then pay $160.20. The bill asks for payment within 30 days of December 26, 2026, so call before about January 25, 2027."
+  }
+ ],
+ "patient_should_owe": 160.2,
+ "questions": [
+  "The $160.20 you owe is for the November visit only. The $169.76 refund is separate and is not subtracted from it. You could ask the hospital to apply the refund to the November bill. That would cover the $160.20 and leave $9.56 to come back to you.",
+  "Both insurer papers for the surgery use 20% coinsurance, but the benefit summary says 30%. The plan may have a different rate for some services. I used the insurer's corrected figure of $352.24. You may want to ask the plan about this, but know that a change to 30% would raise your share.",
+  "The insurer's paper for the November visit gives only one total for all lines, so I cannot tell which service prices the hospital has wrong. You can ask the plan for a line-by-line breakdown."
+ ],
+ "case_id": "FB4-071"
+}

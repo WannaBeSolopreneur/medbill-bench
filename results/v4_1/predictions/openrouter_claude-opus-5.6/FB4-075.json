@@ -1,0 +1,96 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Glimmerbeck Regional Hospital is billing you $933.00 more than your share for emergency care. The hospital was out of network, but federal surprise-billing rules (the No Surprises Act) limit what you pay for emergency care to your in-network share. Your plan set that share at $325.00, and the bill shows you already paid it. The $933.00 is the hospital's charges minus the plan reduction and your payment, so it is a balance bill the hospital may not collect from you.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 933.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Glimmerbeck Regional Hospital billing office",
+   "next_step": "Do not pay the $933.00. Call the hospital at 555-0166 about account DJ-24381. Say this was emergency care protected by the No Surprises Act, that your share was $325.00 and is paid, and ask for a corrected statement showing a $0.00 balance. Send a copy of the plan's explanation of benefits for claim C6436522. If they refuse or send the bill to collections, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "Your plan did not count the $325.00 you paid for the emergency visit toward your in-network deductible when it processed your MRI. It listed $0.00 as already met, although the emergency claim was processed earlier and applied $325.00 to the deductible. Emergency cost sharing out of network must count toward your in-network deductible. You had $875.00 of the $1,200.00 deductible left. On the $950.00 MRI, you should pay $875.00 plus 10% of the remaining $75.00 ($7.50), for a total of $882.50. You were charged $950.00, which is $67.50 too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 67.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramstead Employee Health Plan must reprocess the MRI claim. Osierbrae Imaging Hospital must then correct its bill.",
+   "next_step": "Call the plan at 555-0171. Ask it to credit the $325.00 from claim C6436522 to your in-network deductible and reprocess MRI claim C5316569, so that your share is $882.50 and the plan pays $67.50. If it refuses, file a written appeal by the deadline in your plan papers. Tell Osierbrae at 555-0102 (account KP-14363) that the claim is being corrected, and ask it to hold the account and send a new bill. Then pay Osierbrae the corrected $882.50."
+  }
+ ],
+ "patient_should_owe": 882.5,
+ "questions": [
+  "Have you paid Osierbrae anything since its November 23, 2026 statement? The papers show no payment. If you have, subtract it from the $882.50.",
+  "Did you have any other in-network care in 2026 that counted toward your deductible? The papers show only these two claims. Other care could lower what you owe for the MRI."
+ ],
+ "case_id": "FB4-075"
+}

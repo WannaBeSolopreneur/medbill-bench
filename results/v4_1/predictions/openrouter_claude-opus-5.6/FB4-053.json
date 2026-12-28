@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 1659.0,
+ "questions": [
+  "Nothing on this bill is clearly wrong. The six charges add up correctly to $1,659.00, and that matches the balance.",
+  "The ankle X-ray appears twice (lines 13 and 14), at $200.00 each. The second has the code ending -76, which means a repeat of the same test on the same day, so it is not a duplicate on its face. Did you have two sets of ankle X-rays, for example before and after a splint or a bone being set? If you remember only one, ask billing at 555-0129 for the X-ray reports and order times. If the records show only one set, ask them to remove $200.00.",
+  "Do you remember having blood drawn? The bill lists three blood tests (lines 10 to 12), including a three-month blood sugar test. If any of this does not match your visit, ask for your medical records and compare them. I cannot check this from the bill alone.",
+  "Could you qualify for financial assistance? The bill says it is available (lines 17 and 18), and it could lower or erase what you owe. Before paying, ask for the policy and application at any registration desk, or call billing. Also ask them to hold the account while they review your application.",
+  "Is this a nonprofit hospital? The bill does not say. If it is a tax-exempt nonprofit covered by the federal financial assistance rules, you generally have at least 240 days from the first bill to apply, which is about July 15, 2027. It also generally must wait at least 120 days from the first bill, until about March 17, 2027, before serious collection steps such as a lawsuit or credit reporting. Apply soon and confirm the deadline with the hospital.",
+  "Have you already paid anything or received any other bills for this visit? This bill shows no payments, and the $1,659.00 covers only this paper. Doctors or radiologists sometimes bill separately. If you cannot pay all at once, ask about a self-pay discount or a payment plan."
+ ],
+ "case_id": "FB4-053"
+}

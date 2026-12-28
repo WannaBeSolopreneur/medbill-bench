@@ -1,0 +1,71 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Illegal balance billing for out-of-network emergency care. Under the federal No Surprises Act, an out-of-network hospital emergency department cannot bill you more than your plan's in-network cost-sharing amount. Your insurer's Explanation of Benefits sets your in-network share at $238.00, but the hospital is billing you the full $1,394.00 charge without applying the $1,156.00 reduction.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1156.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cranemere Regional Hospital billing department",
+   "next_step": "Send a copy of the Explanation of Benefits to Cranemere Regional Hospital billing and tell them to write off the $1,156.00 balance above your $238.00 in-network cost share as required by the No Surprises Act."
+  },
+  {
+   "what_is_wrong": "Duplicate/unbundled lab billing for complete blood counts on the same day. Under Medicare (CMS) coding rules, CPT 85027 (blood cell count without white cell differential, $70.00) is included in CPT 85025 (blood cell count with white cell types/differential, $173.00) and should not be billed separately.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 70.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cranemere Regional Hospital billing department and Larchmere Mutual Health Plan",
+   "next_step": "Ask Cranemere Regional Hospital to remove CPT 85027 ($70.00) from the claim and send a corrected claim to Larchmere Mutual Health Plan so your allowed amount and deductible share can be recalculated if that line was paid separately."
+  }
+ ],
+ "patient_should_owe": 238.0,
+ "questions": [
+  "Because the Explanation of Benefits combines all lines into a single $238.00 allowed amount, it is unclear whether Larchmere Mutual Health Plan already denied CPT 85027 ($70.00) when calculating the $238.00 allowed amount or if removing CPT 85027 will reduce your $238.00 deductible share further."
+ ],
+ "case_id": "FB4-033"
+}

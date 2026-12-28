@@ -1,0 +1,100 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved a 40% discount, but its own financial assistance policy entitles you to a 75% discount. Your accepted household income of $73,510 for three people is about 269% of the 2026 federal poverty guideline of $27,320. That puts you in the 75% discount bracket. On the original charges, the hospital gave you $918.05 less assistance than it should have.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 918.05,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Tansyhurst Community Hospital's financial assistance office.",
+   "next_step": "Call 555-0124 and request a written correction to your financial assistance approval from 40% to 75%. Cite the hospital's discount table and the household size and income it already accepted. Ask for a corrected approval letter and statement."
+  },
+  {
+   "what_is_wrong": "The hospital billed both a limited kidney ultrasound (76775) and a complete kidney ultrasound (76770) on the same day. Under Medicare coding rules, the limited examination is generally included in the complete examination and should not be billed separately for the same examination. Removing the $393 limited examination would reduce your balance by another $98.25 after applying the correct 75% discount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 98.25,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tansyhurst Community Hospital's billing and medical coding department.",
+   "next_step": "Ask for a coding review of ultrasound codes 76775 and 76770 under Medicare's National Correct Coding Initiative rules. Request removal of the limited ultrasound charge unless the hospital can document a separately reportable examination. Ask the hospital to apply the 75% discount to the corrected charges and place the account on hold during the review."
+  }
+ ],
+ "patient_should_owe": 557.5,
+ "questions": [
+  "Were the two kidney ultrasounds genuinely separate, medically necessary examinations that qualify for separate billing? The statement does not establish that. The $557.50 total assumes the limited examination is removed. If both charges are valid, the balance under the hospital's 75% discount policy would be $655.75.",
+  "Does New York's hospital financial assistance law require an even lower balance for your uninsured emergency care? Ask the hospital for the applicable Medicaid payment rate and its calculation of the state-law financial assistance limit. Those figures are not included in your papers, so you may owe less than $557.50."
+ ],
+ "case_id": "FB4-058"
+}

@@ -1,0 +1,81 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 40% discount, but its own policy gives you 75%. Your household of 3 has income of $75,910. The 2026 federal poverty guideline for 3 people in the 48 states is $27,320, so your income is about 278% of the guideline. That is in the 'above 250% and up to 300%' row, which gives 75% off gross charges. The policy has no 40% level, and the hospital's letter says it accepted your household size and income as you stated them. On the $3,685.00 billed, the discount should have been $2,763.75, not $1,474.00.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 1289.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's financial assistance and billing office",
+   "next_step": "Call 555-0170 and also write to the hospital. Give account NH-23660, and ask them to correct the discount from 40% to 75% under their own policy and send a new statement. Ask them to put the account on hold and not send it to collections while they review it."
+  },
+  {
+   "what_is_wrong": "The stitches (12001-59, $696.00) were charged separately from the splint (29515). Under the Medicare coding rules this bill says it uses, these two are normally billed together as one when done on the same body area in the same session. The '-59' code claims the stitches were a separate service, but the visit record shows both were done on the right lower leg in session 1. The $696.00 charge should come off. It lowers what you owe by $174.00 after the correct 75% discount, so this amount does not overlap with the discount finding.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 174.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's billing and coding office",
+   "next_step": "Ask for a coding review of 12001-59 against the visit record, and ask them to remove the $696.00 charge. Corrected charges would be $2,989.00. With 75% off, your balance would be $747.25. Ask for a corrected itemized statement before you pay."
+  }
+ ],
+ "patient_should_owe": 747.25,
+ "questions": [
+  "The shoulder X-ray is billed twice, the second time with code 76, which means a repeat of the same test. That can be proper, but these papers do not show why it was repeated. Do you remember a second shoulder X-ray? If not, ask the hospital for the X-ray reports.",
+  "The heart damage blood test is billed 4 times. Repeat tests can be normal in an emergency visit, but the lab results are not in these papers. You can ask for the results to confirm that 4 were done.",
+  "The papers show no payments from you. If you have already paid something, subtract it from the $747.25. If you paid more than that, ask for the extra back."
+ ],
+ "case_id": "FB4-064"
+}

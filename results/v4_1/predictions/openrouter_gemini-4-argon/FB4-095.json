@@ -1,0 +1,42 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your cost share goes over your plan's in-network yearly out-of-pocket limit of $4,750.00. Before this visit, you had already paid $4,681.00 toward the limit, leaving only $69.00 before your plan must pay 100% of covered in-network care. Instead of capping your share at $69.00, the plan and hospital billed you the full 10% coinsurance of $127.00, which is $58.00 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 58.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderdale Mutual Health Plan must reprocess the claim to apply your $4,750.00 yearly out-of-pocket limit, and Quillshaw Regional Hospital must update your bill to $69.00.",
+   "next_step": "Call Cinderdale Mutual Health Plan at 555-0174 and ask them to reprocess claim C9177150 so your share is capped at the remaining $69.00 of your $4,750.00 yearly limit. Also call Quillshaw Regional Hospital billing at 555-0182 to put a hold on account FJ-21205 until the corrected explanation of benefits arrives."
+  }
+ ],
+ "patient_should_owe": 69.0,
+ "questions": [
+  "The hospital billed twice for a wrist X-ray (code 73110 and code 73110-76, which indicates a repeat X-ray on the same day). Did you actually have a second set of wrist X-rays taken during your visit?"
+ ],
+ "case_id": "FB4-095"
+}

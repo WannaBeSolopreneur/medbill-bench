@@ -1,0 +1,77 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed two overlapping complete blood count tests on the same day: code 85025 (blood cell count with white cell types) and code 85027 (blood cell count without white cell types). Under Medicare (CMS) coding rules, code 85027 is included in code 85025 and cannot be billed separately, which adds $220.00 in gross charges and $71.20 to your share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 71.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital and Ambershaw Employee Health Plan",
+   "next_step": "Ask Osierthwaite Memorial Hospital billing to remove CPT code 85027 as a duplicate blood count under CMS coding rules and submit a corrected claim to Ambershaw Employee Health Plan."
+  },
+  {
+   "what_is_wrong": "The hospital bill from November 3, 2026 does not include your financial assistance approval from November 9, 2026. Under the hospital's financial assistance policy, an approved patient cannot be charged more than the amounts generally billed (AGB) limit of 20% of gross charges, even with insurance. On the current gross charges of $2,479.00, the 20% cap is $495.80 ($281.40 less than the $777.20 billed). Once the invalid $220.00 charge for code 85027 is removed, the remaining gross charges are $2,259.00 and your 20% cap is $451.80, reducing your remaining $706.00 coinsurance by another $254.20.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    },
+    {
+     "document": "assistance_letter",
+     "line": 6
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 254.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital",
+   "next_step": "Contact Osierthwaite Memorial Hospital billing to apply your November 9, 2026 financial assistance approval and cap your out-of-pocket balance at 20% of the corrected gross charges ($451.80)."
+  }
+ ],
+ "patient_should_owe": 451.8,
+ "questions": [],
+ "case_id": "FB4-046"
+}

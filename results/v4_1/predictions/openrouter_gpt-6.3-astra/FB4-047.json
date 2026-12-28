@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you for six heart damage blood tests, but your visit record documents only four. The two extra tests cost $290 each.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 580.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchcroft Memorial Hospital billing department",
+   "next_step": "Call 555-0182 and ask the hospital to correct code 84484 from six units to four. Send a copy of your visit record and request a corrected hospital bill for $12,480.00."
+  },
+  {
+   "what_is_wrong": "The anesthesia provider charged for 10.4 time units, but the anesthesia record shows only 122 minutes, from 7:45 AM to 9:47 AM. Under Medicare's anesthesia billing rules, that is 8.1 time units. Adding the three base units and multiplying by $87 gives a correct charge of $965.70 instead of $1,165.80.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 200.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenmere Anesthesia Partners billing department",
+   "next_step": "Call 555-0124 and request that the anesthesia time be corrected to 122 minutes, or 8.1 time units. Send the anesthesia record and request a revised bill for $965.70."
+  },
+  {
+   "what_is_wrong": "The hospital billed $13,060.00 against its $12,000.00 good faith estimate. Even after removing the $580.00 in extra blood tests, the hospital bill is still $480.00 above its estimate. As an uninsured patient, you qualify for the federal patient-provider dispute resolution process because the hospital's charges exceed its own estimate by at least $400. The remaining $480.00 is disputable, not automatically cancelled.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 4
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 480.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Larchcroft Memorial Hospital or a federal patient-provider dispute resolution reviewer",
+   "next_step": "Ask the hospital to honor its $12,000.00 estimate. If it refuses, start a federal patient-provider dispute through CMS at cms.gov/medical-bill-rights or call 1-800-985-3059. File within 120 calendar days of the first hospital bill dated November 12, 2026, which means by March 12, 2027. Do not let negotiations make you miss that deadline. Keep copies of the estimate, original bill, corrected bill and visit record."
+  }
+ ],
+ "patient_should_owe": 15302.7,
+ "questions": [
+  "Can the hospital justify the remaining $480.00 above its estimate with documentation of unexpected, medically necessary care? If the dispute resolves fully in your favor, your total would fall from $15,302.70 to $14,822.70.",
+  "Was the second blood cell count on hospital bill line 15 actually performed? It is marked as a repeat procedure, so the available papers do not establish that it is an improper duplicate. Ask for the laboratory results and collection times for both tests."
+ ],
+ "case_id": "FB4-047"
+}

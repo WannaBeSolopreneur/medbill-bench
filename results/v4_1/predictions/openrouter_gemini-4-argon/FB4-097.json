@@ -1,0 +1,106 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Saffroncote Memorial Hospital has not applied its 100% financial assistance discount to your hospital bill. You submitted a complete application within 240 days of the first bill, and your household income of $127,224.00 for a household of 6 is at or below 300% of the Federal Poverty Guideline, which qualifies you for a 100% discount on your hospital balance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 2645.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital billing department",
+   "next_step": "Contact Saffroncote Memorial Hospital billing at 555-0108 and ask them to process your November 17, 2026 financial assistance application and apply the 100% discount to account SC-46872."
+  },
+  {
+   "what_is_wrong": "The hospital bill includes a $22.00 charge for the doctor's reading of the knee X-ray (code 73562-26), even though the reading was performed and billed separately by Fernhurst Radiology Group and the hospital already billed for the X-ray itself (code 73562).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 22.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital billing department",
+   "next_step": "Ask Saffroncote Memorial Hospital billing to remove the duplicate professional charge for code 73562-26 ($22.00) from account SC-46872."
+  },
+  {
+   "what_is_wrong": "The hospital billed 4 units of the heart damage blood test (code 84484) at $236.00 per unit ($944.00 total), which exceeds the Medicare (CMS) daily limit (Medically Unlikely Edit) of 3 units per day by 1 unit ($236.00).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 236.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital billing department",
+   "next_step": "Ask Saffroncote Memorial Hospital billing to reduce code 84484 from 4 units to the CMS maximum of 3 units, removing $236.00 from the charge."
+  }
+ ],
+ "patient_should_owe": 22.0,
+ "questions": [],
+ "case_id": "FB4-097"
+}

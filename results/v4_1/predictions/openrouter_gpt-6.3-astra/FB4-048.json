@@ -1,0 +1,113 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurance incorrectly applied the $271 routine screening mammogram to your deductible. You were 48, the screening was in network, and your previous screening was more than two years earlier. Federal preventive-care rules require your non-grandfathered plan to cover this screening without charging you a deductible, copayment or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 271.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelcote Employee Health Plan must reprocess the claim, and Dapplefold Breast Imaging Center must update your balance.",
+   "next_step": "Call the plan at 555-0152 about claim C8153625. Request reprocessing as an in-network preventive screening mammogram with zero patient cost under federal preventive-care rules. Provide the imaging order if needed. Call the imaging center at 555-0167 and ask it to put the bill on hold until the claim is corrected. If the plan refuses, file a formal appeal."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you $481.25, but your insurance says your share is only $336.75. The hospital calculated your coinsurance using higher allowed amounts than the insurer approved. As an in-network patient, you should not have to pay the extra $144.50.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 144.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderholt Memorial Hospital's billing department.",
+   "next_step": "Call hospital billing at 555-0196 immediately because the stated payment deadline has passed. Reference account NW-64109 and insurance claim C7810495. Send them the explanation of benefits showing your $336.75 responsibility, request a corrected statement, and ask them to suspend collections while they correct the balance. Pay only the corrected $336.75."
+  }
+ ],
+ "patient_should_owe": 336.75,
+ "questions": [],
+ "case_id": "FB4-048"
+}

@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 1700.0,
+ "questions": [
+  "Section 4 of the hospital's financial assistance policy caps what an approved patient can be personally charged at the Amounts Generally Billed (AGB) limit of 28% of gross charges ($2,240.00 on $8,000.00 in gross charges). Because your post-insurance balance of $1,700.00 is already below that $2,240.00 cap, the Section 4 limit alone results in a $0.00 adjustment. Does the hospital's full financial assistance policy include another section that grants a specific percentage discount off your remaining out-of-pocket balance after insurance?"
+ ],
+ "case_id": "FB4-020"
+}

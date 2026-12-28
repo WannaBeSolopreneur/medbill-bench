@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 4120.0,
+ "questions": [
+  "The papers look right. The surgeon's $4,120.00 balance is the $6,200.00 charge minus the plan's $2,080.00 payment, and it is due December 20, 2026. It includes the $520.00 share on your insurer's explanation of benefits, so do not pay that separately. The hospital bill is already at $0.00.",
+  "The explanation of benefits says you pay $520.00, but it also says the surgeon may bill more if you gave valid written consent. The form you signed appears valid: it shows you received the notice on October 8, 2026, more than 72 hours before the October 14 surgery. You signed before surgery, the surgeon was not in a specialty where this kind of consent is barred, and the bill matches the $6,200.00 estimate.",
+  "Do the dates and statements on the form match what you remember? If you did not get the notice on October 8, were pressured to sign, were not given a copy, or cancelled your consent in writing before surgery, the consent may not be valid and your share could be $520.00 instead. In that case, before paying more than $520.00, contact the surgeon's billing office (555-0131), your plan (555-0132) and the federal No Surprises Help Desk (1-800-985-3059).",
+  "If the form is accurate but $4,120.00 is hard to pay at once, you can ask Redgate billing (555-0131) before December 20, 2026 about a payment plan or a discount. They do not have to agree to a discount."
+ ],
+ "case_id": "FB4-005"
+}

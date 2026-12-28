@@ -1,0 +1,79 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital owes you a refund for your October 16, 2026 surgery. You paid $650.00 based on the plan's first decision. The plan then replaced that decision, lowered your share to $526.52, and paid the hospital $123.48 more. The hospital kept your full payment. Its account history shows the extra plan payment, says no refund was issued, and lists your balance as $0.00 instead of showing a credit.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 123.48,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Heronbrae Memorial Hospital billing office, 555-0110",
+   "next_step": "Call or write to the hospital about account KS-17263. Ask for a $123.48 refund, and send copies of the corrected explanation of benefits (claim R463944-2) and your $650.00 receipt. If they refuse, ask the plan's member help line, 555-0130, to contact the hospital."
+  },
+  {
+   "what_is_wrong": "You were billed twice for the doctor's reading of your December 1, 2026 head CT. Both the hospital and Thornwick Radiology Group billed code 70450-26, each with an $8.40 share for you. The report shows Thornwick did the reading, so the hospital's charge for it should come off.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 8.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heronbrae Memorial Hospital billing office, which should remove the line and send the plan a corrected claim",
+   "next_step": "Ask the hospital to remove the 70450-26 line from account WM-36489, send a corrected claim to the plan, and send you a new statement for $131.60. Tell the plan that claim C4225450 includes a reading done by Thornwick. Ask the hospital to put the disputed $8.40 on hold in the meantime."
+  }
+ ],
+ "patient_should_owe": 140.0,
+ "questions": [
+  "The $140.00 is $131.60 to the hospital for December 1 plus $8.40 to Thornwick Radiology Group. It does not subtract the $123.48 refund, which is owed to you separately. If the hospital applies that refund to your December bill instead of sending it to you, you would have $8.12 left to pay the hospital and $8.40 to pay Thornwick.",
+  "The corrected surgery claim uses 20% coinsurance, but your 2026 benefit summary says 10% after the deductible. The summary is short and may leave out a different rate for outpatient surgery, so this is not proof of an error. Ask the plan which rate applies. If it is 10%, your surgery share would be about $336.09, and you would be due about $190.43 more back.",
+  "The hospital billed a second head CT on the same day (70450-76, your share $18.10). The 76 marks a repeat test, which can be correct, but your papers include only one reading report and it does not say how many scans were done. Did you have two head scans that day? If not, or if you are unsure, ask the hospital for the record of the second scan. I have left this charge in what you owe.",
+  "There is no explanation of benefits for the Thornwick bill. Before you pay the $8.40, ask the plan to confirm that it processed that claim and that this is your share.",
+  "The corrected claim changed the deductible you had left from $300.00 to $145.65. The papers do not explain why. You can ask the plan to confirm the $145.65 figure."
+ ],
+ "case_id": "FB4-090"
+}

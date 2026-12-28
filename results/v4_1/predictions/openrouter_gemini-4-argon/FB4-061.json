@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 127.0,
+ "questions": [
+  "Did you actually have two complete sets of wrist X-rays taken during your visit (for example, before and after setting a bone), as shown by the repeat procedure code 73110-76 on line 17 of the hospital bill?"
+ ],
+ "case_id": "FB4-061"
+}

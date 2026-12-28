@@ -1,0 +1,79 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Code 12001-59 (small cut closed with stitches, $489.00) was billed with modifier 59 alongside code 29515 (short leg splint, $335.00). According to the visit record, both procedures were performed on the same body site (right lower leg) during the same session, so modifier 59 (which requires a separate anatomical site or separate session) is not supported under Medicare NCCI coding rules.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 489.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cloverham General Hospital billing department",
+   "next_step": "Ask the hospital billing department to remove the $489.00 charge for code 12001-59 because the visit record shows both procedures were on the right lower leg during the same session."
+  },
+  {
+   "what_is_wrong": "As a 501(c)(3) tax-exempt hospital, Cloverham General Hospital violated IRS Section 501(r) rules by reporting your accounts to consumer credit reporting agencies on February 17, 2027\u2014before the mandatory 120-day waiting period from the first post-discharge bill had passed (Account FM-60776 was first billed on November 26, 2026, only 83 days before credit reporting, and when bills are combined, the hospital must wait 120 days from the first bill of the most recent episode of care).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Cloverham General Hospital billing and collections department",
+   "next_step": "Demand that the hospital immediately retract the credit bureau reporting under IRS Section 501(r)(6), and request a Financial Assistance Policy (FAP) application since you still have at least 240 days from the first bill date to apply for financial assistance."
+  }
+ ],
+ "patient_should_owe": 3716.0,
+ "questions": [
+  "Depending on your household income, you may qualify for free or discounted care under the hospital's 501(c)(3) Financial Assistance Policy, which could further reduce the $3,716.00 balance."
+ ],
+ "case_id": "FB4-036"
+}

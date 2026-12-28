@@ -1,0 +1,94 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine screening mammogram was charged to your deductible, but it should have cost you $0. You were 60, had no symptoms, were at average risk, and used an in-network center. Your last screening was more than two years earlier. Your plan is not grandfathered, so federal preventive care rules require it to pay in full for this screening, with no deductible or coinsurance.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 327.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlgate Employee Health Plan must reprocess the claim. Thornstead Breast Imaging Center should then change your balance to $0.",
+   "next_step": "Do not pay the $327.00. Call Marlgate at 555-0155 and ask them to reprocess claim C3518224 as in-network preventive screening with no cost to you. If they refuse, file a written appeal and include the imaging order. Plans generally must allow 180 days from when you received the denial notice, and this one was processed October 22, 2026. Call Thornstead Breast Imaging at 555-0185 and ask them to hold account MW-40728 while this is fixed."
+  },
+  {
+   "what_is_wrong": "You were billed twice for the doctor's reading of the same head CT on October 12, 2026. Both the hospital and Thornstead Radiology Group charged for it (code 70450-26). The report shows that Thornstead Radiology Group did the reading, so the hospital's charge for it should come off. The hospital's separate charge for doing the scan (code 70450) is not a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 18.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clovergarth General Hospital must remove the charge and send a corrected claim to Marlgate Employee Health Plan.",
+   "next_step": "Call Clovergarth General Hospital billing at 555-0133 about account JA-79118. Ask them to remove the 70450-26 line, send a corrected claim to Marlgate, and give you a new statement for $330.60. The 30-day payment period on the November 12 statement has just passed, so call soon and ask them to keep the account out of collections while they correct it. You can also ask about a payment plan. The $18.30 on the Thornstead Radiology Group bill is the valid charge for the reading."
+  }
+ ],
+ "patient_should_owe": 348.9,
+ "questions": [
+  "The $348.90 total is $330.60 to Clovergarth General Hospital plus $18.30 to Thornstead Radiology Group. It matches the hospital's original balance only by coincidence: the hospital's duplicate $18.30 comes off, and the radiology group's valid $18.30 is added.",
+  "There is no explanation of benefits for the Thornstead Radiology Group bill. Before paying the $18.30, ask Marlgate to confirm that the claim was processed and that this is your share.",
+  "Your papers show $7,833.00 counted toward your $8,250.00 yearly limit before the hospital claim, which leaves $417.00. The $348.90 fits within that, so the limit does not lower these bills. If you had other in-network care in 2026, ask Marlgate for your current total, because later bills could go over the limit.",
+  "Ask Marlgate whether the $327.00 for the screening was counted in your deductible and yearly limit totals, and how those totals will change once the claim is corrected."
+ ],
+ "case_id": "FB4-086"
+}

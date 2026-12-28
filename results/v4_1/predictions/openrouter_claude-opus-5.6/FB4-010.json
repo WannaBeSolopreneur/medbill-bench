@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 600.0,
+ "questions": [
+  "Nothing looks wrong. The three charges add up to $2,400.00, the approved 75% discount is $1,800.00, and that leaves $600.00, due December 31, 2026. This is also below the hospital's limit for patients on assistance (31% of $2,400.00 = $744.00).",
+  "The 75% discount level matches your application. I used the 2026 federal poverty guideline for a household of 3 in the 48 states or DC, which is $27,320. That guideline is not printed in your papers. 250% of it is $68,300 and 300% is $81,960. Your stated income of $68,350.00 falls between them, so the policy gives 75%.",
+  "Your income is only $50 above the cutoff for a 100% discount. Is the $68,350.00 on your application exactly right, and is 3 the correct household size? If either was a mistake, call billing at 555-0141 before the due date, ask for a new review, and send proof. If both are correct, the 75% discount stands.",
+  "Have you already paid anything toward this visit? The bill shows no payments. If you did pay, ask the hospital to apply it to the $600.00."
+ ],
+ "case_id": "FB4-010"
+}

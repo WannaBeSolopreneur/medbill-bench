@@ -1,0 +1,186 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The emergency hospital is charging you $2,726 more than you owe. Federal No Surprises Act protections apply to out-of-network emergency care. You only owe the in-network cost-sharing amount of $762, which you have already paid.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 2726.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center's billing department.",
+   "next_step": "Call 555-0121 and dispute the entire remaining balance on account CH-24881. Send a copy of your insurance explanation of benefits and request a zero-balance statement under the No Surprises Act. If the hospital refuses, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The hospital and the radiology group both charged for the doctor's reading of the same chest X-ray. The signed report identifies Hazelstead Radiology Group as the reader, so the hospital's separate $21 reading charge appears to be a duplicate. This charge is already included in the hospital balance you do not owe.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 21.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Rowanbeck Medical Center's billing and coding department.",
+   "next_step": "Ask the hospital to remove its duplicate professional reading charge, code 71046-26, and submit a corrected claim to your insurer. Provide the radiology report and the separate radiologist's bill."
+  },
+  {
+   "what_is_wrong": "The in-network MRI hospital is asking for $908, but your insurer says your responsibility is only $700 before correcting the deductible error. The hospital has not applied the full insurance discount.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 208.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelstead Imaging Hospital's billing department.",
+   "next_step": "Call 555-0135 about account MJ-67982. Ask the hospital to apply the full contracted discount, remove the extra $208 and put the account on hold while your insurer corrects the deductible."
+  },
+  {
+   "what_is_wrong": "Your insurer failed to carry forward the $762 emergency-care deductible credit when processing your MRI. Emergency cost sharing must count toward your in-network deductible. Only $638 remained of your $1,400 annual deductible. On the $700 MRI allowance, you should owe $638 plus 25% of the remaining $62, or $653.50 altogether. The insurer assigned you $46.50 too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 9
+    }
+   ],
+   "amount_usd": 46.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sparrowwick Mutual Health Plan.",
+   "next_step": "Call 555-0145 and request a deductible correction and reprocessing of MRI claim C8243567. Refer to emergency claim C7917752 and its $762 deductible credit. Request a corrected explanation of benefits showing $653.50 as your MRI responsibility and $46.50 as the insurer's payment."
+  }
+ ],
+ "patient_should_owe": 683.5,
+ "questions": [
+  "Has Sparrowwick processed Hazelstead Radiology Group's separate $30 professional claim? No explanation of benefits for that claim was provided. The $683.50 total includes the full $30 provisionally, plus $653.50 for the MRI and $0 remaining for the emergency hospital. Your actual total could be lower.",
+  "Will the insurer's reprocessing of the separate radiology claim or the hospital's duplicate reading charge change your deductible credits? Ask for an updated deductible history and corrected explanations of benefits before making final payments."
+ ],
+ "case_id": "FB4-074"
+}

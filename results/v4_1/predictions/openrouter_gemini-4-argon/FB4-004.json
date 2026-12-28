@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan applied your routine in-network screening mammogram (CPT 77067) to your deductible instead of covering it at 100% with no cost-sharing. Because you are 52 years old, have no symptoms, had your last screening two years ago, used an in-network provider, and are on a non-grandfathered health plan, federal preventive care law (the Affordable Care Act) requires the plan to cover this routine screening with $0 deductible, copay, or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 8
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    }
+   ],
+   "amount_usd": 212.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Beacon Ridge Employee Health Plan (and Dunmore Vale Breast Imaging Center once the claim is reprocessed)",
+   "next_step": "Call Beacon Ridge Employee Health Plan at 555-0181 to appeal or request reprocessing of claim BR-26-55102 as an ACA preventive screening service (CPT 77067) with $0 cost-sharing. Also call Dunmore Vale Breast Imaging Center billing at 555-0182 to ask them to place account DV-5508 on hold while the insurer reprocesses the claim."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-004"
+}

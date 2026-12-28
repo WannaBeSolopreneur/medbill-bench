@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 28.52,
+ "questions": [
+  "Does your Medicare Summary Notice confirm the $142.62 allowed amount and the $28.52 patient responsibility? The bill's calculation is correct, but I cannot independently verify the 2026 Medicare fee schedule amount from the supplied papers.",
+  "Does the doctor's clinical documentation support billing code 99214? The visit record confirms the date and office setting but does not describe the medical complexity or time spent."
+ ],
+ "case_id": "FB4-021"
+}

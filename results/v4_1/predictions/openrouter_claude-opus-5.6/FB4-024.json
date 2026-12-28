@@ -1,0 +1,83 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's group is billing you more than your in-network share, and the form you signed does not allow it. The surgery was planned at an in-network hospital, so federal surprise billing rules limit an out-of-network surgeon to your in-network share unless you gave valid consent. Because the appointment was made well ahead (October 1), the notice had to reach you at least 72 hours before surgery. You received it October 27 at 5:30 PM for surgery on October 30 at 12:45 PM, which is only about 67 hours. The consent is not valid even though you signed it. Your share is $197.25, not $2,639.25, so $2,442.00 is not owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 2442.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group (billing 555-0148)",
+   "next_step": "Do not pay the $2,639.25. Write to Osierlea Surgery Group about account LK-18561. Say the notice came less than 72 hours before surgery, so the consent is invalid, and ask for a corrected bill of no more than $197.25. Include copies of the consent form and the insurer's explanation of benefits. If they refuse or threaten collections, tell Hollybrae (555-0142) and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon's group billed separately for a second procedure that should be included in the bunion repair. Under the Medicare coding rules named on the bill, code 28285 is bundled into 28296 when both are done on the same toe in the same session. The '-59' added to the code claims it was separate, but the operation record shows both on the left big toe in session 1. The $765.00 charge should come off. These dollars overlap with the first finding, so they are not subtracted twice.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group, by sending a corrected claim to Hollybrae Mutual Health Plan",
+   "next_step": "In the same letter, ask the group to remove 28285-59 and send a corrected claim to Hollybrae. Then ask Hollybrae to reprocess claim C4123687 and send you a new explanation of benefits."
+  }
+ ],
+ "patient_should_owe": 1636.5,
+ "questions": [
+  "The $1,636.50 is $1,439.25 to the hospital plus $197.25 to the surgeon's group. The hospital bill matches the insurer's explanation of benefits, and I found no error in it.",
+  "Could your $197.25 surgeon share go down? The insurer's $789.00 allowed amount covers both surgeon lines together and does not show how much was for 28285. If the claim is corrected, your share may drop, but these papers do not show by how much.",
+  "Have you already paid anything to the surgeon's group or the hospital? The bills show no patient payments. If you paid the surgeon's group more than $197.25, ask for the extra back.",
+  "Did the surgeon also work on a different toe? The operation record lists only the left big toe, but the bill describes a small toe. If the record is wrong, the second finding could change. The first finding would not.",
+  "Do you have other 2026 medical bills? With these two shares, your yearly total would be $6,728.50, just $21.50 below your $6,750.00 in-network limit, assuming nothing else has been counted since. Ask Hollybrae to confirm that both shares were counted."
+ ],
+ "case_id": "FB4-024"
+}

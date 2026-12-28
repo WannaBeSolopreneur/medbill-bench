@@ -1,0 +1,130 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you $2,756.00, but your plan says your in-network share is $179.00. The surgeon is out of network, but the surgery was at an in-network hospital, so federal surprise billing rules limit you to your in-network share unless you gave valid consent. The form you signed does not meet the timing rule. Your appointment was made more than 72 hours ahead, so you had to get the notice at least 72 hours before surgery. You got it on October 30 at 5:15 PM for surgery on November 2 at 7:00 AM, only about 62 to 63 hours before. The extra $2,577.00 is not allowed.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 2577.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossbrae Surgery Group",
+   "next_step": "Do not pay the $2,756.00. Call 555-0147, then write, to say the consent is not valid because the notice came less than 72 hours before surgery. Ask them to remove the $2,577.00 above your in-network share. If they refuse, contact your plan and the federal No Surprises Help Desk at 1-800-985-3059. The remaining $179.00 should also drop to $0 because of your yearly limit (see the yearly limit finding)."
+  },
+  {
+   "what_is_wrong": "Your plan charged you more than your $7,500.00 yearly limit. You had $6,869.00 counted before the hospital claim, so only $631.00 was left for the year. The plan assigned you $915.20 for the hospital, $179.00 for the surgeon and $90.09 for anesthesia, a total of $1,184.29. That is $553.29 too much. The hospital claim was processed first, so its share should be $631.00 and the other two should be $0. The surgeon share counts toward the limit because surprise billing rules treat it as in-network cost sharing.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 553.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramgarth Mutual Health Plan, which must reprocess the claims. The hospital, surgeon and anesthesia group must then correct their bills.",
+   "next_step": "Call the plan at 555-0178 and ask it to reprocess claims C9985552, C1289553 and C8141615 using the $7,500.00 limit. If it refuses, file a written appeal. Ask all three billing offices to put your accounts on hold until corrected statements are issued."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for too much time. The record shows 7:00 AM to 8:33 AM, which is 93 minutes. Under the Medicare rules named on the bill, each 15 minutes is one unit, so 93 minutes is 6.2 units, not 9.3. The allowed amount should be (5 + 6.2) x $63.00 = $705.60, not $900.90. Your 10% share would be $70.56 instead of $90.09, a difference of $19.53. This $19.53 is already inside the yearly limit finding, so it is not subtracted twice.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcombe Anesthesia Partners, by sending a corrected claim to the plan",
+   "next_step": "Call 555-0102 and ask them to correct the time units from 9.3 to 6.2 and send the plan a corrected claim. Do not pay the $90.09 now. Once your yearly limit is applied, your share of this bill should be $0."
+  }
+ ],
+ "patient_should_owe": 631.0,
+ "questions": [
+  "Have you already paid anything on these bills? The statements show no patient payments. If you did pay, subtract it from the $631.00 and ask for a refund of anything extra.",
+  "Did the plan process any other claims for you between November 22 and November 29, 2026? The $631.00 is based on the hospital claim being processed first. A different order could change which provider gets the money, but not the total of $631.00 for these bills, unless other claims used up part of your limit.",
+  "Did you get an earlier copy of the surgeon's notice, before October 30, 2026 at 5:15 PM? The papers show only that one delivery time, and an earlier one could change the consent finding."
+ ],
+ "case_id": "FB4-032"
+}

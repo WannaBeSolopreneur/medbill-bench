@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 4361.0,
+ "questions": [
+  "I found no errors in these papers. The six charges add up to $4,361.00, no service is billed twice, and the service descriptions match their codes. I can't tell from these papers whether each service was actually done. If you don't remember one of them, ask the hospital for your visit records.",
+  "You appear to miss the hospital's financial aid by a very small amount. The 2026 federal poverty guideline for 7 people in the 48 states or DC is $50,040, so the 350% limit is $175,140. Your application lists $175,225, which is $85 over, and the policy gives a 0% discount above 350%. The policy's 45% cap applies only to approved patients, so it does not lower this bill either.",
+  "Is the $175,225 income figure exactly right for the 12 months the hospital counts, and is 7 the right household size? Because you are only $85 over, a real correction could matter. At or below $175,140, the 70% discount would apply and you would owe $1,308.30. Only correct the form if the facts support it.",
+  "There is no decision letter for your October 31, 2026 application. Ask billing at 555-0110 for the written decision, which income period and poverty guideline year they used, and whether they make exceptions for people just over the limit. Applications are accepted for 240 days after the first bill, which is until about June 12, 2027.",
+  "Before you pay, you can ask billing for a self-pay discount or an interest-free payment plan. These papers do not promise either one, so get any agreement in writing."
+ ],
+ "case_id": "FB4-026"
+}

@@ -1,0 +1,116 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 75% discount when its own financial assistance policy entitles you to a 100% discount. The 2026 federal poverty guideline for a household of three in Michigan is $27,320. The hospital's 250% cutoff is therefore $68,300. Your accepted household income of $68,275 is $25 below that cutoff. Your entire hospital bill should be covered.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 975.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital's financial assistance and billing departments.",
+   "next_step": "Call 555-0152 and request a financial assistance redetermination for account WE-33690. Explain that your accepted income of $68,275 is below the 2026 household-of-three cutoff of $68,300 for full assistance. Request a 100% discount, a corrected statement showing a zero balance, and a hold on collections while the correction is processed. Do not pay the $975.25 while this is being corrected."
+  },
+  {
+   "what_is_wrong": "The hospital used billing modifier 59 to charge separately for stitching the cut and applying the splint. Your visit record shows both procedures were performed on the same right lower leg during the same session. The record does not establish the separate circumstances needed to justify bypassing the Medicare billing edit. Correcting this would not save you additional money because you already qualify for full financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "The hospital's medical coding and billing department.",
+   "next_step": "Ask for a coding review of procedures 29515 and 12001-59 under Medicare's procedure-bundling rules. Ask the hospital to remove the unsupported separate charge unless it can provide documentation justifying the modifier."
+  },
+  {
+   "what_is_wrong": "The hospital billed six units of the heart damage blood test, code 84484, on one date. This exceeds the standard Medicare outpatient medically unlikely unit limit and warrants a review of the number of tests billed and the supporting medical records. Your full financial assistance means this issue should not create any additional patient balance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "The hospital's laboratory billing and medical coding departments.",
+   "next_step": "Request the laboratory orders, collection times and results for all six tests. Ask the hospital to review the units against the applicable Medicare outpatient billing limit and correct any unsupported units."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Were two separate full foot X-rays actually performed? The hospital billed a second X-ray with repeat-procedure modifier 76 on hospital_bill line 18. The modifier can be legitimate, but the supplied visit record does not confirm a second examination. Ask for both imaging reports and their times."
+ ],
+ "case_id": "FB4-044"
+}

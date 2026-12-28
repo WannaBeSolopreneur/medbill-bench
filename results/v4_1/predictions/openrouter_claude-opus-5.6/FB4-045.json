@@ -1,0 +1,54 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill uses the wrong place of service. It was billed with code 11 (a doctor's office), but the visit record says you were seen in an on-campus hospital outpatient department, which is code 22. Medicare pays the doctor a lower 'facility' rate for visits there, so the $142.62 allowed amount and your $28.52 share are too high. The papers do not show the correct rate. I estimate it at about $92.30 for your area, which makes your 20% share about $18.46, or about $10.06 less than billed. The exact figures must come from the 2026 Medicare fee schedule.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 16
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 10.06,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Eldercote Medical Associates' billing office. It must send Medicare a corrected claim, and then send you a corrected statement.",
+   "next_step": "Before paying the $28.52, call billing at 555-0115. Say: 'My October 21, 2026 visit, account MN-39424, was billed as place of service 11, but your visit record says on-campus hospital outpatient department. Please check this, correct the claim to place of service 22 with the facility rate, and send me a new statement.' Ask them to put the account on hold in the meantime. Then compare the new bill with your Medicare Summary Notice. If they will not fix it, call 1-800-MEDICARE (1-800-633-4227)."
+  }
+ ],
+ "patient_should_owe": 18.46,
+ "questions": [
+  "What is the exact 2026 Medicare facility rate for code 99214 in locality 12302-01? The $18.46 you should owe and the $10.06 difference are my estimates, not figures from your papers. Ask the billing office for the exact rate, or check Medicare's online Physician Fee Schedule lookup. Your correct share is 20% of that rate.",
+  "Is the visit record right about where you were seen? If you were actually seen in a regular doctor's office, the bill's place code would be correct and the $28.52 would stand.",
+  "Did the hospital send, or will it send, a separate bill for this visit? Hospital outpatient departments often charge their own fee. None is in these papers, so it is not included in what you owe here.",
+  "Do you have a Medigap plan, Medicaid or other secondary insurance? It may cover some or all of your 20% share. The bill lists only Medicare Part B.",
+  "Do you have your Medicare Summary Notice for this visit? It would show what Medicare actually approved and the most you can be billed."
+ ],
+ "case_id": "FB4-045"
+}

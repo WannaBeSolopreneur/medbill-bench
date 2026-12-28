@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 16 CT scan as a separate outpatient service. The same hospital admitted you on October 19, and October 16 falls within the 3 days before that admission. Under Medicare's 3-day payment window, diagnostic tests done by the admitting hospital in those days must be included in the inpatient (Part A) claim. They should not be billed separately under Part B, so you should not be charged the $71.29 Part B share. Your Part A deductible was already met and the notice for the stay says you may be billed $0.00, so moving the scan to that claim should not add a cost for you. The outpatient Medicare notice also lists the $71.29, but only because the scan was billed separately.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblethwaite Community Hospital's billing office. It must cancel the separate outpatient claim and include the CT scan in the inpatient claim.",
+   "next_step": "Do not pay the $71.29. Call the hospital at 555-0165 about account CN-39649. Say: \"My October 16 CT was within 3 days before my October 19 inpatient admission here, account JP-10334. Please apply the Medicare 3-day payment window, correct the claims and bring my balance to zero.\" Ask for a corrected statement in writing. If they refuse, call 1-800-MEDICARE and use the appeal instructions and deadline on your Medicare notice."
+  }
+ ],
+ "patient_should_owe": 1003.99,
+ "questions": [
+  "The $1,003.99 is $942.69 to Junipermere Infusion Clinic plus $61.30 to Ashthwaite Medical and Surgical Group. The infusion bill matches its Medicare notice, and the 100 units billed match the four packages of medicine recorded. This total assumes you have not already paid any of these bills. If you have paid the $71.29 for the CT scan, ask for it back.",
+  "There is no Medicare notice here for the November 4 scope procedures. Before paying the $61.30, compare it with the \"You may be billed\" amount on that notice, which you can find in your Medicare account or get from 1-800-MEDICARE.",
+  "Was Medicare's multiple-endoscopy price reduction applied to the November 4 scopes? Billing both procedures looks supported because they were done at different body sites. However, when two related scopes are done in one session, Medicare normally lowers the price of the second one. The bill says it uses the fee schedule amounts and shows no reduction. If it was missed, your share could be lower, by roughly $20. I cannot confirm the exact figure because the papers do not show the base scope price (code 43235), so I have not subtracted it. Ask Ashthwaite billing at 555-0155 about account LJ-43929."
+ ],
+ "case_id": "FB4-043"
+}

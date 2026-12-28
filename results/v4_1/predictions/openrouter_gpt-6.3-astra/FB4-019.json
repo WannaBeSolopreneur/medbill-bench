@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 75% discount when its own financial assistance policy entitles you to a 100% discount. The 2026 federal poverty guideline for a household of three in the 48 states or DC is $27,320. The hospital's full-discount cutoff is 250% of that amount, or $68,300. Your accepted household income of $68,250 is $50 below the cutoff. Your entire $2,400 hospital bill should therefore be covered.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thistledown Memorial Hospital's financial assistance and billing departments.",
+   "next_step": "Call 555-0141 before the December 31 due date and request a correction for account TM-109322. Explain that your accepted income of $68,250 is below the 2026 full-assistance cutoff of $68,300 for a household of three. Ask them to increase your discount from 75% to 100%, remove the remaining $600, and send you a corrected approval letter and a zero-balance statement. Request that billing and collections be put on hold while they correct the error. Keep copies of your request and their response."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-019"
+}

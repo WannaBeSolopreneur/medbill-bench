@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital did not apply your approved financial assistance. Its policy limits your personal responsibility to 28% of the original $8,000 charges, or $2,240. This limit applies even though you have insurance. The hospital billed you $2,600 and applied no financial assistance, so you were overcharged by $360.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 5
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 10
+    }
+   ],
+   "amount_usd": 360.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saint Brannoc Community Hospital's billing and financial assistance departments, not your insurance company.",
+   "next_step": "Call hospital billing at 555-0161 before the December 30 due date. Give them account number SB-448120 and your November 18 financial assistance approval letter. Ask them to apply the 28% amounts generally billed limit under section 4 of their policy, remove the $360 overcharge, and send a corrected statement showing $2,240 due. Ask them to put the account on hold while they correct it. Keep copies of your correspondence."
+  }
+ ],
+ "patient_should_owe": 2240.0,
+ "questions": [],
+ "case_id": "FB4-011"
+}

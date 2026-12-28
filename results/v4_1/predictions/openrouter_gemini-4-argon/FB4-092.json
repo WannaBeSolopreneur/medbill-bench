@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "Because you are uninsured (self-pay), have you asked Cindercote Medical Center for their financial assistance application (mentioned on lines 18-19 of the hospital bill) or an uninsured/self-pay discount?"
+ ],
+ "case_id": "FB4-092"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 1700.0,
+ "questions": [
+  "Nothing looks wrong on these papers. The charges add up to $8,000.00, and the bill matches your insurer's explanation: $1,100.00 deductible plus 20% of the remaining $3,000.00 ($600.00) is $1,700.00.",
+  "The $0.00 financial assistance adjustment looks odd but fits the policy section you sent. The limit is 28% of $8,000.00, which is $2,240.00. For an insured patient, that limit is compared with the part you personally have to pay after insurance. Your $1,700.00 is already below it, so section 4 does not require a further reduction.",
+  "I only have section 4 of the policy and a letter that does not state a specific discount. Before paying, you could ask hospital billing (555-0161): 'Does any other section of the policy give me a further discount based on my income, or was my approval only for the section 4 limit?' If there is a further discount, ask for a corrected bill.",
+  "If you have already paid anything toward this care, check that it was credited, because the statement shows no patient payments. Otherwise, $1,700.00 is due by December 30, 2026. If that is hard to pay at once, ask the hospital about a payment plan before that date."
+ ],
+ "case_id": "FB4-020"
+}

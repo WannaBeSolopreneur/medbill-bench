@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 3789.12,
+ "questions": [
+  "I found no errors in these papers. The total is $2,160.60 to the surgeon, $1,428.60 to the hospital and $199.92 to the anesthesia group. Before paying, check that each office's current balance still matches these amounts, and ask about a payment plan, a discount or financial help if you need it.",
+  "The surgeon's bill is much higher than the $193.60 on the insurer's explanation because you signed a form giving up your balance billing protection. On paper the form looks valid: you got it on October 13 and signed on October 14, more than 72 hours before the October 19 surgery. It names the surgeon's group, gives an estimate that matches the bill, and says in-network surgeons were available. Is all of that true, and did you sign freely? If not, the consent may be open to challenge, and you could call the federal No Surprises Help Desk at 1-800-985-3059.",
+  "Does your plan count the surgeon's $193.60 toward your $5,750.00 in-network yearly limit? I assumed it does not, because the surgeon was out of network and you signed the consent. On that basis, your in-network costs are $4,072.00 + $1,428.60 + $199.92 = $5,700.52, which is under the limit. If the plan does count it, you would be $144.12 over the limit and the plan should cover that amount. Ask Glimmerdale member help at 555-0199, and ask whether any other claims were counted after November 8.",
+  "The surgeon billed two knee scope procedures. The operation record shows they were on different knees (left and right), so billing both is supported. Please confirm that both knees were operated on."
+ ],
+ "case_id": "FB4-030"
+}

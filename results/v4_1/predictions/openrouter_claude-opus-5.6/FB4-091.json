@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 1780.5,
+ "questions": [
+  "Nothing on these papers proves an error. The charges add up to $4,451.00, the allowed amounts add up to $3,561.00, and your 50% share is $1,780.50. The hospital bill and the insurer's explanation of benefits match.",
+  "Your financial assistance approval does not lower this bill under the policy shown. It limits what you can be charged to 42% of gross charges, which is $1,869.42 (42% of $4,451.00). Your $1,780.50 share is already below that limit. You could ask the hospital whether it offers any further discount beyond this limit.",
+  "The two wound cleaning charges look like a possible duplicate, but the visit record shows they were on different body sites (left heel and right shin). That supports billing both, and the -59 marker on the second one.",
+  "The emergency visit (99284) is listed without modifier 25, which is normally used when a visit is billed on the same day as a procedure such as wound cleaning. The papers don't show whether the marker was left off the claim or only off this printout, or whether the visit was separate work. You can ask the hospital billing office (555-0146) to check this. I did not count it as an error or change what you owe.",
+  "The statement dated November 11, 2026 asked for payment within 30 days, and that date has passed. If you have still not paid, call billing at 555-0146 soon to confirm the $1,780.50 balance and pay it or ask for a payment plan, which the bill says is available.",
+  "Have you paid other in-network costs in 2026? Your yearly limit is $4,250.00. If your other 2026 in-network costs that count toward the limit came to more than $2,469.50 before this claim, you may owe less here. Amberwick (555-0122) can tell you your year-to-date total."
+ ],
+ "case_id": "FB4-091"
+}

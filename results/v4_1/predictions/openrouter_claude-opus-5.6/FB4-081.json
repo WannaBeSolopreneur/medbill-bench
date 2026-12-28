@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 748.75,
+ "questions": [
+  "The bill looks right. The charges add up to $2,995.00, the 75% discount is $2,246.25, and that leaves $748.75.",
+  "The 75% discount level matches the hospital's policy, but only just. I used the 2026 federal poverty guideline for 3 people, $27,320, which is not printed in your papers. The 100% discount stops at 250% of that, or $68,300. Your stated income of $68,315 is $15 over. If your household size or 12-month income on the application was wrong, ask the hospital to review it again, because a small correction could change the result.",
+  "The balance is also below the hospital's limit for patients who get assistance, which is 30% of gross charges, or $898.50.",
+  "The chest X-ray is listed twice, but the second one has code 76, which means a repeat of the same test on the same day. That is a valid way to bill it. If you remember only one chest X-ray, ask the hospital for the records of both.",
+  "The papers do not include medical records, so I cannot confirm that each test was done or that the highest emergency visit level fits your care. Nothing in the papers shows that these are wrong.",
+  "Next step: if you agree with the services listed, pay $748.75 or call billing at 555-0131 to ask about a payment plan. The papers do not show a due date, so ask for that too. Keep the approval letter with your records."
+ ],
+ "case_id": "FB4-081"
+}

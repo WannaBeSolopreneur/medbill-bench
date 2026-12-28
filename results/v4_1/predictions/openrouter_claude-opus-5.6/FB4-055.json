@@ -1,0 +1,35 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were billed for two wound cleanings on October 23, 2026: a deeper one (11042) and a surface one (97597). The visit record shows both were done on the same body site (lower back) in the same session. Under Medicare's coding rules (NCCI), the surface cleaning is then part of the deeper cleaning and is not paid separately. The bill added modifier 59 to the surface cleaning, which says it was a separate service, such as at a different site or session. The visit record does not support that.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "visit_record",
+     "line": 9
+    }
+   ],
+   "amount_usd": 19.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniperwold Multispecialty Clinic's billing office. It should remove the 97597-59 charge and send Medicare a corrected claim.",
+   "next_step": "Call the clinic's billing office at 555-0164 and give account HR-33058. Say that the visit record shows 11042 and 97597 on the same site (lower back) in the same session, so modifier 59 is not supported. Ask them to remove the 97597 charge, correct the claim with Medicare, and send you a new statement for $25.94. Do not pay the $19.96 while this is being reviewed. If they refuse, ask for the reason in writing and call 1-800-MEDICARE (1-800-633-4227)."
+  }
+ ],
+ "patient_should_owe": 25.94,
+ "questions": [
+  "Do you have the Medicare Summary Notice for this visit? It is not in these papers. It would show whether Medicare processed both services and what it says you may owe.",
+  "Have you already paid any of this bill? The statement shows no payments. If you paid the full $45.90, ask for $19.96 back."
+ ],
+ "case_id": "FB4-055"
+}

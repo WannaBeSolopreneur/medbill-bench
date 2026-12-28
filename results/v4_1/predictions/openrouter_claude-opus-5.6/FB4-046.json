@@ -1,0 +1,81 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital has not applied your approved financial assistance. Its policy limits what you pay to 20% of gross charges, even with insurance. On the bill as printed, that is 20% of $2,479.00 = $495.80, but you are being asked for $777.20. The bill is dated before your approval letter, so it probably was never updated.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 281.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital billing / financial assistance office",
+   "next_step": "Call billing at 555-0124 about account BB-15674. Say you were approved on November 9, 2026 and ask them to apply the 20% charge limit and send a corrected statement. Ask them to put the account on hold, with no collections, until that is done. Do not pay the $777.20."
+  },
+  {
+   "what_is_wrong": "You were billed twice for overlapping blood counts on the same day. The blood cell count with white cell types (85025) already includes everything in the plain blood cell count (85027). Under the Medicare coding rules this bill says it follows, the plain count should not be charged separately. Removing it takes $220.00 off the gross charges and $71.20 off your share before assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 71.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital billing, which should send a corrected claim to Ambershaw Employee Health Plan",
+   "next_step": "Ask the hospital to remove code 85027 ($220.00), send a corrected claim to your plan, and recalculate your assistance limit on the lower total. Then check that the plan (555-0121) sends you a new explanation of benefits."
+  }
+ ],
+ "patient_should_owe": 451.8,
+ "questions": [
+  "The two amounts above overlap, so do not add them together. With the plain blood count removed, gross charges are $2,259.00 and 20% of that is $451.80. That is $325.40 less than the $777.20 billed.",
+  "Was your blood drawn twice at separate times that day for a medical reason? The papers do not show this. If the hospital can prove the second count was separate and needed, that charge might stand, and your limit would be $495.80 instead of $451.80.",
+  "The bill asked for payment within 30 days of November 3, 2026, and that date has passed. Ask the hospital to confirm that the account has no late fees and has not gone to collections."
+ ],
+ "case_id": "FB4-046"
+}

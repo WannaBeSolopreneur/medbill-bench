@@ -1,0 +1,40 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Wrenbourne Medical and Surgical Group billed separately for a routine post-operative recovery check (code 99212) on November 1, 2026, which was only 23 days after your October 9, 2026 knee replacement surgery (code 27447). Under Medicare rules, routine follow-up visits by the same surgical practice within the 90-day global surgery period are included in the payment for the surgery itself and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 11.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Wrenbourne Medical and Surgical Group",
+   "next_step": "Contact Wrenbourne Medical and Surgical Group billing at 555-0155 and ask them to remove the $126.00 charge and $11.09 coinsurance for the November 1, 2026 office visit (code 99212), as it falls within the 90-day global period for your October 9, 2026 knee replacement (code 27447) and should have been reported as a non-billable post-operative visit (code 99024)."
+  }
+ ],
+ "patient_should_owe": 1735.12,
+ "questions": [],
+ "case_id": "FB4-067"
+}

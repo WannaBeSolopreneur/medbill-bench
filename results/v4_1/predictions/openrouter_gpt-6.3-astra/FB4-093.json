@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 642.8,
+ "questions": [
+  "Was Amberhurst Breast Imaging Center correctly classified as out of network? Your mammogram was a routine preventive screening, but the plan can generally apply a deductible when you use an out-of-network provider and in-network screening is available. Call Driftdale at 555-0194 to confirm the network status and whether an exception applies. Based on the current papers, you owe $311.00 for the screening.",
+  "Have any other claims brought you closer to your yearly out-of-pocket limit? The hospital's $331.80 charge is correctly calculated at 30% of the allowed amount and brings your documented in-network spending to $7,217.80, which is $32.20 below your $7,250.00 limit. Unless the plan has updated that spending total, the hospital balance is correct."
+ ],
+ "case_id": "FB4-093"
+}

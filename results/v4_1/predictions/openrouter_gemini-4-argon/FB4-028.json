@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 16, 2026 office visit (code 99214) was a routine recovery check after your August 25, 2026 gallbladder surgery (code 47562) with the same practice. Under Medicare rules, major surgeries like code 47562 have a 90-day global surgery period that already includes routine follow-up visits, so this visit cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 26.66,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanfell Medical and Surgical Group",
+   "next_step": "Call Rowanfell Medical and Surgical Group billing at 555-0162 and ask them to remove the charge for CPT 99214 on 11/16/2026 (and refile as no-charge post-op code 99024) because it falls within the 90-day global period of your 08/25/2026 surgery."
+  }
+ ],
+ "patient_should_owe": 56.19,
+ "questions": [],
+ "case_id": "FB4-028"
+}

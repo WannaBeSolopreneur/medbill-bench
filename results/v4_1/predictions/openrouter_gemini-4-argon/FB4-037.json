@@ -1,0 +1,128 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Quillbeck Memorial Hospital is balance billing you $3,781.00 for out-of-network emergency care after you already paid your full $1,101.00 in-network cost-sharing amount. Under the No Surprises Act, out-of-network emergency facilities cannot bill you for the difference between their billed charges and the plan's allowed amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 3781.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital",
+   "next_step": "Send Quillbeck Memorial Hospital a copy of the November 6, 2026 EOB and demand that they write off the remaining $3,781.00 balance as required for emergency services."
+  },
+  {
+   "what_is_wrong": "Sorrelwick Mutual Health Plan did not credit the $1,101.00 deductible from your October 17, 2026 emergency visit toward your $1,900.00 annual in-network deductible when processing your November 13, 2026 MRI claim. Under emergency care rules, out-of-network emergency cost-sharing must count toward your in-network deductible. Only $799.00 of your deductible remained ($1,900.00 minus $1,101.00), plus 10% coinsurance on the remaining $251.00 ($25.10), so you should owe $824.10 instead of $1,050.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 225.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwick Mutual Health Plan and Heroncroft Imaging Hospital",
+   "next_step": "Contact Sorrelwick Mutual Health Plan to credit the $1,101.00 emergency deductible and reprocess claim C5472349 so that it pays $225.90 to Heroncroft Imaging Hospital, reducing your MRI bill to $824.10."
+  },
+  {
+   "what_is_wrong": "Quillbeck Memorial Hospital billed a duplicate charge for the head CT (code 70450, $294.00) when only one scan is documented in the test report, and also billed a professional reading fee (code 71046-26, $23.00) on an institutional UB-04 facility claim. Because the insurer bundled the claim into a flat $1,101.00 allowed amount and the remaining balance is already barred as illegal balance billing, these coding errors are already accounted for in the $3,781.00 write-off.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Quillbeck Memorial Hospital",
+   "next_step": "Point out the duplicate 70450 charge and improper 71046-26 facility charge to Quillbeck Memorial Hospital when requesting that they clear the remaining $3,781.00 balance."
+  }
+ ],
+ "patient_should_owe": 847.1,
+ "questions": [
+  "Did Heroncroft Radiology Group submit the $23.00 professional claim (code 70450-26) to Sorrelwick Mutual Health Plan yet, as no EOB is included for that bill?"
+ ],
+ "case_id": "FB4-037"
+}

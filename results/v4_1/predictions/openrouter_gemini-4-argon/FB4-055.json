@@ -1,0 +1,38 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Unbundling error: Surface wound cleaning (CPT 97597) was billed separately with modifier 59 alongside deeper wound cleaning (CPT 11042). However, the visit record shows both procedures were performed on the exact same body site (lower back) during the same session. Under Medicare NCCI coding rules, surface debridement at the same site is included in the deeper debridement code, and modifier 59 cannot be used to bill for it separately.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "visit_record",
+     "line": 9
+    }
+   ],
+   "amount_usd": 19.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniperwold Multispecialty Clinic billing department",
+   "next_step": "Contact the clinic's billing office at 555-0164 and ask them to remove CPT 97597-59 and its $19.96 coinsurance charge, because the medical record shows both debridements were done on the same body site (lower back) in the same session. Ask them to submit a corrected claim to Medicare and send you an updated statement for $25.94."
+  }
+ ],
+ "patient_should_owe": 25.94,
+ "questions": [
+  "Did you have two completely separate wounds on your lower back that were treated, or just one wound? If there was only one wound (as the record indicates), CPT 97597 cannot be billed separately."
+ ],
+ "case_id": "FB4-055"
+}

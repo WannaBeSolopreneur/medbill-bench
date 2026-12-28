@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you separately for a heart ultrasound performed two days before your inpatient admission. Medicare's three-day payment window requires this diagnostic test at the same hospital to be included in the inpatient claim. You should not owe separate outpatient coinsurance for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 111.65,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplefell Regional Hospital's billing department.",
+   "next_step": "Call 555-0110 and ask the hospital to apply Medicare's three-day payment window to the October 13 ultrasound, correct the Medicare claims, and remove the $111.65 balance from account CM-31287. Ask them to put the bill on hold until it is corrected."
+  },
+  {
+   "what_is_wrong": "The surgeon charged you separately for a routine recovery check after your knee replacement. Medicare includes routine postoperative visits in the surgery payment for 90 days after this procedure. Your November 3 visit was only 19 days after surgery, and the same practice was responsible for your aftercare.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 1
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 5
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 1
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 12.33,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwold Medical and Surgical Group's billing department.",
+   "next_step": "Call 555-0107 and ask the practice to remove the November 3 office visit charge under Medicare's 90-day global surgery rule, correct its Medicare claim, and send you a revised statement for account WD-94790."
+  }
+ ],
+ "patient_should_owe": 6.36,
+ "questions": [
+  "Did you actually receive two separate injections on November 4? The second injection has modifier 76, indicating a repeated procedure. Both charges are included in the remaining $6.36 because the papers do not establish that either was billed incorrectly. If you received only one injection, ask the practice to investigate the additional $3.18.",
+  "Were the November 4 injections part of your routine knee surgery aftercare or for an unrelated condition? Ask the practice what each injection was for and whether it should be included in the surgery payment.",
+  "Have you received a Medicare Summary Notice for the surgeon's November charges? The supplied notices cover the hospital claims only. Check the surgeon's charges against that notice before paying the remaining balance."
+ ],
+ "case_id": "FB4-079"
+}

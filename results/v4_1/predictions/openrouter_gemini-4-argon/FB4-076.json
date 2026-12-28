@@ -1,0 +1,87 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Brindlecroft Community Hospital is a 501(c)(3) tax-exempt hospital and violated federal rules (IRS Section 501(r)) by taking an extraordinary collection action\u2014reporting your unpaid bills to consumer credit reporting agencies on February 18, 2027\u2014before the required 120-day waiting period after the first post-discharge billing statements had passed. For account HP-64154 (first billed October 17, 2026), 120 days ended on February 14, 2027, meaning the January 11, 2027 notice threatened reporting as early as February 10, 2027 (too early). More importantly, for account LA-61906 (first billed November 22, 2026), the 120-day period does not end until March 22, 2027, making the February 18, 2027 credit report unlawful.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Brindlecroft Community Hospital",
+   "next_step": "Demand that Brindlecroft Community Hospital immediately retract the credit reporting from all consumer credit reporting agencies and request a Financial Assistance Policy (FAP) application, as you have at least 240 days from the first bill date to apply."
+  },
+  {
+   "what_is_wrong": "On the October 1, 2026 hospital bill (UB-04 institutional claim), the hospital billed both the full chest X-ray code (71046 for $359.00) and the doctor's professional reading component (71046-26 for $26.00). Under Medicare (CMS) coding rules, professional component modifier -26 is not payable on an institutional UB-04 outpatient hospital claim, and billing it alongside the un-modified code on the same institutional statement is an improper duplicate/component charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 26.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindlecroft Community Hospital",
+   "next_step": "Ask Brindlecroft Community Hospital billing to remove the $26.00 charge for code 71046-26 from account HP-64154."
+  }
+ ],
+ "patient_should_owe": 5530.0,
+ "questions": [
+  "Have you applied for Brindlecroft Community Hospital's financial assistance program? If you qualify, your $5,503.00 in remaining hospital charges could be reduced or eliminated, and even if you do not qualify for free care, 501(c)(3) rules may limit what the hospital can charge if you are eligible for assistance."
+ ],
+ "case_id": "FB4-076"
+}

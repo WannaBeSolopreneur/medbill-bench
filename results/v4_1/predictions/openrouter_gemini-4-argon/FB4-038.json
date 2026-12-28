@@ -1,0 +1,92 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "CPT 84484 (heart damage blood test / troponin) is billed for 4 units on a single date of service, which exceeds the Medicare Medically Unlikely Edit (MUE) limit of 3 units per day.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 290.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Nettlefell Memorial Hospital billing department",
+   "next_step": "Ask the hospital to remove 1 excess unit of CPT 84484 ($290.00) in accordance with Medicare MUE coding rules."
+  },
+  {
+   "what_is_wrong": "As a 501(c)(3) tax-exempt hospital, Nettlefell Memorial Hospital violated IRS Section 501(r) rules before reporting your accounts to credit bureaus. When aggregating multiple bills for collection, the hospital must wait at least 120 days from the first billing statement of the most recent visit (November 18, 2026, making the earliest allowable date March 18, 2027), yet the collection notice listed an earliest reporting date of February 8, 2027. In addition, the second hospital bill omitted the required written notice about the hospital's Financial Assistance Policy (FAP), and you are still within the 240-day window from both first bill dates to apply for financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Nettlefell Memorial Hospital billing and compliance department",
+   "next_step": "Demand that the hospital immediately retract the credit bureau reporting due to noncompliance with IRS 501(r)(6) notice requirements, and submit a Financial Assistance Policy application right away (which also requires the hospital to suspend credit reporting while your application is reviewed)."
+  },
+  {
+   "what_is_wrong": "The November 10, 2026 bill charges $280.00 for 1 unit of CPT 80053 (blood chemistry group of 14 tests), whereas the October 2, 2026 bill from the same hospital charges $110.00 for the exact same test.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    }
+   ],
+   "amount_usd": 170.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Nettlefell Memorial Hospital billing department",
+   "next_step": "Request a chargemaster review and ask the hospital to reduce the CPT 80053 charge on account CD-77916 by $170.00 to match the $110.00 rate billed the previous month."
+  }
+ ],
+ "patient_should_owe": 7055.0,
+ "questions": [
+  "What is your household income and size? Because you are within the 240-day IRS 501(r) application period for both bills, applying for the hospital's Financial Assistance Policy could further reduce or eliminate the remaining $7,055.00 balance (or $6,885.00 if the $170.00 lab price increase is also adjusted)."
+ ],
+ "case_id": "FB4-038"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "Do you qualify for the hospital's financial assistance program? Your income and household size could make you eligible for reduced or free care. Call 555-0171 and request the financial assistance policy, application and plain-language summary.",
+  "Can the hospital review both accounts for financial assistance? As of March 1, 2027, both are still within the federal 240-day application period. Apply as soon as possible, preferably before June 12, 2027, for the October visit and July 18, 2027, for the November visit.",
+  "Has the October debt actually appeared on your credit reports? The hospital followed the federal nonprofit-hospital waiting and notification requirements shown in these papers, and it did not report the November account. However, the major credit bureaus generally exclude unpaid medical collections less than one year old. Check your reports and dispute any premature listing.",
+  "Will the hospital suspend further extraordinary collection actions while it reviews your financial assistance application? Ask for written confirmation. If you qualify for assistance, ask the hospital to correct your balances and take the required steps to reverse any applicable collection actions."
+ ],
+ "case_id": "FB4-015"
+}

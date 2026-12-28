@@ -1,0 +1,112 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you separately for a CT scan performed on October 7, three days before your October 10 inpatient admission at the same hospital. Medicare's three-day payment window requires this diagnostic test to be included in the inpatient hospital claim. You should not owe separate outpatient coinsurance for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mosswold General Hospital's billing department",
+   "next_step": "Call 555-0107 and give them accounts KA-18768 and TK-58579. Ask them to apply Medicare's three-day payment window, include the CT scan in the inpatient claim, correct the Medicare billing and remove the $71.29 balance. Ask them to put the account on hold while they correct it."
+  },
+  {
+   "what_is_wrong": "The infusion clinic billed Medicare for 500 mg of rituximab, but the medication record shows one 100 mg package (NDC 50242-0051-21), with nothing discarded. The billing code represents 10 mg per unit, so the record supports 10 units, not 50. Your drug coinsurance should be $144.19 instead of $720.94. Including the $26.93 infusion administration charge, the corrected clinic bill should be $171.12.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 5
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 576.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowrigg Infusion Clinic's billing department",
+   "next_step": "Call 555-0180 about account CR-42346. Ask the clinic to reconcile the medication record with the 50 units billed, correct the claim to 10 units based on the documented package, and resubmit it to Medicare. Request a corrected statement and a hold on collections while the claim is reviewed."
+  }
+ ],
+ "patient_should_owe": 228.88,
+ "questions": [
+  "Did Otterfell Medical and Surgical Group actually perform two large-joint procedures on October 31? The second charge has a repeat-procedure modifier, so it is not automatically a duplicate, but the supplied visit record covers only October 26. Ask for the October 31 procedure notes to confirm both charges.",
+  "Does your Medicare Summary Notice for Otterfell confirm the $57.76 patient balance? That notice was not included. The full $57.76 is included in the calculated total because the supplied papers do not establish an overcharge."
+ ],
+ "case_id": "FB4-094"
+}

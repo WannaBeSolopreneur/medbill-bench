@@ -1,0 +1,101 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 13 heart ultrasound separately as an outpatient test, but the same hospital admitted you on October 15. Under Medicare's 3-day payment window, diagnostic tests done by the admitting hospital in the 3 days before an inpatient admission are part of the inpatient stay. The test should be on the Part A inpatient claim, not billed under Part B with a 20% share for you. Your Part A deductible was already met, and the notice for the stay says you may be billed $0.00, so you should not owe the $111.65.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 111.65,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplefell Regional Hospital's billing office. It needs to cancel the separate outpatient claim and include the test in the inpatient claim.",
+   "next_step": "Do not pay the $111.65. Call hospital billing at 555-0110 about account CM-31287. Say the October 13 test falls within Medicare's 3-day payment window for your October 15 admission (account PM-80161). Ask them to correct the claims and send you a $0 statement in writing. If they refuse, call 1-800-MEDICARE and use the appeal instructions and deadline on your Medicare Summary Notice."
+  },
+  {
+   "what_is_wrong": "The surgery practice charged you for a November 3 office visit that was a recovery check after your October 15 knee replacement. Medicare's payment for this surgery (code 27447) already includes the surgeon's practice's routine follow-up visits for 90 days. This visit was 19 days after surgery, with the same practice, and the aftercare was not handed to anyone else. It should not be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 12.33,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwold Medical and Surgical Group's billing office. It needs to remove the visit charge and correct any claim it sent to Medicare.",
+   "next_step": "Do not pay the $12.33 for this visit. Call 555-0107 about account WD-94790. Say the November 3 visit was a routine recovery check within the 90-day surgery period for code 27447. Ask for a corrected statement showing $6.36, which is your share of the two November 4 shots."
+  }
+ ],
+ "patient_should_owe": 6.36,
+ "questions": [
+  "Did you get two separate shots on November 4? The second is marked with modifier 76, which means a repeat of the same service, so it does not look like an accidental duplicate and I counted both ($3.18 each). If you had only one, ask the practice to remove the second.",
+  "What were the November 4 shots for? The papers do not say. If they were part of routine recovery care from the knee surgery, ask the practice whether they should also be included in the surgery payment.",
+  "Do you have a Medicare Summary Notice for the November 3 and November 4 services? None is included here. Compare it with the practice's bill before paying the $6.36."
+ ],
+ "case_id": "FB4-079"
+}

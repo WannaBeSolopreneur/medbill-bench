@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 127.0,
+ "questions": [
+  "Nothing looks wrong. The charges add up to $2,231.00, the allowed amounts add up to $1,270.00, and 10% of that is $127.00. The hospital bill and the plan's explanation of benefits agree.",
+  "The $127.00 fits within your yearly limit. You had $4,567.00 counted before this claim, and the limit is $4,750.00, so up to $183.00 could still be charged to you. After this claim, about $56.00 is left before you reach the limit for in-network care in 2026, if no other claims have been counted since.",
+  "The wrist X-ray appears twice (hospital bill lines 14 and 17). The second one has the code ending -76, which means a repeat of the same service on the same day, so it is not a duplicate on its face. Do you remember having the wrist X-rayed twice, for example before and after a splint or a bone being set? If you had only one set, ask the hospital billing office (555-0182) to check the record. The second set added $20.60 to your share.",
+  "The bill asks for payment within 30 days of November 5, 2026, which is about December 5, 2026. If you have not already paid, pay the $127.00 or call 555-0182 by then to ask for a payment plan."
+ ],
+ "case_id": "FB4-061"
+}

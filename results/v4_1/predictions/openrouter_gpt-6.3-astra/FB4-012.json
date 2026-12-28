@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you $3,600 more than you legally owe. Under the federal No Surprises Act, because your surgery was scheduled more than 72 hours in advance, the surgeon had to give you the out-of-network notice at least 72 hours before surgery. You received it only 45 hours and 30 minutes before surgery. Your signature does not make the late notice valid. You remain protected against balance billing and owe only your $520 in-network share, not the $4,120 requested.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 19
+    },
+    {
+     "document": "consent_form",
+     "line": 20
+    }
+   ],
+   "amount_usd": 3600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Redgate Shoulder Surgery Group must remove the prohibited balance charge and issue a corrected bill for $520.",
+   "next_step": "Contact the surgeon's billing office at 555-0131 before the December 20 due date. Dispute the $3,600 excess in writing, explaining that the notice failed the federal 72-hour requirement under 45 CFR 149.420(c). Attach copies of the consent form and insurance explanation of benefits. Request a corrected $520 bill and ask them to suspend collections while they correct it. Pay only the $520 you owe. If they refuse to correct the bill, contact Harborline at 555-0132 and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059. Keep copies of all correspondence."
+  }
+ ],
+ "patient_should_owe": 520.0,
+ "questions": [],
+ "case_id": "FB4-012"
+}

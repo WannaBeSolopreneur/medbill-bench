@@ -1,0 +1,112 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You paid $780.00 for your October 6, 2026 outpatient surgery based on the original explanation of benefits, but the plan later issued a corrected explanation of benefits lowering your share to $367.76 and paid the hospital an extra $412.24. The hospital's account history shows the additional insurance payment was received, creating a $412.24 overpayment, but no refund has been issued to you.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 412.24,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing department",
+   "next_step": "Contact Marlmere Memorial Hospital billing at 555-0110 regarding account PE-51912 and request a refund of $412.24 based on corrected claim R441287-2."
+  },
+  {
+   "what_is_wrong": "For your November 12, 2026 outpatient visit (account MF-80089), Marlmere Memorial Hospital is billing you $682.20 based on an allowed total of $2,274.00, even though your health plan's explanation of benefits for the same $3,887.00 claim sets the allowed amount at $1,183.00 and your share at $354.90. As an in-network provider, the hospital cannot bill you $327.30 above the plan's determined patient responsibility.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 327.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing department",
+   "next_step": "Ask Marlmere Memorial Hospital billing to adjust account MF-80089 to match claim C2430392 on your explanation of benefits ($354.90 patient share before removing any duplicate line items)."
+  },
+  {
+   "what_is_wrong": "Marlmere Memorial Hospital billed for the doctor's professional reading of your knee X-ray (code 73562-26, $36.60 patient share) on its institutional UB-04 hospital statement, even though Cranestead Radiology Group actually read the X-ray and billed you separately for 73562-26 ($36.60 patient share) on a professional CMS-1500 statement.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 3
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 36.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing department",
+   "next_step": "Request that Marlmere Memorial Hospital remove code 73562-26 ($204.00 charge / $36.60 patient share) from hospital account MF-80089 and submit a corrected claim to your insurer if needed, while you pay the valid $36.60 professional bill to Cranestead Radiology Group."
+  }
+ ],
+ "patient_should_owe": 354.9,
+ "questions": [
+  "Because the insurer's explanation of benefits for November 12, 2026 (insurer_eob_3) summarizes all lines together, it is unclear whether the insurer already denied or excluded the hospital's improper 73562-26 line when setting the allowed amount at $1,183.00 ($354.90 patient share), or whether removing 73562-26 from the hospital claim will lower the hospital's EOB patient share from $354.90 to $318.30."
+ ],
+ "case_id": "FB4-068"
+}

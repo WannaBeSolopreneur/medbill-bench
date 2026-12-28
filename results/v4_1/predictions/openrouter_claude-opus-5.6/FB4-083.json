@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 110.8,
+ "questions": [
+  "I found no error the papers can prove. The charges, the 20% shares and the $110.80 total all add up. The papers do not show that Medicare has processed this claim. Before paying, check that your Medicare Summary Notice, or your claims on Medicare.gov, shows the same $110.80. If you have Medigap, Medicaid or other secondary coverage, ask whether it was billed, because it may pay some or all of this.",
+  "The November 26 visit falls within the 90-day aftercare period for your September 8 gallbladder surgery. It is still billable because the visit record says it was for a new problem not related to the surgery, and the bill marks it that way (code 99214-24). Does that match what you remember?",
+  "The upper scopes on November 30 and December 7 also fall within that 90-day period, which runs through December 7. The bill has no marker saying how they relate to the surgery, and the records do not give the reason for them. This does not prove an error. You could ask the billing office whether they were unrelated to the surgery and whether the claim needs a modifier, such as 79, to say so.",
+  "The large joint needle procedure is listed twice on December 13. The second is marked as a repeat (code 20610-76), so it is not an obvious duplicate, but the visit record does not describe what was done. Did you have two of these that day? If only one was done, ask for the second $7.47 share to be removed. If two were done, ask whether Medicare's reduction for multiple procedures on the same day applies, since both are listed at the full allowed amount."
+ ],
+ "case_id": "FB4-083"
+}

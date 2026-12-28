@@ -1,0 +1,131 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October hospital bill charges you twice for the same wrist X-ray. Both entries have the same date, procedure code (73110), quantity and price. This appears to be a duplicate $290 charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 290.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravendale General Hospital billing department",
+   "next_step": "Call 555-0162 and request removal of the duplicate wrist X-ray charge on account EP-35609. Ask for a corrected, itemized bill. If the hospital says two separate X-rays were performed, request the records documenting both examinations."
+  },
+  {
+   "what_is_wrong": "The tax-exempt hospital reported both accounts to credit reporting agencies too early. Federal nonprofit hospital rules require a waiting period of at least 120 days. When accounts from separate visits are combined for collection, the waiting period runs from the first bill for the most recent visit. That bill was dated November 24, 2026. The hospital reported both accounts on February 22, 2027, only 90 days later. This violates the collection protections under Section 501(r), but does not automatically erase the underlying medical debt.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ravendale General Hospital's collections and financial assistance departments",
+   "next_step": "Immediately request in writing that the hospital withdraw the premature credit reporting for both accounts and provide written confirmation. Cite the 120-day waiting period under Treasury Regulation 1.501(r)-6. Dispute any entries appearing on your credit reports and include copies of the bills and credit reporting letter."
+  },
+  {
+   "what_is_wrong": "The hospital's billing statements do not contain all the required financial assistance information. The October bill mentions assistance but does not provide the required website address or specifically identify a telephone number for financial assistance. The November bill has no financial assistance notice at all. Tax-exempt hospitals must prominently provide this information on billing statements.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ravendale General Hospital's billing and financial assistance departments",
+   "next_step": "Request the hospital's financial assistance policy, plain-language summary and application immediately. Apply for both visits and ask the hospital to suspend collection activity while your application is reviewed. You are still within the federal 240-day application period for both bills. If you qualify, your balance could be substantially reduced or forgiven."
+  }
+ ],
+ "patient_should_owe": 4824.0,
+ "questions": [
+  "Did you actually receive two separate full wrist X-ray examinations on October 9? The corrected total assumes the identical second charge is a duplicate.",
+  "What is your household income and household size? These are needed to determine whether you qualify for free or discounted hospital care. The $4,824 total is before any financial assistance.",
+  "Does the hospital offer an additional uninsured or self-pay discount? No such discount is shown on either bill.",
+  "Have either of these accounts actually appeared on your credit reports? The hospital confirms reporting them, but the papers do not establish whether the credit agencies displayed them."
+ ],
+ "case_id": "FB4-034"
+}

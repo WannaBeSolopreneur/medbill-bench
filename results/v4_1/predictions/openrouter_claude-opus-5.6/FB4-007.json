@@ -1,0 +1,62 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 11 CT scan separately as an outpatient service, but it should be part of your October 14 inpatient stay. Under Medicare's 3-day payment window, diagnostic tests done by the same hospital on the day of admission or in the 3 days before it are bundled into the inpatient stay. This applies to hospitals under the inpatient payment system, as yours is. October 11 is exactly 3 days before October 14, and a CT scan is a diagnostic test, so it counts whatever the reason for the scan. You should not be charged the separate $71.29 Part B share. Your Part A deductible was already met in August, so moving the scan into the stay should not add a new charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlowe Bay Hospital's billing office. It needs to withdraw the separate outpatient claim for the scan and include the scan on the inpatient claim.",
+   "next_step": "Do not pay the $71.29 for now. Before the December 24, 2026 due date, call Marlowe Bay Billing at 555-0135 about account MB-O-41177. Say: \"My October 11 CT falls within Medicare's 3-day payment window before my October 14 admission, account MB-I-41206. Please cancel the outpatient claim, combine the scan with the inpatient claim, and bring my balance to $0.\" Ask them to put the account on hold and confirm the correction in writing. If they refuse, call Medicare at 1-800-MEDICARE and ask about appealing the Part B notice dated November 20, 2026. Appeals have a deadline, so do not wait long."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Have you already paid any of the $71.29? The bill shows no payment from you. If you did pay, ask the hospital for a refund."
+ ],
+ "case_id": "FB4-007"
+}

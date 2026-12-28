@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your plan charged your routine screening breast X-ray to your deductible, but it should have been free to you. You were 48, at average risk, had no symptoms, used an in-network center, and your last screening was more than two years earlier. Your plan is not grandfathered, so federal preventive care rules require it to cover this screening with no deductible or coinsurance. This applies to self-funded employer plans too.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 271.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelcote Employee Health Plan must reprocess claim C8153625 and pay it in full. Dapplefold Breast Imaging Center should then change your balance to $0.",
+   "next_step": "Call the plan at 555-0152 and ask it to reprocess claim C8153625 as preventive screening with no cost to you. If it refuses, file a written appeal and include the imaging order. You generally have at least 180 days from receiving the denial, so aim to file before April 23, 2027. Also call Dapplefold billing at 555-0167, ask them to put account LH-90260 on hold, and do not pay the $271.00 while this is being fixed."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you more than your plan says you owe. The hospital used allowed amounts that add up to $1,925.00 and billed you $481.25. Your plan's allowed amount is $1,347.00, and your 25% share of that is $336.75. An in-network hospital should not bill you above the plan's figure for covered care, so the extra $144.50 is not yours to pay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 144.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderholt Memorial Hospital's billing office",
+   "next_step": "Call Cinderholt billing at 555-0196 about account NW-64109. Tell them claim C7810495 shows your share is $336.75, and offer to send the explanation of benefits. Ask for a corrected statement, then pay $336.75. The bill asked for payment within 30 days of November 12, 2026, and that date has passed, so call soon and ask them to keep the account out of collections while they correct it."
+  }
+ ],
+ "patient_should_owe": 336.75,
+ "questions": [
+  "Have you already paid anything on either bill? The papers show no patient payments. If you have paid, subtract it from what you owe and ask for a refund of anything extra.",
+  "The hospital billed an emergency visit on the same day as wound procedures, without the code marker (modifier 25) that usually shows the visit was separate work. The papers do not include the visit notes, so I cannot tell whether this is an error. You can ask the hospital to check it."
+ ],
+ "case_id": "FB4-048"
+}

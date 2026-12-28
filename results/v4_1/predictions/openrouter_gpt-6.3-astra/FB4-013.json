@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurance company failed to count your $640 October emergency room payment toward your in-network deductible. Under the federal No Surprises Act, emergency care from an out-of-network hospital must count toward your in-network deductible and out-of-pocket limit. Your November MRI was therefore calculated using the wrong deductible balance. You had only $560 of your $1,200 deductible left. After that, you owe 20% of the remaining $340, which is $68. Your correct MRI bill is $628, not $900.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "payment_receipt",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    }
+   ],
+   "amount_usd": 272.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clearwell Shared Health Plan must correct your deductible records and reprocess your MRI claim. Alder Falls Imaging Hospital must then issue a corrected bill.",
+   "next_step": "Call Clearwell at 555-0140 and ask them to credit the $640 emergency payment from claim 26-1005-3381 toward your in-network deductible and out-of-pocket limit under the No Surprises Act, then reprocess MRI claim 26-1110-0927. Request a corrected explanation of benefits showing your $628 responsibility. Call the imaging hospital at 555-0122 before the December 31 due date and ask it to place your account on hold while insurance corrects the claim. If Clearwell refuses, submit a written appeal with both explanations of benefits and your payment receipt. You can also contact the federal No Surprises Help Desk at 1-800-985-3059."
+  }
+ ],
+ "patient_should_owe": 628.0,
+ "questions": [],
+ "case_id": "FB4-013"
+}

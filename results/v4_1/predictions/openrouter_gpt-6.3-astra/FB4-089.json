@@ -1,0 +1,73 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is billing you $1,361.00, but your insurance company says your share is only $857.00. The hospital is charging you $504.00 more than your insurance allows for this in-network care.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 504.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing department",
+   "next_step": "Call hospital billing at 555-0120 and provide your insurance explanation of benefits for claim C4015103. Ask the hospital to correct your balance to $857.00 before applying financial assistance."
+  },
+  {
+   "what_is_wrong": "Your hospital financial assistance approval reduces what you owe even further. The hospital's policy limits your personal responsibility to 18% of gross charges. That is $3,428.00 \u00d7 18% = $617.04. This is $239.96 less than your insurance-determined share of $857.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 239.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital financial assistance and billing departments",
+   "next_step": "Give the hospital your November 8 financial assistance approval letter and request that it apply the 18% charge limit to account ST-28011. Ask for a corrected statement showing a final balance of $617.04 and a hold on collection activity while the corrections are processed. Do not pay the original $1,361.00 bill."
+  }
+ ],
+ "patient_should_owe": 617.04,
+ "questions": [],
+ "case_id": "FB4-089"
+}

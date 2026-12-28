@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 11, 2026 outpatient CT scan separately under Medicare Part B, leaving you with a $71.29 coinsurance balance. Under Medicare's 3-day payment window rule, outpatient diagnostic services provided by an acute-care hospital within the 3 calendar days immediately before an inpatient admission at the same hospital (October 11 to October 14, 2026 is 3 days) must be bundled into the Medicare Part A inpatient claim. Because your Part A deductible was already met in this benefit period, you owe $0.00 once the scan is bundled into the inpatient stay.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlowe Bay Hospital billing department",
+   "next_step": "Call Marlowe Bay Hospital Billing at 555-0135 before the December 24, 2026 due date. Ask them to cancel the separate Part B outpatient claim for Account MB-O-41177, bundle the October 11, 2026 CT scan (code 74177) into your October 14, 2026 Part A inpatient claim (Account MB-I-41206) under the Medicare 3-day payment window rule, and remove the $71.29 balance. If the hospital does not fix it, call Medicare at 555-0100 (or 1-800-MEDICARE) to report a 3-day payment window billing error."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-007"
+}

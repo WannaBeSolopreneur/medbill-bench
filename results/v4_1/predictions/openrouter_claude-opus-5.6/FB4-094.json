@@ -1,0 +1,98 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you separately for a CT scan on October 7, 2026. The same hospital admitted you as an inpatient on October 10, three days later. Under Medicare's 3-day payment window, diagnostic tests done by the admitting hospital in the 3 days before admission are part of the inpatient stay and cannot be billed separately under Part B. Your Part A notice says you may be billed $0.00 for that stay, so you should not owe the $71.29 for the CT.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mosswold General Hospital billing office (555-0107). It should cancel the separate outpatient claim and include the CT in the inpatient claim.",
+   "next_step": "Do not pay the $71.29. Call about account KA-18768 and say: \"This CT was 3 days before my October 10 inpatient admission at your hospital, so it falls in Medicare's 3-day payment window. Please correct the claims and send me a $0 statement.\" If they refuse, call 1-800-MEDICARE or appeal by the deadline on your Medicare notice."
+  },
+  {
+   "what_is_wrong": "The infusion clinic appears to have billed five times as much rituximab as you were given. It billed 50 units of 10 mg each, which is 500 mg. The clinic's own drug record shows one package with NDC 50242-0051-21, which is the 100 mg vial. That is only 10 units. Medicare approved $3,604.70 for 50 units, or $72.094 per unit, so 10 units comes to $720.94 and your 20% share is $144.19, not $720.94. The $26.93 for giving the drip looks right, so this bill should be $171.12 instead of $747.87.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 576.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowrigg Infusion Clinic billing office (555-0180). It should send Medicare a corrected claim for 10 units.",
+   "next_step": "Do not pay the $747.87 yet. Call about account CR-42346 and ask them to compare the 50 billed units with the November 4 drug record, which shows one 100 mg vial. Ask for a corrected Medicare claim and a new bill, which should be about $171.12. If they will not fix it, call 1-800-MEDICARE or appeal by the deadline on your Medicare notice."
+  }
+ ],
+ "patient_should_owe": 228.88,
+ "questions": [
+  "The $228.88 is $171.12 to Mallowrigg Infusion Clinic after correction, plus $57.76 to Otterfell Medical and Surgical Group. You should owe Mosswold General Hospital $0.",
+  "The Otterfell bill lists two large-joint needle procedures on October 31, 2026 (surgeon_bill lines 13 and 14). The second has code 76, which means a repeat procedure, so it is not automatically a duplicate. There is no visit record for that day. Did you have two joint procedures? If you had only one, ask the practice to review the second $13.83 charge.",
+  "There is no Medicare notice for the Otterfell bill. Before paying the $57.76, check that Medicare has processed the claim and that its notice shows the same amount. Medicare sometimes pays less for a second procedure on the same day, so your share could be slightly lower.",
+  "Ask the infusion clinic to confirm that the package number and the count of one on the drug record are correct. If the record itself is wrong and you really received 500 mg, the 50 units could be right."
+ ],
+ "case_id": "FB4-094"
+}

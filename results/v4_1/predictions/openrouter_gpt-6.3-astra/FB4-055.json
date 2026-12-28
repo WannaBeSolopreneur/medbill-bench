@@ -1,0 +1,43 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The clinic billed separately for surface wound cleaning and deeper wound cleaning at the same body site during the same visit. Medicare's billing rules generally include the surface cleaning in the deeper cleaning when performed on the same wound. The clinic used modifier 59 to bill them separately, but the visit record does not document a separate wound or other distinct service that would justify it.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 16
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "visit_record",
+     "line": 9
+    }
+   ],
+   "amount_usd": 19.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniperwold Multispecialty Clinic's billing and coding department.",
+   "next_step": "Call 555-0164 and ask the clinic to review Medicare's National Correct Coding Initiative (NCCI) rules for codes 11042 and 97597. Ask it to remove the separately billed surface cleaning, submit a corrected Medicare claim, and send you a revised bill unless it can document a separate wound that justifies modifier 59. Ask the clinic to put the disputed $19.96 on hold during the review."
+  }
+ ],
+ "patient_should_owe": 25.94,
+ "questions": [
+  "Were there actually two separate wounds on your lower back? The visit record identifies the same body site and session for both procedures but does not identify separate wounds. If the clinic can document two distinct wounds, the additional $19.96 may be valid.",
+  "Does your Medicare Summary Notice show that Medicare approved both charges? Compare it with the corrected bill, and contact Medicare if the clinic will not correct an unsupported separate charge."
+ ],
+ "case_id": "FB4-055"
+}

@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Duplicate charge for knee X-rays (CPT 73562). The same three-view knee X-ray is billed twice on the same date (lines 12 and 16) for $259.00 each without any modifier indicating a repeat procedure or different knee. Removing the $259.00 duplicate gross charge reduces your post-discount balance (at 25% after the 75% financial assistance discount) by $64.75.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 64.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center billing department",
+   "next_step": "Ask the hospital billing department to remove the duplicate charge of $259.00 for code 73562 and recalculate your 75% financial assistance discount, reducing your balance by $64.75."
+  },
+  {
+   "what_is_wrong": "Overbilling of units for blood draw (CPT 36415). The hospital billed 3 units for $603.00 ($201.00 per unit), but the visit record shows only 2 units were documented. Removing the 1 undocumented unit ($201.00 gross charge) reduces your post-discount balance (at 25% after the 75% financial assistance discount) by $50.25.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "visit_record",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 50.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center billing department",
+   "next_step": "Request that the hospital reduce CPT 36415 from 3 units to the 2 documented units (removing $201.00 from gross charges) and recalculate your balance with your 75% financial assistance discount, reducing what you owe by $50.25."
+  }
+ ],
+ "patient_should_owe": 1140.75,
+ "questions": [
+  "Under Medicare (CMS) coding rules listed on the bill, routine venipuncture (CPT 36415) is normally limited to 1 unit per encounter (Medically Unlikely Edit of 1); you may also ask whether the second documented blood draw unit is billable under their CMS coding policy."
+ ],
+ "case_id": "FB4-040"
+}

@@ -1,0 +1,47 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were charged more than your plan's yearly limit allows. Your 2026 in-network limit is $4,750.00, and $4,681.00 already counted toward it before this claim. That left only $69.00 for you to pay, but the plan assigned you the full 10% share of $127.00, and the hospital billed you for it. The extra $58.00 should be paid by the plan.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 58.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderdale Mutual Health Plan must reprocess the claim and pay the extra $58.00. Quillshaw Regional Hospital must then lower your balance to $69.00.",
+   "next_step": "Call the plan at 555-0174 about claim C9177150. Say that only $69.00 was left before you reached your $4,750.00 yearly limit, and ask them to reprocess the claim and send a corrected explanation of benefits. If they refuse, file a written appeal; job-based plans generally must allow at least 180 days from when you received the notice. Also call hospital billing at 555-0182 about account FJ-21205 now, because the bill asks for payment within 30 days of November 5, which is about December 5, 2026. Ask them to put the $58.00 on hold while the plan corrects the claim. You can pay the $69.00 you do owe. Also ask the plan to confirm that you have now met your limit, so covered in-network care for the rest of 2026 should cost you nothing more."
+  }
+ ],
+ "patient_should_owe": 69.0,
+ "questions": [
+  "The wrist X-ray is listed twice (hospital bill lines 14 and 17). The second has code ending -76, which means a repeat of the same test on purpose, so it is not an error on its face. Do you remember having the wrist X-rayed twice? If not, ask the hospital for the records. Removing it would not change what you owe, because your share of the remaining services would still be more than the $69.00 left under your limit.",
+  "Have you already paid any of this bill? The papers show no payment. If you paid the full $127.00, you should get $58.00 back."
+ ],
+ "case_id": "FB4-095"
+}

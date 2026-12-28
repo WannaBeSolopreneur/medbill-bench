@@ -1,0 +1,129 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you twice for the same full set of ankle X-rays (code 73610) on the same day. Both entries are for one unit at $363. There is no explanation on the bill for a second set.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 363.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Hollycroft Community Hospital billing department",
+   "next_step": "Call 555-0159 and dispute the duplicate ankle X-ray charge. Ask the hospital to remove one $363 charge or provide records showing that two separate sets of X-rays were performed."
+  },
+  {
+   "what_is_wrong": "Your bill does not reflect the financial assistance you qualify for. The 2026 federal poverty guideline for a household of six is $44,360. Your household income of $133,035 is just below the 300% cutoff of $133,080. Under the hospital's policy, you qualify for a 60% discount. After removing the duplicate X-ray charge, that discount is $1,814.40.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 1814.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollycroft Community Hospital financial assistance department",
+   "next_step": "Ask the hospital to process your completed November 25 application using the 2026 federal poverty guidelines. Request written confirmation of your eligibility and a corrected bill reflecting the 60% discount."
+  },
+  {
+   "what_is_wrong": "The hospital's financial assistance policy provides an additional protection. As a qualifying patient at this tax-exempt hospital, you cannot be charged more than 31% of gross charges for covered care. The 60% discount alone would leave you paying 40%. On the corrected $3,024 bill, the 31% limit reduces your balance by another $272.16, from $1,209.60 to $937.44.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 13
+    },
+    {
+     "document": "aid_policy",
+     "line": 14
+    }
+   ],
+   "amount_usd": 272.16,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollycroft Community Hospital financial assistance and billing departments",
+   "next_step": "Specifically request the 31% amounts generally billed (AGB) limit under the hospital's financial assistance policy and federal tax-exempt hospital rules. Ask for an itemized corrected statement showing a final balance of $937.44 if the duplicate charge is removed. Request that collection activity be put on hold while your application and billing dispute are reviewed."
+  }
+ ],
+ "patient_should_owe": 937.44,
+ "questions": [
+  "Were two separate full sets of ankle X-rays actually performed? If the hospital documents both charges as legitimate, your balance after financial assistance and the 31% limit would instead be $1,049.97.",
+  "Has the hospital issued a written decision on your completed financial assistance application? The papers do not include one."
+ ],
+ "case_id": "FB4-041"
+}

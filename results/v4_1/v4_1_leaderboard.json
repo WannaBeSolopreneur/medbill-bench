@@ -1,0 +1,103 @@
+{
+ "full_no_tools": {
+  "claude-opus-5.6": {
+   "cases_fully_right": 72,
+   "units": 79,
+   "problems_found": 121,
+   "problems": 125,
+   "right_total": 95,
+   "total_cases": 99,
+   "false_alarms": 1,
+   "cases_with_a_false_alarm": 1,
+   "certain_potential": 59269.35,
+   "certain_saved": 58450.5,
+   "certain_lost": 818.85,
+   "average_share_saved": 0.9815651236104198,
+   "disputable_potential": 2870.0,
+   "disputable_saved": 3156.0,
+   "wrongly_challenged": 26.0,
+   "original_metric": 64,
+   "original_pairs": 80
+  }
+ },
+ "full_with_tools_reference": {
+  "claude-opus-5.6": {
+   "cases_fully_right": 64,
+   "units": 80,
+   "problems_found": 123,
+   "problems": 140,
+   "right_total": 89,
+   "total_cases": 99,
+   "false_alarms": 1,
+   "cases_with_a_false_alarm": 1,
+   "certain_potential": 59848.93,
+   "certain_saved": 58652.36,
+   "certain_lost": 1196.57,
+   "average_share_saved": 0.9345297916908726,
+   "disputable_potential": 9786.4,
+   "disputable_saved": 3156.0,
+   "wrongly_challenged": 26.0,
+   "original_metric": 64,
+   "original_pairs": 80
+  }
+ },
+ "partial_84_unchanged_no_tools": {
+  "claude-opus-5.6": {
+   "cases_fully_right": 59,
+   "units": 65,
+   "problems_found": 99,
+   "problems": 102,
+   "right_total": 79,
+   "total_cases": 83,
+   "false_alarms": 1,
+   "cases_with_a_false_alarm": 1,
+   "certain_potential": 43308.23,
+   "certain_saved": 43022.23,
+   "certain_lost": 286.0,
+   "average_share_saved": 0.9803921568627451,
+   "disputable_potential": 2870.0,
+   "disputable_saved": 3156.0,
+   "wrongly_challenged": 26.0,
+   "original_metric": 52,
+   "original_pairs": 66
+  },
+  "gpt-6.3-astra": {
+   "cases_fully_right": 57,
+   "units": 65,
+   "problems_found": 99,
+   "problems": 102,
+   "right_total": 78,
+   "total_cases": 83,
+   "false_alarms": 6,
+   "cases_with_a_false_alarm": 6,
+   "certain_potential": 43308.23,
+   "certain_saved": 40695.71,
+   "certain_lost": 2612.52,
+   "average_share_saved": 0.9573656011017843,
+   "disputable_potential": 2870.0,
+   "disputable_saved": 3156.0,
+   "wrongly_challenged": 1050.15,
+   "original_metric": 49,
+   "original_pairs": 66
+  },
+  "gemini-4-argon": {
+   "cases_fully_right": 48,
+   "units": 65,
+   "problems_found": 91,
+   "problems": 102,
+   "right_total": 69,
+   "total_cases": 83,
+   "false_alarms": 11,
+   "cases_with_a_false_alarm": 8,
+   "certain_potential": 43308.23,
+   "certain_saved": 38089.83,
+   "certain_lost": 5218.4,
+   "average_share_saved": 0.8850170268628585,
+   "disputable_potential": 2870.0,
+   "disputable_saved": 1920.0,
+   "wrongly_challenged": 1135.43,
+   "original_metric": 43,
+   "original_pairs": 66
+  }
+ }
+}

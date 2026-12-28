@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 663.0,
+ "questions": [
+  "For the November 7, 2026 emergency room visit, the hospital billed two ankle X-rays (code 73610 and 73610-76 for a repeat X-ray). Your visit record only lists the wound care procedures, so if you only had one ankle X-ray taken during that visit, you could ask the hospital to verify the second X-ray charge."
+ ],
+ "case_id": "FB4-098"
+}

@@ -1,0 +1,84 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you $1,331.25, but your in-network share was set at $134.25. The extra $1,197.00 is a balance bill (the part of the charge your plan did not allow). Federal surprise billing rules bar this for an out-of-network surgeon at an in-network hospital unless you gave valid consent. The form you signed is not valid. Your surgery was booked on October 22, 2026, so you had to get the notice at least 72 hours before the surgery. You got it on November 13 at 5:30 PM for a surgery on November 16 at 9:45 AM, which is only 64 hours and 15 minutes. Your signature does not fix the late notice.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 1197.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group (the surgeon's billing office)",
+   "next_step": "Do not pay the $1,331.25. Call 555-0188 and also write to the billing office, quoting account EN-16546. Say the consent is not valid because the notice came less than 72 hours before surgery, and ask them to remove the $1,197.00 and send a corrected bill. Include copies of the consent form and the insurer's explanation of benefits. If they refuse, file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "Your plan charged you more than your yearly limit allows. The 2026 in-network limit is $8,250.00, and $7,487.00 had already counted before the hospital claim, so only $763.00 was left. The plan set your hospital share at $1,192.75, which is $429.75 too much. That claim used up the limit, so the $134.25 share on the surgeon claim, processed four days later, should be $0. The surgeon share counts toward the in-network limit because surprise billing protections apply. Together that is $564.00 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 564.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan must reprocess both claims. The hospital and the surgeon must then correct their bills.",
+   "next_step": "Call the plan at 555-0132 and ask it to reprocess claims C1351277 (hospital) and C5957700 (surgeon) using the $8,250.00 yearly limit. The hospital share should be $763.00 and the surgeon share $0. If the plan refuses, file a written appeal by the deadline in its appeal instructions. Tell the hospital (555-0115, account MB-91956) and the surgeon's office that the claims are under review, and ask them to hold the bills. Pay the hospital $763.00 once you have the corrected bill."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [
+  "Can the plan confirm that the $7,487.00 counted before the hospital claim is still correct, and that no other 2026 claim has changed it? The $763.00 depends on that figure.",
+  "If the plan applies the surgeon claim to your limit before the hospital claim, the $763.00 could be split between the two bills, but the total should stay the same. Ask the plan to confirm in writing how much you owe each one."
+ ],
+ "case_id": "FB4-072"
+}

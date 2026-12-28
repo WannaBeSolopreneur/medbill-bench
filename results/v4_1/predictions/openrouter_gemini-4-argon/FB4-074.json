@@ -1,0 +1,177 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Rowanbeck Medical Center is balance billing you $2,726.00 for out-of-network emergency care after you already paid your $762.00 in-network cost-sharing amount. Under the No Surprises Act, an out-of-network hospital cannot bill you more than your in-network cost share for emergency services.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 2726.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center",
+   "next_step": "Contact Rowanbeck Medical Center billing at 555-0121 with a copy of your Explanation of Benefits (claim C7917752) and demand that they write off the remaining $2,726.00 balance as required by the No Surprises Act."
+  },
+  {
+   "what_is_wrong": "Rowanbeck Medical Center billed $21.00 for the doctor's reading of your chest X-ray (code 71046-26) in addition to the full chest X-ray code (71046) on a hospital facility claim, even though the reading was performed and billed separately by Hazelstead Radiology Group.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 21.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center",
+   "next_step": "Ask Rowanbeck Medical Center to remove the duplicate/improper 71046-26 professional reading charge ($21.00) from your hospital account."
+  },
+  {
+   "what_is_wrong": "Hazelstead Imaging Hospital is billing you $908.00 for your in-network MRI by only applying a $569.00 contractual reduction, whereas your insurer's Explanation of Benefits shows the in-network allowed price is $700.00 (a $777.00 reduction). The hospital is overcharging you by $208.00 above the insurer's allowed amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 208.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelstead Imaging Hospital",
+   "next_step": "Contact Hazelstead Imaging Hospital billing at 555-0135 and require them to adjust the contractual reduction to match the $700.00 plan allowed amount on claim C8243567."
+  },
+  {
+   "what_is_wrong": "Sparrowwick Mutual Health Plan did not credit the $762.00 deductible from your October 18 emergency visit toward your $1,400.00 in-network deductible when processing your November 17 MRI claim. Under the No Surprises Act, out-of-network emergency cost-sharing must count toward your in-network deductible. With $762.00 already met, only $638.00 of the $700.00 allowed amount should go to your deductible, and the remaining $62.00 is subject to 25% coinsurance ($15.50), making your true share $653.50 instead of $700.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 46.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sparrowwick Mutual Health Plan and Hazelstead Imaging Hospital",
+   "next_step": "Call Sparrowwick Mutual Health Plan at 555-0145 to have claim C8243567 reprocessed after crediting the $762.00 deductible from emergency claim C7917752, reducing your patient responsibility on the MRI to $653.50."
+  }
+ ],
+ "patient_should_owe": 683.5,
+ "questions": [
+  "There is no Explanation of Benefits from Sparrowwick Mutual Health Plan for the $30.00 Hazelstead Radiology Group bill (account FT-79586) from your October 18, 2026 emergency room visit. Have you or the radiology group received an EOB showing whether that claim was processed by your insurer and what the plan-allowed amount is?"
+ ],
+ "case_id": "FB4-074"
+}

@@ -1,0 +1,114 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital owes you a refund for your October 6, 2026 surgery. You paid $780.00 based on the plan's first decision. The plan then replaced that decision, lowered your share to $367.76, and paid the hospital another $412.24. The hospital's account history shows no refund issued and a balance of $0.00, when it should show a $412.24 credit to you.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 412.24,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing office (account PE-51912)",
+   "next_step": "Call 555-0110 and ask for a $412.24 refund. Send copies of your payment receipt and the corrected explanation of benefits for claim R441287-2. Ask for a corrected account history and a date for the refund. If the hospital refuses, ask the plan at 555-0133 to step in."
+  },
+  {
+   "what_is_wrong": "The hospital bill for November 12, 2026 asks for more than your plan says you owe. The bill says $682.20, but the plan's explanation of benefits for the same account and the same $3,887.00 in charges says your share is $354.90. The hospital is in network, so it should not bill you above the plan's figure for these services.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 327.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing office (account MF-80089)",
+   "next_step": "Do not pay the $682.20. Send the hospital the explanation of benefits for claim C2430392 and ask for a corrected bill of no more than $354.90."
+  },
+  {
+   "what_is_wrong": "The doctor's reading of your knee pictures (73562-26) was billed twice, once by the hospital and once by Cranestead Radiology Group. The signed report shows Cranestead did the reading, so the hospital's line should come off. Your share of that line is $36.60. This overlaps with the $327.30 overcharge above, so I did not subtract it a second time.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 36.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing office, which should remove the line and send the plan a corrected claim",
+   "next_step": "Ask the hospital to remove the 73562-26 line and send a corrected claim to the plan. Include a copy of the reading report. Then check whether the plan issues a new explanation of benefits with a lower share."
+  }
+ ],
+ "patient_should_owe": 391.5,
+ "questions": [
+  "The $391.50 is $354.90 to the hospital plus $36.60 to Cranestead Radiology Group. It does not subtract the $412.24 refund, which the hospital owes you separately. You could ask the hospital to apply part of that credit to your November bill and refund the rest.",
+  "Did the plan's $354.90 include the hospital's duplicate reading line? The explanation of benefits gives only one total for all lines, so I cannot tell. If it did, your hospital share could fall by up to $36.60 more once the claim is corrected.",
+  "There is no explanation of benefits here for the Cranestead bill. Ask the plan to confirm the $36.60 share before you pay it.",
+  "The hospital billed two sets of knee pictures on November 12, the second marked as a repeat (73562-76). Your papers include only one reading report and do not say why a repeat was done. Ask the hospital for the order or record of the second set.",
+  "The emergency visit (99283) was billed on the same day as wound procedures without modifier 25, the code that marks a separate visit. Ask the hospital whether the visit was separate and coded correctly. These papers do not settle it.",
+  "Both decisions on the October surgery used 20% coinsurance, but the benefit summary says 30% after the deductible. Outpatient surgery may have its own rate. I relied on the plan's corrected decision, but the plan can confirm the rate.",
+  "The two wound cleaning charges look acceptable, because the visit record shows they were on different body sites (left heel and right shin)."
+ ],
+ "case_id": "FB4-068"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 549.0,
+ "questions": [
+  "Nothing looks wrong. You owe $0.00 for the October 2 surgery and $549.00 for the November 12 emergency visit. The hospital's statement for that visit matches the insurer's paper. It is dated December 11, 2026 and asks for payment within 30 days, which is about January 10, 2027. Pay it or call the hospital at 555-0176 about a payment plan by then.",
+  "Did you receive and cash refund check 30229 for $463.68? The insurer's corrected paper lowered your surgery share from $976.00 to $512.32, and the hospital's account history shows the difference was refunded on November 26, 2026. If the check never arrived, call hospital billing at 555-0176 and ask them to trace or reissue it.",
+  "Both insurer papers for the surgery use 20% coinsurance, but your 2026 benefit summary says 25%. The summary does not say whether outpatient surgery has a different rate. The 20% rate is in your favor and the surgery account is at zero, so I did not count this as an error. You can ask the plan at 555-0106 if you want it explained.",
+  "Did you have X-rays of both wrists on November 12? The bill lists one left and one right, which is not a duplicate by itself, but the visit record you gave me does not mention X-rays. If only one wrist was X-rayed, ask the hospital to review that charge."
+ ],
+ "case_id": "FB4-035"
+}

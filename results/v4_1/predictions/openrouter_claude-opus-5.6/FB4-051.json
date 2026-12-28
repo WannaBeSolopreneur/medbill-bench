@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 10809.6,
+ "questions": [
+  "Overall, I found no errors. The three balances are $8,625.00 (hospital), $1,258.00 (surgeon) and $926.60 (anesthesia), for a total of $10,809.60. The estimate was $10,809.00, so you were billed only $0.60 more. The federal dispute process for self-pay patients generally requires a provider's bill to be at least $400 above its estimate, so it does not apply here.",
+  "The anesthesia bill matches the record. 12:00 PM to 2:04 PM is 124 minutes, or about 8.3 time units. Adding 3 base units and multiplying by $82.00 gives $926.60.",
+  "The hospital billed 4 units of the heart damage blood test (code 84484) for $1,080.00. Repeat tests can be legitimate, and nothing in these papers shows the count is wrong, but there are no lab results here to confirm it. If you want to check, ask the hospital at 555-0155 for the lab results showing 4 separate tests.",
+  "Have you already paid anything, such as a deposit? The bills show no payments. If you did pay, ask that office to credit it before you pay the balance.",
+  "If nothing has been paid and the test count is right, the next step is to pay each office separately. If the total is hard to manage, you can ask each office about a self-pay discount or payment plan, and ask the hospital about financial assistance. The papers do not say whether you qualify."
+ ],
+ "case_id": "FB4-051"
+}

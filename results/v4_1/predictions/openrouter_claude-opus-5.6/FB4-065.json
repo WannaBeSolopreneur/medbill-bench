@@ -1,0 +1,107 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 12 chest X-ray separately as outpatient care. You were admitted to the same hospital on October 14, two days later. Under Medicare's 3-day payment window, diagnostic tests done by the admitting hospital in the 3 days before admission are part of the inpatient stay. The X-ray should be included in the Part A stay, where you owe $0.00, so you should not have a separate $17.79 Part B share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 17.79,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchgarth General Hospital billing office",
+   "next_step": "Do not pay the $17.79 yet. Call 555-0129 about account HK-52311. Ask them to cancel the outpatient claim, move the October 12 X-ray onto the October 14 inpatient claim under the 3-day payment window, and send you a $0.00 statement."
+  },
+  {
+   "what_is_wrong": "The clinic billed too much bevacizumab. It billed 40 units of 10 mg, which is 400 mg. The medicine record shows one package, NDC 50242-0060-01, which is the 100 mg vial, with all of it given and none discarded. That supports 10 units, not 40. At the approved price of $75.492 per unit, 10 units come to $754.92, and your 20% share is $150.98 instead of $603.94.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 452.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Aldercroft Infusion Clinic billing office",
+   "next_step": "Call 555-0157 about account NB-46266. Ask them to compare the billed units with the medicine record, send Medicare a corrected claim for 10 units, and send you a new bill. The corrected balance should be $175.29: $150.98 for the drug and $24.31 for the infusion. If they refuse, call 1-800-MEDICARE and use the appeal instructions and deadline on your Medicare notice."
+  },
+  {
+   "what_is_wrong": "The November 3 wound cleaning was billed twice in two forms. The deeper cleaning (11042) and the surface cleaning (97597) were both on the lower back in the same session. Medicare's coding rules include the surface cleaning in the deeper one when both are done on the same wound area. The \"59\" code added to the second charge says it was separate, but the visit record does not support that.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 5.94,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelcote Medical and Surgical Group billing office",
+   "next_step": "Call 555-0196 about account NW-23004. Ask them to remove 97597-59 for November 3, correct the claim with Medicare, and send a new bill. Based on the allowed amounts shown, the corrected balance should be $65.54."
+  }
+ ],
+ "patient_should_owe": 240.83,
+ "questions": [
+  "The $240.83 is $0.00 to the hospital, $175.29 to Aldercroft Infusion Clinic and $65.54 to Sorrelcote. It assumes you have not paid anything yet, since no patient payments appear on these papers. If you have paid any of the amounts not owed, ask for a refund.",
+  "Can Aldercroft confirm the actual bevacizumab dose and package? If the package number or count on the medicine record is a mistake, the correct drug amount could change.",
+  "The two October 30 scope procedures were at different sites (stomach and small bowel), so billing both appears supported. However, Medicare usually pays a reduced amount for the second scope in the same family on the same day, and the bill says it lists fee schedule amounts. Ask Sorrelcote whether that reduction was applied to 43239. If not, your $23.00 share could be lower. I did not count this because the papers do not show the figure needed to work it out.",
+  "There is no Medicare notice here for the October 30 and November 3 Sorrelcote services. Before paying that bill, check the notice to confirm what Medicare approved and what you may be billed."
+ ],
+ "case_id": "FB4-065"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 3702.0,
+ "questions": [
+  "I found no errors that the papers support. The $3,702.00 is $1,402.75 to the surgeon's group, $246.00 to the anesthesia group and $2,053.25 to the hospital. If you have already made payments that are not shown on these papers, subtract them.",
+  "The surgeon's bill is higher than the $129.75 on the insurer's paper because you signed a form giving up balance billing protection. On its face the form looks valid: you got the notice on November 8, 5 days before surgery and more than the required 72 hours. It names the out-of-network group, gives a $1,792.00 estimate that matches the bill, and says in-network surgeons were available. Does the form match what really happened? If you got it later than it says, were pressured to sign, or were not given a copy, dispute the surgeon's bill before paying it.",
+  "Did the plan count the surgeon's $129.75 toward your $4,000.00 in-network yearly limit? Because you signed a valid consent, it normally does not have to count. Without it, your total is $3,916.25 ($1,617.00 + $2,053.25 + $246.00), which is under the limit. If the plan did count it, the total would be $4,046.00, or $46.00 over. Call member help at 555-0155 to ask, and to check that no other 2026 claims changed your total.",
+  "The surgeon's group may be willing to lower the bill or set up a payment plan, though these papers do not show that it has to. You can ask at 555-0134 before you pay."
+ ],
+ "case_id": "FB4-027"
+}

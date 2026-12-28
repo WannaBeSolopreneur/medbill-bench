@@ -1,0 +1,98 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Two mutually exclusive complete blood count (CBC) tests\u2014CPT 85025 (CBC with differential) and CPT 85027 (CBC without differential)\u2014were billed on the same day. Under Medicare (CMS) coding edits, CPT 85027 cannot be billed separately alongside CPT 85025 because both measure the same base blood cell count.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 94.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center and Mallowwick Family Health Plan",
+   "next_step": "Ask Coppershaw Medical Center to remove CPT 85027 ($270.00 gross charge, $94.80 patient share) and submit a corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "Your insurance Explanation of Benefits (EOB) and hospital bill charge you $837.20, which exceeds your remaining in-network yearly out-of-pocket limit. Your yearly limit is $4,500.00 and you had already accumulated $3,996.00 before this claim, leaving a maximum possible insurance cost-share of $504.00 ($333.20 less than billed).",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 333.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowwick Family Health Plan and Coppershaw Medical Center",
+   "next_step": "Contact Mallowwick Family Health Plan to reprocess the claim so your cost-sharing is capped at the remaining $504.00 out-of-pocket maximum."
+  },
+  {
+   "what_is_wrong": "Coppershaw Medical Center approved you for financial assistance for this visit, which caps what you can be required to pay at the Amounts Generally Billed (AGB) limit of 15% of gross charges, but the hospital did not apply this limit to your bill. On the corrected gross charges of $2,434.00 (after removing the duplicate $270.00 charge for CPT 85027), 15% is $365.10\u2014which is $472.10 less than the $837.20 billed ($431.60 less if calculated on the unadjusted $2,704.00 gross charges, or $138.90 less than your $504.00 remaining insurance out-of-pocket maximum).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 472.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center",
+   "next_step": "Send a copy of your November 2, 2026 financial assistance approval letter to Coppershaw Medical Center Billing and request that they cap your balance at 15% of the corrected gross charges ($365.10)."
+  }
+ ],
+ "patient_should_owe": 365.1,
+ "questions": [],
+ "case_id": "FB4-069"
+}

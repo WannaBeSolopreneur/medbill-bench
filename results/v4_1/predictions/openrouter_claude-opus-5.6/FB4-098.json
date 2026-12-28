@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 663.0,
+ "questions": [
+  "I found no billing error these papers can prove. You owe $246.00 to Wrencroft Breast Imaging Center and $417.00 to Pewterthwaite General Hospital, $663.00 in total. Both bills match your insurer's explanations of benefits. The hospital asks for payment within 30 days of its December 9, 2026 statement, which is about January 8, 2027, and it offers payment plans.",
+  "Breast X-ray ($246.00): routine screening is normally free under federal rules, but a plan can charge you when you go out of network and in-network care was available. Your insurer lists this center as out of network, and your plan shows 7 in-network locations within 15 miles. If you were told the center was in network, or could not get an in-network appointment, call Hazelfell at 555-0158 and ask about an appeal before you pay. You can also ask whether any Illinois mammogram coverage rule changes the result for your plan. Using an in-network center next time should avoid this charge.",
+  "Two wound cleanings: these can look like a double charge, but the visit record shows they were on different body sites (left heel and right shin), so billing both is supported.",
+  "Two ankle X-rays: the second is marked with code 76, which means a repeat of the same test. That can be proper, for example to recheck the ankle after treatment. The visit record lists only the wound cleanings, so it neither confirms nor rules out the second X-ray. If you remember only one set, ask the hospital for the X-ray reports. The second set is $28.20 of your share.",
+  "Emergency visit: code 99284 is billed on the same day as wound procedures without modifier 25, which is the usual marker for a separate visit. You could ask the hospital's billing office to confirm the coding. This may be only a paperwork issue, and it does not show that you owe less."
+ ],
+ "case_id": "FB4-098"
+}

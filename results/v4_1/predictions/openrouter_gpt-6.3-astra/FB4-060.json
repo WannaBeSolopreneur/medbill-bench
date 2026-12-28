@@ -1,0 +1,51 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The radiology group is billing you the full $27 for reading your knee X-ray from the emergency visit. Federal surprise-billing protections generally limit your responsibility for emergency services to the in-network cost-sharing amount. There is no insurance explanation showing that you owe the full $27.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    }
+   ],
+   "amount_usd": 27.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Barrowstead Radiology Group and Sorrelcombe Mutual Health Plan.",
+   "next_step": "Call the radiology group at 555-0150 and ask them to put the bill on hold and confirm that they submitted it to your insurance. Call your insurer at 555-0132 and request an explanation of benefits applying the federal No Surprises Act emergency protections. Pay only the properly calculated patient share."
+  }
+ ],
+ "patient_should_owe": 447.1,
+ "questions": [
+  "Has your insurer processed the separate $27 radiology claim? Your final total could increase by the legitimate in-network cost-sharing amount for that claim. The $447.10 is the confirmed hospital responsibility, not necessarily the final combined responsibility.",
+  "Does the hospital's $238 chest X-ray charge cover only taking the pictures, or does it also include the doctor's interpretation? The hospital separately charged $25 for the interpretation. Ask hospital billing at 555-0191 to confirm that the interpretation was not charged twice. The papers alone do not establish a duplicate charge."
+ ],
+ "case_id": "FB4-060"
+}

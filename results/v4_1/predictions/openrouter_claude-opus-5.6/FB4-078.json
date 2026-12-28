@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 1758.15,
+ "questions": [
+  "I found no errors. The $1,758.15 is $71.29 to Kestrelstead Medical Center for the October 6 CT scan, $0.00 for the October 10-13 hospital stay, $1,667.82 to Heatherstead Infusion Clinic, and $19.04 to Quillwick Medical and Surgical Group. You can pay each office its own amount.",
+  "There is no Medicare Summary Notice in these papers for the November 13 office visit ($19.04). The bill looks right on its own, but when that notice arrives, check that it also says you may be billed $19.04.",
+  "The notices list no other insurance. If you do have a Medigap plan, Medicaid or other secondary coverage, ask each office to bill it before you pay, because it could lower what you owe."
+ ],
+ "case_id": "FB4-078"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 212.0,
+ "questions": [
+  "I found no error. The bill and the insurer's explanation of benefits match: same date, same service, $212.00 charged, $0.00 paid by the plan and $212.00 owed by you. The balance is due December 25, 2026.",
+  "Routine screening breast X-rays are normally free under federal law, but that protection generally covers in-network providers. A plan may charge you for going out of network if it has an in-network provider who can do the test. The imaging center was out of network, and your plan's search shows 6 in-network locations within 15 miles, so applying the $212.00 to your out-of-network deductible appears allowed.",
+  "Were you unable to get this screening at any of the 6 in-network locations, for example because none had appointments in a reasonable time or the plan told you this center was in network? The papers do not show this. If so, call member help at 555-0181 before paying, and ask about an appeal and its deadline.",
+  "If none of that applies, you can pay the $212.00 by the due date. You can also ask the imaging center's billing office at 555-0182 about a discount or payment plan, though they may not have to offer one. For your next routine screening, choosing an in-network location should mean no cost to you."
+ ],
+ "case_id": "FB4-009"
+}

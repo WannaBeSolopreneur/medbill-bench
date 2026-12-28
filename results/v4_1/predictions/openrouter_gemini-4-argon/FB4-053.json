@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 1659.0,
+ "questions": [
+  "Did you actually have two separate full sets of ankle X-rays taken during your visit (code 73610 and 73610-76, which indicates a repeat procedure), such as before and after a splint or reduction? If you only had one X-ray taken, the second $200.00 charge could be a duplicate billing error.",
+  "Have you asked Fernlea Community Hospital about an uninsured/self-pay discount or applied for their financial assistance program mentioned on line 17?"
+ ],
+ "case_id": "FB4-053"
+}

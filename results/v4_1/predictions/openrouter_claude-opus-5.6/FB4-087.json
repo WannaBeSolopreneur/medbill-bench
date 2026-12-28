@@ -1,0 +1,30 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed two versions of the same urine test on the same day. Code 81001 is the automated urine test with a microscope check. Code 81003 is the same automated test without the microscope. The fuller test (81001) already includes the simpler one, so under the Medicare coding rules named on the bill, they should not both be charged for one urine test. Nothing on the bill shows a second, separate test. The 81003 line should come off, which removes $24.00 from your share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    }
+   ],
+   "amount_usd": 24.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The hospital billing office must remove the 81003 line and send a corrected claim to Osierfold Employee Health Plan. The plan must then reprocess the claim.",
+   "next_step": "Call hospital billing at 555-0181 before December 13, 2026, which is 30 days after the statement date. Give account WE-13083 and say: \"Codes 81003 and 81001 were both billed for October 17. 81003 is included in 81001. Please remove 81003 and send a corrected claim.\" Ask them to put the $24.00 on hold while they review it, and to confirm this in writing. Then call the plan at 555-0134 about claim C6541323 and ask for a new explanation of benefits. The $175.40 for the other services looks right. If the hospital refuses to fix the bill, ask the plan how to file an appeal."
+  }
+ ],
+ "patient_should_owe": 175.4,
+ "questions": [
+  "Were two separate urine samples tested at different times that day? The papers do not show this. If the medical record does, the hospital may be able to justify both charges, so ask them to check the lab record."
+ ],
+ "case_id": "FB4-087"
+}

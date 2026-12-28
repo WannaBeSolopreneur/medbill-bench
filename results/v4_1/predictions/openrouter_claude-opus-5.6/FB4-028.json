@@ -1,0 +1,53 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were charged separately for a recovery check that is already covered by the payment for your gallbladder surgery. Under Medicare, this surgery (code 47562) includes the surgeon's group's routine follow-up visits for 90 days. Your surgery was on August 25, 2026, so that period ran through November 23, 2026. The November 16 visit was day 83. It was with the same practice, the record says it was a recovery check after the surgery, and aftercare was not handed to another practice. You should not be charged the $26.66 share for this visit.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 1
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 26.66,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The billing office at Rowanfell Medical and Surgical Group",
+   "next_step": "Before you pay, call billing at 555-0162 about account TC-63175. Say that the November 16, 2026 visit (code 99214) was routine recovery care within the 90 days after your August 25 surgery. Ask them to remove the charge, correct the claim with Medicare, and send you a new statement showing $56.19. If they refuse, call 1-800-MEDICARE (1-800-633-4227) and ask about your appeal rights."
+  }
+ ],
+ "patient_should_owe": 56.19,
+ "questions": [
+  "The December 3 joint injection is billed twice (code 20610, and again as 20610-76, which means a repeat procedure). There is no visit record for that day in your papers. Did you have two separate injections? If you had only one, the second $13.37 should be challenged. If you are unsure, ask the practice for the December 3 record.",
+  "If there were two injections on December 3, ask the practice whether Medicare's reduction for multiple procedures on the same day was applied. Medicare often allows only about half the usual price for the second procedure, but both are listed at the full $66.85. The papers do not show how Medicare processed the claim, so I did not count this as an error.",
+  "Do you have the Medicare Summary Notice for these dates? It would show what Medicare approved and what you may be billed. Compare it with this statement before you pay.",
+  "Do you have a Medigap plan, Medicaid or other extra coverage? The bill lists only Medicare Part B. Other coverage might pay some or all of the remaining $56.19."
+ ],
+ "case_id": "FB4-028"
+}

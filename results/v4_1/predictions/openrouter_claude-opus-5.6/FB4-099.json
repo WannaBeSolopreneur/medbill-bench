@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill charges for more time than the anesthesia record shows. The record runs from 12:00 PM to 2:04 PM, which is 124 minutes. Under the Medicare rules named on the bill, one time unit is 15 minutes, so 124 minutes is 8.3 units, not the 11.0 billed. The correct charge is 3 base units + 8.3 time units = 11.3 units x $82.00 = $926.60. You were billed $1,148.00, which is $221.40 too much.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners billing office",
+   "next_step": "Call Embergate at 555-0106 about account KW-47928. Ask them to correct the time units from 11.0 to 8.3 to match their own anesthesia record, and to send a corrected bill for $926.60. Follow up in writing with a copy of the record, and ask them to hold the account out of collections while they review it. Wait for the corrected bill before paying the disputed $221.40."
+  }
+ ],
+ "patient_should_owe": 10809.6,
+ "questions": [
+  "The hospital bill lists 4 units of the heart damage blood test (hospital_bill line 15, $1,080.00). Repeat tests can be legitimate, and these papers do not show how many were done. You could ask the hospital at 555-0155 for the lab results with collection times to confirm there were 4. I have not counted this as an error, and the $8,625.00 hospital charge stays in your total.",
+  "The federal dispute process for self-pay patients generally requires a provider's bill to be at least $400 above its estimate. The hospital and surgeon bills match their estimates exactly, and the anesthesia bill is $222.00 over, so none appears to qualify. You can still ask for the anesthesia correction because it is a billing error.",
+  "The papers show no payments. If you have already paid anything, subtract it from the total. The $10,809.60 is made up of $8,625.00 to the hospital, $1,258.00 to the surgeon and $926.60 to anesthesia."
+ ],
+ "case_id": "FB4-099"
+}

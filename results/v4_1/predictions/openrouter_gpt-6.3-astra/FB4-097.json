@@ -1,0 +1,97 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you $22 for reading your knee X-rays, but Fernhurst Radiology Group also charged you for the same reading. The signed report confirms that Fernhurst performed the reading. You should not have to pay twice.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 22.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital billing department",
+   "next_step": "Call 555-0108 and ask the hospital to remove the duplicate $22 charge for code 73562-26. Send them copies of the radiology bill and signed reading report."
+  },
+  {
+   "what_is_wrong": "You qualify for 100% financial assistance under the hospital's written policy. Your household income of $127,224 for six people is below 300% of the 2026 federal poverty guideline. Your application was complete and submitted within the allowed 240 days. After removing the duplicate $22 charge, the hospital should forgive the remaining $2,623.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 2623.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital financial assistance department",
+   "next_step": "Call 555-0108 and request the 100% financial assistance discount for account SC-46872. Refer to your completed November 17 application. Ask the hospital to pause collection activity while it processes your application and send you a written approval and a corrected statement showing a $0 balance."
+  }
+ ],
+ "patient_should_owe": 22.0,
+ "questions": [
+  "Has the hospital issued a written decision on your financial assistance application? No decision is included in these papers.",
+  "Does the hospital's financial assistance policy also cover Fernhurst Radiology Group? The papers do not establish that it does, so the separate $22 radiology bill remains payable unless that group grants assistance.",
+  "Were all four heart damage blood tests actually performed and medically necessary? You can request the individual test results and collection times to verify the four units billed. This would not change your expected hospital balance after full financial assistance."
+ ],
+ "case_id": "FB4-097"
+}

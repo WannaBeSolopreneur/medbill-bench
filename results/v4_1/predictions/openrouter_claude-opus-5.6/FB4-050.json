@@ -1,0 +1,99 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged for two kidney ultrasounds on the same day: a partial one (76775, $351.00) and a complete one (76770, $358.00). The bill says it follows Medicare coding rules. Under those rules the partial scan is part of the complete scan and is not normally billed separately. Nothing on the bill shows a separate reason for the partial scan.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 351.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblefell Memorial Hospital billing office",
+   "next_step": "Call 555-0188 about account HD-90135. Ask them to remove code 76775 because it is included in 76770, and to send a corrected bill. That would bring the hospital bill down to $12,692.00."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for too much time. The record shows 7:20 AM to 8:13 AM, which is 53 minutes. At 15 minutes per unit, that is 3.5 time units, but 4.9 were billed. The correct charge is (7 base units + 3.5 time units) x $67.00 = $703.50, not $797.30.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 93.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossgate Anesthesia Partners billing office",
+   "next_step": "Call 555-0111 about account BB-11687. Ask them to correct the time units from 4.9 to 3.5 to match their own anesthesia record, and to send a new bill for $703.50."
+  },
+  {
+   "what_is_wrong": "The hospital bill is $891.00 above its good faith estimate ($13,043.00 billed, $12,152.00 estimated). Self-pay patients can use a federal dispute process when a provider bills at least $400 more than its estimate. The $891.00 includes the $351.00 ultrasound charge above. Even with that removed, the bill is still $540.00 over, so you could still dispute it.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 891.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pebblefell Memorial Hospital can lower the bill itself. If it does not, an independent reviewer in the federal patient-provider dispute process can decide the amount.",
+   "next_step": "Ask the hospital to lower the bill to the $12,152.00 estimate. If it refuses, start a federal patient-provider dispute at cms.gov/nosurprises or by calling 1-800-985-3059. You must file within 120 calendar days of getting the first bill. Counting from the November 1, 2026 bill date, file by March 1, 2027 to be safe. There is a small filing fee. Keep copies of the estimate and the bill, and do not let talks with the hospital run past the deadline."
+  }
+ ],
+ "patient_should_owe": 14930.5,
+ "questions": [
+  "The $14,930.50 is made up of $12,692.00 for the hospital, $1,535.00 for the surgeon and $703.50 for anesthesia. It does not assume you win the estimate dispute, because that reduction is not automatic. If the hospital bill is lowered to its estimate, your total would be $14,390.50.",
+  "Did you already pay anything toward these bills? They show no payments. If you did, subtract it from what you still owe.",
+  "Did the hospital give you a newer estimate before October 19, 2026? If so, the comparison could change.",
+  "Were the two kidney ultrasounds done at separate times for separate medical reasons? The bill does not show this, but the hospital may raise it. Ask for the ultrasound reports if it does."
+ ],
+ "case_id": "FB4-050"
+}

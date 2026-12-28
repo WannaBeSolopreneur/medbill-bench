@@ -1,0 +1,100 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were charged separately for a routine recovery check after cataract surgery. Medicare includes routine follow-up care during the 90-day postoperative period in the original surgery payment. Your November 29 visit was within that period, and the surgical practice retained responsibility for your aftercare.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 18.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramrigg Medical Associates billing department",
+   "next_step": "Ask the practice to remove the $18.90 charge for code 99213 because the visit was routine postoperative care included in the cataract surgery payment."
+  },
+  {
+   "what_is_wrong": "The practice billed both visits as occurring in a doctor's office (place of service 11), but both visit records say they occurred in an on-campus hospital outpatient department (place of service 22). Medicare generally pays a lower professional fee in that setting. The $22.42 skin-treatment coinsurance needs to be recalculated. The recovery visit should be removed altogether.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 22.42,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Bramrigg Medical Associates billing department",
+   "next_step": "Call 555-0198 and request a corrected Medicare claim using place of service 22 for the skin treatment. Ask the practice to put the balance on hold until Medicare reprocesses it. You should owe only 20% of the corrected Medicare facility-setting professional fee, not necessarily zero."
+  }
+ ],
+ "patient_should_owe": 22.42,
+ "questions": [
+  "What is Medicare's 2026 facility-setting allowed amount for code 17110 in payment locality 06202-00? The papers show only the office-setting amount. The $22.42 remaining balance is a provisional upper limit, not a verified final amount. Your actual corrected balance should be lower.",
+  "Can you obtain your Medicare Summary Notice for these services to confirm how Medicare processed the claims and what it determined you may be billed?"
+ ],
+ "case_id": "FB4-070"
+}

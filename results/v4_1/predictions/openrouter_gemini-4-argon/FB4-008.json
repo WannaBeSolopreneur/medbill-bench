@@ -1,0 +1,66 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Wexcombe Regional Hospital is a nonprofit, tax-exempt hospital that reported your unpaid bills to consumer credit reporting agencies too early. Under IRS 501(r) rules for tax-exempt hospitals, a hospital must wait at least 120 days after sending the first post-discharge billing statement before taking extraordinary collection actions such as credit reporting, and when it combines multiple bills into one notice, that 120-day waiting period is measured from the first billing statement for the most recent visit. The first bill for your second visit (Account WR-31874) was sent on November 20, 2026, so the 120-day period does not end until March 20, 2027, making the February 22, 2027 credit reporting premature and improper. In addition, you have at least 240 days from the first billing statements (until June 12, 2027 for the first visit and July 18, 2027 for the second visit) to apply for financial assistance, which requires the hospital to pause collection actions while your application is reviewed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Wexcombe Regional Hospital Billing Department",
+   "next_step": "Contact Wexcombe Regional Hospital billing at 555-0171 in writing to demand that they immediately withdraw the premature credit bureau reporting (especially for Account WR-31874 and the combined notice sent before 120 days had passed since the November 20, 2026 first bill), dispute the premature tradeline with the consumer credit reporting agencies, and submit a financial assistance application right away so the hospital must suspend collection activity and reduce or waive the $1,820.00 balance if you qualify."
+  }
+ ],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "What is your household income and family size? Because you are still well within the 240-day window from both first billing statements to apply for the hospital's Financial Assistance Policy (FAP), your actual amount owed could be reduced or eliminated if you qualify, and the hospital must remove the credit report if you are approved."
+ ],
+ "case_id": "FB4-008"
+}

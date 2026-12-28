@@ -1,0 +1,14 @@
+{
+ "findings": [],
+ "patient_should_owe": 28860.0,
+ "questions": [
+  "I found no billing error I can prove from these papers. The three balances are $24,433.00 (hospital), $3,377.00 (surgeon) and $1,050.00 (anesthesia), for a total of $28,860.00. The charges on each bill add up correctly.",
+  "The hospital bill is $382.00 more than its estimate ($24,433.00 against $24,051.00). The federal dispute process for self-pay patients requires a bill at least $400 above the estimate for that provider, so this bill falls just short. The surgeon and anesthesia bills match their estimates exactly.",
+  "The anesthesia bill matches the record. 8:15 AM to 10:30 AM is 135 minutes, or 9 time units. Adding 5 base units gives 14 units, and 14 x $75.00 = $1,050.00.",
+  "The surgeon and the hospital both list code 29827. This is not a duplicate: one bill is for the surgeon's work and the other is for the hospital's operating room and services.",
+  "The hospital billed 4 heart damage blood tests (hospital bill, line 15, $1,016.00). These papers do not include lab results or orders, so I cannot confirm that all 4 were done. If you do not remember repeated blood draws, ask the hospital at 555-0139 for an itemized record with the time of each test. If fewer were done, ask for a corrected bill.",
+  "Have you already paid anything? The bills show no payments, so subtract any you have made from the $28,860.00.",
+  "Before you pay the hospital, you may want to ask about financial assistance, a self-pay discount or a payment plan. These papers do not show whether you qualify, and the total above does not assume any reduction."
+ ],
+ "case_id": "FB4-066"
+}

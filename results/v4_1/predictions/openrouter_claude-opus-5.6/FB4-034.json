@@ -1,0 +1,72 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October 9, 2026 bill charges twice for the same full-set wrist X-ray (code 73110, $290.00 each). Both lines have the same date, code, description and price. Nothing on the bill, such as a repeat-test or left/right marker, shows that a second X-ray was done. The second charge looks like a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 290.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravendale General Hospital billing office",
+   "next_step": "Call billing at 555-0162 and follow up in writing about account EP-35609. Ask them to remove the second 73110 charge and send a corrected bill for $4,298.00. If they say two X-rays were done, ask for the order and the radiology report for each one."
+  },
+  {
+   "what_is_wrong": "The hospital reported you to the credit agencies too early. A tax-exempt hospital must wait at least 120 days after the first bill before credit reporting. When it combines several visits, the 120 days run from the first bill for the most recent visit. That bill was dated November 24, 2026, so the earliest allowed date was March 24, 2027. The hospital reported both accounts together on February 22, 2027, only 90 days after that bill. This does not cancel the debt, but the reporting should be reversed.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ravendale General Hospital, which must have the credit agencies remove the reports",
+   "next_step": "Write to the hospital, citing the 120-day rule for tax-exempt hospitals (IRS section 501(r)(6)). Ask it to withdraw the reports on both accounts and confirm this in writing. Also dispute the entries with each credit agency, enclosing copies of the November 24, 2026 bill and the February 22, 2027 letter. In the same letter, ask for the financial assistance policy and application, and for collection to stop while your application is reviewed."
+  }
+ ],
+ "patient_should_owe": 4824.0,
+ "questions": [
+  "Could you qualify for financial assistance? The hospital says it is available and that you may still apply, and its letter shows no application on file. The $4,824.00 is what you owe before any assistance, which could lower it or possibly erase it. Tax-exempt hospitals must accept applications for at least 240 days after the first bill: until about June 20, 2027 for the October visit and July 22, 2027 for the November visit. Try to apply before paying or agreeing to a payment plan.",
+  "Did you have a lower back MRI ($1,901.00) and a wrist X-ray on October 9? The visit record lists only the leg splint and the stitches, but it may cover only those procedures and not imaging or lab tests. I did not count this as an error. If you do not remember having one of these tests, ask for its order and report.",
+  "The November 24, 2026 bill, as printed here, does not mention financial assistance, although tax-exempt hospitals must include that notice on billing statements. Was there another page or an insert with it? If not, mention this in your letter to the hospital.",
+  "The October emergency visit (99283) has no modifier 25, which Medicare coding rules usually expect when a visit is billed with procedures such as a splint or stitches. This may be only a paperwork omission, so I did not reduce what you owe. You can ask billing to review it.",
+  "The separate charges for the splint and the stitches look correct. The visit record shows they were on different body parts, the right lower leg and the left forearm.",
+  "Have you paid anything on either account? The papers show no payments. If you have paid, subtract that from the $4,824.00."
+ ],
+ "case_id": "FB4-034"
+}

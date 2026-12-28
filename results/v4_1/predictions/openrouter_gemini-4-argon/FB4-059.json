@@ -1,0 +1,50 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill uses Place of Service code 11 (doctor's office), which bills Medicare at the higher non-facility rate, even though both visit records show the care actually took place in an on-campus hospital outpatient department (Place of Service code 22, which uses the lower Medicare facility rate). In addition, multiple procedures performed in the same session (such as two upper endoscopies on 10/14/2026 and two wound debridements on 10/17/2026) appear to be priced at full non-facility fee schedule amounts without Medicare multiple-endoscopy or multiple-procedure payment reductions.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 266.94,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Birchcote Multispecialty Clinic billing department and Medicare Part B",
+   "next_step": "Ask Birchcote Multispecialty Clinic to put a hold on your $266.94 balance and submit a corrected claim to Medicare Part B changing the Place of Service code from 11 to 22 (on-campus outpatient hospital) so Medicare can recalculate the lower facility allowed amounts and your corrected 20% coinsurance."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Because the Medicare Physician Fee Schedule facility rates (Place of Service 22) and multiple-procedure/endoscopy reduction amounts for locality 03602-21 are not printed in these records, the exact reduced 20% coinsurance you will owe after Medicare reprocesses the claim cannot be calculated from these pages alone."
+ ],
+ "case_id": "FB4-059"
+}

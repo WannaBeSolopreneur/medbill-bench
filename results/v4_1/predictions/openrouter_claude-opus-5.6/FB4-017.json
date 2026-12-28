@@ -1,0 +1,67 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill is $450 higher than your estimate. The estimate listed $900 for anesthesia from Northbank Anesthesia Partners. The hospital then switched you to Tamarack Anesthesia Associates, and the notice shows no new estimate from them. Tamarack billed $1,350. When a replacement provider gives no new estimate, its bill is compared with the original provider's estimate. For uninsured patients, a bill at least $400 above the estimate can go to the federal patient-provider dispute process. This one qualifies, but the extra $450 is not cancelled automatically.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 6
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 450.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tamarack Anesthesia Associates can lower the bill to $900 voluntarily. If it will not, an independent reviewer in the federal patient-provider dispute process decides the amount.",
+   "next_step": "Call Tamarack billing at 555-0154, account TA-90233, and ask them in writing to lower the charge to the $900 estimate. If they do not agree promptly, start a dispute at www.cms.gov/nosurprises or by calling 1-800-985-3059. You must start within 120 calendar days of the first bill dated November 6, 2026, which is by March 6, 2027. Talking with Tamarack does not extend that deadline. Include the estimate, the October 16 change notice and the bill. There is a small filing fee, which has been $25, so check the current amount. Keep copies of everything."
+  }
+ ],
+ "patient_should_owe": 9810.0,
+ "questions": [
+  "The $9,810 total is $6,510 to the hospital, $2,400 to the surgeon and $900 for anesthesia. It assumes the anesthesia charge is lowered to the estimate. The bills now total $10,260, and you could still owe up to that amount if Tamarack does not agree and the reviewer accepts its higher charge.",
+  "The hospital bill is $310 above its $6,200 estimate ($6,510 billed). That is under the $400 threshold, so it does not qualify for the federal dispute process, and I did not count it as an error.",
+  "The hospital bill includes a $230 splint that was not itemized on the estimate. Did you receive a splint? If not, ask hospital billing at 555-0152 to review and remove that charge. If you did, nothing in these papers shows the charge is wrong.",
+  "The surgeon's $2,400 bill matches the estimate exactly, so I see no problem there.",
+  "Did Tamarack ever send you its own estimate separately? The October 16 notice says none was given. If you did receive one, the bill would be compared with that estimate instead, and the $450 finding could change.",
+  "Since you have no insurance, you may want to ask the hospital about financial assistance, a self-pay discount or a payment plan. These papers do not show whether you would qualify."
+ ],
+ "case_id": "FB4-017"
+}

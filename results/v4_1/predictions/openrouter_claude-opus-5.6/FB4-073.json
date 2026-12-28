@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 5 heart damage blood tests (code 84484), but the visit record shows only 4. The 5 tests cost $1,395.00, or $279.00 each, so you were charged $279.00 for one test the record does not support.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 279.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cindercote Medical Center billing office",
+   "next_step": "Call billing at 555-0157 about account PD-75588, then follow up in writing. Ask them to change code 84484 from 5 units to 4, take off $279.00, and send a corrected bill showing $3,176.00. Include a copy of the visit record. Ask them to put the account on hold while they review it."
+  }
+ ],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "Could you get financial assistance? The $3,176.00 is what you owe before any assistance or uninsured discount, and the real amount could be lower. The bill says help is available (hospital_bill lines 18-19). Your papers do not show your income, household size or assets, so I cannot tell if you qualify or for how much. Ask for the policy and application now, before you pay or agree to a payment plan.",
+  "What is the deadline to apply? Illinois has discount and screening rules for uninsured hospital patients, and some time limits may be as short as 90 days from the visit, which would be about February 1, 2027. If the hospital is a nonprofit, federal rules generally allow at least 240 days from the first bill, which would be about July 15, 2027. Confirm the dates with the hospital and try to apply before February 1.",
+  "Did the hospital check whether you qualify for Medicaid or other coverage? Your papers do not show this. Ask the hospital, and ask Illinois Medicaid whether it could cover a past visit.",
+  "Have you paid anything already? The bill shows no payments. If you have paid, subtract that from the $3,176.00.",
+  "Were the other services provided as billed? The visit record only lists the heart damage blood test, so I could not check the emergency visit level, the two X-rays or the other blood tests. You can ask for your full medical record to compare.",
+  "Did you get separate bills from the emergency doctor or the doctor who read the X-rays? None are in these papers, and the total here does not include them."
+ ],
+ "case_id": "FB4-073"
+}

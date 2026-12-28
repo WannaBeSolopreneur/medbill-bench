@@ -1,0 +1,124 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Quillbeck Memorial is billing you for the difference between its full charges and the amount your plan allowed. This was out-of-network emergency care, and the federal No Surprises Act bars the hospital from charging you more than your in-network share. Your plan set that share at $1,101.00, and you already paid it. The remaining $3,781.00 is not owed.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    }
+   ],
+   "amount_usd": 3781.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital billing office",
+   "next_step": "Do not pay the $3,781.00. Call 555-0175 and follow up in writing with a copy of the insurer's explanation of benefits (claim C2147243). Ask for a zero balance on account ML-44207 and for the account to be kept out of collections. If the hospital refuses, file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The hospital listed the same head CT (code 70450) twice on the same day, at $294.00 each. Nothing on the bill marks the second as a repeat scan, and the papers show only one reading report and one doctor's reading charge. The second line looks like a duplicate. This $294.00 is already inside the $3,781.00 above, so it is not subtracted again.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 294.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital billing office, which should then send a corrected claim to Sorrelwick Mutual",
+   "next_step": "Ask the hospital to remove the second CT line, or show records of a second scan, and send a corrected claim to your plan. Then ask the plan whether your $1,101.00 share goes down."
+  },
+  {
+   "what_is_wrong": "Your plan did not count your emergency visit toward your deductible when it processed the November MRI. It had already applied $1,101.00 to your deductible, but the MRI claim says $0.00 was met. Out-of-network emergency cost sharing must count toward your in-network deductible. Only $799.00 of the $1,900.00 deductible was left. Your MRI share should be $799.00 plus 10% of the remaining $251.00 ($25.10), or $824.10, not $1,050.00. That is $225.90 too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 225.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelwick Mutual Health Plan must reprocess the claim, and Heroncroft Imaging Hospital must then correct its bill",
+   "next_step": "Call the plan at 555-0191 and ask it to reprocess claim C5472349 with the $1,101.00 from claim C2147243 counted toward your deductible. If it refuses, file a written appeal by the deadline in your plan's appeal instructions. Tell Heroncroft Imaging (555-0163) the claim is being reprocessed, and ask it to hold the account and send a corrected bill for $824.10."
+  }
+ ],
+ "patient_should_owe": 847.1,
+ "questions": [
+  "The $847.10 is $824.10 for the MRI plus $23.00 for the radiologist's CT reading. The papers include no explanation of benefits for the $23.00. Before paying, ask Heroncroft Radiology (555-0150) whether it billed your plan, and ask the plan what your share is. Emergency billing protections may apply to this bill too. If the plan counts the $23.00 toward your deductible before the MRI, your MRI share could drop a little further.",
+  "The radiologist's bill uses place of service code 22 (hospital outpatient), but the CT appears to be part of your emergency visit, which is normally code 23. Ask the radiology group to check this. The papers do not show that it changes the price.",
+  "Did the plan's $1,101.00 allowed amount include the second head CT? The explanation of benefits combines all lines, so I can't tell. If it did, a corrected claim could lower your emergency share and lead to a refund, but it would also change how much of your deductible was left for the MRI.",
+  "The hospital bill has a separate $23.00 charge for a doctor's reading of the chest X-ray (71046-26). A reading can be charged separately from the X-ray itself, but doctors' fees usually go on a professional claim, and there is no chest X-ray report in these papers. Ask the hospital who read it and why it is on this bill. It does not change your total, because the hospital's remaining balance is not owed anyway.",
+  "The two wound cleaning charges look like a possible double charge, but the visit record shows two different places, the left heel and the right shin. I did not count them as an error."
+ ],
+ "case_id": "FB4-037"
+}

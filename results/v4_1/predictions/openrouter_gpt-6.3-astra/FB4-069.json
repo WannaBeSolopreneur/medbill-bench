@@ -1,0 +1,121 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed separately for two overlapping blood counts. Code 85025 already includes the blood count covered by code 85027. Under Medicare coding rules, the simpler test should not be billed separately unless there was a medically justified separate test. The bill shows no such exception.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 94.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center's billing and coding department.",
+   "next_step": "Ask the hospital to remove code 85027 and submit a corrected claim to your insurer. This removes $270.00 from the gross charges and $94.80 from your original coinsurance before the other protections are applied."
+  },
+  {
+   "what_is_wrong": "Your insurer calculated your share without enforcing your yearly out-of-pocket limit. You had already accumulated $3,996.00 toward your $4,500.00 limit, leaving only $504.00 for this in-network claim. The insurer assigned you $837.20 instead.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 333.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowwick Family Health Plan.",
+   "next_step": "Call member services at 555-0146 and ask them to reprocess claim C3641903 using your remaining $504.00 out-of-pocket limit. Request a corrected explanation of benefits and notification to the hospital."
+  },
+  {
+   "what_is_wrong": "The hospital did not apply your approved financial assistance. Its policy limits your responsibility to 15% of gross charges, even when you have insurance. After removing the overlapping $270.00 blood-count charge, the corrected gross charges are $2,434.00. Your financial assistance limit is therefore $365.10, which is $138.90 less than your remaining insurance out-of-pocket limit of $504.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "assistance_letter",
+     "line": 5
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 138.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center's financial assistance and billing departments.",
+   "next_step": "Call 555-0108 before the December 5 payment deadline. Reference account LL-74829 and your November 2 approval letter. Ask the hospital to place the account on hold while the coding and insurance corrections are processed, apply the 15% financial assistance limit to the corrected gross charges, and send a revised statement for $365.10. Do not pay the original $837.20 balance while these corrections are pending. The findings overlap, so the total reduction is $472.10, not the sum of the individual findings."
+  }
+ ],
+ "patient_should_owe": 365.1,
+ "questions": [
+  "Was code 85027 a medically necessary separate blood count performed at a different time? If the hospital can document an appropriate exception allowing both blood counts to be billed, the financial assistance limit would instead be $405.60.",
+  "Can the hospital provide the complete visit record? The supplied record documents only the IV medication administration. It does not establish whether the other billed services were performed, so their absence from this record alone is not enough to remove them."
+ ],
+ "case_id": "FB4-069"
+}

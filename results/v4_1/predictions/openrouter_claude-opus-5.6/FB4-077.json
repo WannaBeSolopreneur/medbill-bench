@@ -1,0 +1,133 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your plan charged you the full $252.00 for a routine screening mammogram by applying it to your deductible. You were 64, at average risk, had no symptoms, and your last screening was about two years earlier. The imaging center is in network and your plan is not grandfathered. Under federal preventive care rules, a plan like this must cover the screening with no deductible or coinsurance, so your share should be $0.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 252.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan must reprocess the claim. Thornham Breast Imaging Center must then clear the balance.",
+   "next_step": "Do not pay the $252.00. Call the plan at 555-0151 and ask it to reprocess claim C2042859 as preventive care with no cost to you. If it refuses, file a written appeal and include the imaging order. The appeal window is generally 180 days from when you received the notice dated November 28, 2026. Also call the imaging center at 555-0143 and ask it to put account NF-32126 on hold until the claim is corrected."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you $114.90, but your insurer's explanation of benefits for the same visit and account says your share is $73.50. The hospital used higher allowed amounts than the plan's total of $735.00. An in-network hospital should not bill you more than the share the plan set, so the extra $41.40 is not owed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 41.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterfold Medical Center billing office",
+   "next_step": "Call the hospital at 555-0194 about account PR-59191. Ask it to match the bill to claim C8265176 and send a corrected statement. Ask for a hold on the account while the plan also fixes the yearly limit error."
+  },
+  {
+   "what_is_wrong": "The insurer's $73.50 share is also too high because it takes you past your yearly limit on in-network costs. You had $8,201.00 counted before this claim and the limit is $8,250.00, so only $49.00 was left to pay. The plan should cover the other $24.50.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 12
+    }
+   ],
+   "amount_usd": 24.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan must reprocess the claim. Otterfold Medical Center must then lower the bill to match.",
+   "next_step": "On the same call to the plan at 555-0151, ask it to reprocess claim C8265176 with your share capped at $49.00, and to send a corrected explanation of benefits to you and the hospital. If it refuses, appeal in writing, generally within 180 days of receiving the notice dated November 24, 2026. Pay the hospital $49.00 once the corrected bill arrives."
+  }
+ ],
+ "patient_should_owe": 49.0,
+ "questions": [
+  "Was your foot X-rayed twice on November 4, 2026? The hospital lists the same foot X-ray a second time with code 76, which means a repeat test. That can be correct, for example after a bone is set, so I did not count it as an error. If you had only one, ask the hospital for the records and a correction. With the current figures, removing it may not lower the $49.00, because the plan's total could still leave you at the yearly limit.",
+  "Does the $8,201.00 yearly total include the $252.00 mammogram charge? It appears not to, because the mammogram claim was processed on November 28, after the hospital claim on November 24. Ask the plan to confirm. If it was included, removing it would leave more room under the limit, and your hospital share could be up to $73.50 instead of $49.00."
+ ],
+ "case_id": "FB4-077"
+}

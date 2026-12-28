@@ -1,0 +1,91 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 6 heart damage blood tests (code 84484), but the visit record shows only 4. Six tests cost $1,740.00, or $290.00 each, so the 2 extra tests add $580.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 580.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchcroft Memorial Hospital billing office",
+   "next_step": "Call 555-0182 about account MM-95402, then follow up in writing. Ask them to correct code 84484 from 6 units to 4 and send a new bill for $12,480.00. Ask them to put the account on hold until this is fixed."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for too much time. The record runs from 7:45 AM to 9:47 AM, which is 122 minutes. At 15 minutes per unit, that is 8.1 time units, not the 10.4 billed. The correct charge is 3 base units plus 8.1 time units, times $87.00, or $965.70. You were billed $1,165.80.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 200.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenmere Anesthesia Partners billing office",
+   "next_step": "Call 555-0124 about account NK-19492. Ask them to correct the time units to 8.1 to match the anesthesia record and send a new bill for $965.70."
+  },
+  {
+   "what_is_wrong": "The hospital bill is well above its good faith estimate. The estimate was $12,000.00 and the bill is $13,060.00, which is $1,060.00 more. A self-pay patient can use the federal dispute process when a provider's bill is at least $400 over its estimate. Even after the $580.00 test error is removed, the bill would be $12,480.00, still $480.00 over. The amount shown here is only that remaining $480.00, so the $580.00 is not counted twice.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 480.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Larchcroft Memorial Hospital can lower the bill by agreement. If it will not, an independent reviewer in the federal patient-provider dispute process can decide.",
+   "next_step": "Ask the hospital to lower the bill to the $12,000.00 estimate. If it refuses, start a dispute at cms.gov/nosurprises or call 1-800-985-3059. You must start within 120 calendar days of the first bill date of November 12, 2026, which is by March 12, 2027. Do not let talks with the hospital run past that date. Include the estimate and the bill. There is a small filing fee."
+  }
+ ],
+ "patient_should_owe": 15302.7,
+ "questions": [
+  "The $15,302.70 is $12,480.00 to the hospital, $1,857.00 to the surgeon and $965.70 for anesthesia. It does not assume you win the estimate dispute. If the hospital bill is lowered to $12,000.00, the total would be $14,822.70.",
+  "The hospital billed the blood cell count twice at $188.00 each (lines 13 and 15). The second is marked 76, meaning a repeat, so it may be a real second test. The marker usually used for a repeat lab test is 91, and the visit record you have does not mention this test. Ask the hospital for the lab results and times of both. If only one was done, another $188.00 should come off.",
+  "Have you already paid any of these bills? The papers show no payments. If you have paid, anything above the corrected amounts should be refunded.",
+  "The surgeon's bill matches the estimate exactly, and I found no problem with it."
+ ],
+ "case_id": "FB4-047"
+}

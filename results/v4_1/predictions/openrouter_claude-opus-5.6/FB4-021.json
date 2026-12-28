@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 28.52,
+ "questions": [
+  "I found no errors in these papers. The visit date (October 21, 2026), the office setting and the patient name match on the bill and the visit record. Your share is correctly worked out as 20% of the $142.62 allowed amount, which is $28.52. You are not being asked to pay the $349.00 full charge.",
+  "The visit record does not describe what was done or how long the visit took, so I cannot confirm that the visit level billed (99214) is right. This is not a sign of an error. If the visit seemed very short or simple to you, you can ask the office for the full visit note.",
+  "I could not look up the Medicare fee schedule from these papers, so I relied on the bill's statement that $142.62 is the Medicare amount for your area. Before paying, compare the bill with your Medicare Summary Notice for October 21, 2026. It should show the same approved amount, about $28.52 as the most you may be billed, and your Part B deductible as already met.",
+  "Do you have a Medigap policy, Medicaid or other secondary coverage? None is listed on the bill. If you do, ask Eldercote Medical Associates (555-0115) to bill it before you pay, because it may cover some or all of the $28.52.",
+  "Have you already paid anything for this visit? The bill shows no payments from you. If you have paid, ask the office to credit it. If not, and your Medicare Summary Notice matches, the $28.52 is what you should pay."
+ ],
+ "case_id": "FB4-021"
+}

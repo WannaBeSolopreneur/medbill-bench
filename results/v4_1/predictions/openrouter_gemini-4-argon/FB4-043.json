@@ -1,0 +1,48 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October 16, 2026 outpatient CT scan (code 74177) was performed at Pebblethwaite Community Hospital within the 3 calendar days immediately before your October 19, 2026 inpatient admission at the same hospital. Under Medicare's 3-day payment window rule, all outpatient diagnostic tests at the admitting hospital during the 3 days before an inpatient stay are bundled into the Part A inpatient payment and cannot be billed separately under Part B.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblethwaite Community Hospital billing department and Medicare",
+   "next_step": "Contact Pebblethwaite Community Hospital billing at 555-0165 and ask them to cancel the separate Part B outpatient claim for the October 16, 2026 CT scan (Account CN-39649), bundle the charge into your October 19, 2026 Part A inpatient claim (Account JP-10334) under Medicare's 3-day payment window rule, and remove the $71.29 balance."
+  }
+ ],
+ "patient_should_owe": 1003.99,
+ "questions": [],
+ "case_id": "FB4-043"
+}

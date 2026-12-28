@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 127.0,
+ "questions": [
+  "Did you have two complete wrist X-rays on October 6? The hospital billed one original X-ray and one repeat X-ray (code 73110-76). This can be legitimate, but if you remember having only one, ask the hospital to verify both X-rays before paying."
+ ],
+ "case_id": "FB4-061"
+}

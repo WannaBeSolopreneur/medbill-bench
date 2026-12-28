@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved a 75% financial assistance discount instead of the 100% discount required by its financial assistance policy. For a household of 3 in the 48 contiguous states or DC applying in October 2026, a household income of $68,250.00 is at or below 250% of the 2026 Federal Poverty Guideline (not above 250%), which qualifies for a 100% discount rather than 75%.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thistledown Memorial Hospital billing and financial assistance department",
+   "next_step": "Contact Thistledown Memorial Hospital Billing at 555-0141 and ask them to update your financial assistance discount from 75% to 100% under Section 2 of the financial assistance policy (since $68,250.00 for a household of 3 is up to 250% of the 2026 Federal Poverty Guideline in effect on October 29, 2026) and reduce your $600.00 balance to $0.00."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-019"
+}

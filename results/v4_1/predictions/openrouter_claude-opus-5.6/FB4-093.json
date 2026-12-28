@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 642.8,
+ "questions": [
+  "Nothing looks wrong. You owe $311.00 to Amberhurst Breast Imaging Center and $331.80 to Gablegarth Medical Center, $642.80 in total. If you have already made payments that are not shown on these papers, subtract them.",
+  "Your screening was routine, and your plan must cover routine screening breast X-rays at no cost when you use an in-network provider. Amberhurst was out of network, and the plan lists 4 in-network locations within 15 miles, so it is allowed to charge you for this one. Were you unable to get the screening at any of those in-network locations, or did the plan tell you Amberhurst was in network? If so, call the plan at 555-0194 and ask about an appeal, because that could change the answer. For future screenings, choose an in-network location to avoid this charge.",
+  "The plan applied the $311.00 to a deductible, but the benefit summary only lists the in-network deductible of $1,500.00. You can ask the plan what your out-of-network deductible is and how much of it you had met before this claim. The papers do not show an error here.",
+  "The hospital bill matches the plan's statement: 30% of the $1,106.00 allowed amount is $331.80. That brings your in-network yearly total to $7,217.80, just under the $7,250.00 limit. You have only $32.20 left before the limit, so check any other in-network bills for 2026 care against it.",
+  "The hospital asks for payment within 30 days of its December 4, 2026 statement, which is about January 3, 2027. If you cannot pay it all at once, call 555-0129 before then and ask for a payment plan."
+ ],
+ "case_id": "FB4-093"
+}

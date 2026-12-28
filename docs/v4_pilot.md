@@ -80,6 +80,7 @@ Facts are read from the finished text files, never from the generator, so the Le
 ```bash
 python -m medbill_bench.v4.lean_check            # the 100 public cases
 python -m medbill_bench.v4.lean_check --private  # the 50 held-out cases
+LEAN_REPLAYS=1 python -m medbill_bench.v4.lean_check  # replay one file at a time on a machine with 16 GB or less
 python -m medbill_bench.v4.lean_export           # rewrites the generated public Lean files after a dataset change
 ```
 

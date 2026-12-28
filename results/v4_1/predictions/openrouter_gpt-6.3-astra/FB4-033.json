@@ -1,0 +1,88 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is charging you $1,156 more than you legally owe for emergency care. Although the hospital was out of network, the federal No Surprises Act protects you from being charged more than your in-network share. Your insurer calculated that share as $238. The hospital is incorrectly demanding the full $1,394.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    }
+   ],
+   "amount_usd": 1156.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cranemere Regional Hospital's billing department.",
+   "next_step": "Call hospital billing at 555-0116 and dispute the balance in writing. Cite the No Surprises Act, account AB-10083 and claim C2547591. Attach your explanation of benefits and request a corrected bill for $238 and a hold on collections while the dispute is resolved. Do not pay the extra $1,156. If the hospital refuses, contact your insurer at 555-0153 and the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The hospital separately billed two overlapping blood count tests. Code 85025 already includes the basic blood count covered by code 85027. Under the stated Medicare coding rules, these generally cannot be billed separately for the same blood draw. No separate repeat test or qualifying modifier is shown. The hospital should review and correct this coding. There is no separately established additional patient savings because the insurer has already limited your total share to $238.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Cranemere Regional Hospital's medical coding and billing department.",
+   "next_step": "Ask the hospital to review codes 85025 and 85027 for improper separate billing. Request removal of the $70 charge for 85027 unless the hospital can document a medically necessary separate test that qualifies for separate billing. Ask the hospital to submit any corrected claim to your insurer and request an updated explanation of benefits."
+  }
+ ],
+ "patient_should_owe": 238.0,
+ "questions": [
+  "Were the two blood counts performed on separate specimens at different times for a medically necessary reason? The itemized bill does not establish this.",
+  "Would correcting the overlapping blood count charges reduce the insurer's $238 allowed amount? The explanation of benefits groups all services together, so no further reduction can be calculated from these papers."
+ ],
+ "case_id": "FB4-033"
+}

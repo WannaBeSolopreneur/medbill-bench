@@ -1,0 +1,138 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 12 chest X-ray separately even though you were admitted to the same hospital two days later. Medicare's three-day payment window requires this diagnostic test to be included in the inpatient bill. You should not owe separate outpatient coinsurance for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 17.79,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchgarth General Hospital's billing department.",
+   "next_step": "Call 555-0129 and ask the hospital to correct the claims under Medicare's three-day payment window, withdraw the separate outpatient charge and send you a zero-balance statement."
+  },
+  {
+   "what_is_wrong": "The infusion clinic billed Medicare for 400 mg of bevacizumab, but its medication record shows one 100 mg package (NDC 50242-0060-01), with nothing discarded. That supports 10 billing units, not 40. Your drug coinsurance should be $150.98 instead of $603.94. The separate $24.31 infusion administration charge is unaffected.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 5
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 452.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Aldercroft Infusion Clinic's billing department.",
+   "next_step": "Call 555-0157 and ask the clinic to reconcile the medication record with its Medicare claim, correct J9035 from 40 units to 10 units and submit a corrected claim. Ask for a revised bill of $175.29 and a corrected Medicare notice."
+  },
+  {
+   "what_is_wrong": "The surgical group charged separately for deep and surface wound cleaning at the same body site during the same session. Medicare does not allow separate payment for surface cleaning of the same wound when deeper cleaning is performed. The record does not support the modifier used to claim that these were separate services.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 5.94,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelcote Medical and Surgical Group's billing department.",
+   "next_step": "Call 555-0196 and ask the practice to remove the separate 97597-59 charge, correct its Medicare claim and issue a revised statement. Ask it to explain and document any claim that two distinct wounds were treated."
+  }
+ ],
+ "patient_should_owe": 240.83,
+ "questions": [
+  "Has Medicare processed the surgical group's claim? Please obtain its Part B Medicare Summary Notice to confirm your final responsibility. The two October 30 scope procedures were performed at different sites, which supports separate coding, but Medicare's multiple-endoscopy payment rule may further reduce the amount due. The supplied papers do not establish the exact additional reduction.",
+  "Have you already paid any of these balances? If so, request refunds for the overpayments rather than just corrected bills.",
+  "Will each billing office place the disputed balance on hold while it corrects the claims? If a provider refuses to correct a claim, contact Medicare at 1-800-MEDICARE and follow the appeal instructions on your Medicare Summary Notice."
+ ],
+ "case_id": "FB4-065"
+}

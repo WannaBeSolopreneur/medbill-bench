@@ -1,0 +1,72 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Barrowstead Radiology Group is billing you the full $27.00 charge for reading your knee X-ray (73562-26) without any insurance processing or adjustment shown, and there is no Explanation of Benefits (EOB) from Sorrelcombe Mutual Health Plan for this claim. Additionally, the bill lists Place of Service code 22 (outpatient hospital) instead of 23 (emergency room), even though this test was part of your October 17, 2026 emergency room visit.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    }
+   ],
+   "amount_usd": 27.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Barrowstead Radiology Group and Sorrelcombe Mutual Health Plan",
+   "next_step": "Contact Barrowstead Radiology Group to have them submit the claim to Sorrelcombe Mutual Health Plan with the emergency room place of service code (23) and wait for an EOB showing your in-network cost-sharing amount before paying."
+  },
+  {
+   "what_is_wrong": "Hollywold Memorial Hospital included a separate $25.00 charge for a doctor's reading with professional component modifier -26 (71046-26) on an institutional UB-04 facility statement alongside the chest X-ray code (71046), and there is no corresponding reading report in your records for code 71046. Professional component modifier -26 belongs on a professional CMS-1500 claim rather than a hospital UB-04 facility bill.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    }
+   ],
+   "amount_usd": 25.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Hollywold Memorial Hospital",
+   "next_step": "Ask Hollywold Memorial Hospital's billing department to review and remove the professional reading charge (71046-26) from the UB-04 facility claim and send a corrected claim to your insurer."
+  }
+ ],
+ "patient_should_owe": 447.1,
+ "questions": [
+  "Because the insurer EOB combines all hospital lines into one allowed amount ($1,033.00), it does not show how much of the allowed amount and your $447.10 cost-share came from the $25.00 charge for code 71046-26.",
+  "Once Barrowstead Radiology Group submits the $27.00 claim (73562-26) to Sorrelcombe Mutual Health Plan as emergency care, you will owe 30% coinsurance on the plan's allowed amount for that reading."
+ ],
+ "case_id": "FB4-060"
+}

@@ -1,0 +1,83 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 29, 2026 office visit (99213) should not be billed separately. It was a recovery check 65 days after your September 25 cataract surgery (66984). Medicare's payment for that surgery includes routine follow-up by the same practice for 90 days, through December 24, 2026. The records say aftercare was not given to another practice.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 18.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramrigg Medical Associates billing office",
+   "next_step": "Call billing at 555-0198 about account CA-47946. Ask them to remove the November 29 visit because it is follow-up care included in the cataract surgery payment, and to correct the claim with Medicare. Do not pay the $18.90."
+  },
+  {
+   "what_is_wrong": "The bill uses the wrong place of care. It lists code 11 (doctor's office), but both visit records say you were seen in an on-campus hospital outpatient department, which is code 22. Medicare normally pays the doctor a lower rate there, so the $112.08 allowed amount and your $22.42 share for the December 3 skin treatment (17110) appear too high. The papers do not show the correct hospital-setting rate, so I cannot give the exact reduction. The 0.00 here means the amount is not yet known, not that there is no effect. The November 29 visit has the same error, but its full share is already removed in the first finding.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramrigg Medical Associates billing office",
+   "next_step": "Ask billing to check the place of care, correct code 11 to code 22, and resubmit the claim to Medicare. Ask for a new statement using the 2026 Medicare facility rate for 17110 in locality 06202-00. Wait for that statement before paying the $22.42. Your corrected share should be 20% of the lower allowed amount."
+  }
+ ],
+ "patient_should_owe": 22.42,
+ "questions": [
+  "The $22.42 is a maximum, not a final figure. It is the billed $41.32 minus $18.90. Once the place of care is corrected, you should owe less. What is the 2026 Medicare facility allowed amount for 17110 in locality 06202-00? Your share is 20% of it.",
+  "Was the December 3 skin treatment unrelated to your cataract surgery? It appears to be, so I did not treat it as included in the surgery payment. The visit record does not describe what was done, so ask billing to confirm the service and whether the claim was marked as unrelated to the surgery.",
+  "Did the hospital send a separate bill for either visit? Hospital outpatient departments can charge their own fee, and none is included in these papers or in the total above.",
+  "Have you already paid any of this bill? No payment is shown. If you paid, ask for a refund of anything above the corrected amount.",
+  "What does your Medicare Summary Notice show for these two dates? Compare it with the corrected statement. If the practice will not fix the claim, call 1-800-MEDICARE and follow the appeal instructions and deadline on the notice."
+ ],
+ "case_id": "FB4-070"
+}

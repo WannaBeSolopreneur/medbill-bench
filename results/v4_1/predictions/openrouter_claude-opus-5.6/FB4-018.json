@@ -1,0 +1,67 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You overpaid by $175.00 and the hospital has not returned it. You paid $480.00 based on the first insurance paper. The insurer then corrected the claim: your share dropped to $305.00, and it paid the hospital another $175.00. The hospital recorded that extra payment but issued no refund. Its account history shows $0.00 due, but the entries add up to a $175.00 credit in your favor ($1,900.00 - $700.00 - $720.00 - $480.00 - $175.00 = -$175.00).",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 7
+    },
+    {
+     "document": "account_ledger",
+     "line": 8
+    },
+    {
+     "document": "account_ledger",
+     "line": 9
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 175.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Copperfield Day Surgery Hospital's billing office",
+   "next_step": "Call hospital billing at 555-0191 about account CD-71926. Say that corrected claim MT-88120-2 lowered your share to $305.00, that you paid $480.00 on October 30, 2026, and that you want the $175.00 refunded. Ask for written confirmation and the date the refund will be issued. Send copies of the corrected insurance paper and your receipt. If the hospital refuses, call Meridian Trail Health member help at 555-0192 and ask them to contact the hospital. Do not make any more payments for this procedure."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Has the hospital sent you a refund, or credited your card, since the account history was printed on December 21, 2026? If so, check that it was for $175.00.",
+  "Do you have any other balance with this hospital? If so, ask whether it applied the $175.00 there. These papers do not show that."
+ ],
+ "case_id": "FB4-018"
+}

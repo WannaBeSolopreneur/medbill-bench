@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon group is balance billing you $3,600.00 above your $520.00 in-network cost share, relying on an invalid Surprise Billing Protection Notice and Consent form. Under the federal No Surprises Act, when an appointment at an in-network facility is scheduled at least 72 hours in advance (yours was scheduled on September 28, 2026), the provider must give you the written notice at least 72 hours before the service. Because you were given the notice on October 12, 2026 at 10:00 AM for a surgery on October 14, 2026 at 7:30 AM (only 45.5 hours beforehand), the consent waiver is invalid and you are protected against balance billing.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 19
+    }
+   ],
+   "amount_usd": 3600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Redgate Shoulder Surgery Group",
+   "next_step": "Contact Redgate Shoulder Surgery Group in writing to dispute the $3,600.00 balance bill. State that the No Surprises Act consent waiver is invalid under 45 CFR 149.420(c)(2) because your surgery was scheduled more than 72 hours in advance (September 28) but the notice was provided less than 72 hours before the procedure (October 12 at 10:00 AM for an October 14 at 7:30 AM surgery). Request an updated statement showing only your $520.00 in-network share, and notify Harborline Workers Health Plan and the federal No Surprises Help Desk (1-800-985-3059) if the provider refuses to remove the extra charge."
+  }
+ ],
+ "patient_should_owe": 520.0,
+ "questions": [],
+ "case_id": "FB4-012"
+}

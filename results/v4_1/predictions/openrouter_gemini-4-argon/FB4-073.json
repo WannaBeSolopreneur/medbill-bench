@@ -1,0 +1,30 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed for 5 units of the heart damage blood test (code 84484) at $279.00 per unit, but the visit record shows only 4 units were documented (which is also the daily Medicare coding limit for this test).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 279.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cindercote Medical Center billing department",
+   "next_step": "Call Cindercote Medical Center billing at 555-0157 to dispute the 5th unit of code 84484 using your visit record and request a corrected bill reducing the charge by $279.00. Because you are uninsured, also ask for their financial assistance application and self-pay discount policy mentioned on line 18."
+  }
+ ],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "Do you qualify for Cindercote Medical Center's financial assistance program or an uninsured self-pay discount, which could lower the remaining $3,176.00 balance further?"
+ ],
+ "case_id": "FB4-073"
+}

@@ -1,0 +1,54 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The clinic billed Medicare for twice as much denosumab as you received. The package number 55513-0710-01 identifies a 60 mg Prolia syringe. The clinic's record says it used one package and discarded nothing. Because each billing unit represents 1 mg, the clinic should have billed 60 units, not 120. Medicare processed the incorrect quantity, increasing your share of the cost.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "drug_log",
+     "line": 6
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice",
+     "line": 11
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 320.39,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniper Hollow Specialty Clinic must correct the claim, and Medicare must reprocess it.",
+   "next_step": "Call the clinic's billing office at 555-0121 before the December 27 due date. Ask them to correct J0897 from 120 units to 60 units, resubmit the claim to Medicare, and put your account on hold while it is corrected. Give them a copy of the medicine record and request a revised bill. If they refuse, contact Medicare at 1-800-MEDICARE to report the incorrect quantity and ask about appealing the claim."
+  }
+ ],
+ "patient_should_owe": 323.45,
+ "questions": [
+  "Will Medicare confirm the corrected drug coinsurance when it reprocesses the claim? The estimated corrected balance is $320.38 for the medicine plus $3.07 for giving the shot. Medicare's final rounding could change the total by one cent."
+ ],
+ "case_id": "FB4-003"
+}

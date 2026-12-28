@@ -1,0 +1,97 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital appears to have billed twice for the same wrist X-ray. Both entries have the same date, procedure code, number of units and price. The radiology report documents one wrist X-ray reading. The second hospital charge adds $84.00 to your coinsurance before financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 84.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital billing department and Birchmoor Employee Health Plan.",
+   "next_step": "Call hospital billing at 555-0158 and dispute the repeated 73110 charge. Ask for documentation showing that two separate wrist X-rays were performed. If there was only one, request that the hospital remove the duplicate and submit a corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "The hospital did not apply your approved financial assistance. Its policy limits your personal responsibility to 21% of gross charges, even when you have insurance. After removing the apparent duplicate wrist X-ray, the corrected gross charges would be $2,203.00. Your maximum hospital responsibility would be $462.63, rather than the remaining $727.20 in coinsurance. That requires an additional $264.57 reduction.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_letter",
+     "line": 5
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 264.57,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital financial assistance and billing departments.",
+   "next_step": "Call 555-0158 and reference account TM-14265 and your December 9 approval letter. Request that the hospital apply its 21% financial assistance charge limit after correcting the duplicate. Ask for a revised statement and a hold on collection activity while the account is reviewed. Even if both wrist X-rays prove valid, the current hospital balance cannot exceed $517.23 under the approved policy."
+  }
+ ],
+ "patient_should_owe": 504.63,
+ "questions": [
+  "Were two separate wrist X-ray examinations actually performed, such as one on each wrist? The estimated corrected total of $504.63 assumes the repeated charge is a duplicate. If both examinations were valid, the total would instead be $559.23, including the separate $42.00 radiology bill.",
+  "Can the hospital confirm that the $42.00 professional reading charge for the chest X-ray (71046-26) was properly billed separately from the hospital's imaging service? The available papers do not establish that this charge is improper.",
+  "Has Birchmoor issued an explanation of benefits for Quillrigg Radiology Group's separate $42.00 bill? The wrist X-ray reading is documented, but the insurer's explanation provided here covers only the hospital. The estimated total includes this $42.00 professional bill because the hospital's assistance approval does not establish coverage for the independent radiology group."
+ ],
+ "case_id": "FB4-054"
+}

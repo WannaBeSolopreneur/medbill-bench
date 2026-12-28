@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 1780.5,
+ "questions": [
+  "Does your financial assistance approval include a specific percentage discount under the hospital's full Financial Assistance Policy beyond the 42% Amounts Generally Billed (AGB) charge cap ($1,869.42), since your 50% insurance coinsurance ($1,780.50) is already below the 42% cap?"
+ ],
+ "case_id": "FB4-091"
+}

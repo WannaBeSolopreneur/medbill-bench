@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Did you receive and deposit the hospital's refund check, number 20418, for $175.00, posted December 4, 2026? Everything looks right: the insurer's corrected paper lowered your share from $480.00 to $305.00, you had paid $480.00, and the hospital's records show the $175.00 difference sent back to you. You owe nothing more. If the check has not arrived, call hospital billing at 555-0191 and ask them to trace or reissue it."
+ ],
+ "case_id": "FB4-001"
+}

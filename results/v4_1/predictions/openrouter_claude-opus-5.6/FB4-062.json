@@ -1,0 +1,137 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine screening mammogram was charged to your deductible, but it should have cost you $0. You were 51, at average risk and had no symptoms. Your last screening was in May 2024, and the imaging center is in network. Your plan is not grandfathered, so federal preventive care rules require it to cover this screening in full, with no deductible or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must reprocess the claim. Lindenbeck Breast Imaging Center must then clear the balance.",
+   "next_step": "Do not pay the $301.00. Call the plan at 555-0186 about claim C7177482 and ask for it to be reprocessed as preventive screening with no cost to you. If they refuse, file a written appeal and include the imaging order. Appeals are generally due within 180 days of receiving the denial, so aim to file before late May 2027. Ask the imaging center (555-0137) to put account HC-12770 on hold in the meantime."
+  },
+  {
+   "what_is_wrong": "The doctor's reading of your head CT was billed twice, once by the hospital and once by Lindenbeck Radiology Group. The report shows that the radiology group did the reading, so the hospital's charge for it should be removed. The hospital's separate charge for doing the scan itself is fine.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital must remove the charge and send the plan a corrected claim.",
+   "next_step": "Call hospital billing at 555-0182 about account NE-47565. Ask them to remove the 70450-26 line and send a corrected claim to the plan. Tell the plan that the same reading was paid twice, under claims C3075502 and C9731436."
+  },
+  {
+   "what_is_wrong": "You were charged more than your plan's yearly limit on your costs. The limit is $7,000.00, and $6,940.00 was already counted before the hospital claim, so you had only $60.00 left to pay for covered in-network care in 2026. After the duplicate reading is removed, the hospital share is $117.80 and the radiology group's share is $9.30, or $127.10 together. That is $67.10 over what you had left.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "reading_eob",
+     "line": 7
+    },
+    {
+     "document": "reading_eob",
+     "line": 9
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 67.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must reprocess both November 5 claims. The hospital and the radiology group must then correct their balances.",
+   "next_step": "Ask the plan to apply the $7,000.00 yearly limit to claims C3075502 and C9731436 and send you corrected explanations of benefits. Ask the hospital (555-0182) and the radiology group (555-0190) to put both accounts on hold while this is fixed. Then pay a total of $60.00, split the way the corrected papers show. If the plan refuses, file a written appeal before late May 2027."
+  }
+ ],
+ "patient_should_owe": 60.0,
+ "questions": [
+  "Which bill will the last $60.00 go to? The hospital claim was processed first, so it will probably all go to the hospital, leaving $0 for the radiology group. The plan should confirm this. The total is $60.00 either way.",
+  "Does the plan's current yearly total match the $6,940.00 shown before the hospital claim? Ask whether any other 2026 claims have been added or changed since then, because that could change the $60.00."
+ ],
+ "case_id": "FB4-062"
+}
