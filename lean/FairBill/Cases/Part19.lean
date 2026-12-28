@@ -549,7 +549,7 @@ def FB4_095_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_095_key : Answer := .full {
-  findings := [⟨⟨.V17, "hospital_bill", 0⟩, 58000, [], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V17, "", 0⟩, 58000, [], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [69000], totalNotOwed := 58000, totalDisputable := 0 }
 

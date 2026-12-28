@@ -52,7 +52,8 @@ def runAlone (f : Facts) : Read (List Taken) := do
 
 /-! ## Settling -/
 
-/-- One finding with its other right amounts: the problem alone, and the problem corrected after all others. -/
+/-- One finding with its other right amounts, lowest first: the problem alone, and the problem corrected after all others. Zero is
+right only when the problem removes nothing after all others are corrected. A problem that is not found alone is not worth zero. -/
 structure Settled where
   place : Place
   mills : Int
@@ -80,8 +81,8 @@ def settle (f : Facts) : Read Settlement := do
   unless (found.map (·.place)).Nodup ∧ (alone.map (·.place)).Nodup do fail "two findings at one place"
   let findings ← found.mapM fun x => do
     let last := total found - total (← run f { skip := [x.place] }).found
-    let first := ((alone.find? (·.place = x.place)).map (·.mills)).getD 0
-    let also := ([first, last].filter fun m => 0 < m ∧ m ≠ x.mills).eraseDups
+    let first := ((alone.find? (·.place = x.place)).map (·.mills)).getD last
+    let also := ([min first last, max first last].filter fun m => m ≠ x.mills ∧ (0 < m ∨ (m = 0 ∧ last = 0))).eraseDups
     return { place := x.place, mills := x.mills, kind := x.kind, also }
   let hidden := alone.filter fun x => !(found.map (·.place)).contains x.place
   let owed ← full.owed f

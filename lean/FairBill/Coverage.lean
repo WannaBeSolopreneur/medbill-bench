@@ -18,6 +18,7 @@ theorem order_has_every_rule : (order.map (·.1)).isPerm RuleId.all = true := by
 theorem order_matches_python : order.map (·.1.name) = SourceData.ruleOrder := by decide +kernel
 
 theorem numbers_match_sources : Sources.table = SourceData.numbers ∧ Sources.screeningCodes = SourceData.screeningCodes
+    ∧ Sources.onePerEpisode = SourceData.onePerEpisode
     ∧ (Sources.nonprofitOwnership, Sources.taxExempt, Sources.pilotNonprofit) = SourceData.ownership := by decide +kernel
 
 theorem words_match_python : distinctMods.isPerm SourceData.distinctWords ∧ anatomicMods.isPerm SourceData.anatomicWords

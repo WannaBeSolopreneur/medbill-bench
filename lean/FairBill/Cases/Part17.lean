@@ -206,19 +206,19 @@ def FB4_083_facts : Facts := [
   (⟨"doctor_bill", "lines", 1, "allowed"⟩, .money 81480),
   (⟨"doctor_bill", "lines", 1, "your_share"⟩, .money 16300),
   (⟨"doctor_bill", "lines", 2, "date"⟩, .date 739950),
-  (⟨"doctor_bill", "lines", 2, "code"⟩, .text "93000"),
-  (⟨"doctor_bill", "lines", 2, "service"⟩, .text "Heart tracing with reading"),
+  (⟨"doctor_bill", "lines", 2, "code"⟩, .text "43255"),
+  (⟨"doctor_bill", "lines", 2, "service"⟩, .text "Upper scope, bleeding stopped"),
   (⟨"doctor_bill", "lines", 2, "units"⟩, .count 1),
-  (⟨"doctor_bill", "lines", 2, "charge"⟩, .money 41000),
-  (⟨"doctor_bill", "lines", 2, "allowed"⟩, .money 14390),
-  (⟨"doctor_bill", "lines", 2, "your_share"⟩, .money 2880),
+  (⟨"doctor_bill", "lines", 2, "charge"⟩, .money 1585000),
+  (⟨"doctor_bill", "lines", 2, "allowed"⟩, .money 168250),
+  (⟨"doctor_bill", "lines", 2, "your_share"⟩, .money 33650),
   (⟨"doctor_bill", "lines", 3, "date"⟩, .date 739957),
-  (⟨"doctor_bill", "lines", 3, "code"⟩, .text "93010"),
-  (⟨"doctor_bill", "lines", 3, "service"⟩, .text "Reading of a heart tracing"),
+  (⟨"doctor_bill", "lines", 3, "code"⟩, .text "43235"),
+  (⟨"doctor_bill", "lines", 3, "service"⟩, .text "Upper scope, look only"),
   (⟨"doctor_bill", "lines", 3, "units"⟩, .count 1),
-  (⟨"doctor_bill", "lines", 3, "charge"⟩, .money 14000),
-  (⟨"doctor_bill", "lines", 3, "allowed"⟩, .money 8040),
-  (⟨"doctor_bill", "lines", 3, "your_share"⟩, .money 1610),
+  (⟨"doctor_bill", "lines", 3, "charge"⟩, .money 785000),
+  (⟨"doctor_bill", "lines", 3, "allowed"⟩, .money 104770),
+  (⟨"doctor_bill", "lines", 3, "your_share"⟩, .money 20950),
   (⟨"doctor_bill", "lines", 4, "date"⟩, .date 739958),
   (⟨"doctor_bill", "lines", 4, "code"⟩, .text "17000"),
   (⟨"doctor_bill", "lines", 4, "service"⟩, .text "First early skin spot treated"),
@@ -254,10 +254,10 @@ def FB4_083_facts : Facts := [
   (⟨"doctor_bill", "lines", 8, "charge"⟩, .money 314000),
   (⟨"doctor_bill", "lines", 8, "allowed"⟩, .money 58580),
   (⟨"doctor_bill", "lines", 8, "your_share"⟩, .money 11720),
-  (⟨"doctor_bill", "", 0, "total_charges"⟩, .money 1262000),
+  (⟨"doctor_bill", "", 0, "total_charges"⟩, .money 3577000),
   (⟨"doctor_bill", "", 0, "your_coinsurance_rate"⟩, .percent 20000),
-  (⟨"doctor_bill", "", 0, "your_share"⟩, .money 60690),
-  (⟨"doctor_bill", "", 0, "your_balance"⟩, .money 60690),
+  (⟨"doctor_bill", "", 0, "your_share"⟩, .money 110800),
+  (⟨"doctor_bill", "", 0, "your_balance"⟩, .money 110800),
   (⟨"surgery_record", "", 0, "patient"⟩, .text "Mateus Ekwueme"),
   (⟨"surgery_record", "", 0, "procedure"⟩, .text "Gallbladder removed through small cuts"),
   (⟨"surgery_record", "", 0, "procedure_code"⟩, .text "47562"),
@@ -290,7 +290,7 @@ def FB4_083_facts : Facts := [
 def FB4_083_key : Answer := .full {
   findings := []
   absorbed := []
-  owed := [60690], totalNotOwed := 0, totalDisputable := 0 }
+  owed := [110800], totalNotOwed := 0, totalDisputable := 0 }
 
 def FB4_083 : Entry := ⟨"FB4-083", FB4_083_facts, FB4_083_key⟩
 

@@ -22,6 +22,8 @@ def numbers : List (String × Int) := [
 
 def screeningCodes : List String := ["77067"]
 
+def onePerEpisode : List String := ["36415"]
+
 def ownership : List String × String × String := (["Voluntary non-profit - Church", "Voluntary non-profit - Other", "Voluntary non-profit - Private"], "501(c)(3) tax-exempt", "Nonprofit, tax-exempt")
 
 /-! Word lists in `medbill_bench/v4/rules.py`. -/

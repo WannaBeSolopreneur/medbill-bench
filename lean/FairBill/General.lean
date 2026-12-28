@@ -89,6 +89,46 @@ theorem take_adds_up (st after : Ledger) (p : Place) (mills : Int) (kind : Kind)
       simp only [total_addTaken, sum_minus p.doc _ st.bills once listed]
       omega
 
+theorem minus_docs (doc : String) (m : Int) (bs : List Bill) : (bs.map (Bill.minus doc m)).map (·.doc) = bs.map (·.doc) := by
+  rw [List.map_map]
+  refine List.map_congr_left fun b _ => ?_
+  show (Bill.minus doc m b).doc = b.doc
+  unfold Bill.minus; split <;> rfl
+
+theorem sum_minusAll (cuts : List (String × Int)) (bs : List Bill) (once : (bs.map (·.doc)).Nodup)
+    (listed : ∀ c ∈ cuts, c.1 ∈ bs.map (·.doc)) :
+    ((minusAll cuts bs).map (·.left)).sum = (bs.map (·.left)).sum - (cuts.map (·.2)).sum := by
+  induction cuts generalizing bs with
+  | nil => simp [minusAll]
+  | cons c cs ih =>
+    have docs := minus_docs c.1 c.2 bs
+    have rest := ih (bs.map (Bill.minus c.1 c.2)) (docs ▸ once) fun d h => docs ▸ listed d (List.mem_cons_of_mem _ h)
+    have one := sum_minus c.1 c.2 bs once (listed c List.mem_cons_self)
+    simp only [minusAll, List.foldl_cons, List.map_cons, List.sum_cons] at rest ⊢
+    omega
+
+/-- The shared finding of several bills holds exactly what came off them. -/
+theorem pool_adds_up (st : Ledger) (o : Options) (rule : RuleId) (cuts : List (String × Int)) (kind : Kind) (once : st.docs.Nodup)
+    (listed : ∀ c ∈ cuts, c.1 ∈ st.docs) :
+    total (st.pool o rule cuts kind).found + ((st.pool o rule cuts kind).bills.map (·.left)).sum
+      = total st.found + (st.bills.map (·.left)).sum := by
+  unfold Ledger.pool
+  simp only
+  split
+  · rfl
+  · simp only [total, List.map_cons, List.sum_cons, sum_minusAll cuts st.bills once listed]
+    omega
+
+/-- The yearly limit: what is left on the claims after the cuts is never more than the room. -/
+theorem overRoom_leaves (claims : List (String × Int)) (room : Int) (h : 0 ≤ room) :
+    (claims.map (·.2)).sum - ((overRoom room claims).map (·.2)).sum ≤ room := by
+  induction claims generalizing room with
+  | nil => simpa [overRoom] using h
+  | cons c cs ih =>
+    have rest := ih (room - min c.2 room) (by omega)
+    simp only [overRoom, List.map_cons, List.sum_cons]
+    omega
+
 /-- A case that is proved against a key with no findings has nothing wrong: no rule fires, alone or after the others, and
 nothing comes off any bill. -/
 theorem Proved.clean {f : Facts} {key : Answer} (h : Proved f key) (none_in_key : key.isClean = true) : NothingWrong f := by

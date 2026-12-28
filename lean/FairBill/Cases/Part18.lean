@@ -266,7 +266,8 @@ def FB4_088_facts : Facts := [
   (⟨"surgeon_bill", "items", 2, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 2, "charge"⟩, .money 928000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 5413000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 5413000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-1452600)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 3960400),
   (⟨"operation_record", "", 0, "patient"⟩, .text "Tamsin Hoshino-Reed"),
   (⟨"operation_record", "", 0, "date_of_operation"⟩, .date 739918),
   (⟨"operation_record", "procedures", 1, "date"⟩, .date 739918),
@@ -371,6 +372,21 @@ def FB4_088_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 1020200),
   (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 3786000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 1020200),
+  (⟨"insurer_eob_3", "", 0, "patient"⟩, .text "Tamsin Hoshino-Reed"),
+  (⟨"insurer_eob_3", "", 0, "member_id"⟩, .text "MH-400513"),
+  (⟨"insurer_eob_3", "", 0, "claim_number"⟩, .text "C5431982"),
+  (⟨"insurer_eob_3", "", 0, "date_processed"⟩, .date 739945),
+  (⟨"insurer_eob_3", "", 0, "patient_account"⟩, .text "AJ-27429"),
+  (⟨"insurer_eob_3", "", 0, "network_status"⟩, .text "In network"),
+  (⟨"insurer_eob_3", "", 0, "type_of_care"⟩, .text "Anesthesia"),
+  (⟨"insurer_eob_3", "", 0, "provider"⟩, .text "Brindledale Anesthesia Partners"),
+  (⟨"insurer_eob_3", "claim", 1, "date_of_service"⟩, .date 739918),
+  (⟨"insurer_eob_3", "claim", 1, "service"⟩, .text "Anesthesia, all lines"),
+  (⟨"insurer_eob_3", "claim", 1, "billed"⟩, .money 1696500),
+  (⟨"insurer_eob_3", "claim", 1, "allowed"⟩, .money 1305000),
+  (⟨"insurer_eob_3", "claim", 1, "plan_paid"⟩, .money 1174500),
+  (⟨"insurer_eob_3", "claim", 1, "you_pay"⟩, .money 130500),
+  (⟨"insurer_eob_3", "", 0, "your_share"⟩, .money 130500),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial PPO"),
   (⟨"plan_summary", "", 0, "your_coinsurance_after_the_deductible"⟩, .percent 10000),
@@ -378,13 +394,13 @@ def FB4_088_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_088_key : Answer := .full {
-  findings := [⟨⟨.V19, "surgeon_bill", 2⟩, 928000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V15, "anesthesia_bill", 1⟩, 65250, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V07, "surgeon_bill", 0⟩, 4323600, [5251600], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V16, "hospital_bill", 0⟩, 625400, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 306200, [931600], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V19, "surgeon_bill", 2⟩, 928000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V15, "anesthesia_bill", 1⟩, 65250, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V07, "surgeon_bill", 0⟩, 2871000, [3799000], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V16, "hospital_bill", 0⟩, 625400, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 532850, [1223500], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [940650], totalNotOwed := 6248450, totalDisputable := 0 }
+  owed := [714000], totalNotOwed := 5022500, totalDisputable := 0 }
 
 def FB4_088 : Entry := ⟨"FB4-088", FB4_088_facts, FB4_088_key⟩
 
@@ -477,9 +493,9 @@ def FB4_089_facts : Facts := [
   (⟨"assistance_policy", "", 0, "percentage_in_effect"⟩, .text "July 1, 2026 to June 30, 2027")]
 
 def FB4_089_key : Answer := .full {
-  findings := [⟨⟨.V16, "hospital_bill", 0⟩, 504000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V16, "hospital_bill", 0⟩, 504000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V03, "hospital_bill", 0⟩, 239960, [743960], [.notOwed, .refundDue, .canDispute]⟩]
-  absorbed := [(⟨.V17, "hospital_bill", 0⟩, 474000)]
+  absorbed := [(⟨.V17, "", 0⟩, 474000)]
   owed := [617040], totalNotOwed := 743960, totalDisputable := 0 }
 
 def FB4_089 : Entry := ⟨"FB4-089", FB4_089_facts, FB4_089_key⟩

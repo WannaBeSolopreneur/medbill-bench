@@ -168,7 +168,7 @@ def FB4_077_facts : Facts := [
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Nadezhda Bellweather"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "MD-157235"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C2042859"),
-  (⟨"insurer_eob", "", 0, "date_processed"⟩, .date 739932),
+  (⟨"insurer_eob", "", 0, "date_processed"⟩, .date 739948),
   (⟨"insurer_eob", "", 0, "provider"⟩, .text "Thornham Breast Imaging Center"),
   (⟨"insurer_eob", "", 0, "network_status"⟩, .text "In network"),
   (⟨"insurer_eob", "", 0, "type_of_care"⟩, .text "Screening breast X-ray"),
@@ -262,9 +262,9 @@ def FB4_077_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_077_key : Answer := .full {
-  findings := [⟨⟨.V05, "imaging_bill", 0⟩, 252000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V16, "hospital_bill", 0⟩, 41400, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 24500, [65900], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V05, "imaging_bill", 0⟩, 252000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V16, "hospital_bill", 0⟩, 41400, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 24500, [317900], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [49000], totalNotOwed := 317900, totalDisputable := 0 }
 
@@ -664,7 +664,7 @@ def FB4_080_facts : Facts := [
   (⟨"anesthesia_record", "", 0, "cases_directed_at_the_same_time"⟩, .count 4)]
 
 def FB4_080_key : Answer := .full {
-  findings := [⟨⟨.V20, "hospital_bill", 5⟩, 286000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V20, "hospital_bill", 5⟩, 286000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V02, "", 0⟩, 450000, [736000], [.canDispute]⟩]
   absorbed := []
   owed := [10458800, 10908800], totalNotOwed := 286000, totalDisputable := 450000 }

@@ -22,7 +22,8 @@ def FB4_056_facts : Facts := [
   (⟨"surgeon_bill", "items", 1, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 1, "charge"⟩, .money 1848000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 1848000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1848000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-581400)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1266600),
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Henrietta Akinwale"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "MG-109957"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C2413278"),
@@ -124,9 +125,9 @@ def FB4_056_facts : Facts := [
 
 def FB4_056_key : Answer := .full {
   findings := [⟨⟨.V15, "anesthesia_bill", 1⟩, 22880, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V07, "surgeon_bill", 0⟩, 1783400, [], [.notOwed, .refundDue, .canDispute]⟩]
+    ⟨⟨.V07, "surgeon_bill", 0⟩, 1202000, [], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [744520], totalNotOwed := 1806280, totalDisputable := 0 }
+  owed := [744520], totalNotOwed := 1224880, totalDisputable := 0 }
 
 def FB4_056 : Entry := ⟨"FB4-056", FB4_056_facts, FB4_056_key⟩
 

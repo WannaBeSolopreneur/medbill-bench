@@ -127,7 +127,7 @@ def FB4_062_facts : Facts := [
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Seraphina Albescu"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "MD-391663"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C7177482"),
-  (⟨"insurer_eob", "", 0, "date_processed"⟩, .date 739929),
+  (⟨"insurer_eob", "", 0, "date_processed"⟩, .date 739949),
   (⟨"insurer_eob", "", 0, "network_status"⟩, .text "In network"),
   (⟨"insurer_eob", "", 0, "type_of_care"⟩, .text "Screening breast X-ray"),
   (⟨"insurer_eob", "", 0, "provider"⟩, .text "Lindenbeck Breast Imaging Center"),
@@ -247,6 +247,21 @@ def FB4_062_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 127100),
   (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 6940000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 127100),
+  (⟨"reading_eob", "", 0, "patient"⟩, .text "Seraphina Albescu"),
+  (⟨"reading_eob", "", 0, "member_id"⟩, .text "MD-391663"),
+  (⟨"reading_eob", "", 0, "claim_number"⟩, .text "C9731436"),
+  (⟨"reading_eob", "", 0, "date_processed"⟩, .date 739948),
+  (⟨"reading_eob", "", 0, "provider"⟩, .text "Lindenbeck Radiology Group"),
+  (⟨"reading_eob", "", 0, "patient_account"⟩, .text "JG-12584"),
+  (⟨"reading_eob", "", 0, "network_status"⟩, .text "In network"),
+  (⟨"reading_eob", "", 0, "type_of_care"⟩, .text "Reading of a test"),
+  (⟨"reading_eob", "claim", 1, "date_of_service"⟩, .date 739925),
+  (⟨"reading_eob", "claim", 1, "service"⟩, .text "Reading of a test, all lines"),
+  (⟨"reading_eob", "claim", 1, "billed"⟩, .money 165000),
+  (⟨"reading_eob", "claim", 1, "allowed"⟩, .money 93000),
+  (⟨"reading_eob", "claim", 1, "plan_paid"⟩, .money 83700),
+  (⟨"reading_eob", "claim", 1, "you_pay"⟩, .money 9300),
+  (⟨"reading_eob", "", 0, "your_share"⟩, .money 9300),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial HMO"),
   (⟨"plan_summary", "", 0, "your_coinsurance_after_the_deductible"⟩, .percent 10000),
@@ -258,11 +273,11 @@ def FB4_062_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_062_key : Answer := .full {
-  findings := [⟨⟨.V18, "hospital_bill", 3⟩, 9300, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V05, "imaging_bill", 0⟩, 301000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 57800, [67100], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V18, "hospital_bill", 3⟩, 9300, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V05, "imaging_bill", 0⟩, 301000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 67100, [377400], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [69300], totalNotOwed := 368100, totalDisputable := 0 }
+  owed := [60000], totalNotOwed := 377400, totalDisputable := 0 }
 
 def FB4_062 : Entry := ⟨"FB4-062", FB4_062_facts, FB4_062_key⟩
 
@@ -336,10 +351,10 @@ def FB4_064_facts : Facts := [
   (⟨"hospital_bill", "items", 1, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 1, "charge"⟩, .money 856000),
   (⟨"hospital_bill", "items", 2, "date"⟩, .date 739890),
-  (⟨"hospital_bill", "items", 2, "code"⟩, .text "80053"),
-  (⟨"hospital_bill", "items", 2, "service"⟩, .text "Blood chemistry group of 14 tests"),
+  (⟨"hospital_bill", "items", 2, "code"⟩, .text "71046"),
+  (⟨"hospital_bill", "items", 2, "service"⟩, .text "Chest pictures, front and side"),
   (⟨"hospital_bill", "items", 2, "units"⟩, .count 1),
-  (⟨"hospital_bill", "items", 2, "charge"⟩, .money 109000),
+  (⟨"hospital_bill", "items", 2, "charge"⟩, .money 368000),
   (⟨"hospital_bill", "items", 3, "date"⟩, .date 739890),
   (⟨"hospital_bill", "items", 3, "code"⟩, .text "73030"),
   (⟨"hospital_bill", "items", 3, "service"⟩, .text "X-ray of the shoulder, full set"),
@@ -351,18 +366,18 @@ def FB4_064_facts : Facts := [
   (⟨"hospital_bill", "items", 4, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 4, "charge"⟩, .money 221000),
   (⟨"hospital_bill", "items", 5, "date"⟩, .date 739890),
-  (⟨"hospital_bill", "items", 5, "code"⟩, .text "36415"),
-  (⟨"hospital_bill", "items", 5, "service"⟩, .text "Blood draw"),
-  (⟨"hospital_bill", "items", 5, "units"⟩, .count 2),
-  (⟨"hospital_bill", "items", 5, "charge"⟩, .money 172000),
+  (⟨"hospital_bill", "items", 5, "code"⟩, .text "84484"),
+  (⟨"hospital_bill", "items", 5, "service"⟩, .text "Heart damage blood test"),
+  (⟨"hospital_bill", "items", 5, "units"⟩, .count 4),
+  (⟨"hospital_bill", "items", 5, "charge"⟩, .money 344000),
   (⟨"hospital_bill", "items", 6, "date"⟩, .date 739890),
   (⟨"hospital_bill", "items", 6, "code"⟩, .text "29515"),
   (⟨"hospital_bill", "items", 6, "service"⟩, .text "Short leg splint put on"),
   (⟨"hospital_bill", "items", 6, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 6, "charge"⟩, .money 669000),
   (⟨"hospital_bill", "items", 7, "date"⟩, .date 739890),
-  (⟨"hospital_bill", "items", 7, "code"⟩, .text "85025"),
-  (⟨"hospital_bill", "items", 7, "service"⟩, .text "Blood cell count with white cell types"),
+  (⟨"hospital_bill", "items", 7, "code"⟩, .text "83036"),
+  (⟨"hospital_bill", "items", 7, "service"⟩, .text "Three-month blood sugar test"),
   (⟨"hospital_bill", "items", 7, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 7, "charge"⟩, .money 182000),
   (⟨"hospital_bill", "items", 8, "date"⟩, .date 739890),
@@ -371,13 +386,13 @@ def FB4_064_facts : Facts := [
   (⟨"hospital_bill", "items", 8, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 8, "charge"⟩, .money 696000),
   (⟨"hospital_bill", "items", 9, "date"⟩, .date 739890),
-  (⟨"hospital_bill", "items", 9, "code"⟩, .text "85730"),
-  (⟨"hospital_bill", "items", 9, "service"⟩, .text "Second clotting test"),
+  (⟨"hospital_bill", "items", 9, "code"⟩, .text "85610"),
+  (⟨"hospital_bill", "items", 9, "service"⟩, .text "Clotting time test"),
   (⟨"hospital_bill", "items", 9, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 9, "charge"⟩, .money 128000),
-  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 3254000),
-  (⟨"hospital_bill", "", 0, "financial_assistance_adjustment"⟩, .money (-1301600)),
-  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 1952400),
+  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 3685000),
+  (⟨"hospital_bill", "", 0, "financial_assistance_adjustment"⟩, .money (-1474000)),
+  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 2211000),
   (⟨"visit_record", "", 0, "patient"⟩, .text "Quentin Villaverde"),
   (⟨"visit_record", "", 0, "visit_date"⟩, .date 739890),
   (⟨"visit_record", "procedures", 1, "date"⟩, .date 739890),
@@ -410,9 +425,9 @@ def FB4_064_facts : Facts := [
 
 def FB4_064_key : Answer := .full {
   findings := [⟨⟨.V14, "hospital_bill", 8⟩, 417600, [174000], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V08, "hospital_bill", 0⟩, 895300, [1138900], [.notOwed, .refundDue, .canDispute]⟩]
+    ⟨⟨.V08, "hospital_bill", 0⟩, 1046150, [1289750], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [639500], totalNotOwed := 1312900, totalDisputable := 0 }
+  owed := [747250], totalNotOwed := 1463750, totalDisputable := 0 }
 
 def FB4_064 : Entry := ⟨"FB4-064", FB4_064_facts, FB4_064_key⟩
 

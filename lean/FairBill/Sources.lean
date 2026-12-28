@@ -36,6 +36,9 @@ def globalDays : Int := 90
 /-- 26 CFR 1.501(r)-1(b)(3): days from the first bill in which an application for charity care counts. -/
 def applicationDays : Int := 240
 
+/-- 2026 NCCI Medicare Policy Manual, chapter V, section G.6: blood draws are one unit for a whole visit. -/
+def onePerEpisode : List String := ["36415"]
+
 /-- A self-pay price this many times the Medicare rate can be disputed. This benchmark's own line, not a law. -/
 def markupTimes : Int := 5
 

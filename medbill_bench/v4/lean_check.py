@@ -26,7 +26,7 @@ STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 WORDS = ("sorry", "admit", "axiom", "native_decide")
 BANNED = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|opaque|partial|extern|implemented_by|csimp|ofReduceBool|trustCompiler|debug\.\w+|skipKernelTC)\b")
 THEOREM = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:private |protected )?(?:theorem|lemma)\s+(\S+)", re.M)
-REPLAYS = 1     # leanchecker runs one at a time. Replaying many files in one run used 6 to 7 GB, so two at once run out of memory on a 16 GB machine.
+REPLAYS = 4     # each file is replayed in its own process of up to 1.5 GB. Replaying many files in one process used 6 to 7 GB.
 
 
 def run(*cmd, text=None):

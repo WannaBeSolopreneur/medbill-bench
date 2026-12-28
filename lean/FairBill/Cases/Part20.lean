@@ -201,7 +201,7 @@ def FB4_097_facts : Facts := [
   (⟨"aid_policy", "", 0, "emergency_phone_line"⟩, .text "Open all day")]
 
 def FB4_097_key : Answer := .full {
-  findings := [⟨⟨.V18, "hospital_bill", 2⟩, 22000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V18, "hospital_bill", 2⟩, 22000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V24, "hospital_bill", 0⟩, 2623000, [2645000], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [22000], totalNotOwed := 2645000, totalDisputable := 0 }
@@ -357,7 +357,7 @@ def FB4_099_facts : Facts := [
   (⟨"good_faith_estimate", "estimate", 1, "provider"⟩, .text "Rushfold Memorial Hospital"),
   (⟨"good_faith_estimate", "estimate", 1, "code"⟩, .text "28296"),
   (⟨"good_faith_estimate", "estimate", 1, "expected_service"⟩, .text "Operating room and recovery"),
-  (⟨"good_faith_estimate", "estimate", 1, "expected_charge"⟩, .money 8393000),
+  (⟨"good_faith_estimate", "estimate", 1, "expected_charge"⟩, .money 8625000),
   (⟨"good_faith_estimate", "estimate", 2, "care_team_role"⟩, .text "Surgeon"),
   (⟨"good_faith_estimate", "estimate", 2, "provider"⟩, .text "Flintstead Surgical Group"),
   (⟨"good_faith_estimate", "estimate", 2, "code"⟩, .text "28296"),
@@ -368,7 +368,7 @@ def FB4_099_facts : Facts := [
   (⟨"good_faith_estimate", "estimate", 3, "code"⟩, .text "01480"),
   (⟨"good_faith_estimate", "estimate", 3, "expected_service"⟩, .text "Anesthesia for foot surgery"),
   (⟨"good_faith_estimate", "estimate", 3, "expected_charge"⟩, .money 926000),
-  (⟨"good_faith_estimate", "", 0, "total_expected_charges"⟩, .money 10577000),
+  (⟨"good_faith_estimate", "", 0, "total_expected_charges"⟩, .money 10809000),
   (⟨"hospital_bill", "", 0, "patient"⟩, .text "Clementine Banerjee-Holt"),
   (⟨"hospital_bill", "", 0, "account"⟩, .text "JB-48781"),
   (⟨"hospital_bill", "", 0, "date_of_birth"⟩, .date 716835),
@@ -385,18 +385,18 @@ def FB4_099_facts : Facts := [
   (⟨"hospital_bill", "items", 1, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 1, "charge"⟩, .money 6852000),
   (⟨"hospital_bill", "items", 2, "date"⟩, .date 739936),
-  (⟨"hospital_bill", "items", 2, "code"⟩, .text "71046"),
-  (⟨"hospital_bill", "items", 2, "service"⟩, .text "Chest pictures, front and side"),
+  (⟨"hospital_bill", "items", 2, "code"⟩, .text "80053"),
+  (⟨"hospital_bill", "items", 2, "service"⟩, .text "Blood chemistry group of 14 tests"),
   (⟨"hospital_bill", "items", 2, "units"⟩, .count 1),
-  (⟨"hospital_bill", "items", 2, "charge"⟩, .money 340000),
+  (⟨"hospital_bill", "items", 2, "charge"⟩, .money 72000),
   (⟨"hospital_bill", "items", 3, "date"⟩, .date 739936),
-  (⟨"hospital_bill", "items", 3, "code"⟩, .text "84484"),
-  (⟨"hospital_bill", "items", 3, "service"⟩, .text "Heart damage blood test"),
+  (⟨"hospital_bill", "items", 3, "code"⟩, .text "71046"),
+  (⟨"hospital_bill", "items", 3, "service"⟩, .text "Chest pictures, front and side"),
   (⟨"hospital_bill", "items", 3, "units"⟩, .count 1),
-  (⟨"hospital_bill", "items", 3, "charge"⟩, .money 275000),
+  (⟨"hospital_bill", "items", 3, "charge"⟩, .money 235000),
   (⟨"hospital_bill", "items", 4, "date"⟩, .date 739936),
-  (⟨"hospital_bill", "items", 4, "code"⟩, .text "80053"),
-  (⟨"hospital_bill", "items", 4, "service"⟩, .text "Blood chemistry group of 14 tests"),
+  (⟨"hospital_bill", "items", 4, "code"⟩, .text "85610"),
+  (⟨"hospital_bill", "items", 4, "service"⟩, .text "Clotting time test"),
   (⟨"hospital_bill", "items", 4, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 4, "charge"⟩, .money 145000),
   (⟨"hospital_bill", "items", 5, "date"⟩, .date 739936),
@@ -405,12 +405,12 @@ def FB4_099_facts : Facts := [
   (⟨"hospital_bill", "items", 5, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 5, "charge"⟩, .money 241000),
   (⟨"hospital_bill", "items", 6, "date"⟩, .date 739936),
-  (⟨"hospital_bill", "items", 6, "code"⟩, .text "36415"),
-  (⟨"hospital_bill", "items", 6, "service"⟩, .text "Blood draw"),
-  (⟨"hospital_bill", "items", 6, "units"⟩, .count 2),
-  (⟨"hospital_bill", "items", 6, "charge"⟩, .money 540000),
-  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 8393000),
-  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 8393000),
+  (⟨"hospital_bill", "items", 6, "code"⟩, .text "84484"),
+  (⟨"hospital_bill", "items", 6, "service"⟩, .text "Heart damage blood test"),
+  (⟨"hospital_bill", "items", 6, "units"⟩, .count 4),
+  (⟨"hospital_bill", "items", 6, "charge"⟩, .money 1080000),
+  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 8625000),
+  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 8625000),
   (⟨"surgeon_bill", "", 0, "patient"⟩, .text "Clementine Banerjee-Holt"),
   (⟨"surgeon_bill", "", 0, "account"⟩, .text "MM-94229"),
   (⟨"surgeon_bill", "", 0, "date_of_birth"⟩, .date 716835),
@@ -458,7 +458,7 @@ def FB4_099_facts : Facts := [
 def FB4_099_key : Answer := .full {
   findings := [⟨⟨.V15, "anesthesia_bill", 1⟩, 221400, [], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [10577600], totalNotOwed := 221400, totalDisputable := 0 }
+  owed := [10809600], totalNotOwed := 221400, totalDisputable := 0 }
 
 def FB4_099 : Entry := ⟨"FB4-099", FB4_099_facts, FB4_099_key⟩
 

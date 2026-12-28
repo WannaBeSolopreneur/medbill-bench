@@ -179,6 +179,30 @@ def Bill.view (f : Facts) (b : Bill) : Facts :=
     | _ => []
   (at_ b.doc "your_balance", .money (b.left - b.paid)) :: gross
 
+/-- The one bill with this account number. -/
+def Ledger.account (f : Facts) (st : Ledger) (k : Key) : Read String := do
+  let account ← f.text k
+  let [d] := st.docs.filter fun d => f.says d "account" account | fail "an account number needs one bill"
+  return d
+
+/-- Each plan statement that names an account, with the bill of that account. -/
+def Ledger.claims (f : Facts) (st : Ledger) : Read (List (String × String)) :=
+  (f.having "patient_account").mapM fun e => do return (e, ← st.account f (at_ e "patient_account"))
+
+/-- Every plan statement with its bill. The statement about the screening and the one about the consent papers print no
+account, so their fixed document names link them. -/
+def Ledger.statements (f : Facts) (st : Ledger) : Read (List (String × String)) := do
+  let named ← st.claims f
+  unless f.has "insurer_eob" "network_status" && !f.has "insurer_eob" "patient_account" do return named
+  let link (doc : String) (sign : Bool) : List (String × String) := if sign && st.has doc then [("insurer_eob", doc)] else []
+  return named ++ link "imaging_bill" (f.has "imaging_order" "reason")
+    ++ link "surgeon_bill" (f.has "consent_form" "notice_received_by_patient")
+
+/-- An out-of-network bill asks for its full charges less what the plan paid, so each dollar of charges is the patient's. -/
+def Ledger.balanceBilled (f : Facts) (st : Ledger) (doc : String) : Read Bool := do
+  let networks ← ((← st.statements f).filter fun s => decide (s.2 = doc)).mapM fun s => f.text (at_ s.1 "network_status")
+  return networks.contains "Out of network"
+
 /-- The facts with the corrected figures of every bill, for the rules that read a whole bill. -/
 def Ledger.view (st : Ledger) (f : Facts) : Facts := st.bills.flatMap (Bill.view f) ++ f
 
@@ -212,13 +236,25 @@ def Ledger.cap (st : Ledger) (o : Options) (rule : RuleId) (doc : String) (limit
 def Ledger.note (st : Ledger) (o : Options) (rule : RuleId) (mills : Int) (kind : Kind) : Ledger :=
   if o.blocks ⟨rule, "", 0⟩ kind then st else { st with found := ⟨⟨rule, "", 0⟩, mills, kind⟩ :: st.found }
 
+/-- Take an amount off each of several bills. -/
+def minusAll (cuts : List (String × Int)) (bills : List Bill) : List Bill :=
+  cuts.foldl (fun bills c => bills.map (Bill.minus c.1 c.2)) bills
+
+/-- One finding for the whole case that takes dollars off several bills. -/
+def Ledger.pool (st : Ledger) (o : Options) (rule : RuleId) (cuts : List (String × Int)) (kind : Kind := .notOwed) : Ledger :=
+  let mills := (cuts.map (·.2)).sum
+  if o.blocks ⟨rule, "", 0⟩ kind || decide (mills ≤ 0) then st
+  else { st with bills := minusAll cuts st.bills, found := ⟨⟨rule, "", 0⟩, mills, kind⟩ :: st.found }
+
 /-- Replace a line by its corrected version. Lines, units and charges that come off also lower the total charges. -/
 def Ledger.lineTo (f : Facts) (o : Options) (st : Ledger) (rule : RuleId) (x y : Line) (row : Nat) : Read Ledger := do
   let p : Place := ⟨rule, x.doc, row⟩
   if o.blocks p .notOwed then return st
   if x.itemized then
-    for credit in ["reduction_to_plan_price", "plan_payment", "medicare_payment_and_price_reduction"] do
-      if ← f.nonzero x.doc credit then fail "a line is wrong, but the bill does not print the patient's share of each line"
+    let credits ← ["reduction_to_plan_price", "plan_payment", "medicare_payment_and_price_reduction"].filterM (f.nonzero x.doc)
+    unless credits.isEmpty do
+      unless credits = ["plan_payment"] && (← st.balanceBilled f x.doc) do
+        fail "a line is wrong, but the bill does not print the patient's share of each line"
   let st ← st.take p (x.amount - y.amount) .notOwed
   if x.charge ≠ y.charge ∧ !f.has x.doc "total_charges" then fail "a bill with no total charges"
   return { st with

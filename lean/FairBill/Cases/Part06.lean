@@ -55,7 +55,7 @@ def FB4_026_facts : Facts := [
   (⟨"aid_application", "", 0, "application_date"⟩, .date 739920),
   (⟨"aid_application", "", 0, "application_complete"⟩, .yesNo true),
   (⟨"aid_application", "", 0, "people_in_household"⟩, .count 7),
-  (⟨"aid_application", "", 0, "household_income_for_the_last_12_months"⟩, .money 110688000),
+  (⟨"aid_application", "", 0, "household_income_for_the_last_12_months"⟩, .money 175225000),
   (⟨"aid_application", "", 0, "income_proof_attached"⟩, .yesNo true),
   (⟨"aid_application", "", 0, "where_the_household_lives"⟩, .text "48 states or DC"),
   (⟨"aid_policy", "tiers", 1, "household_income"⟩, .text "Up to 250% of the guideline"),
@@ -94,7 +94,8 @@ def FB4_027_facts : Facts := [
   (⟨"surgeon_bill", "items", 1, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 1, "charge"⟩, .money 1792000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 1792000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1792000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-389250)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1402750),
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Benedikt Corrigan-Vale"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "MF-042876"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C1197243"),
@@ -187,8 +188,23 @@ def FB4_027_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "allowed"⟩, .money 8213000),
   (⟨"insurer_eob_2", "claim", 1, "plan_paid"⟩, .money 6159750),
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 2053250),
-  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 1863000),
+  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 1617000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 2053250),
+  (⟨"insurer_eob_3", "", 0, "patient"⟩, .text "Benedikt Corrigan-Vale"),
+  (⟨"insurer_eob_3", "", 0, "member_id"⟩, .text "MF-042876"),
+  (⟨"insurer_eob_3", "", 0, "claim_number"⟩, .text "C3937837"),
+  (⟨"insurer_eob_3", "", 0, "date_processed"⟩, .date 739960),
+  (⟨"insurer_eob_3", "", 0, "provider"⟩, .text "Fallowmoor Anesthesia Partners"),
+  (⟨"insurer_eob_3", "", 0, "patient_account"⟩, .text "MB-26706"),
+  (⟨"insurer_eob_3", "", 0, "network_status"⟩, .text "In network"),
+  (⟨"insurer_eob_3", "", 0, "type_of_care"⟩, .text "Anesthesia"),
+  (⟨"insurer_eob_3", "claim", 1, "date_of_service"⟩, .date 739933),
+  (⟨"insurer_eob_3", "claim", 1, "service"⟩, .text "Anesthesia, all lines"),
+  (⟨"insurer_eob_3", "claim", 1, "billed"⟩, .money 1279200),
+  (⟨"insurer_eob_3", "claim", 1, "allowed"⟩, .money 984000),
+  (⟨"insurer_eob_3", "claim", 1, "plan_paid"⟩, .money 738000),
+  (⟨"insurer_eob_3", "claim", 1, "you_pay"⟩, .money 246000),
+  (⟨"insurer_eob_3", "", 0, "your_share"⟩, .money 246000),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial HMO"),
   (⟨"plan_summary", "", 0, "your_coinsurance_after_the_deductible"⟩, .percent 25000),
@@ -198,7 +214,7 @@ def FB4_027_facts : Facts := [
 def FB4_027_key : Answer := .full {
   findings := []
   absorbed := []
-  owed := [4091250], totalNotOwed := 0, totalDisputable := 0 }
+  owed := [3702000], totalNotOwed := 0, totalDisputable := 0 }
 
 def FB4_027 : Entry := ⟨"FB4-027", FB4_027_facts, FB4_027_key⟩
 
@@ -331,7 +347,7 @@ def FB4_029_facts : Facts := [
   (⟨"aid_application", "", 0, "application_date"⟩, .date 739920),
   (⟨"aid_application", "", 0, "application_complete"⟩, .yesNo true),
   (⟨"aid_application", "", 0, "people_in_household"⟩, .count 7),
-  (⟨"aid_application", "", 0, "household_income_for_the_last_12_months"⟩, .money 110688000),
+  (⟨"aid_application", "", 0, "household_income_for_the_last_12_months"⟩, .money 175225000),
   (⟨"aid_application", "", 0, "income_proof_attached"⟩, .yesNo true),
   (⟨"aid_application", "", 0, "where_the_household_lives"⟩, .text "48 states or DC"),
   (⟨"aid_policy", "tiers", 1, "household_income"⟩, .text "Up to 250% of the guideline"),
@@ -374,7 +390,8 @@ def FB4_030_facts : Facts := [
   (⟨"surgeon_bill", "items", 2, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 2, "charge"⟩, .money 1061000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 2935000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 2935000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-774400)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 2160600),
   (⟨"operation_record", "", 0, "patient"⟩, .text "Emeric Nakashima"),
   (⟨"operation_record", "", 0, "date_of_operation"⟩, .date 739908),
   (⟨"operation_record", "procedures", 1, "date"⟩, .date 739908),
@@ -477,8 +494,23 @@ def FB4_030_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "allowed"⟩, .money 7143000),
   (⟨"insurer_eob_2", "claim", 1, "plan_paid"⟩, .money 5714400),
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 1428600),
-  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 4272000),
+  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 4072000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 1428600),
+  (⟨"insurer_eob_3", "", 0, "patient"⟩, .text "Emeric Nakashima"),
+  (⟨"insurer_eob_3", "", 0, "member_id"⟩, .text "MH-101142"),
+  (⟨"insurer_eob_3", "", 0, "claim_number"⟩, .text "C5500791"),
+  (⟨"insurer_eob_3", "", 0, "date_processed"⟩, .date 739935),
+  (⟨"insurer_eob_3", "", 0, "provider"⟩, .text "Driftwick Anesthesia Partners"),
+  (⟨"insurer_eob_3", "", 0, "patient_account"⟩, .text "FN-80370"),
+  (⟨"insurer_eob_3", "", 0, "network_status"⟩, .text "In network"),
+  (⟨"insurer_eob_3", "", 0, "type_of_care"⟩, .text "Anesthesia"),
+  (⟨"insurer_eob_3", "claim", 1, "date_of_service"⟩, .date 739908),
+  (⟨"insurer_eob_3", "claim", 1, "service"⟩, .text "Anesthesia, all lines"),
+  (⟨"insurer_eob_3", "claim", 1, "billed"⟩, .money 1299480),
+  (⟨"insurer_eob_3", "claim", 1, "allowed"⟩, .money 999600),
+  (⟨"insurer_eob_3", "claim", 1, "plan_paid"⟩, .money 799680),
+  (⟨"insurer_eob_3", "claim", 1, "you_pay"⟩, .money 199920),
+  (⟨"insurer_eob_3", "", 0, "your_share"⟩, .money 199920),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial HMO"),
   (⟨"plan_summary", "", 0, "your_coinsurance_after_the_deductible"⟩, .percent 20000),
@@ -488,7 +520,7 @@ def FB4_030_facts : Facts := [
 def FB4_030_key : Answer := .full {
   findings := []
   absorbed := []
-  owed := [4563520], totalNotOwed := 0, totalDisputable := 0 }
+  owed := [3789120], totalNotOwed := 0, totalDisputable := 0 }
 
 def FB4_030 : Entry := ⟨"FB4-030", FB4_030_facts, FB4_030_key⟩
 

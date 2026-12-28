@@ -130,7 +130,7 @@ def FB4_071_facts : Facts := [
 def FB4_071_key : Answer := .full {
   findings := [⟨⟨.V16, "hospital_bill", 0⟩, 102900, [87800], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V06, "", 0⟩, 169760, [], [.refundDue, .notOwed, .canDispute]⟩]
-  absorbed := [(⟨.V17, "hospital_bill", 0⟩, 15100)]
+  absorbed := [(⟨.V17, "", 0⟩, 15100)]
   owed := [160200], totalNotOwed := 272660, totalDisputable := 0 }
 
 def FB4_071 : Entry := ⟨"FB4-071", FB4_071_facts, FB4_071_key⟩
@@ -153,7 +153,8 @@ def FB4_072_facts : Facts := [
   (⟨"surgeon_bill", "items", 1, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 1, "charge"⟩, .money 1734000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 1734000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1734000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-402750)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 1331250),
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Yevgenia Boateng"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "MA-583240"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C5957700"),
@@ -228,10 +229,10 @@ def FB4_072_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_072_key : Answer := .full {
-  findings := [⟨⟨.V07, "surgeon_bill", 0⟩, 1599750, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 429750, [], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V07, "surgeon_bill", 0⟩, 1197000, [], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 564000, [], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [897250], totalNotOwed := 2029500, totalDisputable := 0 }
+  owed := [763000], totalNotOwed := 1761000, totalDisputable := 0 }
 
 def FB4_072 : Entry := ⟨"FB4-072", FB4_072_facts, FB4_072_key⟩
 
@@ -423,7 +424,7 @@ def FB4_074_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_074_key : Answer := .full {
-  findings := [⟨⟨.V18, "hospital_bill", 7⟩, 21000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V18, "hospital_bill", 7⟩, 21000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V23, "hospital_bill", 0⟩, 2705000, [2726000], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V16, "hospital_bill_2", 0⟩, 208000, [], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V01, "hospital_bill_2", 0⟩, 46500, [], [.notOwed, .refundDue, .canDispute]⟩]

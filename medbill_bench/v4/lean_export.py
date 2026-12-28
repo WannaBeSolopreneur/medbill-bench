@@ -226,6 +226,7 @@ def source_data():
     words = [("DISTINCT", "distinct"), ("ANATOMIC", "anatomic"), ("OTHER_BYPASS", "otherBypass"), ("REPEAT", "repeat"), ("VISIT_CODES", "visit"), ("RECOVERY", "recovery"), ("NOT_RECOVERY", "other")]
     out = ["/-- The rule numbers in `medbill_bench/v4/sources.py`. -/", block("numbers", "List (String × Int)", ["(%s, %s)" % (string(n), number(v)) for n, v in nums]),
            "def screeningCodes : List String := %s\n" % lst(map(string, sorted(S.SCREENING_CODES))),
+           "def onePerEpisode : List String := %s\n" % lst(map(string, sorted(S.ONE_PER_EPISODE))),
            "def ownership : List String × String × String := (%s, %s, %s)\n" % (lst(map(string, sorted(S.NONPROFIT_OWNERSHIP))), string(S.TAX_EXEMPT), string(S.PILOT_NONPROFIT)),
            "/-! Word lists in `medbill_bench/v4/rules.py`. -/\n"]
     out += ["def %sWords : List String := %s\n" % (name, lst(map(string, sorted(getattr(rules, n))))) for n, name in words]

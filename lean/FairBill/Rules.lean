@@ -134,18 +134,21 @@ def missingRefund (f : Facts) : Read (Option Finding) := do
   let paid ← f.money (at_ "payment_receipt" "amount_paid")
   return owedBack (paid - (← f.money (at_ "insurer_eob_2" "your_share")) - refunds.sum) .refundDue
 
-/-- V07. An out-of-network surgeon may bill above the in-network share only if the patient received the notice at
-least 72 hours before surgery, counted from receipt, and signed after receiving it and before surgery.
-45 CFR 149.420(c)(1)(iii)(A), (e)(3). -/
-def consentTiming (f : Facts) : Read (Option Finding) := do
-  unless f.has "consent_form" "notice_received_by_patient" do return none
+/-- Did the patient receive the surprise billing notice at least 72 hours before surgery, and sign it after receiving it and
+before surgery? 45 CFR 149.420(c)(1)(iii)(A), (e)(3). -/
+def validConsent (f : Facts) : Read Bool := do
   let surgery ← f.time (at_ "consent_form" "date_and_time_of_surgery")
   let received ← f.time (at_ "consent_form" "notice_received_by_patient")
   let signed ← f.time (at_ "consent_form" "signed_by_patient")
   let booked ← f.date (at_ "consent_form" "appointment_made_on")
   if surgery / 1440 - booked < Sources.consentHours / 24 then
     throw (.outOfScope "booked within 72 hours, where a different notice rule applies")
-  if received + Sources.consentHours * 60 ≤ surgery && received ≤ signed && signed < surgery then return none
+  return received + Sources.consentHours * 60 ≤ surgery && received ≤ signed && signed < surgery
+
+/-- V07. An out-of-network surgeon may bill above the in-network share only with valid consent. 45 CFR 149.420(c) and (e). -/
+def consentTiming (f : Facts) : Read (Option Finding) := do
+  unless f.has "consent_form" "notice_received_by_patient" do return none
+  if ← validConsent f then return none
   let balance ← f.money (at_ "surgeon_bill" "your_balance")
   return owedBack (balance - (← f.money (at_ "insurer_eob" "your_in_network_share"))) .notOwed
 

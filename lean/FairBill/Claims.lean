@@ -203,11 +203,13 @@ def groupBy {α κ : Type} [DecidableEq κ] (key : α → κ) (xs : List α) : L
   (xs.map key).eraseDups.map fun k => xs.filter fun x => key x = k
 
 /-- V20. Units above the Medicare limit for one day come off, last line first. Limits with indicator 1 count each line.
-With indicator 3 the record can explain more. 2026 NCCI Medicare Policy Manual, chapter I. -/
+With indicator 3 the record can explain more. On a hospital bill the codes of `onePerEpisode` are one unit for a visit, and a count
+of units is no proof of two visits. 2026 NCCI Medicare Policy Manual, chapter I and chapter V, section G.6. -/
 def unitLimit : Step := fun f o st => do
   (← st.medicareBills f).foldlM (init := st) fun st (d, hospital) => do
     let limited ← (st.live d).mapM fun x => do
-      return (← Reference.unitLimit hospital x.theCode).toList.map fun limit => (x, limit)
+      return (← Reference.unitLimit hospital x.theCode).toList.map fun limit =>
+        (x, if hospital && Sources.onePerEpisode.contains x.theCode then (1, limit.2) else limit)
     let groups := groupBy (fun (x, limit) => (x.date, x.code, if limit.2 = 1 then x.row else 0)) limited.flatten
     groups.foldlM (init := st) fun st group => do
       let some (first, limit, indicator) := group.head? | return st
@@ -216,7 +218,8 @@ def unitLimit : Step := fun f o st => do
       let extra := (xs.map (·.units)).sum - limit
       if extra ≤ 0 || o.blocks ⟨.V20, d, last⟩ .notOwed then return st
       if limit = 0 then fail "a unit limit of 0 means not payable rather than too many"
-      if indicator = 3 ∧ limit < (← documentedUnits f first) then return st
+      let oneVisit := hospital && Sources.onePerEpisode.contains first.theCode
+      if !oneVisit && indicator = 3 && limit < (← documentedUnits f first) then return st
       if xs.any fun x => x.units ≤ 0 || x.charge * first.units ≠ first.charge * x.units || x.amount * first.units ≠ first.amount * x.units then
         fail "different unit prices, so the papers do not say which units come off"
       let (st, _) ← xs.reverse.foldlM (init := (st, extra)) fun (st, extra) x => do
@@ -292,16 +295,6 @@ def markup : Step := fun f o st =>
 
 /-! ## The patient's share -/
 
-/-- The one bill with this account number. -/
-def Ledger.account (f : Facts) (st : Ledger) (k : Key) : Read String := do
-  let account ← f.text k
-  let [d] := st.docs.filter fun d => f.says d "account" account | fail "an account number needs one bill"
-  return d
-
-/-- Each plan statement that names an account, with the bill of that account. -/
-def Ledger.claims (f : Facts) (st : Ledger) : Read (List (String × String)) :=
-  (f.having "patient_account").mapM fun e => do return (e, ← st.account f (at_ e "patient_account"))
-
 /-- Out-of-network emergency care by a hospital or a doctor. -/
 def protectedEmergency (f : Facts) (e d : String) : Read Bool := do
   unless f.says e "network_status" "Out of network" && f.says e "type_of_care" "Emergency" do return false
@@ -319,13 +312,77 @@ def planShare : Step := fun f o st => do
   (← st.claims f).foldlM (init := st) fun st (e, d) => do
     if (← f.text (at_ e "network_status")) = "In network" then st.cap o .V16 d (← f.money (at_ e "your_share")) else return st
 
-/-- V17. The patient's share is above what was left of the plan's yearly limit. 45 CFR 149.110(b)(3)(v). -/
+/-- How much of `asked` on this bill counts toward the yearly limit, `none` when nothing does. In network, all of it. For
+protected care out of network, at most the in-network share: the rest is balance billing, not cost sharing. Protected is emergency
+care, and care at an in-network facility without valid consent. 45 CFR 149.110(b)(3)(v), 149.120(b) and (c)(5). -/
+def counted (f : Facts) (e d : String) (asked : Bill → Int) (b : Bill) : Read (Option Int) := do
+  if (← f.text (at_ e "network_status")) = "In network" then return some (asked b)
+  let isProtected ← if ← protectedEmergency f e d then pure true
+    else if !f.says e "place_of_care_network_status" "In network" then pure false
+    else if f.has "consent_form" "notice_received_by_patient" then (!·) <$> validConsent f
+    else pure true
+  if isProtected then return some (min (asked b) (← f.money (at_ e "your_in_network_share"))) else return none
+
+/-- A claim that counts toward the yearly limit. -/
+structure Counted where
+  eob : String
+  doc : String
+  day : Int
+  /-- Before any correction, and now. -/
+  printed : Int
+  now : Int
+
+def lettersBefore : List Char → List Char → Bool
+  | _, [] => false
+  | [], _ :: _ => true
+  | a :: as, b :: bs => a.toNat < b.toNat || (a.toNat = b.toNat && lettersBefore as bs)
+
+/-- Earlier processed first. On one day the claim of the first counter comes first, then by the name of the statement. -/
+def Counted.before (first : String) (a b : Counted) : Bool :=
+  if a.day ≠ b.day then a.day < b.day
+  else if a.eob = first ∨ b.eob = first then a.eob = first && b.eob ≠ first
+  else lettersBefore a.eob.toList b.eob.toList
+
+def Counted.insert (first : String) (x : Counted) : List Counted → List Counted
+  | [] => [x]
+  | y :: ys => if x.before first y then x :: y :: ys else y :: x.insert first ys
+
+/-- What each claim costs above the room that the claims before it left. -/
+def overRoom (room : Int) : List (String × Int) → List (String × Int)
+  | [] => []
+  | (doc, now) :: rest => (doc, now - min now room) :: overRoom (room - min now room) rest
+
+/-- V17. All claims together cost the patient more than what was left of the plan's yearly limit. The counter on a plan statement
+holds what came before that claim, so the claim of the first counter and every claim processed later share the room that was left.
+45 CFR 149.110(b)(3)(v), 149.120(c)(5). -/
 def yearlyLimit : Step := fun f o st => do
-  (← st.claims f).foldlM (init := st) fun st (e, d) => do
-    let some used ← f.optional (at_ e "counted_toward_the_yearly_limit_before_this_claim") Facts.money | return st
-    let inNetwork := decide ((← f.text (at_ e "network_status")) = "In network")
-    unless inNetwork || (← protectedEmergency f e d) do return st
-    st.cap o .V17 d (excess (← f.money (at_ "plan_summary" "in_network_yearly_limit_on_your_costs")) used)
+  let counter := "counted_toward_the_yearly_limit_before_this_claim"
+  let counters ← (f.having counter).mapM fun e => do return (e, ← f.date (at_ e "date_processed"))
+  let c :: cs := counters | return st
+  if o.blocks ⟨.V17, "", 0⟩ .notOwed then return st
+  let (first, start) := cs.foldl (fun a b => if b.2 < a.2 then b else a) c
+  let claims ← st.statements f
+  unless (claims.map (·.1)).contains first do fail "the counter names no bill"
+  for e in (f.having "date_processed").filter fun e => !(claims.map (·.1)).contains e do
+    if start ≤ (← f.date (at_ e "date_processed")) then fail "a plan statement after the counter names no bill"
+  let known ← claims.mapM fun (e, d) => do
+    let b ← st.bill d
+    let some now ← counted f e d (·.left) b | return []
+    let some printed ← counted f e d (·.printed) b | return []
+    return [({ eob := e, doc := d, day := ← f.date (at_ e "date_processed"), printed, now } : Counted)]
+  let known := known.flatten
+  let after := known.filter fun x => x.eob = first ∨ start < x.day
+  let sameDay := known.filter fun x => x.eob ≠ first ∧ x.day = start
+  let earlier := known.filter fun x => x.eob ≠ first ∧ x.day < start
+  let unlinked := st.bills.filter fun b => !(claims.map (·.2)).contains b.doc
+  let unclear := (unlinked.map (·.left)).sum + (sameDay.map (·.now)).sum
+  let room := excess (← f.money (at_ "plan_summary" "in_network_yearly_limit_on_your_costs")) (← f.money (at_ first counter))
+  let over := (after.map (·.now)).sum - room
+  if unclear ≠ 0 ∧ 0 < over + unclear then fail "a bill without its own place in the order of claims could change the answer"
+  if over ≤ 0 then return st
+  if o.skip.isEmpty && earlier.any fun x => x.now < x.printed then fail "the counter may hold dollars that are not owed"
+  let sorted := after.foldl (fun xs x => x.insert first xs) []
+  return st.pool o .V17 (overRoom room (sorted.map fun x => (x.doc, x.now)))
 
 /-- The highest percent of the guideline in an income tier: "Up to 250% of the guideline", "Above 250% and up to 300% of the
 guideline", or no top for "Above 300% of the guideline". -/
@@ -357,12 +414,12 @@ def discountFor (f : Facts) (income line : Int) : List Nat → Read Int
       | some top => decide (income * 100 ≤ line * top)
     if fits then f.percent ⟨"aid_policy", "tiers", n, "discount_on_your_balance"⟩ else discountFor f income line rest
 
-/-- V24. A complete application by day 240 after the first bill, at a hospital that section 501(r) covers, and the bill is
-above what the hospital's policy allows. 26 CFR 1.501(r)-1(b)(3), 1.501(r)-5(a)(1). Guidelines: Federal Register 2026-00755. -/
+/-- V24. A complete application by day 240 after the first bill, and the bill is above what the hospital's own printed policy
+allows. The policy binds any hospital that prints it. At a 501(c)(3) hospital the law says the same: 26 CFR 1.501(r)-1(b)(3), 1.501(r)-5(a)(1). Guidelines: Federal Register 2026-00755. -/
 def charityCare : Step := fun f o st =>
   (f.having "application_complete").foldlM (init := st) fun st a => do
     let d ← st.account f (at_ a "account")
-    unless (← f.yesNo (at_ a "application_complete")) && (← covered501r f d) do return st
+    unless ← f.yesNo (at_ a "application_complete") do return st
     if Sources.applicationDays < (← f.date (at_ a "application_date")) - (← f.date (at_ d "first_bill_date")) then return st
     unless f.starts d "insurance" "None" do fail "only self-pay bills are covered"
     let some region := regions.lookup (← f.text (at_ a "where_the_household_lives")) | fail "unknown region"

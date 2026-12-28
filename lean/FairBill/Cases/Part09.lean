@@ -406,8 +406,8 @@ def FB4_044_facts : Facts := [
   (⟨"assistance_policy", "", 0, "amounts_generally_billed_percentage"⟩, .percent 32000)]
 
 def FB4_044_key : Answer := .full {
-  findings := [⟨⟨.V14, "hospital_bill", 2⟩, 153000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V20, "hospital_bill", 3⟩, 73500, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V14, "hospital_bill", 2⟩, 153000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V20, "hospital_bill", 3⟩, 73500, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V08, "hospital_bill", 0⟩, 748750, [975250], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [0], totalNotOwed := 975250, totalDisputable := 0 }

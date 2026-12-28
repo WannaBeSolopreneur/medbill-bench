@@ -265,7 +265,7 @@ def FB4_037_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_037_key : Answer := .full {
-  findings := [⟨⟨.V21, "hospital_bill", 4⟩, 294000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V21, "hospital_bill", 4⟩, 294000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V23, "hospital_bill", 0⟩, 3487000, [3781000], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V01, "hospital_bill_2", 0⟩, 225900, [], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
@@ -490,9 +490,9 @@ def FB4_039_facts : Facts := [
   (⟨"aid_policy", "", 0, "emergency_phone_line"⟩, .text "Open all day")]
 
 def FB4_039_key : Answer := .full {
-  findings := [⟨⟨.V18, "hospital_bill", 5⟩, 19000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V20, "hospital_bill", 3⟩, 184000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V24, "hospital_bill", 0⟩, 2344000, [2547000], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V18, "hospital_bill", 5⟩, 19000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V20, "hospital_bill", 3⟩, 368000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V24, "hospital_bill", 0⟩, 2160000, [2547000], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [28000], totalNotOwed := 2547000, totalDisputable := 0 }
 
@@ -602,9 +602,9 @@ def FB4_040_facts : Facts := [
   (⟨"assistance_policy", "", 0, "amounts_generally_billed_percentage"⟩, .percent 30000)]
 
 def FB4_040_key : Answer := .full {
-  findings := [⟨⟨.V21, "hospital_bill", 7⟩, 64750, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V20, "hospital_bill", 2⟩, 50250, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V08, "hospital_bill", 0⟩, 1140750, [1255750], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V21, "hospital_bill", 7⟩, 64750, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V20, "hospital_bill", 2⟩, 100500, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V08, "hospital_bill", 0⟩, 1090500, [1255750], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [0], totalNotOwed := 1255750, totalDisputable := 0 }
 

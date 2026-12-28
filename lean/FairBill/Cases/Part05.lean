@@ -342,7 +342,8 @@ def FB4_024_facts : Facts := [
   (⟨"surgeon_bill", "items", 2, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 2, "charge"⟩, .money 765000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 3231000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 3231000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-591750)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 2639250),
   (⟨"operation_record", "", 0, "patient"⟩, .text "Dashiell Cavendish"),
   (⟨"operation_record", "", 0, "date_of_operation"⟩, .date 739919),
   (⟨"operation_record", "procedures", 1, "date"⟩, .date 739919),
@@ -418,7 +419,7 @@ def FB4_024_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "allowed"⟩, .money 5757000),
   (⟨"insurer_eob_2", "claim", 1, "plan_paid"⟩, .money 4317750),
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 1439250),
-  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 5289000),
+  (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 5092000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 1439250),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial PPO"),
@@ -427,10 +428,10 @@ def FB4_024_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_024_key : Answer := .full {
-  findings := [⟨⟨.V14, "surgeon_bill", 2⟩, 765000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V07, "surgeon_bill", 0⟩, 2268750, [3033750], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V14, "surgeon_bill", 2⟩, 765000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V07, "surgeon_bill", 0⟩, 1677000, [2442000], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [1636500], totalNotOwed := 3033750, totalDisputable := 0 }
+  owed := [1636500], totalNotOwed := 2442000, totalDisputable := 0 }
 
 def FB4_024 : Entry := ⟨"FB4-024", FB4_024_facts, FB4_024_key⟩
 
@@ -531,8 +532,8 @@ def FB4_025_facts : Facts := [
   (⟨"aid_policy", "", 0, "emergency_phone_line"⟩, .text "Open all day")]
 
 def FB4_025_key : Answer := .full {
-  findings := [⟨⟨.V21, "hospital_bill", 8⟩, 267000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V18, "hospital_bill", 5⟩, 34000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V21, "hospital_bill", 8⟩, 267000, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V18, "hospital_bill", 5⟩, 34000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V24, "hospital_bill", 0⟩, 3526000, [3827000], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [38000], totalNotOwed := 3827000, totalDisputable := 0 }

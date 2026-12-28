@@ -234,7 +234,7 @@ def FB4_047_facts : Facts := [
 
 def FB4_047_key : Answer := .full {
   findings := [⟨⟨.V15, "anesthesia_bill", 1⟩, 200100, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V20, "hospital_bill", 3⟩, 580000, [], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V20, "hospital_bill", 3⟩, 580000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V02, "", 0⟩, 480000, [1060000], [.canDispute]⟩]
   absorbed := []
   owed := [14822700, 15302700], totalNotOwed := 780100, totalDisputable := 480000 }
@@ -374,7 +374,7 @@ def FB4_048_facts : Facts := [
 def FB4_048_key : Answer := .full {
   findings := [⟨⟨.V05, "imaging_bill", 0⟩, 271000, [], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V16, "hospital_bill", 0⟩, 144500, [88250], [.notOwed, .refundDue, .canDispute]⟩]
-  absorbed := [(⟨.V17, "hospital_bill", 0⟩, 56250)]
+  absorbed := [(⟨.V17, "", 0⟩, 56250)]
   owed := [336750], totalNotOwed := 415500, totalDisputable := 0 }
 
 def FB4_048 : Entry := ⟨"FB4-048", FB4_048_facts, FB4_048_key⟩
@@ -614,7 +614,7 @@ def FB4_050_facts : Facts := [
   (⟨"anesthesia_record", "", 0, "cases_directed_at_the_same_time"⟩, .count 0)]
 
 def FB4_050_key : Answer := .full {
-  findings := [⟨⟨.V19, "hospital_bill", 3⟩, 351000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V19, "hospital_bill", 3⟩, 351000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V15, "anesthesia_bill", 1⟩, 93800, [], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V02, "", 0⟩, 540000, [891000], [.canDispute]⟩]
   absorbed := []

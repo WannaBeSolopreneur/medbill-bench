@@ -15,7 +15,7 @@ def FB4_066_facts : Facts := [
   (⟨"good_faith_estimate", "estimate", 1, "provider"⟩, .text "Copperham General Hospital"),
   (⟨"good_faith_estimate", "estimate", 1, "code"⟩, .text "29827"),
   (⟨"good_faith_estimate", "estimate", 1, "expected_service"⟩, .text "Operating room and recovery"),
-  (⟨"good_faith_estimate", "estimate", 1, "expected_charge"⟩, .money 23528000),
+  (⟨"good_faith_estimate", "estimate", 1, "expected_charge"⟩, .money 24051000),
   (⟨"good_faith_estimate", "estimate", 2, "care_team_role"⟩, .text "Surgeon"),
   (⟨"good_faith_estimate", "estimate", 2, "provider"⟩, .text "Rowangate Surgical Group"),
   (⟨"good_faith_estimate", "estimate", 2, "code"⟩, .text "29827"),
@@ -26,7 +26,7 @@ def FB4_066_facts : Facts := [
   (⟨"good_faith_estimate", "estimate", 3, "code"⟩, .text "01630"),
   (⟨"good_faith_estimate", "estimate", 3, "expected_service"⟩, .text "Anesthesia for shoulder surgery"),
   (⟨"good_faith_estimate", "estimate", 3, "expected_charge"⟩, .money 1050000),
-  (⟨"good_faith_estimate", "", 0, "total_expected_charges"⟩, .money 27955000),
+  (⟨"good_faith_estimate", "", 0, "total_expected_charges"⟩, .money 28478000),
   (⟨"hospital_bill", "", 0, "patient"⟩, .text "Marguerite Dimitriou"),
   (⟨"hospital_bill", "", 0, "account"⟩, .text "TD-16731"),
   (⟨"hospital_bill", "", 0, "date_of_birth"⟩, .date 728708),
@@ -58,22 +58,22 @@ def FB4_066_facts : Facts := [
   (⟨"hospital_bill", "items", 4, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 4, "charge"⟩, .money 231000),
   (⟨"hospital_bill", "items", 5, "date"⟩, .date 739915),
-  (⟨"hospital_bill", "items", 5, "code"⟩, .text "71046"),
-  (⟨"hospital_bill", "items", 5, "service"⟩, .text "Chest pictures, front and side"),
+  (⟨"hospital_bill", "items", 5, "code"⟩, .text "80053"),
+  (⟨"hospital_bill", "items", 5, "service"⟩, .text "Blood chemistry group of 14 tests"),
   (⟨"hospital_bill", "items", 5, "units"⟩, .count 1),
-  (⟨"hospital_bill", "items", 5, "charge"⟩, .money 213000),
+  (⟨"hospital_bill", "items", 5, "charge"⟩, .money 228000),
   (⟨"hospital_bill", "items", 6, "date"⟩, .date 739915),
-  (⟨"hospital_bill", "items", 6, "code"⟩, .text "36415"),
-  (⟨"hospital_bill", "items", 6, "service"⟩, .text "Blood draw"),
-  (⟨"hospital_bill", "items", 6, "units"⟩, .count 2),
-  (⟨"hospital_bill", "items", 6, "charge"⟩, .money 508000),
+  (⟨"hospital_bill", "items", 6, "code"⟩, .text "84484"),
+  (⟨"hospital_bill", "items", 6, "service"⟩, .text "Heart damage blood test"),
+  (⟨"hospital_bill", "items", 6, "units"⟩, .count 4),
+  (⟨"hospital_bill", "items", 6, "charge"⟩, .money 1016000),
   (⟨"hospital_bill", "items", 7, "date"⟩, .date 739915),
   (⟨"hospital_bill", "items", 7, "code"⟩, .text "85730"),
   (⟨"hospital_bill", "items", 7, "service"⟩, .text "Second clotting test"),
   (⟨"hospital_bill", "items", 7, "units"⟩, .count 1),
   (⟨"hospital_bill", "items", 7, "charge"⟩, .money 198000),
-  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 23910000),
-  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 23910000),
+  (⟨"hospital_bill", "", 0, "total_charges"⟩, .money 24433000),
+  (⟨"hospital_bill", "", 0, "your_balance"⟩, .money 24433000),
   (⟨"surgeon_bill", "", 0, "patient"⟩, .text "Marguerite Dimitriou"),
   (⟨"surgeon_bill", "", 0, "account"⟩, .text "BH-56400"),
   (⟨"surgeon_bill", "", 0, "date_of_birth"⟩, .date 728708),
@@ -121,7 +121,7 @@ def FB4_066_facts : Facts := [
 def FB4_066_key : Answer := .full {
   findings := []
   absorbed := []
-  owed := [28337000], totalNotOwed := 0, totalDisputable := 0 }
+  owed := [28860000], totalNotOwed := 0, totalDisputable := 0 }
 
 def FB4_066 : Entry := ⟨"FB4-066", FB4_066_facts, FB4_066_key⟩
 
@@ -450,7 +450,7 @@ def FB4_068_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_068_key : Answer := .full {
-  findings := [⟨⟨.V18, "hospital_bill", 5⟩, 36600, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V18, "hospital_bill", 5⟩, 36600, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V16, "hospital_bill", 0⟩, 290700, [327300], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V06, "", 0⟩, 412240, [], [.refundDue, .notOwed, .canDispute]⟩]
   absorbed := []
@@ -560,7 +560,7 @@ def FB4_069_facts : Facts := [
 
 def FB4_069_key : Answer := .full {
   findings := [⟨⟨.V19, "hospital_bill", 6⟩, 94800, [40500], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 238400, [333200], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 238400, [0, 333200], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V03, "hospital_bill", 0⟩, 138900, [431600], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [365100], totalNotOwed := 472100, totalDisputable := 0 }

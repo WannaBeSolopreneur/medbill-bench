@@ -73,7 +73,8 @@ def FB4_032_facts : Facts := [
   (⟨"surgeon_bill", "items", 1, "units"⟩, .count 1),
   (⟨"surgeon_bill", "items", 1, "charge"⟩, .money 4367000),
   (⟨"surgeon_bill", "", 0, "total_charges"⟩, .money 4367000),
-  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 4367000),
+  (⟨"surgeon_bill", "", 0, "plan_payment"⟩, .money (-1611000)),
+  (⟨"surgeon_bill", "", 0, "your_balance"⟩, .money 2756000),
   (⟨"insurer_eob", "", 0, "patient"⟩, .text "Calliope Abernathy-Cole"),
   (⟨"insurer_eob", "", 0, "member_id"⟩, .text "ME-848504"),
   (⟨"insurer_eob", "", 0, "claim_number"⟩, .text "C1289553"),
@@ -168,6 +169,21 @@ def FB4_032_facts : Facts := [
   (⟨"insurer_eob_2", "claim", 1, "you_pay"⟩, .money 915200),
   (⟨"insurer_eob_2", "", 0, "counted_toward_the_yearly_limit_before_this_claim"⟩, .money 6869000),
   (⟨"insurer_eob_2", "", 0, "your_share"⟩, .money 915200),
+  (⟨"insurer_eob_3", "", 0, "patient"⟩, .text "Calliope Abernathy-Cole"),
+  (⟨"insurer_eob_3", "", 0, "member_id"⟩, .text "ME-848504"),
+  (⟨"insurer_eob_3", "", 0, "claim_number"⟩, .text "C8141615"),
+  (⟨"insurer_eob_3", "", 0, "date_processed"⟩, .date 739949),
+  (⟨"insurer_eob_3", "", 0, "patient_account"⟩, .text "WH-39871"),
+  (⟨"insurer_eob_3", "", 0, "network_status"⟩, .text "In network"),
+  (⟨"insurer_eob_3", "", 0, "type_of_care"⟩, .text "Anesthesia"),
+  (⟨"insurer_eob_3", "", 0, "provider"⟩, .text "Yarrowcombe Anesthesia Partners"),
+  (⟨"insurer_eob_3", "claim", 1, "date_of_service"⟩, .date 739922),
+  (⟨"insurer_eob_3", "claim", 1, "service"⟩, .text "Anesthesia, all lines"),
+  (⟨"insurer_eob_3", "claim", 1, "billed"⟩, .money 1171170),
+  (⟨"insurer_eob_3", "claim", 1, "allowed"⟩, .money 900900),
+  (⟨"insurer_eob_3", "claim", 1, "plan_paid"⟩, .money 810810),
+  (⟨"insurer_eob_3", "claim", 1, "you_pay"⟩, .money 90090),
+  (⟨"insurer_eob_3", "", 0, "your_share"⟩, .money 90090),
   (⟨"plan_summary", "", 0, "plan_year"⟩, .text "January 1 to December 31, 2026"),
   (⟨"plan_summary", "", 0, "plan_type"⟩, .text "Commercial HMO"),
   (⟨"plan_summary", "", 0, "your_coinsurance_after_the_deductible"⟩, .percent 10000),
@@ -175,11 +191,11 @@ def FB4_032_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_032_key : Answer := .full {
-  findings := [⟨⟨.V15, "anesthesia_bill", 1⟩, 19530, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V07, "surgeon_bill", 0⟩, 4188000, [], [.notOwed, .refundDue, .canDispute]⟩,
-    ⟨⟨.V17, "hospital_bill", 0⟩, 284200, [], [.notOwed, .refundDue, .canDispute]⟩]
+  findings := [⟨⟨.V15, "anesthesia_bill", 1⟩, 19530, [0], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V07, "surgeon_bill", 0⟩, 2577000, [], [.notOwed, .refundDue, .canDispute]⟩,
+    ⟨⟨.V17, "", 0⟩, 533760, [553290], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
-  owed := [880560], totalNotOwed := 4491730, totalDisputable := 0 }
+  owed := [631000], totalNotOwed := 3130290, totalDisputable := 0 }
 
 def FB4_032 : Entry := ⟨"FB4-032", FB4_032_facts, FB4_032_key⟩
 
@@ -255,7 +271,7 @@ def FB4_033_facts : Facts := [
   (⟨"plan_summary", "", 0, "persons_covered"⟩, .count 1)]
 
 def FB4_033_key : Answer := .full {
-  findings := [⟨⟨.V19, "hospital_bill", 6⟩, 70000, [], [.notOwed, .refundDue, .canDispute]⟩,
+  findings := [⟨⟨.V19, "hospital_bill", 6⟩, 70000, [0], [.notOwed, .refundDue, .canDispute]⟩,
     ⟨⟨.V23, "hospital_bill", 0⟩, 1086000, [1156000], [.notOwed, .refundDue, .canDispute]⟩]
   absorbed := []
   owed := [238000], totalNotOwed := 1156000, totalDisputable := 0 }
