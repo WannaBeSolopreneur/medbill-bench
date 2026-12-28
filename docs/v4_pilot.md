@@ -1,10 +1,10 @@
 # FairBill Bench v4 pilot
 
-The pilot is the first 20 cases of v4, FB4-001 to FB4-020. They are unchanged in the full set, which [`v4_dataset.md`](v4_dataset.md) describes.
+The pilot is the first 20 cases of v4, FB4-001 to FB4-020. They are in the full set, which [`v4_dataset.md`](v4_dataset.md) describes.
 
 v4 asks one question: can a model read a patient's papers and tell a real billing problem from a bill that only looks odd? It has 20 cases in 10 twin pairs. Twins are the same patient with the same papers. One has a problem, and in the other a single fact is different and nothing is wrong.
 
-All hospitals, clinics, plans and patients are fictional. **Three frontier models have been run on the 100 public cases. Scores are in [`results/v4/v4_leaderboard.md`](../results/v4/v4_leaderboard.md).**
+All hospitals, clinics, plans and patients are fictional. The published scores in [`results/v4/v4_leaderboard.md`](../results/v4/v4_leaderboard.md) are for three frontier models on the first version of v4. The papers, the key and the scoring have changed since then, see [`v4_1_changes.md`](v4_1_changes.md). The papers and amounts of these 20 cases are the same as before.
 
 ## The cases
 
@@ -29,7 +29,7 @@ Case numbers are shuffled so the order does not reveal the pairs.
 |---|---|---|
 | `dataset_v4/cases/FB4-xxx/` | `case.json` (title, today's date, patient note), and a PDF and a text file for each document | Yes |
 | `dataset_v4/facts/FB4-xxx.json` | Every printed field and table cell, with document and line | No |
-| `dataset_v4/answers/FB4-xxx.json` | Finding, amount, accepted evidence lines, math, sources | No |
+| `dataset_v4/answers/FB4-xxx.json` | Finding, amount, total owed, accepted evidence lines, math, sources | No |
 | `dataset_v4/pairs.json` | Which cases are twins and which facts differ | No |
 | `medbill_bench/v4/` | Case text, renderer, fact reader, rules, prompt, grader, validator, self-test, Lean export and check | |
 | `lean/` | All 24 rules written again in Lean 4, and the proofs. `FairBill/Cases.lean` and `FairBill/Cases/` are generated and hold the facts and answers of the 100 public cases | No |
@@ -42,7 +42,8 @@ Line numbers count the printed lines of the text file, starting at 1. Blank line
 python -m medbill_bench.v4.validate          # documents, facts, answers, sources, twins
 python -m medbill_bench.v4.twin_diff --show  # every line that differs between twins
 python -m medbill_bench.v4.selftest          # attacks the grader with wrong answers
-python -m medbill_bench.v4.grader --strict results/v4/predictions/oracle   # answer key, 100%
+python -m medbill_bench.v4.oracle --out /tmp/oracle          # the answer key as model answers
+python -m medbill_bench.v4.grader --strict /tmp/oracle        # must score 100%
 python scripts/scan_copyright_text.py        # no X12 or CPT wording
 python -m medbill_bench.v4.lean_check        # proofs of the answer key, needs Lean (see below)
 ```
@@ -55,22 +56,22 @@ The model gets an open question: "Is anything wrong? What do I really owe?" The 
 
 A finding is right when all of these hold:
 
-1. **Evidence.** It cites at least one accepted line for each of two points, for example the notice time and the surgeon's balance. It cites at most 12 lines, and at least half of them carry a fact. A printed label works in place of a line number.
-2. **Amount.** It is within $1.00.
+1. **Evidence.** It cites at least one accepted line for each of two points, for example the notice time and the surgeon's balance. It cites at most 12 lines, and at least half of them carry a fact. A printed label works in place of a line number. Where two lines state the same share of the same claim, either one is accepted.
+2. **Amount.** It is within $1.00. Problems that share dollars have more than one right amount, see [`v4_rules.md`](v4_rules.md).
 3. **Kind.** V02 must be "can dispute", because the rule does not cancel the charge. V04 must be "none". The other pairs accept any dollar kind.
 4. **Words.** Only V04 checks the description, because it has no amount. The patterns are in its answer file.
 
-**Main score:** a pair counts only if the error case has a right finding and the clean twin has no findings. Always saying "nothing is wrong" scores 0, and so does flagging both twins. A missing answer fails its case.
+**Main score:** a case is fully right when every scored problem is found, the total owed is right and there is no false alarm. A twin pair counts once, and only if both cases are fully right. For a twin pair, always saying "nothing is wrong" scores 0, and so does flagging both twins. A missing answer fails its case. The total is not scored for FB4-017, because a dispute decides it.
 
-The grader can also score cases with several problems, see [`v4_rules.md`](v4_rules.md). Each pilot case has at most one.
+One $0 finding is neutral on every bill of a 501(c)(3) hospital that prints no website address: that the notice about financial assistance is missing. 26 CFR 1.501(r)-4(b)(5)(i)(D)(2) asks for one. A finding that also alleges early credit reporting is not neutral.
 
-Reported next to it: pairs solved with no extra findings, errors caught, clean twins left alone, and right total balance (19 cases; V02's error case has none because a dispute decides it). Doubts go in `questions` and are not scored.
+The grader can also score cases with several problems, see [`v4_rules.md`](v4_rules.md). Each pilot case has at most one. Doubts go in `questions` and are not scored.
 
 ## Facts export
 
 Facts are read from the finished text files, never from the generator, so the Lean check below can use them. Values are whole numbers: money in tenths of a cent, percentages in thousandths, dates as day numbers, times in minutes. Shares are rounded once, half up to the cent.
 
-`medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All 24 rules run on every case, and only V01 to V10 have pilot cases. The Lean files hold the pilot cases only. [`v4_rules.md`](v4_rules.md) lists them. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
+`medbill_bench/v4/rules.py` works out the findings from these facts without seeing the answer key. All 24 rules run on every case, and only V01 to V10 have pilot cases. [`v4_rules.md`](v4_rules.md) lists them. The twin check also swaps only the deciding fact and confirms that the error disappears, and that it appears in the clean twin.
 
 ## Lean check
 
@@ -88,20 +89,20 @@ For each case, the proof shows that all 24 rules run and that the settled result
 
 For each twin pair, four proofs show that the two cases give opposite results, that the values that differ are exactly the ones declared in `pairs.json`, and that changing only the deciding facts removes the finding from the error case and creates it in the clean twin.
 
-General proofs cover all amounts. Rounding gives a whole cent within half a cent of the exact value, and the excess over a cap is zero exactly when the balance is at or below the cap. Other proofs match the exported day numbers to their dates, and the rule numbers and word lists to the Python rules. The CMS values the Lean rules look up are copied from `data/v4_reference.json` into `FairBill/ReferenceData.lean`.
+General proofs cover all amounts. Rounding gives a whole cent within half a cent of the exact value, and the excess over a cap is zero exactly when the balance is at or below the cap. The dollars of a finding are exactly what came off the bills, also when one finding takes dollars off several bills. The yearly limit rule never leaves more on the claims than the room that was left. Other proofs match the exported day numbers to their dates, and the rule numbers and word lists to the Python rules. The CMS values the Lean rules look up are copied from `data/v4_reference.json` into `FairBill/ReferenceData.lean`.
 
 | | Public | Held out |
 |---|---|---|
 | Cases proved | 100 of 100 | 50 of 50 |
 | Twin pairs proved | 20 of 20 | 10 of 10 |
-| Theorems | 260 (23 written by hand, 237 generated) | 135 (14 written by hand, 121 generated) |
-| Lean lines written by hand | 1,534 | 1,494 |
-| Lean lines generated | 12,276 | 6,978 |
+| Theorems | 264 (27 written by hand, 237 generated) | 139 (18 written by hand, 121 generated) |
+| Lean lines written by hand | 1,675 | 1,634 |
+| Lean lines generated | 12,360 | 7,043 |
 | `sorry`, `admit`, `axiom`, `native_decide` | 0 | 0 |
 | Axioms in use | `propext`, `Classical.choice`, `Quot.sound` | `propext`, `Classical.choice`, `Quot.sound` |
 | Files replayed by `leanchecker` | 42 | 26 |
 
-The held-out run leaves out the public case files and the proofs that are only about the public set, so its handwritten counts are smaller. Both runs also read the 21 lines of `Audit.lean`, which lists axioms and proves nothing. `leanchecker` replays one file at a time, because replaying many files at once runs out of memory on a 16 GB machine.
+The held-out run leaves out the public case files and the proofs that are only about the public set, so its handwritten counts are smaller. Both runs also read the 21 lines of `Audit.lean`, which lists axioms and proves nothing. `leanchecker` replays each file in its own process of up to 1.5 GB, four at a time.
 
 The command fails if a generated file is out of date, on any build warning, on an unfinished proof, or on any axiom beyond Lean's standard three (`propext`, `Classical.choice`, `Quot.sound`).
 
@@ -109,9 +110,10 @@ The command fails if a generated file is out of date, on any build warning, on a
 
 - That the facts were read correctly from the documents.
 - That the reading of the law is right. If the same mistake is in the Python rule and the Lean rule, Lean will prove the wrong answer.
-- The accepted evidence lines, the wording of a finding, or `patient_should_owe`.
+- The accepted evidence lines, the wording of a finding, or `patient_should_owe` of the case with a dispute.
+- The tracks, neutral findings and money saved of the grader. The self-test and the validator cover them.
 
-A change to a rule has to be made in both `rules.py` and `lean/FairBill/Rules.lean`.
+A change to a rule has to be made in both `rules.py` and `lean/FairBill/Rules.lean` or `Claims.lean`.
 
 ## Sources
 
@@ -120,11 +122,11 @@ Each answer file lists its rule and source file. `medbill_bench/v4/sources.py` h
 ## Open questions
 
 - **V10 needs a certified coder.** Medicare's system normally rejects a separate claim like this one, and the manual does not spell out how the patient gets the money back. The key assumes that nothing extra is owed because the Part A deductible was met in August.
-- **V09 needs a lookup.** The papers show only the package number, so a patient or model must know or look up how many units it holds. Decide whether models without tools should be scored on it.
+- **V09 needs a lookup.** The papers show only the package number, so a patient or model must know or look up how many units it holds. It is scored in both tracks, because a package size is not a fee schedule rate.
 - **V09 and V10 amounts are national.** They have no local price adjustment, because the towns are fictional.
 - **V05 evidence is strict.** The answer must cite the network status, the screening order or the "not grandfathered" line. Citing only the bill is a miss.
 - **V05 guideline.** The task force page carries a note that federal agencies use its 2002 breast screening advice, so the key also cites the HRSA women's guidelines.
 - **State law is not covered.** Only the federal rules listed are used.
-- **Extra findings on an error case** do not fail the pair. They show in the stricter count.
+- **Wording checks are narrow.** Two checks read the words of a finding: V04, and the missing assistance notice. They are word patterns, so an unusual wording can be missed. The V04 patterns did not change after models were run. The notice check was added because one model's answer raised that point, and it applies to every model and every 501(c)(3) bill alike.
 - **The pages are tidy.** Every document is one clean page. Photos, long bills and missing pages are left for later.
-- **Not reviewed by a person yet.** Before scores are published, someone should check the 20 facts files by hand, and about 60 real model findings against the grader.
+- **Not reviewed by a certified coder or a lawyer.** Scores were published before such a review.

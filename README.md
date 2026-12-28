@@ -21,7 +21,7 @@ The long-term goal is a truly 100% offline, open-source consumer bill auditor an
 | v1 | `dataset/` | 50 synthetic UB-04 and CMS-1500 style bills, including phone-photo versions |
 | v2 Hard Mode | `dataset_v2/` | 40 multi-document cases (bill, EOB, doctor bill, estimate, consent) with 66 traps and 10 clean controls |
 | v3 Harness-Breaker | `dataset_v3/` | 30 cases built to break the CMS lookup harness, with 31 traps, 39 hard negatives and 8 clean controls |
-| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. Three frontier models have been run on the public cases. See [`docs/v4_dataset.md`](docs/v4_dataset.md) |
+| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. Three frontier models have been run on the first version of the public cases. See [`docs/v4_dataset.md`](docs/v4_dataset.md) and [`docs/v4_1_changes.md`](docs/v4_1_changes.md) |
 | Dispute Coach | `dataset_dispute/` | 20 two-turn scenarios where the model writes a dispute email, then answers a hospital denial |
 | CMS harness | `medbill_bench/v3/` | Deterministic lookups and checks for rates, NCCI, MUE, EOB math, payments and the No Surprises Act |
 | Landing page | `site/` | Static 3D interactive page with the leaderboards |
@@ -70,7 +70,7 @@ Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md
 
 ### v4 (100 public cases)
 
-Three frontier models answered the 100 public cases from memory, with no tools. A twin pair counts once, so the score is out of 80.
+Three frontier models answered the first version of the 100 public cases from memory, with no tools. A twin pair counts once, so the score is out of 80. **These scores use the first papers, key and scoring.** Version 4.1 fixes 16 cases and changes how answers are scored, see [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
 
 | Model | Score (of 80) | Problems caught (of 140) | False alarms on clean cases |
 |---|---|---|---|
@@ -131,6 +131,7 @@ Check the grader on the answer key:
 ```bash
 python3 -m medbill_bench.v4.oracle --out /tmp/v4_oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle
+python3 -m medbill_bench.v4.grader --strict --track with-tools /tmp/v4_oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle --only dataset_v4/lite.json
 ```
 
@@ -138,14 +139,14 @@ Run a model through OpenRouter with `scripts/run_v4_openrouter_eval.py`. It send
 
 ```bash
 python3 scripts/run_v4_openrouter_eval.py --set lite --models google/gemma-3-12b-it --dry-run
-python3 scripts/run_v4_openrouter_eval.py --set lite --models anthropic/claude-opus-5.6 --workers 4
-python3 scripts/run_v4_openrouter_eval.py --models anthropic/claude-opus-5.6 --workers 4
+python3 scripts/run_v4_openrouter_eval.py --set lite --models anthropic/claude-opus-5.6 --workers 4 --out results/v4_1
+python3 scripts/run_v4_openrouter_eval.py --models anthropic/claude-opus-5.6 --workers 4 --out results/v4_1
 
-python3 -m medbill_bench.v4.grader results/v4/predictions/openrouter_claude-opus-5.6 --only dataset_v4/lite.json
-python3 -m medbill_bench.v4.grader results/v4/predictions/openrouter_claude-opus-5.6
+python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_claude-opus-5.6 --only dataset_v4/lite.json
+python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_claude-opus-5.6
 ```
 
-`--set lite` runs the 30 cases in `dataset_v4/lite.json`, and `--set public` (the default) runs all 100 public cases. Answers go to `results/v4/predictions/openrouter_<model>/`. A case that already has a saved answer is skipped, so run the same command again to resume, and move that folder away before a fresh run. The runner grades the chosen set at the end and writes the report to `results/v4/`. The score counts a twin pair once, so the public set is out of 80 and lite is out of 23.
+`--set lite` runs the 30 cases in `dataset_v4/lite.json`, and `--set public` (the default) runs all 100 public cases. Answers go to `predictions/openrouter_<model>/` under the `--out` folder. Without `--out` that is `results/v4`, which holds the published answers to the first version. A case that already has a saved answer is skipped, so run the same command again to resume, and move that folder away before a fresh run. The runner grades the chosen set at the end and writes the report to the same `--out` folder. The headline is the number of cases fully right. It counts a twin pair once and leaves out cases that only a fee schedule can solve, so the public set is out of 79 and lite is out of 22. With `--track with-tools` the grader counts 80 and 23.
 
 Run models through OpenRouter (the key is read from the `OPENROUTERKEY` environment variable and is never written to disk):
 
