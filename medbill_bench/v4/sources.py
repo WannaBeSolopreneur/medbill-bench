@@ -27,6 +27,8 @@ CONSENT_HOURS = 72
 WINDOW_DAYS = 3
 GLOBAL_DAYS = 90
 APPLICATION_DAYS = 240
+ONE_PER_EPISODE = {"36415"}     # NCCI manual, chapter V, G.6: one unit for a visit, from arrival until the patient leaves
+NEEDS_FEE_SCHEDULE = ("V12", "V13", "V22")      # the amount depends on a fee schedule rate that the papers do not print
 MARKUP_TIMES = 5     # this benchmark's own line, the same as in v1 to v3. No law sets it
 # hospitals.hospital_ownership values with is_nonprofit = 1 in the Q4 2026 database (CMS Hospital General Information)
 NONPROFIT_OWNERSHIP = {"Voluntary non-profit - Church", "Voluntary non-profit - Other", "Voluntary non-profit - Private"}
@@ -77,7 +79,9 @@ RULES = {
             ("Directing two to four cases is paid at half", "Medicare Claims Processing Manual, chapter 12, section 50.C", CH12, "50 percent of the allowance for the service performed by the physician alone")],
     "V16": [("The plan's statement sets the share for in-network care", "Paper trail in the case, no outside rate", None, None)],
     "V17": [("The yearly limit is the most a patient pays for covered care", "CMS sample Summary of Benefits and Coverage. The amount is a plan term in the case", PACK + "06_sbc_and_msn_samples/cms_english_sample_completed_sbc_accessible_012825.pdf", "The out-of-pocket limit is the most you could pay in a year for covered services"),
-            ("Emergency cost sharing counts toward the in-network limit", "45 CFR 149.110(b)(3)(v)", CFR + "ecfr_45_149.110/section-149.110.xml", "toward any in-network deductible or in-network out-of-pocket maximums")],
+            ("Emergency cost sharing counts toward the in-network limit", "45 CFR 149.110(b)(3)(v)", CFR + "ecfr_45_149.110/section-149.110.xml", "toward any in-network deductible or in-network out-of-pocket maximums"),
+            ("So does cost sharing for an out-of-network provider at an in-network facility", "45 CFR 149.120(c)(5)", CFR + "ecfr_45_149.120/section-149.120.xml", "Must count any cost-sharing payments made by the participant, beneficiary, or enrollee toward any in-network deductible and in-network out-of-pocket maximums"),
+            ("But not care that the patient validly consented to", "45 CFR 149.120(b)", CFR + "ecfr_45_149.120/section-149.120.xml", "unless the provider has satisfied the notice and consent criteria of § 149.420(c) through (i)")],
     "V18": [("The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader", "Medicare Claims Processing Manual, chapter 12, section 30.3", CH12, "The PC of a PC/TC split code may be billed by the audiologist, physician, or NPP who personally furnishes the service"),
             ("Codes that are a reading only", "Q4 2026 fee schedule, pfs_rvu.pctc_ind", REF, None)],
     "V19": [("The column 2 code is denied unless an allowed modifier fits", "2026 NCCI Medicare Policy Manual, introduction, page Intro-3", NCCI, "the Column One code is eligible for payment, but the Column Two code is denied unless a clinically appropriate NCCI PTP-associated modifier is allowed and reported"),
@@ -85,15 +89,21 @@ RULES = {
             ("Edit active in Q4 2026", "NCCI PTP v32.3, ncci_ptp", REF, None)],
     "V20": [("The patient may not be billed for units above the limit", "2026 NCCI Medicare Policy Manual, chapter I, page I-32", NCCI, "cannot bill the beneficiary for UOS denied based on an MUE"),
             ("Indicator 1 counts each line, 2 and 3 count the day", "2026 NCCI Medicare Policy Manual, chapter I, page I-28", NCCI, "indicates that the edit is a claim line MUE"),
+            ("All blood draws of one visit are one unit", "2026 NCCI Medicare Policy Manual, chapter V, section G.6", NCCI, "Two or more collections of venous blood by venipuncture during the same episode of care are not reportable as additional UOS"),
             ("Unit limits for Q4 2026", "NCCI MUE effective October 1, 2026, ncci_mue", REF, None)],
     "V21": [("A repeated service is listed again with modifier 76 or 77", "Medicare Claims Processing Manual, chapter 4, section 20.6.5", CFR + "cms_manual_ch4/clm104c04.pdf", "It is listed once and then listed again with the appropriate modifier")],
     "V22": [("Medicare rate of the line. The five-times line is this benchmark's own, not a law", "OPPS Addendum B October 2026 for hospitals, Q4 2026 fee schedule for doctors", REF, None)],
     "V23": [("An out-of-network emergency facility or provider may not bill more than the cost sharing", "45 CFR 149.410(a)(1)-(2)", CFR + "ecfr_45_149.410/section-149.410.xml", "A nonparticipating emergency facility must not bill, and must not hold liable, the participant, beneficiary, or enrollee for a payment amount for such emergency services")],
-    "V24": [("An eligible patient is not charged more than the amounts generally billed", "26 CFR 1.501(r)-5(a)(1)", CFR + "ecfr_26_1.501r-5/section-1.501r-5.xml", "not more than the amounts generally billed to individuals who have insurance covering such care (AGB)"),
+    "V24": [("The hospital's own written policy, printed in the case, sets the discount, the charge limit and the 240 days, whatever its tax status", "Paper trail in the case, no outside rate", None, None),
+            ("At a 501(c)(3) hospital the law says so too: an eligible patient is not charged more than the amounts generally billed", "26 CFR 1.501(r)-5(a)(1)", CFR + "ecfr_26_1.501r-5/section-1.501r-5.xml", "not more than the amounts generally billed to individuals who have insurance covering such care (AGB)"),
             ("An application counts up to day 240 after the first bill", "26 CFR 1.501(r)-1(b)(3)", CFR + "ecfr_26_1.501r-1/section-1.501r-1.xml", "ends on the later of the 240th day after the date that the first post-discharge billing statement for the care is provided"),
             ("A complete application must be decided", "26 CFR 1.501(r)-6(c)(3)(iii)", CFR + "ecfr_26_1.501r-6/section-1.501r-6.xml", "In the case of an individual who submits a complete FAP application during the application period, determines whether the individual is FAP-eligible for the care"),
             ("2026 poverty guidelines", "Federal Register document 2026-00755", CFR + "fpl_fr_2026_00755/2026-00755.htm", "4........................................................... 33,000")],
 }
+# Rules about what the papers may show and about findings that are neither right nor wrong. verify() checks the quotes too.
+PAPERS = [("For hospital outpatients the hospital bills the technical part of a test, so a doctor bills only the reading", "42 CFR 410.42(a)", CFR + "ecfr_42_410.42/section-410.42.xml", "Medicare Part B does not pay for any item or service that is furnished to a hospital outpatient"),
+          ("The plan pays the provider directly for protected care, so with valid consent the papers must say who was paid", "45 CFR 149.120(c)(4)", CFR + "ecfr_45_149.120/section-149.120.xml", "Must pay a total plan or coverage payment directly to the nonparticipating provider"),
+          ("Billing statements of a 501(c)(3) hospital need a notice with a phone number and a website address", "26 CFR 1.501(r)-4(b)(5)(i)(D)(2)", CFR + "ecfr_26_1.501r-4/section-1.501r-4.xml", "Including a conspicuous written notice on billing statements that notifies and informs recipients about the availability of financial assistance")]
 # The wording for the 150-case set, where V09 and V10 use more drugs and tests than the pilot. Each answer file also lists
 # every CMS value it uses under "reference_values", and the validator looks each one up in the database again.
 WIDER = {
@@ -127,10 +137,10 @@ def sources_many(*rules):
 def verify():
     """[(name, "ok" | "FAIL" | "skipped", detail)]"""
     out = []
-    paths = sorted({os.path.join(BASE, path) for rows in RULES.values() for _, _, path, words in rows if words})
+    paths = sorted({os.path.join(BASE, path) for rows in [*RULES.values(), PAPERS] for _, _, path, words in rows if words})
     with ThreadPoolExecutor(4) as ex:
         cache = dict(zip(paths, ex.map(lambda p: plain(p) if os.path.exists(p) else None, paths)))
-    for pair, rows in RULES.items():
+    for pair, rows in [*RULES.items(), ("papers", PAPERS)]:
         for what, cite, path, words in rows:
             if not words:
                 continue

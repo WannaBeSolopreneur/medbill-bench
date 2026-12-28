@@ -9,6 +9,7 @@ lists every rule with its fields and source. A rule that meets something it was 
 """
 import re
 from datetime import date, timedelta
+from itertools import combinations
 
 from . import sources as S
 from . import reference as R
@@ -119,14 +120,17 @@ def missing_refund(f):
     return (left, "refund_due") if left > 0 else None
 
 
-def consent_timing(f):
-    if "consent_form.notice_received_by_patient" not in f:
-        return None
+def valid_consent(f):
+    """Did the patient get the surprise billing notice in time, and sign it? 45 CFR 149.420(c) and (e)."""
     surgery, got, signed = f["consent_form.date_and_time_of_surgery"], f["consent_form.notice_received_by_patient"], f["consent_form.signed_by_patient"]
     booked_ahead = surgery // 1440 - (f["consent_form.appointment_made_on"]) >= S.CONSENT_HOURS // 24
     if not booked_ahead:
         raise OutOfScope("booked within 72 hours, where a different notice rule applies")
-    if got <= signed < surgery and surgery - got >= S.CONSENT_HOURS * 60:
+    return got <= signed < surgery and surgery - got >= S.CONSENT_HOURS * 60
+
+
+def consent_timing(f):
+    if "consent_form.notice_received_by_patient" not in f or valid_consent(f):
         return None
     over = f["surgeon_bill.your_balance"] - f["insurer_eob.your_in_network_share"]
     return (over, "not_owed") if over > 0 else None
@@ -349,6 +353,12 @@ def anesthesia_units(st):
                    charge=right if st.table[d] == "items" else None)      # without a plan price, the charge itself was too high
 
 
+def one_visit(st, doc, x):
+    """A code that is one unit for a whole visit, on a hospital outpatient bill. A count of units in the record says how often
+    it was done, not that the patient left and came back, so it does not raise the limit."""
+    return st.is_facility(doc) and x.code in S.ONE_PER_EPISODE
+
+
 def unit_limit(st):
     """V20. Units above the Medicare limit for one day. The units above the limit come off, last line first."""
     for d in st.left:
@@ -357,6 +367,8 @@ def unit_limit(st):
         groups = {}
         for x in st.live(d):
             limit = R.mue(st.is_facility(d), x.code)
+            if limit and one_visit(st, d, x):
+                limit = (1, limit[1])
             if limit:
                 groups.setdefault((x.date, x.code, x.row if limit[1] == 1 else 0), (limit, []))[1].append(x)
         for (limit, mai), xs in groups.values():
@@ -365,7 +377,7 @@ def unit_limit(st):
                 continue
             if limit == 0:
                 raise OutOfScope("%s has a unit limit of 0, which means not payable rather than too many" % xs[0].code)
-            done, seen = documented_units(st, xs[0])
+            done, seen = (0, []) if one_visit(st, d, xs[0]) else documented_units(st, xs[0])
             if mai == 3 and done > limit:
                 continue        # indicator 3: units above the limit can be allowed when the record shows them
             if any(x.charge * xs[0].units != xs[0].charge * x.units or x.amount * xs[0].units != xs[0].amount * x.units for x in xs):
@@ -441,13 +453,7 @@ def markup(st):
 
 def linked_claims(st):
     """[(EOB document, bill document)] by account number."""
-    out = []
-    for e in st.having("patient_account"):
-        bills = [d for d in st.left if st.get(d + ".account") == st[e + ".patient_account"]]
-        if len(bills) != 1:
-            raise OutOfScope("%s names an account with %d bills" % (e, len(bills)))
-        out.append((e, bills[0]))
-    return out
+    return [(e, d) for e, d in st.statements() if e + ".patient_account" in st]
 
 
 def protected_emergency(st, e, d):
@@ -472,23 +478,76 @@ def eob_balance(st):
             st.cap("V16", d, st[e + ".your_share"], [d + ".your_balance", e + ".your_share"])
 
 
+def counted(st, e, d, asked):
+    """How much of `asked` on this bill counts toward the yearly limit, or None if nothing on it does.
+
+    In network, all of it. For protected care out of network, at most the in-network share on the plan's statement: the rest is
+    balance billing, not cost sharing. Protected is emergency care (45 CFR 149.110(b)(3)(v)) and care at an in-network facility
+    without valid consent (45 CFR 149.120(b), (c)(5)).
+    """
+    if st[e + ".network_status"] == "In network":
+        return asked
+    facility = st.get(e + ".place_of_care_network_status") == "In network"
+    if protected_emergency(st, e, d) or (facility and not ("consent_form.notice_received_by_patient" in st and valid_consent(st))):
+        return min(asked, st[e + ".your_in_network_share"])
+    return None
+
+
 def yearly_limit(st):
-    """V17. The patient's share is above what was left of the plan's yearly limit."""
-    for e, d in linked_claims(st):
-        used = e + ".counted_toward_the_yearly_limit_before_this_claim"
-        if used in st and (st[e + ".network_status"] == "In network" or protected_emergency(st, e, d)):
-            limit = "plan_summary.in_network_yearly_limit_on_your_costs"
-            st.cap("V17", d, max(0, st[limit] - st[used]), [d + ".your_balance", used, limit])
+    """V17. All claims together cost the patient more than what was left of the plan's yearly limit. One finding for the case.
+
+    The counter on a plan statement holds what came before that claim. So the claim of the first counter and every claim
+    processed after it share the room that was left, in the order of processing.
+    """
+    field, limit = ".counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
+    counters = st.having(field[1:])
+    if not counters or st.blocked("V17", "", 0, "not_owed"):
+        return
+    claims, day = st.statements(), lambda e: st[e + ".date_processed"]
+    first = min(counters, key=day)
+    if first not in [e for e, _ in claims]:
+        raise OutOfScope("%s prints a counter but names no bill" % first)
+    known_eobs = {e for e, _ in claims}
+    if any(e not in known_eobs and day(e) >= day(first) for e in st.having("date_processed")):
+        raise OutOfScope("a plan statement after the counter names no bill")
+    after, before, unclear = [], [], sum(st.left[d] for d in st.left if d not in [b for _, b in claims])
+    for e, d in claims:
+        share = counted(st, e, d, st.left[d])
+        if share is None:
+            continue
+        if e == first or day(e) > day(first):
+            after.append((day(e), e != first, e, d, share))
+        elif day(e) == day(first):
+            unclear += share
+        else:
+            before.append((share, counted(st, e, d, st.printed[d])))
+    room = max(0, st[limit] - st[first + field])
+    over = sum(x[-1] for x in after) - room
+    if unclear and over + unclear > 0:
+        raise OutOfScope("a bill without its own place in the order of claims could change what is left of the yearly limit")
+    if over <= 0:
+        return
+    if not st.skip and any(now < printed for now, printed in before):
+        raise OutOfScope("the counter may hold dollars of an earlier claim that are not owed")
+    cuts, facts = [], [first + field, limit]
+    for _, _, e, d, share in sorted(after):
+        cuts.append((d, share - min(share, room)))
+        room -= min(share, room)
+        facts += [d + ".your_balance"] + [e + c for c in (".your_share", ".your_in_network_share") if e + c in st]
+    st.pool("V17", cuts, "not_owed", facts)
 
 
 def charity_care(st):
-    """V24. A complete application in time, at a 501(r) hospital, and the bill is above what the policy allows."""
+    """V24. A complete application in time, and the bill is above what the hospital's own printed policy allows.
+
+    The policy is the hospital's promise to its patients, so its discount, its limit of amounts generally billed and its 240 days
+    apply at any hospital that prints them. At a 501(c)(3) hospital 26 CFR 1.501(r) requires the same."""
     for a in st.having("application_complete"):
         bills = [d for d in st.left if st.get(d + ".account") == st[a + ".account"]]
         if len(bills) != 1:
             raise OutOfScope("the application names an account with %d bills" % len(bills))
         d = bills[0]
-        if st[a + ".application_complete"] is not True or not covered_501r(st, d):
+        if st[a + ".application_complete"] is not True:
             continue
         if st[a + ".application_date"] - st[d + ".first_bill_date"] > S.APPLICATION_DAYS:
             continue
@@ -573,6 +632,8 @@ def settle(f):
 
     findings  [(Finding, other amounts that are also right)]. The other amounts are the effect of the problem alone, and
               its effect when every other problem is corrected first. They differ only when problems share dollars.
+              0 is among them only when the problem removes nothing once every other problem is corrected. A problem that is
+              not found alone is not worth 0.
     absorbed  [Finding] problems that are real alone, but whose dollars another finding already removed
     owed      (still to pay if a disputed amount is not taken off, still to pay if all of it is)
     """
@@ -582,10 +643,17 @@ def settle(f):
     for x in full.found:
         at = (x.rule, x.doc, x.row)
         last = everything - sum(y.mills for y in run(f, skip={at}).found)
-        other = {alone[at].mills if at in alone else 0, last} - {x.mills}
-        out.append((x, sorted(m for m in other if m > 0)))
+        other = {last} | ({alone[at].mills} if at in alone else set())
+        out.append((x, sorted(m for m in other - {x.mills} if m > 0 or m == last == 0)))
     hit = {(x.rule, x.doc, x.row) for x in full.found}
     return {"findings": out, "absorbed": [x for at, x in alone.items() if at not in hit], "owed": (run(f, disputes=False).owed(), full.owed())}
+
+
+def balances_without_lookups(f):
+    """Every total to pay, in mills, when any set of the problems that need a fee schedule is left uncorrected."""
+    look = sorted((x.rule, x.doc, x.row) for x in run(f).found if x.rule in S.NEEDS_FEE_SCHEDULE)
+    sets = [c for n in range(len(look) + 1) for c in combinations(look, n)]
+    return sorted({run(f, skip=c, disputes=d).owed() for c in sets for d in (False, True)})
 
 
 def findings(f):

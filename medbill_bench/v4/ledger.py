@@ -95,8 +95,26 @@ class Ledger(Facts):
     def blocked(self, rule, doc, row, kind):
         return (rule, doc, row) in self.skip or (kind == "can_dispute" and not self.disputes)
 
+    def statements(self):
+        """[(plan statement, bill)]. By account number, or by the fixed document names of the screening and the consent papers,
+        whose statement prints no account."""
+        out = []
+        for e in self.having("patient_account"):
+            bills = [d for d in self.left if self.get(d + ".account") == self[e + ".patient_account"]]
+            if len(bills) != 1:
+                raise OutOfScope("%s names an account with %d bills" % (e, len(bills)))
+            out.append((e, bills[0]))
+        if "insurer_eob.network_status" in self and "insurer_eob.patient_account" not in self:
+            out += [("insurer_eob", d) for d, sign in (("imaging_bill", "imaging_order.reason"), ("surgeon_bill", "consent_form.notice_received_by_patient")) if d in self.left and sign in self]
+        return out
+
+    def balance_billed(self, doc):
+        """An out-of-network bill that asks for its full charges less what the plan paid. Each dollar of charges is the patient's."""
+        return any(d == doc and self[e + ".network_status"] == "Out of network" for e, d in self.statements())
+
     def _need_line_shares(self, doc):
-        if self.table[doc] == "items" and any(self.get("%s.%s" % (doc, c)) for c in OTHER_CREDITS):
+        credits = [c for c in OTHER_CREDITS if self.get("%s.%s" % (doc, c))]
+        if self.table[doc] == "items" and credits and not (credits == ["plan_payment"] and self.balance_billed(doc)):
             raise OutOfScope("%s: a line is wrong, but the bill does not print the patient's share of each line" % doc)
 
     def line_to(self, rule, x, amount, facts, kind="not_owed", charge=None, units=None, price=None, at=None):
@@ -144,6 +162,16 @@ class Ledger(Facts):
         """A finding that changes no open balance: a refund of money already paid, or a rights problem."""
         if not self.blocked(rule, "", 0, kind):
             self.found.append(Finding(rule, "", 0, mills, kind, list(facts)))
+
+    def pool(self, rule, cuts, kind, facts=()):
+        """One finding that takes dollars off several bills. cuts: [(document, mills)]"""
+        if self.blocked(rule, "", 0, kind):
+            return
+        for doc, mills in cuts:
+            self.left[doc] -= mills
+            self[doc + ".your_balance"] -= mills
+        if sum(m for _, m in cuts) > 0:
+            self.note(rule, sum(m for _, m in cuts), kind, facts)
 
     # totals
     def owed(self):
