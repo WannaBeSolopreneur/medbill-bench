@@ -523,14 +523,6 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
 @media (max-width: 429px) { .full.v4 th, .full.v4 td { padding-left: 4px; } .full.v4 th:nth-child(5), .full.v4 td:nth-child(5) { padding-left: 12px; } }
 
 
-/* hero savings list */
-.saved { margin: 20px 0 4px; max-width: 380px; }
-.saved .s-label { margin: 0 0 10px; font-size: 14px; line-height: 1.4; color: #c9c4b8; }
-.saved .s-grp { margin: 10px 0 2px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #9a968c; }
-.saved dl { margin: 0; }
-.saved dl div { display: flex; justify-content: space-between; gap: 16px; padding: 4px 0; border-bottom: 1px solid rgba(245, 242, 234, .14); }
-.saved dt { font-size: 16px; }
-.saved dd { margin: 0; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .hero .jump { margin-top: 20px; }
 .full.v4 th .sm { display: none; }
 @media (max-width: 599px) {
@@ -542,4 +534,21 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
   .saved { max-width: 440px; }
   .saved .s-label { font-size: 16px; }
   .saved dt, .saved dd { font-size: 18px; }
+}
+
+/* money saved by each AI, printed on the receipt */
+.r-saved { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #777; }
+.r-sec { font-weight: 500; }
+.r-note { margin-top: 2px; color: #4a524e; font-size: 12px; line-height: 16px; text-transform: none; }
+.r-saved dl:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
+.r-saved dl + dl { margin-top: 6px; padding-top: 6px; }
+@media (max-width: 899px) {
+  .receipt .r-sub, .receipt .r-items, .receipt .r-sums { display: none; }
+}
+@media (min-width: 900px) {
+  .receipt { line-height: 24px; padding: 24px 28px 16px; }
+  .receipt dl { margin-top: 10px; padding-top: 10px; }
+  .r-saved { margin-top: 10px; padding-top: 10px; }
+  .r-note { font-size: 14px; line-height: 20px; }
+  .r-foot { margin-top: 10px; padding-top: 8px; }
 }

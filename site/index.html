@@ -104,22 +104,9 @@
         <h1>Which AI can fight your medical bills?</h1>
         <p class="find">Find out with <mark>FairBill Bench</mark></p>
         <p class="lead">150 synthetic cases</p>
-        <section class="saved" aria-label="Money each model saved across the 100 public cases, out of 59,849 dollars possible">
-          <p class="s-label">Money saved across the 100 public cases, out of $59,849 possible</p>
-          <p class="s-grp">Frontier models</p>
-          <dl>
-            <div><dt>Claude Opus 5.6</dt><dd>$58,652</dd></div>
-            <div><dt>GPT-6.3 Astra</dt><dd>$55,560</dd></div>
-            <div><dt>Gemini 4 Argon</dt><dd>$52,954</dd></div>
-          </dl>
-          <p class="s-grp">Open-weight, on-device candidate</p>
-          <dl>
-            <div><dt>Gemma 3 12B</dt><dd>$3,150</dd></div>
-          </dl>
-        </section>
         <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#benchmark">Test your own model</a></p>
       </div>
-      <figure class="receipt" aria-label="Synthetic hospital bill. The patient paid 325 dollars and the balance is 933 dollars.">
+      <figure class="receipt" aria-label="Synthetic hospital bill. The patient paid 325 dollars and the balance is 933 dollars. Below it, the money each AI saved across the 100 public cases, out of 59,849 dollars.">
         <p class="r-name">Glimmerbeck Regional Hospital</p>
         <p class="r-sub">Emergency department statement</p>
         <p class="r-sub">Date of care: 10/05/2026</p>
@@ -135,6 +122,18 @@
           <div class="r-keep"><dt>Patient payment</dt><dd>-325.00</dd></div>
         </dl>
         <dl class="r-bal"><div><dt>Your balance</dt><dd><mark>933.00</mark></dd></div></dl>
+        <div class="r-saved">
+          <p class="r-sec">Money saved by each AI</p>
+          <p class="r-note">Across the 100 public cases, not this bill<br>Out of $59,849 possible</p>
+          <dl>
+            <div><dt>Claude Opus 5.6</dt><dd>$58,652</dd></div>
+            <div><dt>GPT-6.3 Astra</dt><dd>$55,560</dd></div>
+            <div><dt>Gemini 4 Argon</dt><dd>$52,954</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Gemma 3 12B</dt><dd>$3,150</dd></div>
+          </dl>
+        </div>
         <p class="r-foot">Synthetic sample</p>
       </figure>
       <p class="cue" id="cue">Scroll to follow Avery, a different sample bill</p>
