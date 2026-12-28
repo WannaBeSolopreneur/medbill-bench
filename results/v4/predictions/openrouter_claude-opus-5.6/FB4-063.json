@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 45.9,
+ "questions": [
+  "I found nothing wrong. The two wound cleanings are normally not billed together for the same wound, but your visit record shows two different places: lower back (11042) and right heel (97597). That supports billing both, and the 59 added to the second code is there to show they were separate.",
+  "The math is right: 20% of $129.70 is $25.94, and 20% of $99.78 is $19.96, for a total of $45.90. The bill says your Part B deductible was already met.",
+  "The papers do not include your Medicare Summary Notice. Before paying, you may want to check that it shows the same two services, the same allowed amounts, the deductible as met, and $45.90 as the most you may be billed. If it shows a lower amount, call the clinic's billing office at 555-0164. I also could not check the allowed amounts against Medicare's own price list, including whether Medicare lowered the price of the second procedure because both were done on the same day.",
+  "The visit record lists the procedures and body sites but not how deep each wound cleaning went. This is not a sign of an error. If you remember only one wound being treated, ask the clinic for the full procedure note."
+ ],
+ "case_id": "FB4-063"
+}

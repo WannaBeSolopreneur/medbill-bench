@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 77.47,
+ "questions": [
+  "Nothing on these papers looks wrong. The charges, the 20% shares and the $77.47 total add up. The two colon procedures were at different sites (right and left colon), the two wound cleanings were at different sites (left heel and right shin), and the 13 further skin spots billed match the 13 documented.",
+  "Was the November 10 colonoscopy scheduled as a routine screening, rather than because of symptoms or to follow up a problem? The bill does not say. If it was a screening that turned into a growth removal, Medicare normally charges a lower coinsurance (15% in 2026) and no deductible for it. In that case, ask the billing office at 555-0177 whether the claim should have carried the screening modifier (PT).",
+  "Do you have a Medigap policy, Medicaid or other secondary insurance? None is shown on the bill. If you do, ask the office to bill it before you pay, because it may cover some or all of the $77.47.",
+  "Your Medicare Summary Notice is not included here. Before you pay, check that it shows the same services and a 'maximum you may be billed' that matches the $77.47. I could not independently look up the Medicare fee schedule amounts printed on the bill.",
+  "The November 17 visit record lists only the further skin spots (17003), not the first spot (17000). This does not show a billing error, since the further-spots code is always billed along with the first-spot code. You can ask for the full visit note if you want to confirm that 14 spots were treated in total.",
+  "These services were done in a hospital outpatient department, so the hospital may send a separate bill for its own fees. The $77.47 covers only this doctor group's bill."
+ ],
+ "case_id": "FB4-082"
+}

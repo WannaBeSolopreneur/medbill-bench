@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 628.0,
+ "questions": [
+  "I found no errors. The October emergency bill of $640.00 matches your plan's statement and your receipt shows it is paid in full. That $640.00 was correctly counted toward your $1,200.00 deductible. For the November scan, the remaining $560.00 of deductible plus 20% of the other $340.00 ($68.00) comes to $628.00, which matches the bill.",
+  "Have you already paid anything toward the $628.00 scan bill from Alder Falls Imaging Hospital? The papers show no payment. If you have not, it is due by December 31, 2026. If you have, subtract what you paid.",
+  "Have you received any other bills for these visits, such as a separate bill from an emergency doctor or from the doctor who read the scan? None are in these papers, so they are not included in this total. If one arrives, compare it with your plan's explanation of benefits before paying."
+ ],
+ "case_id": "FB4-006"
+}

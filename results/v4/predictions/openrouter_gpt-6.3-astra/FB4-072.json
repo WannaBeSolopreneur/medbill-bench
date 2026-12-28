@@ -1,0 +1,121 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon is billing you the full $1,734.00 even though federal surprise billing protections apply. Because your surgery was scheduled more than 72 hours in advance, you had to receive the notice at least 72 hours before surgery. You received it only 64 hours and 15 minutes beforehand. Your signature does not make this late notice valid. The surgeon cannot charge more than your in-network share of $134.25, even before applying your yearly spending limit.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    }
+   ],
+   "amount_usd": 1599.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group",
+   "next_step": "Call the surgeon's billing office at 555-0188 and dispute the bill in writing. Explain that the notice failed the federal No Surprises Act's 72-hour requirement. Request a corrected bill and ask them to suspend collection activity while the insurance corrections are made. If they refuse, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "Your insurer did not properly apply your 2026 in-network yearly out-of-pocket limit. You had already accumulated $7,487.00 toward your $8,250.00 limit, leaving just $763.00 for these claims together. The hospital's $1,192.75 share exceeds that remaining limit by $429.75. The surgeon's protected in-network share of $134.25 should also count toward the limit, bringing the total excess to $564.00. The new calendar year does not reset the limit for these November 2026 services.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 564.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan must reprocess both claims, and the hospital and surgeon must update their bills accordingly.",
+   "next_step": "Call your insurer at 555-0132 and request reprocessing of claims C1351277 and C5957700 under your 2026 out-of-pocket limit. Ask for corrected explanations of benefits showing a combined patient responsibility of no more than $763.00. Based on the processing dates, the hospital should receive $763.00 from you and the surgeon $0.00. Ask both billing offices to put your accounts on hold until corrected bills arrive. If the insurer refuses, file a formal appeal."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [],
+ "case_id": "FB4-072"
+}

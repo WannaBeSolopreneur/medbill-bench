@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan did not count the $640.00 you paid for your October out-of-network emergency room visit toward your $1,200.00 in-network deductible. Under federal law (the No Surprises Act), cost-sharing for emergency care at an out-of-network hospital must count toward your in-network deductible and yearly cost limit. Because $640.00 of your $1,200.00 deductible should have been met, only $560.00 of your November MRI ($900.00 allowed amount) should go to the deductible, plus 20% coinsurance on the remaining $340.00 ($68.00), making your true share for the MRI $628.00 instead of $900.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    }
+   ],
+   "amount_usd": 272.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clearwell Shared Health Plan (and Alder Falls Imaging Hospital once the claim is reprocessed)",
+   "next_step": "Call Clearwell Shared Health Plan at 555-0140 and ask them to credit the $640.00 from emergency claim 26-1005-3381 toward your in-network deductible and reprocess MRI claim 26-1110-0927. Also call Alder Falls Imaging Hospital billing at 555-0122 to place account AF-73550 on hold until the updated Explanation of Benefits arrives."
+  }
+ ],
+ "patient_should_owe": 628.0,
+ "questions": [],
+ "case_id": "FB4-013"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [],
+ "patient_should_owe": 10577.6,
+ "questions": [
+  "I found no proven errors. The three bills add up to $10,577.60: hospital $8,393.00, surgeon $1,258.00 and anesthesia $926.60. Your estimate was $10,577.00, so the difference is only 60 cents. The right to dispute a bill against an estimate generally applies when a provider bills at least $400 more than its estimate, and none of these comes close.",
+  "The anesthesia bill matches the record. 12:00 PM to 2:04 PM is 124 minutes, or 8.3 time units. Adding 3 base units and multiplying by $82.00 gives $926.60.",
+  "The hospital bill lists 2 blood draws for $540.00 (line 15). Two draws in one day can be legitimate, but Medicare's coding rules generally allow only one collection fee per visit for the same type of specimen. The papers do not show how many separate draws were done, so I did not count this as an error. You can call hospital billing at 555-0155 and ask them to confirm from your chart that there were two separate draws. If there was only one, ask for a corrected bill.",
+  "The papers show no payments. If you have already paid anything, including a deposit, subtract it from the total. Before paying, you can also ask each office about a self-pay discount, a payment plan or, at the hospital, financial assistance."
+ ],
+ "case_id": "FB4-051"
+}

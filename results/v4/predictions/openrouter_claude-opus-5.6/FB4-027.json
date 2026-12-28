@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 4091.25,
+ "questions": [
+  "I found no proven error. The $4,091.25 is the total of the three bills as they stand: surgeon $1,792.00, hospital $2,053.25 and anesthesia $246.00. The first two questions below could lower it, so ask them before paying the surgeon or anesthesia bill in full.",
+  "Where did the plan's $389.25 payment for the surgeon go? The insurer's December 7 explanation says the plan paid $389.25, but the surgeon's December 16 bill still asks for the full $1,792.00 and shows no payment. The papers do not say whether the money went to the surgeon or to you. Ask Ferngarth (555-0155) who was paid and when. If it was the surgeon, ask Ashgate (555-0134) to credit it, which would lower that bill to $1,402.75. If it was sent to you, the surgeon can still bill $1,792.00, and the $389.25 helps you pay it.",
+  "Did the anesthesia bill take you past your yearly limit? The plan had counted $1,863.00 before the hospital claim. Adding the hospital's $2,053.25 makes $3,916.25, which leaves only $83.75 before your $4,000.00 in-network limit. If the $246.00 anesthesia share was not already in the $1,863.00, you should owe only $83.75 of it, or $162.25 less. There is no insurer explanation for the anesthesia claim in your papers. Ask Ferngarth for it and for a list of what counted toward your limit.",
+  "Does the $129.75 on the insurer's explanation cap what the surgeon can bill? It does not appear to, because the form you signed looks valid on its face. You got it and signed it on November 8, more than 72 hours before the November 13 surgery. It names the surgeon's group, gives the $1,792.00 estimate and says in-network surgeons were available. By signing, you gave up the protection that would have limited you to $129.75. If the form's dates are wrong, or you were pressured or not given a copy, tell Ferngarth, because that could change the answer.",
+  "Do the other bills check out? Yes, apart from the yearly limit question. The hospital bill matches the insurer's explanation at $2,053.25, which is 25% of $8,213.00. The anesthesia record shows 2 hours, which matches the 8 time units billed. With 4 base units at $82.00 each, that comes to $984.00, and your 25% is $246.00.",
+  "Have you already paid anything on these bills? None of them shows a patient payment. If you have paid, subtract it from what you still owe."
+ ],
+ "case_id": "FB4-027"
+}

@@ -1,0 +1,69 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed for both a complete kidney ultrasound (CPT 76770, $300.00) and a partial/limited kidney ultrasound (CPT 76775, $393.00) on the same day. Under Medicare (CMS) coding rules, a limited ultrasound is included in a complete ultrasound of the same area and cannot be billed separately. Removing the $393.00 gross charge reduces the current discounted balance by $235.80 (at the 40% discount rate shown on the bill).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 393.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Tansyhurst Community Hospital billing department",
+   "next_step": "Call the hospital billing department at 555-0124 and ask them to remove CPT code 76775 ($393.00) because a complete ultrasound (CPT 76770) was already billed for the same date of care."
+  },
+  {
+   "what_is_wrong": "The hospital applied a 40% financial assistance discount ($1,049.20) instead of the 75% discount required by its financial assistance policy. For a household of 3 with an approved income of $73,510.00 (which falls between 250% and 300% of the federal poverty guideline), the hospital's policy table grants a 75% discount on gross charges. Applying the extra 35% discount to the valid gross charges of $2,230.00 reduces the amount owed by an additional $780.50 (or $918.05 if calculated on the original $2,623.00 total).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 780.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Tansyhurst Community Hospital billing and financial assistance department",
+   "next_step": "Contact the hospital billing office at 555-0124, point out that your approved income of $73,510 for a household of 3 qualifies for the 75% discount tier under their financial assistance policy, and request an updated statement showing a 75% discount on the corrected charges of $2,230.00."
+  }
+ ],
+ "patient_should_owe": 557.5,
+ "questions": [],
+ "case_id": "FB4-058"
+}

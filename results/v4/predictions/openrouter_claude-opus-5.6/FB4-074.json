@@ -1,0 +1,152 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Rowanbeck Medical Center is billing you for the part of its emergency charges that your plan did not allow (a \"balance bill\"). The hospital is out of network, but this was emergency care. Under the federal No Surprises Act, it can only collect your in-network share. Your plan set that share at $762.00, and you have already paid it. The remaining $2,726.00 is not yours to pay.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 2726.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center billing office (555-0121)",
+   "next_step": "Do not pay the $2,726.00. Write to the hospital, include the plan's explanation of benefits for claim C7917752, and ask for a corrected statement showing a $0.00 balance under the No Surprises Act. If it refuses or sends the bill to collections, tell your plan (555-0145) and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The doctor's reading of your chest X-ray (71046-26) was billed twice, once by the hospital for $21.00 and once by Hazelstead Radiology Group for $30.00. The report shows that Hazelstead Radiology Group did the reading, so the hospital's $21.00 line should come off. This $21.00 is already part of the $2,726.00 above, so it is not an extra saving.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 21.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center billing office (555-0121)",
+   "next_step": "In the same letter, ask the hospital to remove the 71046-26 line and send a corrected claim to your plan. Include the signed reading report."
+  },
+  {
+   "what_is_wrong": "Hazelstead Imaging Hospital did not take off the full plan discount for your MRI. It is in network, and the plan's allowed price is $700.00, so the reduction should be $777.00. The bill took off only $569.00, which leaves you charged $908.00, or $208.00 above the plan price.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 208.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelstead Imaging Hospital billing office (555-0135)",
+   "next_step": "Do not pay the $908.00. Send the hospital the explanation of benefits for claim C8243567 and ask it to correct the reduction to $777.00. Ask it to hold the account while your plan fixes the deductible problem listed next."
+  },
+  {
+   "what_is_wrong": "Your plan did not count the $762.00 from your emergency visit toward your deductible when it processed the MRI. Cost sharing for out-of-network emergency care must count toward your in-network deductible, but the MRI claim shows $0.00 met. With the $762.00 counted, $638.00 of the $1,400.00 deductible was left. Your MRI share should be $638.00 plus 25% of the remaining $62.00 ($15.50), which is $653.50 instead of $700.00. The plan should pay $46.50.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 46.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sparrowwick Mutual Health Plan (555-0145)",
+   "next_step": "Call the plan and ask it to credit the $762.00 from claim C7917752 to your 2026 in-network deductible and reprocess claim C8243567. If it will not, file a written internal appeal by the deadline in your plan's appeal instructions. Once you have the new explanation of benefits, send it to Hazelstead Imaging Hospital and pay the corrected share."
+  }
+ ],
+ "patient_should_owe": 683.5,
+ "questions": [
+  "The $683.50 is $653.50 for the MRI plus $30.00 for Hazelstead Radiology Group's chest X-ray reading, with $0.00 still owed to Rowanbeck Medical Center. Is that how your corrected statements come out?",
+  "There is no explanation of benefits for the $30.00 radiology bill. Did Hazelstead Radiology Group send it to your plan? Ask before you pay. I counted the full $30.00, but the plan's price could be lower, and any amount applied to your deductible could slightly change your MRI share.",
+  "The plan's $762.00 allowed amount covers all the hospital's emergency lines together, including the duplicate $21.00 reading. If the hospital corrects its claim, will the plan recalculate your share? If the share drops, you could be due a small refund, but these papers do not show how much.",
+  "The radiology bill uses place of service code 22 (hospital outpatient), although the X-ray was part of an emergency visit, which is normally code 23. Can the radiology group confirm the code so the plan processes it as emergency care?"
+ ],
+ "case_id": "FB4-074"
+}

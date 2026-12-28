@@ -1,0 +1,62 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved you for financial assistance, which limits the amount you can personally be billed to 28% of the gross charges (the Amounts Generally Billed limit under the hospital's policy and federal rules for tax-exempt hospitals). 28% of the $8,000.00 gross charges is $2,240.00, so your personal balance cannot exceed $2,240.00. However, the hospital applied a $0.00 financial assistance adjustment and billed you the full $2,600.00 insurance deductible and coinsurance, overcharging you by $360.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_letter",
+     "line": 11
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 360.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saint Brannoc Community Hospital billing department",
+   "next_step": "Contact Saint Brannoc Community Hospital billing at 555-0161, reference your November 18, 2026 financial assistance approval letter for account SB-448120, and ask them to apply the Section 4 Amounts Generally Billed cap (28% of $8,000.00 = $2,240.00) by adding a $360.00 financial assistance adjustment to reduce your balance to $2,240.00."
+  }
+ ],
+ "patient_should_owe": 2240.0,
+ "questions": [
+  "Does your financial assistance approval letter or the full policy include an additional sliding-scale discount (such as 50% or 100% off) on top of the Section 4 Amounts Generally Billed cap?"
+ ],
+ "case_id": "FB4-011"
+}

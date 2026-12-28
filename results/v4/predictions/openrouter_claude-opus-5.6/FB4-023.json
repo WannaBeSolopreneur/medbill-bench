@@ -1,0 +1,178 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your October 10 CT scan separately, but the same hospital admitted you as an inpatient the next day. Under Medicare's 3-day payment window, diagnostic tests done by the admitting hospital in the 3 days before admission belong on the inpatient claim. Your Part A deductible was already met and that stay shows $0.00 owed, so you should not pay a separate $71.29 share for the scan.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmoor Community Hospital billing office (555-0163)",
+   "next_step": "Do not pay the $71.29. Ask the hospital to cancel the outpatient claim for account TL-90243, move the CT scan onto the October 11 inpatient claim under the 3-day payment window, and send you a $0 statement. If it refuses, call 1-800-MEDICARE and appeal using the instructions on your Medicare notice. The appeal deadline is generally 120 days after you receive the notice."
+  },
+  {
+   "what_is_wrong": "The infusion clinic billed twice as much pembrolizumab as its record shows you received. The record lists one package, NDC 00006-3026-02, which is a carton with one 100 mg vial. It was all given and none was discarded. At 1 mg per unit, that is 100 units, but the clinic billed 200. Your share of the drug should be half of $2,490.12, or $1,245.06. With the $28.66 infusion charge, the correct balance on this bill is $1,273.72, not $2,518.78.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 1245.06,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Driftthwaite Infusion Clinic billing office (555-0177)",
+   "next_step": "Ask the clinic to compare the bill for account FN-26412 with its medicine record, send Medicare a corrected claim for 100 units, and send you a new bill. Hold payment of the disputed $1,245.06 until this is resolved. If the clinic says you received 200 mg, ask for the full administration record showing a second vial."
+  },
+  {
+   "what_is_wrong": "The November 11 office visit was billed separately even though it was a recovery check after your October 11 knee replacement by the same practice. Medicare's payment for this major surgery includes routine follow-up care for 90 days, and the visit was 31 days after surgery. Aftercare was not transferred to another practice.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 20.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing office (555-0165)",
+   "next_step": "Ask the practice to remove code 99213 from account HA-72130 because the visit is included in the 90-day surgery package, and to correct the Medicare claim."
+  },
+  {
+   "what_is_wrong": "Two wound cleaning charges were billed for the same place on your body in the same session on November 13. Medicare's bundling rules include the surface cleaning (97597) in the deeper cleaning (11042) in this situation. The bill used modifier 59, which says the services were separate, but the visit record shows both were on the lower back in session 1.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 21.63,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing office (555-0165)",
+   "next_step": "Ask the practice to remove the 97597-59 charge and correct the Medicare claim, since its own record shows one body site and one session."
+  },
+  {
+   "what_is_wrong": "The surgical group's bill lists the wrong place of care. It uses code 11, a doctor's office, but both visit records say you were seen in an on-campus hospital outpatient department, which is code 22. Medicare normally pays the doctor less for wound cleaning in a hospital setting, so your $28.30 share for code 11042 is probably too high. The papers do not show the correct hospital-setting rate, so I have not put a dollar amount on this error.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing office (555-0165)",
+   "next_step": "Ask the practice to correct the place of service to 22, resubmit the claim, and recalculate your share of 11042 at Medicare's facility rate. Wait for the corrected bill before paying the $28.30."
+  }
+ ],
+ "patient_should_owe": 1302.02,
+ "questions": [
+  "The $1,302.02 total is $1,273.72 to the infusion clinic plus $28.30 to the surgical group. Treat it as the most you should owe on these papers: the $28.30 will probably fall once the place of care is corrected. What is the 2026 Medicare facility rate for 11042 in locality 13102-00?",
+  "Was the lower back wound related to your knee surgery or hospital stay? I assumed it was unrelated. If it was a complication treated without a return to the operating room, the 11042 charge may also be included in the surgery package, and you may owe nothing to the surgical group.",
+  "There is no Medicare notice here for the November 11 and 13 surgical group visits. Has Medicare processed those claims? Compare that notice with the corrected bill before paying.",
+  "Because the November visits were in a hospital outpatient department, the hospital might send its own separate bill for them. None is included here, so it is not in the total.",
+  "Do you have Medigap, Medicaid, or other secondary coverage? The notices say you have none, but if you do, it may pay some or all of what remains."
+ ],
+ "case_id": "FB4-023"
+}

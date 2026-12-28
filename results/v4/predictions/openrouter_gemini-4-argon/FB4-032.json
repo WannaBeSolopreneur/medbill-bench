@@ -1,0 +1,112 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Mossbrae Surgery Group is balance billing you $4,367.00 for out-of-network surgery at an in-network facility (and also failed to credit the $1,611.00 insurance payment). Although you signed a surprise billing consent form, the appointment was made on October 17, 2026, so federal law required the notice to be provided at least 72 hours before your November 2, 2026 at 7:00 AM surgery. Because you only received the notice on October 30, 2026 at 5:15 PM (61 hours and 45 minutes before surgery), the waiver is invalid and you only owe your in-network cost-sharing of $179.00.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 4188.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossbrae Surgery Group",
+   "next_step": "Dispute the $4,367.00 bill with Mossbrae Surgery Group and Bramgarth Mutual Health Plan, stating that the No Surprises Act consent waiver is invalid because notice was given less than 72 hours before the scheduled procedure, and request an adjusted bill for the $179.00 in-network share."
+  },
+  {
+   "what_is_wrong": "Your hospital outpatient bill and EOB charge $915.20 in coinsurance, which pushes your in-network spending past your plan's $7,500.00 annual out-of-pocket limit. Since you had already accumulated $6,869.00 toward the $7,500.00 limit before this claim, the maximum you can owe on this claim is $631.00 ($7,500.00 minus $6,869.00).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 284.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramgarth Mutual Health Plan and Fernshaw Medical Center",
+   "next_step": "Contact Bramgarth Mutual Health Plan to reprocess claim C9985552 with the $7,500.00 annual out-of-pocket maximum applied, reducing your share on the Fernshaw Medical Center bill from $915.20 to $631.00."
+  },
+  {
+   "what_is_wrong": "Yarrowcombe Anesthesia Partners billed 9.3 anesthesia time units for a 93-minute procedure (7:00 AM to 8:33 AM). Under Medicare (CMS) coding rules, 1 time unit equals 15 minutes, so 93 minutes is 6.2 time units (93 / 15), not 9.3. With 5 base units plus 6.2 time units (11.2 total units) at $63.00 per unit, the allowed amount should be $705.60 and your 10% coinsurance share should be $70.56 instead of $90.09.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcombe Anesthesia Partners",
+   "next_step": "Ask Yarrowcombe Anesthesia Partners to correct the billed time units from 9.3 to 6.2 based on the 93-minute anesthesia record and submit a corrected claim so your 10% share is reduced to $70.56."
+  }
+ ],
+ "patient_should_owe": 880.56,
+ "questions": [
+  "Once the hospital claim (processed November 22, 2026) brings your in-network out-of-pocket spending up to the $7,500.00 annual limit, check with Bramgarth Mutual Health Plan whether the $70.56 anesthesia coinsurance and $179.00 surgeon in-network share from the same surgery date were already counted in the $6,869.00 prior accumulator or if they should also be waived to $0.00 under the annual out-of-pocket maximum."
+ ],
+ "case_id": "FB4-032"
+}

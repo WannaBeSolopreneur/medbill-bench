@@ -1,0 +1,34 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed two mutually exclusive urinalysis codes on the same day: CPT 81003 (automated urine test without microscope) and CPT 81001 (automated urine test with microscope). Under Medicare (CMS) National Correct Coding Initiative (NCCI) rules, an automated urinalysis with and without microscopy cannot both be billed separately for the same encounter.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 6.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplecroft Community Hospital billing department and Osierfold Employee Health Plan",
+   "next_step": "Contact Dapplecroft Community Hospital billing at 555-0181 and Osierfold Employee Health Plan at 555-0134 to request a coding review and removal of the duplicate/unbundled urinalysis charge under CMS NCCI edits, then ask for an updated EOB and statement."
+  }
+ ],
+ "patient_should_owe": 192.6,
+ "questions": [
+  "Depending on the medical record (whether microscopy was actually performed) and how the insurer applies the CMS NCCI edit, either CPT 81001 ($6.80 patient share) or CPT 81003 ($24.00 patient share, since 81003 is the NCCI Column 2 component code to 81001) should be removed, which would make the corrected balance either $192.60 or $175.40."
+ ],
+ "case_id": "FB4-087"
+}

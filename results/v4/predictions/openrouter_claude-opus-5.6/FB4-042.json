@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 82.85,
+ "questions": [
+  "I found no error that the papers prove. The charges add up to $991.00, each share is 20% of the Medicare allowed amount, and the shares add up to $82.85.",
+  "The November 24, 2026 visit was a recovery check after your August 25, 2026 gallbladder surgery. Medicare's surgery payment covers routine aftercare for 90 days after the operation. That period ended on November 23, 2026, so this visit was one day outside it and can be billed separately.",
+  "The 13 further skin spots billed on November 29, 2026 match the 13 units in the visit record. They are also within the code's limit of spots 2 to 14.",
+  "The joint needle procedure appears twice on December 3, 2026. The second line has modifier 76, which means a repeat procedure on the same day, so it is not a duplicate on its face. There is no visit record for that day in these papers. If you remember only one injection or drainage, call billing at 555-0162 and ask for the record before you pay. If there were two, ask which joints were treated and whether modifier 76 and the full allowed amount on the second line are correct, because Medicare often pays less for a second procedure on the same day.",
+  "Your Medicare Summary Notice is not in these papers. Before you pay the $82.85, check that the notice shows the same amount as your share. If you have Medigap or other secondary insurance, ask whether it was billed, because it may pay some or all of this amount."
+ ],
+ "case_id": "FB4-042"
+}

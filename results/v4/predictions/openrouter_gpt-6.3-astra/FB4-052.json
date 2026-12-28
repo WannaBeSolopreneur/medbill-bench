@@ -1,0 +1,97 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic billed Medicare for more medicine than you received. Each package of infliximab listed in your medication record contains 100 mg. Four packages supplied 400 mg, or 40 billing units, but the clinic billed for 50 units. Your share of the drug cost should be $238.85 instead of $298.56.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 59.71,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorreldale Infusion Clinic must correct its Medicare claim and your bill.",
+   "next_step": "Call 555-0169 and ask the clinic to correct J1745 from 50 units to 40 units. Provide a copy of the medication record. Request a corrected bill and Medicare Summary Notice. Your corrected clinic balance should be $264.68, including the infusion administration fee."
+  },
+  {
+   "what_is_wrong": "The surgical group billed all three services as though they took place in a doctor's office (place-of-service code 11). Both visit records say you were treated in an on-campus hospital outpatient department, which requires code 22. Medicare generally pays a lower professional fee in that setting, so your share may also be lower.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 15
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 19
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ottermere Medical and Surgical Group must correct the place-of-service codes and have Medicare recalculate the charges.",
+   "next_step": "Call 555-0184 and request corrected claims using place-of-service code 22 for all three services. Ask the practice to put the $57.22 balance on hold pending Medicare's recalculation. The exact savings cannot be determined from the supplied papers."
+  }
+ ],
+ "patient_should_owe": 321.9,
+ "questions": [
+  "What are Medicare's 2026 facility-setting allowed amounts for codes 99212, 11042 and 97597 in locality 03102-00? These are needed to calculate your exact corrected surgical bill. The $321.90 total is provisional and includes the full $57.22 surgical balance before this additional correction.",
+  "Can you obtain the Medicare Summary Notice for the surgical group's November 23 and November 27 claims to confirm how Medicare processed them?",
+  "Have you already paid either bill? If so, any confirmed overpayment should be refunded rather than simply removed from your balance."
+ ],
+ "case_id": "FB4-052"
+}

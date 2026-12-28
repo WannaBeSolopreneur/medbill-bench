@@ -1,0 +1,87 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 29, 2026 office visit (CPT 99213) was a routine recovery check after the September 25, 2026 cataract surgery (CPT 66984) by the same practice. Under Medicare Part B global surgery rules, CPT 66984 has a 90-day post-operative global period during which routine follow-up visits by the same practice are bundled into the surgery payment and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 5
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 18.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramrigg Medical Associates",
+   "next_step": "Ask Bramrigg Medical Associates to remove the separate charge for the November 29, 2026 post-operative visit (or rebill it as a no-charge global post-operative visit under CPT 99024) and waive the $18.90 coinsurance."
+  },
+  {
+   "what_is_wrong": "The bill uses Place of Service code 11 (office) for the claim, which applies Medicare's higher non-facility fee schedule rates, even though the visit records show both the November 29, 2026 and December 3, 2026 visits took place in an on-campus hospital outpatient department (which requires Place of Service code 22 and lower Medicare facility rates).",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 22.42,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Bramrigg Medical Associates",
+   "next_step": "Request that Bramrigg Medical Associates correct the Place of Service code from 11 to 22 (on-campus outpatient hospital) and resubmit the claim for CPT 17110 to Medicare so your 20% coinsurance is recalculated at the lower facility allowed amount."
+  }
+ ],
+ "patient_should_owe": 22.42,
+ "questions": [
+  "What is the exact 2026 Medicare Part B facility allowed amount for CPT 17110 in locality 06202-00 so the $22.42 coinsurance can be reduced to the lower facility rate (POS 22)?"
+ ],
+ "case_id": "FB4-070"
+}

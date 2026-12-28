@@ -1,0 +1,74 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's bill asks for the full $2,935.00 and does not subtract the $774.40 your health plan shows it paid on this claim. The bill is dated November 21, 2026, after the plan processed the claim on November 12. The consent form you signed appears to let the surgeon bill you above your in-network share, but not collect the part the plan already paid. The surgeon balance should be $2,160.60.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 5
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 774.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dappledale Surgery Group billing office",
+   "next_step": "Call Dappledale Surgery Group at 555-0117 about account GK-41083. Give them claim number C8590939, ask them to post the plan's $774.40 payment, and ask for a corrected bill showing $2,160.60. Do not pay the $2,935.00 balance."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill takes you over your plan's in-network yearly limit of $5,750.00. You had $4,272.00 counted before the hospital claim. The hospital share of $1,428.60 brings that to $5,700.60, leaving only $49.40 before the limit. The in-network anesthesia bill asks for $199.92, which is $150.52 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 150.52,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Glimmerdale Shared Health Plan must apply the yearly limit, and Driftwick Anesthesia Partners must then correct its bill",
+   "next_step": "Call the plan at 555-0199 and ask it to apply the $5,750.00 yearly limit to the anesthesia claim and pay the extra $150.52. Then ask Driftwick Anesthesia Partners at 555-0143 (account FN-80370) for a corrected bill of $49.40."
+  }
+ ],
+ "patient_should_owe": 3638.6,
+ "questions": [
+  "Did the plan send the $774.40 to the surgeon or to you? The papers do not say. If it was sent to you, you would need to pass it on to the surgeon.",
+  "Did you sign the surgeon's consent form freely, and was everything on it true, including that in-network surgeons were available? On paper it looks valid: you got the notice and signed more than 72 hours before surgery. If it was not valid, you would generally owe the surgeon no more than your in-network share, and your yearly limit could lower that further.",
+  "Does the plan count any of the surgeon's bill toward your in-network yearly limit? I assumed it does not, because you signed away the balance billing protections for that care. The plan's paper does show an in-network share of $193.60, so ask the plan to confirm.",
+  "There is no explanation of benefits here for the anesthesia claim. Ask the plan for it, and for your current yearly limit total, since other claims after November 8 could change what you owe."
+ ],
+ "case_id": "FB4-030"
+}

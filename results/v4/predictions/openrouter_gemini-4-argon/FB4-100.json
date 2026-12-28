@@ -1,0 +1,79 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 27, 2026 office visit (code 99213) was a routine recovery check 88 days after your August 31, 2026 cataract surgery (code 66984). Under Medicare rules, routine post-operative care within the 90-day global surgery period by the same practice is included in the surgery payment and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 17.87,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic billing department",
+   "next_step": "Ask the clinic to remove the charge for code 99213 ($17.87 coinsurance) and rebill it as a no-charge post-operative visit (code 99024)."
+  },
+  {
+   "what_is_wrong": "The bill lists Place of Service code 11 (doctor's office), which uses higher Medicare non-facility allowed amounts, but all five visit records state that care was provided in an on-campus hospital outpatient department (Place of Service code 22), where lower Medicare facility fee schedule rates apply.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    },
+    {
+     "document": "visit_record_3",
+     "line": 6
+    },
+    {
+     "document": "visit_record_4",
+     "line": 6
+    },
+    {
+     "document": "visit_record_5",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic billing department",
+   "next_step": "Request that the clinic correct the Place of Service code from 11 to 22 and resubmit the claim to Medicare so your 20% coinsurance is recalculated using the lower facility allowed amounts."
+  }
+ ],
+ "patient_should_owe": 294.6,
+ "questions": [
+  "What are the exact 2026 Medicare Part B facility allowed amounts for payment locality 10312-35 once the Place of Service code is corrected from 11 (office) to 22 (on-campus hospital outpatient department), and is the multiple-endoscopy reduction already reflected in the allowed amount for code 43239?"
+ ],
+ "case_id": "FB4-100"
+}

@@ -1,0 +1,94 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You appear to qualify for free care at the hospital, but the bill you have still shows the full balance. Your household of 6 has income of $127,224. The 2026 federal poverty guideline for 6 people in the 48 states or DC is $44,360, so you are at about 287% of it. The hospital's policy gives a 100% discount up to 300% ($133,080). Your application is marked complete and was dated 22 days after the first bill, well inside the 240-day limit. The bill is dated before your application, so the discount may simply not have been applied yet. The amount here is the $2,645.00 bill minus the $22.00 duplicate charge listed separately.",
+   "evidence": [
+    {
+     "document": "aid_policy",
+     "line": 8
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 2623.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital's billing or financial assistance office",
+   "next_step": "Call 555-0108 about account SC-46872. Ask for a written decision on your November 17, 2026 application, the 100% discount, and a corrected bill showing $0. Ask them to pause any collection activity until they decide. Do not pay the hospital balance while you wait."
+  },
+  {
+   "what_is_wrong": "The doctor's reading of your knee X-ray (73562-26) was billed twice for the same day: once by the hospital and once by Fernhurst Radiology Group. The report shows Fernhurst did the reading, so the hospital should not charge for it. The hospital's separate $326.00 charge for taking the pictures is not a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 22.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital's billing office",
+   "next_step": "Ask the hospital to remove the $22.00 charge for 73562-26 because Fernhurst Radiology Group did the reading and billed for it. Do this even if the hospital discount brings your balance to $0, so that the record is correct."
+  }
+ ],
+ "patient_should_owe": 22.0,
+ "questions": [
+  "Does the hospital's financial assistance also cover Fernhurst Radiology Group? The policy pages here do not say. I counted Fernhurst's $22.00 as owed. Before paying, ask the hospital for its list of covered providers, and ask Fernhurst at 555-0197 whether it honors the hospital's aid or has its own discount.",
+  "Has the hospital made a decision on your application? There is no approval or denial letter in these papers. The $22.00 total assumes the hospital applies its policy to the income and household size you listed.",
+  "Was the heart damage blood test (84484) really done 4 times? The hospital billed 4 units for $944.00. Repeat tests can be normal in an emergency visit, but there are no lab records here to confirm the number. You can ask for an itemized record with the time of each test. This would not change what you owe if the 100% discount is applied.",
+  "Fernhurst's bill uses place of service code 22 (hospital outpatient department), while the hospital billed an emergency visit, which normally uses code 23. You could ask Fernhurst to check this. I do not see a dollar effect from it on these papers."
+ ],
+ "case_id": "FB4-097"
+}

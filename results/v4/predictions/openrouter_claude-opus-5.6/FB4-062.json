@@ -1,0 +1,134 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine screening mammogram was charged to your deductible, but it should have cost you $0. You were 51, had no symptoms, were at average risk, and used an in-network center. Your last screening was more than two years earlier. Your plan is not grandfathered, so federal preventive care rules require it to cover this screening with no deductible or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must reprocess the claim. Lindenbeck Breast Imaging Center must then clear the balance.",
+   "next_step": "Do not pay the $301.00. Call the plan at 555-0186 about claim C7177482 and ask for it to be reprocessed as preventive screening at no cost to you. If the plan refuses, file a written appeal and include the imaging order. Ask the imaging center (555-0137) to put the account on hold in the meantime."
+  },
+  {
+   "what_is_wrong": "The doctor's reading of your head CT was billed twice, once by the hospital and once by Lindenbeck Radiology Group. The report shows the radiology group did the reading, so the hospital should not charge for it. The hospital's separate charge for the CT scan itself is not a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital must remove the line and send a corrected claim to the plan.",
+   "next_step": "Call hospital billing at 555-0182 about account NE-47565. Ask them to remove the 70450-26 line, send the plan a corrected claim, and send you a new bill."
+  },
+  {
+   "what_is_wrong": "You are being charged more than your plan's yearly limit on your costs. The plan had already counted $6,940.00 toward your $7,000.00 limit before the hospital claim, so only $60.00 was left. The hospital claim alone was given a share of $127.10, which is $67.10 too much. After the duplicate reading is removed, the hospital and radiology shares total $127.10, so the amount over the limit is still $67.10. This does not count the duplicate's $9.30 again.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 67.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must apply the yearly limit and reprocess the claims. The hospital and radiology group must then correct their balances.",
+   "next_step": "Call the plan at 555-0186 about claim C3075502. Ask them to apply the $7,000.00 limit to the hospital claim and the radiology bill, and to tell you in writing who should receive the remaining $60.00. Ask both billing offices to hold your accounts until then, and do not pay more than $60.00 in total."
+  }
+ ],
+ "patient_should_owe": 60.0,
+ "questions": [
+  "Does the $6,940.00 already counted toward your yearly limit include the $301.00 mammogram charge? The papers do not say. If it does, correcting the mammogram to $0 could lower the count to $6,639.00. You could then owe the full $127.10 for the hospital and radiology bills after the duplicate is removed, instead of $60.00. Ask the plan for a list of what was counted.",
+  "There is no explanation of benefits for the Lindenbeck Radiology Group bill of $9.30. Ask the plan whether it received that claim, whether the group is in network, and when it was processed. The $60.00 total assumes this bill counts as in-network care under your yearly limit.",
+  "The radiology bill uses place of service code 22 (hospital outpatient), but the hospital billed an emergency visit that day, which normally uses code 23. This does not change the amounts shown, but you can ask the radiology group whether the code is right."
+ ],
+ "case_id": "FB4-062"
+}

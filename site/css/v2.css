@@ -453,3 +453,13 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
 .copied { min-height: 0; }
 .repo { margin-top: 16px; }
 .repo a { color: var(--ink); text-underline-offset: 4px; }
+
+/* version 4 leaderboard, with the version 3 chart folded below it */
+.full.v4 { margin-top: 32px; }
+.full.v4 .pct { color: var(--muted); margin-left: 6px; }
+.older { margin-top: 40px; border-top: 1px solid var(--rule); padding-top: 16px; }
+.older > summary { width: fit-content; cursor: pointer; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.older[open] > summary { margin-bottom: 24px; }
+.older h3 { font-size: 20px; line-height: 28px; margin-bottom: 8px; }
+.finding a { color: var(--ink); text-underline-offset: 4px; }
+.full.v4 .pct { display: block; margin-left: 0; }

@@ -1,0 +1,69 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported both of your emergency visit bills to credit reporting agencies too early. As a nonprofit, tax-exempt hospital, it must wait at least 120 days after the first billing statement before taking this kind of collection action. When it combines multiple visits for collection, the waiting period runs from the first bill for the most recent visit. That bill was dated November 20, 2026. The hospital reported both accounts on February 22, 2027, only 94 days later. This violates the federal collection rules for tax-exempt hospitals under IRS Section 501(r)(6). The premature reporting does not cancel the underlying medical bills.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Wexcombe Regional Hospital's billing and collections department.",
+   "next_step": "Call 555-0171 and send a written request demanding that the hospital withdraw the premature credit reports for both accounts, WR-30551 and WR-31874, and confirm the withdrawal in writing. Cite the 120-day waiting period under IRS Section 501(r)(6) and Treasury Regulation 1.501(r)-6. Check your credit reports and dispute any resulting entries. Also request a financial assistance application immediately, submit it for both visits, and ask the hospital to suspend further collection action while it reviews your application. If the hospital refuses to correct the early reporting, you can file a complaint with the IRS using Form 13909."
+  }
+ ],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "What are your household income and household size? You may qualify for free or discounted care under the hospital's financial assistance policy, which could reduce your $1,820 balance substantially or even eliminate it.",
+  "What are the hospital's financial assistance eligibility requirements and discount amounts? The policy was not included in these papers, so no reduction can be calculated yet.",
+  "Have either of these accounts appeared on your credit reports? The hospital confirms that it reported them, but the papers do not establish whether the credit agencies actually displayed them.",
+  "Can you submit a financial assistance application now? You are still within the federal minimum 240-day application period for both visits. Based on the first billing dates, those periods run through June 12, 2027, and July 18, 2027, respectively. Apply as soon as possible rather than waiting for those deadlines."
+ ],
+ "case_id": "FB4-008"
+}

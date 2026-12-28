@@ -1,0 +1,137 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged $26 separately for the doctor's reading of the chest X-ray on its hospital outpatient bill. Under the Medicare billing rules the hospital says it uses, the doctor's professional reading should not be billed this way on the hospital outpatient claim.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 26.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindlecroft Community Hospital billing department",
+   "next_step": "Ask the hospital to remove the $26 charge for code 71046-26 from account HP-64154 and send a corrected itemized statement with a balance of $4,887.00."
+  },
+  {
+   "what_is_wrong": "The hospital reported both accounts to credit reporting agencies too early. As a tax-exempt hospital, it must follow federal financial assistance collection rules. When it combines bills for multiple visits into one collection action, the minimum 120-day waiting period runs from the first bill for the most recent visit. That bill was dated November 22, 2026. The hospital reported both accounts on February 18, 2027, only 88 days later. The early reporting affects the entire $5,529 reported balance but does not cancel the underlying medical debt.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Brindlecroft Community Hospital billing and collections department",
+   "next_step": "Immediately request in writing that the hospital withdraw the credit reporting for both accounts and confirm the withdrawal in writing. Cite the combined-account waiting-period rule in Treasury Regulation 1.501(r)-6(c). Dispute any resulting entries with the credit reporting agencies and attach copies of the bills, collection notice and reporting confirmation."
+  },
+  {
+   "what_is_wrong": "The hospital's billing statements do not contain the complete financial assistance notices required of tax-exempt hospitals. The October statement mentions assistance but does not provide the required direct website address and designated assistance contact information. The November statement has no financial assistance notice at all. These omissions do not automatically erase the bills.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 2
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 2
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Brindlecroft Community Hospital financial assistance and billing departments",
+   "next_step": "Request the full financial assistance policy, application, eligibility guidelines and corrected statements. Apply for assistance for both visits now, before paying. Both accounts are still within the federal minimum 240-day application period. Ask the hospital to suspend extraordinary collection actions while it reviews your application."
+  }
+ ],
+ "patient_should_owe": 5530.0,
+ "questions": [
+  "What are your household income and household size? You may qualify for free or discounted hospital care, which could reduce the $5,530.00 total substantially. No financial assistance determination is included in these papers.",
+  "Did the hospital make a reasonable effort to tell you orally about financial assistance before reporting the accounts? The papers do not establish whether it completed this additional federal requirement."
+ ],
+ "case_id": "FB4-076"
+}

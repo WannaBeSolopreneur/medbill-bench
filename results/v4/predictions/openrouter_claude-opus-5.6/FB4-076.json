@@ -1,0 +1,81 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged twice for the doctor's reading of your chest X-ray. Line 15 bills the full chest X-ray code (71046, $359.00) with nothing to show it is only part of the test. Line 14 bills the reading alone (71046-26, $26.00) for the same test, on the same day, from the same biller. The full code already includes the reading. The \"-26\" reading-only charge also does not belong on a hospital outpatient claim under the Medicare coding rules this bill says it follows.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 26.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindlecroft Community Hospital billing office (555-0176)",
+   "next_step": "Before paying account HP-64154, ask the hospital in writing to remove the $26.00 line for 71046-26 and send a corrected bill showing $4,887.00."
+  },
+  {
+   "what_is_wrong": "The hospital reported you to the credit agencies too early. A tax-exempt hospital must wait at least 120 days after the first bill before credit reporting. When it groups several visits together, the 120 days run from the first bill for the most recent visit. That bill was dated November 22, 2026, so the earliest allowed date was March 22, 2027. The hospital reported both accounts together on February 18, 2027, only 88 days after that bill. The 30-day warning notice does not remove the 120-day wait.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Brindlecroft Community Hospital, which must ask the credit agencies to remove the report",
+   "next_step": "Write to the hospital, citing the federal rule for tax-exempt hospitals (26 CFR 1.501(r)-6), and ask it to withdraw the February 18, 2027 report on both accounts and confirm this in writing. Also dispute the entries with each credit agency, enclosing copies of the second bill and the credit reporting letter. This does not cancel the bills themselves."
+  }
+ ],
+ "patient_should_owe": 5530.0,
+ "questions": [
+  "Could you qualify for financial assistance? No application is on file, and you can still apply. The hospital must accept applications for at least 240 days after the first bill for each visit: until about June 14, 2027 for HP-64154 and July 20, 2027 for LA-61906. Ask for the policy and application before you pay, because approval could lower the $5,530.00. A complete application also requires the hospital to pause collection while it decides.",
+  "Does the hospital have a self-pay discount? The papers do not show one, so I did not subtract anything.",
+  "The October 1 emergency visit (99283) has no modifier 25, which coding rules usually expect when a visit is billed with procedures such as stitches and a splint. The papers do not show whether the visit was separate work, so ask the hospital to check. I did not count this as an error."
+ ],
+ "case_id": "FB4-076"
+}

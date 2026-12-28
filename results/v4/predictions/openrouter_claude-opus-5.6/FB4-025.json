@@ -1,0 +1,119 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You appear to qualify for a 100% discount on the hospital bill, but the bill still asks for the full $3,827.00. Your household of 2 has income of $57,648.00. The 2026 federal poverty guideline for 2 people in the 48 states or DC is $21,640, so 300% is $64,920. Your income is about 266% of the guideline, under the policy's limit. Your application was complete, had income proof attached, and was filed 29 days after the first bill, well within the 240 days allowed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 3827.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing / financial assistance office",
+   "next_step": "Call 555-0135 about account EF-54127. Ask for a written decision on your December 15, 2026 application, the 100% discount, and a corrected statement showing $0. Ask them to pause any collection activity until this is done. Do not pay the hospital bill while you wait. This amount covers the whole hospital bill, so it already includes the two billing errors listed below."
+  },
+  {
+   "what_is_wrong": "The hospital charged $34.00 for the doctor's reading of your knee pictures, but Glimmerhurst Radiology Group did that reading and billed you for it separately. The same reading should not be billed twice, and the group that signed the report is the one that can charge for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 34.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing office",
+   "next_step": "Ask the hospital to remove the 73562-26 line, because Glimmerhurst Radiology Group did the reading. Ask for this even if the discount brings the bill to $0, so the record is right."
+  },
+  {
+   "what_is_wrong": "The hospital listed the same knee picture set (code 73562) twice on the same day for $267.00 each. Nothing on the bill marks the second one as a repeat test or the other knee, and your papers show only one reading and one report. The second charge appears to be a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    }
+   ],
+   "amount_usd": 267.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing office",
+   "next_step": "Ask the hospital to remove the second 73562 charge, or to show you the order and record proving that a second set was taken."
+  }
+ ],
+ "patient_should_owe": 38.0,
+ "questions": [
+  "Has the hospital sent you any decision on your December 15, 2026 application? None is in these papers. The $38.00 total assumes the hospital applies its policy as written.",
+  "Were pictures taken of both knees, or was the set repeated? If so, the second $267.00 charge could be valid, but the 100% discount would still bring the hospital bill to $0.",
+  "Does the hospital's financial assistance also cover Glimmerhurst Radiology Group? The policy pages here do not say. I counted the group's $38.00 as owed, but before paying, ask the hospital, and ask the group at 555-0128 whether it has its own discount.",
+  "Have you already paid anything on either bill? The papers show no payments. If you paid the hospital, ask for a refund."
+ ],
+ "case_id": "FB4-025"
+}

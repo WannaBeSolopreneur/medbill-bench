@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "I found no billing error. The charges add up to $3,176.00, no service is listed twice, and the 4 heart damage blood tests billed match the 4 in the visit record. $3,176.00 is what you owe on these papers today, but financial help could lower it.",
+  "Would you qualify for financial assistance? The papers do not show your income, household size, or whether you have applied. The bill says help is available (hospital_bill, lines 18-19). Before paying, call billing at 555-0157 or go to a registration desk. Ask for the policy and application, and ask to be screened for assistance and for Illinois' uninsured patient discount.",
+  "What is the hospital's application deadline? Illinois law may let a hospital require the uninsured discount application within 90 days of care, which would be about February 1, 2027, so try to apply before then. If this is a nonprofit hospital, federal rules generally allow assistance applications for 240 days after the first bill, which would be about July 15, 2027. The papers do not say whether it is nonprofit. Ask the hospital to confirm its dates in writing and to hold the account out of collections while it reviews your application.",
+  "Could you qualify for Illinois Medicaid? It can sometimes cover care from up to three months before the month you apply. If your income is limited, apply this month and ask for backdated coverage to include November 3, 2026.",
+  "Did you receive all the other services on the bill? The visit record you sent lists only the heart damage blood test, so I could not check the emergency visit level, the two X-rays, the blood cell count, or the blood sugar test. This does not mean they are wrong. If any look unfamiliar, ask for your full medical record.",
+  "Have you already paid anything, or received separate bills from doctors for this visit? These papers show no payments and only the hospital's charges."
+ ],
+ "case_id": "FB4-092"
+}

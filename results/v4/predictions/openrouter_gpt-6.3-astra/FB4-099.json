@@ -1,0 +1,69 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged for two blood draws under code 36415 on the same day. Under the Medicare coding rules the hospital says it uses, only one unit is billable per day. The extra unit costs $270.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 270.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rushfold Memorial Hospital billing department",
+   "next_step": "Call 555-0155 and ask billing to correct code 36415 from two units to one under the Medicare daily unit limit. Request a corrected statement showing a balance of $8,123.00."
+  },
+  {
+   "what_is_wrong": "The anesthesia provider billed 11 time units, equivalent to 165 minutes, but the anesthesia record shows only 124 minutes. Under Medicare's 15-minute time-unit rules, that is 8.3 time units rounded to the nearest tenth. Adding the three base units and multiplying by $82 gives a correct charge of $926.60, not $1,148.00.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners billing department",
+   "next_step": "Call 555-0106 and request a correction based on the documented anesthesia start and end times. Ask for a revised bill showing 8.3 time units, three base units and a balance of $926.60."
+  }
+ ],
+ "patient_should_owe": 10307.6,
+ "questions": [],
+ "case_id": "FB4-099"
+}

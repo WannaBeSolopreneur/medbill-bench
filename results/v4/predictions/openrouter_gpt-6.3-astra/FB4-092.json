@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 3176.0,
+ "questions": [
+  "Do you qualify for the hospital's financial assistance or an Illinois uninsured-patient discount? Your income, household size and residency information would help determine this. Ask the hospital for its financial assistance policy and application before paying the full $3,176.00.",
+  "The hospital billed four heart damage blood tests, and the visit record confirms four were documented. Were all four medically necessary, and do they comply with the hospital's stated Medicare coding rules? Ask billing to review the four charges and provide the test times and results."
+ ],
+ "case_id": "FB4-092"
+}

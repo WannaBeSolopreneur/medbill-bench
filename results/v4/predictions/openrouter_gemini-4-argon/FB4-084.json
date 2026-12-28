@@ -1,0 +1,84 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill charges for 13.4 time units, but the anesthesia record shows anesthesia lasted from 1:10 PM to 3:34 PM (144 minutes). Under Medicare (CMS) coding rules (15 minutes per unit), 144 minutes equals 9.6 time units. Adding 5 base units gives 14.6 total units at $71.00 per unit, which is $1,036.60 instead of $1,306.40 (an overcharge of 3.8 units or $269.80).",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 269.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ottergate Anesthesia Partners",
+   "next_step": "Ask Ottergate Anesthesia Partners to correct the billed time units from 13.4 to 9.6 based on the 144-minute duration in the anesthesia record, reducing the bill by $269.80 to $1,036.60."
+  },
+  {
+   "what_is_wrong": "The hospital bill charges for 4 units of CPT 84484 (troponin heart damage blood test) on the same date of service. Under the Medicare (CMS) coding rules listed on the statement, the Medically Unlikely Edit (MUE) limit for CPT 84484 is 3 units per day, so 1 unit ($129.00) is overbilled.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 129.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffronwick Regional Hospital",
+   "next_step": "Request an itemized coding review from Saffronwick Regional Hospital to remove 1 unit ($129.00) of CPT 84484 that exceeds the CMS daily limit of 3 units."
+  },
+  {
+   "what_is_wrong": "Saffronwick Regional Hospital's bill ($30,296.00, or $30,167.00 after removing the $129.00 CPT 84484 overcharge) exceeds its Good Faith Estimate of $29,346.00 by more than $400 ($950.00 gross difference, or $821.00 net difference). Under the No Surprises Act, a self-pay patient can dispute a provider's bill when it exceeds that provider's Good Faith Estimate by at least $400.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 821.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Saffronwick Regional Hospital (or the federal Patient-Provider Dispute Resolution entity)",
+   "next_step": "Negotiate with Saffronwick Regional Hospital to honor its $29,346.00 Good Faith Estimate, or initiate the federal Patient-Provider Dispute Resolution (PPDR) process within 120 calendar days of the first bill date (December 6, 2026)."
+  }
+ ],
+ "patient_should_owe": 33737.6,
+ "questions": [
+  "Were the laboratory tests on the hospital bill (lines 11-17, totaling $1,607.00, including cardiac troponin and urine culture) medically necessary due to an unexpected complication on the day of surgery, and if disputed through the Good Faith Estimate dispute process, will the hospital bill be reduced by an additional $821.00 down to the $29,346.00 estimate (bringing the total owed across all bills to $32,916.60)?"
+ ],
+ "case_id": "FB4-084"
+}

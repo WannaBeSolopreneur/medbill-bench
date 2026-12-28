@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You are owed a $175.00 refund from the hospital. You initially paid $480.00 based on the first explanation of benefits, but your insurer later issued a corrected explanation of benefits lowering your share to $305.00 and paying the hospital an additional $175.00. The hospital received this extra $175.00 payment on November 24, 2026, creating a credit balance, but recorded 'Refund to patient, none issued' instead of returning your overpayment.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 175.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Copperfield Day Surgery Hospital billing department",
+   "next_step": "Call Copperfield Day Surgery Hospital billing at 555-0191, reference account CD-71926 and corrected claim MT-88120-2, and request a $175.00 refund back to your credit card."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-018"
+}

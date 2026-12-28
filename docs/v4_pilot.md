@@ -4,7 +4,7 @@ The pilot is the first 20 cases of v4, FB4-001 to FB4-020. They are unchanged in
 
 v4 asks one question: can a model read a patient's papers and tell a real billing problem from a bill that only looks odd? It has 20 cases in 10 twin pairs. Twins are the same patient with the same papers. One has a problem, and in the other a single fact is different and nothing is wrong.
 
-All hospitals, clinics, plans and patients are fictional. **No AI model has been run on v4 yet.**
+All hospitals, clinics, plans and patients are fictional. **Three frontier models have been run on the 100 public cases. Scores are in [`results/v4/v4_leaderboard.md`](../results/v4/v4_leaderboard.md).**
 
 ## The cases
 

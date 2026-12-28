@@ -1,0 +1,37 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged for 2 blood draws on the day of your operation ($508.00, or $254.00 each). The bill says it follows Medicare (CMS) coding rules. Those rules allow only one blood draw fee per patient visit, even if several tubes are taken or several blood tests are run. Both blood tests on the bill are from the same day, and nothing in your papers shows a second, separate visit. The extra $254.00 should come off.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 254.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Copperham General Hospital billing office",
+   "next_step": "Call 555-0139 about account TD-16731, then follow up in writing. Ask the hospital to change code 36415 from 2 units to 1 and send a corrected bill for $23,656.00. Ask it to put the account on hold, with no collections, while it reviews this. If it refuses, ask for the records showing two separate visits with a blood draw that day."
+  }
+ ],
+ "patient_should_owe": 28083.0,
+ "questions": [
+  "Did you have two truly separate hospital visits on October 26, 2026, with blood drawn at each? If so, the second blood draw charge might be valid, and the total owed would be $28,337.00. Your papers do not show this.",
+  "The $28,083.00 total is $23,656.00 to the hospital, $3,377.00 to the surgeon and $1,050.00 to anesthesia. It assumes you have not paid anything yet, since no payments appear on the bills. Have you paid any of them?",
+  "The hospital bill is $382.00 above its estimate ($23,910.00 against $23,528.00). The federal dispute process for self-pay patients requires a bill at least $400 above that provider's estimate, so this bill does not qualify. The surgeon and anesthesia bills match their estimates exactly. The anesthesia time and math also match the anesthesia record.",
+  "Would you have trouble paying? Ask the hospital for its financial assistance application, and ask all three billing offices about self-pay discounts and payment plans before you pay. Your papers do not show whether you would qualify."
+ ],
+ "case_id": "FB4-066"
+}

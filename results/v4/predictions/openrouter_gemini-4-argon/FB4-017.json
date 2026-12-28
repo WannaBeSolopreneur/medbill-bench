@@ -1,0 +1,62 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The replacement anesthesia provider (Tamarack Anesthesia Associates) never gave you an updated Good Faith Estimate before your surgery, so the original $900.00 anesthesia estimate still applies to them under federal No Surprises Act rules. Because their bill of $1,350.00 is $450.00 higher than the $900.00 estimate (exceeding the $400.00 per-provider dispute threshold), you have the right to challenge the extra $450.00 through the federal Patient-Provider Dispute Resolution process.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 6
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 450.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tamarack Anesthesia Associates (or an independent dispute resolution entity through the federal Patient-Provider Dispute Resolution process)",
+   "next_step": "Contact Tamarack Anesthesia Associates to ask them to lower the bill to the $900.00 Good Faith Estimate amount, or start the federal Patient-Provider Dispute Resolution (PPDR) process within 120 calendar days of the November 6, 2026 first bill date by submitting your Good Faith Estimate, the care team change notice, and the anesthesia bill."
+  }
+ ],
+ "patient_should_owe": 9810.0,
+ "questions": [
+  "Although the hospital bill ($6,510.00) is $310.00 higher than the hospital's estimate ($6,200.00) due to an $80.00 operating room difference and a $230.00 splint (code A4570), it is less than $400.00 over the hospital's estimate and therefore does not qualify for the federal dispute process on its own; however, you can still ask Larkmere Surgical Hospital if you actually received a splint and whether they will honor the original $6,200.00 estimate."
+ ],
+ "case_id": "FB4-017"
+}

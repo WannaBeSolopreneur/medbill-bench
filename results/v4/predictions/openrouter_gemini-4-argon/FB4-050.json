@@ -1,0 +1,92 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed both a complete kidney/retroperitoneal ultrasound (code 76770, $358.00) and a limited kidney/retroperitoneal ultrasound (code 76775, $351.00) on the same day. Under Medicare (CMS) coding rules, a limited ultrasound is included in a complete ultrasound of the same area and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 351.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblefell Memorial Hospital billing department",
+   "next_step": "Ask Pebblefell Memorial Hospital to remove the $351.00 charge for code 76775 as an unbundled service included in code 76770."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for 4.9 time units, but the anesthesia record shows anesthesia lasted 53 minutes (7:20 AM to 8:13 AM). Under Medicare (CMS) rules (15 minutes per time unit, rounded to one decimal place), 53 minutes equals 3.5 time units. Together with 7 base units, the total should be 10.5 units at $67.00 per unit ($703.50) instead of 11.9 units ($797.30), an overcharge of $93.80.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 93.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossgate Anesthesia Partners billing department",
+   "next_step": "Send Mossgate Anesthesia Partners the anesthesia record showing 53 minutes of anesthesia time and request a corrected bill for 3.5 time units ($703.50 total)."
+  },
+  {
+   "what_is_wrong": "Pebblefell Memorial Hospital's bill ($13,043.00 as billed, or $12,692.00 after removing the improper $351.00 ultrasound charge) exceeds its Good Faith Estimate ($12,152.00) by more than the $400.00 federal threshold ($891.00 over the estimate as billed, or $540.00 over after fixing the coding error), giving you the right to use the federal Patient-Provider Dispute Resolution process.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 540.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pebblefell Memorial Hospital or the federal Patient-Provider Dispute Resolution entity",
+   "next_step": "Ask Pebblefell Memorial Hospital to lower its bill to the $12,152.00 Good Faith Estimate, or file a Patient-Provider Dispute Resolution request within 120 calendar days of the first bill date (November 1, 2026)."
+  }
+ ],
+ "patient_should_owe": 14930.5,
+ "questions": [
+  "Why were kidney ultrasounds (76770) and lab tests (85610, 85025) performed during a gallbladder surgery, and were they medically necessary unforeseen services not included in the Good Faith Estimate?"
+ ],
+ "case_id": "FB4-050"
+}

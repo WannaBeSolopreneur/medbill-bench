@@ -1,0 +1,67 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill is $450 higher than the $900 good faith estimate. The hospital changed anesthesia providers, but the replacement group did not give you a new estimate. The original estimate applies to the replacement group. Because the difference is at least $400, you can challenge the charge through the federal patient-provider dispute resolution process. The extra $450 is not automatically cancelled.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 6
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 450.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tamarack Anesthesia Associates, or an independent dispute resolution reviewer if the anesthesia group will not adjust the bill.",
+   "next_step": "Call Tamarack billing at 555-0154 and ask them to reduce the bill to the original $900 estimate. Send copies of the estimate and the provider-change letter. If they refuse, start a federal patient-provider dispute through CMS at cms.gov/medical-bill-rights or call 1-800-985-3059. You have 120 calendar days from the November 6, 2026 initial bill, so file by March 6, 2027. Do not let negotiations cause you to miss that deadline. The federal dispute process has a $25 administrative fee."
+  }
+ ],
+ "patient_should_owe": 10260.0,
+ "questions": [
+  "The hospital charged $6,510 instead of its estimated $6,200, including a $230 splint. Can the hospital explain why the splint was not estimated and confirm that you received it? The hospital's total overage is $310, below the federal $400 dispute threshold. That threshold is applied separately to each provider, not to all three bills combined.",
+  "Will Tamarack voluntarily reduce its charge, or will an independent reviewer approve a reduction? Your current outstanding total is $10,260: $6,510 for the hospital, $2,400 for the surgeon and $1,350 for anesthesia. The surgeon's bill matches the estimate. If the full $450 anesthesia overage is removed, your medical bills would total $9,810, before any dispute fee. The reduction is not guaranteed."
+ ],
+ "case_id": "FB4-017"
+}

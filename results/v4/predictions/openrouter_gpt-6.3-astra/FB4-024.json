@@ -1,0 +1,134 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $3,231.00 even though federal surprise-billing protections apply. Your surgery was at an in-network hospital and was scheduled well in advance. The surgeon had to give you the notice at least 72 hours before surgery, but you received it only 67 hours and 15 minutes beforehand. Signing the form did not make this late notice valid. The surgeon cannot charge you more than your in-network share of $197.25, even before applying your yearly limit.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 3033.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Call the surgeon's billing office at 555-0148 and dispute the bill in writing. Explain that the notice failed the federal No Surprises Act's 72-hour requirement. Request a corrected bill, credit for the insurance payment, and a hold on collections. If the surgeon refuses, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon separately charged $765.00 for straightening a small toe and used modifier 59 to indicate a distinct procedure. However, the operation record places both procedures on the same left big toe during the same session. The documentation does not support treating the second procedure as a separate service under the stated Medicare coding rules. This charge is already included in the excessive surgeon bill identified above.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group's medical coding and billing department",
+   "next_step": "Request a coding review of procedure 28285-59 against procedure 28296. Ask the surgeon to remove the unsupported separate charge and submit a corrected claim to your insurer. Ask for documentation if the surgeon maintains that a different toe was treated."
+  },
+  {
+   "what_is_wrong": "Your insurer assigned you $175.50 more than your annual in-network out-of-pocket limit permits. Before the hospital claim, you had accumulated $5,289.00 toward your $6,750.00 limit. The hospital's $1,439.25 share brings that total to $6,728.25, leaving only $21.75 for the surgeon's claim. Because surprise-billing protections apply, the surgeon's cost sharing must count toward your in-network limit.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 175.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollybrae Mutual Health Plan, followed by Osierlea Surgery Group",
+   "next_step": "Call member services at 555-0142 and request reprocessing of claim C4123687 using your remaining $21.75 in-network out-of-pocket allowance. Request a corrected explanation of benefits and an updated yearly cost calculation. The hospital's $1,439.25 balance matches its explanation of benefits. Your corrected total should be $1,439.25 for the hospital plus $21.75 for the surgeon."
+  }
+ ],
+ "patient_should_owe": 1461.0,
+ "questions": [],
+ "case_id": "FB4-024"
+}

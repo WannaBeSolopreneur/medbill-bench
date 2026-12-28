@@ -1,0 +1,96 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed for 6 units of the heart damage blood test (code 84484) at $290.00 per unit ($1,740.00 total), but the visit record shows only 4 units were documented (which is also the Medicare daily limit for this test). You are being overcharged for 2 extra units.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 580.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchcroft Memorial Hospital",
+   "next_step": "Contact Larchcroft Memorial Hospital billing to have code 84484 reduced from 6 units ($1,740.00) to the 4 documented units ($1,160.00), removing $580.00 from your bill."
+  },
+  {
+   "what_is_wrong": "The hospital bill of $13,060.00 is $1,060.00 higher than the $12,000.00 Good Faith Estimate from Larchcroft Memorial Hospital. Even after removing the $580.00 billing error for code 84484, the remaining $12,480.00 hospital bill is still $480.00 above the estimate, which exceeds the $400.00 federal threshold to dispute a self-pay bill under the No Surprises Act.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 480.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Larchcroft Memorial Hospital (or the federal Patient-Provider Dispute Resolution entity)",
+   "next_step": "Ask Larchcroft Memorial Hospital to honor the $12,000.00 Good Faith Estimate, or file a federal Patient-Provider Dispute Resolution request within 120 calendar days of the November 12, 2026 bill date."
+  },
+  {
+   "what_is_wrong": "Ravenmere Anesthesia Partners billed 10.4 time units for anesthesia, but the anesthesia record shows care lasted from 7:45 AM to 9:47 AM (122 minutes). Under Medicare 15-minute time unit rules (122 divided by 15, rounded to one decimal place), this equals 8.1 time units. Including the 3 base units, total units should be 11.1 ($965.70 at $87.00 per unit) instead of 13.4 ($1,165.80), an overcharge of 2.3 units.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 200.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenmere Anesthesia Partners",
+   "next_step": "Call Ravenmere Anesthesia Partners billing and ask them to correct the billed time units from 10.4 to 8.1 based on the 122-minute anesthesia record, reducing the bill from $1,165.80 to $965.70."
+  }
+ ],
+ "patient_should_owe": 14822.7,
+ "questions": [
+  "If you only correct the coding and documentation errors without reducing the remaining $480.00 above the hospital's Good Faith Estimate, your total across all three bills would be $15,302.70 instead of $14,822.70."
+ ],
+ "case_id": "FB4-047"
+}

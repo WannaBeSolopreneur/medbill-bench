@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan charged you $252.00 for a routine screening breast X-ray that should have been free. You were 64, had no symptoms and were at average risk. Your last screening was more than two years earlier, and the imaging center is in network. Your plan is not grandfathered, so it must cover this preventive screening in full, with no deductible. Instead, it applied the whole charge to your deductible.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 252.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan must reprocess the claim. Thornham Breast Imaging Center must then clear the balance.",
+   "next_step": "Do not pay this bill for now. Call the plan at 555-0151 and ask it to reprocess claim C2042859 as preventive screening with $0 cost to you. Have the imaging order ready. If the plan refuses, file a written appeal; plans generally allow 180 days from when you received the denial or benefit notice, so do not wait. Call the imaging center at 555-0143 and ask it to put account NF-32126 on hold and keep it out of collections."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you $114.90, but your plan's explanation of benefits says your share of the same visit is $73.50. The hospital worked out your 10% from higher allowed amounts than the $735.00 the plan allowed. An in-network hospital should not bill you more than the share the plan sets, so the extra $41.40 is not owed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 41.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterfold Medical Center billing office",
+   "next_step": "Call the hospital at 555-0194 about account PR-59191. Ask it to match the bill to claim C8265176 and send a corrected statement for no more than $73.50. Ask for a hold on the account while this and the yearly limit question below are settled."
+  }
+ ],
+ "patient_should_owe": 73.5,
+ "questions": [
+  "Does the $8,201.00 counted toward your yearly limit include the $252.00 breast X-ray charge? It probably does, because that claim was processed on November 12, before the hospital claim on November 24. If so, correcting the X-ray lowers the count to $7,949.00, and your $73.50 hospital share fits under the $8,250.00 limit. If the $252.00 was not included, or the plan does not correct it, only $49.00 was left before the limit. You would then owe the hospital $49.00, not $73.50. Ask the plan for a list of what makes up the $8,201.00 before you pay the hospital.",
+  "The hospital billed the foot X-ray twice, with the second marked as a repeat (73630-76), and billed four heart damage blood tests. Both can be proper, and these papers do not show that either is wrong. If you do not remember a second foot X-ray or several blood draws, ask the hospital for the itemized record and the X-ray reports."
+ ],
+ "case_id": "FB4-077"
+}

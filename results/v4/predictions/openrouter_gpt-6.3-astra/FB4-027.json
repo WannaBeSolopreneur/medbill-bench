@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill appears to put you over your $4,000 in-network yearly out-of-pocket limit. You had already accumulated $1,863.00 before the hospital claim. Adding the hospital's $2,053.25 share leaves only $83.75 before reaching your limit. The anesthesia provider is asking for $246.00, which is $162.25 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 162.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ferngarth Shared Health Plan and Fallowmoor Anesthesia Partners",
+   "next_step": "Call the insurer at 555-0155 and request a review of your 2026 out-of-pocket accumulation and reprocessing of the anesthesia claim. Ask the anesthesia billing office at 555-0139 to put the disputed amount on hold and issue a corrected statement."
+  }
+ ],
+ "patient_should_owe": 3929.0,
+ "questions": [
+  "Who received the insurer's $389.25 payment for the surgeon's claim? The surgeon billed the full $1,792.00. If the surgeon received that payment, it should be credited against your balance, reducing your total remaining bills to $3,539.75. Ask the insurer to confirm the payment recipient before paying the surgeon.",
+  "Does the surgeon's signed consent meet all applicable federal and New Hampshire requirements? The supplied form appears to meet the federal advance-notice timing requirement, identifies the out-of-network surgeon, gives the $1,792.00 estimate and records your voluntary agreement. A planned primary surgeon can generally obtain such consent, so I have not automatically reduced this bill to the insurer's $129.75 in-network share.",
+  "Can the insurer provide the anesthesia explanation of benefits and confirm the order in which these claims were applied to your yearly limit? The $3,929.00 estimate includes the full surgeon charge, $2,053.25 for the hospital and $83.75 for anesthesia, assuming no other qualifying claims changed your remaining in-network limit."
+ ],
+ "case_id": "FB4-027"
+}

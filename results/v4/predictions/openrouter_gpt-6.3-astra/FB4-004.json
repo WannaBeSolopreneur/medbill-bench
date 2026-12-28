@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurance incorrectly applied your routine screening mammogram to your deductible. You were 52 at the time, had no symptoms, were at average risk, and had your previous screening more than two years earlier. Your provider was in network, and your plan is not grandfathered. Under the Affordable Care Act's preventive care requirements, your plan must cover this screening without a deductible, copayment, or coinsurance. This protection also applies to your self-funded employer plan. You should not have been billed $212.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 8
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    }
+   ],
+   "amount_usd": 212.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Beacon Ridge Employee Health Plan must reprocess the claim as preventive care with no patient cost. Dunmore Vale Breast Imaging Center must then remove the $212 balance from your account.",
+   "next_step": "Call your insurance plan at 555-0181 and reference claim BR-26-55102. Say: 'My October 27 screening mammogram, code 77067, was incorrectly applied to my deductible. This was an in-network routine preventive screening covered under the Affordable Care Act. Please reprocess it with zero patient responsibility and send me a corrected explanation of benefits.' Then call the imaging center at 555-0182, reference account DV-5508, and ask it to put the bill on hold while insurance corrects the claim, before the December 25 due date. Do not pay the $212 while the correction is pending. If the insurer refuses, request a written explanation and file a formal internal appeal with a copy of your imaging order and plan summary. If necessary, contact the U.S. Department of Labor's Employee Benefits Security Administration at 1-866-444-3272 for assistance."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-004"
+}

@@ -1,0 +1,126 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You qualify for a 100% hospital financial assistance discount. Your household income of $57,648 for two people is below 300% of the applicable federal poverty guideline. Your application was complete and submitted within the hospital's 240-day deadline. The entire hospital balance should be waived.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 3827.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital's financial assistance department",
+   "next_step": "Call 555-0135 and reference account EF-54127 and your completed December 15 application. Request the full 100% financial assistance discount, a written eligibility decision, and a corrected statement showing a zero balance. Ask the hospital to suspend collection activity while it processes your application."
+  },
+  {
+   "what_is_wrong": "The hospital charged $267 twice for the same three-view knee X-ray on the same day. The papers show only one corresponding reading report, so the second charge appears to be a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    }
+   ],
+   "amount_usd": 267.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Lindencroft General Hospital's billing department",
+   "next_step": "Ask the hospital to remove the duplicate $267 charge or provide records showing that two separate knee X-ray examinations were performed. This amount is already included in the hospital balance covered by financial assistance."
+  },
+  {
+   "what_is_wrong": "The hospital charged $34 for the doctor's interpretation of the knee X-ray, while Glimmerhurst Radiology Group separately charged $38 for the same interpretation. The signed report identifies Glimmerhurst Radiology Group as the reader, supporting removal of the hospital's $34 reading charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 7
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 34.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital's billing department",
+   "next_step": "Send the hospital a copy of the radiology bill and signed reading report. Request removal of its $34 interpretation charge under code 73562-26. This amount is already included in the hospital balance covered by financial assistance."
+  }
+ ],
+ "patient_should_owe": 38.0,
+ "questions": [
+  "Has the hospital issued a written decision on your completed financial assistance application? No decision is included in these papers.",
+  "Does the hospital's financial assistance policy also cover Glimmerhurst Radiology Group? The supplied policy does not identify covered independent doctors. Until coverage is confirmed, the separate $38 radiology bill remains payable. Ask the group at 555-0128 whether it honors the hospital's assistance decision or offers its own uninsured-patient discount.",
+  "Were two separate knee X-ray examinations actually performed, such as one on each knee? The supplied papers do not establish that a second examination occurred."
+ ],
+ "case_id": "FB4-025"
+}

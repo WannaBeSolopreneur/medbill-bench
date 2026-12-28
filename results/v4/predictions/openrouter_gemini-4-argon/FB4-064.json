@@ -1,0 +1,81 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Code 12001-59 (small cut closed with stitches, $696.00) was billed with modifier 59 as a distinct procedural service alongside code 29515 (short leg splint, $669.00). However, the visit record shows both procedures were performed on the same body site (right lower leg) during the same session (session 1), so modifier 59 is not supported and the bundled charge of $696.00 ($417.60 after the 40% discount shown on the bill) should be removed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 696.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center billing department",
+   "next_step": "Ask the hospital billing department to remove the charge for code 12001-59 ($696.00) because the visit record shows it was performed on the same body site and in the same session as code 29515."
+  },
+  {
+   "what_is_wrong": "The hospital approved your financial assistance application and accepted your household size of 3 and income of $75,910.00, which falls between 250% and 300% of the federal poverty guideline. Under the hospital's financial assistance policy table, that income bracket qualifies for a 75% discount on gross charges, not the 40% discount applied on the statement (an extra 35% discount is owed, which is $1,138.90 on the original $3,254.00 charges or $895.30 on the corrected $2,558.00 charges).",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 1138.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center billing / financial assistance department",
+   "next_step": "Contact the billing department with your approval letter and financial assistance policy table to have your discount increased from 40% to 75% of valid gross charges ($2,558.00 after removing 12001-59), reducing your balance to $639.50."
+  }
+ ],
+ "patient_should_owe": 639.5,
+ "questions": [],
+ "case_id": "FB4-064"
+}

@@ -1,0 +1,35 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill charges twice for the exact same service (CPT code 73610, X-ray of the ankle, full set) on the same date without any modifiers to indicate both ankles were X-rayed or that a repeat X-ray was medically necessary.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 200.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernlea Community Hospital billing department",
+   "next_step": "Call Fernlea Community Hospital billing at 555-0129 to ask them to remove the duplicate $200.00 charge for CPT 73610 and send an updated statement."
+  }
+ ],
+ "patient_should_owe": 1459.0,
+ "questions": [
+  "Did you have X-rays taken of both ankles, or two separate X-ray sessions on the same ankle? If only one ankle was X-rayed once, the second $200.00 charge is a billing error.",
+  "Have you asked the hospital for a self-pay (uninsured) discount or applied for the financial assistance program mentioned on line 17?"
+ ],
+ "case_id": "FB4-031"
+}

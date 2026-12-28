@@ -1,0 +1,105 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine screening mammogram was incorrectly charged to your deductible. You were 60, had no symptoms, and your previous screening was more than two years earlier. Your non-grandfathered health plan must cover this in-network preventive screening without charging you a deductible or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 327.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlgate Employee Health Plan must reprocess the claim, and Thornstead Breast Imaging Center must correct your balance.",
+   "next_step": "Call the insurer at 555-0155 and request that claim C3518224 be reprocessed as an in-network preventive screening mammogram under the Affordable Care Act's preventive-care coverage requirements. Ask for a corrected explanation of benefits showing that you owe $0. Call the imaging center at 555-0185 and ask it to put the bill on hold while the claim is corrected. If the insurer refuses, file a written appeal with your screening order."
+  },
+  {
+   "what_is_wrong": "You were charged twice for the doctor's interpretation of the same head CT on October 12. Both the hospital and the radiology group billed code 70450-26, which represents the doctor's reading. The signed report identifies Thornstead Radiology Group as the reader. The hospital's separate charge for performing the CT is appropriate, but its additional charge for reading it duplicates the radiologist's charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 18.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clovergarth General Hospital must remove the duplicate professional reading charge and submit a corrected claim to Marlgate Employee Health Plan.",
+   "next_step": "Call hospital billing at 555-0133 immediately because the stated payment period has passed. Request a billing hold and removal of code 70450-26 from account JA-79118. Provide the radiology bill and signed reading report. Ask the insurer to reprocess claim C9029889 and confirm that your corrected hospital balance is $330.60. The separate radiologist's balance of $18.30 remains payable."
+  }
+ ],
+ "patient_should_owe": 348.9,
+ "questions": [],
+ "case_id": "FB4-086"
+}

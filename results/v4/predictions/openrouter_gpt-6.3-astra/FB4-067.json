@@ -1,0 +1,73 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic billed Medicare for twice the amount of nivolumab you received. The medicine log shows one 120 mg vial (NDC 00003-3756-14), with nothing discarded. The clinic billed 240 units of J9299, which is billed per 1 mg. Your share of the drug should be $820.58, not $1,641.17.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 820.59,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniperstead Infusion Clinic must correct the drug quantity and submit a corrected claim to Medicare.",
+   "next_step": "Call 555-0121 and request that the clinic correct J9299 from 240 units to 120 units. Refer to the medicine log and package number. Ask the clinic to pause collection while Medicare reprocesses the claim and send you a corrected bill. Your corrected infusion bill should be $844.42, including the administration charge. If the clinic refuses, contact Medicare and request a review."
+  },
+  {
+   "what_is_wrong": "The surgical practice charged you separately for a routine recovery check that Medicare already includes in the knee replacement payment. The November 1 visit was within the surgery's 90-day postoperative period, and the same practice retained responsibility for your aftercare.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 11.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Wrenbourne Medical and Surgical Group must remove the separate postoperative visit charge and correct its Medicare claim.",
+   "next_step": "Call 555-0155 and ask the billing office to remove the November 1 office visit, code 99212, because it is included in the 90-day global surgery payment for code 27447. Request a corrected statement showing a balance of $70.11."
+  }
+ ],
+ "patient_should_owe": 914.53,
+ "questions": [],
+ "case_id": "FB4-067"
+}

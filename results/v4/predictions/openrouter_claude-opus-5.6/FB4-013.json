@@ -1,0 +1,63 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan did not count your October emergency room share toward your deductible when it processed your November back scan. The emergency room was out of network, but under the federal No Surprises Act, what you pay for out-of-network emergency care must count toward your in-network deductible and yearly limit. This law covers self-funded employer plans like yours. The plan listed your deductible met as $0.00 when it should have been $640.00. That left $560.00 of your $1,200.00 deductible. For the $900.00 scan, you should owe $560.00 plus 20% of the remaining $340.00, which is $68.00. The total is $628.00, not $900.00, so you are being asked for $272.00 too much.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 14
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    }
+   ],
+   "amount_usd": 272.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clearwell Shared Health Plan must correct the claim and pay its $272.00 share. Alder Falls Imaging Hospital must then lower your bill to $628.00.",
+   "next_step": "Call Clearwell member help at 555-0140. Ask them to credit the $640.00 from claim 26-1005-3381 to your 2026 in-network deductible and yearly limit, then reprocess claim 26-1110-0927. Ask for a corrected explanation of benefits, and write down the date and the name of the person you speak with. If they refuse, file a written appeal by the deadline in your plan's appeal instructions. You can also contact the federal No Surprises Help Desk at 1-800-985-3059. Before the December 31, 2026 due date, call Alder Falls Imaging Hospital at 555-0122, tell them the claim is being corrected, and ask them to put the disputed $272.00 on hold and send a new bill. The emergency room bill matches the plan's figures and is fully paid, so you owe nothing more on it."
+  }
+ ],
+ "patient_should_owe": 628.0,
+ "questions": [
+  "The emergency room explanation of benefits does not show how the $640.00 was worked out. Because the plan paid $0.00 and your deductible had not been met, it appears to be all deductible. Ask Clearwell to confirm this.",
+  "Did you have any other medical claims in 2026 that are not in these papers? They could change how much of your deductible was left."
+ ],
+ "case_id": "FB4-013"
+}

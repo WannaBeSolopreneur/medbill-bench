@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill of $4,361.00 does not apply the 100% financial assistance discount you qualify for under the hospital's Financial Assistance Policy. For a household of 7 in the 48 contiguous states, an annual income of $110,688.00 is below 250% of the Federal Poverty Guideline, and you submitted a complete application with income proof within the 240-day deadline.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 4361.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital billing and financial assistance department",
+   "next_step": "Contact Fallowgate Memorial Hospital billing at 555-0110, reference your complete financial assistance application dated October 31, 2026 for account KL-68260, and request an updated statement showing the 100% discount and a $0.00 balance."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-026"
+}

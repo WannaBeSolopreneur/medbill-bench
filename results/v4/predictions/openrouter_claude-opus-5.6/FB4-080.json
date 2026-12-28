@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed $9,429.00, but its good faith estimate was $8,693.00. That is $736.00 more. For self-pay patients, a bill at least $400 above a provider's estimate can be challenged through the federal patient-provider dispute process. This does not cancel the extra charge automatically, but you have the right to dispute it.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 736.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ashlea Community Hospital can lower the bill. If it does not, an independent reviewer in the federal dispute process can decide what you pay.",
+   "next_step": "Call hospital billing at 555-0141 about account CG-44061. Ask them to lower the bill to the $8,693.00 estimate and to send any agreement in writing. If they do not agree, file a patient-provider dispute with the federal government (cms.gov/nosurprises or 1-800-985-3059). You must file within 120 calendar days of getting the first bill. Counting from the October 29, 2026 bill date, file by February 26, 2027 to be safe. There is a small filing fee. Keep copies of the estimate and the bill, and do not let talks with the hospital run past the deadline."
+  }
+ ],
+ "patient_should_owe": 11194.8,
+ "questions": [
+  "The $11,194.80 is the total of all three bills as they stand: hospital $9,429.00, surgeon $1,405.00 and anesthesia $360.80. If the hospital charge is lowered to its estimate, the total would be $10,458.80.",
+  "The hospital charged for 5 heart damage blood tests on one day (hospital bill line 14, $1,430.00, or $286.00 each). That is a high number for a same-day foot operation and may be above Medicare's usual daily limit, but I cannot confirm that from these papers. Ask for the itemized lab results with the time of each test. Any test that was not ordered and done should come off the bill. Such a correction could overlap with the $736.00 above, so do not count the same dollars twice.",
+  "The estimate listed only the operating room and recovery for the hospital. Ask why the blood tests, urine test and chest pictures were not included, and whether they were ordered for you."
+ ],
+ "case_id": "FB4-080"
+}

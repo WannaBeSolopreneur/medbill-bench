@@ -1,6 +1,6 @@
 # FairBill Bench v4: the 150 cases
 
-100 cases are public in `dataset_v4/`. 50 are held out and are not in this repository. **No AI model has been run on v4 yet.**
+100 cases are public in `dataset_v4/`. 50 are held out and are not in this repository. **Three frontier models have been run on the 100 public cases. Scores are in [`results/v4/v4_leaderboard.md`](../results/v4/v4_leaderboard.md).**
 
 | Problems in the case | Public | Held out | All | Lite |
 |---|---|---|---|---|

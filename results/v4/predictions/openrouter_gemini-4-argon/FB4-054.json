@@ -1,0 +1,92 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed twice for the same wrist X-ray (code 73110) on November 9, 2026, even though the radiology report and the radiologist's bill show only one wrist X-ray was performed and read.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 84.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital and Birchmoor Employee Health Plan",
+   "next_step": "Ask Yarrowmere Memorial Hospital to remove the duplicate 73110 charge ($260.00 gross charge, $84.00 coinsurance) and resubmit the corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "The hospital billed a doctor's professional reading fee (code 71046-26) on a UB-04 institutional hospital claim. Modifier 26 is for the professional component only and cannot be billed on a facility UB-04 statement, especially when the hospital already billed the global code 71046 on the same claim.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 42.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital and Birchmoor Employee Health Plan",
+   "next_step": "Tell Yarrowmere Memorial Hospital billing to remove code 71046-26 ($175.00 gross charge, $42.00 coinsurance) from the UB-04 facility claim."
+  },
+  {
+   "what_is_wrong": "The hospital did not apply your approved financial assistance cap. Under the hospital's financial assistance policy and federal rules for tax-exempt hospitals, your personal balance cannot exceed the Amounts Generally Billed (AGB) limit of 21% of gross charges. Even on the billed gross charges of $2,463.00, 21% is $517.23 (saving $293.97 from $811.20). After removing the $260.00 duplicate wrist X-ray and $175.00 improper professional fee, valid gross charges are $2,028.00 (which drops your 40% coinsurance to $685.20), and the 21% AGB cap limits your hospital bill to $425.88\u2014reducing your remaining hospital balance by an additional $259.32.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 259.32,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital",
+   "next_step": "Send a copy of your December 9, 2026 financial assistance approval letter to Yarrowmere Memorial Hospital billing and request that they cap your balance at 21% of the corrected gross charges ($425.88)."
+  }
+ ],
+ "patient_should_owe": 467.88,
+ "questions": [
+  "Does Yarrowmere Memorial Hospital's financial assistance policy provide an additional sliding-scale discount beyond the 21% Amounts Generally Billed (AGB) maximum charge limit?"
+ ],
+ "case_id": "FB4-054"
+}

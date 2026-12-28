@@ -1,0 +1,111 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 40% discount, but its own policy gives you 75%. Your household of 3 has income of $75,910. The 2026 federal poverty guideline for 3 people in the 48 states is $27,320, so your income is about 278% of the guideline. That is in the 'above 250% and up to 300%' row, which gives 75%. The policy has no 40% level. On the charges as billed, the discount should be $2,440.50 instead of $1,301.60, a difference of $1,138.90.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 1138.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's financial assistance and billing office",
+   "next_step": "Call 555-0170, then write to the hospital. Ask it to correct the November 6 decision to 75% under its own discount table and send a new statement. Include copies of the application, the letter and the policy. Ask it to put the account on hold and keep it out of collections while this is reviewed."
+  },
+  {
+   "what_is_wrong": "The stitches (12001-59, $696.00) were billed separately from the leg splint (29515). Under the Medicare coding rules this bill uses, the simple wound repair is bundled into the splint when both are done at the same place in the same session. The '-59' code says they were separate, but the visit record shows both on the right lower leg in session 1. The $696.00 charge should come off. After the correct 75% discount, that lowers what you owe by $174.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 174.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's billing and coding department",
+   "next_step": "Ask for a coding review of 12001-59. Point out that the visit record shows the same body site and same session as 29515, and ask for the $696.00 charge to be removed."
+  },
+  {
+   "what_is_wrong": "The blood draw (36415) was billed 2 times for $172.00, or $86.00 each. Medicare rules allow only one blood draw fee per patient encounter, no matter how many samples are taken. The bill shows one emergency visit on one day, so one $86.00 charge should come off. After the correct 75% discount, that lowers what you owe by $21.50.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 21.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's billing and coding department",
+   "next_step": "In the same coding review, ask the hospital to reduce 36415 from 2 units to 1."
+  }
+ ],
+ "patient_should_owe": 618.0,
+ "questions": [
+  "The shoulder X-ray is listed twice, the second time with code -76, which means a repeat of the same test on the same day. That can be correct, so I did not count it as an error. Did you have two sets of shoulder X-rays? If not, ask for the X-ray records and dispute the second $221.00 charge. Removing it would lower what you owe by another $55.25.",
+  "The visit record lists only the splint and the stitches, so I could not confirm the X-rays or lab tests from it. An itemized medical record would settle this.",
+  "I saw no payments on these papers. If you have already paid something, subtract it from the $618.00. If you paid more than $618.00, ask for the extra back.",
+  "How the $618.00 is worked out: $3,254.00 minus $696.00 minus $86.00 is $2,472.00 in corrected charges, and you owe 25% of that. I suggest waiting for a corrected statement before paying the $1,952.40 balance."
+ ],
+ "case_id": "FB4-064"
+}

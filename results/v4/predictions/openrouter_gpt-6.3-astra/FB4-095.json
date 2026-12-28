@@ -1,0 +1,50 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurance plan did not apply your yearly out-of-pocket limit correctly. You had already accumulated $4,681.00 toward your $4,750.00 limit, leaving only $69.00 for you to pay. The insurer assigned you $127.00, and the hospital billed you that amount. You are being overcharged by $58.00.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 58.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderdale Mutual Health Plan must reprocess the claim and pay the additional $58.00. Quillshaw Regional Hospital must then correct your balance.",
+   "next_step": "Call your insurer at 555-0174 and ask it to reprocess claim C9177150 using your $4,750.00 yearly out-of-pocket limit. Request a corrected explanation of benefits showing that you owe $69.00. Call hospital billing at 555-0182 before the payment deadline and ask them to put account FJ-21205 on hold while the insurer corrects the claim. Do not pay the extra $58.00. If the insurer refuses to correct the claim, file a written appeal and contact your employer's benefits administrator."
+  }
+ ],
+ "patient_should_owe": 69.0,
+ "questions": [
+  "Did you actually receive two complete wrist X-ray examinations on October 6? The hospital bill lists one on line 14 and another on line 17 with modifier 76, which indicates a repeat procedure. This can be legitimate, but if you remember only one examination, ask the hospital for both imaging reports and an explanation of why the examination was repeated. The paperwork alone does not establish a duplicate billing error."
+ ],
+ "case_id": "FB4-095"
+}

@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 75% discount, but its own policy says you should get 100%. The policy uses the federal poverty guideline in effect on your application date, October 29, 2026. The 2026 guideline for a household of 3 in the 48 states or DC is $27,320, and 250% of that is $68,300. Your accepted income of $68,250 is just under that limit (about 249.8%), so the full discount applies. The hospital may have used the older 2025 guideline ($26,650), which would put you at about 256% and in the 75% group. The $600.00 balance should be $0.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thistledown Memorial Hospital's billing or financial assistance office",
+   "next_step": "Before the December 31, 2026 due date, call billing at 555-0141 and also write to them. Ask them to recalculate your discount using the 2026 federal poverty guideline for a household of 3 ($27,320; 250% is $68,300) and your accepted income of $68,250. Ask for a corrected decision letter showing 100% and a new statement showing a $0 balance. Ask them to put the account on hold and not send it to collections during the review. Do not pay the $600.00 while this is being corrected, and keep copies of everything."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Which year's poverty guideline did the hospital use? The letter does not say. The 2025 figure would explain the 75% discount, but only the hospital can confirm that.",
+  "Have you already paid anything toward this bill? The statement shows no payments. If you did pay, ask for that money back."
+ ],
+ "case_id": "FB4-019"
+}

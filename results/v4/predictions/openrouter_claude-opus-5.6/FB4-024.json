@@ -1,0 +1,115 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's group is billing you its full charge of $3,231.00, but the form you signed does not appear to be valid. The surgeon was out of network, but the hospital was in network, so federal surprise billing rules limit you to your in-network share unless you gave proper consent. Your surgery was booked on October 1, so the notice had to reach you at least 72 hours before surgery. You got it on October 27 at 5:30 PM for surgery on October 30 at 12:45 PM, which is only about 67 hours. The insurer lists your in-network share as $197.25, so the $3,033.75 above that is not yours to pay.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 3033.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group (the surgeon's billing office)",
+   "next_step": "Do not pay the $3,231.00. Call 555-0148 and follow up in writing. Say the notice came less than 72 hours before surgery, so the consent is not valid, and ask for a corrected bill limited to your in-network share. If they refuse, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill charges $765.00 for a second procedure (28285-59) that should be part of the bunion repair (28296). The '-59' marks it as separate work, such as on a different toe or in a different session. The hospital's operation record shows both on the left big toe in the same session, so the papers do not support a separate charge. This $765.00 is part of the same $3,231.00 disputed above, so it is not an additional saving.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group, which should send a corrected claim to Hollybrae Mutual Health Plan",
+   "next_step": "Ask the surgeon's billing office to remove 28285-59, or to show records proving it was done on a different toe or in a separate session. Ask them to send the corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "The insurer's $197.25 share for the surgeon takes you over your yearly limit of $6,750.00. You had $5,289.00 counted before the hospital claim. The hospital share of $1,439.25 brought that to $6,728.25, leaving only $21.75. Your share for a surgeon covered by the surprise billing rules must count toward the in-network limit, so you should owe $21.75, not $197.25. The plan should cover the other $175.50.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 175.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollybrae Mutual Health Plan",
+   "next_step": "Call member help at 555-0142 about claim C4123687. Ask them to count the surgeon share toward your in-network yearly limit, reprocess the claim with your share at $21.75, and send a corrected explanation of benefits. If they refuse, file a written appeal by the deadline in your plan papers."
+  }
+ ],
+ "patient_should_owe": 1461.0,
+ "questions": [
+  "The $1,461.00 is $1,439.25 to the hospital plus $21.75 to the surgeon's group. The hospital bill matches the insurer's explanation and I found no error in it.",
+  "The papers show no payments from you. If you have already paid either bill, subtract that from what you owe and ask for a refund of any overpayment.",
+  "Have any other 2026 claims been counted toward your yearly limit since the hospital claim was processed on November 19? If so, the $21.75 could be lower. Ask the insurer for your current total.",
+  "If the insurer reprocesses the surgeon's claim without the second procedure, its allowed amount may change. Your share should still be no more than the $21.75 left under your limit, based on these papers."
+ ],
+ "case_id": "FB4-024"
+}

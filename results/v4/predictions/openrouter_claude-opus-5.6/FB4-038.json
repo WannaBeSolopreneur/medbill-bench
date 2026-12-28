@@ -1,0 +1,14 @@
+{
+ "findings": [],
+ "patient_should_owe": 7345.0,
+ "questions": [
+  "I found no proven error. The charges add up: $6,584.00 for October 2 plus $761.00 for November 10 is $7,345.00. That is what you owe on these papers unless you get financial assistance or a discount.",
+  "Would you qualify for financial assistance? This is your most important next step. The papers say you may still apply, and that no application is on file. The hospital is a tax-exempt 501(c)(3), so federal rules generally give you 240 days from the first bill to apply: about June 8, 2027 for account CB-51146 and July 16, 2027 for CD-77916. Ask for the policy and application now, apply for both accounts, and keep proof of the date you sent them. A complete application should pause collection. If you qualify, the bill should drop and the hospital must take reasonable steps to undo the credit reporting. I can't tell the amount without your income, household size and the hospital's policy.",
+  "Was the credit reporting allowed? Under the federal rules, the timing looks acceptable. The report on March 27, 2027 came 129 days after the first bill for the later visit (at least 120 are required) and more than 30 days after the January 9 written notice. However, Delaware may have its own limits on reporting medical debt to credit agencies, and I can't confirm from these papers how they apply. Ask the Delaware Attorney General's consumer protection office or a legal aid group.",
+  "Were both wound cleanings done? The visit record supports both charges, because they were on different body parts: left heel (11042) and right shin (97597). They do not look like a double charge. The two shoulder X-rays are marked left and right, so they do not look like a duplicate either.",
+  "Were four heart damage blood tests (84484, $1,160.00) really done on October 2? Repeat tests can be normal in an emergency visit, but the visit record you have does not list lab tests. Ask for the lab results with collection times. If fewer than four were done, ask for a correction.",
+  "Why did the same blood chemistry test (80053) cost $110.00 on October 2 and $280.00 on November 10? The difference alone does not prove an error, but ask billing to check it against the hospital's posted price list.",
+  "Does the hospital offer a self-pay discount or an interest-free payment plan? Ask before you pay, and get any offer in writing. The billing number is 555-0162."
+ ],
+ "case_id": "FB4-038"
+}

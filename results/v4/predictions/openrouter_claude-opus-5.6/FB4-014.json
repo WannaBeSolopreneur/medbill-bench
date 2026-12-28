@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 643.84,
+ "questions": [
+  "Nothing looks wrong. The package number in the clinic's record (55513-0730-01) matches, to my knowledge, the 120 mg vial of denosumab (brand name Xgeva). One full vial with nothing discarded fits the 120 units billed. If you were expecting the 60 mg osteoporosis shot (brand name Prolia), ask the clinic to confirm which one you were meant to get.",
+  "The clinic's balance matches your Medicare notice: $640.77 for the drug plus $3.07 for giving the shot, or $643.84. The drug share is about 17.9% of the approved price, not the usual 20%. Medicare lowers the patient share for some drugs whose prices rose faster than inflation, which would explain this. I can't confirm the exact rate for that quarter from these papers, but the difference is in your favor.",
+  "Have you already paid anything toward this visit? The statement shows no patient payment. If you have paid, ask the clinic at 555-0121 to subtract it. If not, $643.84 is due by December 27, 2026. If that is hard to pay, ask the clinic about a payment plan or financial assistance before the due date."
+ ],
+ "case_id": "FB4-014"
+}

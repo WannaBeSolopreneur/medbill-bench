@@ -1,0 +1,73 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill charges for more time than the anesthesia record shows. The record runs from 1:10 PM to 3:34 PM, which is 144 minutes, or 9.6 time units at 15 minutes each. The bill charges 13.4 time units, which is 3.8 too many. At $71.00 per unit, the overcharge is $269.80. The correct charge is (5 base units + 9.6 time units) x $71.00 = $1,036.60, not $1,306.40.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 269.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ottergate Anesthesia Partners billing office",
+   "next_step": "Call 555-0147 about account NC-27346, then follow up in writing. Ask them to correct the time units from 13.4 to 9.6 to match their own record, and to send a corrected bill for $1,036.60. Wait for the corrected bill before you pay."
+  },
+  {
+   "what_is_wrong": "The hospital billed $30,296.00, but its good faith estimate was $29,346.00. That is $950.00 more. Self-pay patients can use the federal dispute process when a provider bills at least $400 above its estimate, so this bill qualifies. The extra is not cancelled automatically, and a reviewer decides what you pay.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 950.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Saffronwick Regional Hospital can lower the bill voluntarily. If it does not, the independent reviewer in the federal patient-provider dispute process decides.",
+   "next_step": "Call hospital billing at 555-0171 about account PB-39887 and ask them to reduce the bill to the $29,346.00 estimate. If they refuse, start a dispute at cms.gov/nosurprises or by calling 1-800-985-3059. You must start within 120 calendar days of the first bill, which makes the deadline about April 5, 2027. File early, and include the estimate and the bill. There is a small filing fee."
+  }
+ ],
+ "patient_should_owe": 33866.6,
+ "questions": [
+  "The $33,866.60 total is $30,296.00 for the hospital, $2,534.00 for the surgeon and $1,036.60 for anesthesia. It still includes the $950.00 you can dispute, because that amount is not cancelled automatically. If the hospital bill is reduced to the estimate, your total would be $32,916.60.",
+  "The hospital bill lists 4 heart damage blood tests (code 84484) for $516.00. The papers do not include lab results, so I cannot tell whether all 4 were done. You could ask the hospital for the lab records with collection times.",
+  "The papers show no payments. If you have already paid any of these bills, subtract that from what you still owe, and ask for a refund of any overpayment."
+ ],
+ "case_id": "FB4-084"
+}

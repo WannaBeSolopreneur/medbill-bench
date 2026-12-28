@@ -1,0 +1,98 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 75% discount, but its own policy gives you 100%. The 2026 federal poverty guideline for a household of 3 in the 48 states or DC is $27,320, and 250% of that is $68,300. Your accepted income of $68,220 is $80 under that limit, so you are in the 'up to 250%' group. The hospital may have used the older 2025 guideline ($26,650, with a 250% limit of $66,625), which would wrongly put you in the 75% group.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    }
+   ],
+   "amount_usd": 1255.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center's financial assistance and billing office",
+   "next_step": "Do not pay the $1,255.75 yet. Call 555-0184, then write to the hospital. Ask it to redo the decision on account EN-16622 using the 2026 poverty guideline for 3 people ($27,320; 250% is $68,300). Ask for a corrected approval letter at 100%, a statement showing a $0 balance, and a hold on collections while it reviews this."
+  },
+  {
+   "what_is_wrong": "The bill charges for 3 blood draws, but the visit record shows only 2. The extra one adds $201.00 to the full charges ($603.00 divided by 3). After the 75% discount, that is $50.25 of your current balance. This amount is already included in the $1,255.75 above, so do not count it twice.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "visit_record",
+     "line": 10
+    }
+   ],
+   "amount_usd": 50.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center's billing office",
+   "next_step": "Ask billing to change code 36415 from 3 units to 2 to match the visit record, and to send a corrected itemized bill."
+  },
+  {
+   "what_is_wrong": "The same set of knee pictures (code 73562) is listed twice on the same day at the same price. Nothing on the bill marks the second as a different knee or a repeat test, so it appears to be a duplicate. The extra line adds $259.00 to the full charges, or $64.75 of your current balance after the 75% discount. This amount is also already included in the $1,255.75 above.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 64.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center's billing office",
+   "next_step": "Ask billing to remove the second 73562 line, or to show you the imaging record proving that two separate sets were taken."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Were both of your knees X-rayed, or was one knee X-rayed twice? The visit record does not mention the knee pictures. If two sets were really taken, the second charge may be valid, but you would still owe $0 with the 100% discount.",
+  "Have you already paid anything on this account? The papers show no payments. If you have paid, ask for that money back once the discount is corrected.",
+  "The policy does not say which year's poverty guideline the hospital uses. I used the 2026 guideline because your care, application and decision were all in 2026. If the hospital says it used another year, ask it to show you the written rule."
+ ],
+ "case_id": "FB4-040"
+}

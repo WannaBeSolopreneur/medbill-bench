@@ -1,0 +1,88 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $1,734.00, but the form you signed giving up your surprise billing protection does not appear to be valid. The surgery was at an in-network hospital and was booked weeks ahead, so federal law required the notice to reach you at least 72 hours before surgery. You got it on November 13 at 5:30 PM for surgery on November 16 at 9:45 AM, which is only 64 hours and 15 minutes. Your protection still applies, so the surgeon cannot bill you more than your in-network share, listed as $134.25. The extra $1,599.75 is not owed. The next finding explains why the $134.25 should also drop to $0.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 1599.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group (the surgeon's billing office)",
+   "next_step": "Do not pay the $1,734.00. Call 555-0188 and follow up in writing. Say the notice came less than 72 hours before surgery, so the consent is not valid, and ask for a corrected bill limited to your in-network share. Send copies of the consent form and the insurer's explanation of benefits. If they refuse, file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "Your insurer charged you past your yearly limit. The 2026 in-network limit is $8,250.00 and $7,487.00 was already counted before the hospital claim, so only $763.00 was left. The hospital share was set at $1,192.75, which is $429.75 too much. The hospital claim was processed first and used up the limit, so the surgeon's $134.25 share, processed later, should be $0. That share counts toward the in-network limit because the surprise billing protection applies. Together, $429.75 plus $134.25 is $564.00 you do not owe.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 564.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan (your insurer) must reprocess both claims. The hospital and surgeon must then correct their bills.",
+   "next_step": "Call the plan at 555-0132 and ask it to reprocess claims C1351277 (hospital) and C5957700 (surgeon) using the $8,250.00 yearly limit. Your share should be $763.00 for the hospital and $0 for the surgeon. If the plan refuses, file a written appeal by the deadline in its appeal instructions. Tell the hospital at 555-0115 that the claim is under review, ask it to hold the account, and pay $763.00 once the bill is corrected."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [
+  "Did any other 2026 claims get processed around the same time? Ask the plan to confirm your yearly total, since other claims could change how the remaining $763.00 is split between providers.",
+  "If the plan counts the surgeon claim before the hospital claim, the split would be $134.25 to the surgeon and $628.75 to the hospital. The total you owe would still be $763.00."
+ ],
+ "case_id": "FB4-072"
+}

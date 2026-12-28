@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 549.0,
+ "questions": [
+  "Did you receive and deposit refund check 30229 for $463.68? The hospital recorded it on November 26, 2026. Your corrected surgery responsibility was $512.32, and you originally paid $976.00. The refund accounts for the difference, leaving your surgery balance at $0.00. If you never received the check, call hospital billing at 555-0176 and request a replacement.",
+  "Why did the insurer apply 20% coinsurance to your October surgery when your plan summary lists 25%? The lower rate benefited you, so there is no demonstrated overcharge. You can confirm the applicable rate with the insurer at 555-0106.",
+  "The separate November 12 outpatient bill matches the insurer's explanation of benefits and your 25% coinsurance rate. Have you already paid any portion of that $549.00 balance? If not, pay it by January 10, 2027, or arrange a payment plan with the hospital."
+ ],
+ "case_id": "FB4-035"
+}

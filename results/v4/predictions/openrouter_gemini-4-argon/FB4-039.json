@@ -1,0 +1,106 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 3 units of routine blood draw (CPT 36415) on the same day for $552.00 ($184.00 per unit). Under Medicare (CMS) coding rules, CPT 36415 has a Medically Unlikely Edit (MUE) limit of 1 unit per patient per day, so 2 of the 3 units ($368.00) are overbilled.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 368.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing department",
+   "next_step": "Ask Quillfell Medical Center to remove 2 units of CPT 36415 ($368.00) in accordance with CMS coding rules."
+  },
+  {
+   "what_is_wrong": "The hospital billed $19.00 for the professional reading of the ankle X-ray (CPT 73610-26) in addition to the full ankle X-ray charge (CPT 73610), even though the reading was performed and separately billed by Clovershaw Radiology Group.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 19.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing department",
+   "next_step": "Ask Quillfell Medical Center to remove the duplicate $19.00 charge for code 73610-26 from the hospital bill."
+  },
+  {
+   "what_is_wrong": "You submitted a complete financial assistance application within the 240-day deadline showing a household of 7 with an annual income of $143,214.00, which is under 300% of the Federal Poverty Guideline ($150,120 for a family of 7 in 2026). Under the hospital's Financial Assistance Policy, you qualify for a 100% discount on the entire hospital bill, but the discount has not been applied.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 2547.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center financial assistance / billing department",
+   "next_step": "Contact Quillfell Medical Center to confirm processing of your November 23, 2026 financial assistance application and have the 100% discount applied to reduce your hospital balance to $0.00. Pay only the $28.00 bill from Clovershaw Radiology Group."
+  }
+ ],
+ "patient_should_owe": 28.0,
+ "questions": [],
+ "case_id": "FB4-039"
+}

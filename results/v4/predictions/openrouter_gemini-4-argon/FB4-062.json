@@ -1,0 +1,121 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine bilateral screening mammogram (CPT 77067) at an in-network provider was wrongly applied to your deductible. Because your health plan is not grandfathered and this was a routine screening order for a patient over age 40 with average risk and no symptoms, preventive care rules require the insurer to cover it at 100% with $0 cost-sharing.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 6
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan and Lindenbeck Breast Imaging Center",
+   "next_step": "Call Emberholt Shared Health Plan to reprocess claim C7177482 as a preventive screening mammogram with $0 deductible and $0 patient share, and notify Lindenbeck Breast Imaging Center that the claim is being reprocessed."
+  },
+  {
+   "what_is_wrong": "Pebblestead Regional Hospital billed you for the doctor's professional reading of your head CT (CPT 70450-26) on its hospital facility statement, in addition to the technical scan charge (CPT 70450). However, the radiology report shows the scan was read by Lindenbeck Radiology Group, which separately billed you for 70450-26 on a professional claim. You should not be billed twice for the same reading.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 3
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital and Emberholt Shared Health Plan",
+   "next_step": "Contact Pebblestead Regional Hospital billing and Emberholt Shared Health Plan to remove the duplicate professional reading charge (70450-26, $9.30 patient share) from the hospital outpatient claim."
+  },
+  {
+   "what_is_wrong": "Your cost-sharing for the November 5, 2026 outpatient visit exceeds your plan's $7,000.00 in-network yearly out-of-pocket limit. Before this claim, $6,940.00 had already counted toward your yearly limit, leaving at most $60.00 that you can be required to pay for in-network care for the rest of 2026. Even after removing the duplicate $9.30 charge on the hospital bill (leaving $117.80 on the hospital bill plus $9.30 on the radiology doctor bill, or $127.10 total), you are being billed $67.10 above your remaining $60.00 yearly limit.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 67.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan, Pebblestead Regional Hospital, and Lindenbeck Radiology Group",
+   "next_step": "Ask Emberholt Shared Health Plan to apply your $7,000.00 yearly out-of-pocket maximum to the November 5, 2026 claims so that your combined responsibility across Pebblestead Regional Hospital and Lindenbeck Radiology Group is capped at $60.00."
+  }
+ ],
+ "patient_should_owe": 60.0,
+ "questions": [
+  "Did the $6,940.00 already counted toward your $7,000.00 yearly out-of-pocket limit include the $301.00 deductible from the October 20, 2026 mammogram claim? If it did, once that $301.00 is removed as preventive care, your prior out-of-pocket total would drop to $6,639.00, meaning you would owe the full valid coinsurance for the November 5 visit ($117.80 to the hospital + $9.30 to the radiology group = $127.10) instead of being capped at $60.00.",
+  "Has Lindenbeck Radiology Group's claim for $9.30 been processed by Emberholt Shared Health Plan yet, and which of the two November 5 claims (hospital or radiology group) should receive the remaining $60.00 out-of-pocket payment once reprocessed?"
+ ],
+ "case_id": "FB4-062"
+}

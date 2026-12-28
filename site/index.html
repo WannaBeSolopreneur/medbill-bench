@@ -185,10 +185,28 @@ Report the set used, the score, the problems caught and the false alarms on clea
     <p class="repo"><a href="https://github.com/WannaBeSolopreneur/medbill-bench#reproduce">Full instructions on GitHub</a></p>
 
     <div class="board" id="leaderboard" tabindex="-1" role="group" aria-labelledby="boardTitle">
-      <h2 id="boardTitle">How the models scored on version 3</h2>
-      <p class="big">These are version 3 results, from 30 cases with 31 planted mistakes. No model has been run on version 4 yet. Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. Every model worked from memory, using only the patient's documents and instructions, with no Medicare lookup tools.</p>
-      <div class="chart" id="rows"></div>
-      <p class="finding">On version 3, large cloud models found 26 to 30 of 31 planted mistakes, with 3 or 4 false alarms. Small open models found 6 to 18, with 57 to 81 false alarms. A plain rules script with no AI found 26 of 31, with 0 false alarms.</p>
+      <h2 id="boardTitle">How the models scored on version 4</h2>
+      <p class="big">These are the 100 public cases of version 4, with 140 planted problems. Each model answered from memory, without tools. A twin pair counts once, so the score is out of 80. A point is earned only when every planted problem is found, with the right amount and the right cited lines, and no false alarm is raised.</p>
+      <div class="full v4">
+        <div class="scroll">
+          <table>
+            <thead><tr><th scope="col">Model</th><th scope="col">Score<br>out of 80</th><th scope="col">Problems caught<br>out of 140</th><th scope="col">False alarms<br>on clean cases</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><b>Claude Opus 5.6</b></th><td>53 <span class="pct">66.2%</span></td><td>115</td><td>5</td></tr>
+              <tr><th scope="row"><b>GPT-6.3 Astra</b></th><td>46 <span class="pct">57.5%</span></td><td>106</td><td>7</td></tr>
+              <tr><th scope="row"><b>Gemini 4 Argon</b></th><td>45 <span class="pct">56.2%</span></td><td>103</td><td>8</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="finding">All three models saved a readable answer for every case. The rules have not yet been reviewed by a certified coder. Full results are in the <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4/v4_leaderboard.md">version 4 leaderboard on GitHub</a>.</p>
+      <details class="older">
+        <summary>Version 3 results</summary>
+        <h3 id="v3Title">How the models scored on version 3</h3>
+        <p class="big">These are version 3 results, from 30 cases with 31 planted mistakes. Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. Every model worked from memory, using only the patient's documents and instructions, with no Medicare lookup tools.</p>
+        <div class="chart" id="rows"></div>
+        <p class="finding">On version 3, large cloud models found 26 to 30 of 31 planted mistakes, with 3 or 4 false alarms. Small open models found 6 to 18, with 57 to 81 false alarms. A plain rules script with no AI found 26 of 31, with 0 false alarms.</p>
+      </details>
     </div>
   </div>
 </section>

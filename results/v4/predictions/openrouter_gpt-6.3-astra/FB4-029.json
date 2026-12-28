@@ -1,0 +1,66 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You qualify for 100% financial assistance under the hospital's own policy. Your household income of $110,688 for seven people is below 250% of the applicable federal poverty guideline. You completed your application within the hospital's 240-day deadline. The entire $5,086 emergency visit bill should be covered by financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 5086.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital's financial assistance and billing departments.",
+   "next_step": "Call hospital billing at 555-0110 and reference account KL-68260. Ask them to confirm receipt of your October 31 financial assistance application, apply the 100% discount, and send you a corrected statement showing a zero balance. Ask them to put billing and collections on hold while they process your application. Keep copies of your application, income proof, and all correspondence."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Has the hospital confirmed receipt of your completed financial assistance application or sent you a written approval or denial? Your papers do not include a decision."
+ ],
+ "case_id": "FB4-029"
+}

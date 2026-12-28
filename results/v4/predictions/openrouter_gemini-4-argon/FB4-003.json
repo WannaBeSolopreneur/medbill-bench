@@ -1,0 +1,40 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The clinic billed Medicare for 120 units (120 mg) of denosumab (HCPCS code J0897, billed per 1 mg), but the drug log shows you were given 1 package of NDC 55513-0710-01 (Prolia, which is a 60 mg single-dose syringe) with no discarded amount. Because you received 60 mg instead of 120 mg, the clinic billed for double the units actually given, doubling your coinsurance for the drug ($640.77 instead of about $320.39).",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 320.39,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniper Hollow Specialty Clinic billing department and Medicare Part B",
+   "next_step": "Call Juniper Hollow Specialty Clinic Billing at 555-0121, point out that NDC 55513-0710-01 is a 60 mg package while the claim billed 120 units of J0897, and ask them to submit a corrected claim to Medicare for 60 units and place your account on hold until Medicare reprocesses the claim."
+  }
+ ],
+ "patient_should_owe": 323.45,
+ "questions": [],
+ "case_id": "FB4-003"
+}

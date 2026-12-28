@@ -1,0 +1,65 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 2 units of routine blood draw (CPT 36415) on the same date of service. Under Medicare (CMS) coding rules (Medically Unlikely Edits), routine venipuncture (36415) may only be billed up to 1 unit per day, making the second unit ($270.00) an overcharge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 270.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rushfold Memorial Hospital billing department",
+   "next_step": "Contact Rushfold Memorial Hospital billing at 555-0155 and ask them to remove the duplicate unit of CPT 36415 ($270.00) per CMS coding rules, reducing the hospital balance from $8,393.00 to $8,123.00."
+  },
+  {
+   "what_is_wrong": "Embergate Anesthesia Partners billed 11.0 time units, but the anesthesia record shows anesthesia lasted 124 minutes (12:00 PM to 2:04 PM). Under Medicare (CMS) 15-minute time unit rules, 124 minutes equals 8.3 time units (124 / 15 = 8.27, rounded to one decimal place). This resulted in an overcharge of 2.7 time units at $82.00 per unit ($221.40).",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners billing department",
+   "next_step": "Contact Embergate Anesthesia Partners at 555-0106, provide the anesthesia start and end times (124 minutes = 8.3 time units + 3 base units = 11.3 total units), and request a corrected bill for $926.60 instead of $1,148.00."
+  }
+ ],
+ "patient_should_owe": 10307.6,
+ "questions": [],
+ "case_id": "FB4-099"
+}

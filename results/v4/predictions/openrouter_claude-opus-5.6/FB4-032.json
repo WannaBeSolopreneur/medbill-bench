@@ -1,0 +1,122 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $4,367.00, but the form you signed does not appear to be valid. The surgeon was out of network at an in-network hospital, so federal surprise billing rules limit you to your in-network share unless you gave proper consent. Your appointment was made on October 17, more than 72 hours ahead, so the notice had to reach you at least 72 hours before surgery. You got it October 30 at 5:15 PM for surgery on November 2 at 7:00 AM, which is only about 62 hours. Your insurer set your in-network share at $179.00, so the other $4,188.00 is not owed. The yearly limit problem below may reduce the $179.00 as well.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 4188.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossbrae Surgery Group",
+   "next_step": "Do not pay the $4,367.00. Call 555-0147, then write to say the notice came less than 72 hours before surgery, so the consent is not valid. Ask for a corrected bill and for the account to be kept out of collections. Include copies of the consent form and the insurer's explanation of benefits. If they refuse, call the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill counts too much time. The record shows 7:00 AM to 8:33 AM, which is 93 minutes. Under the Medicare rules named on the bill, one time unit is 15 minutes, so this should be 6.2 units, not 9.3. The correct allowed amount is (5 + 6.2) x $63.00 = $705.60, and your 10% share is $70.56 instead of $90.09. That is $19.53 too much, before the yearly limit is applied.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcombe Anesthesia Partners",
+   "next_step": "Call 555-0102 and ask them to correct the time units from 9.3 to 6.2, send a corrected claim to Bramgarth Mutual, and send you a new bill."
+  },
+  {
+   "what_is_wrong": "Your costs go over your plan's yearly limit. The limit is $7,500.00, and $6,869.00 was already counted before the hospital claim, so only $631.00 was left. The hospital share of $915.20 is $284.20 over that by itself. Once the hospital claim uses up the $631.00, the surgeon share ($179.00) and corrected anesthesia share ($70.56) should be $0, because both count toward the in-network limit. The three corrected shares add up to $1,164.76, which is $533.76 over what was left. This amount does not repeat dollars from the other two findings.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 533.76,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramgarth Mutual Health Plan, which must reprocess the claims. The hospital, surgeon and anesthesia group must then correct their bills.",
+   "next_step": "Call Bramgarth Mutual at 555-0178. Ask them to apply the $7,500.00 limit to claims C9985552 and C1289553 and to the anesthesia claim, and to send new explanations of benefits. Ask all three billing offices to put your accounts on hold until then. If the plan refuses, file a written appeal."
+  }
+ ],
+ "patient_should_owe": 631.0,
+ "questions": [
+  "There is no insurer explanation of benefits for the anesthesia claim. Ask the plan whether any of that share was already in the $6,869.00 counted before the hospital claim. I assumed it was not. If it was, your total could be different.",
+  "I assumed the $631.00 goes to the hospital, because its claim was processed before the surgeon's. Ask the plan to confirm which provider should be paid before you pay.",
+  "None of the bills show a payment from you. If you have already paid any of them, tell each office, because you may be due a refund."
+ ],
+ "case_id": "FB4-032"
+}

@@ -1,0 +1,217 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed your CT scan separately even though it was done the day before your inpatient admission at the same hospital. Medicare's three-day payment rule includes this diagnostic test in the inpatient hospital payment. You should not have a separate outpatient coinsurance charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmoor Community Hospital billing department",
+   "next_step": "Call 555-0163 and ask the hospital to apply Medicare's three-day payment window, correct the outpatient and inpatient claims, and remove the $71.29 balance from account TL-90243."
+  },
+  {
+   "what_is_wrong": "The infusion clinic billed Medicare for 200 mg of pembrolizumab, but the medication record shows one package containing 100 mg, with none discarded. You were charged coinsurance for twice the documented amount. Your drug coinsurance should be $1,245.06 rather than $2,490.12.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 5
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 1245.06,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Driftthwaite Infusion Clinic",
+   "next_step": "Call 555-0177 and ask the clinic to reconcile the medication record with the 200 units billed under J9271. Ask for a corrected Medicare claim for 100 units and a revised balance of $1,273.72, including the infusion administration fee."
+  },
+  {
+   "what_is_wrong": "The surgeon charged separately for a routine recovery visit 31 days after your knee replacement. Medicare includes routine postoperative care in the surgery payment for 90 days. The same practice performed the surgery and retained responsibility for your aftercare.",
+   "evidence": [
+    {
+     "document": "surgery_record",
+     "line": 5
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 20.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group",
+   "next_step": "Call 555-0165 and ask the practice to remove the November 11 office visit charge under code 99213 because it falls within the knee replacement's 90-day global surgery period."
+  },
+  {
+   "what_is_wrong": "The surgical practice billed separately for both deep and surface wound cleaning at the same body site during the same session. Medicare generally pays only for the deepest level of cleaning of the same wound. The record does not establish a separate wound or service to justify modifier 59 on the surface cleaning charge.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 21.63,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group",
+   "next_step": "Ask the practice to remove code 97597-59 and its $21.63 coinsurance unless it can provide clinical documentation showing that a distinct wound was treated separately."
+  },
+  {
+   "what_is_wrong": "The surgical practice billed both November visits as taking place in a doctor's office, using place-of-service code 11. Both visit records say you were treated in an on-campus hospital outpatient department, which ordinarily requires code 22. Medicare's professional payment rate can be lower in a hospital facility. This may further reduce the remaining $28.30 wound-cleaning charge.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 15
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 19
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group",
+   "next_step": "Ask the practice to correct the place-of-service code to 22 and have Medicare recalculate the professional fees using the applicable facility rate. Request a corrected statement before paying. The exact additional savings cannot be established from these papers alone."
+  }
+ ],
+ "patient_should_owe": 1302.02,
+ "questions": [
+  "The current bills total $2,660.09. The identifiable overcharges total $1,358.07, leaving $1,302.02 before any additional reduction for the incorrect place of service. What is Medicare's applicable 2026 facility-rate allowed amount for code 11042 in locality 13102-00? That amount is needed to determine your exact final balance.",
+  "Can the infusion clinic confirm that only one 100 mg package was administered, as documented, rather than a second package being omitted from the medication record?",
+  "Can the surgical practice document two distinct lower-back wounds? The supplied record shows the same site and session for both cleaning procedures.",
+  "Will all three providers place the disputed balances on hold while they correct their claims? Since you have not paid anything, request written confirmation of the holds and revised statements rather than paying the disputed amounts now. If a provider refuses to correct a Medicare claim, contact Medicare promptly and follow the appeal instructions and deadlines on your Medicare Summary Notice."
+ ],
+ "case_id": "FB4-023"
+}

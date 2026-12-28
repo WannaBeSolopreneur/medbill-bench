@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 109.98,
+ "questions": [
+  "Did Medicare apply its multiple-endoscopy payment rule to the two colonoscopy procedures on November 10? The visit record shows different treatment sites, but the procedures were performed during the same session. Ask the doctor's billing office to confirm that the allowed amounts reflect any required Medicare payment reduction.",
+  "Does your Medicare Summary Notice show that you owe $109.98? The bill's arithmetic is correct, the wound treatments were performed on different body sites, and the 13 additional skin treatments are documented. However, without Medicare's claim determination, I cannot independently confirm that the full $109.98 is payable. Compare the bill with your Medicare Summary Notice before paying."
+ ],
+ "case_id": "FB4-022"
+}

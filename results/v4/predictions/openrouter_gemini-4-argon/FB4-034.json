@@ -1,0 +1,89 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Duplicate charge for a wrist X-ray (CPT 73110) on the October 9, 2026 bill. The exact same procedure is billed twice on the same date without any modifier showing a second session or opposite wrist.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 290.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravendale General Hospital billing department",
+   "next_step": "Call the billing department at 555-0162 and ask them to remove the duplicate $290.00 charge for CPT 73110 on account EP-35609 and issue an updated statement."
+  },
+  {
+   "what_is_wrong": "As a 501(c)(3) tax-exempt hospital, Ravendale General Hospital violated federal IRS 501(r) rules by reporting account JT-34456 to credit bureaus on February 22, 2027\u2014only 90 days after the first bill date of November 24, 2026, before the mandatory 120-day waiting period ended. Additionally, the January 10, 2027 pre-collection notice stated an earliest reporting date of February 9, 2027, which was before the 120-day mark for both accounts.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ravendale General Hospital and the consumer credit reporting agencies",
+   "next_step": "Demand that the hospital immediately retract the credit bureau reporting for violating the 120-day waiting period under 26 CFR 1.501(r)-6, and request a Financial Assistance Application. Because you are still within the 240-day application period for both bills, submitting an application requires the hospital to suspend collection actions and remove the adverse credit reporting while your eligibility is reviewed."
+  },
+  {
+   "what_is_wrong": "The November 24, 2026 billing statement (account JT-34456) omits the required written notice informing the patient that financial assistance is available, which 501(c)(3) tax-exempt hospitals must include on all billing statements.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ravendale General Hospital billing department",
+   "next_step": "Point out the missing financial assistance notice on account JT-34456 when disputing the premature credit reporting and applying for financial assistance for both accounts."
+  }
+ ],
+ "patient_should_owe": 4824.0,
+ "questions": [
+  "Were both wrists X-rayed on October 9, 2026, or was the same wrist X-rayed in two separate clinical sessions? If not, the second $290.00 charge for code 73110 is a billing error.",
+  "What is your household income? Since you are uninsured and still within 240 days of the first bill dates (October 23, 2026 and November 24, 2026), applying for the hospital's Financial Assistance Policy could significantly reduce or eliminate the remaining $4,824.00 balance."
+ ],
+ "case_id": "FB4-034"
+}

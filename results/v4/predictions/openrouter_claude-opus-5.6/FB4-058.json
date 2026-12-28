@@ -1,0 +1,85 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 40% discount, but its own policy calls for 75%. Your income of $73,510 for a household of 3 is about 269% of the 2026 federal poverty guideline ($27,320 for 3 people). That is in the 'above 250% and up to 300%' row, which gives 75% off. The policy table has no 40% discount, and the hospital's letter says it accepted your income and household size as you stated them. On the charges as billed, 75% off is $1,967.25, not $1,049.20, so you were billed $918.05 too much.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 918.05,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The hospital's financial assistance and billing office",
+   "next_step": "Call billing at 555-0124 and follow up in writing. Ask them to correct the discount to 75% under their own policy and send a new decision letter and a new statement. Include copies of your application, the approval letter and the policy table. Do not pay the $1,573.80 while this is being corrected, and ask them to put the account on hold."
+  },
+  {
+   "what_is_wrong": "You were charged for two versions of the same kidney ultrasound on the same day: a partial one (76775, $393.00) and a complete one (76770, $300.00). The complete scan already includes the partial one, so under the Medicare coding rules this bill uses, the two should not normally both be billed for the same visit. The $393.00 partial scan should come off. After the correct 75% discount, that lowers what you owe by $98.25.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 98.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The hospital's billing and coding department",
+   "next_step": "Ask for a coding review of 76775 and 76770 on October 11, 2026, and ask them to remove 76775. Total charges should drop from $2,623.00 to $2,230.00. With 75% off, your balance should be $557.50."
+  }
+ ],
+ "patient_should_owe": 557.5,
+ "questions": [
+  "Did you have two separate kidney ultrasounds at different times that day, for different medical reasons? The bill does not show this, but if the records do, the hospital might defend charging for both. In that case your balance with the 75% discount would be $655.75.",
+  "Have you already paid anything on this account? The statement shows no payments. If you have, that amount should be subtracted from the $557.50, and anything over it should be refunded.",
+  "New York law also limits what hospitals can charge patients with lower incomes, and that limit may be below $557.50. These papers do not show the figures needed to check it. Ask the hospital to confirm in writing that your corrected balance meets the New York State limit for your income, and ask about a payment plan if you need one."
+ ],
+ "case_id": "FB4-058"
+}

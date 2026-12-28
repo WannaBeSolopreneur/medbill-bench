@@ -1,0 +1,69 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is billing you its full charge of $1,394.00 for out-of-network emergency care. The federal No Surprises Act says an out-of-network hospital cannot bill you more than your in-network share for emergency care. Your plan says that share is $238.00, all applied to your deductible. The extra $1,156.00 is not yours to pay. The plan paying $0.00 does not change this, because you had not yet met your deductible.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1156.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cranemere Regional Hospital billing office",
+   "next_step": "Do not pay the $1,394.00. Call hospital billing at 555-0116, then follow up in writing with a copy of the explanation of benefits (claim C2547591). Ask them to lower account AB-10083 to $238.00 under the No Surprises Act, send a corrected statement, and keep the disputed amount out of collections. If they refuse, call your plan at 555-0153 and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The hospital charged for two overlapping blood counts on the same day. The blood cell count with white cell types (85025, $173.00) already includes everything in the plain blood cell count (85027, $70.00). Under the Medicare coding rules named on the bill, the two should not normally be billed separately for the same blood sample. The $70.00 line should come off. This $70.00 is part of the $1,156.00 in the other finding, so it is not subtracted a second time.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 70.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cranemere Regional Hospital billing office, which should send a corrected claim to Larchmere Mutual Health Plan",
+   "next_step": "On the same call, ask the hospital to remove code 85027 and send the plan a corrected claim. Then ask the plan whether the correction lowers your $238.00 share."
+  }
+ ],
+ "patient_should_owe": 238.0,
+ "questions": [
+  "Did the plan's $238.00 allowed amount include anything for the extra blood count (85027)? The explanation of benefits combines all services in one line, so I cannot tell. If it did, your share could be a little lower than $238.00.",
+  "Was the second blood count a separate, medically needed test on a different blood sample taken later that day? Nothing in these papers says so, but the hospital could confirm it from your records. If it was, that charge might be valid, but the hospital still could not bill you more than your in-network share.",
+  "Have you already paid the hospital anything? The papers show no patient payment. If you have paid, subtract it from the $238.00 and ask for a refund of anything above your correct share."
+ ],
+ "case_id": "FB4-033"
+}

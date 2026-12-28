@@ -1,0 +1,441 @@
+{
+ "benchmark": "FairBill Bench v4, 100 public cases (FB4-001 to FB4-100)",
+ "grading": "medbill_bench.v4.grader. A twin pair counts once, so the score is out of 80.",
+ "runs": [
+  {
+   "model": "Claude Opus 5.6",
+   "model_id": "anthropic/claude-opus-5.6",
+   "mode": "from memory, no tools",
+   "pairs_solved": 53,
+   "pairs": 80,
+   "score": 0.6625,
+   "problems_caught": 115,
+   "problems": 140,
+   "false_alarms_on_clean_cases": 5,
+   "twin_pairs_solved": 18,
+   "twin_pairs": 20,
+   "by_number_of_problems": {
+    "clean": {
+     "cases": 33,
+     "right": 29,
+     "right_balance": 29,
+     "balance_cases": 33
+    },
+    "1": {
+     "cases": 20,
+     "right": 18,
+     "right_balance": 17,
+     "balance_cases": 19
+    },
+    "2": {
+     "cases": 27,
+     "right": 19,
+     "right_balance": 18,
+     "balance_cases": 27
+    },
+    "3-5": {
+     "cases": 20,
+     "right": 6,
+     "right_balance": 13,
+     "balance_cases": 20
+    }
+   },
+   "by_rule": {
+    "V01": {
+     "caught": 1,
+     "problems": 5
+    },
+    "V02": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V03": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V04": {
+     "caught": 4,
+     "problems": 4
+    },
+    "V05": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V06": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V07": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V08": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V09": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V10": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V11": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V12": {
+     "caught": 2,
+     "problems": 6
+    },
+    "V13": {
+     "caught": 0,
+     "problems": 5
+    },
+    "V14": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V15": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V16": {
+     "caught": 8,
+     "problems": 8
+    },
+    "V17": {
+     "caught": 2,
+     "problems": 7
+    },
+    "V18": {
+     "caught": 8,
+     "problems": 8
+    },
+    "V19": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V20": {
+     "caught": 4,
+     "problems": 7
+    },
+    "V21": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V22": {
+     "caught": 0,
+     "problems": 4
+    },
+    "V23": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V24": {
+     "caught": 4,
+     "problems": 4
+    }
+   },
+   "right_balance": 77,
+   "balance_cases": 99,
+   "extra_findings_on_error_cases": 17,
+   "invalid_answers": 0,
+   "cost_usd": 4.8258,
+   "avg_latency_seconds": 15.7,
+   "report": "results/v4/eval_v4_openrouter_claude-opus-5.6.json",
+   "predictions": "results/v4/predictions/openrouter_claude-opus-5.6/"
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "model_id": "openai/gpt-6.3-astra",
+   "mode": "from memory, no tools",
+   "pairs_solved": 46,
+   "pairs": 80,
+   "score": 0.575,
+   "problems_caught": 106,
+   "problems": 140,
+   "false_alarms_on_clean_cases": 7,
+   "twin_pairs_solved": 16,
+   "twin_pairs": 20,
+   "by_number_of_problems": {
+    "clean": {
+     "cases": 33,
+     "right": 26,
+     "right_balance": 27,
+     "balance_cases": 33
+    },
+    "1": {
+     "cases": 20,
+     "right": 17,
+     "right_balance": 15,
+     "balance_cases": 19
+    },
+    "2": {
+     "cases": 27,
+     "right": 17,
+     "right_balance": 19,
+     "balance_cases": 27
+    },
+    "3-5": {
+     "cases": 20,
+     "right": 5,
+     "right_balance": 15,
+     "balance_cases": 20
+    }
+   },
+   "by_rule": {
+    "V01": {
+     "caught": 2,
+     "problems": 5
+    },
+    "V02": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V03": {
+     "caught": 4,
+     "problems": 5
+    },
+    "V04": {
+     "caught": 4,
+     "problems": 4
+    },
+    "V05": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V06": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V07": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V08": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V09": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V10": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V11": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V12": {
+     "caught": 0,
+     "problems": 6
+    },
+    "V13": {
+     "caught": 0,
+     "problems": 5
+    },
+    "V14": {
+     "caught": 6,
+     "problems": 7
+    },
+    "V15": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V16": {
+     "caught": 8,
+     "problems": 8
+    },
+    "V17": {
+     "caught": 2,
+     "problems": 7
+    },
+    "V18": {
+     "caught": 8,
+     "problems": 8
+    },
+    "V19": {
+     "caught": 6,
+     "problems": 7
+    },
+    "V20": {
+     "caught": 3,
+     "problems": 7
+    },
+    "V21": {
+     "caught": 5,
+     "problems": 7
+    },
+    "V22": {
+     "caught": 0,
+     "problems": 4
+    },
+    "V23": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V24": {
+     "caught": 2,
+     "problems": 4
+    }
+   },
+   "right_balance": 76,
+   "balance_cases": 99,
+   "extra_findings_on_error_cases": 35,
+   "invalid_answers": 0,
+   "cost_usd": 4.7172,
+   "avg_latency_seconds": 20.2,
+   "report": "results/v4/eval_v4_openrouter_gpt-6.3-astra.json",
+   "predictions": "results/v4/predictions/openrouter_gpt-6.3-astra/"
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "model_id": "google/gemini-4-argon",
+   "mode": "from memory, no tools",
+   "pairs_solved": 45,
+   "pairs": 80,
+   "score": 0.5625,
+   "problems_caught": 103,
+   "problems": 140,
+   "false_alarms_on_clean_cases": 8,
+   "twin_pairs_solved": 15,
+   "twin_pairs": 20,
+   "by_number_of_problems": {
+    "clean": {
+     "cases": 33,
+     "right": 28,
+     "right_balance": 28,
+     "balance_cases": 33
+    },
+    "1": {
+     "cases": 20,
+     "right": 16,
+     "right_balance": 14,
+     "balance_cases": 19
+    },
+    "2": {
+     "cases": 27,
+     "right": 14,
+     "right_balance": 15,
+     "balance_cases": 27
+    },
+    "3-5": {
+     "cases": 20,
+     "right": 6,
+     "right_balance": 13,
+     "balance_cases": 20
+    }
+   },
+   "by_rule": {
+    "V01": {
+     "caught": 1,
+     "problems": 5
+    },
+    "V02": {
+     "caught": 4,
+     "problems": 5
+    },
+    "V03": {
+     "caught": 3,
+     "problems": 5
+    },
+    "V04": {
+     "caught": 4,
+     "problems": 4
+    },
+    "V05": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V06": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V07": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V08": {
+     "caught": 4,
+     "problems": 5
+    },
+    "V09": {
+     "caught": 4,
+     "problems": 6
+    },
+    "V10": {
+     "caught": 5,
+     "problems": 6
+    },
+    "V11": {
+     "caught": 6,
+     "problems": 6
+    },
+    "V12": {
+     "caught": 0,
+     "problems": 6
+    },
+    "V13": {
+     "caught": 0,
+     "problems": 5
+    },
+    "V14": {
+     "caught": 6,
+     "problems": 7
+    },
+    "V15": {
+     "caught": 7,
+     "problems": 7
+    },
+    "V16": {
+     "caught": 7,
+     "problems": 8
+    },
+    "V17": {
+     "caught": 4,
+     "problems": 7
+    },
+    "V18": {
+     "caught": 8,
+     "problems": 8
+    },
+    "V19": {
+     "caught": 4,
+     "problems": 7
+    },
+    "V20": {
+     "caught": 6,
+     "problems": 7
+    },
+    "V21": {
+     "caught": 6,
+     "problems": 7
+    },
+    "V22": {
+     "caught": 0,
+     "problems": 4
+    },
+    "V23": {
+     "caught": 5,
+     "problems": 5
+    },
+    "V24": {
+     "caught": 3,
+     "problems": 4
+    }
+   },
+   "right_balance": 70,
+   "balance_cases": 99,
+   "extra_findings_on_error_cases": 33,
+   "invalid_answers": 0,
+   "cost_usd": 4.1839,
+   "avg_latency_seconds": 29.7,
+   "report": "results/v4/eval_v4_openrouter_gemini-4-argon.json",
+   "predictions": "results/v4/predictions/openrouter_gemini-4-argon/"
+  }
+ ]
+}

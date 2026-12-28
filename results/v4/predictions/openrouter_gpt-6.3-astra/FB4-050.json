@@ -1,0 +1,118 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you for both a limited kidney ultrasound and a complete kidney ultrasound on the same day. Under Medicare coding rules, the limited ultrasound is included in the complete ultrasound unless there is a documented reason to bill them separately. No such exception is shown on your bill.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 351.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblefell Memorial Hospital billing department",
+   "next_step": "Call 555-0188 and ask the hospital to remove the $351 charge for code 76775 because it is included in code 76770. Request a corrected itemized bill showing a balance of $12,692.00."
+  },
+  {
+   "what_is_wrong": "The anesthesia company billed for more time than your medical record supports. Your anesthesia lasted 53 minutes, from 7:20 AM to 8:13 AM. Under Medicare's 15-minute anesthesia unit rules, that is 3.5 time units when rounded to one decimal place, not the 4.9 units billed. Adding the 7 base units gives 10.5 units at $67 each, for a correct charge of $703.50 rather than $797.30.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 93.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossgate Anesthesia Partners billing department",
+   "next_step": "Call 555-0111 and request a corrected bill using the 53 minutes documented in your anesthesia record. Ask them to reduce your balance to $703.50."
+  },
+  {
+   "what_is_wrong": "The hospital charged $13,043.00 against its own good faith estimate of $12,152.00, an increase of $891.00. As a self-pay patient, you qualify for the federal patient-provider dispute resolution process because this provider's bill exceeded its estimate by at least $400. Even after removing the $351 ultrasound overcharge, the hospital bill is still $540.00 above its estimate. The excess is disputable, but it is not automatically cancelled.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 4
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 891.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pebblefell Memorial Hospital, or a federal patient-provider dispute resolution reviewer if the hospital will not resolve it",
+   "next_step": "Ask the hospital in writing to honor its $12,152.00 estimate and explain the additional services. If it refuses, start a federal patient-provider dispute through CMS at cms.gov/medical-bill-rights or call 1-800-985-3059. The filing deadline is March 1, 2027, which is 120 calendar days after the November 1 initial bill. Do not let negotiations delay filing. Keep copies of the estimate, original bill and any corrected bill. The $351 ultrasound error is already included in the $891 difference, so do not subtract it twice."
+  }
+ ],
+ "patient_should_owe": 14930.5,
+ "questions": [
+  "Can the hospital provide records showing why the kidney ultrasounds and blood tests were necessary and why they were not included in the original estimate?",
+  "Were the two kidney ultrasounds actually performed during separate, medically necessary encounters that would justify billing them separately?",
+  "Will the hospital agree to honor its original estimate? Your current combined bills total $15,375.30. After the two supported billing corrections, you should owe $14,930.50, including the surgeon's unchanged $1,535.00 bill. If the remaining $540.00 hospital estimate dispute is resolved entirely in your favor, your combined medical bills would fall to $14,390.50, before any dispute filing fee."
+ ],
+ "case_id": "FB4-050"
+}

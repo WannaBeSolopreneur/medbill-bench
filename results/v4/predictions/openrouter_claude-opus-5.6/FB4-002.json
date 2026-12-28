@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 10260.0,
+ "questions": [
+  "The papers look right under the estimate rules. You owe $6,510.00 to the hospital, $2,400.00 to the surgeon and $1,350.00 to the anesthesia group, for a total of $10,260.00.",
+  "The three bills together are $760.00 more than the first estimate of $9,500.00, but this does not give you a right to the federal dispute process. That process compares each provider's bill with that provider's own estimate, and the bill must be at least $400 higher. The hospital is $310.00 over ($6,510.00 against $6,200.00), and the surgeon matches its estimate exactly.",
+  "The anesthesia bill is compared with the new group's $1,350.00 estimate, not the first group's $900.00. The notice says the new estimate was given on October 16, 2026, more than one business day before your procedure, and the bill matches it. Did you actually receive that estimate by then? If not, the comparison could change, and you should ask about a dispute promptly. The deadline is generally 120 days from the first bill date.",
+  "Did you receive a splint on October 21, 2026? The hospital charged $230.00 for one, and it was not listed on the estimate. That alone does not make the charge wrong. If you did not get a splint, call Larkmere Billing at 555-0152 and ask them to review the charge.",
+  "Would paying all of this at once be hard? Before you pay, you can ask each billing office about financial assistance, a self-pay discount or a payment plan. The papers do not say whether you qualify, so the total above does not assume any reduction."
+ ],
+ "case_id": "FB4-002"
+}

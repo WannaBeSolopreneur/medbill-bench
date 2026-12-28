@@ -1,0 +1,13 @@
+{
+ "findings": [],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "I found no errors. Both bills add up: $1,180.00 for October 6, 2026 (WR-30551) and $640.00 for November 12, 2026 (WR-31874), for a total of $1,820.00. This is what you owe today, before any financial assistance.",
+  "The credit reporting of WR-30551 appears to follow the federal rules for nonprofit hospitals. It happened on February 22, 2027, which is 130 days after the first bill (at least 120 are required), 38 days after the written notice and 34 days after the phone call (at least 30 are required). WR-31874 was correctly left out. Did you actually receive the January 15 notice with the plain language summary, and the January 19 call? If not, tell the hospital, because that could change this answer.",
+  "Would you qualify for financial assistance? The papers do not show your income or the hospital's policy limits, so I cannot tell. You can still apply. Under the federal rules, the hospital must accept applications for at least 240 days after the first bill, which is about June 12, 2027 for WR-30551 and July 18, 2027 for WR-31874. Call 555-0171 now, ask for the policy, application and plain language summary, and apply for both accounts. A complete application on time requires the hospital to pause collection while it decides. If you are approved, your bill could drop and the hospital must take reasonable steps to remove the credit reporting.",
+  "WR-31874 has not been reported to credit agencies. Its 120-day waiting period ends about March 20, 2027, and the hospital would also need to give you at least 30 days' written notice before reporting it. Applying or arranging payment soon may help prevent that.",
+  "Does the WR-30551 debt actually appear on your credit reports? The major credit bureaus have had a voluntary policy of not showing medical debt less than one year old, and some states limit medical credit reporting. The papers do not show your state or your credit reports, so I cannot confirm whether either applies. Check your reports, and dispute the entry with the bureau if it should not be there.",
+  "Do the listed services match the care you received? I only have summary bills, so I cannot check the visit levels or tests against your medical records. You can ask the hospital for your records if something looks unfamiliar."
+ ],
+ "case_id": "FB4-015"
+}

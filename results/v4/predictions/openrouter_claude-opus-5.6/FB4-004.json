@@ -1,0 +1,64 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan applied your routine screening mammogram to your deductible and left you with the full $212.00. Federal law (the Affordable Care Act's preventive care rule) requires plans that are not grandfathered to cover this screening in network with no deductible, copay or coinsurance. You were 52, at average risk, had no symptoms, and your last screening was more than two years earlier. The imaging center was in network, and your plan is not grandfathered. Being self-funded does not exempt the plan. The plan should have paid the $212.00 allowed amount, so your share should be $0.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 8
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 212.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Beacon Ridge Employee Health Plan must reprocess the claim and pay the imaging center. The imaging center should then change your balance to $0.00.",
+   "next_step": "Do not pay the $212.00 for now. Call the plan's member help at 555-0181 about claim BR-26-55102. Ask them to reprocess it as an in-network preventive screening mammogram with no cost sharing, and to remove the $212.00 from your deductible total. Write down the date, the name of the person and a reference number. If they refuse, send a written appeal with the imaging order and the explanation of benefits. You generally have at least 180 days from when you received the plan's notice, but do it soon. Also call the imaging center's billing office at 555-0182 before the December 25, 2026 due date, tell them the claim is being corrected, and ask them to put account DV-5508 on hold and not send it to collections."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-004"
+}

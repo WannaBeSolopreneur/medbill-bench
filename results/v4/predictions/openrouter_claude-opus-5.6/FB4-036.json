@@ -1,0 +1,90 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October 10 bill charges $489.00 separately for closing a small cut (12001), on top of the leg splint (29515). The bill says it follows Medicare coding rules. Under those rules the cut repair is bundled into the splint when both are done at the same body site in the same session. The '59' added to the code claims the two were separate, but the visit record shows both on the right lower leg in session 1.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 489.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cloverham General Hospital billing and coding department",
+   "next_step": "Call 555-0124 and follow up in writing. Ask for a coding review of account GE-78224, removal of the 12001-59 charge, and a corrected bill showing $2,938.00. Include a copy of the visit record."
+  },
+  {
+   "what_is_wrong": "The hospital reported your debt to credit agencies too early. A tax-exempt hospital must wait at least 120 days after the first bill. When it groups several visits together, the 120 days run from the first bill for the most recent visit. That bill was dated November 26, 2026, so the earliest allowed date was about March 26, 2027. The hospital reported both accounts together on February 17, 2027, only 83 days after that bill. The 30-day warning notice does not replace the 120-day wait.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Cloverham General Hospital, which must ask the credit reporting agencies to remove the report",
+   "next_step": "Write to the hospital asking it to withdraw the credit reporting for both accounts and confirm this in writing. Also check your credit reports and dispute any entry for these accounts. At the same time, ask for the financial assistance policy and application and apply for both accounts. A complete application also requires the hospital to pause collection while it decides."
+  }
+ ],
+ "patient_should_owe": 3716.0,
+ "questions": [
+  "Would you qualify for financial assistance? No application is on file, and the papers do not show your income or the hospital's eligibility rules. You can generally apply until at least 240 days after the first bill: about June 16, 2027 for GE-78224 and July 24, 2027 for FM-60776. Approval could lower the $3,716.00, so consider applying before you pay.",
+  "Did you have the chest CT, shoulder X-ray and three-month blood sugar test on October 10? The visit record lists only the splint and the stitches, but it may cover procedures only, so this does not prove a mistake. If you do not remember them, ask for the full medical record and test results.",
+  "The November bill does not show a financial assistance notice, though tax-exempt hospitals are generally required to put one on billing statements. Was there another page or an insert with that information?",
+  "Delaware may have its own, stricter limits on reporting medical debt to credit agencies. I could not confirm this from your papers. The Delaware Attorney General's consumer protection office or a local legal aid group can tell you."
+ ],
+ "case_id": "FB4-036"
+}

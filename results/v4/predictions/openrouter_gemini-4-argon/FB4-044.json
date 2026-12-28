@@ -1,0 +1,90 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your household income of $68,275 for a family of 3 is at or below 250% of the 2026 federal poverty guideline ($68,300 for 3 people in the 48 states). Under the hospital's financial assistance policy, households up to 250% of the guideline qualify for a 100% discount, not the 75% discount that was applied.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 975.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital billing and financial assistance department",
+   "next_step": "Ask the hospital to update your financial assistance tier to the 100% discount level for a household of 3 at or below 250% of the federal poverty guideline and reduce your balance to $0.00."
+  },
+  {
+   "what_is_wrong": "Code 12001-59 (small cut closed with stitches, $612.00) was billed with modifier 59 alongside code 29515 (short leg splint)even though the visit record shows both were done on the same body site (right lower leg) in the same session. Under Medicare NCCI coding rules, modifier 59 cannot be used to unbundle procedures performed on the same anatomic site during the same encounter (worth $612.00 in gross charges, or $153.00 after the 75% discount).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 153.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital billing department",
+   "next_step": "Request that the hospital remove the improperly unbundled charge for code 12001-59."
+  },
+  {
+   "what_is_wrong": "Code 84484 (heart damage blood test / troponin) is billed for 6 units ($882.00 total, or $147.00 per unit), which exceeds the Medicare Medically Unlikely Edit (MUE) limit of 4 units per day by 2 units ($294.00 in gross charges, or $73.50 after the 75% discount).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 73.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital billing department",
+   "next_step": "Ask the hospital to reduce code 84484 from 6 units to the Medicare daily limit of 4 units."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-044"
+}

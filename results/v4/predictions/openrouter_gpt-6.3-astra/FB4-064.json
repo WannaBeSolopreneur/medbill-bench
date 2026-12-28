@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 40% financial assistance discount, but its own policy entitles you to 75%. Your accepted household income of $75,910 for three people is about 278% of the 2026 federal poverty guideline. The hospital should have discounted your original charges by $2,440.50 instead of $1,301.60.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 1138.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's financial assistance and billing departments",
+   "next_step": "Call 555-0170 and request a correction to the 75% financial assistance tier. Reference account NH-23660, the accepted household income and size, and the hospital's discount table. Ask for a revised approval letter and an itemized statement, and request a hold on collections while they correct the account."
+  },
+  {
+   "what_is_wrong": "The hospital separately charged for closing a cut using modifier 59, which indicates a distinct service. The visit record places the stitches and the short-leg splint on the same right lower leg during the same session. The record does not establish a separate site or session that would justify overriding the applicable billing restriction. The $696 charge represents $174 of your responsibility after the correct 75% discount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 174.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pewterwold Medical Center's medical coding and billing departments",
+   "next_step": "Request a coding review of CPT 12001-59 billed with CPT 29515. Ask the hospital to provide the clinical documentation supporting a distinct procedure under Medicare coding rules or remove the separate charge. Have the hospital apply your corrected 75% discount to the remaining charges."
+  }
+ ],
+ "patient_should_owe": 639.5,
+ "questions": [
+  "Does the hospital have additional clinical documentation establishing that the stitches treated a distinct injury that justified separate billing? If the hospital substantiates that charge, your balance after correcting financial assistance alone would be $813.50 rather than $639.50.",
+  "Were the two billed blood draws performed during separate encounters? Ask the hospital to explain the two units of CPT 36415 on line 14 of the bill. Multiple blood samples during one encounter generally do not justify multiple venipuncture charges. No additional reduction for this has been included in the total."
+ ],
+ "case_id": "FB4-064"
+}

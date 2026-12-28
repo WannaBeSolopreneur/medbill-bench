@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 4091.25,
+ "questions": [
+  "Did Ashgate Surgery Group receive the $389.25 plan payment shown on insurer_eob (line 9), and if so, should that payment be credited against your $1,792.00 balance on surgeon_bill?",
+  "Was the $246.00 in-network cost share from anesthesia_bill processed before insurer_eob_2 (and already included in the $1,863.00 counted toward your $4,000.00 yearly limit), or was it processed afterward (which would put your combined in-network cost sharing $162.25 over the $4,000.00 yearly limit)?"
+ ],
+ "case_id": "FB4-027"
+}

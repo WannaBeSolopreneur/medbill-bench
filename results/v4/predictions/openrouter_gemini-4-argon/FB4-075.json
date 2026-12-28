@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Glimmerbeck Regional Hospital is balance billing you $933.00 for an out-of-network emergency visit. Under federal law (the No Surprises Act), an out-of-network hospital cannot bill you more than your in-network cost-sharing amount ($325.00) for emergency care, which you have already paid.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 933.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Glimmerbeck Regional Hospital",
+   "next_step": "Contact Glimmerbeck Regional Hospital billing at 555-0166 with a copy of your Explanation of Benefits (Claim C6436522) and ask them to write off the remaining $933.00 balance under No Surprises Act protections for emergency care."
+  },
+  {
+   "what_is_wrong": "Bramstead Employee Health Plan did not credit the $325.00 deductible from your October 5 emergency visit toward your $1,200.00 in-network deductible when processing your November 1 MRI claim. Emergency cost-sharing must count toward your in-network deductible. With $325.00 already met, only $875.00 of the $950.00 allowed amount should go to your deductible, plus 10% coinsurance ($7.50) on the remaining $75.00, making your share $882.50 instead of $950.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 67.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramstead Employee Health Plan and Osierbrae Imaging Hospital",
+   "next_step": "Call Bramstead Employee Health Plan at 555-0171 to have the $325.00 deductible from Claim C6436522 applied to your in-network deductible and ask them to reprocess Claim C5316569 so the plan pays $67.50 to Osierbrae Imaging Hospital."
+  }
+ ],
+ "patient_should_owe": 882.5,
+ "questions": [],
+ "case_id": "FB4-075"
+}

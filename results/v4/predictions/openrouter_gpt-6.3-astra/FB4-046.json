@@ -1,0 +1,93 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged separately for two overlapping blood cell counts. Code 85025 already includes the blood cell count covered by code 85027. Under Medicare coding rules, these should not be billed separately for the same testing. The extra charge added $71.20 to your share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 71.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital's billing and coding department, followed by Ambershaw Employee Health Plan.",
+   "next_step": "Call hospital billing at 555-0124 and ask them to remove code 85027 because it is included in code 85025. Ask the hospital to submit a corrected insurance claim and request a revised explanation of benefits from your insurer."
+  },
+  {
+   "what_is_wrong": "Your approved financial assistance has not been applied to the bill. The hospital's policy limits your personal responsibility to 20% of gross charges, even when you have insurance. After removing the overlapping $220.00 blood test charge, the corrected gross charges are $2,259.00. Your maximum responsibility is therefore $451.80. Your corrected insurance share would be $706.00, so financial assistance must reduce it by another $254.20.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    },
+    {
+     "document": "assistance_letter",
+     "line": 5
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_letter",
+     "line": 11
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 254.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital's financial assistance and billing departments.",
+   "next_step": "Contact hospital billing immediately, since the original payment deadline has passed. Reference account BB-15674 and your November 9 approval letter. Ask them to apply the 20% financial assistance charge limit to the corrected gross charges, place the account on hold while both errors are resolved, and send you a revised statement showing a balance of $451.80. Do not pay the original $777.20 balance."
+  }
+ ],
+ "patient_should_owe": 451.8,
+ "questions": [
+  "Has the hospital already issued an updated statement reflecting your financial assistance approval? The statement provided is dated November 3, six days before your approval.",
+  "Was the second blood cell count performed at a different time for a separately documented medical reason? If the hospital can establish that it was a legitimately billable repeat test, the financial assistance limit would instead be $495.80.",
+  "Have you already paid any other in-network medical expenses toward your $6,500 annual out-of-pocket limit in 2026? If you were close to that limit, your responsibility could be even lower."
+ ],
+ "case_id": "FB4-046"
+}

@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 1659.0,
+ "questions": [
+  "Did you have two separate sets of ankle X-rays? Lines 13 and 14 of hospital_bill each charge $200. The second has modifier 76, which indicates a repeated procedure. Ask the hospital for the X-ray reports to confirm that both were performed. If only one was performed, ask them to remove the extra $200 charge.",
+  "Did you receive the three-month blood sugar test (HbA1c) billed for $169 on line 12 of hospital_bill? If you are unsure, request the laboratory results to verify it.",
+  "Do you qualify for financial assistance or an uninsured-patient discount? Lines 17\u201318 of hospital_bill confirm that financial assistance is available. Ask the hospital for its policy and application, and request that it pause collection while your application is reviewed."
+ ],
+ "case_id": "FB4-053"
+}

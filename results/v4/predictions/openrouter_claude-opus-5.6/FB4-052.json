@@ -1,0 +1,95 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic billed for more infliximab than its record shows you were given. The package code on the drug log is for a 100 mg vial. Four vials is 400 mg, or 40 billing units of 10 mg each. The clinic billed 50 units (500 mg), and the log shows nothing was discarded. Medicare approved $1,492.80 for 50 units, or $29.856 per unit. For 40 units, the approved amount would be $1,194.24 and your 20% share would be $238.85, not $298.56.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 59.71,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorreldale Infusion Clinic's billing office. It should send Medicare a corrected claim for 40 units and return any overpayment to Medicare.",
+   "next_step": "Call 555-0169 about account GF-83663. Say the drug log shows 4 vials (400 mg) but 50 units were billed. Ask for a corrected Medicare claim and a new statement. With this fixed, your balance there should be $264.68 ($238.85 for the drug plus $25.83 for the infusion). If they refuse, call 1-800-MEDICARE or appeal by the deadline on your full Medicare notice, generally 120 days after you receive it."
+  },
+  {
+   "what_is_wrong": "The surgical group billed the November 23 and November 27 care as if it took place in a doctor's office (place code 11). Its own records say both visits were in an on-campus hospital outpatient department, which is normally place code 22. Medicare's doctor fee for these services is lower in a hospital setting, so the allowed amounts and your 20% shares are too high. The papers do not show the correct hospital-setting fees. The $33.00 reduction is my rough estimate from general knowledge of Medicare rates, not a confirmed figure.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 19
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 33.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ottermere Medical and Surgical Group's billing office. It should correct the place of service on the Medicare claims for both dates.",
+   "next_step": "Call 555-0184 about account AC-74026. Ask them to correct the place of service for both dates, have Medicare reprocess the claims at the facility rate, and send a new statement. Ask them to put the $57.22 balance on hold until then. Pay the amount on the corrected statement, not my estimate."
+  }
+ ],
+ "patient_should_owe": 288.9,
+ "questions": [
+  "The $288.90 total is partly an estimate: $264.68 for the infusion clinic, worked out from your papers, plus about $24.22 for the surgical group, which depends on Medicare's exact 2026 facility fees for your area. If the surgical group's bill did not change at all, the total would be $321.90.",
+  "Do you have a Medicare Summary Notice for November 23 and November 27? It is not in these papers. It would confirm what Medicare processed and what you may be billed.",
+  "Have you already paid any of these bills? The statements show no patient payments. If you paid the full balances, the overcharges should be refunded.",
+  "Did the hospital bill you separately for November 23 or November 27? A hospital outpatient department can charge its own facility fee and coinsurance. That is not in these papers or in my total.",
+  "The November 27 wound care took place within the 90-day period after your October 15 knee replacement. The treated areas were your lower back and right heel, not your knee, so I did not call the charges wrong. Ask the surgical group whether the care was unrelated to the surgery and whether the claim needs modifier 79 to show that."
+ ],
+ "case_id": "FB4-052"
+}

@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "patient_should_owe": 4563.52,
+ "questions": [
+  "On insurer_eob (line 9), the health plan lists a payment of $774.40 toward Dappledale Surgery Group's $2,935.00 charge. Even though you signed a valid notice and consent form waiving balance-billing protections for the $2,935.00 charge, you should confirm whether that $774.40 payment was paid to the surgeon and should be credited against your $2,935.00 balance.",
+  "After the hospital claim of $1,428.60 is added to your prior in-network spending of $4,272.00 (insurer_eob_2, lines 10-11), your in-network out-of-pocket total reaches $5,700.60, leaving $49.40 before reaching your $5,750.00 yearly in-network limit (plan_summary, line 7). You should check with your insurer whether the $199.92 in-network anesthesia bill was already included in the $4,272.00 prior total or if your share on the anesthesia bill should be capped at the remaining $49.40."
+ ],
+ "case_id": "FB4-030"
+}

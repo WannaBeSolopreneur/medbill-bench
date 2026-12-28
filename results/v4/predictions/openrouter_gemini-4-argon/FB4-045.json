@@ -1,0 +1,34 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The doctor's bill uses Place of Service code 11 (office), which charges the higher non-facility Medicare rate, even though your visit record shows the care took place at an on-campus hospital outpatient department (Place of Service code 22). Under Medicare Part B, professional services in a hospital outpatient department must be billed at the lower facility rate, reducing the allowed amount and your 20% coinsurance.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 28.52,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Eldercote Medical Associates billing department",
+   "next_step": "Call Eldercote Medical Associates at 555-0115 and ask them to submit a corrected claim to Medicare using Place of Service code 22 (On Campus-Outpatient Hospital) instead of 11, then send you an updated statement with the lower facility coinsurance amount."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "What is the exact 2026 Medicare Part B facility allowed amount for code 99214 in payment locality 12302-01 so that the exact reduced 20% coinsurance can be calculated?"
+ ],
+ "case_id": "FB4-045"
+}

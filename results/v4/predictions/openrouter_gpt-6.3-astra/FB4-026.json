@@ -1,0 +1,67 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You qualify for a 100% financial assistance discount under the hospital's own policy. Your household income of $110,688 for seven people is below 250% of the 2026 federal poverty guideline. You completed your application within the allowed 240 days. The bill still shows the full $4,361 without this discount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 4361.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital's financial assistance and billing departments.",
+   "next_step": "Call 555-0110 and reference account KL-68260. Ask the hospital to process your October 31 financial assistance application, apply the 100% discount under its written policy, and send you a corrected statement showing a zero balance. Ask it to put billing and collections on hold while it processes your application. Keep copies of your application, income proof and policy. If assistance is denied, request the reason in writing and appeal using the hospital's published income limits."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Has the hospital received and processed your completed financial assistance application? The papers do not include an approval or denial letter.",
+  "Has the hospital sent a revised statement since your application? The original bill predates your application, so it may not reflect the financial assistance decision."
+ ],
+ "case_id": "FB4-026"
+}

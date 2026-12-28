@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital owes you a $175.00 refund. You paid $480.00, but your insurance company's corrected explanation of benefits reduced your share to $305.00. The hospital received an additional $175.00 from your insurer but has not refunded your overpayment. Its zero balance means you owe nothing more, not that your refund has been issued.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 175.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Copperfield Day Surgery Hospital's billing department.",
+   "next_step": "Call 555-0191 and request a $175.00 overpayment refund for account CD-71926. Explain that corrected claim MT-88120-2 reduced your responsibility to $305.00 after you had already paid $480.00. Ask for the refund to be returned to your credit card, written confirmation, and an expected refund date. Keep your receipt, corrected explanation of benefits, and account history. You do not need to pay anything more."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-018"
+}

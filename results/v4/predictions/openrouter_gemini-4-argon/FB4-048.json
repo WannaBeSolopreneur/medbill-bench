@@ -1,0 +1,89 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine in-network screening mammogram (code 77067) was applied to your deductible for $271.00. Under preventive care rules for non-grandfathered health plans, routine screening mammograms for average-risk patients must be covered at 100% with no deductible or cost-sharing.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 6
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 271.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelcote Employee Health Plan and Dapplefold Breast Imaging Center",
+   "next_step": "Contact Hazelcote Employee Health Plan to reprocess claim C8153625 as preventive care with $0 patient cost-sharing, and ask Dapplefold Breast Imaging Center to hold account LH-90260 until the updated Explanation of Benefits arrives."
+  },
+  {
+   "what_is_wrong": "Cinderholt Memorial Hospital is an in-network provider billing you $481.25 based on $1,925.00 in allowed charges, but your insurer's Explanation of Benefits sets the total allowed amount at $1,347.00 and your 25% coinsurance share at $336.75 (moreover, $481.25 would also exceed your remaining $425.00 before reaching the $8,250.00 yearly out-of-pocket limit). You do not owe the $144.50 above the EOB patient share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    }
+   ],
+   "amount_usd": 144.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderholt Memorial Hospital",
+   "next_step": "Contact Cinderholt Memorial Hospital billing at 555-0196 with a copy of Explanation of Benefits claim C7810495 and ask them to adjust your balance on account NW-64109 down to $336.75."
+  }
+ ],
+ "patient_should_owe": 336.75,
+ "questions": [],
+ "case_id": "FB4-048"
+}

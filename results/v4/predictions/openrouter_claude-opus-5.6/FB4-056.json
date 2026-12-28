@@ -1,0 +1,92 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $1,848.00, but you should owe only your in-network share of $64.60. The surgeon is out of network, but the hospital is in network, so federal surprise billing rules protect you. The form you signed does not remove that protection because you got it too late. Your surgery was booked about a month ahead, so the notice had to reach you at least 72 hours before surgery. You received it on October 21 at 8:30 AM for surgery on October 23 at 11:15 AM, which is about 51 hours before.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 1783.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thornfell Surgery Group (billing 555-0139)",
+   "next_step": "Do not pay the $1,848.00. Write to Thornfell Surgery Group and say the consent is not valid because you received the notice less than 72 hours before a surgery booked on September 24. Ask for a corrected bill of $64.60, and include copies of the consent form and the insurer's explanation of benefits. If they refuse, call your plan at 555-0173 and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for too much time. The record shows 58 minutes, from 11:15 AM to 12:13 PM. Under the Medicare rules named on the bill, each 15 minutes is one unit, so 58 minutes is 3.9 units, not the 6.5 billed. The correct allowed amount is (3 base units + 3.9 time units) x $88.00 = $607.20. Your 10% share is $60.72, not $83.60.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 22.88,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenwold Anesthesia Partners (billing 555-0136)",
+   "next_step": "Ask Ravenwold Anesthesia Partners to correct the time units from 6.5 to 3.9 to match their own anesthesia record, send a corrected claim to your plan, and send you a new bill for $60.72."
+  }
+ ],
+ "patient_should_owe": 744.52,
+ "questions": [
+  "There is no explanation of benefits from your plan for the anesthesia bill. Ask the plan for one, and check that it matches the corrected claim before you pay.",
+  "The papers do not show any payments you have already made. The $744.52 total assumes you have paid nothing: $64.60 to the surgeon, $60.72 for anesthesia and $619.20 to the hospital. The hospital bill matches your plan's explanation of benefits, and I found no problem with it. If you already paid the surgeon or anesthesia group more than these amounts, ask for the extra back."
+ ],
+ "case_id": "FB4-056"
+}

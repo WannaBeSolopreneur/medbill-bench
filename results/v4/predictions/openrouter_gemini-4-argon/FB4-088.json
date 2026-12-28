@@ -1,0 +1,166 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon's group is balance billing you $5,251.60 above your $161.40 in-network share ($5,413.00 total bill). Under the No Surprises Act, because your surgery was scheduled in advance (on October 5 for October 29), the balance billing waiver had to be given to you at least 72 hours before the surgery. You received it on October 27 at 12:00 PM for an October 29 at 8:00 AM surgery (only 44 hours before), making the consent invalid.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 5251.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Contact Brambourne Surgery Group billing and state that the balance billing consent form is invalid under the No Surprises Act because it was provided less than 72 hours before a scheduled surgery, and ask them to reduce your bill to the in-network share of $161.40 (or less after unbundling is corrected)."
+  },
+  {
+   "what_is_wrong": "Brambourne Surgery Group billed $928.00 for a diagnostic shoulder arthroscopy (CPT 29805, 'look only') alongside a surgical shoulder arthroscopy on the same shoulder in the same session (CPT 29827). Under Medicare (CMS) coding rules, a diagnostic endoscopy is always included in a surgical endoscopy on the same body site and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Brambourne Surgery Group and Dapplemoor Shared Health Plan",
+   "next_step": "Ask Brambourne Surgery Group to remove CPT 29805 and submit a corrected claim to Dapplemoor Shared Health Plan, which may also lower your $161.40 coinsurance if the insurer included 29805 in the allowed amount."
+  },
+  {
+   "what_is_wrong": "Brindledale Anesthesia Partners billed at 100% of the full rate ($1,305.00 allowed, $130.50 patient share) even though the anesthesia record shows two cases were medically directed at the same time. Under Medicare (CMS) coding rules, concurrent medical direction of 2 cases is paid at 50% of the full fee ($652.50 allowed, reducing your 10% share by $65.25 to $65.25).",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindledale Anesthesia Partners",
+   "next_step": "Ask Brindledale Anesthesia Partners to rebill the claim with the appropriate medical direction modifier for 2 concurrent cases (50% allowance) and adjust your coinsurance to $65.25."
+  },
+  {
+   "what_is_wrong": "Bramcote Medical Center is billing you $1,645.60 based on a higher allowed amount ($16,456.00) than the $10,202.00 allowed amount and $1,020.20 patient responsibility established by your insurer's Explanation of Benefits for that exact claim.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center",
+   "next_step": "Send Bramcote Medical Center a copy of your Explanation of Benefits (Claim C3279528) so they update their statement to match the insurer's contracted allowed amount."
+  },
+  {
+   "what_is_wrong": "Dapplemoor Shared Health Plan calculated your cost share on the hospital claim as $1,020.20, which pushes your total in-network spending over your $4,500.00 yearly out-of-pocket limit. Before this claim, you had already met $3,786.00 toward the $4,500.00 limit, leaving only $714.00 for the year (or $487.35 on the hospital bill after also accounting for your $161.40 surgeon and $65.25 anesthesia cost shares from the same surgery).",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 532.85,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplemoor Shared Health Plan",
+   "next_step": "Call Dapplemoor Shared Health Plan Member Help to have your October 29, 2026 claims reprocessed so your total cost sharing across the hospital, surgeon, and anesthesia bills stops at the $4,500.00 annual out-of-pocket maximum ($714.00 remaining for all three bills combined)."
+  }
+ ],
+ "patient_should_owe": 714.0,
+ "questions": [
+  "Was the anesthesia claim (Brindledale Anesthesia Partners) already counted inside the $3,786.00 accumulated toward your yearly out-of-pocket limit before the hospital claim was processed on November 18, 2026? If it was already included in the $3,786.00, your remaining out-of-pocket responsibility for the unpaid bills could be $65.25 lower."
+ ],
+ "case_id": "FB4-088"
+}

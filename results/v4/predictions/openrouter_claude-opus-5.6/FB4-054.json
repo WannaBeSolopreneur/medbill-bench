@@ -1,0 +1,86 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed the same wrist X-ray (code 73110) twice on the same day. The two lines are identical, and nothing marks the second as a repeat or as the other wrist. The papers show only one reading of this test: one report and one doctor's charge. The second line adds $260.00 in charges and $84.00 to your share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 84.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital billing office. It should remove the extra line and send a corrected claim to Birchmoor Employee Health Plan.",
+   "next_step": "Call the hospital at 555-0158 about account TM-14265. Ask them to remove the second 73110 line, or show you a record that a second wrist X-ray was done. Ask for a corrected bill and a corrected insurance claim."
+  },
+  {
+   "what_is_wrong": "The hospital did not apply the charge limit from your approved financial assistance. The limit is 21% of gross charges, and it applies even with insurance. Without the duplicate X-ray, gross charges are $2,203.00, so the most you can be charged is $462.63. Your insurance share without the duplicate would be $727.20, which is $264.57 over the limit. This amount is in addition to the $84.00 duplicate.",
+   "evidence": [
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 22
+    }
+   ],
+   "amount_usd": 264.57,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital billing or financial assistance office",
+   "next_step": "Do not pay the $811.20 as billed. Send the hospital a copy of your December 9, 2026 approval letter and ask for a new bill of no more than $462.63. The bill's 30-day payment period has passed, so ask them in writing to put the account on hold and keep it out of collections while they fix it."
+  }
+ ],
+ "patient_should_owe": 504.63,
+ "questions": [
+  "The total of $504.63 is $462.63 to the hospital plus $42.00 to Quillrigg Radiology Group. Does the hospital's financial assistance also cover Quillrigg? The papers do not say, so I counted its $42.00 as owed. Ask the hospital for its list of covered providers before you pay that bill.",
+  "Were two separate wrist X-rays done, for example one of each wrist? The papers show only one. If the hospital proves there were two, the charge limit would be 21% of $2,463.00, or $517.23, and your total would be $559.23.",
+  "There is no explanation of benefits for the Quillrigg bill. Ask Birchmoor at 555-0178 to confirm that it processed this claim and that your share is $42.00.",
+  "The Quillrigg bill uses place of service code 22 (hospital outpatient), but the hospital bill shows an emergency visit, which normally uses code 23. This may be a coding slip. I cannot tell from these papers whether it changes what you owe."
+ ],
+ "case_id": "FB4-054"
+}

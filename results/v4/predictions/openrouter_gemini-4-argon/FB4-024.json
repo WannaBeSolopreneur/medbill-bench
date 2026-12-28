@@ -1,0 +1,122 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon is billing you the full $3,231.00 charge without crediting your insurance payment or applying No Surprises Act protections. Although you signed a consent form, the appointment was made on October 1, 2026, and you only received the notice on October 27, 2026 at 5:30 PM for a surgery on October 30, 2026 at 12:45 PM\u2014which is 67 hours and 15 minutes in advance, less than the required 72 hours. Because the notice was late, the consent waiver is invalid, and the surgeon cannot bill you more than your in-network cost-sharing amount ($197.25 per the EOB before the yearly limit adjustment).",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 3033.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Tell Osierlea Surgery Group that the surprise billing consent form is invalid because the notice was given less than 72 hours before your scheduled surgery, and demand that they accept the insurer's payment and reduce your bill to your in-network share."
+  },
+  {
+   "what_is_wrong": "Osierlea Surgery Group billed $765.00 for code 28285-59 (straightening a bent small toe) alongside code 28296 (bunion repair). However, the hospital operation record shows both procedures were performed on the exact same toe (left foot, big toe) in the same session. Under Medicare (CMS) coding rules, modifier 59 cannot be used to unbundle procedures performed on the same anatomical site in the same session, and code 28285 was also not included on the good faith estimate.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    },
+    {
+     "document": "consent_form",
+     "line": 12
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Ask Osierlea Surgery Group to remove the unbundled charge of $765.00 for code 28285-59 and submit a corrected claim to your insurer if needed."
+  },
+  {
+   "what_is_wrong": "Your health plan calculated your in-network share for the surgeon's claim as $197.25, which pushes your total costs past your $6,750.00 yearly out-of-pocket limit. Before the hospital claim (processed November 19, 2026), you had already accumulated $5,289.00 toward your limit, and the hospital claim added $1,439.25, bringing your total to $6,728.25. That left only $21.75 before reaching your $6,750.00 limit, so your cost share on the surgeon claim (processed November 23, 2026) is $175.50 too high.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 175.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollybrae Mutual Health Plan",
+   "next_step": "Contact Hollybrae Mutual Health Plan to reprocess claim C4123687 so that your in-network share is capped at the remaining $21.75 of your $6,750.00 yearly out-of-pocket maximum."
+  }
+ ],
+ "patient_should_owe": 1461.0,
+ "questions": [],
+ "case_id": "FB4-024"
+}

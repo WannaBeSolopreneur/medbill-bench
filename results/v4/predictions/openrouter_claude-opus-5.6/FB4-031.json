@@ -1,0 +1,33 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The same ankle X-ray (code 73610, full set) is billed twice on the same day for $200.00 each. The two lines are identical, and nothing on the bill shows a second, separate X-ray, such as a left/right or repeat-exam marker. This looks like a duplicate charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 200.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernlea Community Hospital billing office",
+   "next_step": "Call billing at 555-0129 about account BA-98090, then follow up in writing. Ask them to check the X-ray order and radiology report, remove the second $200.00 charge if only one ankle X-ray set was done, and send a corrected bill showing $1,459.00. Ask them to put the account on hold and keep it out of collections while they review it."
+  }
+ ],
+ "patient_should_owe": 1459.0,
+ "questions": [
+  "Did you have both ankles X-rayed, or the same ankle X-rayed twice (for example, before and after a splint or a bone being set)? If so, the second charge could be valid and the balance would be $1,659.00. The radiology reports would settle this.",
+  "Have you applied for financial assistance? The bill says it is available for eligible patients. Because you have no insurance, ask for the policy and application before you pay, and ask whether there is a self-pay discount. Either could lower the $1,459.00, but these papers do not show whether you qualify.",
+  "Have you already paid anything? The bill shows no payments. If you have paid, the amount still due would be lower.",
+  "Do you remember having blood drawn? The bill lists three blood tests, including a three-month blood sugar test. Nothing in these papers shows they are wrong, but you can ask for your medical records to confirm they were ordered and done."
+ ],
+ "case_id": "FB4-031"
+}

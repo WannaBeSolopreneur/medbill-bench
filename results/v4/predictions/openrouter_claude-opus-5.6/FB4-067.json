@@ -1,0 +1,73 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic billed twice as much nivolumab as its record shows you were given. The bill charges 240 units at 1 mg each. The drug record shows one package, NDC 00003-3756-14, which is the 120 mg vial, with nothing discarded. That supports 120 units, not 240. With 120 units, the Medicare-approved amount drops from $8,205.84 to $4,102.92, and your 20% share drops from $1,641.17 to $820.58.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 820.59,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniperstead Infusion Clinic must send Medicare a corrected claim and then send you a corrected bill.",
+   "next_step": "Call the clinic at 555-0121 about account RK-21528. Ask them to compare the 240 billed units with the drug record (one 120 mg vial, none discarded), correct the claim to 120 units, and send a new bill. Ask them to put the balance on hold until then. If they refuse, call 1-800-MEDICARE or appeal using the instructions and deadline on your Medicare Summary Notice."
+  },
+  {
+   "what_is_wrong": "The surgical group charged you separately for a recovery check on November 1, 2026. That was 23 days after your October 9 knee replacement by the same practice. Medicare's payment for this surgery already includes routine follow-up visits for 90 days, and the practice did not hand your aftercare to anyone else. The $11.09 share for this visit should be removed.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 11.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Wrenbourne Medical and Surgical Group must remove the visit charge and correct its Medicare claim.",
+   "next_step": "Call the group at 555-0155 about account BS-35988. Say the November 1 visit (code 99212) was a routine recovery check within the 90-day period after your knee replacement. Ask them to remove it, correct the claim, and send a new bill for $70.11."
+  }
+ ],
+ "patient_should_owe": 914.53,
+ "questions": [
+  "The $914.53 total is $844.42 to the infusion clinic ($820.58 for the drug and $23.84 for the drip) plus $70.11 to the surgical group. It assumes you have not paid anything yet, because the papers show no payments from you. If you have paid, subtract it, and ask for a refund of anything above the corrected amounts.",
+  "The vial size is not printed on the drug record. I identified it as 120 mg from the package number (NDC). Ask the clinic to confirm the vial size and the dose you were given.",
+  "There is no Medicare Summary Notice here for the surgical group's services. When you have it, check that its 'You may be billed' amounts match the bill."
+ ],
+ "case_id": "FB4-067"
+}

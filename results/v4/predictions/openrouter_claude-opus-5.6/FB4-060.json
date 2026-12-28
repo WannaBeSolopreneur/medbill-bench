@@ -1,0 +1,12 @@
+{
+ "findings": [],
+ "patient_should_owe": 474.1,
+ "questions": [
+  "I found no proven error. The hospital charges add up to $2,027.00, and the hospital bill matches the insurer's explanation. Your $447.10 share is the $196.00 deductible plus 30% of the remaining $837.00 ($251.10). It equals your in-network share, which is the most you should be charged for out-of-network emergency care. It also keeps you under your $4,250.00 yearly limit ($3,714.90 + $447.10 = $4,162.00). The $474.10 total is this $447.10 plus the $27.00 radiology bill as it now stands.",
+  "Has Barrowstead Radiology Group sent its $27.00 bill to your insurer? The bill lists your plan but shows no plan payment or reduction, and there is no explanation of benefits for it. Before paying, ask Barrowstead (555-0150) whether it filed a claim, and ask your plan (555-0132) how it was processed. The hospital claim appears to have used up the rest of your deductible. If the plan covers the reading at your 30% rate, your share could be about $8.10 or less, making your total about $455.20 or less. I did not count this as an error because the papers do not show whether a claim was filed or whether Barrowstead is in your network.",
+  "The knee X-ray appears on both bills, but this does not look like a double charge. The hospital bills for taking the pictures (73562), and Barrowstead bills for the doctor's reading (73562-26). The signed report supports that reading.",
+  "Who read the chest X-ray? The hospital bill lists both the pictures (71046, $238.00) and the doctor's reading (71046-26, $25.00). These can be two separate services, so this is not proof of a double charge. However, there is no chest X-ray report in your papers, and a doctor's reading is often billed on a separate professional claim. You can ask hospital billing (555-0191) for the report and to confirm that the reading was billed correctly. The insurer's explanation combines all the lines, so I cannot tell how much of your share comes from this charge.",
+  "Why does the Barrowstead bill use place of service code 22 (hospital outpatient department)? Emergency room care normally uses code 23. This does not prove you were overcharged, but ask Barrowstead to check it so your plan processes the reading as emergency care."
+ ],
+ "case_id": "FB4-060"
+}

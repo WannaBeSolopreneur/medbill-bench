@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill from Ashlea Community Hospital is $9,429.00, which is $736.00 higher than the $8,693.00 expected charge listed for the hospital on your Good Faith Estimate. Because you are a self-pay patient and this provider's bill is at least $400.00 over its estimate, you have the right to challenge the $736.00 excess through the federal patient-provider dispute resolution process.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 736.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ashlea Community Hospital or an independent dispute resolution reviewer",
+   "next_step": "Contact Ashlea Community Hospital billing at 555-0141 to request that your bill be reduced to the $8,693.00 Good Faith Estimate, or start the federal patient-provider dispute resolution process within 120 calendar days of the October 29, 2026 bill date."
+  },
+  {
+   "what_is_wrong": "On the hospital bill, CPT code 84484 (heart damage blood test / troponin) is billed for 5 units at $286.00 per unit ($1,430.00 total). Under the Medicare (CMS) coding rules shown on the bill, the Medically Unlikely Edit (MUE) limit for CPT 84484 is 4 units per day, so 1 unit ($286.00) exceeds the daily limit.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 286.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ashlea Community Hospital billing department",
+   "next_step": "Ask Ashlea Community Hospital to remove the 5th unit of CPT 84484 ($286.00) under Medicare daily unit limits; note that even after removing $286.00, the remaining hospital bill ($9,143.00) is still $450.00 over the $8,693.00 Good Faith Estimate and remains eligible for a Good Faith Estimate dispute."
+  }
+ ],
+ "patient_should_owe": 10458.8,
+ "questions": [
+  "Why were cardiac, thyroid, clotting, chest X-ray, and urinalysis tests (codes 80053, 84443, 85730, 84484, 71046, 85025, and 81001) billed during an outpatient bunion repair, and were they ordered for a separate medical issue during surgery?"
+ ],
+ "case_id": "FB4-080"
+}

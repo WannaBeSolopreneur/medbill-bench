@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill says all four services were done in a doctor's office (place of service code 11). Your visit records say both visits were in a hospital outpatient department on the hospital campus, which is normally code 22. Medicare pays the doctor a lower 'facility' rate there, because the hospital bills separately for its own costs. The allowed amounts on this bill look like the higher office rates, so your 20% share is too high. The dollar effect here is my estimate, because your papers do not show the facility rates.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 18
+    },
+    {
+     "document": "doctor_bill",
+     "line": 19
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 190.94,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The billing office at Birchcote Multispecialty Clinic (555-0160). It must send Medicare a corrected claim.",
+   "next_step": "Before paying the $266.94, call the billing office. Say: 'My visit records for October 14 and 17 show a hospital outpatient department on campus, but you billed place of service 11. Please check this, send Medicare a corrected claim with the right code, and send me a new bill at the facility rates.' Ask them to put the account on hold in the meantime. Compare the new bill with your Medicare Summary Notice. If they will not fix it, call 1-800-MEDICARE."
+  }
+ ],
+ "patient_should_owe": 76.0,
+ "questions": [
+  "The $76.00 is an estimate, not a final amount. It is 20% of my approximate recollection of the 2026 Medicare facility rates: about $175 for 43255, $118 for 43239, $54 for 11042 and $33 for 97597. Please have the clinic or Medicare confirm the exact rates for locality 03602-21. The $190.94 reduction is $266.94 minus this estimate.",
+  "Was the multiple-endoscopy reduction applied to the two upper scope services on October 14? When two related scopes are done in the same session, Medicare normally pays the second one only for the extra work beyond a basic scope. The $416.50 allowed for 43239 looks like a full price. If the reduction was missed, your correct share could be lower still, roughly $55 in total. Ask the billing office to check this.",
+  "Has Medicare processed this claim yet? There is no Medicare Summary Notice in your papers. That notice shows the official amount you may be billed.",
+  "Do you have a Medigap plan, Medicaid or other secondary coverage? None is shown, but it could pay some or all of your share.",
+  "Have you received a separate hospital bill for these visits? The hospital may charge its own facility fee, with its own cost share. That is not included in the amount here.",
+  "The paired services do not look like duplicates. The records show different body sites: lower stomach and food pipe on October 14, and right hip and left ankle on October 17. That supports billing them separately with modifier 59."
+ ],
+ "case_id": "FB4-059"
+}

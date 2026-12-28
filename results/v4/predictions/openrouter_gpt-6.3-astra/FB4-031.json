@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you twice for the same ankle X-ray. Both entries have the same date, procedure code (73610), description, and $200 charge. This appears to be a duplicate unless the hospital can show that two separate X-ray examinations were performed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 200.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Fernlea Community Hospital billing department",
+   "next_step": "Call 555-0129 and dispute the second $200 ankle X-ray charge. Ask for the imaging records showing that two separate examinations were performed. If only one was performed, request removal of the duplicate charge and a corrected bill. Ask the hospital to pause collections while it investigates."
+  }
+ ],
+ "patient_should_owe": 1459.0,
+ "questions": [
+  "Did you receive two separate ankle X-ray examinations, possibly one on each ankle? If both charges are valid, the balance would remain $1,659.00. Otherwise, the corrected balance should be $1,459.00.",
+  "Do you qualify for the hospital's financial assistance program advertised on lines 17\u201318? Since you are uninsured, request the policy and application before paying. Also ask whether an uninsured or self-pay discount is available. Either could reduce your balance further."
+ ],
+ "case_id": "FB4-031"
+}

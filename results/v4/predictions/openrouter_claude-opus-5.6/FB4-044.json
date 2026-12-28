@@ -1,0 +1,94 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital gave you a 75% discount, but its own policy appears to give you 100%. The 2026 federal poverty guideline for 3 people in the 48 states is $27,320, and 250% of that is $68,300. Your accepted income of $68,275 is $25 under that limit, so you fall in the 100% discount group. The 75% result would fit if the hospital used the older 2025 guideline ($26,650, with a 250% limit of $66,625).",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 975.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital's financial assistance and billing office",
+   "next_step": "Do not pay the $975.25 yet. Call 555-0152 and also write, giving account WE-33690. Ask them to recalculate your discount using the 2026 poverty guideline for 3 people, correct it to 100%, and send a corrected decision letter and a $0 statement. Ask them to keep the account on hold and out of collections during the review."
+  },
+  {
+   "what_is_wrong": "The bill charges $612 separately for closing a small cut (12001) and also charges for a leg splint (29515). The code ending \"-59\" says the two were separate, but the visit record shows both on the right lower leg in the same session. Under Medicare coding rules, which this bill says it uses, that does not support a separate charge for the cut repair. After the 75% discount, this charge adds $153.00 to your balance. That $153.00 is already part of the $975.25 above, so it is not extra savings.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 153.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossrigg Regional Hospital's billing and coding office",
+   "next_step": "Ask for a coding review of 12001-59 and for the $612 charge to be removed. This matters most if the hospital does not correct your discount to 100%."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The bill lists 6 units of the heart damage blood test (84484) on one day, for $882. That seems high, but the visit record does not list lab tests, so I cannot tell if it is wrong. Ask for the lab results showing how many were done.",
+  "The foot X-ray is billed twice, the second time with a code ending \"-76\", which means a repeat. A repeat can be proper, for example after a splint is put on, but the papers do not show whether it happened. Ask for both X-ray reports.",
+  "The policy does not say which year's poverty guideline it uses. I used 2026 because your visit, application and decision were all in 2026. If the hospital says it used another year, ask it to show you the written rule.",
+  "The papers show no payments from you. If you have already paid anything on this bill, ask for it back once the discount is corrected."
+ ],
+ "case_id": "FB4-044"
+}

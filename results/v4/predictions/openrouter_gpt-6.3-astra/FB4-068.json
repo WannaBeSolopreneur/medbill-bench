@@ -1,0 +1,134 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital owes you a $412.24 refund for your October surgery. You paid $780.00, but your corrected insurance decision reduced your share to $367.76. The hospital received the additional insurance payment and has not issued your refund.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 412.24,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing department.",
+   "next_step": "Call 555-0110 and request a $412.24 refund on account PE-51912. Explain that the corrected insurance claim reduced your responsibility after you paid. Ask for the refund to your original payment method and written confirmation of when it will be issued."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you $682.20 for the November 12 visit, but your insurer says your responsibility is only $354.90. The hospital is in network, so you do not owe the extra $327.30.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    }
+   ],
+   "amount_usd": 327.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing department, with help from Lindenbourne Employee Health Plan if necessary.",
+   "next_step": "Call 555-0110 now and ask the hospital to correct account MF-80089 to match insurance claim C2430392. Send a copy of the insurance explanation and request a corrected statement for $354.90. Ask for a billing and collections hold while the correction is pending. If the hospital refuses, call your insurer at 555-0133."
+  },
+  {
+   "what_is_wrong": "The hospital and the radiology group both charged you $36.60 for the doctor's reading of the same knee X-ray. The signed report identifies Cranestead Radiology Group as the reader. The hospital should not separately charge you for that same professional reading. This $36.60 is already covered by the hospital overbilling correction above and is not subtracted a second time.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 36.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlmere Memorial Hospital billing and coding department.",
+   "next_step": "Ask the hospital to remove its duplicate professional reading charge, code 73562-26. Provide the radiology group's bill and signed report. Ask the hospital to include this correction when reconciling its bill with the insurer's decision."
+  }
+ ],
+ "patient_should_owe": 391.5,
+ "questions": [
+  "The corrected October insurance explanation uses 20% coinsurance, while your 2026 plan summary lists 30%. Does your plan have a separate benefit rate for outpatient surgery? Ask the insurer to confirm. The refund calculation uses the corrected claim as issued.",
+  "Was the knee X-ray actually performed twice on November 12? The hospital used repeat-procedure modifier 76, which can be legitimate, but the supplied records do not establish whether a second examination occurred. Ask for the imaging records before treating it as a duplicate.",
+  "Has the insurer processed Cranestead Radiology Group's separate professional claim? No corresponding insurance explanation is included. The $391.50 remaining total consists of $354.90 for the hospital and $36.60 for the radiology group. The separate $412.24 refund is money owed to you, not a reduction already applied to those outstanding bills. If you receive the refund and pay both corrected balances, you will be ahead by $20.74 overall."
+ ],
+ "case_id": "FB4-068"
+}

@@ -1,0 +1,14 @@
+{
+ "findings": [],
+ "patient_should_owe": 109.98,
+ "questions": [
+  "I found no error that these papers prove. The charges add up to $3,271.00, each share is 20% of the allowed amount, and the shares add up to $109.98. The visit records support billing the two colon procedures separately (right colon and left colon) and the two wound cleanings separately (left heel and right shin). They also support the 13 further skin spots.",
+  "Was Medicare's price reduction for two scope procedures on the same day applied? Medicare normally pays the second related colon scope at a reduced amount. The bill says it uses fee schedule amounts and shows $175.43 for code 45381, with no sign of a reduction. If it was not applied, your $35.09 share for that line could be lower. These papers do not show Medicare's final decision or the figures needed to work out the difference, so I did not count this as an error. Before paying, compare the bill with your Medicare Summary Notice (MSN), or ask billing at 555-0177: 'Did Medicare apply the multiple endoscopy reduction to code 45381?' If the MSN shows a lower amount you may be billed, ask for a corrected bill.",
+  "Did the November 10 colonoscopy start as a routine screening? The papers do not say. If it did, and a growth was removed during it, your Medicare coinsurance for the colonoscopy should be 15% in 2026, not 20%. Ask the practice whether it was a screening and whether the claim should carry the PT modifier.",
+  "Do you have a Medigap plan, Medicaid or other secondary insurance? None is shown on the bill. If you do, ask the practice to bill it before you pay, because it may cover some or all of the $109.98.",
+  "The November 17 visit record lists only the 13 further skin spots (code 17003), not the first spot (code 17000). The further-spot code is normally billed along with a first spot, so this does not show an error. If you remember fewer than 14 spots being treated in total, ask for the full procedure note.",
+  "This bill covers only the doctors' services. The visits were in a hospital outpatient department, so the hospital may bill you separately. The $109.98 does not include any hospital bill.",
+  "If your MSN matches this bill and none of the points above apply, the amount to pay is $109.98."
+ ],
+ "case_id": "FB4-022"
+}

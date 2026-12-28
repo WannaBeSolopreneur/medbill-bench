@@ -1,0 +1,92 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Heronbrae Memorial Hospital received an additional payment of $123.48 from the health plan after the October 16, 2026 claim was reprocessed, reducing your patient responsibility from $650.00 to $526.52, but the hospital has not refunded your $123.48 overpayment.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 123.48,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Heronbrae Memorial Hospital billing department",
+   "next_step": "Contact Heronbrae Memorial Hospital billing at 555-0110 and request an immediate refund of the $123.48 credit balance on account KS-17263."
+  },
+  {
+   "what_is_wrong": "On the corrected EOB for the October 16, 2026 surgery (claim R463944-2), Thorngarth Family Health Plan calculated your coinsurance at 20% ($380.87) instead of your plan's 10% in-network coinsurance rate ($190.44), overcharging you by $190.43.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    }
+   ],
+   "amount_usd": 190.43,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Thorngarth Family Health Plan and Heronbrae Memorial Hospital",
+   "next_step": "Call Thorngarth Family Health Plan at 555-0130 to have claim R463944-2 reprocessed at your 10% in-network coinsurance rate, then collect the resulting additional $190.43 refund from Heronbrae Memorial Hospital."
+  },
+  {
+   "what_is_wrong": "Heronbrae Memorial Hospital billed for the professional reading of the head CT (code 70450-26, $8.40 patient share) on its facility statement (UB-04), even though Thornwick Radiology Group performed the reading and billed for it separately.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 8.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heronbrae Memorial Hospital and Thorngarth Family Health Plan",
+   "next_step": "Dispute line 70450-26 ($8.40 patient share) with Heronbrae Memorial Hospital billing and notify Thorngarth Family Health Plan that the professional reading was billed twice."
+  }
+ ],
+ "patient_should_owe": 140.0,
+ "questions": [
+  "On the December 1, 2026 hospital bill, code 70450-76 (repeat Head CT without dye, $18.10 patient share) is billed in addition to code 70450; did you actually receive a second repeat head CT scan during that emergency visit?"
+ ],
+ "case_id": "FB4-090"
+}

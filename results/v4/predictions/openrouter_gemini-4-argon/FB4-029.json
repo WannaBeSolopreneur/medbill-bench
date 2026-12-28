@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill charges the full gross balance of $5,086.00 and does not apply the 100% financial assistance discount that the patient qualifies for under the hospital's financial assistance policy. A completed application with income proof was submitted on October 31, 2026 (within the 240-day deadline after the October 15, 2026 first bill), showing a 7-person household income of $110,688.00, which is at or below 250% of the federal poverty guideline for a household of 7.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 5086.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital billing department",
+   "next_step": "Contact Fallowgate Memorial Hospital billing at 555-0110, reference account KL-68260 and the completed financial assistance application submitted on October 31, 2026, and request an updated statement showing the 100% discount and a $0.00 balance."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-029"
+}

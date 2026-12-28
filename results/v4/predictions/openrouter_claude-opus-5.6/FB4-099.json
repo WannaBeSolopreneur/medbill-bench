@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill charges for more time than the anesthesia record shows. The record runs from 12:00 PM to 2:04 PM, which is 124 minutes. Under the Medicare coding rules named on the bill, one time unit is 15 minutes, so 124 minutes is 8.3 units. The bill charges 11.0 units, which is 2.7 too many. The correct charge is (3 base units + 8.3 time units) x $82.00 = $926.60, not $1,148.00.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners",
+   "next_step": "Before paying, call Embergate billing at 555-0155's separate anesthesia line, 555-0106, about account KW-47928. Ask them to correct the time units from 11.0 to 8.3 to match their own anesthesia record, and to send a corrected bill for $926.60. Follow up in writing with a copy of the record, and ask them to keep the account out of collections while they review it."
+  }
+ ],
+ "patient_should_owe": 10577.6,
+ "questions": [
+  "The hospital billed 2 blood draws for $540.00 (hospital_bill line 15). Medicare generally pays only one blood collection fee per visit, even if several tubes are taken, but two separate draws can happen. The papers do not show how many were done. Ask the hospital at 555-0155 for the record of each draw and, if there was only one, ask for the second to be removed. I have not subtracted anything for this.",
+  "The hospital and surgeon bills match your estimate exactly ($8,393.00 and $1,258.00). The anesthesia bill is $222.00 over its $926.00 estimate. That is below the $400 per provider needed for the federal self-pay dispute process, so the way to fix it is a billing correction, not that process.",
+  "The papers do not show any payments. If you have already paid something, subtract it from the $10,577.60 total: hospital $8,393.00, surgeon $1,258.00 and anesthesia $926.60. If you already paid the full anesthesia bill, ask for $221.40 back."
+ ],
+ "case_id": "FB4-099"
+}

@@ -1,0 +1,122 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon is billing you the full $1,734.00 charge instead of honoring your No Surprises Act protections and the $402.75 insurance payment. Because your surgery was scheduled on October 22, 2026 for November 16, 2026 at 9:45 AM, federal law required the notice and consent form to be given to you at least 72 hours before the service. You only received the notice on November 13, 2026 at 5:30 PM (64 hours and 15 minutes before surgery), making the waiver invalid. The surgeon cannot balance bill you for the $1,599.75 above the $134.25 in-network share shown on the EOB.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 1599.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group",
+   "next_step": "Contact Fallowstead Surgery Group and your insurer to dispute the $1,599.75 balance bill and uncredited plan payment, pointing out that the No Surprises Act notice was provided less than 72 hours before your scheduled surgery."
+  },
+  {
+   "what_is_wrong": "The hospital bill and its Explanation of Benefits charge you $1,192.75 in coinsurance, which pushes your spending past your plan's $8,250.00 yearly in-network out-of-pocket limit. Because you had already accumulated $7,487.00 toward the limit before this claim, you only had $763.00 left before reaching the $8,250.00 cap, resulting in an overcharge of $429.75.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 429.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan and Fallowbrae Medical Center",
+   "next_step": "Ask Fernthwaite Shared Health Plan to reprocess claim C1351277 so your cost-sharing is capped at the remaining $763.00 of your $8,250.00 yearly limit, and have Fallowbrae Medical Center issue an updated bill for $763.00."
+  },
+  {
+   "what_is_wrong": "The Explanation of Benefits for the surgeon assigns you an in-network share of $134.25 even though your $8,250.00 yearly in-network out-of-pocket limit was already reached on the hospital claim processed on December 6, 2026. Under the No Surprises Act, cost-sharing for protected out-of-network care at an in-network facility counts toward your in-network out-of-pocket limit, so your share for this claim should be $0.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 134.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan and Fallowstead Surgery Group",
+   "next_step": "Request that Fernthwaite Shared Health Plan reprocess claim C5957700 with $0.00 patient responsibility because your $8,250.00 yearly out-of-pocket maximum was already met."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [],
+ "case_id": "FB4-072"
+}

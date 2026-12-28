@@ -1,0 +1,95 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is billing you more than your insurance says you owe. The hospital's line-by-line allowed amounts add up to $2,722.00, and it charged you 50% of that, $1,361.00. Your in-network plan allowed only $1,714.00 for the same care and set your share at $857.00. The bill is $504.00 too high before financial assistance is applied.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    }
+   ],
+   "amount_usd": 504.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing office",
+   "next_step": "Call hospital billing at 555-0120 about account ST-28011. Ask them to correct the bill to match claim C4015103, which shows a patient share of $857.00. Send them a copy of the explanation of benefits. If they disagree, ask Clovergate member help at 555-0116 to contact the hospital."
+  },
+  {
+   "what_is_wrong": "Your financial assistance limit has not been applied. You were approved for the October 9, 2026 care, and the approval works together with your insurance. The policy says you cannot be charged more than 18% of gross charges. 18% of $3,428.00 is $617.04. Even the correct insurance share of $857.00 is $239.96 above that limit. The bill is dated before the approval letter, which may be why the limit is missing.",
+   "evidence": [
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 239.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing or financial assistance office",
+   "next_step": "Do not pay the $1,361.00. Send the hospital your November 8, 2026 approval letter and ask in writing for a corrected bill of no more than $617.04. Because the bill asks for payment within 30 days of November 3, 2026, contact them now and ask them to put the account on hold and keep it out of collections while they fix it. Pay once you have the corrected bill, or ask for a payment plan."
+  }
+ ],
+ "patient_should_owe": 617.04,
+ "questions": [
+  "The assistance papers show only the maximum you can be charged. Does the hospital's full policy give you a larger discount that would bring your balance below $617.04?"
+ ],
+ "case_id": "FB4-089"
+}

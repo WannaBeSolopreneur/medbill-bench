@@ -1,0 +1,192 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's group is billing you its full charge of $5,413.00, but the form you signed does not validly give up your federal surprise billing protection. The surgery was booked on October 5, more than 72 hours ahead, so the notice had to reach you at least 72 hours before surgery. You got it on October 27 at 12:00 PM, only 44 hours before the 8:00 AM surgery on October 29. Because the hospital is in your network, the surgeon can charge you no more than your in-network share, which your plan set at $161.40. The other $5,251.60 is not owed.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 5251.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Do not pay the $5,413.00. Call 555-0182 and follow up in writing. Say the notice came less than 72 hours before surgery, so the consent is not valid, and ask for a corrected bill. If they refuse, contact the federal No Surprises Help Desk at 1-800-985-3059 and tell your plan."
+  },
+  {
+   "what_is_wrong": "The surgeon billed separately for a 'look only' shoulder scope (29805, $928.00) on top of the scope tendon repair (29827). Both were on the right shoulder in the same session. Under the Medicare coding rules named on the bill, the look is part of the repair and cannot be charged separately. This $928.00 is part of the same surgeon bill as the finding above, so it is not subtracted twice.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 928.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group, which should send a corrected claim to Dapplemoor Shared Health Plan",
+   "next_step": "Ask the surgeon's billing office to remove code 29805 and send your plan a corrected claim."
+  },
+  {
+   "what_is_wrong": "The anesthesia group billed 100% of the full price, but its record shows two cases being directed at the same time. Under the Medicare rules named on the bill, directing two cases is paid at 50%. The allowed amount should be $652.50 instead of $1,305.00, and your 10% share $65.25 instead of $130.50. The time units themselves are correct.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindledale Anesthesia Partners",
+   "next_step": "Call 555-0189. Ask them to correct the claim to the 50% rate for directing two cases and send it to your plan again. Hold payment until you get a corrected bill."
+  },
+  {
+   "what_is_wrong": "The hospital bill does not match your plan's decision for the same account and date. The hospital used an allowed amount of $16,456.00 and asks for $1,645.60. The plan allowed $10,202.00 and set your share at $1,020.20. An in-network hospital cannot charge you more than the plan's share, so $625.40 is not owed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center",
+   "next_step": "Call 555-0168, give claim number C3279528, and ask them to correct the balance to match the plan's explanation of benefits."
+  },
+  {
+   "what_is_wrong": "Your plan charged you past your yearly limit. The limit is $4,500.00 and $3,786.00 was already counted before the hospital claim, so only $714.00 was left. The plan set your hospital share at $1,020.20, which is $306.20 too much. The $714.00 uses up the limit, so your surgeon share ($161.40) and corrected anesthesia share ($65.25) should also drop to $0. The surgeon share counts toward the in-network limit because surprise billing protection applies. Together that is $532.85, on top of the corrections above.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 532.85,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplemoor Shared Health Plan",
+   "next_step": "Call member help at 555-0181. Ask them to reprocess claims C3279528 and C7180713 and the anesthesia claim using your $4,500.00 yearly limit, and to send new explanations of benefits. If they refuse, file a written appeal. Once corrected, expect to pay $714.00 in total, to the hospital."
+  }
+ ],
+ "patient_should_owe": 714.0,
+ "questions": [
+  "There is no explanation of benefits for the anesthesia claim. Ask the plan whether that share was already part of the $3,786.00 counted before the hospital claim. I assumed it was not. If the full $130.50 was already counted, the correct total could be up to $844.50.",
+  "The anesthesia record does not say who else took part. If a nurse anesthetist worked on your case, a separate claim for the other half could arrive. With your yearly limit met, your share of a covered in-network claim for 2026 should be $0.",
+  "The papers show no payments from you. If you have already paid any of these bills, ask for a refund of anything above the corrected amounts."
+ ],
+ "case_id": "FB4-088"
+}

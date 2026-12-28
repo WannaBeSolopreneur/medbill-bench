@@ -1,0 +1,91 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You paid $522.00 for the October 15, 2026 surgery based on the first Explanation of Benefits (EOB). When your insurer issued a corrected EOB lowering your share to $352.24 and paid the hospital an additional $169.76, the hospital recorded the extra insurance payment on your ledger but failed to issue you a $169.76 refund.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 169.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Umberstead Medical Center billing department",
+   "next_step": "Contact Umberstead Medical Center billing at 555-0167 and request a refund of the $169.76 overpayment on account PF-11082 (or ask them to apply that credit to cover your balance on account HT-33235)."
+  },
+  {
+   "what_is_wrong": "For the November 27, 2026 outpatient visit (account HT-33235), the hospital statement calculates your 30% coinsurance using allowed amounts totaling $877.00, billing you $263.10. However, your insurer's EOB for an in-network provider sets the total allowed amount at $534.00 and your share at $160.20, meaning the hospital is overbilling you by $102.90.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 102.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Umberstead Medical Center billing department",
+   "next_step": "Send a copy of EOB claim C1592836 to Umberstead Medical Center billing and ask them to adjust the balance on account HT-33235 down from $263.10 to the $160.20 patient responsibility shown on the EOB."
+  }
+ ],
+ "patient_should_owe": 160.2,
+ "questions": [
+  "Why did the October 15, 2026 EOBs calculate coinsurance at 20% while the 2026 benefit summary states a 30% coinsurance rate after the deductible?"
+ ],
+ "case_id": "FB4-071"
+}

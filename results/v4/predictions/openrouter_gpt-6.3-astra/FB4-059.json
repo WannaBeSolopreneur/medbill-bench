@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The clinic billed all four procedures as if they took place in a doctor's office (place of service 11). Both visit records say you were treated in an on-campus hospital outpatient department (place of service 22). Medicare generally pays a lower professional fee in this setting because the hospital provides the facility. Your 20% coinsurance needs to be recalculated using the correct facility rates.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 19
+    },
+    {
+     "document": "doctor_bill",
+     "line": 20
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 266.94,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Birchcote Multispecialty Clinic's billing department must correct the place of service and submit corrected claims to Medicare.",
+   "next_step": "Call 555-0160 and ask the clinic to put the $266.94 balance on hold, correct the place of service from 11 to 22 for both dates, and send you a revised statement after Medicare reprocesses the claims. The entire balance is subject to review, but that does not mean the entire amount will be cancelled."
+  }
+ ],
+ "patient_should_owe": null,
+ "questions": [
+  "What are Medicare's applicable 2026 facility professional fee amounts for these four procedures in payment locality 03602-21? The papers provide only the billed office rates, so I cannot reliably calculate your corrected balance or the exact overcharge.",
+  "Can you provide your Medicare Summary Notice for these dates? It would help confirm the approved amounts, applicable multiple-procedure payment adjustments, and your actual coinsurance.",
+  "The records support separate billing for the procedures marked with modifier 59 because they were performed at different body sites. I would not challenge those modifiers based on these records alone."
+ ],
+ "case_id": "FB4-059"
+}

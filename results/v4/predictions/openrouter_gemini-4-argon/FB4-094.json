@@ -1,0 +1,56 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October 7, 2026 outpatient CT scan (code 74177) at Mosswold General Hospital was billed separately under Medicare Part B, resulting in a $71.29 coinsurance charge. Under Medicare's 3-day payment window rule, all outpatient diagnostic services provided by the admitting hospital within the 3 calendar days immediately preceding an inpatient admission (October 10, 2026) must be bundled into the inpatient Part A claim and cannot be billed separately under Part B. Because your Part A deductible was already met for this benefit period, you owe $0.00 for this test.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 7
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mosswold General Hospital billing department",
+   "next_step": "Contact Mosswold General Hospital billing at 555-0107 and ask them to cancel the separate Part B outpatient claim for Account KA-18768, bundle the October 7, 2026 diagnostic CT scan into your October 10, 2026 inpatient Part A claim under Medicare's 3-day payment window rule, and remove the $71.29 balance."
+  }
+ ],
+ "patient_should_owe": 805.63,
+ "questions": [],
+ "case_id": "FB4-094"
+}

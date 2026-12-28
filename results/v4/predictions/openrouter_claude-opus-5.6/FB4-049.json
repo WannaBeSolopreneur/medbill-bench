@@ -1,0 +1,137 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Copperfell Memorial Hospital is billing you for the rest of its full charges after you already paid your whole share. This was emergency care at an out-of-network hospital. The federal No Surprises Act does not let the hospital charge you more than your in-network share. Your plan set that share at $882.00, and you paid it. The remaining $2,513.00 is a banned balance bill.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 2513.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Copperfell Memorial Hospital billing office",
+   "next_step": "Do not pay the $2,513.00. Call 555-0192 about account AM-17755, then follow up in writing. Say this was out-of-network emergency care covered by the No Surprises Act, and that you already paid your $882.00 share. Include a copy of the plan's explanation for claim C3008874, and ask for a corrected statement showing a $0.00 balance. If they refuse or send it to collections, file a complaint with the federal No Surprises Help Desk at 1-800-985-3059 and tell your plan."
+  },
+  {
+   "what_is_wrong": "Otterwold Imaging Hospital did not take off the full in-network discount for your MRI. The plan's allowed price is $850.00, so the discount should be $841.00. The hospital took off only $610.00 and billed you $1,081.00. An in-network hospital should not bill you above the allowed price, so $231.00 is extra.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 231.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterwold Imaging Hospital billing office",
+   "next_step": "Call 555-0139 about account KN-32231. Ask them to correct the discount to $841.00 to match claim C9138697. Also ask them to hold the account while your plan reprocesses the claim, because your share should drop further."
+  },
+  {
+   "what_is_wrong": "Your plan did not count the $882.00 from your emergency visit toward your deductible when it processed the MRI. It listed $0.00 as already met, although it had applied the $882.00 on an earlier claim. Your share for out-of-network emergency care must count toward your in-network deductible. Only $418.00 of the $1,300.00 deductible was left. For the MRI you should owe that $418.00 plus 10% of the other $432.00 ($43.20), which is $461.20 instead of $850.00. The plan should pay the $388.80 difference.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 388.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heathergarth Family Health Plan",
+   "next_step": "Call member help at 555-0108. Ask them to credit the $882.00 from claim C3008874 to your in-network deductible and reprocess claim C9138697. Ask for a new explanation of benefits showing your share as $461.20 and a plan payment of $388.80. If they refuse, file a written appeal by the deadline in the plan's notice. Pay Otterwold once its bill matches the corrected share."
+  }
+ ],
+ "patient_should_owe": 461.2,
+ "questions": [
+  "Have you paid Otterwold Imaging Hospital anything since its November 20, 2026 statement? The bill shows no patient payment. Anything you have paid would reduce the $461.20 you still owe.",
+  "Did you have any other medical claims in 2026 that counted toward your deductible? These papers show only the $882.00. Other claims could lower your MRI share further."
+ ],
+ "case_id": "FB4-049"
+}

@@ -1,0 +1,136 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The October bill charges separately for stitching a cut and applying a splint. The hospital used modifier 59 to indicate that the stitching was a separate service, but the visit record shows both procedures were performed on the same right lower leg during the same session. The record does not support that separate billing under the hospital's stated Medicare coding rules.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 489.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cloverham General Hospital's billing and coding department.",
+   "next_step": "Call 555-0124 and request a coding review of account GE-78224. Ask the hospital to remove the unsupported modifier 59 and the separate $489 charge, and send you a corrected bill."
+  },
+  {
+   "what_is_wrong": "The nonprofit hospital reported both accounts to credit reporting agencies too early. Under federal nonprofit hospital financial assistance rules, when multiple visits are combined for collection, the hospital must wait at least 120 days from the first bill for the most recent visit. That bill was dated November 26, 2026, so the hospital should not have reported these accounts before March 26, 2027. It reported them on February 17. This violation does not itself cancel the underlying medical bills.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "collection_notice",
+     "line": 7
+    },
+    {
+     "document": "collection_notice",
+     "line": 9
+    },
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 8
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Cloverham General Hospital's collections and financial assistance departments.",
+   "next_step": "Immediately request in writing that the hospital withdraw both credit reports, suspend further extraordinary collection actions, and confirm the withdrawal in writing. Refer to federal nonprofit hospital rules under IRS Section 501(r)(6). Check your credit reports and dispute any entries with the credit reporting agencies, attaching these documents."
+  },
+  {
+   "what_is_wrong": "The hospital's bills do not contain the required financial assistance information. The October bill mentions assistance but does not give the required financial assistance contact number and direct website address. The November bill contains no financial assistance notice at all. Federal nonprofit hospital rules require conspicuous financial assistance information on billing statements.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Cloverham General Hospital's billing and financial assistance departments.",
+   "next_step": "Request the hospital's financial assistance policy, application, plain-language summary, and corrected billing statements. Apply for assistance for both visits immediately. Ask the hospital to suspend extraordinary collection activity while it reviews your completed application."
+  }
+ ],
+ "patient_should_owe": 3716.0,
+ "questions": [
+  "What is your household income and household size? You may qualify for free or discounted hospital care, which could reduce the remaining $3,716 substantially or even to zero.",
+  "Does the hospital have additional clinical documentation showing that the stitching and splint treated genuinely distinct injuries that justify separate billing? The visit record provided does not establish that.",
+  "Did the hospital provide any additional billing pages containing the required financial assistance telephone number and website address?",
+  "Did the hospital make a reasonable effort to tell you orally about financial assistance and how to apply before reporting the accounts?",
+  "Have either of these accounts actually appeared on your consumer credit reports? The hospital confirms that it submitted them, but the papers do not establish whether the credit reporting agencies displayed them."
+ ],
+ "case_id": "FB4-036"
+}

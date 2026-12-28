@@ -1,0 +1,85 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan applied your routine screening mammogram (CPT 77067) to your deductible, leaving you with a $327.00 bill. Because your plan is non-grandfathered and the provider is in-network, federal law (the Affordable Care Act) requires routine preventive screening mammograms to be covered at 100% with no deductible or cost-sharing.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 6
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 327.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Marlgate Employee Health Plan and Thornstead Breast Imaging Center",
+   "next_step": "Call Marlgate Employee Health Plan to have claim C3518224 reprocessed as preventive care with $0 cost-sharing, and ask Thornstead Breast Imaging Center to hold your account until the corrected payment arrives."
+  },
+  {
+   "what_is_wrong": "You were billed twice for the doctor's reading of your head CT scan (code 70450-26) on October 12, 2026. Thornstead Radiology Group performed and billed for the reading on their professional claim ($18.30 patient share), while Clovergarth General Hospital also included the professional reading code 70450-26 ($18.30 patient share) on its hospital outpatient facility bill in addition to the technical scan charge (70450).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 3
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 18.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Clovergarth General Hospital and Marlgate Employee Health Plan",
+   "next_step": "Contact Clovergarth General Hospital billing and Marlgate Employee Health Plan to remove the duplicate professional reading charge (70450-26) from the hospital facility claim (account JA-79118, claim C9029889), reducing the hospital bill to $330.60."
+  }
+ ],
+ "patient_should_owe": 348.9,
+ "questions": [],
+ "case_id": "FB4-086"
+}

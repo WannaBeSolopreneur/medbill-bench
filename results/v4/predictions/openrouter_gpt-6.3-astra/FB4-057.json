@@ -1,0 +1,96 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital still owes you a refund for your October surgery. You paid $536.00, but your insurer later corrected your share to $373.24. That created an overpayment of $162.76. The hospital recorded a refund of only $43.00, leaving $119.76 still due to you. A zero balance does not mean the full refund was issued.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 5
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 4
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 119.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Flintwold General Hospital billing and refunds department.",
+   "next_step": "Call 555-0171 and request the remaining $119.76 refund on account FB-93895. Refer to corrected claim R712855-2 and the partial refund recorded on December 3. Ask for an updated account ledger and written confirmation of when the remaining refund will be issued."
+  },
+  {
+   "what_is_wrong": "The November hospital bill charges for five heart damage blood tests (code 84484), but the visit record documents only four. The extra test increases your share by $16.80. Your corrected balance for this visit should be $250.80 instead of $267.60.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    }
+   ],
+   "amount_usd": 16.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Flintwold General Hospital's billing and coding department, followed by Sparrowcote Family Health Plan.",
+   "next_step": "Call the hospital at 555-0171 and dispute the fifth test on account CN-94931. Ask the hospital to correct the quantity to four, submit a corrected claim to your insurer, and place the bill on hold while it is reviewed. Request a corrected bill and explanation of benefits before paying the disputed amount."
+  }
+ ],
+ "patient_should_owe": 250.8,
+ "questions": [
+  "Did you receive and cash the $43.00 refund check numbered 42077? If not, ask the hospital to trace it and reissue it if necessary.",
+  "Has the hospital issued any additional refund since the account ledger was printed on December 14, 2026? If so, that would reduce the outstanding refund."
+ ],
+ "case_id": "FB4-057"
+}

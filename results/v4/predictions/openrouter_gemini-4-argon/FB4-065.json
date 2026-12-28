@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Aldercroft Infusion Clinic billed 40 units (400 mg) of bevacizumab (J9035-JZ), but the medication log shows only 1 package of NDC 50242-0060-01 (a 100 mg single-dose vial) was used, which equals 10 billing units of 10 mg each. You were billed for 30 extra units.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 452.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Aldercroft Infusion Clinic and Medicare",
+   "next_step": "Contact Aldercroft Infusion Clinic billing at 555-0157 and ask them to submit a corrected claim to Medicare for 10 units of J9035-JZ instead of 40 units, reducing your drug coinsurance from $603.94 to $150.98."
+  },
+  {
+   "what_is_wrong": "Sorrelcote Medical and Surgical Group billed both deeper wound debridement (11042) and surface wound debridement (97597-59) on November 3, 2026 for the same body site (lower back) during the same session. Under Medicare NCCI bundling rules, modifier 59 cannot be used to bill both codes for the same wound location.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 5.94,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelcote Medical and Surgical Group",
+   "next_step": "Call Sorrelcote Medical and Surgical Group billing at 555-0196 and request that code 97597-59 ($5.94 coinsurance) be removed from your bill and corrected with Medicare."
+  }
+ ],
+ "patient_should_owe": 258.62,
+ "questions": [],
+ "case_id": "FB4-065"
+}

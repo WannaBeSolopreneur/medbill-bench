@@ -1,0 +1,117 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You overpaid for your October 15 surgery. You paid $522.00, but the corrected insurance statement reduced your share to $352.24. The hospital received the extra $169.76 from your insurer but has not refunded your overpayment.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 5
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 4
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 169.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Umberstead Medical Center's billing department.",
+   "next_step": "Call 555-0167 and request a $169.76 refund on account PF-11082. Reference corrected claim R890539-2 and the additional insurance payment posted November 29. Ask for written confirmation and a refund date. A zero balance does not mean your overpayment has been returned."
+  },
+  {
+   "what_is_wrong": "The hospital is charging you $102.90 too much for your November 27 emergency visit. Its bill says you owe $263.10, but your insurer's explanation of benefits says your share is only $160.20. The hospital is in network and must honor the insurer's allowed amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    }
+   ],
+   "amount_usd": 102.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Umberstead Medical Center's billing department.",
+   "next_step": "Call 555-0167 about account HT-33235. Send the insurance statement for claim C1592836 and request a corrected bill for $160.20. Ask the hospital to pause collection activity while it corrects the bill. Do not pay the extra $102.90. If the hospital refuses, contact your insurer at 555-0139."
+  }
+ ],
+ "patient_should_owe": 160.2,
+ "questions": [
+  "Has the hospital issued your $169.76 refund since the account history was printed on December 20, 2026? If not, it still owes you that money.",
+  "Will the hospital agree to apply your $169.76 surgery credit toward the corrected $160.20 emergency visit balance? If it does, you would pay nothing more and receive the remaining $9.56 as a refund. Otherwise, the $160.20 balance and $169.76 refund should be handled separately.",
+  "Why do both surgery insurance statements use 20% coinsurance when the plan summary lists 30%? Ask your insurer to confirm whether a special surgery benefit applies. Do not pay anything additional on the surgery based on this difference."
+ ],
+ "case_id": "FB4-071"
+}

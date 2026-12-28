@@ -1,0 +1,134 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 27 recovery visit was already included in the price of your cataract surgery. Medicare includes routine postoperative care for 90 days after this surgery. Your visit was 88 days afterward, and the same practice retained responsibility for your aftercare.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 17.87,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic",
+   "next_step": "Ask the clinic to remove the separately billed office visit, code 99213, because it falls within the cataract surgery's 90-day postoperative period. Ask for a corrected Medicare claim and statement."
+  },
+  {
+   "what_is_wrong": "The practice billed all your visits as taking place in a doctor's office, using place-of-service code 11. Your medical records say they took place in an on-campus hospital outpatient department, which requires code 22. Medicare generally pays a lower professional fee in that setting. The remaining $294.60 in coinsurance needs to be recalculated; that is the amount you can challenge, not necessarily the amount that will be removed.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 20
+    },
+    {
+     "document": "doctor_bill",
+     "line": 22
+    },
+    {
+     "document": "doctor_bill",
+     "line": 23
+    },
+    {
+     "document": "doctor_bill",
+     "line": 24
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    },
+    {
+     "document": "visit_record_3",
+     "line": 6
+    },
+    {
+     "document": "visit_record_4",
+     "line": 6
+    },
+    {
+     "document": "visit_record_5",
+     "line": 6
+    }
+   ],
+   "amount_usd": 294.6,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic must correct the claims, and Medicare must recalculate the allowed fees.",
+   "next_step": "Call billing at 555-0155. Request corrected claims using place-of-service code 22 and the applicable 2026 Medicare facility professional fees. Ask the clinic to put the balance on hold while Medicare reprocesses the claims."
+  },
+  {
+   "what_is_wrong": "The December 2 upper endoscopy procedures appear to have been priced separately at their full fee-schedule amounts. Medicare's multiple-endoscopy payment rule requires a reduction for the shared basic endoscopy when these procedures are performed in the same session. The different treatment sites support separate billing of the biopsy, but do not eliminate the payment reduction. The $76.89 biopsy coinsurance is subject to review and overlaps with the place-of-service issue.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 20
+    },
+    {
+     "document": "doctor_bill",
+     "line": 23
+    },
+    {
+     "document": "doctor_bill",
+     "line": 24
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 76.89,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic and Medicare",
+   "next_step": "Ask for a review of the multiple-endoscopy payment calculation for codes 43270 and 43239-59, including the shared basic endoscopy code 43235. Request the revised allowed amounts and your recalculated coinsurance."
+  }
+ ],
+ "patient_should_owe": 294.6,
+ "questions": [
+  "What are the applicable 2026 Medicare facility professional fees for locality 10312-35, including the multiple-endoscopy adjustment? The papers do not provide these figures. The $294.60 above is a provisional upper limit after removing the clearly included postoperative visit, not a verified final balance. Your corrected professional bill should be lower.",
+  "Does your Medicare Summary Notice show that Medicare processed these claims using office prices and without the multiple-endoscopy reduction? Compare it with the corrected statement before paying.",
+  "Were two separate joint injections actually performed on December 14? The second charge uses modifier 76, indicating a repeated procedure, but the supplied visit record does not describe either injection. Ask for the procedure note before accepting both charges."
+ ],
+ "case_id": "FB4-100"
+}

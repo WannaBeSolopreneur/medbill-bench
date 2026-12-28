@@ -1,0 +1,73 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital still owes you money on account FB-93895 (surgery on October 9, 2026). You paid $536.00, but your insurer later corrected the claim and lowered your share to $373.24. That means you overpaid by $162.76. The hospital's records show a refund of only $43.00, so $119.76 is still due to you. The account history says $0.00 is due, but its own entries add up to a $119.76 credit in your favor.",
+   "evidence": [
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 3
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 119.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Flintwold General Hospital billing office",
+   "next_step": "Call hospital billing at 555-0171 about account FB-93895. Say that corrected claim R712855-2 set your share at $373.24, you paid $536.00, and only $43.00 was refunded. Ask for the remaining $119.76 and a corrected account history. Follow up in writing with copies of the receipt and the corrected explanation of benefits."
+  },
+  {
+   "what_is_wrong": "The hospital billed 5 heart damage blood tests (code 84484) for November 14, 2026, but the visit record shows only 4. The allowed amount for 5 is $420.00, or $84.00 each. Your 20% share of the extra test is $16.80.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    }
+   ],
+   "amount_usd": 16.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Flintwold General Hospital billing office, which should send a corrected claim to Sparrowcote Family Health Plan",
+   "next_step": "Call hospital billing at 555-0171 about account CN-94931. Ask them to change code 84484 from 5 units to 4, send the corrected claim to your insurer, and send you a new bill. The corrected balance should be $250.80. The December 17, 2026 statement asks for payment within 30 days, which is about January 16, 2027, so call before then and ask them to put the disputed $16.80 on hold."
+  }
+ ],
+ "patient_should_owe": 250.8,
+ "questions": [
+  "Did you receive and cash the $43.00 refund check (number 42077, dated December 3, 2026)? If it never arrived, ask the hospital to replace it, in addition to the $119.76.",
+  "Have you received any other refund, or paid anything toward account CN-94931, since these papers were printed? The papers do not show either one.",
+  "The $250.80 is what you owe on account CN-94931 before counting the $119.76 the hospital owes you. If you would rather have the refund applied to that bill, you would have $131.04 left to pay. Get the hospital's agreement in writing before paying the lower amount."
+ ],
+ "case_id": "FB4-057"
+}

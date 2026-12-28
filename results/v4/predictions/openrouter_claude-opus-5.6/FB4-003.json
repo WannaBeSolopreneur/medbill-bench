@@ -1,0 +1,43 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You appear to have been billed for twice as much denosumab as you were given. The clinic's record shows one package, NDC 55513-0710-01, with nothing discarded. That package code is for a single 60 mg syringe (sold as Prolia). The drug is billed as 1 unit per 1 mg, so the bill should show 60 units, not 120. Medicare processed the claim at 120 units, which doubled your share for the drug. At the same rates, your share for 60 units is about $320.38 instead of $640.77.",
+   "evidence": [
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 320.39,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Juniper Hollow Specialty Clinic's billing office. It needs to send Medicare a corrected claim for 60 units, then send you a new bill.",
+   "next_step": "Before the December 27, 2026 due date, call clinic billing at 555-0121. Say: \"Your record shows one package of NDC 55513-0710-01, which is 60 mg, but you billed 120 units of J0897. Please send Medicare a corrected claim for 60 units and put the disputed amount on hold.\" Ask for this in writing, and keep copies of the medicine record, the bill and the Medicare notice. Wait for the corrected bill before paying the drug charge. If the clinic will not fix it, call 1-800-MEDICARE to report it, and file an appeal by the deadline on your full Medicare notice."
+  }
+ ],
+ "patient_should_owe": 323.45,
+ "questions": [
+  "The $323.45 is $320.38 for 60 units of the drug plus $3.07 for giving the shot. It assumes Medicare uses the same price per unit and the same patient share on the corrected claim. The new Medicare notice will set the exact amount, which could differ by a cent or so.",
+  "The 60 mg amount comes from the package code, because the clinic's record does not print the dose in milligrams. Ask the clinic to confirm the dose and that the package code was recorded correctly."
+ ],
+ "case_id": "FB4-003"
+}

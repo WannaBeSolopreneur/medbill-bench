@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you $1,848.00 instead of your $64.60 in-network share. Although you signed a consent form, the notice was given only 50 hours and 45 minutes before surgery. Because your surgery was scheduled more than three days in advance, federal surprise billing rules required at least 72 hours' notice. Your signature did not waive your protections. The surgeon cannot charge you more than your in-network share.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    }
+   ],
+   "amount_usd": 1783.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thornfell Surgery Group",
+   "next_step": "Call 555-0139 and dispute the balance under the federal No Surprises Act. Explain that the notice was provided less than 72 hours before your scheduled surgery. Send copies of the consent form and insurance explanation of benefits, request a corrected bill for $64.60, and ask them to suspend collections. If they refuse, contact your insurer at 555-0173 and the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill charges for more time than the medical record supports. Your anesthesia lasted 58 minutes. Under the stated Medicare coding rules, that is 3.9 time units, not 6.5. Adding the 3 base units gives 6.9 units at $88 each, for a corrected allowed amount of $607.20. Your 10% share should be $60.72 instead of $83.60.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 22.88,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenwold Anesthesia Partners and Mallowshaw Shared Health Plan",
+   "next_step": "Call the anesthesia billing office at 555-0136. Ask them to correct the anesthesia time to 58 minutes, submit a corrected claim to your insurer, and issue a revised bill for $60.72. Provide a copy of the anesthesia record and request that collections be suspended while the correction is processed."
+  }
+ ],
+ "patient_should_owe": 744.52,
+ "questions": [
+  "Have you already paid any of these bills? The corrected total assumes that nothing has been paid yet. Any overpayment should be returned to you.",
+  "Have you reached your $6,000 annual in-network out-of-pocket limit? If so, your remaining responsibility could be lower. The papers do not show your year-to-date spending."
+ ],
+ "case_id": "FB4-056"
+}

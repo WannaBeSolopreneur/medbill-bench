@@ -1,0 +1,50 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The nonprofit hospital did not provide the required financial assistance information on its billing statements. The October bill mentions assistance but does not give the required financial assistance contact information and direct website address. The November bill does not mention financial assistance at all. Federal nonprofit hospital rules require this information. This does not automatically cancel either bill.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    },
+    {
+     "document": "hospital_bill",
+     "line": 24
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Nettlefell Memorial Hospital's billing and financial assistance departments.",
+   "next_step": "Call 555-0162 and request the financial assistance policy, application, eligibility guidelines and corrected statements. Apply for assistance for both accounts immediately, and ask the hospital to suspend collection activity while it reviews your completed application."
+  }
+ ],
+ "patient_should_owe": 7345.0,
+ "questions": [
+  "What is your household income and household size? You may qualify for free or discounted care. The full $7,345 is the current documented balance before any financial assistance, not necessarily what you will ultimately have to pay.",
+  "Can you submit a completed financial assistance application now? The ordinary federal 240-day application periods run through June 8, 2027, for the October bill and July 16, 2027, for the November bill. Both are still open as of April 1, 2027.",
+  "Did the hospital make reasonable efforts to tell you orally about financial assistance before reporting the debts? The papers establish that it sent a written notice, but do not establish whether it made the required oral notification efforts. Ask for its records and request withdrawal of any improperly reported debt.",
+  "Do these debts actually appear on your credit reports? The hospital says it reported them on March 27, 2027. Check all three major credit reports and dispute any medical collection appearing before the applicable one-year waiting period.",
+  "Can the hospital provide the laboratory records and collection times supporting all four heart damage blood tests billed on October 2? Repeated testing can be medically appropriate, but the supplied records do not establish whether all four were performed and separately billable."
+ ],
+ "case_id": "FB4-038"
+}

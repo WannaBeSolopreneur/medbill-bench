@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 855.6,
+ "questions": [
+  "The bill looks right. The charges add up to $4,278.00, the 80% discount is $3,422.40, and the balance is $855.60. This is also below the hospital's 'amounts generally billed' limit of 28% of charges ($1,197.84). If you have not paid anything yet, the next step is to pay the $855.60 or ask the hospital for a payment plan. If you have already made a payment, ask for it to be credited, because none is shown.",
+  "Your income is very close to the cutoff for a 100% discount. Using the 2026 poverty guideline for 3 people ($27,320), the cutoff is $68,300, and your application lists $68,370, which is $70 over. The 80% discount is correct for the income you stated. Please double-check your income proof and household size. If your 12-month income was really $68,300 or less, or your household was larger, send the hospital corrected proof and ask for a new review, since the discount could become 100%.",
+  "The splint and the stitches are properly billed separately because the visit record shows different body sites (right lower leg and left forearm). The visit record does not list the X-rays or lab tests, so I could not check those against it. Do you remember having both ankles X-rayed, and blood drawn several times for the heart test (billed 4 times)? If not, ask the hospital for the test records. Nothing in these papers shows those charges are wrong."
+ ],
+ "case_id": "FB4-096"
+}

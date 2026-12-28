@@ -1,0 +1,26 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 2 units of routine blood draw (CPT 36415) on the same date of service for $540.00 ($270.00 per unit). Under Medicare (CMS) coding rules (Medically Unlikely Edits), CPT 36415 is limited to a maximum of 1 unit per patient per day.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 270.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rushfold Memorial Hospital billing department",
+   "next_step": "Contact Rushfold Memorial Hospital billing at 555-0155 and ask them to reduce CPT 36415 on account JB-48781 from 2 units to 1 unit under Medicare MUE rules, removing $270.00 from your balance."
+  }
+ ],
+ "patient_should_owe": 10307.6,
+ "questions": [
+  "Why were routine chest X-ray and heart damage blood test (troponin, CPT 84484) performed during an outpatient bunion repair, or was there a medical symptom during surgery that required them?"
+ ],
+ "case_id": "FB4-051"
+}

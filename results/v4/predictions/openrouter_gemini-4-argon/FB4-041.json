@@ -1,0 +1,26 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Duplicate charge for an ankle X-ray (CPT code 73610) billed twice on the same date of service without documentation or modifiers showing a second separate procedure.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 363.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollycroft Community Hospital billing department",
+   "next_step": "Contact Hollycroft Community Hospital billing at 555-0159 and ask them to remove the duplicate $363.00 charge for code 73610 and issue a corrected statement for $3,024.00."
+  }
+ ],
+ "patient_should_owe": 3024.0,
+ "questions": [
+  "Were both ankles X-rayed or was a repeat ankle X-ray medically necessary on October 26, 2026? Only the blood test (84484) appears on the visit record provided."
+ ],
+ "case_id": "FB4-041"
+}

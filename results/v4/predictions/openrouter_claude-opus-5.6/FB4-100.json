@@ -1,0 +1,108 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The November 27, 2026 office visit (99213) was billed separately, but it was a recovery check after your August 31, 2026 cataract surgery at the same practice. Medicare's payment for this surgery (66984) already covers routine follow-up for 90 days, through November 29, 2026. The visit was on day 88, aftercare was not handed to another practice, and the bill shows no modifier claiming an unrelated visit.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 17.87,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic's billing office",
+   "next_step": "Call 555-0155. Ask them to remove the November 27 visit because it falls in the 90-day follow-up period for your cataract surgery, correct the Medicare claim, and send you a new statement. Do not pay the $17.87."
+  },
+  {
+   "what_is_wrong": "The bill uses place of service 11 (doctor's office), but the visit records say your care was in an on-campus hospital outpatient department, which is code 22. Medicare pays the doctor a lower 'facility' rate there, and the allowed amounts on this bill appear to be the higher office rates. Your share of the December services is therefore too high. The dollar effect given here is my rough estimate, because the papers do not list the facility rates: your share of these services would drop from $294.60 to about $92. The November 27 visit has the same error, but its dollars are counted only in the other finding.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    },
+    {
+     "document": "visit_record_3",
+     "line": 6
+    },
+    {
+     "document": "visit_record_4",
+     "line": 6
+    },
+    {
+     "document": "visit_record_5",
+     "line": 6
+    }
+   ],
+   "amount_usd": 202.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Nettlefold Multispecialty Clinic's billing office, by sending Medicare a corrected claim",
+   "next_step": "Ask the billing office to change the place of service from 11 to 22, reprice the services at the 2026 Medicare facility rates for locality 10312-35, and send a corrected statement. Wait for that statement before paying. If they refuse, call 1-800-MEDICARE (1-800-633-4227)."
+  }
+ ],
+ "patient_should_owe": 92.0,
+ "questions": [
+  "The $92.00 total and the $202.60 reduction are estimates, not exact figures. The exact amounts depend on the 2026 facility rates for locality 10312-35, which are not in your papers. The billing office can supply them, or you can look them up in Medicare's online Physician Fee Schedule tool.",
+  "What does your Medicare Summary Notice show for these dates? It lists what Medicare approved and the most you may be billed. The papers do not include it, so I cannot tell how Medicare processed these claims.",
+  "Were two different large joints treated on December 14, 2026, or was one joint treated twice? The bill lists code 20610 twice, but the record does not say which joints were treated or how many times. Ask for the procedure note. If only one injection was done, the second charge should come off.",
+  "Were Medicare's reductions for multiple procedures applied? When two related upper scope procedures are done in one session, Medicare normally pays less for the second one. The December 2 tissue sample appears to be listed at full price, and a second December 14 joint procedure may also be subject to a reduction. If so, you could owe less than my estimate.",
+  "Have you received, or will you receive, a separate hospital bill for these dates? Hospital outpatient care often brings a separate facility charge with its own coinsurance. No such bill is in these papers, so it is not in my total.",
+  "Have you already paid any of this bill? It shows no payments. If you have paid more than the corrected amount, ask for a refund of the difference."
+ ],
+ "case_id": "FB4-100"
+}

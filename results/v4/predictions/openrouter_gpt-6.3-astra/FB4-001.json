@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Did you receive the $175.00 refund check numbered 20418, which the hospital recorded on December 4, 2026? Your corrected insurance statement reduced your share from $480.00 to $305.00. The hospital's records show that it refunded the difference, so everything balances and you owe nothing more. If you have not received the check, call hospital billing at 555-0191 and ask them to trace or reissue it."
+ ],
+ "case_id": "FB4-001"
+}

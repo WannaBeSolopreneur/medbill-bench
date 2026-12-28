@@ -1,0 +1,232 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $5,413.00 even though federal surprise billing protections apply. Your surgery was scheduled more than three days in advance, so you had to receive the notice at least 72 hours before surgery. You received it only 44 hours beforehand. Your signature does not make that late notice valid. The surgeon cannot charge you more than your in-network share of $161.40, before applying your yearly spending limit.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 5251.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group, with assistance from Dapplemoor Shared Health Plan.",
+   "next_step": "Call the surgeon's billing office at 555-0182. Dispute the balance in writing under the No Surprises Act, explain that the notice was less than 72 hours before surgery, and attach the consent form and insurance explanation of benefits. Request a corrected statement and a hold on collections. If the surgeon refuses, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon separately billed $928.00 for looking inside your shoulder during the same operation in which the tendon was repaired. Under the stated Medicare coding rules, the diagnostic shoulder scope (29805) is included in the surgical shoulder scope (29827) when performed on the same shoulder during the same session. This charge is already included in the excess surgeon bill identified above.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 928.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group's coding and billing department.",
+   "next_step": "Ask the surgeon to remove the separately billed diagnostic scope and submit a corrected claim to your insurer. Do not subtract this $928.00 a second time from the corrected surgeon balance."
+  },
+  {
+   "what_is_wrong": "The anesthesia group billed at 100% of the anesthesia rate even though the anesthesia record shows two cases were being medically directed at the same time. Under the stated Medicare payment rules, the medically directing physician's payment is generally limited to 50% of the applicable anesthesia amount. The physician's allowed amount should therefore be $652.50 rather than $1,305.00, making your 10% share $65.25 rather than $130.50.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindledale Anesthesia Partners and Dapplemoor Shared Health Plan.",
+   "next_step": "Call the anesthesia billing office at 555-0189. Request a review of the medical-direction billing modifier and the payment percentage, a corrected claim, and an updated statement reflecting your yearly spending limit."
+  },
+  {
+   "what_is_wrong": "The in-network hospital is charging you $1,645.60, but your insurer's explanation of benefits for the same account and services says your share is only $1,020.20. The hospital is asking for $625.40 more than the insurer assigned to you, even before correcting your yearly spending limit.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center's billing department.",
+   "next_step": "Call the hospital at 555-0168 and provide the explanation of benefits for claim C3279528. Ask the hospital to apply the insurer's contractual adjustment and wait for the insurer to correct your yearly spending limit before issuing a final bill."
+  },
+  {
+   "what_is_wrong": "Your insurer did not properly apply your $4,500.00 yearly in-network out-of-pocket limit. You had already accumulated $3,786.00 before the hospital claim, leaving only $714.00 for the rest of the year. The corrected shares for the hospital ($1,020.20), surgeon ($161.40), and anesthesia ($65.25) total $1,246.85. That is $532.85 more than your remaining limit. The protected out-of-network surgeon's cost sharing must also count toward your in-network limit.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 532.85,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplemoor Shared Health Plan, followed by all three providers.",
+   "next_step": "Call your insurer first at 555-0181. Request an audit of your 2026 out-of-pocket accumulator and reprocessing of all three surgery-related claims. Ask for corrected explanations of benefits showing no more than $714.00 in combined remaining patient responsibility. Request that all three providers suspend collection activity while the claims are corrected. If the insurer refuses, file a formal appeal."
+  }
+ ],
+ "patient_should_owe": 714.0,
+ "questions": [
+  "Have you already paid any portion of these three bills? If so, your remaining balance may be lower, and any overpayment should be refunded.",
+  "Has your insurer processed any other eligible 2026 claims since the recorded $3,786.00 accumulated amount? Those could reduce your remaining responsibility for these bills further.",
+  "Can the anesthesia group confirm whether its statement covers only the medically directing physician or combines the physician's and another anesthesia professional's services? This could affect the anesthesia adjustment, although it would not increase your combined responsibility above the $714.00 remaining yearly limit."
+ ],
+ "case_id": "FB4-088"
+}

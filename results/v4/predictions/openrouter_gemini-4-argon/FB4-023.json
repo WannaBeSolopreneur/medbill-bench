@@ -1,0 +1,158 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The outpatient CT scan (code 74177) on October 10, 2026 was performed at Yarrowmoor Community Hospital one day before your inpatient admission to the same hospital on October 11, 2026. Under Medicare's 3-day payment window rule, all outpatient diagnostic services provided by the admitting hospital within 3 calendar days prior to an inpatient admission must be bundled into the inpatient Part A claim and cannot be billed separately under Part B.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowmoor Community Hospital billing department",
+   "next_step": "Ask Yarrowmoor Community Hospital to cancel the separate Part B outpatient claim for October 10, 2026, combine the diagnostic CT scan into the October 11, 2026 inpatient Part A claim under the Medicare 3-day payment window rule, and remove the $71.29 balance."
+  },
+  {
+   "what_is_wrong": "Driftthwaite Infusion Clinic billed 200 units (200 mg) of Pembrolizumab (code J9271-JZ), but the medication log shows only 1 package of NDC 00006-3026-02 (a single-dose 100 mg / 4 mL vial) was used with none discarded. You were billed for twice the amount of medication actually administered (100 extra units, which doubled your 20% coinsurance of $2,490.12 for the drug).",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 1245.06,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Driftthwaite Infusion Clinic billing department",
+   "next_step": "Contact Driftthwaite Infusion Clinic and ask them to submit a corrected claim to Medicare reducing J9271-JZ from 200 units to 100 units to match the single 100 mg vial recorded in the drug log, reducing your coinsurance by $1,245.06."
+  },
+  {
+   "what_is_wrong": "Fernmoor Medical and Surgical Group billed $20.09 in coinsurance for an office visit (code 99213) on November 11, 2026 for a post-surgery recovery check. Because the same practice performed your knee replacement (code 27447, a major surgery with a 90-day global period) on October 11, 2026, routine post-operative follow-up visits within 90 days are included in the global surgery payment and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgery_record",
+     "line": 5
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 20.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing department",
+   "next_step": "Ask Fernmoor Medical and Surgical Group to remove the November 11, 2026 office visit charge (code 99213) as a bundled post-operative visit within the 90-day global surgery period for code 27447."
+  },
+  {
+   "what_is_wrong": "On November 13, 2026, Fernmoor Medical and Surgical Group billed both deeper-layer wound debridement (code 11042) and surface wound cleaning (code 97597-59) on the exact same body site (lower back) during the same session. Under Medicare National Correct Coding Initiative (NCCI) rules, surface wound care (97597) is bundled into surgical debridement (11042) when performed on the same wound/site in the same session, and modifier 59 cannot be used to unbundle them.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record_2",
+     "line": 8
+    },
+    {
+     "document": "visit_record_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 21.63,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing department",
+   "next_step": "Request that Fernmoor Medical and Surgical Group remove code 97597-59 ($21.63 patient share) because it was performed on the same body site and session as code 11042."
+  },
+  {
+   "what_is_wrong": "Fernmoor Medical and Surgical Group billed the November 2026 visits using Place of Service code 11 (office), which pays at the higher non-facility Medicare rate, even though the visit records show care was provided at an on-campus hospital outpatient department (Place of Service code 22).",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Fernmoor Medical and Surgical Group billing department",
+   "next_step": "Ask Fernmoor Medical and Surgical Group to correct the Place of Service code from 11 to 22 (on-campus outpatient hospital) on their claim for code 11042 so Medicare reprices your coinsurance to the lower facility rate."
+  }
+ ],
+ "patient_should_owe": 1302.02,
+ "questions": [
+  "Once Fernmoor Medical and Surgical Group changes the Place of Service code from 11 (office) to 22 (on-campus hospital outpatient department) for code 11042 on November 13, 2026, what is the exact lower Medicare facility allowed amount and reduced 20% coinsurance (currently $28.30 at the non-facility rate)?"
+ ],
+ "case_id": "FB4-023"
+}

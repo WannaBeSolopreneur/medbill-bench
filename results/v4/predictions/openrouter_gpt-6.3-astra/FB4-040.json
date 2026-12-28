@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved the wrong financial assistance discount. The 2026 federal poverty guideline for a household of three in Utah is $27,320. The hospital's 250% cutoff is therefore $68,300. Your accepted income of $68,220 is below that cutoff, so you qualify for a 100% discount, not 75%. Your entire remaining balance should be cancelled.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 5
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 23
+    }
+   ],
+   "amount_usd": 1255.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenmere Medical Center's financial assistance department and billing office.",
+   "next_step": "Call 555-0184 and request a correction for account EN-16622. Explain that your accepted household income is $80 below the 2026 cutoff for full assistance. Request a 100% discount, a corrected approval letter, a zero-balance statement and a hold on collections while they review the mistake."
+  },
+  {
+   "what_is_wrong": "The hospital billed three blood draws, but the visit record documents only two. In addition, the Medicare billing rules identified on the statement generally allow only one routine blood collection charge per patient encounter, regardless of how many specimens are collected. The two excess units represent $402 in gross charges. They do not increase what you ultimately owe because you qualify for full financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "visit_record",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Lindenmere Medical Center's billing and medical coding department.",
+   "next_step": "Ask the coding department to correct code 36415 from three units to one for this encounter and issue an updated itemized statement."
+  },
+  {
+   "what_is_wrong": "The same three-view knee X-ray, code 73562, appears twice on the same date at $259 each. Neither entry identifies a different knee or a separate examination. This is a possible duplicate charge that you can challenge. It does not change your final balance under the full financial assistance discount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Lindenmere Medical Center's billing and radiology departments.",
+   "next_step": "Ask for the radiology reports supporting both charges. If the hospital cannot establish that two separately billable examinations occurred, request removal of the duplicate $259 charge."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Were X-rays taken of both knees, or was a second, medically necessary knee examination performed? The supplied visit record does not establish whether the two X-ray charges are separate services.",
+  "Has the hospital received any payment from you toward this balance? If so, request a refund after the full financial assistance discount is applied."
+ ],
+ "case_id": "FB4-040"
+}

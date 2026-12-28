@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were approved for financial assistance on November 2, but the November 5 bill does not apply the policy's charge limit. The limit is 15% of gross charges, and it applies even with insurance. On the charges as billed, that is 15% of $2,704.00 = $405.60, not $837.20. Once the duplicate blood count is removed, charges are $2,434.00 and the limit is $365.10.",
+   "evidence": [
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 431.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center billing and financial assistance office",
+   "next_step": "Call 555-0108 and follow up in writing with a copy of the November 2 approval letter. Ask them to apply the 15% limit to account LL-74829, put the account on hold, and send a corrected statement. Do not pay the $837.20."
+  },
+  {
+   "what_is_wrong": "Your insurer assigned you more than your plan's yearly limit allows. You had $3,996.00 counted toward the $4,500.00 in-network limit before this claim, so only $504.00 was left. The insurer still put $837.20 on you, which is $333.20 too much. This overlaps with the financial assistance reduction, so the savings do not add together.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 333.2,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowwick Family Health Plan",
+   "next_step": "Call member help at 555-0146 about claim C3641903. Ask them to reprocess it using the $4,500.00 yearly limit and send a corrected explanation of benefits to you and the hospital. If they refuse, file a written appeal."
+  },
+  {
+   "what_is_wrong": "The blood cell count was billed twice in two forms on the same day. Code 85025 (blood count with white cell types) already includes the plain blood count, code 85027. Under the Medicare coding rules named on the bill, 85027 should not be charged separately for the same test. It added $270.00 in charges and $94.80 to your share. This also overlaps with the other reductions.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 94.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppershaw Medical Center billing office",
+   "next_step": "Ask the hospital to remove code 85027, send a corrected claim to your insurer, and recalculate the 15% assistance limit on the corrected charges of $2,434.00."
+  }
+ ],
+ "patient_should_owe": 365.1,
+ "questions": [
+  "Were two separate blood samples taken at different times on October 3? The papers do not show this. If the hospital has records proving a separate, medically needed second count, the 85027 charge might stand, and the assistance limit would then be $405.60.",
+  "The visit record lists only the vein medicine (96374). It does not say whether it is a complete record, so I did not treat the other services as unsupported. You can ask for the full record if you do not recognize a service."
+ ],
+ "case_id": "FB4-069"
+}

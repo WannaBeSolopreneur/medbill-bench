@@ -1,0 +1,32 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you for two blood draws (code 36415) on the same day, totaling $508. Under the Medicare coding rules listed on the bill, only one unit is allowed for this encounter. The extra unit costs $254.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 254.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Copperham General Hospital's billing department.",
+   "next_step": "Call 555-0139 and reference account TD-16731. Ask the hospital to correct code 36415 from two units to one, remove the extra $254, and send you a revised bill for $23,656. Ask them to put the disputed amount on hold while they review it."
+  }
+ ],
+ "patient_should_owe": 28083.0,
+ "questions": [],
+ "case_id": "FB4-066"
+}

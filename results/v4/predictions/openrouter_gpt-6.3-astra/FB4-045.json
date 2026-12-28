@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The doctor billed your visit as taking place in a doctor's office (place of service code 11), but your visit record says it took place in an on-campus hospital outpatient department (code 22). Medicare generally pays a lower professional fee for a hospital outpatient visit. Your 20% coinsurance may therefore be too high.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Eldercote Medical Associates must correct the place of service and submit the corrected claim to Medicare for reprocessing.",
+   "next_step": "Call the billing office at 555-0115. Ask them to correct place of service code 11 to code 22 for the October 21 visit, recalculate the charge using Medicare's facility fee schedule, and put your balance on hold until Medicare reprocesses the claim. Request a corrected statement before paying."
+  }
+ ],
+ "patient_should_owe": 28.52,
+ "questions": [
+  "What is the official 2026 Medicare facility fee schedule amount for code 99214 in locality 12302-01? The papers do not provide that amount, so the exact overcharge cannot be calculated from them alone.",
+  "Has Medicare already processed this claim, and can you provide the Medicare Summary Notice? The $28.52 shown above is the current billed balance, not a verified corrected amount. Your actual responsibility should be 20% of the corrected Medicare-approved professional fee, rounded to the nearest cent."
+ ],
+ "case_id": "FB4-045"
+}

@@ -1,0 +1,68 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital's financial assistance discount is not on your bill. You reported a household of 7 with income of $110,688. The 2026 federal poverty guideline for 7 people in the 48 states is $50,040, so your income is about 221% of it. The hospital's policy gives a 100% discount up to 250% of the guideline ($125,100 for your household). Your application is marked complete, has income proof attached, and was dated 16 days after the first bill, well within the 240-day limit. The bill still shows the full $5,086.00. It is dated before your application, and your papers include no decision or corrected bill.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 5086.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital's billing or financial assistance office",
+   "next_step": "Before paying anything, call hospital billing at 555-0110 about account KL-68260. Ask them to confirm they have your October 31, 2026 application, apply the 100% discount, and send you a written decision and a corrected bill showing $0.00. Ask them to put the account on hold and keep it out of collections in the meantime. Follow up in writing, include a copy of your application, and keep copies of everything."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Has the hospital sent you any decision on your application, or asked for more information? None is in these papers. The $0.00 result depends on the hospital confirming your household size and income.",
+  "The policy covers emergency and other medically necessary care. The bill shows an emergency visit with tests on the same day, and nothing suggests any of it was excluded, but ask the hospital to confirm that every line is covered.",
+  "Have you already paid anything on this account? The bill shows no payments. If you did pay, ask for a refund once the discount is approved."
+ ],
+ "case_id": "FB4-029"
+}

@@ -1,0 +1,32 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed 2 units of routine blood draw (CPT 36415) on the same day. Under Medicare (CMS) coding rules stated on the bill, the Medically Unlikely Edit (MUE) limit for CPT 36415 is 1 unit per patient per day, making the second unit ($254.00) an overcharge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 254.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Copperham General Hospital billing department",
+   "next_step": "Contact Copperham General Hospital billing at 555-0139 and ask them to remove the duplicate unit of CPT 36415 ($254.00) under CMS Medically Unlikely Edit (MUE) rules."
+  }
+ ],
+ "patient_should_owe": 28083.0,
+ "questions": [],
+ "case_id": "FB4-066"
+}

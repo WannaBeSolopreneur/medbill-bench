@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 60.69,
+ "questions": [
+  "The November 30 heart tracing (code 93000) includes both performing and interpreting the test. Since it was done in a hospital outpatient department, ask whether the hospital also billed for performing the test.",
+  "The December 13 joint injection appears twice, with a repeat-procedure modifier on the second charge. Can the practice confirm that two separate procedures were performed?",
+  "The bill adds up correctly, and each patient charge matches the stated 20% Medicare coinsurance. Before paying the $60.69, compare it with your Medicare Summary Notice to confirm that Medicare approved these charges and assigned you the same balance."
+ ],
+ "case_id": "FB4-083"
+}

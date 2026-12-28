@@ -1,0 +1,48 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you $9,429.00, which is $736.00 more than its $8,693.00 good faith estimate. As a self-pay patient, you qualify for the federal patient-provider dispute process because this hospital's bill exceeds its estimate by at least $400. The extra $736.00 is disputable, but it is not automatically cancelled.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 5
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 12
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 736.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ashlea Community Hospital's billing department, or an independent dispute resolution reviewer if the hospital will not resolve it.",
+   "next_step": "Call 555-0141 and ask the hospital to reduce its bill to the $8,693.00 estimate and explain the additional charges in writing. If it does not resolve the difference, start the federal patient-provider dispute process through CMS.gov/nosurprises within 120 calendar days of the October 29, 2026 initial bill, by February 26, 2027. Keep copies of the estimate and bill. The federal process has a $25 administrative fee. Do not let negotiations cause you to miss the deadline."
+  }
+ ],
+ "patient_should_owe": 11194.8,
+ "questions": [
+  "Why did the hospital bill five heart damage blood tests (code 84484) for $1,430.00 on the day of your bunion operation? Ask for the physician orders, individual test results, collection times and supporting medical records. The papers do not establish whether all five tests were performed and justified.",
+  "Were the other laboratory tests and chest X-rays medically necessary and actually performed? Ask the hospital why they were not separately listed in the estimate and whether unexpected medical circumstances required them.",
+  "Will the hospital agree to remove the $736.00 difference, or will the independent reviewer reduce it? Your current combined unpaid balance is $11,194.80, including the disputed amount. If the full $736.00 is removed, your combined medical bills would fall to $10,458.80. The surgeon's bill matches its estimate, and the anesthesia bill is only $0.80 above its estimate and agrees with the recorded anesthesia time and stated pricing."
+ ],
+ "case_id": "FB4-080"
+}

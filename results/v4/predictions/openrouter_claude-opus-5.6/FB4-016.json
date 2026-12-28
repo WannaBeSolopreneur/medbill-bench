@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 71.29,
+ "questions": [
+  "I found nothing wrong on these papers. The $71.29 for the October 10 scan matches your Medicare notice (20% of the $356.43 approved amount), and it is due December 24, 2026. The hospital stay is correctly $0.00.",
+  "You may wonder if the scan should have been included in the hospital stay. Medicare's rule covers the 3 calendar days before admission, which here are October 11 to 13. The scan on October 10 was one day too early, so a separate bill is allowed. This relies on the printed dates, so contact the hospital billing office at 555-0135 if you remember the scan or the admission being on a different date.",
+  "Have you already paid any of the $71.29? The papers show no payment from you. If you have paid, subtract that amount."
+ ],
+ "case_id": "FB4-016"
+}

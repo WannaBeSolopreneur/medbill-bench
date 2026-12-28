@@ -1,0 +1,55 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is billing you the full $2,935.00 without showing the $774.40 insurance payment. Your signed consent appears to allow out-of-network balance billing, but the surgeon cannot collect the same money twice. After crediting the insurance payment, the surgeon's balance should be $2,160.60.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    },
+    {
+     "document": "consent_form",
+     "line": 15
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 774.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dappledale Surgery Group",
+   "next_step": "Call 555-0117 and request a corrected statement showing the insurance payment. Confirm with your insurer that the $774.40 was sent directly to the surgeon before paying the remaining balance."
+  }
+ ],
+ "patient_should_owe": 3789.12,
+ "questions": [
+  "Was the insurer's $774.40 payment sent to the surgeon or directly to you? The calculated total assumes it was sent to the surgeon.",
+  "Was the anesthesia claim already included in the $4,272.00 accumulated toward your yearly out-of-pocket limit before the hospital claim? The hospital claim brings that total to $5,700.60, leaving only $49.40 before your $5,750.00 limit. If anesthesia was processed afterward and counts toward that limit, your anesthesia balance should be reduced from $199.92 to $49.40, lowering your combined total to $3,638.60. Ask Glimmerdale Shared Health Plan at 555-0199 for the anesthesia explanation of benefits and your updated out-of-pocket accumulation before paying."
+ ],
+ "case_id": "FB4-030"
+}

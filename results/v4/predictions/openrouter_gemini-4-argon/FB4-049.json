@@ -1,0 +1,118 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Copperfell Memorial Hospital is balance billing you $2,513.00 for an out-of-network emergency visit. Under federal surprise billing rules (the No Surprises Act), you only owe your in-network cost-sharing amount of $882.00, which you have already paid.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 2513.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Copperfell Memorial Hospital billing department",
+   "next_step": "Contact Copperfell Memorial Hospital billing at 555-0192 with your EOB for claim C3008874 and ask them to write off the $2,513.00 balance bill, as out-of-network emergency care cannot be balance billed."
+  },
+  {
+   "what_is_wrong": "Otterwold Imaging Hospital only reduced your in-network MRI charge by $610.00 (leaving $1,081.00) instead of adjusting it down to the insurer's in-network allowed amount of $850.00, overbilling you by $231.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 231.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterwold Imaging Hospital billing department",
+   "next_step": "Call Otterwold Imaging Hospital billing at 555-0139 to point out that the in-network allowed amount on EOB C9138697 is $850.00, requiring an additional $231.00 contractual adjustment."
+  },
+  {
+   "what_is_wrong": "Heathergarth Family Health Plan did not count the $882.00 deductible from your October 2 emergency visit toward your $1,300.00 annual in-network deductible when processing your October 29 MRI claim. You only had $418.00 of deductible left, plus 10% coinsurance ($43.20) on the remaining $432.00 of the $850.00 allowed amount, meaning your share for the MRI should be $461.20 instead of $850.00.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 388.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heathergarth Family Health Plan",
+   "next_step": "Call Heathergarth Family Health Plan at 555-0108 and ask them to reprocess claim C9138697 after crediting the $882.00 in-network deductible already met on emergency claim C3008874, so the plan pays $388.80 to Otterwold Imaging Hospital and reduces your responsibility to $461.20."
+  }
+ ],
+ "patient_should_owe": 461.2,
+ "questions": [],
+ "case_id": "FB4-049"
+}

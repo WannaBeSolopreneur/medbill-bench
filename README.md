@@ -21,7 +21,7 @@ The long-term goal is a truly 100% offline, open-source consumer bill auditor an
 | v1 | `dataset/` | 50 synthetic UB-04 and CMS-1500 style bills, including phone-photo versions |
 | v2 Hard Mode | `dataset_v2/` | 40 multi-document cases (bill, EOB, doctor bill, estimate, consent) with 66 traps and 10 clean controls |
 | v3 Harness-Breaker | `dataset_v3/` | 30 cases built to break the CMS lookup harness, with 31 traps, 39 hard negatives and 8 clean controls |
-| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. No model has been run on it yet. See [`docs/v4_dataset.md`](docs/v4_dataset.md) |
+| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. Three frontier models have been run on the public cases. See [`docs/v4_dataset.md`](docs/v4_dataset.md) |
 | Dispute Coach | `dataset_dispute/` | 20 two-turn scenarios where the model writes a dispute email, then answers a hospital denial |
 | CMS harness | `medbill_bench/v3/` | Deterministic lookups and checks for rates, NCCI, MUE, EOB math, payments and the No Surprises Act |
 | Landing page | `site/` | Static 3D interactive page with the leaderboards |
@@ -67,6 +67,18 @@ The v3 audit found 25 failure modes in the first harness, including 3,896 hospit
 **Headline finding for on-device AI.** With the fixed harness, all three frontier models scored a perfect 1.0000. Small models did not, even with the same perfect tools. Ministral 3B made 1,676 tool calls, often with bad arguments, and Gemma 3 12B never called a tool. The local deterministic harness script alone reached **0.9123 F1 with 0 of 8 clean bills falsely flagged, for $0**, beating naked Gemini 4 Argon (0.8525) and nearly tying naked GPT-6.3 Astra (0.9206). So the promising phone design is harness-first: local code runs the CMS, NCCI, MUE, EOB and No Surprises Act checks, and a small on-device model reads the bill and writes the plain-English explanation and dispute letters.
 
 Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md), the audit is in [`docs/v3_harness_breakage_audit.md`](docs/v3_harness_breakage_audit.md), and the fix report is in [`docs/v3_harness_fix_report.md`](docs/v3_harness_fix_report.md).
+
+### v4 (100 public cases)
+
+Three frontier models answered the 100 public cases from memory, with no tools. A twin pair counts once, so the score is out of 80.
+
+| Model | Score (of 80) | Problems caught (of 140) | False alarms on clean cases |
+|---|---|---|---|
+| Claude Opus 5.6 | 53 (66.2%) | 115 | 5 |
+| GPT-6.3 Astra | 46 (57.5%) | 106 | 7 |
+| Gemini 4 Argon | 45 (56.2%) | 103 | 8 |
+
+Full tables are in [`results/v4/v4_leaderboard.md`](results/v4/v4_leaderboard.md).
 
 ### Dispute Coach and hospital pushback
 

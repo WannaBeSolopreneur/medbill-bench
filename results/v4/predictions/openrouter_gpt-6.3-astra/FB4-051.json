@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged for two blood draws (code 36415) on the same day. Under the Medicare coding rules specified on the bill, only one unit is normally billable for the same encounter, regardless of how many blood samples were collected. The extra unit costs $270.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 270.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rushfold Memorial Hospital billing department",
+   "next_step": "Call 555-0155 and reference account JB-48781. Ask the hospital to correct code 36415 from two units to one under its stated Medicare coding rules, remove the extra $270, and send a corrected statement showing a hospital balance of $8,123.00."
+  }
+ ],
+ "patient_should_owe": 10307.6,
+ "questions": [
+  "Did the hospital perform the blood draws during two genuinely separate encounters on November 16? If it claims both units are justified, ask for the medical records and coding explanation supporting that exception.",
+  "Why were the chest X-ray, heart damage blood test, blood chemistry tests, and blood cell count performed? These were not individually listed on the estimate. Ask the hospital for the clinical reasons and supporting orders. The hospital's overall bill matches its estimate, so these additional services do not by themselves establish a right to the federal good faith estimate dispute process."
+ ],
+ "case_id": "FB4-051"
+}

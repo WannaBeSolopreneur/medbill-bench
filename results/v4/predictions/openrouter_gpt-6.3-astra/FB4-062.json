@@ -1,0 +1,157 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your routine screening mammogram was incorrectly charged to your deductible. You were 51, had no symptoms, were at average risk, and had not been screened for more than two years. Your non-grandfathered health plan must cover this in-network preventive screening without charging you a deductible or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must reprocess the claim, and Lindenbeck Breast Imaging Center must correct your balance.",
+   "next_step": "Call the insurer at 555-0186 and request that claim C7177482 be reprocessed as an in-network preventive mammogram under the Affordable Care Act, with zero patient cost. Provide the imaging order. Ask the imaging center at 555-0137 to place your $301 bill on hold until the corrected explanation of benefits arrives. File a written appeal if the insurer refuses."
+  },
+  {
+   "what_is_wrong": "You were charged twice for the doctor's interpretation of the same head CT. Both the hospital and the radiology group billed code 70450-26 for November 5. The signed report identifies Lindenbeck Radiology Group as the reader. The hospital's separate charge for performing the scan is legitimate, but the duplicate interpretation should be removed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital and Emberholt Shared Health Plan.",
+   "next_step": "Call hospital billing at 555-0182 and request removal of the duplicate professional interpretation under code 70450-26. Send copies of the radiology group's bill and signed report. Ask the hospital to submit a corrected claim and suspend collection while it is reviewed."
+  },
+  {
+   "what_is_wrong": "The insurer assigned you more hospital coinsurance than the remaining amount under your annual out-of-pocket limit. Its explanation of benefits says you had already accumulated $6,940 toward your $7,000 limit, leaving only $60. It assigned you $127.10 instead. That is $67.10 above the remaining limit on the insurer's current records. This overlaps with the duplicate CT interpretation, so those savings must not be added together twice.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 67.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must correct its cost-sharing calculation, and Pebblestead Regional Hospital must update your bill.",
+   "next_step": "Call 555-0186 about claim C3075502. Request an itemized 2026 out-of-pocket accumulation history and reprocessing under the $7,000 annual limit. Ask the insurer to reconcile this calculation with the mammogram correction and duplicate CT charge. Request a corrected explanation of benefits and ask the hospital to hold the account without collection activity in the meantime."
+  }
+ ],
+ "patient_should_owe": 69.3,
+ "questions": [
+  "Did the insurer include the incorrectly assigned $301 mammogram deductible in the $6,940 accumulated before the hospital claim? The $69.30 total is provisional: it consists of $0 for the mammogram, $60 for the hospital and $9.30 for the radiologist, using the accumulation currently documented. If correcting the mammogram reduces that accumulation by $301, the corrected total could instead be $127.10.",
+  "Was the radiology group's $9.30 claim in network, and was it processed before or after the hospital claim? Please obtain its explanation of benefits. If it was in network and processed after the annual limit was reached, that $9.30 may also be eliminated, bringing the total to $60 if the documented prior accumulation otherwise remains unchanged."
+ ],
+ "case_id": "FB4-062"
+}

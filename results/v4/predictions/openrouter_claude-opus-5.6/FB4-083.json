@@ -1,0 +1,41 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The heart tracing on 11/30/2026 was billed with code 93000, which covers both doing the tracing and reading it. The visit took place in a hospital outpatient department (place of service 22). There, the hospital bills for doing the tracing, and the doctor's group can bill Medicare only for the reading, code 93010. This same bill prices 93010 at $8.04 allowed, with a $1.61 share for you. You were charged $2.88, which is $1.27 too much.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "doctor_bill",
+     "line": 7
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record_2",
+     "line": 5
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 1.27,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "The billing office at Hollycombe Medical and Surgical Group, by sending Medicare a corrected claim",
+   "next_step": "Before paying, call billing at 555-0148 about account KE-95655. Ask them to change the 11/30/2026 heart tracing from 93000 to 93010, because it was done in a hospital outpatient department, and to send a corrected claim to Medicare and a new statement to you. The corrected balance should be $59.42. If they refuse, call 1-800-MEDICARE."
+  }
+ ],
+ "patient_should_owe": 59.42,
+ "questions": [
+  "Two large-joint needle procedures were billed on 12/13/2026, both at the full $37.33. The -76 code means a repeat procedure, but the visit record does not say what was done. Did you have two? If so, ask billing whether Medicare's usual half-price rule for a second procedure on the same day was applied. If it should have been, your share would drop by about $3.73 more. I did not count this because the papers do not show how Medicare processed the claim.",
+  "Does your Medicare Summary Notice show the same allowed amounts and the same share for you? It was not in these papers, so compare it with this bill before you pay.",
+  "Do you have a Medigap plan, Medicaid or other secondary coverage? The bill shows none. If you do, it may pay some or all of the $59.42.",
+  "The hospital may bill you separately for its part of these visits, including doing the 11/30/2026 tracing. No hospital bill was included, so the $59.42 covers only this doctor bill."
+ ],
+ "case_id": "FB4-083"
+}

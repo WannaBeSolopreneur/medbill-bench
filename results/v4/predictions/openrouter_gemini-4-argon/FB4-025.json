@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Lindencroft General Hospital billed twice for the same three-view knee X-ray (code 73562) on November 5, 2026, even though the radiology report and the radiologist's bill show only one study was performed.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 267.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing department",
+   "next_step": "Ask Lindencroft General Hospital to remove the duplicate $267.00 charge for code 73562 on line 18."
+  },
+  {
+   "what_is_wrong": "Lindencroft General Hospital billed $34.00 for the doctor's reading of the knee X-ray (code 73562-26) on an institutional UB-04 statement, even though Glimmerhurst Radiology Group performed the reading and billed for it separately.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 3
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 34.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing department",
+   "next_step": "Ask Lindencroft General Hospital to remove the $34.00 professional reading charge (73562-26) from the hospital bill."
+  },
+  {
+   "what_is_wrong": "You submitted a complete financial assistance application within the 240-day deadline showing a 2-person household income of $57,648.00, which is under 300% of the federal poverty guideline and qualifies for a 100% discount on the remaining $3,526.00 of valid hospital charges ($3,827.00 total billed minus $301.00 in billing errors), but the discount has not yet been applied.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 3526.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital financial assistance and billing office",
+   "next_step": "Contact Lindencroft General Hospital to confirm approval of your December 15, 2026 financial assistance application and request a revised statement showing a $0.00 balance."
+  }
+ ],
+ "patient_should_owe": 38.0,
+ "questions": [
+  "Does Lindencroft General Hospital's financial assistance policy also cover outside physicians practicing at the hospital, such as Glimmerhurst Radiology Group ($38.00 bill), or is that professional bill excluded from the hospital's policy?"
+ ],
+ "case_id": "FB4-025"
+}

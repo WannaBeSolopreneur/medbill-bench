@@ -1,0 +1,77 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital statement bills you $1,361.00 using an allowed amount of $2,722.00, which does not match your in-network Explanation of Benefits (EOB). Your insurer set the allowed amount at $1,714.00, paid $857.00, and determined your share before financial assistance is $857.00, meaning $504.00 of the hospital bill exceeds the contracted in-network patient share.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 504.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing department",
+   "next_step": "Ask Mallowcombe Memorial Hospital to adjust the account to reflect the in-network EOB allowed amount of $1,714.00 and the insurer's $857.00 payment and contractual adjustment."
+  },
+  {
+   "what_is_wrong": "The hospital bill dated November 3, 2026 does not apply your Financial Assistance Policy (FAP) approval dated November 8, 2026. Under the nonprofit hospital's financial assistance policy, an approved patient cannot be charged more than the Amounts Generally Billed (AGB) limit of 18% of gross charges ($3,428.00 x 18% = $617.04). Your $857.00 insurance share must be reduced by an additional $239.96 ($743.96 below the $1,361.00 billed balance) to cap your bill at $617.04.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 239.96,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing department",
+   "next_step": "Send a copy of your November 8, 2026 financial assistance approval letter to the hospital billing office and request an updated statement capping your personal responsibility at the 18% AGB limit of $617.04."
+  }
+ ],
+ "patient_should_owe": 617.04,
+ "questions": [],
+ "case_id": "FB4-089"
+}

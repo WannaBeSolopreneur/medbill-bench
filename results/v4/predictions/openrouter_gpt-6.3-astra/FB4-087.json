@@ -1,0 +1,43 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital charged you separately for two overlapping urine tests. Under Medicare coding rules, the more complete urine test with microscopy (81001) includes the automated urine test without microscopy (81003). Unless these were separately justified tests, the hospital should not bill both. Your share of the extra charge is $24.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 24.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplecroft Community Hospital's billing department must correct the claim, and Osierfold Employee Health Plan must reprocess it.",
+   "next_step": "Call hospital billing at 555-0181 and ask for a coding review of account WE-13083. Explain that code 81003 is included in code 81001 under Medicare coding rules. Ask them to remove the separate 81003 charge, submit a corrected claim, and place your account on hold while they investigate. Then call your insurer at 555-0134 and request a revised explanation of benefits for claim C6541323."
+  }
+ ],
+ "patient_should_owe": 175.4,
+ "questions": [
+  "Were the two urine tests performed on separate specimens at different times for medically necessary reasons? If the hospital says both charges are valid, ask for the supporting documentation. The supplied papers do not establish that they were separate tests.",
+  "Has the hospital agreed to pause payment deadlines and collection activity during the review? The statement is dated November 13, 2026, and requests payment within 30 days, so contact billing promptly."
+ ],
+ "case_id": "FB4-087"
+}

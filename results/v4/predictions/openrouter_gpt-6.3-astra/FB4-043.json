@@ -1,0 +1,109 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital billed you separately for the October 16 CT scan even though you were admitted to the same hospital three days later. Medicare's three-day payment window requires this diagnostic test to be included in the inpatient hospital claim. You should not have a separate outpatient coinsurance charge for it.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 1
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill_2",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 9
+    },
+    {
+     "document": "medicare_notice_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblethwaite Community Hospital's billing department.",
+   "next_step": "Call 555-0165 and request a correction under Medicare's three-day payment window rule. Ask the hospital to include the CT scan in the inpatient claim, correct its Medicare billing, remove the $71.29 balance and put collection activity on hold while it does so."
+  },
+  {
+   "what_is_wrong": "The surgeon charged the full Medicare coinsurance for both upper endoscopy procedures performed during the same session. The different body sites support billing the biopsy separately, but Medicare's multiple-endoscopy payment rule still requires a reduction for the shared basic endoscopy. The $23.53 biopsy coinsurance needs to be recalculated, not necessarily eliminated entirely.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 9
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "visit_record",
+     "line": 9
+    }
+   ],
+   "amount_usd": 23.53,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ashthwaite Medical and Surgical Group's billing department.",
+   "next_step": "Call 555-0155 and ask for Medicare's multiple-endoscopy payment adjustment using the shared base procedure, code 43235. Request a corrected statement and the Medicare claim calculation before paying the disputed biopsy charge."
+  }
+ ],
+ "patient_should_owe": 980.46,
+ "questions": [
+  "What is Medicare's applicable 2026 facility fee for base endoscopy code 43235 in locality 04312-00? That amount is needed to calculate the exact corrected biopsy coinsurance.",
+  "Do you have a Medicare Summary Notice for the November 4 endoscopies? It would help confirm the final adjusted amount.",
+  "The $980.46 total is the confirmed, undisputed amount: $942.69 for the infusion and $37.77 for the primary endoscopy. Your exact final total will be $980.46 plus any properly reduced biopsy coinsurance. The papers do not establish that remaining amount, so $980.46 is not a definitive final payoff figure."
+ ],
+ "case_id": "FB4-043"
+}

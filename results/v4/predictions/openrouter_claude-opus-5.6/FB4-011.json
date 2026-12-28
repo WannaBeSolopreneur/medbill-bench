@@ -1,0 +1,67 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved you for financial assistance, but the bill shows a $0.00 assistance adjustment. Its policy says an approved patient, even one with insurance, cannot be charged more than 28% of gross charges for the care. Gross charges are $8,000.00, so the most you can be charged is $2,240.00. The bill asks for $2,600.00, which is $360.00 too much. Your insurer worked out your $2,600.00 share correctly, but the hospital's own limit still applies on top of that. Because this is a nonprofit, tax-exempt hospital, federal tax rules (section 501(r)) also require it to limit charges for patients approved for assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 4
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 360.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saint Brannoc Community Hospital's billing office. Your insurer does not need to change anything.",
+   "next_step": "Before the December 30, 2026 due date, call hospital billing at 555-0161 about account SB-448120, and follow up in writing. Say you were approved for assistance on November 18, 2026, and that section 4 of the policy limits your charge to 28% of $8,000.00, or $2,240.00. Ask for a $360.00 financial assistance adjustment and a corrected statement. Include copies of the approval letter and the policy page. Ask them to hold the account from collections while they fix it, and ask about a payment plan if you need one."
+  }
+ ],
+ "patient_should_owe": 2240.0,
+ "questions": [
+  "Have you already paid anything toward this bill? The statement shows no patient payments. If you did pay, that amount should be subtracted from the $2,240.00, and anything you paid above $2,240.00 should be refunded.",
+  "You only have section 4 of the assistance policy here. It sets the most you can be charged, but other sections may give a larger discount based on income. Ask the hospital whether you qualify for more help than this limit."
+ ],
+ "case_id": "FB4-011"
+}

@@ -1,0 +1,86 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The same ankle X-ray (code 73610, $363.00) is billed twice on the same day. Nothing on the bill, such as a note or modifier for the other ankle or a repeat X-ray, explains a second one. The visit record you have does not show a second one either.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 363.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollycroft Community Hospital billing office",
+   "next_step": "Call billing at 555-0159 about account DG-81558. Ask them to remove the second 73610 charge and send a corrected bill, or show you the record of a second X-ray. Correct total charges should be $3,024.00."
+  },
+  {
+   "what_is_wrong": "The bill asks for full charges, but your papers show you qualify for the hospital's financial assistance. Your household income of $133,035 for 6 people is just under 300% of the 2026 federal poverty guideline ($44,360 x 3 = $133,080). That gives a 60% discount, which would leave $1,209.60 of the corrected $3,024.00. The policy and the federal rules for tax-exempt hospitals also say an eligible patient cannot be charged more than the amounts generally billed, which is 31% of charges, or $937.44. The lower amount applies. You applied on time, with a complete application and proof of income.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 13
+    }
+   ],
+   "amount_usd": 2086.56,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollycroft Community Hospital financial assistance and billing offices",
+   "next_step": "Ask for a written decision on your November 25, 2026 application. Ask them to use the 2026 poverty guideline for a household of 6 and to apply the 31% limit after removing the duplicate X-ray. Ask them to hold the account and not send it to collections while they decide. Do not pay the $3,387.00 balance; wait for the corrected bill."
+  }
+ ],
+ "patient_should_owe": 937.44,
+ "questions": [
+  "Has the hospital sent you any decision on your financial assistance application? None is in these papers. Your income is only $45 under the 300% limit, so the hospital must use the 2026 guideline and the correct income and household size.",
+  "Did you have X-rays of both ankles, or a repeat X-ray of the same ankle? If the records prove a second X-ray, that charge could be valid, and the 31% limit would then be $1,049.97 on the full $3,387.00.",
+  "The visit record lists only the heart blood test (4 units, which matches the bill). It does not list the emergency visit, ankle X-ray or chest X-ray. You may want to ask for the full medical record to confirm those services.",
+  "Have you paid anything already? The papers show no payments. Any payment should be subtracted from the $937.44, and anything paid above that should be refunded."
+ ],
+ "case_id": "FB4-041"
+}

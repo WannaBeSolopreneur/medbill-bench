@@ -1,0 +1,68 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Sorreldale Infusion Clinic billed Medicare for 50 units (500 mg) of infliximab (J1745-JZ), but the medication log shows only 4 vials of NDC 57894-0030-01 (100 mg each, totaling 400 mg or 40 units) were used with nothing discarded. You were charged coinsurance for 10 extra units you did not receive.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 10
+    },
+    {
+     "document": "drug_log",
+     "line": 7
+    },
+    {
+     "document": "drug_log",
+     "line": 8
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 59.71,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorreldale Infusion Clinic",
+   "next_step": "Ask Sorreldale Infusion Clinic to submit a corrected claim to Medicare for 40 units of J1745-JZ instead of 50 units, reducing your coinsurance on the drug from $298.56 to $238.85."
+  },
+  {
+   "what_is_wrong": "Ottermere Medical and Surgical Group billed all three November services with Place of Service code 11 (doctor's office), which pays higher non-facility Medicare rates, even though the visit records show both visits took place at an on-campus hospital outpatient department (Place of Service code 22).",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record_2",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ottermere Medical and Surgical Group",
+   "next_step": "Request that Ottermere Medical and Surgical Group rebill the November 23 and November 27 claims to Medicare with Place of Service code 22 (on-campus hospital outpatient department) so your 20% coinsurance is recalculated using the lower Medicare facility fee schedule rates."
+  }
+ ],
+ "patient_should_owe": 321.9,
+ "questions": [
+  "What are the exact 2026 Medicare facility (Place of Service 22) allowed amounts for codes 99212, 11042, and 97597 in locality 03102-00 so the further reduction below $57.22 on the Ottermere Medical and Surgical Group bill can be calculated?",
+  "Were the November 27 wound care procedures (11042 and 97597) unrelated to your October 15 knee replacement, and if so, does Medicare require modifier 79 on those lines during the 90-day global surgery period?"
+ ],
+ "case_id": "FB4-052"
+}

@@ -1,0 +1,63 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's group is billing you $4,120.00, but your in-network share is only $520.00. The extra $3,600.00 is the amount above your plan's allowed price ($6,200.00 minus $2,600.00). An out-of-network surgeon at an in-network hospital can bill that extra amount only if you gave valid written consent under federal rules. When surgery is scheduled at least 72 hours ahead, you must get the notice at least 72 hours before the surgery. Yours was scheduled on September 28, but you got the notice on October 12 at 10:00 AM, only about 45.5 hours before surgery on October 14 at 7:30 AM. That is too late, so the consent is not valid even though you signed it, and your protection against the extra charge still applies.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 19
+    },
+    {
+     "document": "consent_form",
+     "line": 20
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 3600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Redgate Shoulder Surgery Group (billing 555-0131) must lower your balance to $520.00.",
+   "next_step": "Before the December 20, 2026 due date, write to Redgate about account RS-20877. Say the consent is not valid because you got the notice less than 72 hours before a surgery scheduled on September 28. Ask for a corrected bill of $520.00 and a hold on collections while they review it. Include copies of the consent form and the explanation of benefits, and keep your originals. Do not pay the extra $3,600.00. You can pay the $520.00 you do owe, but state in writing that it is your full in-network share. If Redgate refuses, call your plan at 555-0132 and file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  }
+ ],
+ "patient_should_owe": 520.0,
+ "questions": [
+  "Did Redgate give you this same notice at any earlier time, at least 72 hours before surgery? The form shows only October 12 at 10:00 AM. An earlier notice could change the answer.",
+  "The hospital bill adds up and shows a $0.00 balance, but there is no explanation of benefits for it in these papers. Can you check that your plan's record also shows $1,500.00 as your share of the hospital bill?"
+ ],
+ "case_id": "FB4-012"
+}

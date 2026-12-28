@@ -1,0 +1,59 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "You were charged separately for a routine recovery check after your gallbladder surgery. Medicare includes routine follow-up care for this surgery in the original surgery payment for 90 days. Your November 16 visit was 83 days after surgery and was with the same practice, so you should not be charged separately.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 17
+    },
+    {
+     "document": "doctor_bill",
+     "line": 20
+    },
+    {
+     "document": "surgery_record",
+     "line": 6
+    },
+    {
+     "document": "surgery_record",
+     "line": 7
+    },
+    {
+     "document": "surgery_record",
+     "line": 8
+    },
+    {
+     "document": "surgery_record",
+     "line": 9
+    },
+    {
+     "document": "visit_record",
+     "line": 1
+    },
+    {
+     "document": "visit_record",
+     "line": 5
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 26.66,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanfell Medical and Surgical Group's billing department.",
+   "next_step": "Call 555-0162 and ask them to remove the $26.66 charge for the November 16 office visit (code 99214) because it was routine aftercare within the 90-day Medicare global surgery period for procedure 47562. Ask them to correct the Medicare claim and send you a revised bill for $56.19."
+  }
+ ],
+ "patient_should_owe": 56.19,
+ "questions": [
+  "Were two separate large-joint procedures actually performed on December 3? The second charge uses modifier 76, which indicates a repeated procedure by the same clinician. Ask the practice for the procedure notes to confirm that both charges are justified. There is not enough evidence here to remove either charge.",
+  "Does your Medicare Summary Notice agree with the amounts on this bill? If the practice refuses to correct the recovery visit charge, contact Medicare at 1-800-MEDICARE and ask for help reviewing the claim."
+ ],
+ "case_id": "FB4-028"
+}

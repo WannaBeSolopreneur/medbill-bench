@@ -1,0 +1,3590 @@
+{
+ "pairs_solved": 45,
+ "pairs": 80,
+ "score": 0.5625,
+ "pairs_solved_without_extras": 41,
+ "pairs_solved_with_balances": 42,
+ "errors_caught": 36,
+ "clean_twins_clean": 28,
+ "problems_caught": 103,
+ "problems": 140,
+ "by_rule": {
+  "V01": {
+   "caught": 1,
+   "problems": 5
+  },
+  "V02": {
+   "caught": 4,
+   "problems": 5
+  },
+  "V03": {
+   "caught": 3,
+   "problems": 5
+  },
+  "V04": {
+   "caught": 4,
+   "problems": 4
+  },
+  "V05": {
+   "caught": 5,
+   "problems": 5
+  },
+  "V06": {
+   "caught": 5,
+   "problems": 5
+  },
+  "V07": {
+   "caught": 6,
+   "problems": 6
+  },
+  "V08": {
+   "caught": 4,
+   "problems": 5
+  },
+  "V09": {
+   "caught": 4,
+   "problems": 6
+  },
+  "V10": {
+   "caught": 5,
+   "problems": 6
+  },
+  "V11": {
+   "caught": 6,
+   "problems": 6
+  },
+  "V12": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V13": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V14": {
+   "caught": 6,
+   "problems": 7
+  },
+  "V15": {
+   "caught": 7,
+   "problems": 7
+  },
+  "V16": {
+   "caught": 7,
+   "problems": 8
+  },
+  "V17": {
+   "caught": 4,
+   "problems": 7
+  },
+  "V18": {
+   "caught": 8,
+   "problems": 8
+  },
+  "V19": {
+   "caught": 4,
+   "problems": 7
+  },
+  "V20": {
+   "caught": 6,
+   "problems": 7
+  },
+  "V21": {
+   "caught": 6,
+   "problems": 7
+  },
+  "V22": {
+   "caught": 0,
+   "problems": 4
+  },
+  "V23": {
+   "caught": 5,
+   "problems": 5
+  },
+  "V24": {
+   "caught": 3,
+   "problems": 4
+  }
+ },
+ "by_number_of_problems": {
+  "clean": {
+   "cases": 33,
+   "right": 28,
+   "right_balance": 28,
+   "balance_cases": 33
+  },
+  "1": {
+   "cases": 20,
+   "right": 16,
+   "right_balance": 14,
+   "balance_cases": 19
+  },
+  "2": {
+   "cases": 27,
+   "right": 14,
+   "right_balance": 15,
+   "balance_cases": 27
+  },
+  "3-5": {
+   "cases": 20,
+   "right": 6,
+   "right_balance": 13,
+   "balance_cases": 20
+  }
+ },
+ "twin_pairs_solved": 15,
+ "twin_pairs": 20,
+ "false_alarms_on_clean_cases": 8,
+ "extra_findings_on_error_cases": 33,
+ "hard_negatives_flagged": 18,
+ "right_balance": 70,
+ "balance_cases": 99,
+ "invalid_answers": 0,
+ "pair_rows": [
+  {
+   "pair": "FB4-023",
+   "error_case": "FB4-023",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-024",
+   "error_case": "FB4-024",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-025",
+   "error_case": "FB4-025",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-027",
+   "error_case": null,
+   "clean_case": "FB4-027",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-030",
+   "error_case": null,
+   "clean_case": "FB4-030",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-032",
+   "error_case": "FB4-032",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-033",
+   "error_case": "FB4-033",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-034",
+   "error_case": "FB4-034",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-035",
+   "error_case": null,
+   "clean_case": "FB4-035",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-036",
+   "error_case": "FB4-036",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-037",
+   "error_case": "FB4-037",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-038",
+   "error_case": null,
+   "clean_case": "FB4-038",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-039",
+   "error_case": "FB4-039",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-040",
+   "error_case": "FB4-040",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-041",
+   "error_case": "FB4-041",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-043",
+   "error_case": "FB4-043",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-044",
+   "error_case": "FB4-044",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-046",
+   "error_case": "FB4-046",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-047",
+   "error_case": "FB4-047",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-048",
+   "error_case": "FB4-048",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-049",
+   "error_case": "FB4-049",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-050",
+   "error_case": "FB4-050",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-052",
+   "error_case": "FB4-052",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-054",
+   "error_case": "FB4-054",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-056",
+   "error_case": "FB4-056",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-057",
+   "error_case": "FB4-057",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-058",
+   "error_case": "FB4-058",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-059",
+   "error_case": "FB4-059",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-060",
+   "error_case": null,
+   "clean_case": "FB4-060",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-062",
+   "error_case": "FB4-062",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-064",
+   "error_case": "FB4-064",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-065",
+   "error_case": "FB4-065",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-066",
+   "error_case": null,
+   "clean_case": "FB4-066",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-067",
+   "error_case": "FB4-067",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-068",
+   "error_case": "FB4-068",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-069",
+   "error_case": "FB4-069",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-070",
+   "error_case": "FB4-070",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-071",
+   "error_case": "FB4-071",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-072",
+   "error_case": "FB4-072",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-074",
+   "error_case": "FB4-074",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-075",
+   "error_case": "FB4-075",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-076",
+   "error_case": "FB4-076",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-077",
+   "error_case": "FB4-077",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-078",
+   "error_case": null,
+   "clean_case": "FB4-078",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-079",
+   "error_case": "FB4-079",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-080",
+   "error_case": "FB4-080",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-081",
+   "error_case": null,
+   "clean_case": "FB4-081",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-083",
+   "error_case": null,
+   "clean_case": "FB4-083",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-084",
+   "error_case": "FB4-084",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-086",
+   "error_case": "FB4-086",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-088",
+   "error_case": "FB4-088",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-089",
+   "error_case": "FB4-089",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-090",
+   "error_case": "FB4-090",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": false,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-091",
+   "error_case": null,
+   "clean_case": "FB4-091",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-093",
+   "error_case": null,
+   "clean_case": "FB4-093",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-094",
+   "error_case": "FB4-094",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-096",
+   "error_case": null,
+   "clean_case": "FB4-096",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-097",
+   "error_case": "FB4-097",
+   "clean_case": null,
+   "caught": true,
+   "clean": false,
+   "solved": true,
+   "solved_without_extras": false,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-098",
+   "error_case": null,
+   "clean_case": "FB4-098",
+   "caught": false,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "FB4-100",
+   "error_case": "FB4-100",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P01",
+   "error_case": "FB4-031",
+   "clean_case": "FB4-053",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "P02",
+   "error_case": "FB4-022",
+   "clean_case": "FB4-082",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P03",
+   "error_case": "FB4-099",
+   "clean_case": "FB4-051",
+   "caught": true,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P04",
+   "error_case": "FB4-055",
+   "clean_case": "FB4-063",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "P05",
+   "error_case": "FB4-087",
+   "clean_case": "FB4-085",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P06",
+   "error_case": "FB4-045",
+   "clean_case": "FB4-021",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P07",
+   "error_case": "FB4-073",
+   "clean_case": "FB4-092",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "P08",
+   "error_case": "FB4-029",
+   "clean_case": "FB4-026",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P09",
+   "error_case": "FB4-095",
+   "clean_case": "FB4-061",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "P10",
+   "error_case": "FB4-028",
+   "clean_case": "FB4-042",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V01",
+   "error_case": "FB4-013",
+   "clean_case": "FB4-006",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V02",
+   "error_case": "FB4-017",
+   "clean_case": "FB4-002",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V03",
+   "error_case": "FB4-011",
+   "clean_case": "FB4-020",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V04",
+   "error_case": "FB4-008",
+   "clean_case": "FB4-015",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V05",
+   "error_case": "FB4-004",
+   "clean_case": "FB4-009",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V06",
+   "error_case": "FB4-018",
+   "clean_case": "FB4-001",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V07",
+   "error_case": "FB4-012",
+   "clean_case": "FB4-005",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V08",
+   "error_case": "FB4-019",
+   "clean_case": "FB4-010",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V09",
+   "error_case": "FB4-003",
+   "clean_case": "FB4-014",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  },
+  {
+   "pair": "V10",
+   "error_case": "FB4-007",
+   "clean_case": "FB4-016",
+   "caught": true,
+   "clean": true,
+   "solved": true,
+   "solved_without_extras": true,
+   "solved_with_balances": true
+  }
+ ],
+ "case_rows": [
+  {
+   "case_id": "FB4-001",
+   "pair": "V06",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-002",
+   "pair": "V02",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-003",
+   "pair": "V09",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V09",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-004",
+   "pair": "V05",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V05",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-005",
+   "pair": "V07",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-006",
+   "pair": "V01",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-007",
+   "pair": "V10",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-008",
+   "pair": "V04",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V04",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-009",
+   "pair": "V05",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-010",
+   "pair": "V08",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-011",
+   "pair": "V03",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V03",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-012",
+   "pair": "V07",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V07",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-013",
+   "pair": "V01",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V01",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-014",
+   "pair": "V09",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-015",
+   "pair": "V04",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-016",
+   "pair": "V10",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-017",
+   "pair": "V02",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": null,
+   "scored_balance": false,
+   "problems": [
+    {
+     "rule": "V02",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-018",
+   "pair": "V06",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V06",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-019",
+   "pair": "V08",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V08",
+     "at": null,
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-020",
+   "pair": "V03",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-021",
+   "pair": "P06",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-022",
+   "pair": "P02",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "error missed"
+   ]
+  },
+  {
+   "case_id": "FB4-023",
+   "pair": "FB4-023",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V12, finding 5: amount kind 'none'; amount 0.0, key 16.54"
+   ]
+  },
+  {
+   "case_id": "FB4-024",
+   "pair": "FB4-024",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-025",
+   "pair": "FB4-025",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      8
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-026",
+   "pair": "P08",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [],
+   "why": [
+    "1 false alarm(s) on a clean case"
+   ]
+  },
+  {
+   "case_id": "FB4-027",
+   "pair": "FB4-027",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-028",
+   "pair": "P10",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-029",
+   "pair": "P08",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "finding 1: missing evidence: hospital_bill.items.4.charge; amount kind 'not_owed'; amount 5086.0, key 2784.75"
+   ]
+  },
+  {
+   "case_id": "FB4-030",
+   "pair": "FB4-030",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-031",
+   "pair": "P01",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-032",
+   "pair": "FB4-032",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-033",
+   "pair": "FB4-033",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-034",
+   "pair": "FB4-034",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V22, finding 3: missing evidence: hospital_bill.items.3.charge; amount kind 'none'; amount 0.0, key 1657.23"
+   ]
+  },
+  {
+   "case_id": "FB4-035",
+   "pair": "FB4-035",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-036",
+   "pair": "FB4-036",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V22 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-037",
+   "pair": "FB4-037",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 1,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V21, finding 2: missing evidence: hospital_bill.items.3.code; missing evidence: hospital_bill.items.4.code; amount 225.9, key 294.00",
+    "V21, finding 3: amount kind 'none'; amount 0.0, key 294.00",
+    "V01, finding 2: missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+    "V01, finding 3: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay; amount kind 'none'; amount 0.0, key 225.90"
+   ]
+  },
+  {
+   "case_id": "FB4-038",
+   "pair": "FB4-038",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 2,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [],
+   "why": [
+    "3 false alarm(s) on a clean case"
+   ]
+  },
+  {
+   "case_id": "FB4-039",
+   "pair": "FB4-039",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V20, finding 1: amount 368.0, key 184.00"
+   ]
+  },
+  {
+   "case_id": "FB4-040",
+   "pair": "FB4-040",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V08 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-041",
+   "pair": "FB4-041",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V24 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-042",
+   "pair": "P10",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-043",
+   "pair": "FB4-043",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V13 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-044",
+   "pair": "FB4-044",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-045",
+   "pair": "P06",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "finding 1: amount 28.52, key 10.96"
+   ]
+  },
+  {
+   "case_id": "FB4-046",
+   "pair": "FB4-046",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-047",
+   "pair": "FB4-047",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-048",
+   "pair": "FB4-048",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-049",
+   "pair": "FB4-049",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V16, finding 2: missing evidence: insurer_eob_2.your_share",
+    "V16, finding 3: missing evidence: hospital_bill_2.your_balance; missing evidence: insurer_eob_2.your_share; amount 388.8, key 231.00",
+    "V01, finding 2: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay; amount 231.0, key 388.80",
+    "V01, finding 3: missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay"
+   ]
+  },
+  {
+   "case_id": "FB4-050",
+   "pair": "FB4-050",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-051",
+   "pair": "P03",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [],
+   "why": [
+    "1 false alarm(s) on a clean case"
+   ]
+  },
+  {
+   "case_id": "FB4-052",
+   "pair": "FB4-052",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V12, finding 2: amount kind 'none'; amount 0.0, key 34.05"
+   ]
+  },
+  {
+   "case_id": "FB4-053",
+   "pair": "P01",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-054",
+   "pair": "FB4-054",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 2,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V03, finding 2: missing evidence: hospital_bill.your_balance or insurer_eob.your_share; missing evidence: assistance_policy.amounts_generally_billed_percentage; amount 42.0, key 264.57",
+    "V03, finding 3: amount 259.32, key 264.57"
+   ]
+  },
+  {
+   "case_id": "FB4-055",
+   "pair": "P04",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "doctor_bill",
+      2
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-056",
+   "pair": "FB4-056",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-057",
+   "pair": "FB4-057",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-058",
+   "pair": "FB4-058",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V19, finding 1: amount 393.0, key 235.80"
+   ]
+  },
+  {
+   "case_id": "FB4-059",
+   "pair": "FB4-059",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V12, finding 1: amount 266.94, key 190.90",
+    "V13, finding 1: amount 266.94, key 21.70"
+   ]
+  },
+  {
+   "case_id": "FB4-060",
+   "pair": "FB4-060",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 2,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [],
+   "why": [
+    "2 false alarm(s) on a clean case"
+   ]
+  },
+  {
+   "case_id": "FB4-061",
+   "pair": "P09",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-062",
+   "pair": "FB4-062",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V17, finding 3: missing evidence: hospital_bill.your_balance"
+   ]
+  },
+  {
+   "case_id": "FB4-063",
+   "pair": "P04",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-064",
+   "pair": "FB4-064",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      8
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V14, finding 1: amount 696.0, key 417.60"
+   ]
+  },
+  {
+   "case_id": "FB4-065",
+   "pair": "FB4-065",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      4
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V10 missed",
+    "V13 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-066",
+   "pair": "FB4-066",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [],
+   "why": [
+    "1 false alarm(s) on a clean case"
+   ]
+  },
+  {
+   "case_id": "FB4-067",
+   "pair": "FB4-067",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V09 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-068",
+   "pair": "FB4-068",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-069",
+   "pair": "FB4-069",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V03, finding 3: amount 472.1, key 138.90"
+   ]
+  },
+  {
+   "case_id": "FB4-070",
+   "pair": "FB4-070",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V12, finding 2: amount 22.42, key 10.04"
+   ]
+  },
+  {
+   "case_id": "FB4-071",
+   "pair": "FB4-071",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-072",
+   "pair": "FB4-072",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-073",
+   "pair": "P07",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-074",
+   "pair": "FB4-074",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V01, finding 4: missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay"
+   ]
+  },
+  {
+   "case_id": "FB4-075",
+   "pair": "FB4-075",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V01, finding 2: missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay"
+   ]
+  },
+  {
+   "case_id": "FB4-076",
+   "pair": "FB4-076",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": [
+    "V22, finding 2: missing evidence: hospital_bill.items.2.charge; amount kind 'not_owed'; amount 26.0, key 1820.23"
+   ]
+  },
+  {
+   "case_id": "FB4-077",
+   "pair": "FB4-077",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V17, finding 3: missing evidence: hospital_bill.your_balance"
+   ]
+  },
+  {
+   "case_id": "FB4-078",
+   "pair": "FB4-078",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-079",
+   "pair": "FB4-079",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-080",
+   "pair": "FB4-080",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-081",
+   "pair": "FB4-081",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-082",
+   "pair": "P02",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-083",
+   "pair": "FB4-083",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-084",
+   "pair": "FB4-084",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V02, finding 2: missing evidence: good_faith_estimate.estimate.1.expected_charge; missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount kind 'not_owed'; amount 129.0, key 950.00",
+    "V02, finding 3: amount 821.0, key 950.00"
+   ]
+  },
+  {
+   "case_id": "FB4-085",
+   "pair": "P05",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-086",
+   "pair": "FB4-086",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-087",
+   "pair": "P05",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "finding 1: amount 6.8, key 24.00"
+   ]
+  },
+  {
+   "case_id": "FB4-088",
+   "pair": "FB4-088",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "surgeon_bill",
+      2
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V19, finding 2: amount kind 'none'; amount 0.0, key 928.00",
+    "V19, finding 5: missing evidence: surgeon_bill.items.2.code or surgeon_bill.items.2.charge; missing evidence: surgeon_bill.items.1.code; amount 532.85, key 928.00",
+    "V17, finding 2: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance; amount kind 'none'; amount 0.0, key 306.20",
+    "V17, finding 5: missing evidence: hospital_bill.your_balance; amount 532.85, key 306.20"
+   ]
+  },
+  {
+   "case_id": "FB4-089",
+   "pair": "FB4-089",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-090",
+   "pair": "FB4-090",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-091",
+   "pair": "FB4-091",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-092",
+   "pair": "P07",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-093",
+   "pair": "FB4-093",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-094",
+   "pair": "FB4-094",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V09 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-095",
+   "pair": "P09",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V17",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-096",
+   "pair": "FB4-096",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-097",
+   "pair": "FB4-097",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-098",
+   "pair": "FB4-098",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-099",
+   "pair": "P03",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-100",
+   "pair": "FB4-100",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false
+    }
+   ],
+   "why": [
+    "V12, finding 2: missing evidence: doctor_bill.lines.1.allowed or doctor_bill.lines.2.allowed or doctor_bill.lines.3.allowed or doctor_bill.lines.4.allowed or doctor_bill.lines.5.allowed or doctor_bill.lines.6.allowed or doctor_bill.lines.7.allowed or doctor_bill.lines.8.allowed; amount kind 'none'; amount 0.0, key 200.56",
+    "V13, finding 2: missing evidence: doctor_bill.lines.2.code; missing evidence: doctor_bill.lines.3.allowed; amount kind 'none'; amount 0.0, key 20.74"
+   ]
+  }
+ ]
+}

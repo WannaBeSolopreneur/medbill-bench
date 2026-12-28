@@ -1,0 +1,115 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is still asking for the full $2,547.00, although your financial assistance application appears to qualify you for a 100% discount. The 2026 federal poverty guideline for a household of 7 in the 48 states or DC is $50,040, and 300% of that is $150,120. Your income of $143,214 is about 286%, which is under the limit. You applied on November 23, 2026, well within 240 days of the first bill (October 27, 2026), and the application is marked complete with income proof attached.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 6
+    },
+    {
+     "document": "aid_application",
+     "line": 7
+    },
+    {
+     "document": "aid_application",
+     "line": 8
+    },
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_application",
+     "line": 10
+    },
+    {
+     "document": "aid_application",
+     "line": 11
+    },
+    {
+     "document": "aid_policy",
+     "line": 5
+    },
+    {
+     "document": "aid_policy",
+     "line": 6
+    },
+    {
+     "document": "aid_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 2547.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center, billing or financial assistance office",
+   "next_step": "Do not pay the hospital bill yet. Call 555-0103 about account PB-15381. Ask for a written decision on your November 23 application, the 100% discount, a corrected $0 statement, and a hold on any collection activity until this is settled. This amount includes the dollars in the two hospital billing errors below, so do not add them together."
+  },
+  {
+   "what_is_wrong": "The hospital charged for 3 blood draws on one day ($552.00, or $184.00 each). The bill shows only one blood test panel, and the Medicare coding rules named on the bill allow one blood draw fee per visit for this kind of collection. The 2 extra draws total $368.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 368.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing office",
+   "next_step": "Ask the hospital to change code 36415 from 3 units to 1 and send a corrected itemized bill. This matters most if your financial assistance is delayed or denied."
+  },
+  {
+   "what_is_wrong": "You were billed twice for the doctor's reading of the same ankle X-ray (73610-26): $19.00 by the hospital and $28.00 by Clovershaw Radiology Group. The report shows Clovershaw did the reading, so the hospital's $19.00 charge should come off. The hospital's separate $301.00 charge for taking the X-ray is not a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    }
+   ],
+   "amount_usd": 19.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillfell Medical Center billing office",
+   "next_step": "Ask the hospital to remove the 73610-26 charge, and point to the Clovershaw report showing who read the X-ray."
+  }
+ ],
+ "patient_should_owe": 28.0,
+ "questions": [
+  "Has the hospital made a decision on your application? No approval or denial letter is in these papers. The $28.00 total assumes the hospital applies its policy as written. Without the discount, the hospital bill with the two errors fixed would be $2,160.00, plus the $28.00 to Clovershaw.",
+  "Does the hospital's financial assistance also cover Clovershaw Radiology Group? The policy pages here do not say. Before paying the $28.00, ask the hospital for its list of covered providers and ask Clovershaw whether it will honor the discount. If it does, you may owe $0.",
+  "Clovershaw's bill uses place of service code 22 (hospital outpatient), but the hospital bill shows an emergency visit, which normally uses code 23. You could ask Clovershaw to check this. I do not see a dollar change from it on these papers.",
+  "Was there a separate doctor's reading of your chest X-ray? No bill for one is in these papers, so another bill could still arrive."
+ ],
+ "case_id": "FB4-039"
+}
