@@ -89,7 +89,7 @@
   <div class="flow" id="flow">
     <header class="hero" id="hero">
       <h1>FairBill Bench tests whether AI can catch hospital bill mistakes</h1>
-      <p class="lead">An open benchmark of <span data-n="cases">30</span> synthetic hospital bills with <span data-n="planted">31</span> planted mistakes</p>
+      <p class="lead">An open benchmark of 100 synthetic medical bill cases with 140 planted problems</p>
       <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#benchmark">Run it yourself</a></p>
       <p class="cue" id="cue">Scroll to follow one sample bill</p>
     </header>
@@ -163,32 +163,32 @@
 <section class="bench" id="benchmark" tabindex="-1" aria-labelledby="benchTitle">
   <div class="wrap">
     <h2 id="benchTitle">Run the benchmark yourself</h2>
-    <p class="big">Avery's bill is one of <span data-n="cases">30</span> synthetic cases in version 3. Together they hide <span data-n="planted">31</span> planted mistakes of <span data-n="types">11</span> kinds. Of the <span data-n="cases">30</span>, <span data-n="clean">8</span> are clean bills that test for false alarms.</p>
+    <p class="big">Version 4 has 100 public synthetic cases with 140 planted problems of 24 kinds. Of the 100, 33 are clean cases that test for false alarms. There is a 30-case lite subset for a smaller run, and 50 more cases are held out. The answer key is checked in Lean 4.</p>
     <div class="agent">
       <div class="agent-head">
         <p id="promptLabel">Copy this prompt and give it to a coding agent such as Claude Code, Cursor, or Codex.</p>
         <button type="button" class="copy" id="copyPrompt">Copy prompt</button>
       </div>
-      <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and follow README.md to run the v3 benchmark from memory on the model I pick (using OPENROUTERKEY).
+      <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and follow README.md to run the v4 lite benchmark (30 cases) on the model I pick (using OPENROUTERKEY). Run all 100 public cases only if I ask.
 
-Check the grader on the answer key first, and move any saved files in results/v3/predictions for that model before re-running.
+Check the grader on the answer key first, and move any saved files in results/v4/predictions for that model before re-running.
 
-Report how many of the 31 planted mistakes it found and how many false alarms it raised.</pre>
+Report the set used, the score, the problems caught and the false alarms on clean cases, as the grader prints them.</pre>
       <p class="copied sr" id="copyStatus" role="status" aria-live="polite"></p>
     </div>
     <dl class="method">
-      <div><dt>Medicare prices</dt><dd>The 2027 Physician Fee Schedule for doctors and October 2026 outpatient rates (OPPS) for hospitals. Both show what Medicare pays.</dd></div>
-      <div><dt>Bundling and unit limits</dt><dd>Medicare's NCCI rules list <span data-n="ptp">4,513,791</span> code pairs that usually should not be billed together. Daily unit limits flag a claim for review.</dd></div>
+      <div><dt>Medicare prices</dt><dd>The October 2026 Physician Fee Schedule for doctors and October 2026 outpatient rates (OPPS) for hospitals. Both show what Medicare pays.</dd></div>
+      <div><dt>Bundling and unit limits</dt><dd>Medicare's October 2026 NCCI rules list 4,506,527 code pairs that usually should not be billed together. Daily unit limits flag a claim for review.</dd></div>
       <div><dt>Hospital records</dt><dd>Medicare's list of <span data-n="hospitals">5,435</span> hospitals, <span data-n="nonprofit">2,952</span> of them nonprofit. Nonprofit status is a strong clue that a financial aid policy applies.</dd></div>
       <div><dt>No Surprises Act</dt><dd>Federal rules that limit surprise <span class="nb">out-of-network</span> bills. They also protect uninsured patients who were given an estimate.</dd></div>
     </dl>
     <p class="repo"><a href="https://github.com/WannaBeSolopreneur/medbill-bench#reproduce">Full instructions on GitHub</a></p>
 
     <div class="board" id="leaderboard" tabindex="-1" role="group" aria-labelledby="boardTitle">
-      <h2 id="boardTitle">How the models scored</h2>
-      <p class="big">Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. Every model worked from memory, using only the patient's documents and instructions, with no Medicare lookup tools.</p>
+      <h2 id="boardTitle">How the models scored on version 3</h2>
+      <p class="big">These are version 3 results, from 30 cases with 31 planted mistakes. No model has been run on version 4 yet. Each dark mark is a planted mistake the model found, out of <span data-n="planted">31</span>. Each red mark is a false alarm. Every model worked from memory, using only the patient's documents and instructions, with no Medicare lookup tools.</p>
       <div class="chart" id="rows"></div>
-      <p class="finding">Large cloud models found 26 to 30 of 31 planted mistakes, with 3 or 4 false alarms. Small open models found 6 to 18, with 57 to 81 false alarms. A plain rules script with no AI found 26 of 31, with 0 false alarms.</p>
+      <p class="finding">On version 3, large cloud models found 26 to 30 of 31 planted mistakes, with 3 or 4 false alarms. Small open models found 6 to 18, with 57 to 81 false alarms. A plain rules script with no AI found 26 of 31, with 0 false alarms.</p>
     </div>
   </div>
 </section>
