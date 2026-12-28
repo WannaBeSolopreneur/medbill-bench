@@ -173,7 +173,7 @@
 
 Check the grader on the answer key first. Save the run to a new folder with --out, so the published answers in results/v4 and results/v4_1 stay as they are.
 
-Report the set used, the track, the cases fully right, the problems found, the right totals owed, the false alarms and the dollars saved, as the grader prints them.</pre>
+Report the set used, the cases fully right, the problems found, the right totals owed, the false alarms and the dollars saved, as the grader prints them.</pre>
       <p class="copied sr" id="copyStatus" role="status" aria-live="polite"></p>
     </div>
     <dl class="method">
@@ -186,20 +186,20 @@ Report the set used, the track, the cases fully right, the problems found, the r
 
     <div class="board" id="leaderboard" tabindex="-1" role="group" aria-labelledby="boardTitle">
       <h2 id="boardTitle">How the models scored on version 4.1</h2>
-      <p class="big">These are the 100 public cases of version 4.1. This is the no tools track. Each model answered from memory, and problems that need a Medicare price lookup are not scored. A twin pair counts once, so the headline is out of 79. A case is fully right when every scored problem is found with the right amount and cited lines, the total owed is right, and no false alarm is raised.</p>
+      <p class="big">These are the 100 public cases of version 4.1. Each model answered from memory, with no tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. A twin pair counts once, so the score is out of 80. A case is fully right when every problem is found with the right amount and cited lines, the total owed is right, and no false alarm is raised.</p>
       <div class="full v4">
         <div class="scroll">
           <table>
-            <thead><tr><th scope="col">Model</th><th scope="col">Cases fully right<br>out of 79</th><th scope="col">Problems found<br>out of 125</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Certain dollars saved<br>out of $59,269</th></tr></thead>
+            <thead><tr><th scope="col">Model</th><th scope="col">Cases fully right<br>out of 80</th><th scope="col">Problems found<br>out of 140</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Certain dollars saved<br>out of $59,849</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><b>Claude Opus 5.6</b></th><td>72 <span class="pct">91.1%</span></td><td>121</td><td>1</td><td>0.980</td><td>$58,451 <span class="pct">98.6%</span></td></tr>
-              <tr><th scope="row"><b>GPT-6.3 Astra</b></th><td>67 <span class="pct">84.8%</span></td><td>120</td><td>8</td><td>0.949</td><td>$55,560 <span class="pct">93.7%</span></td></tr>
-              <tr><th scope="row"><b>Gemini 4 Argon</b></th><td>59 <span class="pct">74.7%</span></td><td>112</td><td>12</td><td>0.900</td><td>$52,954 <span class="pct">89.3%</span></td></tr>
+              <tr><th scope="row"><b>Claude Opus 5.6</b></th><td>64 <span class="pct">80.0%</span></td><td>123</td><td>1</td><td>0.932</td><td>$58,652 <span class="pct">98.0%</span></td></tr>
+              <tr><th scope="row"><b>GPT-6.3 Astra</b></th><td>58 <span class="pct">72.5%</span></td><td>120</td><td>8</td><td>0.896</td><td>$55,560 <span class="pct">92.8%</span></td></tr>
+              <tr><th scope="row"><b>Gemini 4 Argon</b></th><td>50 <span class="pct">62.5%</span></td><td>112</td><td>12</td><td>0.848</td><td>$52,954 <span class="pct">88.5%</span></td></tr>
             </tbody>
           </table>
         </div>
       </div>
-      <p class="finding">False alarms are counted on every case, not only on clean ones. F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. Certain dollars are amounts that are not owed or must be refunded. Dollars count only for problems the model got right, and shared dollars count once. The total owed was right in 95, 93 and 84 of 99 cases for Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon.</p>
+      <p class="finding">False alarms are counted on every case, not only on clean ones. F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. Certain dollars are amounts that are not owed or must be refunded, out of $59,848.93 in all. Dollars count only for problems the model got right, and shared dollars count once. The total owed was right in 89, 86 and 78 of 99 cases for Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon. With the 15 Medicare price problems made optional, the models had 72, 67 and 59 of 79 cases fully right.</p>
       <p class="finding">Each model ran once per case through OpenRouter, with an answer limit of 32,000 tokens and each provider's default reasoning. Temperature 0 was sent only to Gemini 4 Argon. Each model answered the 16 cases changed in version 4.1 again on December 27 or 28, 2026, and its other 84 answers are its original answers from December 27, 2026. The rules have not yet been reviewed by a certified coder. Full tables are in the <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4_1/v4_1_leaderboard.md">version 4.1 leaderboard on GitHub</a>. The first version 4 scores are kept in the <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4/v4_leaderboard.md">version 4 leaderboard</a>.</p>
       <details class="older">
         <summary>Version 3 results</summary>
