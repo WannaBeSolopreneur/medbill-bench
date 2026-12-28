@@ -104,6 +104,19 @@
         <h1>Which AI can fight your medical bills?</h1>
         <p class="find">Find out with <mark>FairBill Bench</mark></p>
         <p class="lead">150 synthetic cases</p>
+        <section class="saved" aria-label="Money each model saved across the 100 public cases, out of 59,849 dollars possible">
+          <p class="s-label">Money saved across the 100 public cases, out of $59,849 possible</p>
+          <p class="s-grp">Frontier models</p>
+          <dl>
+            <div><dt>Claude Opus 5.6</dt><dd>$58,652</dd></div>
+            <div><dt>GPT-6.3 Astra</dt><dd>$55,560</dd></div>
+            <div><dt>Gemini 4 Argon</dt><dd>$52,954</dd></div>
+          </dl>
+          <p class="s-grp">Open-weight, on-device candidate</p>
+          <dl>
+            <div><dt>Gemma 3 12B</dt><dd>$3,150</dd></div>
+          </dl>
+        </section>
         <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#benchmark">Test your own model</a></p>
       </div>
       <figure class="receipt" aria-label="Synthetic hospital bill. The patient paid 325 dollars and the balance is 933 dollars.">
@@ -223,7 +236,7 @@ Report the set used, the cases fully right, the problems found, the right totals
       <div class="full v4">
         <div class="scroll">
           <table>
-            <thead><tr><th scope="col">Model</th><th scope="col">Cases fully right<br>out of 80</th><th scope="col">Problems found<br>out of 140</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Certain dollars saved<br>out of $59,849</th></tr></thead>
+            <thead><tr><th scope="col">Model</th><th scope="col"><span class="lg">Cases fully right<br>out of 80</span><span class="sm">Fully right<br>of 80</span></th><th scope="col"><span class="lg">Problems found<br>out of 140</span><span class="sm">Found<br>of 140</span></th><th scope="col"><span class="lg">False alarms</span><span class="sm">False<br>alarms</span></th><th scope="col">F1</th><th scope="col"><span class="lg">Certain dollars saved<br>out of $59,849</span><span class="sm">Saved<br>of $59,849</span></th></tr></thead>
             <tbody class="grp">
               <tr class="grp-head"><th scope="rowgroup" colspan="6">Frontier models</th></tr>
               <tr><th scope="row"><b>Claude Opus 5.6</b></th><td>64 <span class="pct">80.0%</span></td><td>123</td><td>1</td><td>0.932</td><td>$58,652 <span class="pct">98.0%</span></td></tr>

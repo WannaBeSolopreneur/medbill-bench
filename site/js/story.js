@@ -378,7 +378,7 @@
       c.style.opacity = wide.matches ? 1 - clamp((s - stops[i + 2]) / 200) : '';
     });
     $('cue').style.opacity = 1 - clamp((scrollY / svh - 0.04) / 0.16);
-    $('hero').style.opacity = wide.matches ? 1 - clamp((scrollY / svh - 0.35) / 0.4) : 1;
+    $('hero').style.opacity = 1; // the hero stays opaque and scrolls away like a curtain, so it never sits over the scene
   }
 
   let T = null, last = 0, raf = 0, visible = true;
