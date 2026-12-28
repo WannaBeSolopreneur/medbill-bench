@@ -36,6 +36,7 @@
   bal.insertAdjacentHTML('afterend', `
     <div class="fold" id="overFold"><p class="after"><span>Billed above the share</span><b class="tag red">$1,066.83</b></p></div>
     <div class="fold" id="modelFold"><div class="models">
+      <p class="v3note">Version 3 results for this bill. Setups differ.</p>
       <div class="pick" role="group" aria-label="Choose a model to see its saved result on this bill">${MODELS.map(([k, name, setup]) => {
         const m = D.models[k], ok = m.state === 'ok';
         return `<button type="button" data-model="${k}"><b>${name}</b><span>${setup}</span><strong>${ok ? 'Caught' : 'Missed'}</strong><span>said Avery owes</span><b class="owed${ok ? ' is-ok' : ''}">${m.owed}</b></button>`;
@@ -81,10 +82,10 @@
   });
   V2Bill.docs.model = () => {
     const m = D.models[model], [, name, setup] = MODELS.find((x) => x[0] === model);
-    return { tone: m.state === 'ok' ? 'is-ok' : 'is-issue', kicker: `Saved result, ${setup}`, title: name,
+    return { tone: m.state === 'ok' ? 'is-ok' : 'is-issue', kicker: `Saved version 3 result, ${setup}`, title: name,
       body: `<section><dl class="facts"><div><dt>Mistake found</dt><dd>${m.found}</dd></div><div><dt>False alarms</dt><dd>${m.alarms}</dd></div><div><dt>Said Avery owes</dt><dd>${m.owed}</dd></div></dl></section>
         <section><h4>What it did</h4><p>${m.text}</p>${m.note ? `<p class="proof">${m.note}</p>` : ''}</section>
-        <section><h4>All models on this bill</h4><p>This bill has one scored mistake. All three large models caught it, with or without tools. The two small models shown here missed it.</p></section>` };
+        <section><h4>All models on this bill</h4><p>This bill has one scored mistake. In version 3, all three frontier models caught it, with or without tools. The two small models shown here missed it.</p></section>` };
   };
 
   /* model selector */
@@ -377,7 +378,7 @@
       c.style.opacity = wide.matches ? 1 - clamp((s - stops[i + 2]) / 200) : '';
     });
     $('cue').style.opacity = 1 - clamp((scrollY / svh - 0.04) / 0.16);
-    $('hero').style.opacity = wide.matches ? 1 - clamp((scrollY / svh - 0.35) / 0.4) : 1;
+    $('hero').style.opacity = 1; // the hero stays opaque and scrolls away like a curtain, so it never sits over the scene
   }
 
   let T = null, last = 0, raf = 0, visible = true;

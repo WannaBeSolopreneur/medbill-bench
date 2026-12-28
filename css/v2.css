@@ -463,3 +463,105 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
 .older h3 { font-size: 20px; line-height: 28px; margin-bottom: 8px; }
 .finding a { color: var(--ink); text-underline-offset: 4px; }
 .full.v4 .pct { display: block; margin-left: 0; }
+
+/* hero, matched to the launch image: dark panel, the question, the name on yellow and the FB4-075 receipt. It covers the stage until it scrolls or fades away. */
+.hero { background: #2b2f33; color: #f5f2ea; gap: 24px; overflow: hidden; }
+.hero h1 { max-width: 12em; }
+.find { margin-top: 16px; font-size: 24px; line-height: 32px; font-weight: 500; }
+.find mark { color: #1d1d1d; background: #ffe14d; padding: 0 8px 2px; margin-left: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hero .lead { margin-top: 8px; color: #b9bdc0; }
+.hero .jump { margin-top: 16px; }
+.receipt { align-self: center; width: min(100%, 300px); margin: 0; padding: 16px 20px 12px; color: #1d1d1d; background: #fbfaf6; transform: rotate(-3deg); box-shadow: 0 24px 48px -16px rgba(0,0,0,.6); font-size: 14px; line-height: 20px; text-transform: uppercase; letter-spacing: .02em; }
+.receipt p { text-align: center; }
+.r-name { font-weight: 500; font-size: 16px; line-height: 22px; }
+.r-sub { margin-top: 2px; color: #4a524e; font-size: 12px; line-height: 16px; }
+.receipt dl { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #777; }
+.receipt dl div { display: flex; justify-content: space-between; gap: 12px; }
+.receipt dd { margin: 0; font-variant-numeric: tabular-nums; }
+.r-bal div { font-weight: 500; font-size: 16px; line-height: 24px; }
+.r-bal mark { color: inherit; background: #ffe14d; padding: 0 4px; }
+.r-foot { margin-top: 10px; padding-top: 8px; border-top: 1px dashed #777; color: #4a524e; font-size: 12px; line-height: 16px; }
+.hero .cue { color: #c9ccc8; }
+/* phones: a short receipt below the links, with the hospital, the charges, the payment and the balance */
+@media (max-width: 899px) {
+  .hero { gap: 20px; padding-top: 28px; }
+  .r-items, .r-sub + .r-sub, .r-sums div:not(.r-keep) { display: none; }
+  .receipt { width: min(calc(100% - 24px), 300px); }
+}
+@media (max-height: 700px) and (max-width: 899px) { .receipt .r-sub { display: none; } }
+@media (min-width: 900px) {
+  .hero { flex-direction: row; align-items: center; justify-content: space-between; gap: 48px; }
+  .hero-text { flex: 1 1 auto; max-width: 620px; }
+  .hero h1 { font-size: clamp(48px, 5vw, 72px); line-height: 1.05; }
+  .find { margin-top: 28px; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.3; }
+  .hero .lead { margin-top: 12px; }
+  .hero .jump { margin-top: 32px; }
+  .receipt { flex: 0 0 auto; width: clamp(320px, 28vw, 400px); margin-right: max(0px, calc(4vw - 24px)); padding: 32px 32px 20px; font-size: 16px; line-height: 28px; }
+  .r-name { font-size: 20px; line-height: 28px; }
+  .r-sub { font-size: 14px; line-height: 20px; }
+  .receipt dl { margin-top: 14px; padding-top: 14px; }
+  .r-bal div { font-size: 20px; line-height: 32px; }
+  .r-foot { margin-top: 14px; padding-top: 12px; font-size: 14px; line-height: 20px; }
+}
+
+/* leaderboard groups */
+.full .grp-head th { height: auto; padding: 24px 0 8px; text-align: left; white-space: normal; color: var(--ink); font-weight: 500; font-size: 16px; line-height: 24px; }
+.full .grp-head th span { display: block; color: var(--muted); font-weight: 400; font-size: 14px; line-height: 20px; }
+.notes > .finding:first-of-type { margin-top: 0; }
+.v3note { margin-bottom: 8px; color: var(--muted); font-size: 12px; line-height: 16px; }
+
+
+/* a soft edge below the hero, so the story is revealed gradually and not by a hard line */
+.hero { overflow: visible; }
+.hero::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 40svh; background: linear-gradient(#2b2f33, rgba(43,47,51,0)); pointer-events: none; }
+.hero-text, .receipt { position: relative; z-index: 1; }
+/* phones: the sums always add up to the balance. Tall phones also show the three charges */
+@media (max-width: 899px) {
+  .r-sums div:not(.r-keep) { display: flex; }
+}
+@media (max-width: 899px) and (min-height: 780px) { .r-items { display: block; } .r-sub + .r-sub { display: block; } }
+@media (max-width: 429px) { .full.v4 th, .full.v4 td { padding-left: 4px; } .full.v4 th:nth-child(5), .full.v4 td:nth-child(5) { padding-left: 12px; } }
+
+
+.hero .jump { margin-top: 20px; }
+.full.v4 th .sm { display: none; }
+@media (max-width: 599px) {
+  .full.v4 thead th .lg { display: none; }
+  .full.v4 thead th .sm { display: inline; }
+  .full.v4 thead th { font-size: 12px; line-height: 1.3; }
+}
+@media (min-width: 900px) {
+  .saved { max-width: 440px; }
+  .saved .s-label { font-size: 16px; }
+  .saved dt, .saved dd { font-size: 18px; }
+}
+
+/* money saved by each AI, printed on the receipt */
+.r-saved { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #777; }
+.r-sec { font-weight: 500; }
+.r-note { margin-top: 2px; color: #4a524e; font-size: 12px; line-height: 16px; text-transform: none; }
+.r-saved dl:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
+.r-saved dl + dl { margin-top: 6px; padding-top: 6px; }
+@media (max-width: 899px) {
+  .receipt .r-sub, .receipt .r-items, .receipt .r-sums { display: none; }
+}
+@media (min-width: 900px) {
+  .receipt { line-height: 24px; padding: 24px 28px 16px; }
+  .receipt dl { margin-top: 10px; padding-top: 10px; }
+  .r-saved { margin-top: 10px; padding-top: 10px; }
+  .r-note { font-size: 14px; line-height: 20px; }
+  .r-foot { margin-top: 10px; padding-top: 8px; }
+}
+
+/* receipt v3: only the savings */
+.receipt .r-sub { display: block; }
+.r-saved { margin-top: 12px; padding-top: 0; border-top: 0; }
+.r-saved dl:first-of-type { margin-top: 0; padding-top: 10px; border-top: 1px dashed #777; }
+@media (min-width: 900px) {
+  .receipt { line-height: 32px; padding: 32px 32px 20px; }
+  .r-name { font-size: 22px; line-height: 30px; }
+  .receipt .r-sub { margin-top: 6px; font-size: 14px; line-height: 20px; }
+  .r-saved dl:first-of-type { padding-top: 14px; }
+  .r-saved dl + dl { margin-top: 10px; padding-top: 10px; }
+  .r-foot { margin-top: 14px; padding-top: 12px; }
+}
