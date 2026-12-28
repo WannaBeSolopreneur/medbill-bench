@@ -45,6 +45,21 @@ python3 -m medbill_bench.v4.grader PREDICTIONS --only dataset_v4/lite.json
 
 `validate`, `twin_diff`, `selftest`, `oracle` and `grader` take `--dataset dataset_v4_private` for the held-out set. Give `oracle` an `--out` folder outside the repository then, because its files are the answer key.
 
+A fresh clone can run these without the CMS databases, which git ignores. Without `data/cms_reference_2026q4.db` and the saved CMS source files, `validate` skips the checks that compare the reference values and the quoted sources with them, and prints each one as `SKIPPED`. Build the database with `python3 scripts/build_cms_db_2026q4.py` to run every check.
+
+## Run a model
+
+`scripts/run_v4_openrouter_eval.py` runs OpenRouter models on v4. It sends only the patient prompt from `medbill_bench/v4/prompt.py`, never the answer key or the facts, and there are no tools. Any OpenRouter model id works. The key is read from `OPENROUTERKEY`.
+
+```bash
+python3 scripts/run_v4_openrouter_eval.py --set lite --models google/gemma-3-12b-it --dry-run   # builds the requests, sends nothing
+python3 scripts/run_v4_openrouter_eval.py --set lite --models anthropic/claude-opus-5.6 --workers 4
+python3 scripts/run_v4_openrouter_eval.py --models anthropic/claude-opus-5.6 --workers 4          # all 100 public cases
+python3 -m medbill_bench.v4.grader results/v4/predictions/openrouter_claude-opus-5.6 --only dataset_v4/lite.json
+```
+
+Answers are saved in `results/v4/predictions/openrouter_<model>/`. Saved answers are skipped on the next run, so a stopped run resumes with the same command. The runner grades the chosen set at the end.
+
 ## The held-out set
 
 `dataset_v4_private/` is ignored by git. It is built from the seed in `dataset_v4_private/SEED`:

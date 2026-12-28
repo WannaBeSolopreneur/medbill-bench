@@ -110,6 +110,31 @@ python3 -m medbill_bench.v2.grader --strict results/v2/predictions/oracle
 python3 -m medbill_bench.v3.grader --strict results/v3/predictions/oracle
 ```
 
+### v4
+
+A fresh clone can check, run and grade v4 without the CMS databases, which git ignores. The runner, the oracle and the grader read only the files in `dataset_v4/`. `validate` also passes, but without the Q4 2026 database and the saved CMS source files it skips the checks that compare the reference values and the quoted sources with them, and prints each one as `SKIPPED`. To run every check, build the database with `python3 scripts/build_cms_db_2026q4.py` first.
+
+Check the grader on the answer key:
+
+```bash
+python3 -m medbill_bench.v4.oracle --out /tmp/v4_oracle
+python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle
+python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle --only dataset_v4/lite.json
+```
+
+Run a model through OpenRouter with `scripts/run_v4_openrouter_eval.py`. It sends only the patient prompt from `medbill_bench/v4/prompt.py`, which is the patient's note, the date and the numbered documents. It never sends the answer key or the facts. Every run is from memory, with no tools. Any OpenRouter model id works. The key is read from `OPENROUTERKEY`. `--dry-run` builds the requests and sends nothing, and does not need a key.
+
+```bash
+python3 scripts/run_v4_openrouter_eval.py --set lite --models google/gemma-3-12b-it --dry-run
+python3 scripts/run_v4_openrouter_eval.py --set lite --models anthropic/claude-opus-5.6 --workers 4
+python3 scripts/run_v4_openrouter_eval.py --models anthropic/claude-opus-5.6 --workers 4
+
+python3 -m medbill_bench.v4.grader results/v4/predictions/openrouter_claude-opus-5.6 --only dataset_v4/lite.json
+python3 -m medbill_bench.v4.grader results/v4/predictions/openrouter_claude-opus-5.6
+```
+
+`--set lite` runs the 30 cases in `dataset_v4/lite.json`, and `--set public` (the default) runs all 100 public cases. Answers go to `results/v4/predictions/openrouter_<model>/`. A case that already has a saved answer is skipped, so run the same command again to resume, and move that folder away before a fresh run. The runner grades the chosen set at the end and writes the report to `results/v4/`. The score counts a twin pair once, so the public set is out of 80 and lite is out of 23.
+
 Run models through OpenRouter (the key is read from the `OPENROUTERKEY` environment variable and is never written to disk):
 
 ```bash
