@@ -11,7 +11,7 @@ R(C) as that amount over all bills, and the problems in the documented order p1,
   the problem alone        R(nothing) - R(pi)
   the problem taken last   R(all but pi) - R(all)
 
-The last two are also accepted by the grader when they differ. A problem with a value alone but none in order is absorbed.
+The last two are also accepted by the grader when they differ. 0 is accepted only when the problem taken last removes nothing. A problem with a value alone but none in order is absorbed.
 """
 import hashlib
 import json
@@ -25,6 +25,8 @@ with open(os.path.join(BASE, "data", "v4_reference.json"), encoding="utf-8") as 
     REF = json.load(_f)
 SEQ = "V10 V21 V18 V19 V14 V11 V09 V15 V20 V12 V13 V02 V22 V05 V07 V23 V16 V01 V17 V24 V08 V03 V06 V04".split()     # docs/v4_rules.md
 ANY = ["not_owed", "refund_due", "can_dispute"]
+LOOKUP = frozenset({"V12", "V13", "V22"})        # the amount needs a fee schedule rate that is not on the page
+ONE_A_VISIT = {"36415"}     # one unit for a whole visit, whatever the daily limit says (NCCI manual, chapter V, G.6)
 KINDS = {"V02": ["can_dispute"], "V22": ["can_dispute"], "V04": ["none"], "V06": ["refund_due", "not_owed", "can_dispute"]}
 SMALLEST, SMALLEST_OTHER = 500, 150      # cents, for the amount itself and for the other accepted ones. The grader accepts $1.00 either way, so tiny problems would prove little
 
@@ -105,8 +107,10 @@ class Bill:
             return half_up(x.charge * self.printed, self.gross)
         return x.charge
 
-    def after(self, fixed):
-        """(charges, responsibility) when the problems in `fixed` are corrected."""
+    def after(self, fixed, shared=0, early=False):
+        """(charges, responsibility) when the problems in `fixed` are corrected.
+
+        shared: what this bill gives up because several bills share the yearly limit (V17). early: stop just before V17."""
         gross, left = self.gross, self.printed
         for x in self.lines:
             now = was = self.line_amount(x)
@@ -125,8 +129,13 @@ class Bill:
                         charge = price
             gross -= x.charge - charge
             left -= was - now
-        for rule, limit in sorted(self.limits, key=lambda k: SEQ.index(k[0])):
-            if rule in fixed:
+        turn = SEQ.index("V17")
+        for rule, limit in sorted(self.limits + [("V17", None)], key=lambda k: SEQ.index(k[0])):
+            if early and SEQ.index(rule) >= turn:
+                break
+            if limit is None:
+                left -= shared
+            elif rule in fixed:
                 left = max(0, min(left, limit(fixed, gross, left)))
         return gross, left
 
@@ -158,6 +167,7 @@ class Case:
         self.present = self.err | self.lure
         self.docs, self.bills, self.problems, self.negatives, self.used = [], [], [], [], {}
         self.deciding, self.follows, self.extra_due = {}, {}, 0
+        self.room, self.sharing = None, []       # V17: cents left of the yearly limit, and [(bill, most that counts)] in the order the plan processed them
         self.title = self.note = None
         self.patient = names["patient"]
         self.born = date(1962, 1, 1) + timedelta(self.n("born", 15000))
@@ -246,11 +256,26 @@ class Case:
                 return "%s.%s.%d.%s" % (b.id, b.table, b.lines.index(line) + 1, col)
         raise KeyError(ref)
 
+    def share_limit(self, room, *bills):
+        """The bills that share what is left of the yearly limit, in the order the plan processed them: each a Bill, or (Bill, the most
+        of it that is cost sharing) for protected care out of network."""
+        self.room, self.sharing = room, [b if isinstance(b, tuple) else (b, None) for b in bills]
+
+    def left(self, fixed):
+        """{bill: responsibility} when the problems in `fixed` are corrected. The yearly limit looks at all bills at once."""
+        cut, room = {}, self.room
+        for b, most in self.sharing if "V17" in fixed else ():
+            share = b.after(fixed, early=True)[1]
+            share = share if most is None else min(share, most)
+            cut[b] = share - min(share, room)
+            room -= min(share, room)
+        return {b: b.after(fixed, cut.get(b, 0))[1] for b in self.bills}
+
     def owed(self, fixed):
-        return self.extra_due + sum(max(0, b.after(fixed)[1] - b.paid) for b in self.bills)
+        return self.extra_due + sum(max(0, left - b.paid) for b, left in self.left(fixed).items())
 
     def finish(self, today):
-        total = lambda c: sum(b.after(c)[1] for b in self.bills)
+        total = lambda c: sum(self.left(c).values())
         todo = sorted(self.problems, key=lambda p: SEQ.index(p["rule"]))
         order = [p["rule"] for p in todo]
         assert len(set(order)) == len(order), order
@@ -268,7 +293,7 @@ class Case:
             if min(amount, alone, last) < 0:       # an estimate overrun can vanish below $400, which would make a correction cost money
                 raise Unfit("a correction would raise the amount owed")
             if amount > 0:
-                found.append((p, amount, sorted({alone, last} - {amount, 0})))
+                found.append((p, amount, sorted(a for a in {alone, last} - {amount} if a or not last)))      # 0 only when nothing is left to remove at the end
             elif alone > 0:
                 absorbed.append((p, alone))
         if {p["rule"] for p, *_ in found} != self.err or (absorbed and (self.twin or not self.err)):       # a case with a twin has one problem and nothing hidden behind it
@@ -283,15 +308,18 @@ class Case:
             out.append({"rule": p["rule"], "at": list(at(p)), "what": p["what"].replace("{amount}", usd(amount)), "amount": amount / 100, "kinds": KINDS.get(p["rule"], ANY), "also": [a / 100 for a in also], "must_cite": cites(p), "math": math})
             if p["concepts"]:
                 out[-1]["concepts"] = p["concepts"]
-        if any(0 < a < SMALLEST or any(o < SMALLEST_OTHER for o in also) for _, a, also in found):
+        if any(0 < a < SMALLEST or any(0 < o < SMALLEST_OTHER for o in also) for _, a, also in found):
             raise Unfit("an amount is too small to test anything")
         rules = frozenset(p["rule"] for p, *_ in found) | {p["rule"] for p, _ in absorbed}
         firm = self.owed(rules - {"V02", "V22"})
         both = sorted({firm, self.owed(rules)})
+        look = sorted(rules & LOOKUP)
+        some = [frozenset(r for i, r in enumerate(look) if n >> i & 1) for n in range(2 ** len(look))]
+        any_price = sorted({self.owed(c) for left_out in some for c in (rules - left_out, rules - left_out - {"V02", "V22"})})
         twin = [self.twin] if self.twin else []
         return {"title": self.title, "today": today.isoformat(), "note": self.note, "docs": [d.doc() if isinstance(d, Bill) else d for d in self.docs],
                 "deciding": [self.name(f) for r in twin for f in self.deciding[r]], "follows": [self.name(f) for r in twin for f in self.follows[r]],
-                "findings": out, "owes": firm / 100, "owes_any": [x / 100 for x in both], "tested": sorted(self.present),
+                "findings": out, "owes": firm / 100, "owes_any": [x / 100 for x in both], "owes_no_tools": [x / 100 for x in any_price], "tested": sorted(self.present),
                 "absorbed": [{"rule": p["rule"], "at": list(at(p)), "amount": a / 100, "must_cite": cites(p), "why": p["why"]} for p, a in absorbed],
                 "hard_negatives": [{"about": a, "facts": [self.name(f) for f in facts]} for a, facts in self.negatives],
                 "reference_values": [{"what": w, "table": t, "key": k, "value": v} for (w, t, k), v in sorted(self.used.items(), key=str)]}
