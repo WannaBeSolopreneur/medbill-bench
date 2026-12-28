@@ -106,25 +106,10 @@
         <p class="lead">150 synthetic cases</p>
         <p class="jump"><a class="btn" href="#leaderboard">See the results</a><a class="txt" href="#benchmark">Test your own model</a></p>
       </div>
-      <figure class="receipt" aria-label="Synthetic hospital bill. The patient paid 325 dollars and the balance is 933 dollars. Below it, the money each AI saved across the 100 public cases, out of 59,849 dollars.">
-        <p class="r-name">Glimmerbeck Regional Hospital</p>
-        <p class="r-sub">Emergency department statement</p>
-        <p class="r-sub">Date of care: 10/05/2026</p>
-        <dl class="r-items">
-          <div><dt>99283 ER visit</dt><dd>981.00</dd></div>
-          <div><dt>73630 X-ray foot</dt><dd>354.00</dd></div>
-          <div><dt>85025 Blood count</dt><dd>145.00</dd></div>
-        </dl>
-        <dl class="r-sums">
-          <div class="r-keep"><dt>Total charges</dt><dd>1,480.00</dd></div>
-          <div><dt>Plan reduction</dt><dd>-222.00</dd></div>
-          <div><dt>Plan payment</dt><dd>0.00</dd></div>
-          <div class="r-keep"><dt>Patient payment</dt><dd>-325.00</dd></div>
-        </dl>
-        <dl class="r-bal"><div><dt>Your balance</dt><dd><mark>933.00</mark></dd></div></dl>
+      <figure class="receipt" aria-label="Money saved by each AI across the 100 public cases, out of 59,849 dollars possible.">
+        <p class="r-name">Money saved by each AI</p>
+        <p class="r-sub">Across the 100 public cases<br>Out of $59,849 possible</p>
         <div class="r-saved">
-          <p class="r-sec">Money saved by each AI</p>
-          <p class="r-note">Across the 100 public cases, not this bill<br>Out of $59,849 possible</p>
           <dl>
             <div><dt>Claude Opus 5.6</dt><dd>$58,652</dd></div>
             <div><dt>GPT-6.3 Astra</dt><dd>$55,560</dd></div>
@@ -134,9 +119,9 @@
             <div><dt>Gemma 3 12B</dt><dd>$3,150</dd></div>
           </dl>
         </div>
-        <p class="r-foot">Synthetic sample</p>
+        <p class="r-foot">FairBill Bench version 4.1</p>
       </figure>
-      <p class="cue" id="cue">Scroll to follow Avery, a different sample bill</p>
+      <p class="cue" id="cue">Scroll to follow one sample bill</p>
     </header>
 
     <article class="beat" data-len="1.5">
@@ -249,7 +234,6 @@ Report the set used, the cases fully right, the problems found, the right totals
           </table>
         </div>
       </div>
-      <p class="finding">Only Gemma 3 12B missed the $933 error in the bill at the top of this page.</p>
       <p class="finding">Rules not yet reviewed by a certified coder. <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4_1/v4_1_leaderboard.md">Full tables on GitHub.</a></p>
       <details class="older notes">
         <summary>Scoring and run settings</summary>

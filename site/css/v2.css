@@ -552,3 +552,16 @@ h1 { max-width: 560px; font-size: 36px; line-height: 40px; letter-spacing: -.02e
   .r-note { font-size: 14px; line-height: 20px; }
   .r-foot { margin-top: 10px; padding-top: 8px; }
 }
+
+/* receipt v3: only the savings */
+.receipt .r-sub { display: block; }
+.r-saved { margin-top: 12px; padding-top: 0; border-top: 0; }
+.r-saved dl:first-of-type { margin-top: 0; padding-top: 10px; border-top: 1px dashed #777; }
+@media (min-width: 900px) {
+  .receipt { line-height: 32px; padding: 32px 32px 20px; }
+  .r-name { font-size: 22px; line-height: 30px; }
+  .receipt .r-sub { margin-top: 6px; font-size: 14px; line-height: 20px; }
+  .r-saved dl:first-of-type { padding-top: 14px; }
+  .r-saved dl + dl { margin-top: 10px; padding-top: 10px; }
+  .r-foot { margin-top: 14px; padding-top: 12px; }
+}
