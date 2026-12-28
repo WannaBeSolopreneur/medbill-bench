@@ -8,7 +8,7 @@ Case.fee, Case.opps, Case.unit_limit, Case.edit or Case.use, which record it for
 from datetime import date, datetime, timedelta
 
 from .holidays import business_days_before
-from .world import REF, Unfit, half_up, head, long_day, plain, short_day, usd
+from .world import ONE_A_VISIT, REF, Unfit, half_up, head, long_day, plain, short_day, usd
 
 DAY = timedelta(1)
 CMS = ("Coding rules", "Medicare (CMS)")
@@ -187,15 +187,25 @@ def hospital_lines(x, b, day, rules, episode=None, records=True):
     if "V20" in rules:
         bad = x.bad("V20")
         code = x.pick("units code", [c for c in ("36415", "96374", "84484") if c not in taken and not clash(x, b, c, taken)])
+        if code in ONE_A_VISIT and (not bad or x.twin == "V20"):       # two draws in one visit are one unit, so they are never right as printed
+            others = [c for c in ("96374", "84484") if c not in taken and not clash(x, b, c, taken)]
+            if not others:
+                raise Unfit("no other code with a daily limit fits this bill")
+            code = x.pick("units code, not one a visit", others)
         taken.append(code)
         limit = x.unit_limit(True, code)
         extra = x.span("extra units", 1, 2)
-        over = add(code, "units", units=limit + (extra if bad else 0), keep=("V20", limit) if bad else None)
+        units_billed, visit_only = limit + (extra if bad else 0), code in ONE_A_VISIT
+        right = 1 if visit_only else limit
+        over = add(code, "units", units=units_billed, keep=("V20", right) if bad else None)
         record = x.twin == "V20" or x.n("units record", 2)
         if record:
             units.append([short_day(day), code, str(limit)])
         seen = ["visit_record.units_record.1.units_documented"] if record else []
-        if bad:
+        if bad and visit_only:
+            x.problem("V20", over, [[(over, "units")]], "The bill has %d units of code %s for one visit. All blood draws of one visit count as one unit, however often blood was taken." % (units_billed, code),
+                      "%d of %d units come off. The patient's part of them is {amount}." % (units_billed - 1, units_billed))
+        elif bad:
             x.problem("V20", over, [[(over, "units")]] + ([seen] if seen else []), "The bill has %d units of code %s for one day. Medicare allows at most %d%s." % (limit + extra, code, limit, ", and the record shows %d" % limit if record else ""),
                       "%d of %d units come off. The patient's part of them is {amount}." % (extra, limit + extra))
         else:
@@ -258,7 +268,41 @@ def hospital_lines(x, b, day, rules, episode=None, records=True):
         x.looks_odd("An emergency visit priced above the Medicare rate, but under five times", (main, "charge"))
 
 
-def caps(x, b, day, eob_id, rules, network="In network", care="Outpatient care", limit_field=True):
+def yearly_limit(x, b, eob_id, day, share, room, others=()):
+    """V17: the bills that share what is left of the yearly limit. Returns the room, in cents.
+
+    b is the bill whose plan statement prints the counter. others: (bill, plan statement, most of it that is cost sharing or
+    None, what it asks for) of claims the plan processed later. A reading billed by a doctor gets a plan statement of its own when
+    the answer could depend on it.
+    """
+    bad = x.bad("V17")
+    reader = next((q for q in x.bills if q.id == "doctor_bill"), None)
+    asked = share + sum(o[3] for o in others) + (reader.printed if reader else 0)
+    if not bad and room < asked:
+        room = (asked // 100 + x.span("just enough", 15, 90)) * 100
+    others = list(others)
+    if reader and (bad or x.twin == "V17" or b.printed + reader.printed > room):
+        others.insert(0, (reader, "insurer_eob_%d" % (2 + sum(isinstance(d, dict) and d["id"].startswith("insurer_eob_") for d in x.docs) + (eob_id != "insurer_eob")), None, reader.printed))
+    x.later_statements = [(o[0], o[1]) for o in others if o[0] is reader]
+    x.share_limit(room, b, *[(o[0], o[2]) for o in others])
+    name, top = eob_id + ".counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
+    several = " The claims the plan processed from that statement on share it." if others else ""
+    x.problem("V17", ("", 0), [[name, top], [f for q, e, most in [(b, eob_id, None)] + [o[:3] for o in others] for f in (q.id + ".your_balance", e + (".your_share" if most is None else ".your_in_network_share"))]],
+              "The patient had only %s left before the plan's yearly limit, but is asked to pay more." % usd(room) + several,
+              "%s - %s = %s left of the yearly limit.%s The rest, {amount}, is not owed." % (plain(x.yearly), plain(x.yearly - room), plain(room), several))
+    x.twin_facts("V17", [name])
+    if not bad:
+        x.looks_odd("A yearly limit that is close but not reached", name)
+    return room
+
+
+def later_statements(x, day, care):
+    """The plan's statement for a reading that a doctor billed."""
+    for q, id in x.later_statements:
+        eob(x, id, q.org, day, "In network", care, q.gross, q.gross if q.rate is None else sum(z.allowed for z in q.lines), q.printed, acct=dict(q.fields)["Account"], after=23)
+
+
+def caps(x, b, day, eob_id, rules, network="In network", care="Outpatient care", others=()):
     """The plan's statement for one bill, with the share (V16) and what is left of the yearly limit (V17)."""
     lines = frozenset(x.err & {"V21", "V18", "V19", "V14", "V20"})
     base = b.after(lines)[1]
@@ -281,26 +325,21 @@ def caps(x, b, day, eob_id, rules, network="In network", care="Outpatient care",
         room = min(base, share) * x.span("room", 35, 75) // 10000 * 100
         if not x.bad("V17"):
             room = (share // 100 + x.span("just enough", 15, 90)) * 100
-        used = x.yearly - room
-        name, top = eob_id + ".counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
-        extra = [("Counted toward the yearly limit before this claim", usd(used))]
-        b.limit("V17", lambda c, gross, left: room)
-        x.problem("V17", (b.id, 0), [[name, top], [b.id + ".your_balance"]], "The patient had only %s left before the plan's yearly limit, but is asked to pay more." % usd(room),
-                  "%s - %s = %s left of the yearly limit. The rest, {amount}, is not owed." % (plain(x.yearly), plain(used), plain(room)))
-        x.twin_facts("V17", [name])
-        if not x.bad("V17"):
-            x.looks_odd("A yearly limit that is close but not reached", name)
+        room = yearly_limit(x, b, eob_id, day, share, room, others)
+        extra = [("Counted toward the yearly limit before this claim", usd(x.yearly - room))]
     eob(x, eob_id, b.org, day, network, care, b.gross, allowed, share, *extra, acct=acct)
+    if extra:
+        later_statements(x, day, "Reading of a test")
 
 
-def plan_hospital(x, id, eob_id, day, rules, episode=None):
+def plan_hospital(x, id, eob_id, day, rules, episode=None, others=()):
     """An in-network hospital bill with the price and share of every line, and the plan's statement for it."""
     org = hospital(x)
     b = x.bill(id, org, place(x), STATEMENT, x.pick("style", ["hospital", "hospital_b"]),
                [("Patient", x.patient), ("Account", x.acct(id)), ("Date of birth", long_day(x.born)), ("Statement date", long_day(day + timedelta(x.span("statement", 24, 34)))), ("Date of care", long_day(day)), ("Bill type", "Hospital outpatient"), ("Billed by", org), ("Insurance", plan(x))],
                rate=x.rate, note="Please pay the balance within 30 days. Payment plans are available on request.")
     hospital_lines(x, b, day, rules, episode)
-    caps(x, b, day, eob_id, rules)
+    caps(x, b, day, eob_id, rules, others=others)
     return b
 
 
@@ -336,13 +375,13 @@ def self_pay(x):
     today = billed + timedelta(x.span("today", 40, 70))
     x.title, x.note = "Hospital visit without insurance", x.pick("note", ["I do not have insurance. These are the papers I have from my hospital visit.", "I had to go to the hospital this fall and have no insurance. I want to know what I should pay.", "I pay for my own care. Please look at these papers before I send any money."])
     if aid:
-        today = charity(x, b, org, sub, billed, late, profit)
+        today = charity(x, b, org, sub, billed, late)
     if credit:
         today = credit_report(x, b, org, sub, day, billed, owner, profit)
     return today
 
 
-def charity(x, b, org, sub, billed, late, profit):
+def charity(x, b, org, sub, billed, late):
     size, region, table = x.span("household", 1, 7), "48 states or DC", "48_states_dc"
     if x.state in ("AK", "HI"):
         region, table = {"AK": "Alaska", "HI": "Hawaii"}[x.state], x.state
@@ -354,7 +393,7 @@ def charity(x, b, org, sub, billed, late, profit):
     low = line * (tiers[which - 1][0] if which else tiers[0][0] - 60)
     income = near - 100 * x.span("below", 10, 95, 5) if x.twin == "V24" or x.n("close", 2) else low + (near - low) * x.span("inside", 30, 80) // 10000 * 100
     off = tiers[which][1]
-    if not x.bad("V24") and not (late or profit):
+    if not x.bad("V24") and not late:       # the hospital's own policy binds it whatever its tax status, so the income has to be too high
         income, off = top + 100 * x.span("above", 10, 95, 5), 0
     applied = billed + timedelta(x.span("applied", 241, 262) if late else x.span("applied", 12, 34))
     x.paper("aid_application", org, sub, "Financial assistance application", "form",
@@ -370,7 +409,7 @@ def charity(x, b, org, sub, billed, late, profit):
                   "The patient sent a complete application in time and qualifies for a %d%% discount under the hospital's policy, but the bill shows no assistance." % off,
                   "Guideline for %d: %s.00. Income %s is within %d%% of it, so the discount is %d%%, and no more than %d%% of charges may be billed. {amount} is not owed." % (size, "{:,}".format(line), plain(income), tiers[which][0], off, agb))
     else:
-        x.looks_odd("An application sent after the 240-day period" if late else "An application to a for-profit hospital, which the federal charity care rules do not cover" if profit else "Household income just above the highest tier of the policy", "aid_application.household_income_for_the_last_12_months")
+        x.looks_odd("An application sent after the 240-day period" if late else "Household income just above the highest tier of the policy", "aid_application.household_income_for_the_last_12_months")
     x.twin_facts("V24", ["aid_application.household_income_for_the_last_12_months"])
     return applied + timedelta(x.span("after application", 25, 45))
 
@@ -416,7 +455,7 @@ def insured(x):
     terms(x)
     if aid:
         b.fields.append(("Hospital ownership", "Nonprofit, tax-exempt"))
-        gross, left = b.after(x.err - {"V03"})
+        gross, left = b.after(x.err - {"V03"})[0], x.left(x.err - {"V03"})[b]
         ratio = 100 * left // gross
         pct = ratio * x.span("agb part", 62, 86) // 100 if x.bad("V03") else 100 * b.printed // b.gross + x.span("agb over", 1, 3)
         if pct < 8:
@@ -434,6 +473,11 @@ def insured(x):
             x.looks_odd("A bill just under the charity care limit", b.id + ".your_balance")
     x.title, x.note = "Hospital visit with insurance", x.pick("note", ["I have insurance through my job. This is what the hospital and the plan sent me.", "I went to a hospital in my network. I have not paid yet.", "The hospital bill came after the plan's paper. I would like to know if I should pay it."] if not aid else ["I have insurance and the hospital also approved me for financial assistance. I have not paid yet."])
     return day + timedelta(x.span("today", 45, 75))
+
+
+def whole_test(code):
+    """Does the code hold the technical part of a test? A doctor may not bill that part for a hospital outpatient."""
+    return REF["pfs"][code]["pc_tc"] in ("1", "3", "4")
 
 
 def professional(x, id, org, sub, start, surgery=None):
@@ -540,7 +584,10 @@ def professional(x, id, org, sub, start, surgery=None):
         day += timedelta(x.span("gap 14", 2, 7))
     if "V19" in P:
         bad = x.bad("V19")
-        one, two = x.pick("pair 19", [("11721", "11720"), ("93000", "93010"), ("43255", "43235"), ("52204", "52000")])
+        pairs = [("11721", "11720"), ("93000", "93010"), ("43255", "43235"), ("52204", "52000")]
+        one, two = x.pick("pair 19", pairs)
+        if whole_test(one) and (at_hospital or x.twin == "V12"):      # the hospital bills the technical part for its outpatients, 42 CFR 410.42
+            one, two = x.pick("pair 19, no whole test", [q for q in pairs if not whole_test(q[0])])
         x.edit(False, one, two)
         apart = timedelta(x.span("apart", 5, 9))
         a, c = add(day, one), add(day if bad else day + apart, two, drop="V19" if bad else None)
@@ -743,6 +790,7 @@ def emergency_out_of_network(x):
     extra = []
     if x.has("V17"):
         room = share * x.span("room", 35, 75) // 10000 * 100 if x.bad("V17") else share + 100 * x.span("just enough", 15, 90)
+        room = yearly_limit(x, b, "insurer_eob", day, share, room)
         extra = [("Counted toward the yearly limit before this claim", usd(x.yearly - room))]
     acct = dict(b.fields)["Account"]
     eob(x, "insurer_eob", org, day, "In network" if in_net else "Out of network", "Emergency", b.gross, share + paid_by_plan, share, ("Applied to deductible", usd(applied)), ("Coinsurance", usd(share - applied)), *extra, ("Your in-network share", usd(share)), acct=acct)
@@ -757,12 +805,7 @@ def emergency_out_of_network(x):
         x.looks_odd("Emergency care at a hospital in the network" if in_net else "Out-of-network emergency care billed at the in-network share", b.id + ".your_balance", "insurer_eob.network_status")
     x.twin_facts("V23", [b.id + ".your_balance"], [b.id + ".reduction_to_plan_price"])
     if x.has("V17"):
-        name, top = "insurer_eob.counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
-        b.limit("V17", lambda c, gross, left: room)
-        x.problem("V17", (b.id, 0), [[name, top], [b.id + ".your_balance"]], "The patient had only %s left before the plan's yearly limit, but is asked to pay more." % usd(room), "%s - %s = %s left of the yearly limit. The rest, {amount}, is not owed." % (plain(x.yearly), plain(x.yearly - room), plain(room)))
-        x.twin_facts("V17", [name])
-        if not x.bad("V17"):
-            x.looks_odd("A yearly limit that is close but not reached", name)
+        later_statements(x, day, "Emergency")
     today = day + timedelta(x.span("today", 45, 70))
     if second:
         today = later_scan(x, day, share, deductible)
@@ -842,6 +885,7 @@ def consent_surgery(x):
         x.twin_facts("V14", [sites[1]])
     right = s.after(frozenset(x.err & {"V21", "V19", "V14"}))[0]
     share = half_up(right * x.span("surgeon price", 28, 44), 100) // 100 * 100 * x.rate // 100
+    s.credits = [("Plan payment", share - share * 100 // x.rate)]       # the plan paid the surgeon, whether or not the consent holds
     late = x.bad("V07")
     exact = x.twin == "V07"
     got = start - timedelta(hours=x.span("late hours", 22, 70), minutes=x.span("late min", 0, 45, 15)) if late else start - timedelta(hours=x.span("good hours", 73, 160), minutes=x.span("good min", 0, 45, 15))
@@ -866,10 +910,15 @@ def consent_surgery(x):
     else:
         x.looks_odd("A valid consent to out-of-network care, given more than 72 hours ahead", "consent_form.notice_received_by_patient", s.id + ".your_balance")
     x.twin_facts("V07", ["consent_form.notice_received_by_patient"])
+    # protected care counts toward the yearly limit, care with a valid consent does not (45 CFR 149.120(b), (c)(5))
+    others, statement = [(s, "insurer_eob", share, share)] if late or exact else [], None
     if x.has("V15"):
         group = "%s Anesthesia Partners" % x.names["towns"][2]
         a = x.bill("anesthesia_bill", group, place(x, "sleep", 2), PROFESSIONAL, "hospital_b", [("Patient", x.patient), ("Account", x.acct("sleep")), ("Date of service", long_day(day)), ("Bill type", "Professional"), ("Billed by", group), ("Insurance", plan(x)), ("Network status", "In network")], rate=x.rate)
         anesthesia_line(x, a, start, sleep)
+        if x.has("V17"):        # without its own statement the bill could be before or after the yearly counter
+            others.append((a, "insurer_eob_3", None, a.printed))
+            statement = lambda: eob(x, "insurer_eob_3", group, day, "In network", "Anesthesia", a.gross, sum(z.allowed for z in a.lines), a.printed, acct=dict(a.fields)["Account"], after=27)
     h = x.bill("hospital_bill", org, place(x), STATEMENT, "hospital", [("Patient", x.patient), ("Account", x.acct("h")), ("Date of service", long_day(day)), ("Statement date", long_day(day + timedelta(28))), ("Bill type", "Hospital outpatient"), ("Network status", "In network"), ("Insurance", plan(x))], rate=x.rate)
     x.use("National outpatient rate in mills", "opps_addendum_b", code, REF["opps"][code][1])
     for c, label in ((code, "Operating room and recovery"), ("85025", SERVICE["85025"])):
@@ -877,7 +926,9 @@ def consent_surgery(x):
         h.add(day, c, label, 1, charge, allowed)
     if h.printed > x.yearly:
         raise Unfit("the hospital share is above the yearly limit")
-    caps(x, h, day, "insurer_eob_2", ("V16", "V17"))
+    caps(x, h, day, "insurer_eob_2", ("V16", "V17"), others=others)
+    if statement:
+        statement()
     terms(x)
     x.title, x.note = "Planned surgery with an outside surgeon", x.pick("note", ["I had planned surgery at a hospital in my network. The surgeon's group sent its own bill. I signed a form before the surgery.", "My hospital is in the network but the surgeon was not. I have not paid any of these bills.", "I got several papers after my operation. I remember signing a form for the surgeon."])
     return day + timedelta(x.span("today", 45, 65))
@@ -898,7 +949,9 @@ def preventive(x):
         x.problem("V21", two, [[(one, "code")], [(two, "code")]], "The same screening, code 77067 on %s, is on the bill twice. The order and the plan's statement show one." % long_day(day), "The second line comes off: {amount}.")
     bad = x.bad("V05")
     old = not bad and x.twin != "V05" and x.n("grandfathered", 2)
-    eob(x, "insurer_eob", center, day, "In network" if bad or old else "Out of network", "Screening breast X-ray", price, price, price, ("Applied to deductible", usd(price)))
+    gap = x.span("visit after", 9, 25)
+    both = bad and x.bad("V17")     # processed after the hospital claim, so the yearly counter cannot hold a share that is not owed
+    eob(x, "insurer_eob", center, day, "In network" if bad or old else "Out of network", "Screening breast X-ray", price, price, price, ("Applied to deductible", usd(price)), after=gap + 24 if both else 20)
     x.paper("imaging_order", "%s Family Practice" % x.names["towns"][2], place(x, "family", 2), "Imaging order", "form", ("kv", [("Patient", x.patient), ("Order date", long_day(day - timedelta(12))), ("Test ordered", "Screening breast X-ray, both sides"), ("Reason", "Routine screening"), ("Symptoms", "None"), ("Risk level", "Average"), ("Last screening", long_day(day - timedelta(x.span("last", 700, 900))))]))
     b.limit("V05", lambda c, gross, left: left - min(price, left) if bad else left)
     if bad:
@@ -909,7 +962,7 @@ def preventive(x):
     x.twin_facts("V05", ["insurer_eob.network_status"])
     rest = ("V18", "V19", "V14", "V20", "V16", "V17") + (() if twice else ("V21",))
     if any(x.has(r) for r in rest):
-        plan_hospital(x, "hospital_bill", "insurer_eob_2", day + timedelta(x.span("visit after", 9, 25)), rest)
+        plan_hospital(x, "hospital_bill", "insurer_eob_2", day + timedelta(gap), rest, others=[(b, "insurer_eob", None, b.printed)] if both else ())
     terms(x, ("Outpatient hospital care", "Coinsurance only, the deductible does not apply"), ("Grandfathered plan", "Yes" if old else "No"), ("Deductible, in network", usd(100 * x.span("ded", 1500, 3000, 100))), ("In-network locations within 15 miles", str(x.span("centers", 3, 9))))
     x.title, x.note = "Screening and other care in one plan year", x.pick("note", ["I had my routine screening this fall and got a bill for it. I have not paid yet.", "These are my medical papers for this fall. I have not paid any of the open bills.", "My plan sent a statement for my screening. I thought it was routine."])
     return day + timedelta(x.span("today", 62, 85))
