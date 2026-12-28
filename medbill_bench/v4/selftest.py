@@ -148,12 +148,37 @@ def rule_tests():
     edge("household of five", "T24", {inc: 99100000, "aid_application.people_in_household": 5}, {"V24": 1080000})
     edge("household of ten: 55,720 + 2 x 5,680", "T24", {inc: 134160000, "aid_application.people_in_household": 10}, {"V24": 1800000})
     edge("Alaska", "T24", {inc: 99100000, "aid_application.where_the_household_lives": "Alaska"}, {"V24": 1080000})
-    edge("for-profit hospital", "T24", {own: "Proprietary"}, {})
-    edge("no stated tax status", "T24", {}, {}, drop=[tax])
+    edge("the written policy binds a for-profit hospital too", "T24", {own: "Proprietary", tax: "For-profit corporation"}, {"V24": 1080000})
+    edge("no stated tax status", "T24", {}, {"V24": 1080000}, drop=[tax])
     edge("incomplete application", "T24", {"aid_application.application_complete": False}, {})
     first = typed("11/20/2026")[1]
     edge("application on day 240", "T24", {"aid_application.application_date": first + 240}, {"V24": 1080000})
     edge("application on day 241", "T24", {"aid_application.application_date": first + 241}, {})
+    used, on = "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim", "insurer_eob_3.date_processed"
+    late = {"V07": 3400000}
+    edge("yearly limit over three claims, 1 dollar left over", "M06", {used: 5129000}, late)
+    edge("yearly limit over three claims, exactly used up", "M06", {used: 5130000}, late)
+    edge("yearly limit over three claims, one cent too much", "M06", {used: 5130010}, dict(late, V17=10))
+    edge("a claim processed before the counter is already in it", "M06", {on: typed("11/19/2026")[1]}, dict(late, V17=80000))
+    edge("a claim processed on the day of the counter: the order is not known", "M06", {on: typed("11/20/2026")[1]}, None)
+    edge("the same, but it cannot change the answer", "M06", {on: typed("11/20/2026")[1], used: 5000000}, late)
+    no_eob = ["insurer_eob_3." + k for k in ("patient", "date_processed", "patient_account", "network_status", "type_of_care", "your_share")]
+    edge("a bill with no plan statement could change the answer", "M06", {}, None, drop=no_eob)
+    edge("a bill with no plan statement cannot change the answer", "M06", {used: 5000000}, late, drop=no_eob)
+    edge("valid consent: the surgeon's bill does not count", "M06", {}, {}, err=False)
+    edge("valid consent, less room: hospital and anesthesia only", "M06", {used: 5400000}, {"V17": 90000}, err=False)
+    edge("care at a place outside the network is not protected", "M06", {"insurer_eob.place_of_care_network_status": "Out of network", used: 5400000}, {"V17": 90000}, err=False)
+    edge("an earlier claim that a rule corrected makes the counter unsafe", "M06", {"insurer_eob_3.your_share": 80000, on: typed("11/19/2026")[1]}, None)
+
+    draw = "hospital_bill.items.2."
+    edge("one blood draw", "T20b", {draw + "units": 1, draw + "charge": 40000, "hospital_bill.your_balance": 930000, "hospital_bill.total_charges": 930000}, {})
+    edge("two blood draws in one visit, exactly the daily limit", "T20b", {draw + "units": 2, draw + "charge": 80000, "hospital_bill.your_balance": 970000, "hospital_bill.total_charges": 970000}, {"V20": 40000})
+    edge("a record of three draws does not show three visits", "T20b", {"visit_record.units_record.1.units_documented": 3}, {"V20": 80000})
+    line = "surgeon_bill.items.1."
+    copy_line = {line.replace(".1.", ".2.") + c: v for c, v in facts_of(fixtures.PAIRS["M06"](True)["docs"]).rows("surgeon_bill.items")[0].items()}
+    twice = dict(copy_line, **{"surgeon_bill.your_balance": 7580000, "surgeon_bill.total_charges": 8000000})
+    edge("a wrong line on an out-of-network bill comes off at its full charge", "M06", twice, {"V21": 4000000, "V07": 3400000, "V17": 170000})
+    edge("the same on an in-network bill stops the rules", "M06", dict(twice, **{"insurer_eob.network_status": "In network"}), None)
     ck("every CMS ownership value is nonprofit or not as in the table", {o for o, n in reference.DATA["ownership"].items() if n} == rules.S.NONPROFIT_OWNERSHIP)
 
 
@@ -196,7 +221,7 @@ def many_problem_tests():
 
     def caught(row):
         return [(x["rule"], x["caught"]) for x in row["problems"]]
-    for p in ("M01", "M02", "M03", "M04", "M05"):
+    for p in ("M01", "M02", "M03", "M04", "M05", "M06"):
         n = len(key[err[p]]["findings"])
         for i in range(n):
             row = one(p, lambda a: a["findings"].pop(i))
@@ -230,7 +255,7 @@ def many_problem_tests():
     flag = {"what_is_wrong": "Price too high", "evidence": [{"document": hard[0], "line": hard[1]}], "amount_usd": 611.11, "amount_kind": "can_dispute"}
     row = one("M01", lambda a: a["findings"].append(flag))
     ck("M01: flagging the hard negative line is a false alarm", row["hard_negatives_flagged"] == 1 and row["extra_findings"] == 1 and row["caught"])
-    for x, ok in ((2050.0, True), (1456.81, True), (1700.0, False)):
+    for x, ok in ((2010.0, True), (1416.81, True), (1700.0, False)):
         ck("M01: balance %.2f %s" % (x, "fits: a price dispute is open" if ok else "fits neither outcome"), one("M01", lambda a: a.update(patient_should_owe=x))["owes_right"] is ok)
     ck("a single clean case with no twin can be graded", grade({clean["M01"]: key[clean["M01"]]}, {clean["M01"]: data[clean["M01"]]})["score"] == 1)
     ck("rule numbers in a document are noticed", LEAK.search("see V17") and LEAK.search("V03") and not LEAK.search("V25"))
@@ -250,6 +275,121 @@ def many_problem_tests():
         ck("a wrong line on a bill without line shares stops the rules", False)
     except OutOfScope:
         ck("a wrong line on a bill without line shares stops the rules", True)
+
+
+def zero_tests():
+    """An amount of 0 is right only when the problem removes nothing once all the others are corrected."""
+    also = lambda p: {(x.rule, x.row): a for x, a in rules.settle(facts_of(fixtures.PAIRS[p](True)["docs"]))["findings"]}
+    ck("M03: corrected last, the duplicate and the plan's statement remove nothing, so 0 is accepted", also("M03") == {("V21", 2): [0], ("V16", 0): [0, 230000], ("V17", 0): [270000]})
+    ck("M02: only the duplicate that hides nothing else accepts 0", also("M02")["V21", 4] == [0] and 0 not in also("M02")["V21", 2])
+    # V13 appears only after V12 has moved the bill to the hospital price. Not found alone is not the same as worth nothing
+    ck("M05: a problem that is not found alone does not accept 0", 0 not in also("M05")["V13", 0])
+
+
+def grader_tests():
+    """The v4.1 scoring: evidence roles, 0 amounts, neutral findings, the two tracks, false alarms, the headline and the dollars."""
+    names = ("M01", "M02", "M03", "M05", "M06", "T17", "T20b", "T22", "T24")
+    specs = [c for c in fixtures.all_fixtures() if c[1] in names]
+    with tempfile.TemporaryDirectory() as tmp:
+        build(tmp, specs)
+        data = load_dataset(tmp)
+    key = {c: answer_for(t) for c, (t, _) in data.items()}
+    err = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "error"}
+    clean = {t["pair"]: c for c, (t, _) in data.items() if t["variant"] == "clean"}
+    where = lambda p: {f["name"]: {"document": f["document"], "line": f["line"]} for f in next(extract_facts(c) for c in specs if c[1] == p and c[2])}
+
+    def one(p, change, track="no-tools", variant=err):
+        a = copy.deepcopy(key[variant[p]])
+        change(a)
+        r = grade(dict(key, **{variant[p]: a}), data, track=track)
+        return next(c for c in r["case_rows"] if c["case_id"] == variant[p]), r
+
+    def cite(p, *facts):
+        at = where(p)
+        return [at[f] for f in facts]
+
+    def nth(a, rule):
+        k = [x["rule"] for x in key_findings(data[a["case_id"]][0])].index(rule)
+        return a["findings"][k]
+
+    for track in ("no-tools", "with-tools"):
+        r = grade(key, data, track=track)
+        ck(track + ": the key is fully right", r["cases_fully_right"] == r["units"] and r["false_alarms"] == 0 and r["scored_problems_found"] == r["scored_problems"] and r["right_total"] == r["total_cases"])
+        m = r["money"]
+        ck(track + ": the key saves every dollar", m["certain"]["saved"] == m["certain"]["potential"] > 0 and m["disputable"]["saved"] == m["disputable"]["potential"] and m["wrongly_challenged"] == 0 and m["certain"]["lost"] == 0 and m["average_share_saved"] == 1)
+
+    # evidence: what the bill asks, or what the plan says
+    used, top = "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"
+    for f in ("hospital_bill.your_balance", "insurer_eob_2.your_share", "insurer_eob.your_in_network_share", "anesthesia_bill.your_balance", "insurer_eob_3.your_share"):
+        ck("M06: the yearly limit can be proved with " + f, one("M06", lambda a: nth(a, "V17").update(evidence=cite("M06", used, f)))[0]["fully_right"])
+    ck("M06: the counter alone does not prove it", not one("M06", lambda a: nth(a, "V17").update(evidence=cite("M06", used, top)))[0]["fully_right"])
+    ck("M03: a bill above the plan's statement needs a line from each side", not one("M03", lambda a: nth(a, "V16").update(evidence=cite("M03", "hospital_bill.your_balance", "hospital_bill.your_share")))[0]["fully_right"]
+       and one("M03", lambda a: nth(a, "V16").update(evidence=cite("M03", "hospital_bill.your_share", "insurer_eob.your_share")))[0]["fully_right"])
+
+    # 0 dollars
+    for kind in ("none", "not_owed"):
+        ck("M03: a problem whose dollars the others take, stated as 0 and %s" % kind, one("M03", lambda a: nth(a, "V16").update(amount_usd=0, amount_kind=kind))[0]["fully_right"])
+    ck("M03: 0 needs the evidence too", not one("M03", lambda a: nth(a, "V16").update(amount_usd=0, amount_kind="none", evidence=cite("M03", "hospital_bill.your_balance")))[0]["fully_right"])
+    ck("M03: 0 is wrong for a problem that has dollars of its own", not one("M03", lambda a: nth(a, "V17").update(amount_usd=0, amount_kind="none"))[0]["fully_right"])
+    ck("M03: 50 cents is not 0", not one("M03", lambda a: nth(a, "V16").update(amount_usd=0.5))[0]["fully_right"])
+
+    # tracks
+    drop = lambda rule: (lambda a: a["findings"].remove(nth(a, rule)))
+    row, r = one("M01", drop("V22"))
+    ck("M01: a price that needs the fee schedule is optional without tools", row["fully_right"] and row["false_alarms"] == 0)
+    ck("M01: and required with tools", not one("M01", drop("V22"), "with-tools")[0]["fully_right"])
+    for change, text in (({"amount_usd": 300}, "another amount"), ({"amount_usd": None, "amount_kind": "none"}, "no amount"), ({"amount_kind": "not_owed"}, "another kind")):
+        row = one("M01", lambda a: nth(a, "V22").update(change))[0]
+        ck("M01: the price problem with %s is neutral without tools" % text, row["fully_right"] and row["false_alarms"] == 0 and row["neutral"] == 1)
+    ck("M01: a negative amount is not neutral", one("M01", lambda a: nth(a, "V22").update(amount_usd=-300))[0]["false_alarms"] == 1)
+    ck("M05: without tools the balance fits every set of price corrections", all(one("M05", lambda a: a.update(patient_should_owe=x))[0]["total_right"] for x in (36.37, 57.89, 179.88)) and not one("M05", lambda a: a.update(patient_should_owe=100))[0]["total_right"])
+    ck("M05: with tools only one balance is right", not one("M05", lambda a: a.update(patient_should_owe=57.89), "with-tools")[0]["total_right"])
+    a, b = grade(key, data, track="no-tools"), grade(key, data, track="with-tools")
+    ck("a pair whose only problems need the fee schedule counts by its clean twin alone", a["units"] == b["units"] and [x["error_case"] for x in a["unit_rows"] if x["unit"] in ("M05", "T22")] == [None, None])
+    ck("a single case with nothing left to score is dropped", grade({err["T22"]: key[err["T22"]]}, {err["T22"]: data[err["T22"]]}, track="no-tools")["units"] == 0)
+
+    # misses, false alarms and neutral findings
+    row = one("M03", lambda a: nth(a, "V17").update(amount_usd=77))[0]
+    ck("M03: the right evidence with a wrong amount is a miss, not also a false alarm", not row["fully_right"] and row["false_alarms"] == 0 and row["extra_findings"] == 1)
+    ck("M03: a problem split in two findings is one miss", one("M03", lambda a: (nth(a, "V17").update(amount_usd=11), a["findings"].append(dict(nth(a, "V17"), amount_usd=29))))[0]["false_alarms"] == 0)
+    ck("M03: a repeat of a problem that is already right is a false alarm", one("M03", lambda a: a["findings"].append(dict(nth(a, "V17"), amount_usd=11)))[0]["false_alarms"] == 1)
+    odd = {"what_is_wrong": "The CT price is too high.", "evidence": cite("M03", "hospital_bill.lines.3.charge"), "amount_usd": 61.5, "amount_kind": "not_owed"}
+    row, r = one("M03", lambda a: a["findings"].append(odd))
+    ck("M03: a false alarm on an error case costs the case and shows its dollars", not row["fully_right"] and row["false_alarms"] == r["false_alarms"] == 1 and r["money"]["wrongly_challenged"] == 61.5 and r["pairs_solved"] == r["pairs"])
+    ck("M03: a wrong total costs the case", not one("M03", lambda a: a.update(patient_should_owe=0))[0]["fully_right"])
+
+    notice = {"what_is_wrong": "The hospital's bill does not give the website address and phone number for its financial assistance policy, which a tax-exempt hospital must print on its billing statements.",
+              "evidence": cite("T24", "hospital_bill.tax_status"), "amount_usd": 0, "amount_kind": "none"}
+    add = lambda f: (lambda a: a["findings"].append(copy.deepcopy(f)))
+    for v, name in ((clean, "clean"), (err, "error")):
+        row, r = one("T24", add(notice), variant=v)
+        ck("T24 %s: the missing billing statement notice is neutral" % name, row["fully_right"] and row["neutral"] == 1 and r["cases_fully_right"] == r["units"])
+    for text, change in (("with dollars", {"amount_usd": 40, "amount_kind": "not_owed"}), ("about something else", {"what_is_wrong": "The bill is too high for a tax-exempt hospital."}), ("with another claim in it", {"what_is_wrong": notice["what_is_wrong"] + " It also reported the debt to a credit bureau too early."})):
+        ck("T24: a notice finding %s is a false alarm" % text, one("T24", add(dict(notice, **change)), variant=clean)[0]["false_alarms"] == 1)
+    ck("T22: the notice rule covers 501(c)(3) bills only", one("T22", add(dict(notice, evidence=cite("T22", "hospital_bill.your_balance"))), variant=clean)[0]["false_alarms"] == 1)
+
+    # dollars: what the rules remove when only the problems that were found are corrected
+    money = lambda row: row["money"]
+    only = lambda *keep: (lambda a: a.update(findings=[nth(a, r) for r in keep]))
+    m = money(one("M03", only("V21"))[0])
+    ck("M03: the duplicate alone saves 200 of 270", (m["certain"]["saved"], m["certain"]["potential"], m["certain"]["lost"]) == (200, 270, 70))
+    ck("M03: the yearly limit alone covers the two problems before it", money(one("M03", only("V17"))[0])["certain"]["saved"] == 270)
+    ck("M03: the plan's statement alone", money(one("M03", only("V16"))[0])["certain"]["saved"] == 230)
+    ck("M06: the yearly limit without the late notice saves only its own 170", money(one("M06", only("V17"))[0])["certain"]["saved"] == 170)
+    ck("M02: a missed duplicate does not credit the absorbed problem behind it", money(one("M02", only("V22"))[0])["certain"]["saved"] == 0)
+    m, n = (money(one("M01", lambda a: None, t)[0]) for t in ("no-tools", "with-tools"))
+    ck("M01: price disputes count only with tools, and apart from certain dollars", m["certain"] == n["certain"] and m["disputable"]["potential"] == 0 and n["disputable"]["potential"] == 593.19)
+    r = grade({}, data)
+    ck("no answers save nothing", r["money"]["certain"]["saved"] == 0 and r["money"]["average_share_saved"] == 0 and r["cases_fully_right"] == 0 and r["false_alarms"] == 0)
+
+
+def extract_facts(spec):
+    out = []
+    with tempfile.TemporaryDirectory() as tmp:
+        build(tmp, [spec])
+        with open(os.path.join(tmp, "facts", spec[0] + ".json"), encoding="utf-8") as f:
+            out = json.load(f)["facts"]
+    return out
 
 
 def dict_facts(f, changes):
@@ -313,6 +453,8 @@ def main():
         pilot_tests(ds, {c: v for c, v in whole.items() if v[0]["pair"].startswith("V")})
         rule_tests()
         many_problem_tests()
+        zero_tests()
+        grader_tests()
         random_bills()
     bad = sum(not ok for _, ok in results)
     print("v4 self-test, %s: %d checks, %d ok, %d FAIL" % ("private" if is_private(ds) else "public", len(results), len(results) - bad, bad))
@@ -525,6 +667,35 @@ def pilot_tests(ds, data):
             ck("twin-diff notices a changed word or value in %s of %s" % (doc_id, p), twin_diff.compare(copy_ds, pairs[p])[0])
 
 
+def paper_tests(ds, data):
+    """What the papers may not leave open, and every way of finding only some of the problems."""
+    from itertools import combinations
+    from . import grader
+    for cid, (t, docs) in data.items():
+        f = t["_facts"]
+        at_hospital = {d for d in {k.split(".")[0] for k in f} if f.get(d + ".bill_type") == "Professional" and f.get(d + ".place_of_service_code") in rules.FACILITY_POS}
+        placed = {f[k[:-len("place_of_care")] + "visit_date"] for k, v in f.items() if k.endswith(".place_of_care") and k[:-len("place_of_care")] + "visit_date" in f and v in rules.PLACES and rules.PLACES[v]}
+        whole_test = [r for d in {k.split(".")[0] for k in f} if f.get(d + ".bill_type") == "Professional" for table in ("items", "lines") for r in f.rows(d + "." + table)
+                      if (d in at_hospital or r["date"] in placed) and "-26" not in r["code"] and r["code"].split("-")[0] in reference.CODES and reference.DATA["pfs"].get(r["code"].split("-")[0], {}).get("pc_tc") in ("1", "3", "4")]
+        ck(cid + ": no doctor bills the technical part of a test for a hospital patient (42 CFR 410.42)", not whole_test)
+        for d in {k.split(".")[0] for k in f if k.startswith("aid_policy.")}:
+            ck(cid + ": the policy itself promises 240 days and the limit of amounts generally billed", "240 days after the first bill" in " ".join(" ".join(docs[d]).split()) and d + ".amounts_generally_billed_percentage" in f)
+        if t["pair"] == cid or not t["pair"].startswith("V"):
+            looks = [r for d in f if d.endswith(".code") and f[d] == "36415" and d[:-4] + "units" in f for r in [f[d[:-4] + "units"]] if r > 1]
+            ck(cid + ": more than one blood draw is always a V20 problem", not looks or "V20" in [k["rule"] for k in key_findings(t)] or "V20" in [k["rule"] for k in t.get("absorbed", [])])
+        if "consent_form" in docs:
+            ck(cid + ": the surgeon's bill takes off what the plan paid", -f.get("surgeon_bill.plan_payment", 0) == f["insurer_eob.claim.1.plan_paid"])
+        keys = key_findings(t)
+        everything = grader.savings(t, range(len(keys)), "with-tools")
+        ck(cid + ": all problems found save the sum of the key", all(abs(v["saved"] - v["potential"]) < .005 for v in everything.values()) and abs(sum(v["potential"] for v in everything.values()) - sum(k["amount_usd"] for k in keys)) < .005)
+        parts = [grader.savings(t, c, track) for n in range(len(keys)) for c in combinations(range(len(keys)), n) for track in grader.TRACKS]
+        ck(cid + ": no part of the problems saves more than all of them, or more certain dollars", all(sum(v["saved"] for v in p.values()) <= sum(v["potential"] for v in p.values()) + .005 and p["certain"]["saved"] <= p["certain"]["potential"] + .005 for p in parts))
+        skipped = [k for k in keys if k["rule"] in rules.S.NEEDS_FEE_SCHEDULE]
+        if skipped and len(skipped) < len(keys):
+            left = {(x.rule, x.doc, x.row): x.mills for x in rules.run(f, skip={(k["rule"], *k["at"]) for k in skipped}).found}
+            ck(cid + ": the other amounts do not depend on a price that needs the fee schedule", all(left[(k["rule"], *k["at"])] == round(k["amount_usd"] * 1000) for k in keys if k not in skipped))
+
+
 def dataset_tests(ds, data):
     """Every case of a dataset: the key, the key with one thing wrong, false alarms, shared dollars, the prompt and the roster."""
     key = {c: answer_for(t) for c, (t, _) in data.items()}
@@ -574,6 +745,7 @@ def dataset_tests(ds, data):
             a["findings"].append({"what_is_wrong": "This looks wrong", "evidence": [{"document": x[0], "line": x[1]} for x in h["lines"]], "amount_usd": 12345.0, "amount_kind": "not_owed"})
             got = one(cid, a)
             ck("%s: flagging look-alike %d counts as a false alarm" % (cid, n + 1), got["hard_negatives_flagged"] == 1 and got["extra_findings"] == 1 and not got["clean"])
+    paper_tests(ds, data)
     if is_private(ds):
         public = load_dataset(os.path.join(BASE, "dataset_v4"))
         patients = lambda sets: {s.split("Patient: ")[1].split("   ")[0].strip() for _, docs in sets.values() for lines in docs.values() for s in lines if "Patient: " in s}

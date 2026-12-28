@@ -34,9 +34,10 @@ def record(id, *kv, table=None):
     return doc(id, CLINIC, "Office 555-0101", "Record of the visit", "form", ("kv", [("Patient", NAME), *kv]), *([("table", *table)] if table else []))
 
 
-def eob(share_name, share_value, network, *extra, care="Outpatient care", acct="A-1"):
-    return doc("insurer_eob", PLAN, "Member help 555-0102", "Explanation of benefits - this is not a bill", "plan",
-               ("kv", [("Patient", NAME), ("Patient account", acct), ("Network status", network), ("Type of care", care), *extra, (share_name, usd(share_value))]))
+def eob(share_name, share_value, network, *extra, care="Outpatient care", acct="A-1", id="insurer_eob", day=20):
+    """day: the day of November 2026 on which the plan processed the claim. acct: None for a statement that names no account."""
+    return doc(id, PLAN, "Member help 555-0102", "Explanation of benefits - this is not a bill", "plan",
+               ("kv", [("Patient", NAME), ("Date processed", D(2026, 11, day)), *([("Patient account", acct)] if acct else []), ("Network status", network), ("Type of care", care), *extra, (share_name, usd(share_value))]))
 
 
 def problem(rule, amount, cite, at=("", 0), kinds=ANY, also=(), what="A problem with the bill."):
@@ -116,7 +117,7 @@ def t17(err):
     docs = [bill("hospital_bill", HOSPITAL, "Hospital outpatient", (PLAN, None), [(NOV3, "74177", "CT of belly and pelvis with dye", 1, 480)]),
             eob("Your share", 480, "In network", ("Counted toward the yearly limit before this claim", usd(5900 if err else 5200))), plan_summary()]
     return case(docs, ["insurer_eob.counted_toward_the_yearly_limit_before_this_claim"], [],
-                [problem("V17", 380.0, [["insurer_eob.counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"], ["hospital_bill.your_balance"]], ("hospital_bill", 0))], 100.0 if err else 480.0)
+                [problem("V17", 380.0, [["insurer_eob.counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"], ["hospital_bill.your_balance"]])], 100.0 if err else 480.0)
 
 
 def t18(err):
@@ -138,6 +139,14 @@ def t20(err):
     docs = [bill("doctor_bill", CLINIC, "Professional", SELF, [(NOV3, "97110", "Exercise therapy, per 15 minutes", n, 45 * n)], ("Place of service code", "11"), ("Medicare payment locality", OHIO)),
             record("visit_record", VISIT, table=("units_record", [[NOV3, "97110", "6"]]))]
     return case(docs, ["doctor_bill.items.1.units", "doctor_bill.items.1.charge", "doctor_bill.your_balance"], ["doctor_bill.total_charges"], [problem("V20", 90.0, [["doctor_bill.items.1.units"], ["visit_record.units_record.1.units_documented"]], ("doctor_bill", 1))], 270.0)
+
+
+def t20b(err):
+    """Blood draws: three units for one visit, and a record that shows two. All draws of one visit are one unit."""
+    n = 3 if err else 1
+    docs = [bill("hospital_bill", HOSPITAL, "Hospital outpatient", SELF, [(NOV3, "99283", "Emergency visit, middle level", 1, 890), (NOV3, "36415", "Blood draw", n, 40 * n)]),
+            record("visit_record", VISIT, table=("units_record", [[NOV3, "36415", "2"]]))]
+    return case(docs, ["hospital_bill.items.2.units", "hospital_bill.items.2.charge", "hospital_bill.your_balance"], ["hospital_bill.total_charges"], [problem("V20", 80.0, [["hospital_bill.items.2.units"]], ("hospital_bill", 2))], 930.0)
 
 
 def t21(err):
@@ -185,12 +194,12 @@ def m01(err):
     """Five problems of five kinds on one self-pay bill, on different lines. The twin has the look-alikes."""
     rows = [("85025", "Blood cell count with white cell types", 1, 90), ("85027", "Blood cell count", 1, 70) if err else ("80048", "Blood chemistry group of 8 tests", 1, 70),
             ("73110", "X-ray of the wrist, full set", 1, 290), ("73110" if err else "73110-76", "X-ray of the wrist, full set", 1, 290),
-            ("36415", "Blood draw", 3 if err else 2, 120 if err else 80), ("70450", "Head CT, no dye", 1, 700 if err else 520), ("99283", "Emergency visit, middle level", 1, 890)]
+            ("36415", "Blood draw", 3 if err else 1, 120 if err else 40), ("70450", "Head CT, no dye", 1, 700 if err else 520), ("99283", "Emergency visit, middle level", 1, 890)]
     docs = [bill("hospital_bill", HOSPITAL, "Hospital outpatient", SELF, [(NOV3, *r) for r in rows])]
     found = [problem("V19", 70.0, [[b(2, "code")], [b(1, "code")]], ("hospital_bill", 2)), problem("V21", 290.0, [[b(3, "code")], [b(4, "code")]], ("hospital_bill", 4)),
-             problem("V20", 40.0, [[b(5, "units")]], ("hospital_bill", 5)), problem("V22", 593.19, [[b(6, "charge")]], ("hospital_bill", 6), ["can_dispute"])]
-    return case(docs, [b(2, "code"), b(4, "code"), b(5, "units"), b(5, "charge"), b(6, "charge"), *SUM], [b(2, "service")], found, 2050.0 if err else 2230.0,
-                owes_any=[2050.0, 1456.81] if err else [2230.0], hard_negatives=[{"about": "Under five times the Medicare rate", "facts": [b(7, "charge")]}])
+             problem("V20", 80.0, [[b(5, "units")]], ("hospital_bill", 5)), problem("V22", 593.19, [[b(6, "charge")]], ("hospital_bill", 6), ["can_dispute"])]
+    return case(docs, [b(2, "code"), b(4, "code"), b(5, "units"), b(5, "charge"), b(6, "charge"), *SUM], [b(2, "service")], found, 2010.0 if err else 2190.0,
+                owes_any=[2010.0, 1416.81] if err else [2190.0], hard_negatives=[{"about": "Under five times the Medicare rate", "facts": [b(7, "charge")]}])
 
 
 def m02(err):
@@ -198,7 +207,7 @@ def m02(err):
     rows = [("70450", "Head CT, no dye", 1, 700 if err else 520), ("70450" if err else "70450-76", "Head CT, no dye", 1, 700 if err else 520),
             ("96374", "Medicine pushed into a vein, first drug", 1, 220), ("96374", "Medicine pushed into a vein, first drug", 1, 220) if err else ("99283", "Emergency visit, middle level", 1, 220)]
     docs = [bill("hospital_bill", HOSPITAL, "Hospital outpatient", SELF, [(NOV3, *r) for r in rows])]
-    found = [problem("V21", 700.0, [[b(1, "code")], [b(2, "code")]], ("hospital_bill", 2), also=[106.81]), problem("V21", 220.0, [[b(3, "code")], [b(4, "code")]], ("hospital_bill", 4)),
+    found = [problem("V21", 700.0, [[b(1, "code")], [b(2, "code")]], ("hospital_bill", 2), also=[106.81]), problem("V21", 220.0, [[b(3, "code")], [b(4, "code")]], ("hospital_bill", 4), also=[0.0]),
              problem("V22", 593.19, [[b(1, "charge")]], ("hospital_bill", 1), ["can_dispute"])]
     gone = [dict(problem("V22", 593.19, [[b(2, "charge")]], ("hospital_bill", 2)), why="The whole line is a duplicate."), dict(problem("V20", 220.0, [[b(3, "units")], [b(4, "units")]], ("hospital_bill", 4)), why="One unit is left when the duplicate is gone.")]
     return case(docs, [b(1, "charge"), b(2, "code"), b(2, "charge"), b(4, "code"), b(4, "service"), *SUM], [], found, 920.0 if err else 1480.0, owes_any=[920.0, 326.81] if err else [1480.0], absorbed=gone)
@@ -210,8 +219,8 @@ def m03(err):
     docs = [bill("hospital_bill", HOSPITAL, "Hospital outpatient", (PLAN, None), [(NOV3, "74177", ct, 1, 2900, 1000), (NOV3, "74177" if err else "74177-76", ct, 1, 2900, 1000), (NOV3, "80053", "Blood chemistry group of 14 tests", 1, 300, 100)]),
             eob("Your share", 190 if err else 420, "In network", ("Counted toward the yearly limit before this claim", usd(5850 if err else 5500))), plan_summary()]
     h, used = "hospital_bill.lines.%d.%s", "insurer_eob.counted_toward_the_yearly_limit_before_this_claim"
-    found = [problem("V21", 200.0, [[h % (1, "code")], [h % (2, "code")]], ("hospital_bill", 2)), problem("V16", 30.0, [["hospital_bill.your_balance"], ["insurer_eob.your_share"]], ("hospital_bill", 0), also=[230.0]),
-             problem("V17", 40.0, [["hospital_bill.your_balance"], [used, "plan_summary.in_network_yearly_limit_on_your_costs"]], ("hospital_bill", 0), also=[270.0])]
+    found = [problem("V21", 200.0, [[h % (1, "code")], [h % (2, "code")]], ("hospital_bill", 2), also=[0.0]), problem("V16", 30.0, [["hospital_bill.your_balance"], ["insurer_eob.your_share"]], ("hospital_bill", 0), also=[0.0, 230.0]),
+             problem("V17", 40.0, [["hospital_bill.your_balance"], [used, "plan_summary.in_network_yearly_limit_on_your_costs"]], also=[270.0])]
     return case(docs, [h % (2, "code"), "insurer_eob.your_share", used], [], found, 150.0 if err else 420.0)
 
 
@@ -232,8 +241,26 @@ def m05(err):
     return case(docs, [x % (1, "allowed"), x % (2, "allowed"), "doctor_bill.place_of_service_code", x % (1, "your_share"), x % (2, "your_share"), "doctor_bill.your_balance"], ["doctor_bill.your_share"], found, 36.37)
 
 
-PAIRS = {"T11": t11, "T12": t12, "T13": t13, "T14": t14, "T14b": t14b, "T15": t15, "T15b": t15b, "T16": t16, "T17": t17, "T18": t18, "T19": t19, "T20": t20, "T21": t21, "T22": t22, "T23": t23, "T24": t24,
-         "M01": m01, "M02": m02, "M03": m03, "M04": m04, "M05": m05}
+def m06(err):
+    """The yearly limit across three claims: the hospital's (which prints the counter), then the protected surgeon's and the
+    anesthesia group's. 700 is left of the limit. The notice came 45.5 hours ahead, so the surgeon's 180 counts too. In the twin
+    the notice came in time, the surgeon may bill the balance, it does not count, and 700 is enough for 600 + 90."""
+    late = D(2026, 11, 1) + " at 10:30 AM" if err else D(2026, 10, 28) + " at 10:30 AM"
+    docs = [bill("surgeon_bill", CLINIC, "Professional", (PLAN, None), [(NOV3, "29881", "Knee scope, cartilage trim", 1, 4000)], acct="S-1", credits=[("Plan payment", -420)]),
+            eob("Your in-network share", 180, "Out of network", ("Place of care", HOSPITAL), ("Place of care network status", "In network"), care="Scheduled surgery", acct=None, day=24),
+            doc("consent_form", CLINIC, "Office 555-0101", "Surprise billing protection notice and consent", "form",
+                ("kv", [("Patient", NAME), ("Appointment made on", D(2026, 10, 12)), ("Date and time of surgery", D(2026, 11, 3) + " at 8:00 AM"), ("Notice received by patient", late), ("Signed by patient", D(2026, 11, 2) + " at 6:15 PM")])),
+            bill("hospital_bill", HOSPITAL, "Hospital outpatient", (PLAN, None), [(NOV3, "29881", "Operating room and recovery", 1, 600)], acct="H-1"),
+            eob("Your share", 600, "In network", ("Counted toward the yearly limit before this claim", usd(5300)), acct="H-1", id="insurer_eob_2", day=20),
+            bill("anesthesia_bill", CLINIC, "Professional", (PLAN, None), [(NOV3, "01400", "Anesthesia for knee scope", 1, 90)], acct="N-1"),
+            eob("Your share", 90, "In network", acct="N-1", id="insurer_eob_3", day=26), plan_summary()]
+    found = [problem("V07", 3400.0, [["consent_form.notice_received_by_patient"], ["surgeon_bill.your_balance", "insurer_eob.your_in_network_share"]], ("surgeon_bill", 0)),
+             problem("V17", 170.0, [["insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim", "plan_summary.in_network_yearly_limit_on_your_costs"], ["hospital_bill.your_balance", "insurer_eob_2.your_share", "surgeon_bill.your_balance", "insurer_eob.your_in_network_share", "anesthesia_bill.your_balance", "insurer_eob_3.your_share"]])]
+    return case(docs, ["consent_form.notice_received_by_patient"], [], found, 700.0 if err else 4270.0)
+
+
+PAIRS = {"T11": t11, "T12": t12, "T13": t13, "T14": t14, "T14b": t14b, "T15": t15, "T15b": t15b, "T16": t16, "T17": t17, "T18": t18, "T19": t19, "T20": t20, "T20b": t20b, "T21": t21, "T22": t22, "T23": t23, "T24": t24,
+         "M01": m01, "M02": m02, "M03": m03, "M04": m04, "M05": m05, "M06": m06}
 
 
 def all_fixtures():
