@@ -92,16 +92,16 @@ Lines, units and self-pay anesthesia charges that come off in steps 1 and 2 also
 - **Clean cases** must have no findings, apart from the neutral notice in [`v4_pilot.md`](v4_pilot.md).
 - **Hard negatives** are lines that look wrong and are not. The report counts findings that flag one.
 
-### Two tracks
+### Two scores
 
 The amounts of V12, V13 and V22 depend on a Medicare fee schedule rate that the papers do not print. No other rule needs one.
 
-| Track | Lookup problems | Total owed |
+| Grader option | Lookup problems | Total owed |
 |---|---|---|
-| `no-tools`, the headline | Optional. Reporting one with the right lines is neutral, and it holds no dollars in money saved | Right with any set of them corrected |
-| `with-tools` | Required. The prompt says that rates may be looked up and gives the five-times line of V22 | Right when all are corrected |
+| `all-problems`, the default and the headline (old name `with-tools`) | Required, even when the model answered from memory | Right when all are corrected |
+| `lookup-optional` (old name `no-tools`) | Optional. Reporting one with the right lines is neutral, and it holds no dollars in money saved | Right with any set of them corrected |
 
-An error case with nothing but lookup problems is left out of the no-tools headline.
+An error case with nothing but lookup problems is left out of the lookup-optional score.
 
 ### Money saved
 

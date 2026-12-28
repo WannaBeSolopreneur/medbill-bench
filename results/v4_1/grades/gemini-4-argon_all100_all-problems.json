@@ -1,33 +1,28 @@
 {
- "track": "no-tools",
- "cases_fully_right": 59,
- "units": 79,
- "left_out": [
-  "FB4-022",
-  "FB4-029",
-  "FB4-045",
-  "FB4-059"
- ],
+ "track": "all-problems",
+ "cases_fully_right": 50,
+ "units": 80,
+ "left_out": [],
  "scored_problems_found": 112,
- "scored_problems": 125,
- "right_total": 84,
+ "scored_problems": 140,
+ "right_total": 78,
  "total_cases": 99,
  "false_alarms": 12,
  "cases_with_a_false_alarm": 9,
- "neutral_findings": 6,
+ "neutral_findings": 1,
  "money": {
   "certain": {
-   "potential": 59269.35,
+   "potential": 59848.93,
    "saved": 52954.1,
-   "lost": 6315.25
+   "lost": 6894.83
   },
   "disputable": {
-   "potential": 2870.0,
+   "potential": 9786.4,
    "saved": 1920.0,
-   "lost": 950.0
+   "lost": 7866.4
   },
-  "average_share_saved": 0.8951583869038156,
-  "cases_with_certain_dollars": 60,
+  "average_share_saved": 0.8221362766835116,
+  "cases_with_certain_dollars": 63,
   "wrongly_challenged": 1279.55
  },
  "unit_rows": [
@@ -35,7 +30,7 @@
    "unit": "FB4-023",
    "error_case": "FB4-023",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-024",
@@ -77,7 +72,7 @@
    "unit": "FB4-034",
    "error_case": "FB4-034",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-035",
@@ -89,7 +84,7 @@
    "unit": "FB4-036",
    "error_case": "FB4-036",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-037",
@@ -125,7 +120,7 @@
    "unit": "FB4-043",
    "error_case": "FB4-043",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-044",
@@ -167,7 +162,7 @@
    "unit": "FB4-052",
    "error_case": "FB4-052",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-054",
@@ -190,6 +185,12 @@
   {
    "unit": "FB4-058",
    "error_case": "FB4-058",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-059",
+   "error_case": "FB4-059",
    "clean_case": null,
    "fully_right": false
   },
@@ -245,7 +246,7 @@
    "unit": "FB4-070",
    "error_case": "FB4-070",
    "clean_case": null,
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "FB4-071",
@@ -393,9 +394,9 @@
   },
   {
    "unit": "P02",
-   "error_case": null,
+   "error_case": "FB4-022",
    "clean_case": "FB4-082",
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "P03",
@@ -417,9 +418,9 @@
   },
   {
    "unit": "P06",
-   "error_case": null,
+   "error_case": "FB4-045",
    "clean_case": "FB4-021",
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "P07",
@@ -429,9 +430,9 @@
   },
   {
    "unit": "P08",
-   "error_case": null,
+   "error_case": "FB4-029",
    "clean_case": "FB4-026",
-   "fully_right": true
+   "fully_right": false
   },
   {
    "unit": "P09",
@@ -2203,17 +2204,17 @@
    "hard_negatives_flagged": 0,
    "owes_right": false,
    "scored_balance": true,
-   "counts": false,
-   "fully_right": true,
-   "total_right": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
    "false_alarms": 0,
    "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 0.0,
+     "potential": 32.51,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 32.51
     },
     "disputable": {
      "potential": 0.0,
@@ -2229,11 +2230,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "error missed (optional in this track)"
+    "total owed 109.98, key 77.47",
+    "error missed"
    ]
   },
   {
@@ -2248,16 +2250,16 @@
    "owes_right": false,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
-   "total_right": true,
+   "fully_right": false,
+   "total_right": false,
    "false_alarms": 0,
-   "neutral": 1,
+   "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 1358.07,
+     "potential": 1374.61,
      "saved": 1358.07,
-     "lost": 0.0
+     "lost": 16.54
     },
     "disputable": {
      "potential": 0.0,
@@ -2309,11 +2311,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "V12, finding 5: amount kind 'none'; amount 0.0, key 16.54 (optional in this track)"
+    "total owed 1302.02, key 1285.48",
+    "V12, finding 5: amount kind 'none'; amount 0.0, key 16.54"
    ]
   },
   {
@@ -2544,8 +2547,8 @@
    "hard_negatives_flagged": 0,
    "owes_right": true,
    "scored_balance": true,
-   "counts": false,
-   "fully_right": true,
+   "counts": true,
+   "fully_right": false,
    "total_right": true,
    "false_alarms": 0,
    "neutral": 0,
@@ -2557,9 +2560,9 @@
      "lost": 0.0
     },
     "disputable": {
-     "potential": 0.0,
+     "potential": 2784.75,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 2784.75
     }
    },
    "problems": [
@@ -2570,11 +2573,11 @@
       4
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "error missed (optional in this track)"
+    "error missed"
    ]
   },
   {
@@ -2777,7 +2780,7 @@
    "owes_right": true,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
+   "fully_right": false,
    "total_right": true,
    "false_alarms": 0,
    "neutral": 1,
@@ -2789,9 +2792,9 @@
      "lost": 0.0
     },
     "disputable": {
-     "potential": 0.0,
+     "potential": 1657.23,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 1657.23
     }
    },
    "problems": [
@@ -2811,7 +2814,7 @@
       3
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     },
     {
      "rule": "V04",
@@ -2824,7 +2827,7 @@
     }
    ],
    "why": [
-    "V22, finding 3: missing evidence: hospital_bill.items.3.charge; amount kind 'none'; amount 0.0, key 1657.23 (optional in this track)"
+    "V22, finding 3: missing evidence: hospital_bill.items.3.charge; amount kind 'none'; amount 0.0, key 1657.23"
    ]
   },
   {
@@ -2871,7 +2874,7 @@
    "owes_right": true,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
+   "fully_right": false,
    "total_right": true,
    "false_alarms": 0,
    "neutral": 0,
@@ -2883,9 +2886,9 @@
      "lost": 0.0
     },
     "disputable": {
-     "potential": 0.0,
+     "potential": 654.19,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 654.19
     }
    },
    "problems": [
@@ -2905,7 +2908,7 @@
       4
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     },
     {
      "rule": "V04",
@@ -2918,7 +2921,7 @@
     }
    ],
    "why": [
-    "V22 missed (optional in this track)"
+    "V22 missed"
    ]
   },
   {
@@ -3240,16 +3243,16 @@
    "owes_right": false,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
-   "total_right": true,
+   "fully_right": false,
+   "total_right": false,
    "false_alarms": 0,
    "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 71.29,
+     "potential": 92.31,
      "saved": 71.29,
-     "lost": 0.0
+     "lost": 21.02
     },
     "disputable": {
      "potential": 0.0,
@@ -3274,11 +3277,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "V13 missed (optional in this track)"
+    "total owed 1003.99, key 982.97",
+    "V13 missed"
    ]
   },
   {
@@ -3352,17 +3356,17 @@
    "hard_negatives_flagged": 0,
    "owes_right": false,
    "scored_balance": true,
-   "counts": false,
+   "counts": true,
    "fully_right": false,
    "total_right": false,
    "false_alarms": 0,
-   "neutral": 1,
+   "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 0.0,
+     "potential": 10.96,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 10.96
     },
     "disputable": {
      "potential": 0.0,
@@ -3378,12 +3382,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
     "total owed 0.0, key 17.56",
-    "finding 1: amount 28.52, key 10.96 (optional in this track)"
+    "finding 1: amount 28.52, key 10.96"
    ]
   },
   {
@@ -3712,16 +3716,16 @@
    "owes_right": false,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
-   "total_right": true,
+   "fully_right": false,
+   "total_right": false,
    "false_alarms": 0,
-   "neutral": 1,
+   "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 59.71,
+     "potential": 93.76,
      "saved": 59.71,
-     "lost": 0.0
+     "lost": 34.05
     },
     "disputable": {
      "potential": 0.0,
@@ -3746,11 +3750,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "V12, finding 2: amount kind 'none'; amount 0.0, key 34.05 (optional in this track)"
+    "total owed 321.9, key 287.85",
+    "V12, finding 2: amount kind 'none'; amount 0.0, key 34.05"
    ]
   },
   {
@@ -4049,17 +4054,17 @@
    "hard_negatives_flagged": 1,
    "owes_right": false,
    "scored_balance": true,
-   "counts": false,
+   "counts": true,
    "fully_right": false,
    "total_right": false,
    "false_alarms": 0,
-   "neutral": 1,
+   "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 0.0,
+     "potential": 212.6,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 212.6
     },
     "disputable": {
      "potential": 0.0,
@@ -4075,7 +4080,7 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     },
     {
      "rule": "V13",
@@ -4084,13 +4089,13 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
     "total owed 0.0, key 54.34",
-    "V12, finding 1: amount 266.94, key 190.90 (optional in this track)",
-    "V13, finding 1: amount 266.94, key 21.70 (optional in this track)"
+    "V12, finding 1: amount 266.94, key 190.90",
+    "V13, finding 1: amount 266.94, key 21.70"
    ]
   },
   {
@@ -4323,9 +4328,9 @@
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 476.68,
+     "potential": 497.24,
      "saved": 458.89,
-     "lost": 17.79
+     "lost": 38.35
     },
     "disputable": {
      "potential": 0.0,
@@ -4368,13 +4373,13 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
     "total owed 258.62, key 220.28",
     "V10 missed",
-    "V13 missed (optional in this track)"
+    "V13 missed"
    ]
   },
   {
@@ -4599,16 +4604,16 @@
    "owes_right": false,
    "scored_balance": true,
    "counts": true,
-   "fully_right": true,
-   "total_right": true,
+   "fully_right": false,
+   "total_right": false,
    "false_alarms": 0,
-   "neutral": 1,
+   "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 18.9,
+     "potential": 28.94,
      "saved": 18.9,
-     "lost": 0.0
+     "lost": 10.04
     },
     "disputable": {
      "potential": 0.0,
@@ -4633,11 +4638,12 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
-    "V12, finding 2: amount 22.42, key 10.04 (optional in this track)"
+    "total owed 22.42, key 12.38",
+    "V12, finding 2: amount 22.42, key 10.04"
    ]
   },
   {
@@ -4931,9 +4937,9 @@
      "lost": 0.0
     },
     "disputable": {
-     "potential": 0.0,
+     "potential": 1820.23,
      "saved": 0.0,
-     "lost": 0.0
+     "lost": 1820.23
     }
    },
    "problems": [
@@ -4944,7 +4950,7 @@
       2
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     },
     {
      "rule": "V04",
@@ -4959,7 +4965,7 @@
    "why": [
     "finding 2 is a false alarm",
     "total owed 5530.0, key 3735.77 or 5556.00",
-    "V22, finding 2: missing evidence: hospital_bill.items.2.charge; amount kind 'not_owed'; amount 26.0, key 1820.23 (optional in this track)"
+    "V22, finding 2: missing evidence: hospital_bill.items.2.charge; amount kind 'not_owed'; amount 26.0, key 1820.23"
    ]
   },
   {
@@ -5984,15 +5990,15 @@
    "scored_balance": true,
    "counts": true,
    "fully_right": false,
-   "total_right": true,
+   "total_right": false,
    "false_alarms": 1,
    "neutral": 0,
    "wrongly_challenged_usd": 0.0,
    "money": {
     "certain": {
-     "potential": 17.87,
+     "potential": 239.17,
      "saved": 17.87,
-     "lost": 0.0
+     "lost": 221.3
     },
     "disputable": {
      "potential": 0.0,
@@ -6017,7 +6023,7 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     },
     {
      "rule": "V13",
@@ -6026,13 +6032,14 @@
       0
      ],
      "caught": false,
-     "scored": false
+     "scored": true
     }
    ],
    "why": [
     "finding 2 is a false alarm",
-    "V12, finding 2: missing evidence: doctor_bill.lines.1.allowed or doctor_bill.lines.2.allowed or doctor_bill.lines.3.allowed or doctor_bill.lines.4.allowed or doctor_bill.lines.5.allowed or doctor_bill.lines.6.allowed or doctor_bill.lines.7.allowed or doctor_bill.lines.8.allowed; amount kind 'none'; amount 0.0, key 200.56 (optional in this track)",
-    "V13, finding 2: missing evidence: doctor_bill.lines.2.code; missing evidence: doctor_bill.lines.3.allowed; amount kind 'none'; amount 0.0, key 20.74 (optional in this track)"
+    "total owed 294.6, key 73.30",
+    "V12, finding 2: missing evidence: doctor_bill.lines.1.allowed or doctor_bill.lines.2.allowed or doctor_bill.lines.3.allowed or doctor_bill.lines.4.allowed or doctor_bill.lines.5.allowed or doctor_bill.lines.6.allowed or doctor_bill.lines.7.allowed or doctor_bill.lines.8.allowed; amount kind 'none'; amount 0.0, key 200.56",
+    "V13, finding 2: missing evidence: doctor_bill.lines.2.code; missing evidence: doctor_bill.lines.3.allowed; amount kind 'none'; amount 0.0, key 20.74"
    ]
   }
  ]

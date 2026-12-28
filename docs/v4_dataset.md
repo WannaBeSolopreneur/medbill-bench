@@ -40,7 +40,7 @@ python3 -m medbill_bench.v4.composition          # --write also rewrites splits,
 python3 -m medbill_bench.v4.lean_check           # Lean 4 proofs, add --private for the held-out set
 python3 -m medbill_bench.v4.oracle --out /tmp/oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/oracle
-python3 -m medbill_bench.v4.grader --strict --track with-tools /tmp/oracle
+python3 -m medbill_bench.v4.grader --strict --track lookup-optional /tmp/oracle
 python3 -m medbill_bench.v4.grader PREDICTIONS --only dataset_v4/lite.json
 ```
 
@@ -79,18 +79,18 @@ The generator is public, so the kinds of story are known. Only the cases themsel
 
 ## Scoring
 
-The headline is **cases fully right**: every scored problem found, the right total owed and no false alarm. A twin pair counts once, and only if both cases are fully right. [`v4_pilot.md`](v4_pilot.md) says when one finding is right, and [`v4_rules.md`](v4_rules.md) covers shared dollars, the two tracks and money saved.
+The headline is **cases fully right**: every scored problem found, the right total owed and no false alarm. A twin pair counts once, and only if both cases are fully right. [`v4_pilot.md`](v4_pilot.md) says when one finding is right, and [`v4_rules.md`](v4_rules.md) covers shared dollars, the two scores and money saved.
 
-| | No tools (headline) | With tools |
+| | All problems (headline, default) | Lookup-optional |
 |---|---|---|
-| V12, V13 and V22, whose amounts need a fee schedule | Optional | Required |
-| Units (twin pairs and single cases) | 79 | 80 |
-| Scored problems | 125 | 140 |
-| Potential certain dollars | $59,269.35 | $59,848.93 |
-| Potential disputable dollars | $2,870.00 | $9,786.40 |
-| Score for answering "nothing is wrong" and the printed balance every time | 16 of 79 | 13 of 80 |
+| V12, V13 and V22, whose amounts need a fee schedule | Required | Optional |
+| Units (twin pairs and single cases) | 80 | 79 |
+| Scored problems | 140 | 125 |
+| Potential certain dollars | $59,848.93 | $59,269.35 |
+| Potential disputable dollars | $9,786.40 | $2,870.00 |
+| Score for answering "nothing is wrong" and the printed balance every time | 13 of 80 | 16 of 79 |
 
-FB4-022, FB4-029, FB4-045 and FB4-059 hold only lookup problems, so the no-tools track leaves them out. Their clean twins, where they have one, count as single cases. That is why answering "nothing is wrong" scores more there.
+FB4-022, FB4-029, FB4-045 and FB4-059 hold only lookup problems, so the lookup-optional score leaves them out. Their clean twins, where they have one, count as single cases. That is why answering "nothing is wrong" scores more there.
 
 The original v4 metric is still in every report. It asks for every problem and leaves out the total owed and extra findings on error cases. "Nothing is wrong" scores 13 of 80 on it.
 

@@ -2,15 +2,15 @@
 
 Version 4.1 fixes the answer key, the rules and the papers of 16 public cases. The original v4 results are kept unchanged in results/v4.
 
-## No tools track, all 100 public cases (the headline)
+## Full score, all 100 public cases and all 140 problems (the headline)
 
-Every model answered from memory, without tools. Problems that need a Medicare price lookup are not scored in this track. Each model answered the 16 changed cases again. Its other 84 answers are its original v4 answers, graded with the v4.1 key.
+Every model answered from memory, without tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. This is the grader's default, the all-problems score. The owner chose it because it shows the full result of a model answering from memory. Each model answered the 16 changed cases again. Its other 84 answers are its original v4 answers, graded with the v4.1 key.
 
 | Model | Cases fully right | Problems found | Right total owed | False alarms | F1 | Certain dollars saved | Dollars lost to misses | Dollars wrongly challenged |
 |---|---|---|---|---|---|---|---|---|
-| Claude Opus 5.6 | 72 of 79 (91.1%) | 121 of 125 | 95 of 99 | 1 in 1 case | 0.980 | $58,450.50 of $59,269.35 (98.6%) | $818.85 | $26.00 |
-| GPT-6.3 Astra | 67 of 79 (84.8%) | 120 of 125 | 93 of 99 | 8 in 8 cases | 0.949 | $55,559.98 of $59,269.35 (93.7%) | $3,709.37 | $1,366.15 |
-| Gemini 4 Argon | 59 of 79 (74.7%) | 112 of 125 | 84 of 99 | 12 in 9 cases | 0.900 | $52,954.10 of $59,269.35 (89.3%) | $6,315.25 | $1,279.55 |
+| Claude Opus 5.6 | 64 of 80 (80.0%) | 123 of 140 | 89 of 99 | 1 in 1 case | 0.932 | $58,652.36 of $59,848.93 (98.0%) | $1,196.57 | $26.00 |
+| GPT-6.3 Astra | 58 of 80 (72.5%) | 120 of 140 | 86 of 99 | 8 in 8 cases | 0.896 | $55,559.98 of $59,848.93 (92.8%) | $4,288.95 | $1,366.15 |
+| Gemini 4 Argon | 50 of 80 (62.5%) | 112 of 140 | 78 of 99 | 12 in 9 cases | 0.848 | $52,954.10 of $59,848.93 (88.5%) | $6,894.83 | $1,279.55 |
 
 ## How the columns are counted
 
@@ -26,13 +26,13 @@ Every model answered from memory, without tools. Problems that need a Medicare p
 3. Certain dollars are amounts that are not owed or must be refunded. They are the headline. Disputable dollars, such as prices far above Medicare, are reported apart.
 4. False alarms are not subtracted from dollars saved. The dollars a model challenged without reason are reported apart as dollars wrongly challenged.
 5. Dollars lost to misses are potential minus saved.
-6. In the no tools track, problems that need a Medicare price lookup are left out of both saved and potential.
+6. The full score counts every problem in both saved and potential. The lookup-optional score leaves the problems that need a Medicare price out of both.
 
 | Model | Disputable dollars saved | Disputable potential |
 |---|---|---|
-| Claude Opus 5.6 | $3,156.00 | $2,870.00 |
-| GPT-6.3 Astra | $3,156.00 | $2,870.00 |
-| Gemini 4 Argon | $1,920.00 | $2,870.00 |
+| Claude Opus 5.6 | $3,156.00 | $9,786.40 |
+| GPT-6.3 Astra | $3,156.00 | $9,786.40 |
+| Gemini 4 Argon | $1,920.00 | $9,786.40 |
 
 Disputable dollars saved can be higher than their potential, because a disputable problem found on dollars that also carry a missed certain problem removes those dollars too.
 
@@ -44,11 +44,11 @@ Original v4 metric with the v4.1 key, out of 80:
 - GPT-6.3 Astra: 58 of 80. Published v4 score: 46 of 80.
 - Gemini 4 Argon: 53 of 80. Published v4 score: 45 of 80.
 
-With tools track, for reference only. The models answered without tools, so this view also requires the Medicare price problems:
+Lookup-optional score (grader option --track lookup-optional). The 15 problems that need a Medicare price are optional, and four cases that hold only such problems are left out, so it is out of 79:
 
-- Claude Opus 5.6: 64 of 80 cases fully right, 123 of 140 problems found.
-- GPT-6.3 Astra: 58 of 80 cases fully right, 120 of 140 problems found.
-- Gemini 4 Argon: 50 of 80 cases fully right, 112 of 140 problems found.
+- Claude Opus 5.6: 72 of 79 cases fully right, 121 of 125 problems found, 1 false alarm, F1 0.980, certain dollars saved $58,450.50 of $59,269.35.
+- GPT-6.3 Astra: 67 of 79 cases fully right, 120 of 125 problems found, 8 false alarms, F1 0.949, certain dollars saved $55,559.98 of $59,269.35.
+- Gemini 4 Argon: 59 of 79 cases fully right, 112 of 125 problems found, 12 false alarms, F1 0.900, certain dollars saved $52,954.10 of $59,269.35.
 
 ## Run settings
 

@@ -70,15 +70,15 @@ Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md
 
 ### v4.1 (100 public cases)
 
-Three frontier models answered the 100 public cases from memory, with no tools. This is the no tools track, so problems that need a Medicare price lookup are not scored. A twin pair counts once and four cases with only lookup problems are left out, so the headline is out of 79. Each model answered the 16 cases changed in version 4.1 again, and its other 84 answers are its original answers graded with the v4.1 key. See [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
+Three frontier models answered the 100 public cases from memory, with no tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. A twin pair counts once, so the headline is out of 80. Each model answered the 16 cases changed in version 4.1 again, and its other 84 answers are its original answers graded with the v4.1 key. See [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
 
-| Model | Cases fully right (of 79) | Problems found (of 125) | Right total owed (of 99) | False alarms | F1 | Certain dollars saved (of $59,269.35) |
+| Model | Cases fully right (of 80) | Problems found (of 140) | Right total owed (of 99) | False alarms | F1 | Certain dollars saved (of $59,848.93) |
 |---|---|---|---|---|---|---|
-| Claude Opus 5.6 | 72 (91.1%) | 121 | 95 | 1 | 0.980 | $58,450.50 (98.6%) |
-| GPT-6.3 Astra | 67 (84.8%) | 120 | 93 | 8 | 0.949 | $55,559.98 (93.7%) |
-| Gemini 4 Argon | 59 (74.7%) | 112 | 84 | 12 | 0.900 | $52,954.10 (89.3%) |
+| Claude Opus 5.6 | 64 (80.0%) | 123 | 89 | 1 | 0.932 | $58,652.36 (98.0%) |
+| GPT-6.3 Astra | 58 (72.5%) | 120 | 86 | 8 | 0.896 | $55,559.98 (92.8%) |
+| Gemini 4 Argon | 50 (62.5%) | 112 | 78 | 12 | 0.848 | $52,954.10 (88.5%) |
 
-F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. Full tables, money saved and run settings are in [`results/v4_1/v4_1_leaderboard.md`](results/v4_1/v4_1_leaderboard.md).
+F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. With the 15 Medicare price problems made optional (`--track lookup-optional`, out of 79), the models had 72, 67 and 59 cases fully right. Full tables, money saved and run settings are in [`results/v4_1/v4_1_leaderboard.md`](results/v4_1/v4_1_leaderboard.md).
 
 ### v4 (first version, kept for the record)
 
@@ -135,7 +135,7 @@ Check the grader on the answer key:
 ```bash
 python3 -m medbill_bench.v4.oracle --out /tmp/v4_oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle
-python3 -m medbill_bench.v4.grader --strict --track with-tools /tmp/v4_oracle
+python3 -m medbill_bench.v4.grader --strict --track lookup-optional /tmp/v4_oracle
 python3 -m medbill_bench.v4.grader --strict /tmp/v4_oracle --only dataset_v4/lite.json
 ```
 
@@ -150,7 +150,7 @@ python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_claude-op
 python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_claude-opus-5.6
 ```
 
-`--set lite` runs the 30 cases in `dataset_v4/lite.json`, and `--set public` (the default) runs all 100 public cases. Answers go to `predictions/openrouter_<model>/` under the `--out` folder. Without `--out` that is `results/v4`, which holds the published answers to the first version. A case that already has a saved answer is skipped, so run the same command again to resume, and move that folder away before a fresh run. The runner grades the chosen set at the end and writes the report to the same `--out` folder. The headline is the number of cases fully right. It counts a twin pair once and leaves out cases that only a fee schedule can solve, so the public set is out of 79 and lite is out of 22. With `--track with-tools` the grader counts 80 and 23.
+`--set lite` runs the 30 cases in `dataset_v4/lite.json`, and `--set public` (the default) runs all 100 public cases. Answers go to `predictions/openrouter_<model>/` under the `--out` folder. Without `--out` that is `results/v4`, which holds the published answers to the first version. A case that already has a saved answer is skipped, so run the same command again to resume, and move that folder away before a fresh run. The runner grades the chosen set at the end and writes the report to the same `--out` folder. The headline is the number of cases fully right, with every problem scored. This is the grader's default, `--track all-problems`. It counts a twin pair once, so the public set is out of 80 and lite is out of 23. With `--track lookup-optional` the 15 problems that need a Medicare price are optional and cases that hold only such problems are left out, so the counts are 79 and 22. The old names `with-tools` and `no-tools` still work for these two options.
 
 Run models through OpenRouter (the key is read from the `OPENROUTERKEY` environment variable and is never written to disk):
 

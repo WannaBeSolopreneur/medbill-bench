@@ -1,8 +1,8 @@
 """Builds results/v4_1/v4_1_leaderboard.md and .json from the grade reports in results/v4_1/grades.
 
 Grade reports first, for each model:
-  python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_MODEL --json > results/v4_1/grades/MODEL_all100_no-tools.json
-  python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_MODEL --track with-tools --json > results/v4_1/grades/MODEL_all100_with-tools.json
+  python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_MODEL --json > results/v4_1/grades/MODEL_all100_all-problems.json
+  python3 -m medbill_bench.v4.grader results/v4_1/predictions/openrouter_MODEL --track lookup-optional --json > results/v4_1/grades/MODEL_all100_lookup-optional.json
 """
 import json, os
 
@@ -23,7 +23,7 @@ def row(j):
     fp = j["false_alarms"]
     return dict(cases_fully_right=j["cases_fully_right"], units=j["units"], problems_found=tp, problems=j["scored_problems"],
                 right_total=j["right_total"], total_cases=j["total_cases"], false_alarms=fp, cases_with_a_false_alarm=j["cases_with_a_false_alarm"],
-                f1=round(2 * tp / (2 * tp + fp + fn), 4),
+                f1=round(2 * tp / (2 * tp + fp + fn), 3),
                 certain_potential=c["potential"], certain_saved=c["saved"], certain_lost=c["lost"], average_share_saved=j["money"]["average_share_saved"],
                 disputable_potential=d["potential"], disputable_saved=d["saved"], wrongly_challenged=j["money"]["wrongly_challenged"],
                 original_metric=j["pairs_solved"], original_pairs=j["pairs"])
@@ -37,13 +37,13 @@ def pct(a, b):
     return "%.1f%%" % (100.0 * a / b) if b else "n/a"
 
 
-full = {m: row(load(m + "_all100_no-tools")) for m in NAMES}
-tools = {m: row(load(m + "_all100_with-tools")) for m in NAMES}
+full = {m: row(load(m + "_all100_all-problems")) for m in NAMES}
+lookup_optional = {m: row(load(m + "_all100_lookup-optional")) for m in NAMES}
 
 lines = ["# FairBill Bench v4.1 leaderboard", "",
          "Version 4.1 fixes the answer key, the rules and the papers of 16 public cases. The original v4 results are kept unchanged in results/v4.", "",
-         "## No tools track, all 100 public cases (the headline)", "",
-         "Every model answered from memory, without tools. Problems that need a Medicare price lookup are not scored in this track. Each model answered the 16 changed cases again. Its other 84 answers are its original v4 answers, graded with the v4.1 key.", "",
+         "## Full score, all 100 public cases and all 140 problems (the headline)", "",
+         "Every model answered from memory, without tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. This is the grader's default, the all-problems score. The owner chose it because it shows the full result of a model answering from memory. Each model answered the 16 changed cases again. Its other 84 answers are its original v4 answers, graded with the v4.1 key.", "",
          "| Model | Cases fully right | Problems found | Right total owed | False alarms | F1 | Certain dollars saved | Dollars lost to misses | Dollars wrongly challenged |",
          "|---|---|---|---|---|---|---|---|---|"]
 for m, r in full.items():
@@ -61,7 +61,7 @@ lines += ["", "## How the columns are counted", "",
           "3. Certain dollars are amounts that are not owed or must be refunded. They are the headline. Disputable dollars, such as prices far above Medicare, are reported apart.",
           "4. False alarms are not subtracted from dollars saved. The dollars a model challenged without reason are reported apart as dollars wrongly challenged.",
           "5. Dollars lost to misses are potential minus saved.",
-          "6. In the no tools track, problems that need a Medicare price lookup are left out of both saved and potential.", "",
+          "6. The full score counts every problem in both saved and potential. The lookup-optional score leaves the problems that need a Medicare price out of both.", "",
           "| Model | Disputable dollars saved | Disputable potential |", "|---|---|---|"]
 for m, r in full.items():
     lines.append("| %s | %s | %s |" % (NAMES[m], usd(r["disputable_saved"]), usd(r["disputable_potential"])))
@@ -70,9 +70,9 @@ lines += ["", "Disputable dollars saved can be higher than their potential, beca
           "Original v4 metric with the v4.1 key, out of 80:", ""]
 for m, r in full.items():
     lines.append("- %s: %d of %d. Published v4 score: %d of 80." % (NAMES[m], r["original_metric"], r["original_pairs"], PUBLISHED_V4[m]))
-lines += ["", "With tools track, for reference only. The models answered without tools, so this view also requires the Medicare price problems:", ""]
-for m, r in tools.items():
-    lines.append("- %s: %d of %d cases fully right, %d of %d problems found." % (NAMES[m], r["cases_fully_right"], r["units"], r["problems_found"], r["problems"]))
+lines += ["", "Lookup-optional score (grader option --track lookup-optional). The 15 problems that need a Medicare price are optional, and four cases that hold only such problems are left out, so it is out of 79:", ""]
+for m, r in lookup_optional.items():
+    lines.append("- %s: %d of %d cases fully right, %d of %d problems found, %d false alarm%s, F1 %.3f, certain dollars saved %s of %s." % (NAMES[m], r["cases_fully_right"], r["units"], r["problems_found"], r["problems"], r["false_alarms"], "" if r["false_alarms"] == 1 else "s", r["f1"], usd(r["certain_saved"]), usd(r["certain_potential"])))
 lines += ["", "## Run settings", "",
           "1. One run per model per case, through OpenRouter.",
           "2. Temperature 0 was sent only to Gemini 4 Argon. The other two models used their defaults.",
@@ -84,7 +84,7 @@ lines += ["", "## Run settings", "",
           "2. When problems share dollars, the key accepts the fixed-order amount and one other amount. An answer that splits shared dollars in a third consistent way is marked wrong, as in FB4-088.",
           "3. The rules have not been reviewed by a certified coder or a lawyer.", ""]
 open("results/v4_1/v4_1_leaderboard.md", "w").write("\n".join(lines))
-json.dump({"no_tools_all_100": full, "with_tools_reference": tools,
+json.dump({"full_score_all_problems": full, "lookup_optional": lookup_optional,
            "f1_definition": "2*TP/(2*TP+FP+FN), TP = scored problems found, FP = false alarms, FN = scored problems not found. A finding with the right lines and a wrong amount counts as a miss."},
           open("results/v4_1/v4_1_leaderboard.json", "w"), indent=1)
 print("\n".join(lines))

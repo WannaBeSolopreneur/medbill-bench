@@ -1,6 +1,6 @@
 """Grades v4 answers. No model is used, and the same answer always gets the same score. No rule here looks at a case or model name.
 
-  python -m medbill_bench.v4.grader PREDICTIONS_DIR [--dataset dataset_v4] [--track no-tools | with-tools] [--strict] [--json]
+  python -m medbill_bench.v4.grader PREDICTIONS_DIR [--dataset dataset_v4] [--track all-problems | lookup-optional] [--strict] [--json]
 
 PREDICTIONS_DIR holds one FB4-xxx.json (or .txt with the raw reply) per case. --strict exits with 1 below 100%.
 
@@ -17,9 +17,11 @@ A finding on an error case is right when all of these hold:
 Each problem in the key is scored on its own, and one answer finding can settle only one of them.
 
 Tracks. The amount of V12, V13 and V22 depends on a fee schedule rate that the papers do not print.
-  no-tools (the headline)  These problems are optional. A finding that cites one of them is neutral, and the total may be
+  all-problems (the default and the headline)  Every problem is required, including V12, V13 and V22, even when the model
+                           answered from memory. The owner chose this score in v4.1. The old name with-tools still works.
+  lookup-optional          V12, V13 and V22 are optional. A finding that cites one of them is neutral, and the total may be
                            right with any set of them corrected. An error case with nothing else in it is left out.
-  with-tools               Every problem is required. For models that can look up the rates (prompt.WITH_TOOLS).
+                           The old name no-tools still works.
 
 Every finding ends up as one of these:
   right         it matches a problem
@@ -49,7 +51,16 @@ from .render import doc_path, read_lines
 
 TOLERANCE, MAX_LINES = 1.00, 12
 KINDS = {"not_owed", "refund_due", "can_dispute", "none"}
-TRACKS = ("no-tools", "with-tools")
+TRACKS = ("all-problems", "lookup-optional")
+ALIASES = {"with-tools": "all-problems", "no-tools": "lookup-optional"}   # the names used before, still accepted
+
+
+def track_name(track):
+    """The track's current name. The old names with-tools and no-tools still work."""
+    track = ALIASES.get(track, track)
+    if track not in TRACKS:
+        raise ValueError("unknown track %r, use one of %s" % (track, ", ".join(TRACKS + tuple(ALIASES))))
+    return track
 # The missing notice on a billing statement, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2): the assistance policy, the bill, the notice or its
 # phone number or website, and that it is not there. A finding that also alleges credit reporting makes another claim.
 NOTICE = [r"financial assistance|charity care|\bFAP\b", r"\b(bills?|billing|statements?)\b", r"web ?site|web address|\burl\b|phone|contact (information|details|number)|\bnotices?\b|assistance information",
@@ -196,11 +207,12 @@ def savings(truth, right, track, gone=()):
     right: indexes of the key findings the answer got right. gone: indexes of absorbed problems it reported. The rules run once more
     with every other problem left uncorrected, so shared dollars count once, and a problem that was found can cover a missed one.
     """
+    track = track_name(track)
     cache, name = truth.setdefault("_savings", {}), (frozenset(right), track, frozenset(gone))
     if name in cache:
         return cache[name]
     f, keys = truth["_facts"], key_findings(truth)
-    optional = set(rules.S.NEEDS_FEE_SCHEDULE) if track == "no-tools" else set()
+    optional = set(rules.S.NEEDS_FEE_SCHEDULE) if track == "lookup-optional" else set()
     full = {(x.rule, x.doc, x.row): x for x in rules.run(f).found}
     place = lambda k: (k["rule"], *k["at"]) if "at" in k else next(p for p in full if p[0] == k["rule"])
     hold = lambda x: "disputable" if x.kind == "can_dispute" else "certain"
@@ -222,10 +234,11 @@ def savings(truth, right, track, gone=()):
     return cache[name]
 
 
-def grade_case(answer, truth, docs, track="no-tools"):
+def grade_case(answer, truth, docs, track="all-problems"):
     """answer: dict or None. truth: the answer file. docs: {document id: [lines]}"""
     keys = key_findings(truth)
-    scored = [k for k, x in enumerate(keys) if track == "with-tools" or not x.get("needs_fee_schedule")]
+    track = track_name(track)
+    scored = [k for k, x in enumerate(keys) if track == "all-problems" or not x.get("needs_fee_schedule")]
     balances = truth.get("accepted_balances_usd", [truth["patient_should_owe"]])
     balances = [x for x in balances if x is not None]
     r = {"case_id": truth["case_id"], "pair": truth["pair"], "variant": truth["variant"], "valid": False, "caught": False,
@@ -245,7 +258,7 @@ def grade_case(answer, truth, docs, track="no-tools"):
         got = number(answer.get("patient_should_owe"))
         near = lambda xs: got is not None and any(abs(got - x) <= TOLERANCE + 1e-9 for x in xs)
         r["owes_right"] = near(balances)
-        r["total_right"] = near(balances + (truth.get("accepted_balances_no_tools_usd", []) if track == "no-tools" else []))
+        r["total_right"] = near(balances + (truth.get("accepted_balances_no_tools_usd", []) if track == "lookup-optional" else []))
     tests = [[check_finding(f, k, docs) for f in found] for k in keys]
     match = assign([[i for i, bad in enumerate(row) if not bad] for row in tests], sorted(range(len(keys)), key=lambda k: k not in scored))
     for k in match:
@@ -260,7 +273,7 @@ def grade_case(answer, truth, docs, track="no-tools"):
         lines = cited_lines(f, docs)[0] if isinstance(f, dict) else set()
         r["hard_negatives_flagged"] += any(lines & {tuple(x) for x in h["lines"]} for h in truth.get("hard_negatives", []))
         if isinstance(f, dict):
-            if (track == "no-tools" and is_optional(f, truth, docs)) or is_notice(f, truth):
+            if (track == "lookup-optional" and is_optional(f, truth, docs)) or is_notice(f, truth):
                 r["neutral"] += 1
                 continue
             if any(not evidence_problems(f, keys[k], docs) for k in missed):
@@ -321,11 +334,12 @@ def units(cases):
              "fully_right": all(c["fully_right"] for c in v.values())} for p, v in sorted(groups.items())]
 
 
-def grade(answers, data, track="no-tools"):
+def grade(answers, data, track="all-problems"):
     """answers: {case_id: dict or None}. Returns the full report. A "pair" can also be a single case with no twin.
 
     The first block of the report is v4.1 for the chosen track. "pairs_solved" and the fields after it are the original v4 metric,
     which asks for every problem whatever the track."""
+    track = track_name(track)
     cases = [grade_case(answers.get(cid), t, docs, track) for cid, (t, docs) in data.items()]
     pairs = {}
     for c in cases:
@@ -399,7 +413,7 @@ def main():
     ap.add_argument("predictions")
     ap.add_argument("--only", help="grade only the cases of this list, for example dataset_v4/lite.json")
     ap.add_argument("--dataset", default=os.path.join(BASE, "dataset_v4"))
-    ap.add_argument("--track", choices=TRACKS, default="no-tools", help="no-tools: V12, V13 and V22 are optional. with-tools: every problem is required")
+    ap.add_argument("--track", choices=TRACKS + tuple(ALIASES), default="all-problems", help="all-problems (default): every problem is required. lookup-optional: V12, V13 and V22 are optional. The old names with-tools and no-tools still work")
     ap.add_argument("--strict", action="store_true", help="exit with 1 unless everything is right and every dollar is saved")
     ap.add_argument("--json", action="store_true", help="print the full report as JSON")
     a = ap.parse_args()

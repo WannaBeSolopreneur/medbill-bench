@@ -349,6 +349,9 @@ def grader_tests():
     ck("M05: without tools the balance fits every set of price corrections", all(one("M05", lambda a: a.update(patient_should_owe=x))[0]["total_right"] for x in (36.37, 57.89, 179.88)) and not one("M05", lambda a: a.update(patient_should_owe=100))[0]["total_right"])
     ck("M05: with tools only one balance is right", not one("M05", lambda a: a.update(patient_should_owe=57.89), "with-tools")[0]["total_right"])
     a, b = grade(key, data, track="no-tools"), grade(key, data, track="with-tools")
+    d = grade(key, data)
+    ck("the default track is all-problems and scores every problem", d["track"] == "all-problems" and d["scored_problems"] == b["scored_problems"] and d["units"] == b["units"])
+    ck("the old names still work: with-tools is all-problems, no-tools is lookup-optional", b["track"] == "all-problems" and a["track"] == "lookup-optional")
     ck("a pair whose only problems need the fee schedule counts by its clean twin alone", a["units"] == b["units"] and [x["error_case"] for x in a["unit_rows"] if x["unit"] in ("M05", "T22")] == [None, None])
     ck("a single case with nothing left to score is dropped", grade({err["T22"]: key[err["T22"]]}, {err["T22"]: data[err["T22"]]}, track="no-tools")["units"] == 0)
 

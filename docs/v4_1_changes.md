@@ -7,6 +7,7 @@ An audit of the first v4 results found cases where the key was wrong or the pape
 ## What to know before reading a v4.1 score
 
 - **The new headline was chosen after seeing results.** It fits the purpose of the benchmark better, but it was not fixed in advance. Every report still shows the original metric next to it.
+- **The owner chose to score every problem from memory.** After the v4.1 runs, the owner made the all-problems score the headline, because it shows the full result of a model answering from memory. The 15 problems that need a Medicare price are scored, even though no model had tools. The lookup-optional score is still available.
 - **A graded model helped.** Claude Opus 5.6 wrote these fixes, and it is one of the models scored on v4. It did not grade or run any model. Each fix was agreed with a second reviewer, an AI assistant of the owner that is not a graded model.
 - **No certified coder or lawyer has reviewed the rules, the cases or the key.**
 
@@ -15,10 +16,10 @@ An audit of the first v4 results found cases where the key was wrong or the pape
 | | First v4 | v4.1 |
 |---|---|---|
 | Headline | Every problem found, and no finding on clean cases | Cases fully right: every scored problem, the right total owed, no false alarm |
-| Out of | 80 | 79 without tools, 80 with tools |
+| Out of | 80 | 80, or 79 with the lookup problems optional |
 | Right total owed | Shown apart | Part of the headline |
 | Extra findings on error cases | Did not count | A false alarm fails the case |
-| Problems that need a fee schedule | Required | Optional without tools |
+| Problems that need a fee schedule | Required | Required in the headline, optional in the lookup-optional score |
 | Money saved | Not measured | Measured, certain and disputable dollars apart |
 | Public cases by problems (clean, 1, 2, 3 to 5) | 33, 20, 27, 20 | The same |
 | Public problems | 140 | 140 |
@@ -75,10 +76,12 @@ Several problems can hold the same dollars. $0 is right for a problem that remov
 
 ### Problems that need a fee schedule
 
-The amounts of V12, V13 and V22 depend on a Medicare rate that the papers do not print. There are now two tracks.
+The amounts of V12, V13 and V22 depend on a Medicare rate that the papers do not print. The grader has two scores.
 
-- **No tools, the headline.** These problems are optional. Reporting one with the right lines is neutral. The total owed is right with any set of them corrected. FB4-022, 029, 045 and 059 have no other problem, so they are left out.
-- **With tools.** Every problem is required. The prompt says that rates may be looked up. It also gives the benchmark's own line for V22, 5 times the Medicare rate. No model has been run on this track.
+- **All problems, the headline and the default.** Every problem is required, including these, even when the model answered from memory. The old name with-tools still works.
+- **Lookup-optional.** These problems are optional. Reporting one with the right lines is neutral. The total owed is right with any set of them corrected. FB4-022, 029, 045 and 059 have no other problem, so they are left out. The old name no-tools still works.
+
+The patient prompt is the same for both scores. A separate prompt for models with tools (prompt.WITH_TOOLS) says that rates may be looked up and gives the benchmark's own line for V22, 5 times the Medicare rate. No model has been run with it.
 
 ### A missing assistance notice
 
@@ -99,11 +102,11 @@ This is what would come off the bills if the patient acted on the right findings
 - **Dollars wrongly challenged** are the amounts on false alarms. They are shown apart and not taken off.
 - **Average share saved** gives each case the same weight.
 
-The potential without tools is $59,269.35 certain and $2,870.00 disputable. With tools it is $59,848.93 and $9,786.40.
+With all problems scored, the potential is $59,848.93 certain and $9,786.40 disputable. With the lookup problems optional it is $59,269.35 and $2,870.00.
 
 ### A baseline that finds nothing
 
-An answer of "nothing is wrong" with the printed balance is fully right on 16 of 79 without tools and 13 of 80 with tools. These are the clean cases that count alone. On the original metric it scores 13 of 80.
+An answer of "nothing is wrong" with the printed balance is fully right on 13 of 80 with all problems scored and 16 of 79 with the lookup problems optional. These are the clean cases that count alone. On the original metric it scores 13 of 80.
 
 ## Known limits
 
@@ -115,7 +118,7 @@ An answer of "nothing is wrong" with the printed balance is fully right on 16 of
 ## Run it
 
 ```bash
-python3 -m medbill_bench.v4.grader PREDICTIONS                        # no tools, the headline
-python3 -m medbill_bench.v4.grader PREDICTIONS --track with-tools
+python3 -m medbill_bench.v4.grader PREDICTIONS                        # all problems, the headline
+python3 -m medbill_bench.v4.grader PREDICTIONS --track lookup-optional
 python3 -m medbill_bench.v4.grader PREDICTIONS --json                 # the full report
 ```
