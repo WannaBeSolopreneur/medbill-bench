@@ -4,8 +4,8 @@
   const n = (x) => Number(x).toLocaleString('en-US');
   /* groups are ours, every score comes from the data */
   const GROUPS = [
-    ['Large cloud models', [['Claude Opus 5.6'], ['GPT-6.3 Astra'], ['Gemini 4 Argon']]],
-    ['Small open models', [['Gemma 3 12B'], ['Ministral 3B', 'phone-sized'], ['Gemma 3 4B', 'phone-sized']]]
+    ['Frontier models', [['Claude Opus 5.6'], ['GPT-6.3 Astra'], ['Gemini 4 Argon']]],
+    ['Open-weight models', [['Gemma 3 12B'], ['Ministral 3B', 'phone-sized'], ['Gemma 3 4B', 'phone-sized']]]
   ];
   const units = (k) => (k === 1 ? ' false alarm' : ' false alarms');
   /* one line of marks: dark for each mistake found, red for each false alarm */
