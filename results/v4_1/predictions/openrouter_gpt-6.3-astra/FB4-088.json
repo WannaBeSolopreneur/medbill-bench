@@ -1,0 +1,212 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is charging you $3,799.00 more than your in-network share. Your signed consent does not waive federal surprise billing protections because the notice was given too late. Since the surgery was scheduled more than three days ahead, you had to receive the notice at least 72 hours before surgery. You received it only 44 hours beforehand.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 3799.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Call 555-0182 and request a corrected bill under the federal No Surprises Act. Explain that the notice missed the 72-hour deadline. Ask them to suspend collections. If they refuse, contact your insurer and the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon separately charged $928.00 for looking inside your shoulder during the same operation in which the tendon was repaired. Under the stated Medicare coding rules, the diagnostic shoulder scope is included in the surgical scope and cannot be billed separately for the same shoulder and session. This charge is already included in the surgeon's excess balance identified above.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 928.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Ask the surgeon's billing department to remove code 29805 as included in code 29827 and submit a corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "The hospital is asking for $1,645.60, but your insurer says your share for that same account is only $1,020.20. The in-network hospital is overbilling you by $625.40, even before applying your yearly cost limit.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center",
+   "next_step": "Call 555-0168, provide the insurer's explanation of benefits for claim C3279528, and request a corrected statement reflecting the insurer's allowed amount and your yearly cost limit."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill uses 100% of the anesthesia price, but the anesthesia record says two cases were medically directed at the same time. Under Medicare medical-direction pricing, the directing clinician's portion is normally paid at 50%. If this is the directing clinician's claim alone, your share should be $65.25 rather than $130.50.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Brindledale Anesthesia Partners and Dapplemoor Shared Health Plan",
+   "next_step": "Call 555-0189 and request the anesthesia claim modifiers and a breakdown of the directing and performing clinicians' charges. Ask the insurer to review the medical-direction payment reduction and reprocess the claim if appropriate."
+  },
+  {
+   "what_is_wrong": "Your insurer has not applied your $4,500.00 yearly in-network out-of-pocket limit correctly. You had already accumulated $3,786.00 before the hospital claim, leaving only $714.00 to pay. The three explanations of benefits assign you a combined $1,312.10, which is $598.10 above your remaining limit. The protected surgeon's charges must also count toward your in-network limit. This correction overlaps with any reduction in your anesthesia share.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 598.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplemoor Shared Health Plan, followed by all three billing providers",
+   "next_step": "Call 555-0181 and request an immediate review of your 2026 out-of-pocket accumulator and reprocessing of all three claims. Request corrected explanations of benefits and ask all three providers to pause collections. Based on the processing order shown, the hospital should receive no more than $714.00 from you, and the surgeon and anesthesia group should receive $0.00 from you."
+  }
+ ],
+ "patient_should_owe": 714.0,
+ "questions": [
+  "Have you already paid any portion of these three bills? If so, those payments must be credited against the $714.00 total, and any excess should be refunded.",
+  "Does the anesthesia statement combine the directing clinician's and performing clinician's services, or does it represent only the directing clinician? The claim modifiers would confirm whether the additional $65.25 reduction applies. Either way, your yearly limit still caps your total at $714.00.",
+  "Have any other covered 2026 claims been processed that are not included in these papers? Additional qualifying expenses could reduce the $714.00 remaining amount further."
+ ],
+ "case_id": "FB4-088"
+}

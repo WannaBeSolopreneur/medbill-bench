@@ -163,7 +163,7 @@
 <section class="bench" id="benchmark" tabindex="-1" aria-labelledby="benchTitle">
   <div class="wrap">
     <h2 id="benchTitle">Run the benchmark yourself</h2>
-    <p class="big">Version 4 has 100 public synthetic cases with 140 planted problems of 24 kinds. Of the 100, 33 are clean cases that test for false alarms. There is a 30-case lite subset for a smaller run, and 50 more cases are held out. The answer key is checked in Lean 4.</p>
+    <p class="big">Version 4.1 has 100 public synthetic cases with 140 planted problems of 24 kinds. Of the 100, 33 are clean cases that test for false alarms. There is a 30-case lite subset for a smaller run, and 50 more cases are held out. The answer key is checked in Lean 4.</p>
     <div class="agent">
       <div class="agent-head">
         <p id="promptLabel">Copy this prompt and give it to a coding agent such as Claude Code, Cursor, or Codex.</p>
@@ -171,7 +171,7 @@
       </div>
       <pre id="agentPrompt" tabindex="0">Clone https://github.com/<wbr>WannaBeSolopreneur/<wbr>medbill-bench and follow README.md to run the v4 lite benchmark (30 cases) on the model I pick (using OPENROUTERKEY). Run all 100 public cases only if I ask.
 
-Check the grader on the answer key first, and move any saved files in results/v4/predictions for that model before re-running.
+Check the grader on the answer key first. Save the run to a new folder with --out, so the published answers in results/v4 and results/v4_1 stay as they are.
 
 Report the set used, the track, the cases fully right, the problems found, the right totals owed, the false alarms and the dollars saved, as the grader prints them.</pre>
       <p class="copied sr" id="copyStatus" role="status" aria-live="polite"></p>
@@ -186,21 +186,21 @@ Report the set used, the track, the cases fully right, the problems found, the r
 
     <div class="board" id="leaderboard" tabindex="-1" role="group" aria-labelledby="boardTitle">
       <h2 id="boardTitle">How the models scored on version 4.1</h2>
-      <p class="big">Version 4.1 fixes the answer key, the rules and the papers of 16 of the 100 public cases. Each model answered from memory, without tools. A twin pair counts once. A case is fully right when every scored problem is found with the right amount and cited lines, the total owed is right, and no false alarm is raised. False alarms are counted on every case, not only on clean ones.</p>
+      <p class="big">These are the 100 public cases of version 4.1. This is the no tools track. Each model answered from memory, and problems that need a Medicare price lookup are not scored. A twin pair counts once, so the headline is out of 79. A case is fully right when every scored problem is found with the right amount and cited lines, the total owed is right, and no false alarm is raised.</p>
       <div class="full v4">
         <div class="scroll">
           <table>
-            <thead><tr><th scope="col">Model</th><th scope="col">Cases fully right</th><th scope="col">Problems found</th><th scope="col">Right total owed</th><th scope="col">False alarms</th><th scope="col">Certain dollars saved</th></tr></thead>
+            <thead><tr><th scope="col">Model</th><th scope="col">Cases fully right<br>out of 79</th><th scope="col">Problems found<br>out of 125</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Certain dollars saved<br>out of $59,269</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><b>Claude Opus 5.6</b><br>all 100 cases</th><td>72 of 79 <span class="pct">91.1%</span></td><td>121 of 125</td><td>95 of 99</td><td>1</td><td>$58,450.50 of $59,269.35 <span class="pct">98.6%</span></td></tr>
-              <tr><th scope="row"><b>GPT-6.3 Astra</b><br>partial, 84 cases</th><td>57 of 65 <span class="pct">87.7%</span></td><td>99 of 102</td><td>78 of 83</td><td>6</td><td>$40,695.71 of $43,308.23 <span class="pct">94.0%</span></td></tr>
-              <tr><th scope="row"><b>Gemini 4 Argon</b><br>partial, 84 cases</th><td>48 of 65 <span class="pct">73.8%</span></td><td>91 of 102</td><td>69 of 83</td><td>11</td><td>$38,089.83 of $43,308.23 <span class="pct">88.0%</span></td></tr>
+              <tr><th scope="row"><b>Claude Opus 5.6</b></th><td>72 <span class="pct">91.1%</span></td><td>121</td><td>1</td><td>0.980</td><td>$58,451 <span class="pct">98.6%</span></td></tr>
+              <tr><th scope="row"><b>GPT-6.3 Astra</b></th><td>67 <span class="pct">84.8%</span></td><td>120</td><td>8</td><td>0.949</td><td>$55,560 <span class="pct">93.7%</span></td></tr>
+              <tr><th scope="row"><b>Gemini 4 Argon</b></th><td>59 <span class="pct">74.7%</span></td><td>112</td><td>12</td><td>0.900</td><td>$52,954 <span class="pct">89.3%</span></td></tr>
             </tbody>
           </table>
         </div>
       </div>
-      <p class="finding">GPT-6.3 Astra and Gemini 4 Argon were not run again on the 16 changed cases, so their rows are partial scores on the 84 unchanged cases and are not full scores. On those same 84 cases, Claude Opus 5.6 had 59 of 65 cases fully right and saved $43,022.23 of $43,308.23. Certain dollars are amounts that are not owed or must be refunded. Dollars from a problem count only when the model names it with the right amount and cited lines, and shared dollars count once.</p>
-      <p class="finding">Each model ran once per case through OpenRouter, with an answer limit of 32,000 tokens and each provider's default reasoning. Temperature 0 was sent only to Gemini 4 Argon. The original runs were on December 27, 2026, and Claude Opus 5.6 answered the 16 changed cases again later that night. The rules have not yet been reviewed by a certified coder. The <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4/v4_leaderboard.md">original version 4 leaderboard</a> is kept on GitHub.</p>
+      <p class="finding">False alarms are counted on every case, not only on clean ones. F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. Certain dollars are amounts that are not owed or must be refunded. Dollars count only for problems the model got right, and shared dollars count once. The total owed was right in 95, 93 and 84 of 99 cases for Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon.</p>
+      <p class="finding">Each model ran once per case through OpenRouter, with an answer limit of 32,000 tokens and each provider's default reasoning. Temperature 0 was sent only to Gemini 4 Argon. Each model answered the 16 cases changed in version 4.1 again on December 27 or 28, 2026, and its other 84 answers are its original answers from December 27, 2026. The rules have not yet been reviewed by a certified coder. Full tables are in the <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4_1/v4_1_leaderboard.md">version 4.1 leaderboard on GitHub</a>. The first version 4 scores are kept in the <a href="https://github.com/WannaBeSolopreneur/medbill-bench/blob/main/results/v4/v4_leaderboard.md">version 4 leaderboard</a>.</p>
       <details class="older">
         <summary>Version 3 results</summary>
         <h3 id="v3Title">How the models scored on version 3</h3>

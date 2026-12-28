@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 28860.0,
+ "questions": [
+  "The hospital billed $24,433.00, which is $382.00 above its $24,051.00 estimate. This is below the $400.00 threshold for the federal good faith estimate dispute process. You can still ask the hospital to honor its estimate voluntarily.",
+  "The hospital billed four heart damage blood tests totaling $1,016.00 (hospital_bill, line 15). Were all four tests performed and medically necessary? You can request the test results and collection times to verify these charges before paying.",
+  "The surgeon and anesthesia bills match their estimates exactly, and the anesthesia time matches the medical record. No definite billing errors are apparent. Since you are uninsured, you may also want to ask the hospital about financial assistance or a self-pay discount before paying."
+ ],
+ "case_id": "FB4-066"
+}

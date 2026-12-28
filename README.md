@@ -21,7 +21,7 @@ The long-term goal is a truly 100% offline, open-source consumer bill auditor an
 | v1 | `dataset/` | 50 synthetic UB-04 and CMS-1500 style bills, including phone-photo versions |
 | v2 Hard Mode | `dataset_v2/` | 40 multi-document cases (bill, EOB, doctor bill, estimate, consent) with 66 traps and 10 clean controls |
 | v3 Harness-Breaker | `dataset_v3/` | 30 cases built to break the CMS lookup harness, with 31 traps, 39 hard negatives and 8 clean controls |
-| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. Three frontier models have been run on the first version of the public cases. See [`docs/v4_dataset.md`](docs/v4_dataset.md) and [`docs/v4_1_changes.md`](docs/v4_1_changes.md) |
+| v4 | `dataset_v4/` | 100 public cases with 0 to 5 billing problems, graded on cited evidence. 50 more cases are held out. Three frontier models have v4.1 scores. See [`docs/v4_dataset.md`](docs/v4_dataset.md) and [`docs/v4_1_changes.md`](docs/v4_1_changes.md) |
 | Dispute Coach | `dataset_dispute/` | 20 two-turn scenarios where the model writes a dispute email, then answers a hospital denial |
 | CMS harness | `medbill_bench/v3/` | Deterministic lookups and checks for rates, NCCI, MUE, EOB math, payments and the No Surprises Act |
 | Landing page | `site/` | Static 3D interactive page with the leaderboards |
@@ -68,17 +68,21 @@ The v3 audit found 25 failure modes in the first harness, including 3,896 hospit
 
 Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md), the audit is in [`docs/v3_harness_breakage_audit.md`](docs/v3_harness_breakage_audit.md), and the fix report is in [`docs/v3_harness_fix_report.md`](docs/v3_harness_fix_report.md).
 
-### v4 (100 public cases)
+### v4.1 (100 public cases)
 
-Three frontier models answered the first version of the 100 public cases from memory, with no tools. A twin pair counts once, so the score is out of 80. **These scores use the first papers, key and scoring.** Version 4.1 fixes 16 cases and changes how answers are scored, see [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
+Three frontier models answered the 100 public cases from memory, with no tools. This is the no tools track, so problems that need a Medicare price lookup are not scored. A twin pair counts once and four cases with only lookup problems are left out, so the headline is out of 79. Each model answered the 16 cases changed in version 4.1 again, and its other 84 answers are its original answers graded with the v4.1 key. See [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
 
-| Model | Score (of 80) | Problems caught (of 140) | False alarms on clean cases |
-|---|---|---|---|
-| Claude Opus 5.6 | 53 (66.2%) | 115 | 5 |
-| GPT-6.3 Astra | 46 (57.5%) | 106 | 7 |
-| Gemini 4 Argon | 45 (56.2%) | 103 | 8 |
+| Model | Cases fully right (of 79) | Problems found (of 125) | Right total owed (of 99) | False alarms | F1 | Certain dollars saved (of $59,269.35) |
+|---|---|---|---|---|---|---|
+| Claude Opus 5.6 | 72 (91.1%) | 121 | 95 | 1 | 0.980 | $58,450.50 (98.6%) |
+| GPT-6.3 Astra | 67 (84.8%) | 120 | 93 | 8 | 0.949 | $55,559.98 (93.7%) |
+| Gemini 4 Argon | 59 (74.7%) | 112 | 84 | 12 | 0.900 | $52,954.10 (89.3%) |
 
-Full tables are in [`results/v4/v4_leaderboard.md`](results/v4/v4_leaderboard.md).
+F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. Full tables, money saved and run settings are in [`results/v4_1/v4_1_leaderboard.md`](results/v4_1/v4_1_leaderboard.md).
+
+### v4 (first version, kept for the record)
+
+The first published v4 scores used the first papers, key and scoring. They were 53, 46 and 45 of 80 for Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon. Full tables are in [`results/v4/v4_leaderboard.md`](results/v4/v4_leaderboard.md).
 
 ### Dispute Coach and hospital pushback
 

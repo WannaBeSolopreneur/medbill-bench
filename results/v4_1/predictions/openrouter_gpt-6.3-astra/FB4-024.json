@@ -1,0 +1,79 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is charging you $2,442.00 more than your protected in-network share. Federal surprise-billing rules required the notice at least 72 hours before your scheduled surgery. You received it only 67 hours and 15 minutes beforehand. Signing the late form did not waive your protections. The surgeon can charge you no more than the $197.25 in-network share shown by your insurer.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 2442.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Call the surgeon's billing office at 555-0148 and dispute the balance in writing. Explain that the notice missed the federal 72-hour deadline and request a corrected bill for no more than $197.25. Ask them to pause collections while correcting the bill. If they refuse, contact your insurer and the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The surgeon separately charged $765.00 for straightening a small toe using modifier 59, which indicates a distinct procedure. However, the operation record identifies both procedures as being performed on the same left big toe during the same session. The record does not support billing the second procedure separately under the stated CMS coding rules. This charge overlaps with the excessive surgeon balance above, so it must not be subtracted twice.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group's medical coding department",
+   "next_step": "Request a coding review of procedure 28285-59 against the operation record. Ask the surgeon to remove the unsupported separate charge, submit a corrected claim to your insurer and send you an updated statement."
+  }
+ ],
+ "patient_should_owe": 1636.5,
+ "questions": [
+  "Will the insurer reduce your $197.25 surgeon share further after the coding correction? The explanation of benefits combines both procedures, so the exact effect of reprocessing cannot be determined from these papers. The current supported total is $1,439.25 for the hospital plus $197.25 for the surgeon."
+ ],
+ "case_id": "FB4-024"
+}

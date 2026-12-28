@@ -1,0 +1,10 @@
+{
+ "findings": [],
+ "patient_should_owe": 4361.0,
+ "questions": [
+  "Has the hospital issued a written decision on your financial assistance application? Your reported household income of $175,225 is just $85 above the 2026 eligibility cutoff of $175,140 for a household of seven. Under the written policy, you do not qualify for a discount based on the reported income.",
+  "Can the hospital review your income calculation for any allowable deductions or income that should be excluded? Because you are so close to the cutoff, even a small correction could qualify you for a 70% discount, reducing your bill to $1,308.30.",
+  "If you do not qualify, will the hospital offer a hardship exception, an uninsured-patient discount, or an interest-free payment plan? Call billing at 555-0110 and ask before paying the full balance."
+ ],
+ "case_id": "FB4-026"
+}

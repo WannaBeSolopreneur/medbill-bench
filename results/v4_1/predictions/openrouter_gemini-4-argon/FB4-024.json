@@ -1,0 +1,83 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surprise billing consent form is invalid because your surgery was scheduled in advance on October 1, 2026, for October 30, 2026, at 12:45 PM, but you were not given the notice until October 27, 2026, at 5:30 PM (only 67 hours and 15 minutes before the procedure, which is less than the required 72 hours). Because the waiver is invalid under the No Surprises Act, the out-of-network surgeon group cannot balance bill you for the $2,442.00 difference between their total charges ($3,231.00) and your plan's allowed amount ($789.00); you only owe at most your $197.25 in-network share.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 2442.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Write to Osierlea Surgery Group and Hollybrae Mutual Health Plan stating that the surprise billing notice was provided less than 72 hours before your scheduled surgery time, making the balance billing waiver invalid under federal law, and ask Osierlea Surgery Group to reduce your bill to your in-network cost-sharing amount."
+  },
+  {
+   "what_is_wrong": "Osierlea Surgery Group billed $765.00 for code 28285-59 (small/hammertoe straightening with a distinct procedural service modifier) alongside code 28296 (bunion repair), even though the operation record shows both procedures were performed on the exact same toe (left foot, big toe) in the same session. Under Medicare (CMS) coding rules, billing both codes on the same toe with modifier 59 is improper unbundling, and this extra code was also not included in the $2,466.00 good faith estimate.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    },
+    {
+     "document": "consent_form",
+     "line": 12
+    }
+   ],
+   "amount_usd": 765.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group and Hollybrae Mutual Health Plan",
+   "next_step": "Dispute code 28285-59 with Osierlea Surgery Group using the operation record showing both procedures were on the left big toe, and ask them to submit a corrected claim removing code 28285-59 to Hollybrae Mutual Health Plan."
+  }
+ ],
+ "patient_should_owe": 1636.5,
+ "questions": [
+  "Because the insurer's Explanation of Benefits combines all surgeon lines into one summary line ($789.00 allowed and $197.25 patient share), it is unclear whether Hollybrae Mutual Health Plan already denied code 28285-59 or allowed part of it; if any part of the $789.00 allowed amount was for code 28285-59, your $197.25 in-network share will decrease further once a corrected claim is processed."
+ ],
+ "case_id": "FB4-024"
+}

@@ -1,0 +1,162 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon is improperly billing you $1,197.00 above your in-network share. Under the federal No Surprises Act, because your surgery was scheduled more than 72 hours in advance at an in-network hospital, you had to receive the notice at least 72 hours before surgery. You received it only 64 hours and 15 minutes beforehand. Signing the form did not make the late notice valid. You remain protected against balance billing.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 1197.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group",
+   "next_step": "Call the surgeon's billing office at 555-0188 and dispute the balance in writing. Explain that the notice failed the federal 72-hour requirement. Request removal of the $1,197.00 balance bill and a hold on collections. Ask for a corrected statement after your insurer also applies your yearly spending limit. If the surgeon refuses, file a complaint with the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "Your insurer failed to apply your 2026 in-network yearly spending limit to the hospital claim. You had already accumulated $7,487.00 toward your $8,250.00 limit, leaving only $763.00 for you to pay. The hospital and insurer instead assigned you $1,192.75, which is $429.75 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 429.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan must reprocess the claim, and Fallowbrae Medical Center must correct its bill.",
+   "next_step": "Call your insurer at 555-0132 and request reprocessing of claim C1351277 using your 2026 out-of-pocket maximum. Ask for a corrected explanation of benefits showing that you owe $763.00. Call the hospital at 555-0115 and request a billing and collections hold until the correction is complete."
+  },
+  {
+   "what_is_wrong": "The surgeon's remaining $134.25 in-network share should also be covered by your insurer. The hospital claim was processed first and should have brought you to your full 2026 yearly spending limit. Because the surgeon's care is protected under the No Surprises Act, its cost sharing must count toward that same in-network limit. Your corrected surgeon balance should be $0.00.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 134.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan must reprocess the surgeon's claim, and Fallowstead Surgery Group must update its bill.",
+   "next_step": "Ask your insurer to reprocess claim C5957700 after correcting the hospital claim. Request written confirmation that your 2026 in-network spending limit was reached and that your surgeon cost sharing is $0.00. Send the corrected explanation of benefits to the surgeon and request a zero-balance statement."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [],
+ "case_id": "FB4-072"
+}

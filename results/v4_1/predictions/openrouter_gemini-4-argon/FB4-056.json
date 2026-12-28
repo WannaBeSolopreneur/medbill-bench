@@ -1,0 +1,93 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Thornfell Surgery Group is balance billing you $1,202.00 above your $64.60 in-network share for an out-of-network surgeon at an in-network hospital. Although you signed a surprise billing consent form, your appointment was scheduled on September 24, 2026 (more than 72 hours in advance), so federal law required the provider to give you the notice at least 72 hours before your October 23, 2026 at 11:15 AM surgery. Because you only received the notice on October 21, 2026 at 8:30 AM (about 51 hours before surgery), the waiver is invalid and you only owe your $64.60 in-network cost-sharing amount.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 1202.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thornfell Surgery Group",
+   "next_step": "Contact Thornfell Surgery Group billing and state that the surprise billing notice was given less than 72 hours before a pre-scheduled surgery, making the consent invalid under the No Surprises Act. Request that your balance be reduced to your $64.60 in-network share."
+  },
+  {
+   "what_is_wrong": "Ravenwold Anesthesia Partners billed 6.5 time units for anesthesia, but your anesthesia record shows anesthesia lasted 58 minutes (from 11:15 AM to 12:13 PM). Under Medicare (CMS) 15-minute time unit rules, 58 minutes equals 3.9 time units (58 divided by 15, rounded to one decimal place), not 6.5. With 3 base units plus 3.9 time units (6.9 total units) at $88.00 per unit, the allowed amount should be $607.20 and your 10% coinsurance share should be $60.72 instead of $83.60, saving you $22.88.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 22.88,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenwold Anesthesia Partners and Mallowshaw Shared Health Plan",
+   "next_step": "Ask Ravenwold Anesthesia Partners to correct the anesthesia time units from 6.5 to 3.9 based on the 58-minute duration in the anesthesia record and resubmit the claim to Mallowshaw Shared Health Plan so your balance is lowered to $60.72."
+  }
+ ],
+ "patient_should_owe": 744.52,
+ "questions": [],
+ "case_id": "FB4-056"
+}

@@ -1,0 +1,134 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surprise billing consent form for the out-of-network surgeon is invalid because the notice was given less than 72 hours before the surgery. When an appointment is scheduled at least 72 hours in advance (here, on October 17 for a November 2 surgery at 7:00 AM), federal law requires the notice to be provided at least 72 hours before the service (by October 30 at 7:00 AM), but you did not receive it until October 30 at 5:15 PM. Because the waiver is invalid, Mossbrae Surgery Group cannot balance bill you for the $2,577.00 difference between their full charge ($4,367.00) and the allowed amount ($1,790.00).",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 2577.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossbrae Surgery Group",
+   "next_step": "Tell Mossbrae Surgery Group and Bramgarth Mutual Health Plan that the consent form is invalid under the No Surprises Act because notice was given fewer than 72 hours before your scheduled surgery, and demand that the $2,577.00 balance bill be removed."
+  },
+  {
+   "what_is_wrong": "Your insurer continued to charge you coinsurance after you reached your $7,500.00 yearly in-network out-of-pocket limit. Before the hospital claim was processed on November 22, 2026, you had already accumulated $6,869.00 toward your $7,500.00 limit, leaving only $631.00 before your costs were capped for the year. You should only owe $631.00 on the hospital bill (reducing it by $284.20), $0.00 for the $179.00 in-network cost-sharing on the subsequent surgeon claim, and $0.00 for the $90.09 coinsurance on the subsequent anesthesia claim, for a total of $553.29 in excess cost-sharing.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 553.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramgarth Mutual Health Plan, Fernshaw Medical Center, Mossbrae Surgery Group, and Yarrowcombe Anesthesia Partners",
+   "next_step": "Contact Bramgarth Mutual Health Plan to reprocess the hospital, surgeon, and anesthesia claims so that your out-of-pocket costs are capped at your $7,500.00 annual maximum ($631.00 on the hospital claim and $0.00 on the surgeon and anesthesia claims), and ask the providers to update your statements once reprocessed."
+  },
+  {
+   "what_is_wrong": "Yarrowcombe Anesthesia Partners billed 9.3 time units instead of 6.2 time units for 93 minutes of anesthesia (7:00 AM to 8:33 AM). Under Medicare (CMS) coding rules, one anesthesia time unit equals 15 minutes (93 / 15 = 6.2 time units). Combined with 5 base units at $63.00 per unit, the allowed amount should be $705.60 (11.2 units) rather than $900.90 (14.3 units), which inflated the calculated 10% coinsurance by $19.53 (from $70.56 to $90.09).",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcombe Anesthesia Partners and Bramgarth Mutual Health Plan",
+   "next_step": "Ask Yarrowcombe Anesthesia Partners to correct the anesthesia time units from 9.3 to 6.2 (11.2 total units) and resubmit the corrected claim to Bramgarth Mutual Health Plan."
+  }
+ ],
+ "patient_should_owe": 631.0,
+ "questions": [],
+ "case_id": "FB4-032"
+}

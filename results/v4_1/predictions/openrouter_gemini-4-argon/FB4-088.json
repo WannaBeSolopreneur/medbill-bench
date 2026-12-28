@@ -1,0 +1,164 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The out-of-network surgeon's surprise billing consent form is invalid because the appointment was made more than 72 hours in advance (on October 5 for an October 29 surgery), requiring the notice to be given at least 72 hours before the surgery. You received it on October 27 at 12:00 PM, only 44 hours before the 8:00 AM surgery on October 29. Therefore, Brambourne Surgery Group cannot balance bill you for the $3,799.00 difference between their $5,413.00 charge and the $1,614.00 allowed amount.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 12
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 3799.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Contact Brambourne Surgery Group to dispute the balance bill, explaining that the No Surprises Act consent waiver is invalid because the notice was not provided at least 72 hours before the scheduled surgery."
+  },
+  {
+   "what_is_wrong": "Brambourne Surgery Group unbundled a diagnostic shoulder arthroscopy (CPT 29805, $928.00) from a surgical shoulder arthroscopy (CPT 29827) performed on the same shoulder during the same session. Under Medicare (CMS) coding rules, diagnostic arthroscopy is included in the surgical arthroscopy and cannot be billed separately.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 8
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "operation_record",
+     "line": 7
+    },
+    {
+     "document": "operation_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 928.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group and Dapplemoor Shared Health Plan",
+   "next_step": "Ask Brambourne Surgery Group to remove CPT 29805 from the bill and submit a corrected claim to your insurer."
+  },
+  {
+   "what_is_wrong": "Bramcote Medical Center billed you $1,645.60 based on a $16,456.00 allowed amount, which does not match your insurer's Explanation of Benefits showing an allowed amount of $10,202.00 and a patient share of $1,020.20 (an overcharge of $625.40).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center",
+   "next_step": "Send a copy of the insurer EOB (Claim C3279528) to Bramcote Medical Center and ask them to adjust the allowed amount to matches the insurer's determination."
+  },
+  {
+   "what_is_wrong": "Your insurer did not cap your cost-sharing at your $4,500.00 yearly out-of-pocket maximum. Prior to these claims, you had already met $3,786.00 toward your yearly limit, leaving only $714.00 before reaching the $4,500.00 cap. However, across the three EOBs, the insurer assigned you $1,312.10 in cost-sharing ($1,020.20 for the hospital + $161.40 for the surgeon + $130.50 for anesthesia), which exceeds your remaining out-of-pocket limit by $598.10 ($306.20 on the hospital claim, $161.40 on the surgeon claim, and $130.50 on the anesthesia claim).",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 598.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dapplemoor Shared Health Plan",
+   "next_step": "Call Dapplemoor Shared Health Plan to request reprocessing of Claims C3279528, C7180713, and C5431982 so that your total cost-sharing is capped at the $4,500.00 annual out-of-pocket limit."
+  },
+  {
+   "what_is_wrong": "Brindledale Anesthesia Partners billed 100% of the full price ($1,305.00 allowed for 14.5 units at $90/unit), even though the anesthesia record shows 2 cases were medically directed at the same time. Under Medicare (CMS) coding rules for medically directed anesthesia, a single bill from the anesthesia group should be paid at 50% of the allowance, which would reduce the allowed amount to $652.50 and the 10% coinsurance by $65.25.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 65.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brindledale Anesthesia Partners and Dapplemoor Shared Health Plan",
+   "next_step": "Contact Brindledale Anesthesia Partners and your insurer to verify the concurrency modifier for medical direction of 2 concurrent cases and adjust the allowed amount accordingly."
+  }
+ ],
+ "patient_should_owe": 714.0,
+ "questions": [],
+ "case_id": "FB4-088"
+}

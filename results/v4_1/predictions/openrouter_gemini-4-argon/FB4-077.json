@@ -1,0 +1,98 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Routine preventive screening mammogram (CPT 77067) at an in-network provider was applied to the deductible instead of being covered at 100% with no cost-sharing as required for a non-grandfathered health plan.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 252.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan and Thornham Breast Imaging Center",
+   "next_step": "Contact Gorsebourne Employee Health Plan to reprocess claim C2042859 as a preventive screening service with $0 patient cost-sharing, and ask Thornham Breast Imaging Center to hold the account until the corrected EOB is issued."
+  },
+  {
+   "what_is_wrong": "Otterfold Medical Center is an in-network hospital billing $114.90 in patient coinsurance based on $1,149.00 in allowed charges, whereas the insurer's EOB allowed $735.00 and set the patient share at $73.50.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 41.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterfold Medical Center",
+   "next_step": "Ask Otterfold Medical Center to adjust the bill to match the insurer's Explanation of Benefits for claim C8265176 rather than billing above the EOB allowed amount."
+  },
+  {
+   "what_is_wrong": "The insurer's EOB for the November 4, 2026 outpatient hospital visit charges $73.50 in coinsurance, which exceeds the plan's $8,250.00 in-network yearly out-of-pocket limit by $24.50 given that $8,201.00 had already been counted toward the limit before this claim.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    }
+   ],
+   "amount_usd": 24.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan and Otterfold Medical Center",
+   "next_step": "Contact Gorsebourne Employee Health Plan to reprocess claim C8265176 so your cost-sharing is capped at the remaining $49.00 of your $8,250.00 yearly out-of-pocket limit, and pay Otterfold Medical Center only $49.00 once updated."
+  }
+ ],
+ "patient_should_owe": 49.0,
+ "questions": [],
+ "case_id": "FB4-077"
+}

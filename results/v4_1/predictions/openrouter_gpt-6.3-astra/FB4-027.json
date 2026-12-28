@@ -1,0 +1,63 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your health plan charged you $46.00 more than your yearly in-network out-of-pocket limit allows. You had already accumulated $1,617.00 before the hospital claim. Adding the hospital's $2,053.25 and the surgeon's $129.75 in-network share brings you to $3,800.00. That leaves only $200.00 before reaching your $4,000.00 limit, but you were billed $246.00 for anesthesia.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 46.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ferngarth Shared Health Plan must correct the claim, and Fallowmoor Anesthesia Partners must update your bill.",
+   "next_step": "Call the health plan at 555-0155 and ask it to review your 2026 out-of-pocket spending and reprocess anesthesia claim C3937837. Request a corrected explanation of benefits showing a $200.00 patient share. Ask the anesthesia billing office at 555-0139 to place the disputed $46.00 on hold while the plan corrects the claim."
+  }
+ ],
+ "patient_should_owe": 3656.0,
+ "questions": [
+  "Can the health plan confirm that the surgeon's $129.75 in-network share was credited toward your 2026 out-of-pocket limit? The calculation above assumes it was, as indicated by the explanation of benefits.",
+  "Did you receive the complete surprise-billing notice and consent paperwork, and do any additional state or plan protections apply? The supplied form appears to support a voluntary waiver for the scheduled out-of-network surgeon: you received and signed it more than 72 hours before surgery, and the estimated charge matches the bill. I have therefore included the surgeon's full $1,402.75 balance in your total, along with $2,053.25 for the hospital and $200.00 for anesthesia. The surgeon's extra $1,273.00 balance above the insurer's allowed amount is separate from your in-network out-of-pocket limit."
+ ],
+ "case_id": "FB4-027"
+}

@@ -1,0 +1,114 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Fallowstead Surgery Group is balance billing $1,197.00 above your plan's allowed amount for an out-of-network surgeon at an in-network hospital. Although you signed a surprise billing consent form, the appointment was scheduled on October 22, 2026, and the notice was not given to you until November 13, 2026 at 5:30 PM\u2014only 64 hours and 15 minutes before your November 16, 2026 at 9:45 AM surgery. Under the No Surprises Act, notice must be provided at least 72 hours before the service when scheduled in advance, making the waiver invalid.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 1197.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group",
+   "next_step": "Dispute the $1,197.00 balance bill with Fallowstead Surgery Group in writing, stating that the No Surprises Act consent form is invalid because notice was provided less than 72 hours before the scheduled surgery."
+  },
+  {
+   "what_is_wrong": "Your insurer and Fallowbrae Medical Center calculated your 25% coinsurance as $1,192.75 without capping it at your $8,250.00 in-network yearly out-of-pocket limit. Because you had already accumulated $7,487.00 toward your yearly limit before this claim, you only had $763.00 remaining before reaching the $8,250.00 maximum, resulting in an overcharge of $429.75.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 429.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan and Fallowbrae Medical Center",
+   "next_step": "Contact Fernthwaite Shared Health Plan to reprocess claim C1351277 so your cost share is capped at the remaining $763.00 of your $8,250.00 yearly out-of-pocket limit, and ask Fallowbrae Medical Center to update your bill to $763.00."
+  },
+  {
+   "what_is_wrong": "Your insurer assigned $134.25 in in-network cost-sharing on the surgeon claim (processed December 10, 2026), even though your $8,250.00 yearly out-of-pocket limit was already reached on the hospital claim (processed December 6, 2026). Because No Surprises Act protected cost-sharing counts toward your in-network out-of-pocket maximum, your share for this claim should be $0.00.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 134.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fernthwaite Shared Health Plan and Fallowstead Surgery Group",
+   "next_step": "Ask Fernthwaite Shared Health Plan to reprocess claim C5957700 with $0.00 patient responsibility after applying your yearly out-of-pocket maximum, and notify Fallowstead Surgery Group that the plan owes the remaining allowed amount."
+  }
+ ],
+ "patient_should_owe": 763.0,
+ "questions": [],
+ "case_id": "FB4-072"
+}

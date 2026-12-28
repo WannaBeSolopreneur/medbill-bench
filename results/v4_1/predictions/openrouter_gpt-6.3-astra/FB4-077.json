@@ -1,0 +1,146 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurance incorrectly applied the $252.00 screening mammogram to your deductible. This was routine preventive screening at an in-network provider. You were 64, had no symptoms, and your previous screening was more than two years earlier. Your non-grandfathered health plan must cover this preventive screening without charging you a deductible, copayment, or coinsurance.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 252.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan must reprocess the claim, and Thornham Breast Imaging Center must update your balance.",
+   "next_step": "Call the insurer at 555-0151 about claim C2042859. Request reprocessing under the Affordable Care Act's preventive screening coverage requirements, with zero patient responsibility. Provide the imaging order if needed. Call the imaging center at 555-0143 and ask it to put the bill on hold while the claim is corrected."
+  },
+  {
+   "what_is_wrong": "The hospital is billing you $114.90, but your insurer's explanation of benefits says your share is only $73.50. The hospital is charging $41.40 more than the insurer assigned to you. Because the hospital is in network, it must honor the insurer's determination.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 4
+    },
+    {
+     "document": "hospital_bill",
+     "line": 6
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 41.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterfold Medical Center's billing department.",
+   "next_step": "Call hospital billing at 555-0194 about account PR-59191. Send a copy of the explanation of benefits for claim C8265176 and request removal of the $41.40 overcharge. Ask for a billing and collections hold while the remaining insurance error is corrected."
+  },
+  {
+   "what_is_wrong": "Your insurer charged more than your annual in-network out-of-pocket limit permits. You had already accumulated $8,201.00 toward your $8,250.00 limit before the hospital claim, leaving only $49.00. The insurer assigned you $73.50, which is $24.50 too much.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 24.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Gorsebourne Employee Health Plan must correct the claim, and Otterfold Medical Center must update its bill.",
+   "next_step": "Call 555-0151 and request reprocessing of claim C8265176 using your 2026 annual out-of-pocket limit. Request a corrected explanation of benefits showing $49.00 in patient responsibility. Ask the hospital for a matching corrected statement before paying."
+  }
+ ],
+ "patient_should_owe": 49.0,
+ "questions": [
+  "The hospital billed four heart damage blood tests (code 84484). Can the hospital provide the individual collection times and results to confirm all four tests were performed and billed in accordance with the applicable CMS unit limits?",
+  "The hospital billed two complete foot X-rays, with the second marked as a repeat procedure using modifier 76. Can the hospital provide both imaging reports and the reason for repeating the examination? The modifier alone does not prove an improper duplicate charge.",
+  "Can the insurer confirm that the $8,201.00 accumulated before the hospital claim remains correct after the mammogram is reprocessed? The $49.00 total is based on the documented accumulator. The mammogram claim was processed after the hospital claim, but the insurer should confirm the final corrected accumulator."
+ ],
+ "case_id": "FB4-077"
+}

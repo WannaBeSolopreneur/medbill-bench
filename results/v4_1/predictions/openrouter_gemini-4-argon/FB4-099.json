@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill charges for 11.0 time units, but the anesthesia record shows anesthesia lasted 124 minutes (from 12:00 PM to 2:04 PM). Under Medicare (CMS) coding rules listed on the bill, 124 minutes divided by 15 minutes per unit equals 8.3 time units (rounded to one decimal place). With 3 base units and 8.3 time units (11.3 total units) at $82.00 per unit, the anesthesia charge should be $926.60 instead of $1,148.00, an overcharge of $221.40.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners",
+   "next_step": "Contact Embergate Anesthesia Partners billing at 555-0106, provide the anesthesia start and stop times from your anesthesia record (12:00 PM to 2:04 PM, or 124 minutes), and ask them to correct the billed time units from 11.0 to 8.3 and reduce the bill by $221.40 to $926.60."
+  }
+ ],
+ "patient_should_owe": 10809.6,
+ "questions": [],
+ "case_id": "FB4-099"
+}

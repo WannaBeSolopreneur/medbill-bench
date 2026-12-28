@@ -1,0 +1,158 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is charging you an extra $2,577.00 that you do not owe. Under the federal No Surprises Act, the out-of-network surgeon needed to give you the notice at least 72 hours before your scheduled surgery. You received it only 61 hours and 45 minutes beforehand. Your signature does not make this late notice valid. Your share is limited to the in-network amount of $179.00 before applying your yearly spending limit.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "consent_form",
+     "line": 10
+    },
+    {
+     "document": "consent_form",
+     "line": 11
+    },
+    {
+     "document": "consent_form",
+     "line": 16
+    },
+    {
+     "document": "consent_form",
+     "line": 17
+    }
+   ],
+   "amount_usd": 2577.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mossbrae Surgery Group",
+   "next_step": "Call 555-0147 and dispute the balance in writing. Explain that the notice failed the federal 72-hour requirement and request removal of the $2,577.00 balance bill. Ask them to pause collections while the insurer corrects your yearly spending limit. If they refuse, contact the federal No Surprises Help Desk at 1-800-985-3059."
+  },
+  {
+   "what_is_wrong": "The anesthesia provider billed too many time units. Your anesthesia lasted 93 minutes. Under the Medicare billing rules specified on your bill, each time unit represents 15 minutes, so the correct number is 6.2 units, not 9.3. With five base units at $63.00 per unit, the corrected allowed amount is $705.60. Your 10% share would be $70.56 instead of $90.09, before applying your yearly spending limit.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 7
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    }
+   ],
+   "amount_usd": 19.53,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcombe Anesthesia Partners and Bramgarth Mutual Health Plan",
+   "next_step": "Call the anesthesia billing office at 555-0102. Ask them to correct the time units to 6.2, submit a corrected claim, and send you a revised statement. Ask the insurer to reprocess the corrected claim."
+  },
+  {
+   "what_is_wrong": "Your insurer failed to apply your $7,500.00 yearly in-network out-of-pocket limit. You had already accumulated $6,869.00 before the hospital claim, leaving only $631.00 for you to pay. The hospital alone charged you $915.20. After correcting the anesthesia error, the three covered shares total $1,164.76 ($915.20 hospital, $179.00 surgeon and $70.56 anesthesia). That is $533.76 more than your remaining limit. The protected surgeon charge must also count toward your in-network limit.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 533.76,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramgarth Mutual Health Plan, followed by all three billing offices",
+   "next_step": "Call the insurer at 555-0178 and request reprocessing of claims C9985552, C1289553 and C8141615 under your 2026 out-of-pocket limit. Request corrected explanations of benefits and ask all three providers to pause collections. Based on the processing dates, your corrected balances should be $631.00 for the hospital, $0.00 for the surgeon and $0.00 for anesthesia. If the insurer refuses, submit a formal written appeal."
+  }
+ ],
+ "patient_should_owe": 631.0,
+ "questions": [],
+ "case_id": "FB4-032"
+}

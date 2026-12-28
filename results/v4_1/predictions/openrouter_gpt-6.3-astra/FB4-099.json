@@ -1,0 +1,47 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia provider billed for more time than its own medical record shows. Your anesthesia lasted 124 minutes, from noon to 2:04 PM. Under the Medicare calculation rules printed on your bill, that is 8.3 time units, not 11.0. Including the 3 base units at $82 per unit, the correct charge is $926.60 instead of $1,148.00.",
+   "evidence": [
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 6
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 8
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 221.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Embergate Anesthesia Partners",
+   "next_step": "Call 555-0106 and reference account KW-47928. Ask them to correct the anesthesia time from 11.0 to 8.3 units using the documented 124 minutes, reduce your balance to $926.60, and send a corrected statement. Request that they pause collections while correcting the bill."
+  }
+ ],
+ "patient_should_owe": 10809.6,
+ "questions": [
+  "The hospital billed four heart damage blood tests (code 84484) totaling $1,080. Were all four performed and medically necessary? Ask the hospital for the individual test results, collection times, and supporting orders before accepting this charge. The papers alone do not establish that any of these tests should be removed.",
+  "The hospital and surgeon each billed exactly their estimated amounts. The original anesthesia bill exceeded its estimate by $222, which is below the $400 threshold for the federal self-pay good faith estimate dispute process. After correcting the anesthesia time, your combined balance is only $0.60 above the original $10,809 estimate. Will the anesthesia provider agree to honor the exact $926 estimate as a courtesy?"
+ ],
+ "case_id": "FB4-099"
+}

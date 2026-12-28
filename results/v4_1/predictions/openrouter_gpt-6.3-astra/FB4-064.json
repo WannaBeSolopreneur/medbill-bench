@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital approved a 40% discount, but its own financial assistance policy entitles you to a 75% discount. Your accepted household income of $75,910 for three people is between 250% and 300% of the 2026 federal poverty guideline. On the current bill, that means an additional $1,289.75 discount.",
+   "evidence": [
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_application",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 1289.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center's financial assistance department",
+   "next_step": "Call 555-0170 and request a written reconsideration of your discount. Refer to the 75% income bracket in the hospital's policy and the household information it already accepted. Ask for a corrected statement and a hold on collection activity while the bill is reviewed."
+  },
+  {
+   "what_is_wrong": "The hospital separately billed $696 for closing a cut using modifier 59, which indicates a distinct procedure. The visit record shows that the wound closure and leg splint were performed on the same right lower leg during the same session. The record does not establish the separate circumstances needed to justify overriding the Medicare bundling rule. After your correct 75% discount, this charge costs you $174.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 174.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pewterwold Medical Center's billing and medical coding department",
+   "next_step": "Request a coding review of codes 29515 and 12001-59 under Medicare's procedure bundling rules. Ask the hospital to provide documentation supporting the separate charge or remove it and recalculate your financial assistance."
+  }
+ ],
+ "patient_should_owe": 747.25,
+ "questions": [
+  "Can the hospital provide additional clinical documentation establishing that the wound closure was a distinct procedure eligible for separate billing? If it can, your balance after the correct financial assistance discount would be $921.25 rather than $747.25.",
+  "Were all four heart damage blood tests performed and medically necessary? The supplied visit record does not include laboratory results or collection times to verify them."
+ ],
+ "case_id": "FB4-064"
+}

@@ -1,0 +1,162 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your insurer incorrectly applied your $301 screening mammogram to your deductible. You were 51, the screening was routine, you had no symptoms, and your previous screening was more than two years earlier. Federal preventive-care rules require your non-grandfathered health plan to cover this eligible in-network screening without charging you.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 5
+    },
+    {
+     "document": "imaging_bill",
+     "line": 9
+    },
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "imaging_order",
+     "line": 7
+    },
+    {
+     "document": "imaging_order",
+     "line": 8
+    },
+    {
+     "document": "imaging_order",
+     "line": 9
+    },
+    {
+     "document": "imaging_order",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 5
+    },
+    {
+     "document": "plan_summary",
+     "line": 8
+    }
+   ],
+   "amount_usd": 301.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must reprocess the claim, and Lindenbeck Breast Imaging Center must correct your balance.",
+   "next_step": "Call the insurer at 555-0186 about claim C7177482. Request that it be reprocessed as an in-network preventive mammogram under the Affordable Care Act, with no deductible or coinsurance. Provide the screening order if needed. Ask the imaging center at 555-0137 to put your bill on hold while this is corrected. File a written appeal if the insurer refuses."
+  },
+  {
+   "what_is_wrong": "You were charged twice for the doctor's reading of the same head CT. Both the hospital and the radiology group billed code 70450-26 for November 5. The signed report identifies the radiology group as the reader. The hospital's separate charge for performing the CT is legitimate, but its additional charge for the same doctor's reading is a duplicate.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "doctor_bill",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    },
+    {
+     "document": "reading_report",
+     "line": 5
+    },
+    {
+     "document": "reading_report",
+     "line": 6
+    },
+    {
+     "document": "reading_report",
+     "line": 8
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "reading_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 9.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital must remove the duplicate reading charge, and Emberholt Shared Health Plan must adjust the claim.",
+   "next_step": "Call hospital billing at 555-0182 about account NE-47565. Request removal of the duplicate 70450-26 charge and submission of a corrected claim. Give them the radiology bill and signed reading report. Ask the insurer to review both claims C3075502 and C9731436 together."
+  },
+  {
+   "what_is_wrong": "Your insurer charged you more than your $7,000 annual in-network out-of-pocket maximum. You had already accumulated $6,940 before the hospital claim, leaving only $60 for you to pay. Instead, the hospital and radiology bills together charge $136.40. That is $76.40 over your limit, including the $9.30 duplicate charge identified above. After removing that duplicate, the remaining overcharge from failing to apply the annual limit is $67.10.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 4
+    },
+    {
+     "document": "plan_summary",
+     "line": 11
+    },
+    {
+     "document": "plan_summary",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "reading_eob",
+     "line": 7
+    },
+    {
+     "document": "reading_eob",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "doctor_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 67.1,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan must enforce your annual out-of-pocket maximum. The hospital and radiology group must update their bills afterward.",
+   "next_step": "Call 555-0186 and request an audit of your 2026 out-of-pocket accumulation and reprocessing of both November claims. Explain that only $60 remained before the hospital claim. Request corrected explanations of benefits showing no more than $60 in combined patient responsibility. Ask both providers immediately to suspend collection activity while the claims are corrected, since the hospital's payment deadline has already passed. Obtain written confirmation and appeal any refusal."
+  }
+ ],
+ "patient_should_owe": 60.0,
+ "questions": [],
+ "case_id": "FB4-062"
+}

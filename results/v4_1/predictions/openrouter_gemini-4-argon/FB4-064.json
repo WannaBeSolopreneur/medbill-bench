@@ -1,0 +1,81 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill charges separately for closing a small cut with stitches (code 12001) on the same right lower leg and during the same session as putting on a short leg splint (code 29515). Under Medicare coding rules, simple wound repair is included in the splint application when done on the same body site at the same encounter, and modifier 59 cannot be used to unbundle procedures performed on the exact same anatomic site.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    },
+    {
+     "document": "visit_record",
+     "line": 8
+    }
+   ],
+   "amount_usd": 417.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center billing department",
+   "next_step": "Ask the hospital billing department to remove the $696.00 charge for code 12001-59 because it was performed on the same lower leg during the same session as code 29515."
+  },
+  {
+   "what_is_wrong": "The hospital gave only a 40% financial assistance discount instead of the 75% discount required by its policy. For a household of 3 in the 48 contiguous states in 2026, an income of $75,910.00 is below 300% of the federal poverty guideline, which qualifies for a 75% discount on gross charges. Additionally, as a tax-exempt nonprofit hospital under IRS Section 501(r), a patient approved for financial assistance cannot be charged more than the Amounts Generally Billed (AGB) percentage of 63% of gross charges (meaning at least a 37% discount, and here the policy grants a 75% discount).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "assistance_application",
+     "line": 6
+    },
+    {
+     "document": "assistance_application",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 1046.15,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterwold Medical Center financial assistance / billing department",
+   "next_step": "Contact the hospital to request that they update your financial assistance discount from 40% to 75% in accordance with their published financial assistance policy for a household of 3 earning between 250% and 300% of the federal poverty guideline."
+  }
+ ],
+ "patient_should_owe": 747.25,
+ "questions": [],
+ "case_id": "FB4-064"
+}

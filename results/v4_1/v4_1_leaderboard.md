@@ -1,41 +1,54 @@
-# FairBill Bench v4.1 leaderboard (local, not published)
+# FairBill Bench v4.1 leaderboard
 
 Version 4.1 fixes the answer key, the rules and the papers of 16 public cases. The original v4 results are kept unchanged in results/v4.
 
-## Full score, no tools track (the headline)
+## No tools track, all 100 public cases (the headline)
 
-Only Claude Opus 5.6 has a full v4.1 score. It answered the 16 changed cases again on December 27, 2026. Its other 84 answers are the original v4 answers, graded with the v4.1 key.
+Every model answered from memory, without tools. Problems that need a Medicare price lookup are not scored in this track. Each model answered the 16 changed cases again. Its other 84 answers are its original v4 answers, graded with the v4.1 key.
 
-| Model | Cases fully right | Problems found | Right total owed | False alarms, all cases | Certain dollars saved | Dollars lost to misses | Dollars wrongly challenged |
-|---|---|---|---|---|---|---|---|
-| Claude Opus 5.6 | 72 of 79 (91.1%) | 121 of 125 | 95 of 99 | 1 | $58,450.50 of $59,269.35 (98.6%) | $818.85 | $26.00 |
+| Model | Cases fully right | Problems found | Right total owed | False alarms | F1 | Certain dollars saved | Dollars lost to misses | Dollars wrongly challenged |
+|---|---|---|---|---|---|---|---|---|
+| Claude Opus 5.6 | 72 of 79 (91.1%) | 121 of 125 | 95 of 99 | 1 in 1 case | 0.980 | $58,450.50 of $59,269.35 (98.6%) | $818.85 | $26.00 |
+| GPT-6.3 Astra | 67 of 79 (84.8%) | 120 of 125 | 93 of 99 | 8 in 8 cases | 0.949 | $55,559.98 of $59,269.35 (93.7%) | $3,709.37 | $1,366.15 |
+| Gemini 4 Argon | 59 of 79 (74.7%) | 112 of 125 | 84 of 99 | 12 in 9 cases | 0.900 | $52,954.10 of $59,269.35 (89.3%) | $6,315.25 | $1,279.55 |
 
-## Partial scores: the 84 cases whose papers did not change
+## How the columns are counted
 
-GPT-6.3 Astra and Gemini 4 Argon were not run again, to save money. These rows grade their original answers on the 84 cases whose papers and prompt did not change. They are partial results and are not full scores. Claude Opus 5.6 is graded on the same 84 cases so the rows can be compared.
-
-| Model | Cases fully right | Problems found | Right total owed | False alarms | Certain dollars saved | Dollars lost to misses | Dollars wrongly challenged |
-|---|---|---|---|---|---|---|---|
-| Claude Opus 5.6 (partial) | 59 of 65 (90.8%) | 99 of 102 | 79 of 83 | 1 in 1 case | $43,022.23 of $43,308.23 (99.3%) | $286.00 | $26.00 |
-| GPT-6.3 Astra (partial) | 57 of 65 (87.7%) | 99 of 102 | 78 of 83 | 6 in 6 cases | $40,695.71 of $43,308.23 (94.0%) | $2,612.52 | $1,050.15 |
-| Gemini 4 Argon (partial) | 48 of 65 (73.8%) | 91 of 102 | 69 of 83 | 11 in 8 cases | $38,089.83 of $43,308.23 (88.0%) | $5,218.40 | $1,135.43 |
+1. A case is fully right when every scored problem is found with the right rule, amount and cited lines, the total owed is right, and no false alarm is raised. A twin pair counts once.
+2. A problem is found only with the right rule, the right amount and the right cited lines. A finding with the right lines and a wrong amount counts as a miss.
+3. False alarms are counted on every case, not only on clean ones. A finding that cites a missed problem's evidence counts as a miss, not as a false alarm.
+4. F1 is 2 x TP / (2 x TP + FP + FN). TP is the scored problems found. FP is the false alarms. FN is the scored problems that were not found.
 
 ## How money saved is counted
 
 1. Potential is the sum of the answer key's amounts in the fixed order, so no dollar is counted twice.
-2. Saved is what the rules engine removes when only the problems the model got right are corrected. A problem counts only with the right rule, amount and cited lines.
+2. Saved is what the rules engine removes when only the problems the model got right are corrected.
 3. Certain dollars are amounts that are not owed or must be refunded. They are the headline. Disputable dollars, such as prices far above Medicare, are reported apart.
 4. False alarms are not subtracted from dollars saved. The dollars a model challenged without reason are reported apart as dollars wrongly challenged.
 5. Dollars lost to misses are potential minus saved.
 6. In the no tools track, problems that need a Medicare price lookup are left out of both saved and potential.
 
-Disputable dollars, Claude Opus 5.6, all 100 cases: $3,156.00 saved against a potential of $2,870.00. Saved can be higher than potential here, because a disputable problem found on dollars that also carry a missed certain problem removes those dollars too.
+| Model | Disputable dollars saved | Disputable potential |
+|---|---|---|
+| Claude Opus 5.6 | $3,156.00 | $2,870.00 |
+| GPT-6.3 Astra | $3,156.00 | $2,870.00 |
+| Gemini 4 Argon | $1,920.00 | $2,870.00 |
+
+Disputable dollars saved can be higher than their potential, because a disputable problem found on dollars that also carry a missed certain problem removes those dollars too.
 
 ## Other views
 
-With tools track, for reference only. The models answered without tools, so this view also requires the Medicare price problems. Claude Opus 5.6: 64 of 80 cases fully right, 123 of 140 problems found.
+Original v4 metric with the v4.1 key, out of 80:
 
-Original v4 metric with the v4.1 key, Claude Opus 5.6: 64 of 80. The published v4 scores were 53, 46 and 45 of 80 for Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon.
+- Claude Opus 5.6: 64 of 80. Published v4 score: 53 of 80.
+- GPT-6.3 Astra: 58 of 80. Published v4 score: 46 of 80.
+- Gemini 4 Argon: 53 of 80. Published v4 score: 45 of 80.
+
+With tools track, for reference only. The models answered without tools, so this view also requires the Medicare price problems:
+
+- Claude Opus 5.6: 64 of 80 cases fully right, 123 of 140 problems found.
+- GPT-6.3 Astra: 58 of 80 cases fully right, 120 of 140 problems found.
+- Gemini 4 Argon: 50 of 80 cases fully right, 112 of 140 problems found.
 
 ## Run settings
 
@@ -43,9 +56,10 @@ Original v4 metric with the v4.1 key, Claude Opus 5.6: 64 of 80. The published v
 2. Temperature 0 was sent only to Gemini 4 Argon. The other two models used their defaults.
 3. Reasoning was left at each provider's default.
 4. The answer limit was 32,000 tokens.
-5. The original v4 runs were on December 27, 2026, from 9:04 PM to 9:42 PM CST. The Claude Opus 5.6 rerun of the 16 changed cases was on December 27, 2026, from 11:29 PM to 11:31 PM CST.
+5. The original v4 runs were on December 27, 2026, from 9:04 PM to 9:42 PM CST. The 16 changed cases were answered again on December 27, 2026, from 11:29 PM to 11:31 PM CST for Claude Opus 5.6, and on December 28, 2026, from 12:24 AM to 12:31 AM CST for GPT-6.3 Astra and Gemini 4 Argon.
 
-## Open questions before publishing
+## Known limits
 
 1. In FB4-076 all three models flagged a $26 doctor's reading line (71046-26) on the hospital's outpatient bill. The key scores it as a false alarm. Medicare usually has the doctor bill a reading on a CMS-1500, so a certified coder should check this design.
 2. When problems share dollars, the key accepts the fixed-order amount and one other amount. An answer that splits shared dollars in a third consistent way is marked wrong, as in FB4-088.
+3. The rules have not been reviewed by a certified coder or a lawyer.

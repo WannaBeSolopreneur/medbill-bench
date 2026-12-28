@@ -1,0 +1,50 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Your anesthesia bill and EOB charge $199.92 in coinsurance, which pushes your in-network out-of-pocket costs past your plan's $5,750.00 yearly limit. Before the October 19 claims, you had $4,072.00 counted toward the limit. Adding the hospital share ($1,428.60, processed November 8) and the in-network share from the surgeon EOB ($193.60, processed November 12) brings your total to $5,694.20, leaving only $55.80 before you reach the $5,750.00 cap. When the anesthesia claim was processed on November 15, your share should have been capped at $55.80 instead of $199.92, an overcharge of $144.12.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    },
+    {
+     "document": "insurer_eob",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 5
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 144.12,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Glimmerdale Shared Health Plan and Driftwick Anesthesia Partners",
+   "next_step": "Ask Glimmerdale Shared Health Plan to reprocess claim C5500791 applying your $5,750.00 in-network yearly limit so your cost share is capped at $55.80, and ask Driftwick Anesthesia Partners to hold your account until the corrected EOB is issued."
+  }
+ ],
+ "patient_should_owe": 3645.0,
+ "questions": [
+  "Because you signed a timely notice and consent form waiving surprise billing protections for Dappledale Surgery Group, confirm with Glimmerdale Shared Health Plan whether the $193.60 listed as 'Your in-network share' on claim C8590939 was credited toward your $5,750.00 in-network yearly limit."
+ ],
+ "case_id": "FB4-030"
+}

@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 3789.12,
+ "questions": [
+  "Does your insurer count the surgeon's $193.60 share toward your in-network yearly limit despite the signed out-of-network consent? Call 555-0199 to confirm. If it does, your anesthesia bill should be reduced by $144.12, bringing your total to $3,645.00. Otherwise, the bills appear correct, including the surgeon's balance because you signed the advance consent."
+ ],
+ "case_id": "FB4-030"
+}

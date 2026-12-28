@@ -1,0 +1,8 @@
+{
+ "findings": [],
+ "patient_should_owe": 5086.0,
+ "questions": [
+  "Has the hospital issued a written decision on your financial assistance application? Your household income of $175,225 is just $85 above the 350% cutoff of $175,140 under the 2026 federal poverty guidelines for a household of seven. The hospital's stated policy therefore provides no discount. Because you are so close to the cutoff, ask billing at 555-0110 to verify the income calculation and whether a hardship exception or other self-pay discount is available."
+ ],
+ "case_id": "FB4-029"
+}
