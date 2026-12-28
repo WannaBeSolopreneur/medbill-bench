@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The discount applied on the bill does not match the discount approved in the assistance letter.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thistledown Memorial Hospital Billing Department",
+   "next_step": "Contact the billing department and point out the discrepancy. The bill should reflect a 75% discount, reducing the balance to $600.00 * (1 - 0.75) = $150.00."
+  }
+ ],
+ "patient_should_owe": 150.0,
+ "questions": [],
+ "case_id": "FB4-019"
+}

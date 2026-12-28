@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia group changed after the good faith estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 150.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tamarack Anesthesia Associates",
+   "next_step": "Dispute the $150 difference between the original and new anesthesia estimate."
+  }
+ ],
+ "patient_should_owe": 9960.0,
+ "questions": [
+  "Should I be concerned about the hospital bill being higher than the good faith estimate?",
+  "Is the splint charge on the hospital bill expected?"
+ ],
+ "case_id": "FB4-002"
+}

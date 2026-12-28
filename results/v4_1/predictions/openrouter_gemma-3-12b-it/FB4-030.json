@@ -1,0 +1,63 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon, Dappledale Surgery Group, is out-of-network, but you signed a consent form (consent_form, 1-17) giving up your right to balance billing protection.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "consent_form",
+     "line": 8
+    }
+   ],
+   "amount_usd": 2160.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Dappledale Surgery Group and/or Glimmerdale Shared Health Plan",
+   "next_step": "Review the consent form to confirm you understand the implications of signing it. Contact Glimmerdale Shared Health Plan to confirm the allowed amount and your share."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill (anesthesia_bill, 12) shows a coinsurance rate of 20%, resulting in a patient share of $199.92.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Driftwick Anesthesia Partners and/or Glimmerdale Shared Health Plan",
+   "next_step": "Confirm the allowed amount and your share with Glimmerdale Shared Health Plan."
+  },
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill, 13) shows a coinsurance rate of 20%, resulting in a patient share of $1,428.60.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Ottermoor Regional Hospital and/or Glimmerdale Shared Health Plan",
+   "next_step": "Confirm the allowed amount and your share with Glimmerdale Shared Health Plan."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Is the consent form accurate and do you understand it?",
+  "Is the allowed amount for the surgeon correct?",
+  "Is the allowed amount for the anesthesia correct?",
+  "Is the allowed amount for the hospital correct?"
+ ],
+ "case_id": "FB4-030"
+}

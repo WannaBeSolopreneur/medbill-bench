@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill for Glimmerbeck Regional Hospital shows a patient payment of $325, but the insurer's EOB shows the patient owes $325.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Billing department at Glimmerbeck Regional Hospital",
+   "next_step": "Contact the hospital billing department and inform them that the insurance company has already paid the patient's portion."
+  },
+  {
+   "what_is_wrong": "The patient's deductible has not been met for Osierbrae Imaging Hospital.",
+   "evidence": [
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    }
+   ],
+   "amount_usd": 950.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Billing department at Osierbrae Imaging Hospital",
+   "next_step": "Contact the hospital billing department and inform them that the patient's deductible has not been met."
+  },
+  {
+   "what_is_wrong": "The patient's deductible is $1,200, but the EOB for Glimmerbeck Regional Hospital says $325 was applied to the deductible.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Bramstead Employee Health Plan",
+   "next_step": "Contact the insurance company and ask them to explain why $325 was applied to the deductible."
+  }
+ ],
+ "patient_should_owe": 950.0,
+ "questions": [
+  "Why was $325 applied to the deductible when the plan summary states the deductible is $1,200?",
+  "Is the $325 patient payment on the Glimmerbeck bill correct?"
+ ],
+ "case_id": "FB4-075"
+}

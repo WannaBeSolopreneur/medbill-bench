@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The bill shows a coinsurance of 20%, but Medicare typically has a 20% coinsurance for Part B services.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 18
+    },
+    {
+     "document": "doctor_bill",
+     "line": 19
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "None",
+   "next_step": "No action needed."
+  }
+ ],
+ "patient_should_owe": 77.47,
+ "questions": [],
+ "case_id": "FB4-082"
+}

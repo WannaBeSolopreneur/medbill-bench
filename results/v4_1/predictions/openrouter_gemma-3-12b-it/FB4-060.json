@@ -1,0 +1,45 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a reduction to plan price, but the EOB shows a different allowed amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Contact the insurance company to understand the difference in allowed amounts and ensure the hospital bill is accurate."
+  },
+  {
+   "what_is_wrong": "The doctor's bill for reading the knee pictures is $27, but the hospital bill lists the knee pictures for $270.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 243.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Barrowstead Radiology Group and/or Insurance company",
+   "next_step": "Contact Barrowstead Radiology Group to inquire about the discrepancy in charges. If not resolved, contact the insurance company."
+  }
+ ],
+ "patient_should_owe": 447.1,
+ "questions": [
+  "The documents state they are 'synthetic samples'. Is this a real bill or a test case?",
+  "The EOB says $196 was applied to the deductible. Is the deductible fully met?",
+  "The EOB says $3,714.90 has been counted toward the yearly limit. Is this correct?"
+ ],
+ "case_id": "FB4-060"
+}

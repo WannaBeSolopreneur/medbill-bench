@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The Explanation of Benefits (EOB) says you owe $212.00, but the bill also says you owe $212.00.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 212.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company and/or billing center",
+   "next_step": "Contact the insurance company and the imaging center to confirm the deductible was applied correctly. The EOB indicates a $212.00 deductible was applied, which matches the bill amount."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-004"
+}

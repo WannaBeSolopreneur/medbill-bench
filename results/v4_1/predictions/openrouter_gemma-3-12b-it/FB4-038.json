@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported your debt to credit agencies before you had a chance to apply for financial assistance.",
+   "evidence": [
+    {
+     "document": "collection_notice",
+     "line": 14
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 11
+    }
+   ],
+   "amount_usd": 7345.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Nettlefell Memorial Hospital",
+   "next_step": "File a complaint with the Consumer Financial Protection Bureau (CFPB) and request that the hospital remove the negative credit report.  Also, apply for financial assistance immediately."
+  }
+ ],
+ "patient_should_owe": 7345.0,
+ "questions": [
+  "Is there a way to apply for financial assistance retroactively?",
+  "What is the process for disputing a credit report with the CFPB?"
+ ],
+ "case_id": "FB4-038"
+}

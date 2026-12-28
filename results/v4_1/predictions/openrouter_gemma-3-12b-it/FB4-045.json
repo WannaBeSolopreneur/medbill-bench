@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The visit record says the place of care was a hospital outpatient department, but the doctor's bill says the place of service code is 11, which means office.",
+   "evidence": [
+    {
+     "document": "visit_record",
+     "line": 6
+    },
+    {
+     "document": "doctor_bill",
+     "line": 7
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Eldercote Medical Associates billing department",
+   "next_step": "Contact Eldercote Medical Associates billing department to correct the place of service code on the bill."
+  }
+ ],
+ "patient_should_owe": 28.52,
+ "questions": [],
+ "case_id": "FB4-045"
+}

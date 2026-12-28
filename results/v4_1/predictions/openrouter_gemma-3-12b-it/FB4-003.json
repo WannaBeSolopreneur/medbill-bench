@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The doctor's bill says you owe $643.84 (line 12), but the Medicare notice says you may be billed $643.84 (line 12). The doctor's bill and the Medicare notice agree on the total amount you may owe.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 12
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "none",
+   "next_step": "Pay the $643.84 by December 27, 2026."
+  }
+ ],
+ "patient_should_owe": 643.84,
+ "questions": [],
+ "case_id": "FB4-003"
+}

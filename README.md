@@ -70,15 +70,16 @@ Full tables are in [`results/v3/v3_leaderboard.md`](results/v3/v3_leaderboard.md
 
 ### v4.1 (100 public cases)
 
-Three frontier models answered the 100 public cases from memory, with no tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. A twin pair counts once, so the headline is out of 80. Each model answered the 16 cases changed in version 4.1 again, and its other 84 answers are its original answers graded with the v4.1 key. See [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
+Three frontier models and Gemma 3 12B answered the 100 public cases from memory, with no tools. All 140 problems are scored, including the 15 whose amount depends on a Medicare price. A twin pair counts once, so the headline is out of 80. The three frontier models answered the 16 cases changed in version 4.1 again, and their other 84 answers are their original answers graded with the v4.1 key. Gemma 3 12B answered all 100 cases once on December 28, 2026. See [`docs/v4_1_changes.md`](docs/v4_1_changes.md).
 
 | Model | Cases fully right (of 80) | Problems found (of 140) | Right total owed (of 99) | False alarms | F1 | Certain dollars saved (of $59,848.93) |
 |---|---|---|---|---|---|---|
 | Claude Opus 5.6 | 64 (80.0%) | 123 | 89 | 1 | 0.932 | $58,652.36 (98.0%) |
 | GPT-6.3 Astra | 58 (72.5%) | 120 | 86 | 8 | 0.896 | $55,559.98 (92.8%) |
 | Gemini 4 Argon | 50 (62.5%) | 112 | 78 | 12 | 0.848 | $52,954.10 (88.5%) |
+| Gemma 3 12B | 0 (0.0%) | 13 | 21 | 142 | 0.088 | $3,149.68 (5.3%) |
 
-F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. With the 15 Medicare price problems made optional (`--track lookup-optional`, out of 79), the models had 72, 67 and 59 cases fully right. Full tables, money saved and run settings are in [`results/v4_1/v4_1_leaderboard.md`](results/v4_1/v4_1_leaderboard.md).
+F1 is 2 x TP / (2 x TP + FP + FN), where TP is problems found, FP is false alarms and FN is problems missed. A finding with the right lines and a wrong amount counts as a miss. With the 15 Medicare price problems made optional (`--track lookup-optional`, out of 79), Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Argon and Gemma 3 12B had 72, 67, 59 and 1 cases fully right. Full tables, money saved and run settings are in [`results/v4_1/v4_1_leaderboard.md`](results/v4_1/v4_1_leaderboard.md).
 
 ### v4 (first version, kept for the record)
 

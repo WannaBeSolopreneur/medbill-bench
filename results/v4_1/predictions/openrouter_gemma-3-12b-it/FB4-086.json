@@ -1,0 +1,62 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The imaging bill (document id: imaging_bill) shows a balance of $327.00, but the EOB (document id: insurer_eob) indicates the patient should pay $327.00. The EOB also states that $327.00 was applied to the deductible.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 327.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Confirm with the insurance company that the deductible was met and the bill is correct."
+  },
+  {
+   "what_is_wrong": "The hospital bill (document id: hospital_bill) shows a balance of $348.90, but the EOB (document id: insurer_eob_2) indicates the patient should pay $348.90. The EOB also states that $348.90 was applied toward the yearly limit.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 348.9,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Confirm with the insurance company that the bill is correct."
+  },
+  {
+   "what_is_wrong": "The doctor's bill (document id: doctor_bill) shows a balance of $18.30, but the EOB (document id: insurer_eob_2) indicates the patient should pay $18.30.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 18.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Confirm with the insurance company that the bill is correct."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-086"
+}

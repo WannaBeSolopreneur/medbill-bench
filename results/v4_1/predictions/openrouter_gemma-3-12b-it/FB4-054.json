@@ -1,0 +1,30 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a 'Your share' of $811.20, but the insurance EOB says 'You pay' is $811.20. The financial assistance policy limits the patient's charges to 21% of the gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 584.58,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Yarrowmere Memorial Hospital",
+   "next_step": "Contact the hospital billing department and request a refund of $584.58. The 21% limit should be applied, resulting in a patient responsibility of $508.22 (21% of $2463.00)."
+  }
+ ],
+ "patient_should_owe": 508.22,
+ "questions": [
+  "Is the $42.00 from the doctor's bill also subject to the 21% financial assistance limit? If so, the patient may owe less than $508.22."
+ ],
+ "case_id": "FB4-054"
+}

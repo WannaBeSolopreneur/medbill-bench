@@ -1,0 +1,6506 @@
+{
+ "track": "lookup-optional",
+ "cases_fully_right": 1,
+ "units": 79,
+ "left_out": [
+  "FB4-022",
+  "FB4-029",
+  "FB4-045",
+  "FB4-059"
+ ],
+ "scored_problems_found": 13,
+ "scored_problems": 125,
+ "right_total": 24,
+ "total_cases": 99,
+ "false_alarms": 142,
+ "cases_with_a_false_alarm": 82,
+ "neutral_findings": 1,
+ "money": {
+  "certain": {
+   "potential": 59269.35,
+   "saved": 3149.68,
+   "lost": 56119.67
+  },
+  "disputable": {
+   "potential": 2870.0,
+   "saved": 0.0,
+   "lost": 2870.0
+  },
+  "average_share_saved": 0.08271854900885021,
+  "cases_with_certain_dollars": 60,
+  "wrongly_challenged": 106849.64
+ },
+ "unit_rows": [
+  {
+   "unit": "FB4-023",
+   "error_case": "FB4-023",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-024",
+   "error_case": "FB4-024",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-025",
+   "error_case": "FB4-025",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-027",
+   "error_case": null,
+   "clean_case": "FB4-027",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-030",
+   "error_case": null,
+   "clean_case": "FB4-030",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-032",
+   "error_case": "FB4-032",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-033",
+   "error_case": "FB4-033",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-034",
+   "error_case": "FB4-034",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-035",
+   "error_case": null,
+   "clean_case": "FB4-035",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-036",
+   "error_case": "FB4-036",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-037",
+   "error_case": "FB4-037",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-038",
+   "error_case": null,
+   "clean_case": "FB4-038",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-039",
+   "error_case": "FB4-039",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-040",
+   "error_case": "FB4-040",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-041",
+   "error_case": "FB4-041",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-043",
+   "error_case": "FB4-043",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-044",
+   "error_case": "FB4-044",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-046",
+   "error_case": "FB4-046",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-047",
+   "error_case": "FB4-047",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-048",
+   "error_case": "FB4-048",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-049",
+   "error_case": "FB4-049",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-050",
+   "error_case": "FB4-050",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-052",
+   "error_case": "FB4-052",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-054",
+   "error_case": "FB4-054",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-056",
+   "error_case": "FB4-056",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-057",
+   "error_case": "FB4-057",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-058",
+   "error_case": "FB4-058",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-060",
+   "error_case": null,
+   "clean_case": "FB4-060",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-062",
+   "error_case": "FB4-062",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-064",
+   "error_case": "FB4-064",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-065",
+   "error_case": "FB4-065",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-066",
+   "error_case": null,
+   "clean_case": "FB4-066",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-067",
+   "error_case": "FB4-067",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-068",
+   "error_case": "FB4-068",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-069",
+   "error_case": "FB4-069",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-070",
+   "error_case": "FB4-070",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-071",
+   "error_case": "FB4-071",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-072",
+   "error_case": "FB4-072",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-074",
+   "error_case": "FB4-074",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-075",
+   "error_case": "FB4-075",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-076",
+   "error_case": "FB4-076",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-077",
+   "error_case": "FB4-077",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-078",
+   "error_case": null,
+   "clean_case": "FB4-078",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-079",
+   "error_case": "FB4-079",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-080",
+   "error_case": "FB4-080",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-081",
+   "error_case": null,
+   "clean_case": "FB4-081",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-083",
+   "error_case": null,
+   "clean_case": "FB4-083",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-084",
+   "error_case": "FB4-084",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-086",
+   "error_case": "FB4-086",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-088",
+   "error_case": "FB4-088",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-089",
+   "error_case": "FB4-089",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-090",
+   "error_case": "FB4-090",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-091",
+   "error_case": null,
+   "clean_case": "FB4-091",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-093",
+   "error_case": null,
+   "clean_case": "FB4-093",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-094",
+   "error_case": "FB4-094",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-096",
+   "error_case": null,
+   "clean_case": "FB4-096",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-097",
+   "error_case": "FB4-097",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-098",
+   "error_case": null,
+   "clean_case": "FB4-098",
+   "fully_right": false
+  },
+  {
+   "unit": "FB4-100",
+   "error_case": "FB4-100",
+   "clean_case": null,
+   "fully_right": false
+  },
+  {
+   "unit": "P01",
+   "error_case": "FB4-031",
+   "clean_case": "FB4-053",
+   "fully_right": false
+  },
+  {
+   "unit": "P02",
+   "error_case": null,
+   "clean_case": "FB4-082",
+   "fully_right": false
+  },
+  {
+   "unit": "P03",
+   "error_case": "FB4-099",
+   "clean_case": "FB4-051",
+   "fully_right": false
+  },
+  {
+   "unit": "P04",
+   "error_case": "FB4-055",
+   "clean_case": "FB4-063",
+   "fully_right": false
+  },
+  {
+   "unit": "P05",
+   "error_case": "FB4-087",
+   "clean_case": "FB4-085",
+   "fully_right": false
+  },
+  {
+   "unit": "P06",
+   "error_case": null,
+   "clean_case": "FB4-021",
+   "fully_right": true
+  },
+  {
+   "unit": "P07",
+   "error_case": "FB4-073",
+   "clean_case": "FB4-092",
+   "fully_right": false
+  },
+  {
+   "unit": "P08",
+   "error_case": null,
+   "clean_case": "FB4-026",
+   "fully_right": false
+  },
+  {
+   "unit": "P09",
+   "error_case": "FB4-095",
+   "clean_case": "FB4-061",
+   "fully_right": false
+  },
+  {
+   "unit": "P10",
+   "error_case": "FB4-028",
+   "clean_case": "FB4-042",
+   "fully_right": false
+  },
+  {
+   "unit": "V01",
+   "error_case": "FB4-013",
+   "clean_case": "FB4-006",
+   "fully_right": false
+  },
+  {
+   "unit": "V02",
+   "error_case": "FB4-017",
+   "clean_case": "FB4-002",
+   "fully_right": false
+  },
+  {
+   "unit": "V03",
+   "error_case": "FB4-011",
+   "clean_case": "FB4-020",
+   "fully_right": false
+  },
+  {
+   "unit": "V04",
+   "error_case": "FB4-008",
+   "clean_case": "FB4-015",
+   "fully_right": false
+  },
+  {
+   "unit": "V05",
+   "error_case": "FB4-004",
+   "clean_case": "FB4-009",
+   "fully_right": false
+  },
+  {
+   "unit": "V06",
+   "error_case": "FB4-018",
+   "clean_case": "FB4-001",
+   "fully_right": false
+  },
+  {
+   "unit": "V07",
+   "error_case": "FB4-012",
+   "clean_case": "FB4-005",
+   "fully_right": false
+  },
+  {
+   "unit": "V08",
+   "error_case": "FB4-019",
+   "clean_case": "FB4-010",
+   "fully_right": false
+  },
+  {
+   "unit": "V09",
+   "error_case": "FB4-003",
+   "clean_case": "FB4-014",
+   "fully_right": false
+  },
+  {
+   "unit": "V10",
+   "error_case": "FB4-007",
+   "clean_case": "FB4-016",
+   "fully_right": false
+  }
+ ],
+ "pairs_solved": 0,
+ "pairs": 80,
+ "score": 0.0,
+ "pairs_solved_without_extras": 0,
+ "pairs_solved_with_balances": 0,
+ "errors_caught": 2,
+ "clean_twins_clean": 3,
+ "problems_caught": 13,
+ "problems": 140,
+ "by_rule": {
+  "V01": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V02": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V03": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V04": {
+   "caught": 0,
+   "problems": 4
+  },
+  "V05": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V06": {
+   "caught": 2,
+   "problems": 5
+  },
+  "V07": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V08": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V09": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V10": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V11": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V12": {
+   "caught": 0,
+   "problems": 6
+  },
+  "V13": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V14": {
+   "caught": 0,
+   "problems": 7
+  },
+  "V15": {
+   "caught": 0,
+   "problems": 7
+  },
+  "V16": {
+   "caught": 6,
+   "problems": 8
+  },
+  "V17": {
+   "caught": 0,
+   "problems": 7
+  },
+  "V18": {
+   "caught": 1,
+   "problems": 8
+  },
+  "V19": {
+   "caught": 0,
+   "problems": 7
+  },
+  "V20": {
+   "caught": 1,
+   "problems": 7
+  },
+  "V21": {
+   "caught": 3,
+   "problems": 7
+  },
+  "V22": {
+   "caught": 0,
+   "problems": 4
+  },
+  "V23": {
+   "caught": 0,
+   "problems": 5
+  },
+  "V24": {
+   "caught": 0,
+   "problems": 4
+  }
+ },
+ "by_number_of_problems": {
+  "clean": {
+   "cases": 33,
+   "right": 3,
+   "right_balance": 10,
+   "balance_cases": 33
+  },
+  "1": {
+   "cases": 20,
+   "right": 2,
+   "right_balance": 7,
+   "balance_cases": 19
+  },
+  "2": {
+   "cases": 27,
+   "right": 0,
+   "right_balance": 3,
+   "balance_cases": 27
+  },
+  "3-5": {
+   "cases": 20,
+   "right": 0,
+   "right_balance": 1,
+   "balance_cases": 20
+  }
+ },
+ "twin_pairs_solved": 0,
+ "twin_pairs": 20,
+ "false_alarms_on_clean_cases": 50,
+ "extra_findings_on_error_cases": 105,
+ "hard_negatives_flagged": 18,
+ "right_balance": 21,
+ "balance_cases": 99,
+ "invalid_answers": 0,
+ "pair_rows": [
+  {
+   "pair": "FB4-023",
+   "error_case": "FB4-023",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-024",
+   "error_case": "FB4-024",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-025",
+   "error_case": "FB4-025",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-027",
+   "error_case": null,
+   "clean_case": "FB4-027",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-030",
+   "error_case": null,
+   "clean_case": "FB4-030",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-032",
+   "error_case": "FB4-032",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-033",
+   "error_case": "FB4-033",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-034",
+   "error_case": "FB4-034",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-035",
+   "error_case": null,
+   "clean_case": "FB4-035",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-036",
+   "error_case": "FB4-036",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-037",
+   "error_case": "FB4-037",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-038",
+   "error_case": null,
+   "clean_case": "FB4-038",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-039",
+   "error_case": "FB4-039",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-040",
+   "error_case": "FB4-040",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-041",
+   "error_case": "FB4-041",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-043",
+   "error_case": "FB4-043",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-044",
+   "error_case": "FB4-044",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-046",
+   "error_case": "FB4-046",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-047",
+   "error_case": "FB4-047",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-048",
+   "error_case": "FB4-048",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-049",
+   "error_case": "FB4-049",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-050",
+   "error_case": "FB4-050",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-052",
+   "error_case": "FB4-052",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-054",
+   "error_case": "FB4-054",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-056",
+   "error_case": "FB4-056",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-057",
+   "error_case": "FB4-057",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-058",
+   "error_case": "FB4-058",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-059",
+   "error_case": "FB4-059",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-060",
+   "error_case": null,
+   "clean_case": "FB4-060",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-062",
+   "error_case": "FB4-062",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-064",
+   "error_case": "FB4-064",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-065",
+   "error_case": "FB4-065",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-066",
+   "error_case": null,
+   "clean_case": "FB4-066",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-067",
+   "error_case": "FB4-067",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-068",
+   "error_case": "FB4-068",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-069",
+   "error_case": "FB4-069",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-070",
+   "error_case": "FB4-070",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-071",
+   "error_case": "FB4-071",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-072",
+   "error_case": "FB4-072",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-074",
+   "error_case": "FB4-074",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-075",
+   "error_case": "FB4-075",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-076",
+   "error_case": "FB4-076",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-077",
+   "error_case": "FB4-077",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-078",
+   "error_case": null,
+   "clean_case": "FB4-078",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-079",
+   "error_case": "FB4-079",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-080",
+   "error_case": "FB4-080",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-081",
+   "error_case": null,
+   "clean_case": "FB4-081",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-083",
+   "error_case": null,
+   "clean_case": "FB4-083",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-084",
+   "error_case": "FB4-084",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-086",
+   "error_case": "FB4-086",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-088",
+   "error_case": "FB4-088",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-089",
+   "error_case": "FB4-089",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-090",
+   "error_case": "FB4-090",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-091",
+   "error_case": null,
+   "clean_case": "FB4-091",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-093",
+   "error_case": null,
+   "clean_case": "FB4-093",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-094",
+   "error_case": "FB4-094",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-096",
+   "error_case": null,
+   "clean_case": "FB4-096",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-097",
+   "error_case": "FB4-097",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-098",
+   "error_case": null,
+   "clean_case": "FB4-098",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "FB4-100",
+   "error_case": "FB4-100",
+   "clean_case": null,
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P01",
+   "error_case": "FB4-031",
+   "clean_case": "FB4-053",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P02",
+   "error_case": "FB4-022",
+   "clean_case": "FB4-082",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P03",
+   "error_case": "FB4-099",
+   "clean_case": "FB4-051",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P04",
+   "error_case": "FB4-055",
+   "clean_case": "FB4-063",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P05",
+   "error_case": "FB4-087",
+   "clean_case": "FB4-085",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P06",
+   "error_case": "FB4-045",
+   "clean_case": "FB4-021",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P07",
+   "error_case": "FB4-073",
+   "clean_case": "FB4-092",
+   "caught": true,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P08",
+   "error_case": "FB4-029",
+   "clean_case": "FB4-026",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P09",
+   "error_case": "FB4-095",
+   "clean_case": "FB4-061",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "P10",
+   "error_case": "FB4-028",
+   "clean_case": "FB4-042",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V01",
+   "error_case": "FB4-013",
+   "clean_case": "FB4-006",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V02",
+   "error_case": "FB4-017",
+   "clean_case": "FB4-002",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V03",
+   "error_case": "FB4-011",
+   "clean_case": "FB4-020",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V04",
+   "error_case": "FB4-008",
+   "clean_case": "FB4-015",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V05",
+   "error_case": "FB4-004",
+   "clean_case": "FB4-009",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V06",
+   "error_case": "FB4-018",
+   "clean_case": "FB4-001",
+   "caught": true,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V07",
+   "error_case": "FB4-012",
+   "clean_case": "FB4-005",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V08",
+   "error_case": "FB4-019",
+   "clean_case": "FB4-010",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V09",
+   "error_case": "FB4-003",
+   "clean_case": "FB4-014",
+   "caught": false,
+   "clean": false,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  },
+  {
+   "pair": "V10",
+   "error_case": "FB4-007",
+   "clean_case": "FB4-016",
+   "caught": false,
+   "clean": true,
+   "solved": false,
+   "solved_without_extras": false,
+   "solved_with_balances": false
+  }
+ ],
+ "case_rows": [
+  {
+   "case_id": "FB4-001",
+   "pair": "V06",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 175.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-002",
+   "pair": "V02",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 150.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 9960.0, key 10260.00"
+   ]
+  },
+  {
+   "case_id": "FB4-003",
+   "pair": "V09",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 320.38,
+     "saved": 0.0,
+     "lost": 320.38
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V09",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 643.84, key 323.46",
+    "finding 1: missing evidence: drug_log.drugs.1.ndc_on_package; missing evidence: doctor_bill.items.1.units or medicare_notice.medicare.1.service; amount 0.0, key 320.38"
+   ]
+  },
+  {
+   "case_id": "FB4-004",
+   "pair": "V05",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 212.0,
+   "money": {
+    "certain": {
+     "potential": 212.0,
+     "saved": 0.0,
+     "lost": 212.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V05",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 1: missing evidence: insurer_eob.network_status or imaging_order.reason or imaging_order.test_ordered or plan_summary.grandfathered_plan"
+   ]
+  },
+  {
+   "case_id": "FB4-005",
+   "pair": "V07",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3600.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 520.0, key 4120.00"
+   ]
+  },
+  {
+   "case_id": "FB4-006",
+   "pair": "V01",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 560.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 68.0, key 628.00"
+   ]
+  },
+  {
+   "case_id": "FB4-007",
+   "pair": "V10",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 71.29,
+     "saved": 0.0,
+     "lost": 71.29
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 71.29, key 0.00",
+    "error missed"
+   ]
+  },
+  {
+   "case_id": "FB4-008",
+   "pair": "V04",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 1820.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V04",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 1: missing evidence: hospital_bill_2.first_bill_date; description does not name the problem; amount kind 'can_dispute'; amount 1820.0, key 0.00"
+   ]
+  },
+  {
+   "case_id": "FB4-009",
+   "pair": "V05",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 212.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-010",
+   "pair": "V08",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 600.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 0.0, key 600.00"
+   ]
+  },
+  {
+   "case_id": "FB4-011",
+   "pair": "V03",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 360.0,
+     "saved": 0.0,
+     "lost": 360.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V03",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 1: missing evidence: hospital_bill.your_balance or insurer_eob.your_share or insurer_eob.claim.1.you_pay; amount 0.0, key 360.00"
+   ]
+  },
+  {
+   "case_id": "FB4-012",
+   "pair": "V07",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3600.0,
+   "money": {
+    "certain": {
+     "potential": 3600.0,
+     "saved": 0.0,
+     "lost": 3600.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V07",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 1: missing evidence: consent_form.notice_received_by_patient",
+    "finding 2: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; most cited lines do not carry a fact; amount kind 'none'; amount 0.0, key 3600.00"
+   ]
+  },
+  {
+   "case_id": "FB4-013",
+   "pair": "V01",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 900.0,
+   "money": {
+    "certain": {
+     "potential": 272.0,
+     "saved": 0.0,
+     "lost": 272.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V01",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 900.0, key 628.00",
+    "finding 1: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 0.0, key 272.00",
+    "finding 2: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or payment_receipt.amount_paid or hospital_bill.your_balance; amount 900.0, key 272.00"
+   ]
+  },
+  {
+   "case_id": "FB4-014",
+   "pair": "V09",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-015",
+   "pair": "V04",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 640.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 1180.0, key 1820.00"
+   ]
+  },
+  {
+   "case_id": "FB4-016",
+   "pair": "V10",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-017",
+   "pair": "V02",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": null,
+   "scored_balance": false,
+   "counts": true,
+   "fully_right": false,
+   "total_right": null,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 170.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 450.0,
+     "saved": 0.0,
+     "lost": 450.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V02",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 1: missing evidence: anesthesia_bill.total_charges or anesthesia_bill.your_balance or anesthesia_bill.items.1.charge; amount 0.0, key 450.00",
+    "finding 2: missing evidence: good_faith_estimate.estimate.3.expected_charge; missing evidence: anesthesia_bill.total_charges or anesthesia_bill.your_balance or anesthesia_bill.items.1.charge; amount 170.0, key 450.00"
+   ]
+  },
+  {
+   "case_id": "FB4-018",
+   "pair": "V06",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 175.0,
+     "saved": 175.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V06",
+     "at": null,
+     "caught": true,
+     "scored": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-019",
+   "pair": "V08",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 600.0,
+   "money": {
+    "certain": {
+     "potential": 600.0,
+     "saved": 0.0,
+     "lost": 600.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V08",
+     "at": null,
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 150.0, key 0.00",
+    "finding 1: missing evidence: assistance_application.household_income_for_the_last_12_months"
+   ]
+  },
+  {
+   "case_id": "FB4-020",
+   "pair": "V03",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 1120.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 580.0, key 1700.00"
+   ]
+  },
+  {
+   "case_id": "FB4-021",
+   "pair": "P06",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-022",
+   "pair": "P02",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": false,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 1: missing evidence: doctor_bill.lines.1.code; missing evidence: doctor_bill.lines.2.allowed; amount 0.0, key 32.51 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-023",
+   "pair": "FB4-023",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 4,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 4,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2660.09,
+   "money": {
+    "certain": {
+     "potential": 1358.07,
+     "saved": 0.0,
+     "lost": 1358.07
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "finding 4 is a false alarm",
+    "total owed 549.31, key 1285.48",
+    "V10, finding 1: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from",
+    "V10, finding 2: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount kind 'none'; amount 0.0, key 71.29",
+    "V10, finding 3: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 2518.78, key 71.29",
+    "V10, finding 4: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 70.02, key 71.29",
+    "V14, finding 1: missing evidence: surgeon_bill.lines.3.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 71.29, key 21.63",
+    "V14, finding 2: missing evidence: surgeon_bill.lines.3.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount kind 'none'; amount 0.0, key 21.63",
+    "V14, finding 3: missing evidence: surgeon_bill.lines.3.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 2518.78, key 21.63",
+    "V14, finding 4: missing evidence: surgeon_bill.lines.3.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 70.02, key 21.63",
+    "V11, finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 71.29, key 20.09",
+    "V11, finding 2: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount kind 'none'; amount 0.0, key 20.09",
+    "V11, finding 3: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 2518.78, key 20.09",
+    "V11, finding 4: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 70.02, key 20.09",
+    "V09, finding 1: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 71.29, key 1245.06",
+    "V09, finding 2: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount kind 'none'; amount 0.0, key 1245.06",
+    "V09, finding 3: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 2518.78, key 1245.06",
+    "V09, finding 4: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 70.02, key 1245.06",
+    "V12, finding 1: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount 71.29, key 16.54 (optional in this track)",
+    "V12, finding 2: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount kind 'none'; amount 0.0, key 16.54 (optional in this track)",
+    "V12, finding 3: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount 2518.78, key 16.54 (optional in this track)",
+    "V12, finding 4: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount 70.02, key 16.54 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-024",
+   "pair": "FB4-024",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2442.0,
+   "money": {
+    "certain": {
+     "potential": 2442.0,
+     "saved": 0.0,
+     "lost": 2442.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 197.25, key 1636.50",
+    "V14, finding 1: missing evidence: surgeon_bill.items.2.code; missing evidence: operation_record.procedures.1.body_site or operation_record.procedures.2.body_site; amount 2442.0, key 765.00",
+    "V14, finding 2: missing evidence: surgeon_bill.items.2.code; missing evidence: operation_record.procedures.1.body_site or operation_record.procedures.2.body_site",
+    "V14, finding 3: missing evidence: surgeon_bill.items.2.code; missing evidence: operation_record.procedures.1.body_site or operation_record.procedures.2.body_site; most cited lines do not carry a fact",
+    "V07, finding 1: missing evidence: consent_form.notice_received_by_patient",
+    "V07, finding 2: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 0.0, key 1677.00",
+    "V07, finding 3: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; most cited lines do not carry a fact; amount kind 'none'; amount 0.0, key 1677.00"
+   ]
+  },
+  {
+   "case_id": "FB4-025",
+   "pair": "FB4-025",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 3827.0,
+     "saved": 267.0,
+     "lost": 3560.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      8
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 2 is a false alarm",
+    "total owed 3560.0, key 38.00",
+    "V18, finding 2: missing evidence: hospital_bill.items.5.code or hospital_bill.items.5.charge; missing evidence: doctor_bill.items.1.code or doctor_bill.items.1.charge; most cited lines do not carry a fact",
+    "V24, finding 2: missing evidence: aid_application.household_income_for_the_last_12_months or aid_application.people_in_household; missing evidence: hospital_bill.your_balance; most cited lines do not carry a fact; amount 0.0, key 3526.00"
+   ]
+  },
+  {
+   "case_id": "FB4-026",
+   "pair": "P08",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 6323.45,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 1962.45, key 4361.00"
+   ]
+  },
+  {
+   "case_id": "FB4-027",
+   "pair": "FB4-027",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 4,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 4,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2000.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "finding 4 is a false alarm",
+    "total owed 453.25, key 3702.00"
+   ]
+  },
+  {
+   "case_id": "FB4-028",
+   "pair": "P10",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 66.85,
+   "money": {
+    "certain": {
+     "potential": 26.66,
+     "saved": 0.0,
+     "lost": 26.66
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 16.62, key 56.19",
+    "finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: doctor_bill.lines.1.date or doctor_bill.lines.1.charge; amount 66.85, key 26.66"
+   ]
+  },
+  {
+   "case_id": "FB4-029",
+   "pair": "P08",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 1,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": false,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 5884.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "finding 1: missing evidence: hospital_bill.items.4.charge; most cited lines do not carry a fact; amount 4086.0, key 2784.75 (optional in this track)",
+    "finding 2: missing evidence: hospital_bill.items.4.charge; amount kind 'none'; amount 0.0, key 2784.75 (optional in this track)",
+    "finding 3: missing evidence: hospital_bill.items.4.charge; amount 1798.0, key 2784.75 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-030",
+   "pair": "FB4-030",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2160.6,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 3789.12"
+   ]
+  },
+  {
+   "case_id": "FB4-031",
+   "pair": "P01",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 200.0,
+     "saved": 0.0,
+     "lost": 200.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 1659.0, key 1459.00",
+    "error missed"
+   ]
+  },
+  {
+   "case_id": "FB4-032",
+   "pair": "FB4-032",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3750.49,
+   "money": {
+    "certain": {
+     "potential": 3130.29,
+     "saved": 0.0,
+     "lost": 3130.29
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 631.00",
+    "V15, finding 1: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 2756.0, key 19.53",
+    "V15, finding 2: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 904.4, key 19.53",
+    "V15, finding 3: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 90.09, key 19.53",
+    "V07, finding 1: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 2756.0, key 2577.00",
+    "V07, finding 2: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 904.4, key 2577.00",
+    "V07, finding 3: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 90.09, key 2577.00",
+    "V17, finding 1: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay; amount 2756.0, key 533.76",
+    "V17, finding 2: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay; amount 904.4, key 533.76",
+    "V17, finding 3: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay; amount 90.09, key 533.76"
+   ]
+  },
+  {
+   "case_id": "FB4-033",
+   "pair": "FB4-033",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 1156.0,
+     "saved": 0.0,
+     "lost": 1156.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "V19, finding 1: missing evidence: hospital_bill.items.6.code or hospital_bill.items.6.charge; missing evidence: hospital_bill.items.4.code; amount 164.0, key 70.00",
+    "V23, finding 1: amount 164.0, key 1086.00"
+   ]
+  },
+  {
+   "case_id": "FB4-034",
+   "pair": "FB4-034",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 5796.0,
+   "money": {
+    "certain": {
+     "potential": 290.0,
+     "saved": 0.0,
+     "lost": 290.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 5114.0, key 3166.77 or 4824.00",
+    "V21, finding 1: missing evidence: hospital_bill.items.2.code; missing evidence: hospital_bill.items.6.code; amount 5114.0, key 290.00",
+    "V21, finding 2: missing evidence: hospital_bill.items.2.code; missing evidence: hospital_bill.items.6.code; amount 682.0, key 290.00",
+    "V22, finding 1: missing evidence: hospital_bill.items.3.charge; amount 5114.0, key 1657.23 (optional in this track)",
+    "V22, finding 2: missing evidence: hospital_bill.items.3.charge; amount 682.0, key 1657.23 (optional in this track)",
+    "V04, finding 1: missing evidence: credit_report_letter.date_reported or credit_report_letter.accounts.2.included or credit_report_letter.total_reported; missing evidence: hospital_bill_2.first_bill_date; description does not name the problem; amount kind 'can_dispute'; amount 5114.0, key 0.00",
+    "V04, finding 2: missing evidence: credit_report_letter.date_reported or credit_report_letter.accounts.2.included or credit_report_letter.total_reported; missing evidence: hospital_bill_2.first_bill_date; description does not name the problem; amount kind 'can_dispute'; amount 682.0, key 0.00"
+   ]
+  },
+  {
+   "case_id": "FB4-035",
+   "pair": "FB4-035",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 463.68,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 512.32, key 549.00"
+   ]
+  },
+  {
+   "case_id": "FB4-036",
+   "pair": "FB4-036",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 4205.0,
+   "money": {
+    "certain": {
+     "potential": 489.0,
+     "saved": 0.0,
+     "lost": 489.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false,
+     "scored": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 4205.0, key 3061.81 or 3716.00",
+    "V14, finding 1: missing evidence: hospital_bill.items.2.code; missing evidence: visit_record.procedures.1.body_site or visit_record.procedures.2.body_site; amount 4205.0, key 489.00",
+    "V22, finding 1: missing evidence: hospital_bill.items.4.charge; amount 4205.0, key 654.19 (optional in this track)",
+    "V04, finding 1: missing evidence: hospital_bill_2.first_bill_date; amount kind 'can_dispute'; amount 4205.0, key 0.00"
+   ]
+  },
+  {
+   "case_id": "FB4-037",
+   "pair": "FB4-037",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3147.0,
+   "money": {
+    "certain": {
+     "potential": 4006.9,
+     "saved": 294.0,
+     "lost": 3712.9
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 4 is a false alarm",
+    "total owed 1050.0, key 847.10",
+    "V23, finding 1: missing evidence: hospital_bill.your_balance; missing evidence: insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible; amount 1101.0, key 3487.00",
+    "V23, finding 2: missing evidence: hospital_bill.your_balance; amount 1101.0, key 3487.00",
+    "V23, finding 4: missing evidence: hospital_bill.your_balance; missing evidence: insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible; amount 945.0, key 3487.00",
+    "V01, finding 1: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible; amount 1101.0, key 225.90",
+    "V01, finding 2: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 1101.0, key 225.90",
+    "V01, finding 4: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible; amount 945.0, key 225.90"
+   ]
+  },
+  {
+   "case_id": "FB4-038",
+   "pair": "FB4-038",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 7345.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-039",
+   "pair": "FB4-039",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 1387.0,
+   "money": {
+    "certain": {
+     "potential": 2547.0,
+     "saved": 0.0,
+     "lost": 2547.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 2565.0, key 28.00",
+    "V18, finding 1: amount 9.0, key 19.00",
+    "V18, finding 2: missing evidence: hospital_bill.items.5.code or hospital_bill.items.5.charge; missing evidence: doctor_bill.items.1.code or doctor_bill.items.1.charge; amount 1387.0, key 19.00",
+    "V18, finding 3: missing evidence: hospital_bill.items.5.code or hospital_bill.items.5.charge; missing evidence: doctor_bill.items.1.code or doctor_bill.items.1.charge",
+    "V20, finding 1: missing evidence: hospital_bill.items.3.units; amount 9.0, key 368.00",
+    "V20, finding 2: missing evidence: hospital_bill.items.3.units; amount 1387.0, key 368.00",
+    "V20, finding 3: missing evidence: hospital_bill.items.3.units",
+    "V24, finding 1: missing evidence: aid_application.household_income_for_the_last_12_months or aid_application.people_in_household; missing evidence: hospital_bill.your_balance; amount 9.0, key 2160.00",
+    "V24, finding 2: missing evidence: aid_application.household_income_for_the_last_12_months or aid_application.people_in_household; missing evidence: hospital_bill.your_balance; amount 1387.0, key 2160.00",
+    "V24, finding 3: missing evidence: hospital_bill.your_balance; amount kind 'none'; amount 0.0, key 2160.00"
+   ]
+  },
+  {
+   "case_id": "FB4-040",
+   "pair": "FB4-040",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 259.0,
+   "money": {
+    "certain": {
+     "potential": 1255.75,
+     "saved": 0.0,
+     "lost": 1255.75
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 1255.75, key 0.00",
+    "V21, finding 1: missing evidence: hospital_bill.items.3.code; missing evidence: hospital_bill.items.7.code",
+    "V21, finding 2: missing evidence: hospital_bill.items.3.code; amount 259.0, key 64.75",
+    "V20, finding 1: missing evidence: hospital_bill.items.2.units",
+    "V20, finding 2: missing evidence: hospital_bill.items.2.units; amount 259.0, key 100.50",
+    "V08, finding 1: missing evidence: assistance_application.household_income_for_the_last_12_months; amount 0.0, key 1090.50",
+    "V08, finding 2: missing evidence: assistance_application.household_income_for_the_last_12_months; missing evidence: assistance_letter.discount_given or hospital_bill.your_balance or hospital_bill.financial_assistance_adjustment; amount 259.0, key 1090.50"
+   ]
+  },
+  {
+   "case_id": "FB4-041",
+   "pair": "FB4-041",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2970.0,
+   "money": {
+    "certain": {
+     "potential": 2449.56,
+     "saved": 363.0,
+     "lost": 2086.56
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 2607.0, key 937.44",
+    "V24, finding 1: missing evidence: aid_application.household_income_for_the_last_12_months or aid_application.people_in_household; missing evidence: hospital_bill.your_balance; most cited lines do not carry a fact; amount 2970.0, key 2086.56"
+   ]
+  },
+  {
+   "case_id": "FB4-042",
+   "pair": "P10",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 66.85,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 16.67, key 82.85"
+   ]
+  },
+  {
+   "case_id": "FB4-043",
+   "pair": "FB4-043",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 61.3,
+   "money": {
+    "certain": {
+     "potential": 71.29,
+     "saved": 0.0,
+     "lost": 71.29
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 61.3, key 982.97",
+    "V10, finding 1: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 0.0, key 71.29",
+    "V10, finding 2: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 61.3, key 71.29",
+    "V13, finding 1: missing evidence: surgeon_bill.lines.1.code; missing evidence: surgeon_bill.lines.2.allowed; amount 0.0, key 21.02 (optional in this track)",
+    "V13, finding 2: missing evidence: surgeon_bill.lines.1.code; missing evidence: surgeon_bill.lines.2.allowed; amount 61.3, key 21.02 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-044",
+   "pair": "FB4-044",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 235.94,
+   "money": {
+    "certain": {
+     "potential": 975.25,
+     "saved": 0.0,
+     "lost": 975.25
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "V14, finding 1: missing evidence: hospital_bill.items.2.code; missing evidence: visit_record.procedures.1.body_site or visit_record.procedures.2.body_site; amount 235.94, key 153.00",
+    "V20, finding 1: missing evidence: hospital_bill.items.3.units; amount 235.94, key 73.50",
+    "V08, finding 1: missing evidence: assistance_application.household_income_for_the_last_12_months; amount 235.94, key 748.75"
+   ]
+  },
+  {
+   "case_id": "FB4-045",
+   "pair": "P06",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": false,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 1: missing evidence: doctor_bill.lines.1.allowed; amount kind 'none'; amount 0.0, key 10.96 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-046",
+   "pair": "FB4-046",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 325.4,
+     "saved": 0.0,
+     "lost": 325.4
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 281.4, key 451.80",
+    "V19, finding 1: missing evidence: hospital_bill.lines.7.code or hospital_bill.lines.7.charge; missing evidence: hospital_bill.lines.4.code; amount 495.8, key 71.20",
+    "V03, finding 1: amount 495.8, key 254.20"
+   ]
+  },
+  {
+   "case_id": "FB4-047",
+   "pair": "FB4-047",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 8839.8,
+   "money": {
+    "certain": {
+     "potential": 780.1,
+     "saved": 0.0,
+     "lost": 780.1
+    },
+    "disputable": {
+     "potential": 480.0,
+     "saved": 0.0,
+     "lost": 480.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 11882.8, key 14822.70 or 15302.70",
+    "V15, finding 1: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 8639.0, key 200.10",
+    "V15, finding 2: missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end",
+    "V20, finding 1: missing evidence: hospital_bill.items.3.units; missing evidence: visit_record.units_record.1.units_documented; amount 8639.0, key 580.00",
+    "V20, finding 2: missing evidence: hospital_bill.items.3.units; missing evidence: visit_record.units_record.1.units_documented; amount 200.8, key 580.00",
+    "V02, finding 1: missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount 8639.0, key 480.00",
+    "V02, finding 2: missing evidence: good_faith_estimate.estimate.1.expected_charge; missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount 200.8, key 480.00"
+   ]
+  },
+  {
+   "case_id": "FB4-048",
+   "pair": "FB4-048",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 415.5,
+     "saved": 144.5,
+     "lost": 271.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    }
+   ],
+   "why": [
+    "V05 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-049",
+   "pair": "FB4-049",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 418.0,
+   "money": {
+    "certain": {
+     "potential": 3132.8,
+     "saved": 0.0,
+     "lost": 3132.8
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 461.20",
+    "V23, finding 1: amount -1631.0, key 2513.00",
+    "V23, finding 2: missing evidence: hospital_bill.your_balance; missing evidence: insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible; amount -231.0, key 2513.00",
+    "V23, finding 3: missing evidence: hospital_bill.your_balance; amount 418.0, key 2513.00",
+    "V16, finding 1: missing evidence: hospital_bill_2.your_balance; missing evidence: insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob_2.applied_to_deductible; amount -1631.0, key 231.00",
+    "V16, finding 2: amount -231.0, key 231.00",
+    "V16, finding 3: missing evidence: hospital_bill_2.your_balance; missing evidence: insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob_2.applied_to_deductible; amount 418.0, key 231.00",
+    "V01, finding 1: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount -1631.0, key 388.80",
+    "V01, finding 2: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible; amount -231.0, key 388.80",
+    "V01, finding 3: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 418.0, key 388.80"
+   ]
+  },
+  {
+   "case_id": "FB4-050",
+   "pair": "FB4-050",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 333.3,
+   "money": {
+    "certain": {
+     "potential": 444.8,
+     "saved": 0.0,
+     "lost": 444.8
+    },
+    "disputable": {
+     "potential": 540.0,
+     "saved": 0.0,
+     "lost": 540.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 2877.0, key 14390.50 or 14930.50",
+    "V19, finding 1: missing evidence: hospital_bill.items.3.code or hospital_bill.items.3.charge; missing evidence: hospital_bill.items.5.code; amount 94.3, key 351.00",
+    "V19, finding 2: missing evidence: hospital_bill.items.3.code or hospital_bill.items.3.charge; missing evidence: hospital_bill.items.5.code; amount 239.0, key 351.00",
+    "V15, finding 1: missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end",
+    "V15, finding 2: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 239.0, key 93.80",
+    "V02, finding 1: missing evidence: good_faith_estimate.estimate.1.expected_charge; missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount 94.3, key 540.00",
+    "V02, finding 2: missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount 239.0, key 540.00"
+   ]
+  },
+  {
+   "case_id": "FB4-051",
+   "pair": "P03",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2430.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 2485.0, key 10809.60"
+   ]
+  },
+  {
+   "case_id": "FB4-052",
+   "pair": "FB4-052",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 25.77,
+   "money": {
+    "certain": {
+     "potential": 59.71,
+     "saved": 0.0,
+     "lost": 59.71
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 0.0, key 287.85",
+    "V09, finding 1: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice.medicare.1.service; amount 25.77, key 59.71",
+    "V09, finding 2: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice.medicare.1.service; amount 0.0, key 59.71",
+    "V12, finding 1: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount 25.77, key 34.05 (optional in this track)",
+    "V12, finding 2: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: surgeon_bill.lines.1.allowed or surgeon_bill.lines.2.allowed or surgeon_bill.lines.3.allowed; amount 0.0, key 34.05 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-053",
+   "pair": "P01",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 200.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 1459.0, key 1659.00"
+   ]
+  },
+  {
+   "case_id": "FB4-054",
+   "pair": "FB4-054",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 348.57,
+     "saved": 0.0,
+     "lost": 348.57
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V21",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 508.22, key 504.63",
+    "V21, finding 1: missing evidence: hospital_bill.lines.6.code; missing evidence: hospital_bill.lines.7.code; amount 584.58, key 84.00",
+    "V03, finding 1: amount 584.58, key 264.57"
+   ]
+  },
+  {
+   "case_id": "FB4-055",
+   "pair": "P04",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 19.96,
+     "saved": 0.0,
+     "lost": 19.96
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "doctor_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 45.9, key 25.94",
+    "error missed"
+   ]
+  },
+  {
+   "case_id": "FB4-056",
+   "pair": "FB4-056",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 64.6,
+   "money": {
+    "certain": {
+     "potential": 1224.88,
+     "saved": 0.0,
+     "lost": 1224.88
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 744.52",
+    "V15, finding 1: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 64.6, key 22.88",
+    "V15, finding 2: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 0.0, key 22.88",
+    "V15, finding 3: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 0.0, key 22.88",
+    "V07, finding 1: missing evidence: consent_form.notice_received_by_patient; amount 64.6, key 1202.00",
+    "V07, finding 2: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 0.0, key 1202.00",
+    "V07, finding 3: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 0.0, key 1202.00"
+   ]
+  },
+  {
+   "case_id": "FB4-057",
+   "pair": "FB4-057",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 43.0,
+   "money": {
+    "certain": {
+     "potential": 136.56,
+     "saved": 0.0,
+     "lost": 136.56
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 250.80",
+    "V20, finding 1: missing evidence: hospital_bill.lines.3.units; missing evidence: visit_record.units_record.1.units_documented; amount 162.76, key 16.80",
+    "V20, finding 2: missing evidence: hospital_bill.lines.3.units; missing evidence: visit_record.units_record.1.units_documented; amount 43.0, key 16.80",
+    "V20, finding 3: missing evidence: hospital_bill.lines.3.units; missing evidence: visit_record.units_record.1.units_documented; amount 0.0, key 16.80",
+    "V06, finding 1: amount 162.76, key 119.76",
+    "V06, finding 2: missing evidence: insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay; amount 43.0, key 119.76",
+    "V06, finding 3: missing evidence: insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay; missing evidence: payment_receipt.amount_paid or account_ledger.ledger.4.amount or account_ledger.ledger.6.amount; amount 0.0, key 119.76"
+   ]
+  },
+  {
+   "case_id": "FB4-058",
+   "pair": "FB4-058",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 647.6,
+   "money": {
+    "certain": {
+     "potential": 1016.3,
+     "saved": 0.0,
+     "lost": 1016.3
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 926.2, key 557.50",
+    "V19, finding 1: missing evidence: hospital_bill.items.5.code or hospital_bill.items.5.charge; missing evidence: hospital_bill.items.6.code; amount 647.6, key 235.80",
+    "V08, finding 1: missing evidence: assistance_application.household_income_for_the_last_12_months; amount 647.6, key 780.50"
+   ]
+  },
+  {
+   "case_id": "FB4-059",
+   "pair": "FB4-059",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": false,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 1,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "V12, finding 1: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; amount 30.0, key 190.90 (optional in this track)",
+    "V13, finding 1: amount 30.0, key 21.70 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-060",
+   "pair": "FB4-060",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 243.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 447.1, key 474.10"
+   ]
+  },
+  {
+   "case_id": "FB4-061",
+   "pair": "P09",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-062",
+   "pair": "FB4-062",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 377.4,
+     "saved": 0.0,
+     "lost": 377.4
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      3
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 60.00",
+    "V18, finding 1: missing evidence: hospital_bill.lines.3.code or hospital_bill.lines.3.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge",
+    "V18, finding 2: missing evidence: hospital_bill.lines.3.code or hospital_bill.lines.3.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge",
+    "V18, finding 3: missing evidence: hospital_bill.lines.3.code or hospital_bill.lines.3.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge",
+    "V05, finding 1: missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan",
+    "V05, finding 2: missing evidence: insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay; missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan",
+    "V05, finding 3: missing evidence: insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay; missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan",
+    "V17, finding 1: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 0.0, key 67.10",
+    "V17, finding 2: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 0.0, key 67.10",
+    "V17, finding 3: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 0.0, key 67.10"
+   ]
+  },
+  {
+   "case_id": "FB4-063",
+   "pair": "P04",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": true,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": []
+  },
+  {
+   "case_id": "FB4-064",
+   "pair": "FB4-064",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 1474.0,
+   "money": {
+    "certain": {
+     "potential": 1463.75,
+     "saved": 0.0,
+     "lost": 1463.75
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V14",
+     "at": [
+      "hospital_bill",
+      8
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V08",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 1355.0, key 747.25",
+    "V14, finding 1: missing evidence: hospital_bill.items.8.code; missing evidence: visit_record.procedures.1.body_site or visit_record.procedures.2.body_site; amount 1474.0, key 417.60",
+    "V08, finding 1: missing evidence: assistance_application.household_income_for_the_last_12_months; amount 1474.0, key 1046.15"
+   ]
+  },
+  {
+   "case_id": "FB4-065",
+   "pair": "FB4-065",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 717.52,
+   "money": {
+    "certain": {
+     "potential": 476.68,
+     "saved": 0.0,
+     "lost": 476.68
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V14",
+     "at": [
+      "surgeon_bill",
+      4
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 220.28",
+    "V10, finding 1: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from",
+    "V10, finding 2: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 628.25, key 17.79",
+    "V10, finding 3: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 71.48, key 17.79",
+    "V14, finding 1: missing evidence: surgeon_bill.lines.4.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 17.79, key 5.94",
+    "V14, finding 2: missing evidence: surgeon_bill.lines.4.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 628.25, key 5.94",
+    "V14, finding 3: missing evidence: surgeon_bill.lines.4.code; missing evidence: visit_record_2.procedures.1.body_site or visit_record_2.procedures.2.body_site; amount 71.48, key 5.94",
+    "V09, finding 1: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 17.79, key 452.95",
+    "V09, finding 2: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 628.25, key 452.95",
+    "V09, finding 3: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 71.48, key 452.95",
+    "V13, finding 1: missing evidence: surgeon_bill.lines.1.code; missing evidence: surgeon_bill.lines.2.allowed; amount 17.79, key 20.56 (optional in this track)",
+    "V13, finding 2: missing evidence: surgeon_bill.lines.1.code; missing evidence: surgeon_bill.lines.2.allowed; amount 628.25, key 20.56 (optional in this track)",
+    "V13, finding 3: missing evidence: surgeon_bill.lines.1.code; missing evidence: surgeon_bill.lines.2.allowed; amount 71.48, key 20.56 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-066",
+   "pair": "FB4-066",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3805.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 27652.0, key 28860.00"
+   ]
+  },
+  {
+   "case_id": "FB4-067",
+   "pair": "FB4-067",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 24.0,
+   "money": {
+    "certain": {
+     "potential": 831.67,
+     "saved": 0.0,
+     "lost": 831.67
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 1641.17, key 914.54",
+    "V11, finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 24.0, key 11.09",
+    "V11, finding 2: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 0.0, key 11.09",
+    "V09, finding 1: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice.medicare.1.service; amount 24.0, key 820.58",
+    "V09, finding 2: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice.medicare.1.service; amount 0.0, key 820.58"
+   ]
+  },
+  {
+   "case_id": "FB4-068",
+   "pair": "FB4-068",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 412.24,
+   "money": {
+    "certain": {
+     "potential": 739.54,
+     "saved": 0.0,
+     "lost": 739.54
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 1041.74, key 391.50",
+    "V18, finding 1: missing evidence: hospital_bill.lines.5.code or hospital_bill.lines.5.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge; amount -412.24, key 36.60",
+    "V16, finding 1: missing evidence: hospital_bill.your_balance or hospital_bill.your_share; missing evidence: insurer_eob_3.your_share or insurer_eob_3.claim.1.you_pay; amount -412.24, key 290.70",
+    "V06, finding 1: missing evidence: payment_receipt.amount_paid or account_ledger.ledger.4.amount or account_ledger.ledger.6.amount; amount -412.24, key 412.24"
+   ]
+  },
+  {
+   "case_id": "FB4-069",
+   "pair": "FB4-069",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 472.1,
+     "saved": 0.0,
+     "lost": 472.1
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      6
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 405.6, key 365.10",
+    "V19, finding 1: missing evidence: hospital_bill.lines.6.code or hospital_bill.lines.6.charge; missing evidence: hospital_bill.lines.5.code; amount 510.6, key 94.80",
+    "V17, finding 1: missing evidence: insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 510.6, key 238.40",
+    "V03, finding 1: amount 510.6, key 138.90"
+   ]
+  },
+  {
+   "case_id": "FB4-070",
+   "pair": "FB4-070",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 21.66,
+   "money": {
+    "certain": {
+     "potential": 18.9,
+     "saved": 0.0,
+     "lost": 18.9
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 41.31, key 12.38",
+    "V11, finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: doctor_bill.lines.1.date or doctor_bill.lines.1.charge; amount 21.66, key 18.90",
+    "V12, finding 1: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care; missing evidence: doctor_bill.lines.1.allowed or doctor_bill.lines.2.allowed; amount 21.66, key 10.04 (optional in this track)"
+   ]
+  },
+  {
+   "case_id": "FB4-071",
+   "pair": "FB4-071",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 272.66,
+     "saved": 102.9,
+     "lost": 169.76
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "V06, finding 1: amount 352.24, key 169.76"
+   ]
+  },
+  {
+   "case_id": "FB4-072",
+   "pair": "FB4-072",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2524.0,
+   "money": {
+    "certain": {
+     "potential": 1761.0,
+     "saved": 0.0,
+     "lost": 1761.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 1192.75, key 763.00",
+    "V07, finding 1: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 1331.25, key 1197.00",
+    "V07, finding 2: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount 1192.75, key 1197.00",
+    "V17, finding 1: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay; amount 1331.25, key 564.00",
+    "V17, finding 2: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 1192.75, key 564.00"
+   ]
+  },
+  {
+   "case_id": "FB4-073",
+   "pair": "P07",
+   "variant": "error",
+   "valid": true,
+   "caught": true,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": true,
+   "total_right": true,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 279.0,
+     "saved": 279.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": true,
+     "scored": true
+    }
+   ],
+   "why": []
+  },
+  {
+   "case_id": "FB4-074",
+   "pair": "FB4-074",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 762.0,
+   "money": {
+    "certain": {
+     "potential": 2980.5,
+     "saved": 208.0,
+     "lost": 2772.5
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      7
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 0.0, key 683.50",
+    "V18, finding 1: missing evidence: hospital_bill.items.7.code or hospital_bill.items.7.charge; missing evidence: doctor_bill.items.1.code or doctor_bill.items.1.charge; amount 762.0, key 21.00",
+    "V18, finding 2: missing evidence: hospital_bill.items.7.code or hospital_bill.items.7.charge; missing evidence: doctor_bill.items.1.code or doctor_bill.items.1.charge; amount 1964.0, key 21.00",
+    "V23, finding 1: missing evidence: hospital_bill.your_balance; missing evidence: insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible; amount 762.0, key 2705.00",
+    "V23, finding 2: amount 1964.0, key 2705.00",
+    "V01, finding 1: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible; amount 762.0, key 46.50",
+    "V01, finding 2: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 1964.0, key 46.50"
+   ]
+  },
+  {
+   "case_id": "FB4-075",
+   "pair": "FB4-075",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 950.0,
+   "money": {
+    "certain": {
+     "potential": 1000.5,
+     "saved": 0.0,
+     "lost": 1000.5
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V23",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V01",
+     "at": [
+      "hospital_bill_2",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 950.0, key 882.50",
+    "V23, finding 1: missing evidence: hospital_bill.your_balance; amount 0.0, key 933.00",
+    "V23, finding 2: missing evidence: hospital_bill.your_balance; missing evidence: insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible; amount 950.0, key 933.00",
+    "V23, finding 3: missing evidence: hospital_bill.your_balance; amount 0.0, key 933.00",
+    "V01, finding 1: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 0.0, key 67.50",
+    "V01, finding 2: missing evidence: insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible; amount 950.0, key 67.50",
+    "V01, finding 3: missing evidence: insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible; amount 0.0, key 67.50"
+   ]
+  },
+  {
+   "case_id": "FB4-076",
+   "pair": "FB4-076",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 5529.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V22",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false,
+     "scored": false
+    },
+    {
+     "rule": "V04",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 5529.0, key 3735.77 or 5556.00",
+    "V22, finding 1: evidence names a document that is not in the case; amount 5529.0, key 1820.23 (optional in this track)",
+    "V04, finding 1: evidence names a document that is not in the case; amount kind 'can_dispute'; amount 5529.0, key 0.00"
+   ]
+  },
+  {
+   "case_id": "FB4-077",
+   "pair": "FB4-077",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 317.9,
+     "saved": 41.4,
+     "lost": 276.5
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 73.5, key 49.00",
+    "V05 missed",
+    "V17 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-078",
+   "pair": "FB4-078",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 4,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 4,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "finding 4 is a false alarm",
+    "total owed 1686.86, key 1758.15"
+   ]
+  },
+  {
+   "case_id": "FB4-079",
+   "pair": "FB4-079",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 18.69,
+   "money": {
+    "certain": {
+     "potential": 123.98,
+     "saved": 0.0,
+     "lost": 123.98
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V11",
+     "at": [
+      "surgeon_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 0.0, key 6.36",
+    "V10, finding 1: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 18.69, key 111.65",
+    "V11, finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: surgeon_bill.lines.1.date or surgeon_bill.lines.1.charge; amount 18.69, key 12.33"
+   ]
+  },
+  {
+   "case_id": "FB4-080",
+   "pair": "FB4-080",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 122.99,
+   "money": {
+    "certain": {
+     "potential": 286.0,
+     "saved": 0.0,
+     "lost": 286.0
+    },
+    "disputable": {
+     "potential": 450.0,
+     "saved": 0.0,
+     "lost": 450.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V20",
+     "at": [
+      "hospital_bill",
+      5
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 8887.91, key 10458.80 or 10908.80",
+    "V20, finding 1: missing evidence: hospital_bill.items.5.units",
+    "V20, finding 2: missing evidence: hospital_bill.items.5.units; amount -122.99, key 286.00",
+    "V02, finding 1: missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount kind 'not_owed'; amount 0.0, key 450.00",
+    "V02, finding 2: missing evidence: good_faith_estimate.estimate.1.expected_charge; missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount kind 'refund_due'; amount -122.99, key 450.00"
+   ]
+  },
+  {
+   "case_id": "FB4-081",
+   "pair": "FB4-081",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 179.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 569.75, key 748.75"
+   ]
+  },
+  {
+   "case_id": "FB4-082",
+   "pair": "P02",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-083",
+   "pair": "FB4-083",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 37.33,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 74.45, key 110.80"
+   ]
+  },
+  {
+   "case_id": "FB4-084",
+   "pair": "FB4-084",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 270.0,
+   "money": {
+    "certain": {
+     "potential": 269.8,
+     "saved": 0.0,
+     "lost": 269.8
+    },
+    "disputable": {
+     "potential": 950.0,
+     "saved": 0.0,
+     "lost": 950.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V02",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 2 is a false alarm",
+    "total owed 5870.4, key 32916.60 or 33866.60",
+    "V15, finding 1: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 1949.0, key 269.80",
+    "V15, finding 2: missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end",
+    "V02, finding 1: amount 1949.0, key 950.00",
+    "V02, finding 2: missing evidence: good_faith_estimate.estimate.1.expected_charge; missing evidence: hospital_bill.total_charges or hospital_bill.your_balance; amount 270.0, key 950.00"
+   ]
+  },
+  {
+   "case_id": "FB4-085",
+   "pair": "P05",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": true,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": true,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm"
+   ]
+  },
+  {
+   "case_id": "FB4-086",
+   "pair": "FB4-086",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 694.2,
+   "money": {
+    "certain": {
+     "potential": 345.3,
+     "saved": 0.0,
+     "lost": 345.3
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V05",
+     "at": [
+      "imaging_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 348.90",
+    "V18, finding 1: missing evidence: hospital_bill.lines.2.code or hospital_bill.lines.2.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge; amount 327.0, key 18.30",
+    "V18, finding 2: missing evidence: hospital_bill.lines.2.code or hospital_bill.lines.2.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge; amount 348.9, key 18.30",
+    "V18, finding 3: missing evidence: hospital_bill.lines.2.code or hospital_bill.lines.2.charge; missing evidence: doctor_bill.lines.1.code or doctor_bill.lines.1.charge",
+    "V05, finding 1: missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan",
+    "V05, finding 2: missing evidence: insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay; missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan; amount 348.9, key 327.00",
+    "V05, finding 3: missing evidence: insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay; missing evidence: insurer_eob.network_status or imaging_order.reason or plan_summary.grandfathered_plan; amount 18.3, key 327.00"
+   ]
+  },
+  {
+   "case_id": "FB4-087",
+   "pair": "P05",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 24.0,
+     "saved": 0.0,
+     "lost": 24.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 199.4, key 175.40",
+    "finding 1: missing evidence: hospital_bill.lines.4.code or hospital_bill.lines.4.charge; missing evidence: hospital_bill.lines.5.code; amount kind 'none'; amount 0.0, key 24.00"
+   ]
+  },
+  {
+   "case_id": "FB4-088",
+   "pair": "FB4-088",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 3800.0,
+   "money": {
+    "certain": {
+     "potential": 5022.5,
+     "saved": 625.4,
+     "lost": 4397.1
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V19",
+     "at": [
+      "surgeon_bill",
+      2
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V07",
+     "at": [
+      "surgeon_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 3 is a false alarm",
+    "finding 4 is a false alarm",
+    "total owed 1281.9, key 714.00",
+    "V19, finding 1: missing evidence: surgeon_bill.items.2.code or surgeon_bill.items.2.charge; missing evidence: surgeon_bill.items.1.code; amount 3800.0, key 928.00",
+    "V19, finding 3: missing evidence: surgeon_bill.items.2.code or surgeon_bill.items.2.charge; missing evidence: surgeon_bill.items.1.code",
+    "V19, finding 4: missing evidence: surgeon_bill.items.2.code or surgeon_bill.items.2.charge; missing evidence: surgeon_bill.items.1.code; most cited lines do not carry a fact",
+    "V15, finding 1: missing evidence: anesthesia_bill.share_of_full_price_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.cases_directed_at_the_same_time; amount 3800.0, key 65.25",
+    "V15, finding 3: missing evidence: anesthesia_bill.share_of_full_price_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.cases_directed_at_the_same_time",
+    "V15, finding 4: missing evidence: anesthesia_bill.share_of_full_price_billed or anesthesia_bill.lines.1.charge; missing evidence: anesthesia_record.cases_directed_at_the_same_time; most cited lines do not carry a fact",
+    "V07, finding 1: missing evidence: consent_form.notice_received_by_patient",
+    "V07, finding 3: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; amount kind 'none'; amount 0.0, key 2871.00",
+    "V07, finding 4: missing evidence: consent_form.notice_received_by_patient; missing evidence: surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay; most cited lines do not carry a fact; amount 0.0, key 2871.00",
+    "V17, finding 1: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount 3800.0, key 532.85",
+    "V17, finding 3: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; amount kind 'none'; amount 0.0, key 532.85",
+    "V17, finding 4: missing evidence: insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay; most cited lines do not carry a fact; amount 0.0, key 532.85"
+   ]
+  },
+  {
+   "case_id": "FB4-089",
+   "pair": "FB4-089",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 743.96,
+     "saved": 504.0,
+     "lost": 239.96
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V16",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V03",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 857.0, key 617.04",
+    "V03, finding 2: amount 504.0, key 239.96"
+   ]
+  },
+  {
+   "case_id": "FB4-090",
+   "pair": "FB4-090",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 0,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 0,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 131.88,
+     "saved": 123.48,
+     "lost": 8.4
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      4
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V06",
+     "at": [
+      "",
+      0
+     ],
+     "caught": true,
+     "scored": true
+    }
+   ],
+   "why": [
+    "total owed 148.4, key 140.00",
+    "V18 missed"
+   ]
+  },
+  {
+   "case_id": "FB4-091",
+   "pair": "FB4-091",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 780.5,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 0.0, key 1780.50"
+   ]
+  },
+  {
+   "case_id": "FB4-092",
+   "pair": "P07",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 1116.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 2060.0, key 3176.00"
+   ]
+  },
+  {
+   "case_id": "FB4-093",
+   "pair": "FB4-093",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 2,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 311.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 0.0, key 642.80"
+   ]
+  },
+  {
+   "case_id": "FB4-094",
+   "pair": "FB4-094",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 3,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 3,
+   "neutral": 0,
+   "wrongly_challenged_usd": 876.92,
+   "money": {
+    "certain": {
+     "potential": 648.04,
+     "saved": 0.0,
+     "lost": 648.04
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V10",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V09",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "finding 3 is a false alarm",
+    "total owed 0.0, key 228.88",
+    "V10, finding 1: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from",
+    "V10, finding 2: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 747.87, key 71.29",
+    "V10, finding 3: missing evidence: hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date; missing evidence: hospital_bill_2.admission_date or medicare_notice_2.inpatient_stay_from; amount 57.76, key 71.29",
+    "V09, finding 1: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 71.29, key 576.75",
+    "V09, finding 2: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 747.87, key 576.75",
+    "V09, finding 3: missing evidence: drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used; missing evidence: doctor_bill.items.1.units or medicare_notice_3.medicare.1.service; amount 57.76, key 576.75"
+   ]
+  },
+  {
+   "case_id": "FB4-095",
+   "pair": "P09",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 58.0,
+     "saved": 0.0,
+     "lost": 58.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V17",
+     "at": [
+      "",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 127.0, key 69.00",
+    "finding 1: missing evidence: insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs; missing evidence: hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay; amount 0.0, key 58.00"
+   ]
+  },
+  {
+   "case_id": "FB4-096",
+   "pair": "FB4-096",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 0.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 0.0, key 855.60"
+   ]
+  },
+  {
+   "case_id": "FB4-097",
+   "pair": "FB4-097",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 2645.0,
+   "money": {
+    "certain": {
+     "potential": 2645.0,
+     "saved": 22.0,
+     "lost": 2623.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V18",
+     "at": [
+      "hospital_bill",
+      2
+     ],
+     "caught": true,
+     "scored": true
+    },
+    {
+     "rule": "V24",
+     "at": [
+      "hospital_bill",
+      0
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 2 is a false alarm",
+    "total owed 2423.0, key 22.00",
+    "V24, finding 2: missing evidence: aid_application.household_income_for_the_last_12_months or aid_application.people_in_household; missing evidence: hospital_bill.your_balance; most cited lines do not carry a fact"
+   ]
+  },
+  {
+   "case_id": "FB4-098",
+   "pair": "FB4-098",
+   "variant": "clean",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 663.0,
+   "money": {
+    "certain": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 0.0, key 663.00"
+   ]
+  },
+  {
+   "case_id": "FB4-099",
+   "pair": "P03",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 2,
+   "hard_negatives_flagged": 0,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 2,
+   "neutral": 0,
+   "wrongly_challenged_usd": 224.0,
+   "money": {
+    "certain": {
+     "potential": 221.4,
+     "saved": 0.0,
+     "lost": 221.4
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V15",
+     "at": [
+      "anesthesia_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "finding 2 is a false alarm",
+    "total owed 3663.0, key 10809.60",
+    "finding 1: missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 224.0, key 221.40",
+    "finding 2: missing evidence: anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge; missing evidence: anesthesia_record.anesthesia_start or anesthesia_record.anesthesia_end; amount 0.0, key 221.40"
+   ]
+  },
+  {
+   "case_id": "FB4-100",
+   "pair": "FB4-100",
+   "variant": "error",
+   "valid": true,
+   "caught": false,
+   "clean": false,
+   "extra_findings": 1,
+   "hard_negatives_flagged": 1,
+   "owes_right": false,
+   "scored_balance": true,
+   "counts": true,
+   "fully_right": false,
+   "total_right": false,
+   "false_alarms": 1,
+   "neutral": 0,
+   "wrongly_challenged_usd": 63.27,
+   "money": {
+    "certain": {
+     "potential": 17.87,
+     "saved": 0.0,
+     "lost": 17.87
+    },
+    "disputable": {
+     "potential": 0.0,
+     "saved": 0.0,
+     "lost": 0.0
+    }
+   },
+   "problems": [
+    {
+     "rule": "V11",
+     "at": [
+      "doctor_bill",
+      1
+     ],
+     "caught": false,
+     "scored": true
+    },
+    {
+     "rule": "V12",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    },
+    {
+     "rule": "V13",
+     "at": [
+      "doctor_bill",
+      0
+     ],
+     "caught": false,
+     "scored": false
+    }
+   ],
+   "why": [
+    "finding 1 is a false alarm",
+    "total owed 249.2, key 73.30",
+    "V11, finding 1: missing evidence: surgery_record.date_of_surgery; missing evidence: doctor_bill.lines.1.date or doctor_bill.lines.1.charge; amount 63.27, key 17.87",
+    "V12, finding 1: missing evidence: visit_record.place_of_care or visit_record_2.place_of_care or visit_record_3.place_of_care or visit_record_4.place_of_care or visit_record_5.place_of_care; amount 63.27, key 200.56 (optional in this track)",
+    "V13, finding 1: missing evidence: doctor_bill.lines.2.code; missing evidence: doctor_bill.lines.3.allowed; amount 63.27, key 20.74 (optional in this track)"
+   ]
+  }
+ ]
+}

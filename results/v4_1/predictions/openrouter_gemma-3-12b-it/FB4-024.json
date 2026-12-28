@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Surgeon's bill shows a balance of $2,639.25, but the EOB indicates you should only owe $197.25 for the surgeon's services.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 2442.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierlea Surgery Group",
+   "next_step": "Contact Osierlea Surgery Group and provide them with a copy of the EOB to correct the bill."
+  },
+  {
+   "what_is_wrong": "Hospital bill shows a balance of $1,439.25, but the EOB indicates you should only owe $1,439.25 for the hospital's services.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rushcote Regional Hospital",
+   "next_step": "Contact Rushcote Regional Hospital and provide them with a copy of the EOB to correct the bill."
+  },
+  {
+   "what_is_wrong": "You signed a consent form (line 14) waiving your federal protections against balance billing, which means you agreed to pay the full charge.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 14
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "None",
+   "next_step": "Understand that by signing the form, you agreed to the higher charges."
+  }
+ ],
+ "patient_should_owe": 197.25,
+ "questions": [
+  "The surgeon's group is out of network according to the EOB (line 6), but the hospital is in network (line 10). Was this expected?",
+  "The EOB states that $5,092.00 has been counted toward your yearly limit (line 10). How much of your yearly limit remains?"
+ ],
+ "case_id": "FB4-024"
+}

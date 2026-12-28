@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Account WR-31874 was incorrectly included in the collection notice and credit report.",
+   "evidence": [
+    {
+     "document": "collection_notice",
+     "line": 10
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 9
+    }
+   ],
+   "amount_usd": 640.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Wexcombe Regional Hospital",
+   "next_step": "Contact Wexcombe Regional Hospital and request they remove WR-31874 from your credit report and stop collection efforts. Provide documentation showing the bill is disputed."
+  }
+ ],
+ "patient_should_owe": 1180.0,
+ "questions": [],
+ "case_id": "FB4-015"
+}

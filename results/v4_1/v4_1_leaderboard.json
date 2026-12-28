@@ -59,6 +59,26 @@
    "wrongly_challenged": 1279.55,
    "original_metric": 53,
    "original_pairs": 80
+  },
+  "gemma-3-12b-it": {
+   "cases_fully_right": 0,
+   "units": 80,
+   "problems_found": 13,
+   "problems": 140,
+   "right_total": 21,
+   "total_cases": 99,
+   "false_alarms": 142,
+   "cases_with_a_false_alarm": 82,
+   "f1": 0.088,
+   "certain_potential": 59848.93,
+   "certain_saved": 3149.68,
+   "certain_lost": 56699.25,
+   "average_share_saved": 0.07877957048461925,
+   "disputable_potential": 9786.4,
+   "disputable_saved": 0.0,
+   "wrongly_challenged": 106849.64,
+   "original_metric": 0,
+   "original_pairs": 80
   }
  },
  "lookup_optional": {
@@ -120,6 +140,26 @@
    "disputable_saved": 1920.0,
    "wrongly_challenged": 1279.55,
    "original_metric": 53,
+   "original_pairs": 80
+  },
+  "gemma-3-12b-it": {
+   "cases_fully_right": 1,
+   "units": 79,
+   "problems_found": 13,
+   "problems": 125,
+   "right_total": 24,
+   "total_cases": 99,
+   "false_alarms": 142,
+   "cases_with_a_false_alarm": 82,
+   "f1": 0.093,
+   "certain_potential": 59269.35,
+   "certain_saved": 3149.68,
+   "certain_lost": 56119.67,
+   "average_share_saved": 0.08271854900885021,
+   "disputable_potential": 2870.0,
+   "disputable_saved": 0.0,
+   "wrongly_challenged": 106849.64,
+   "original_metric": 0,
    "original_pairs": 80
   }
  },

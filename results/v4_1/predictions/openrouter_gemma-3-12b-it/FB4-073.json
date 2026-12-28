@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill lists 5 units of the 'Heart damage blood test' (code 84484) but the visit record shows 4 units.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 279.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cindercote Medical Center billing department",
+   "next_step": "Contact the billing department and point out the discrepancy. Request a corrected bill."
+  }
+ ],
+ "patient_should_owe": 3176.0,
+ "questions": [],
+ "case_id": "FB4-073"
+}

@@ -1,0 +1,48 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia group changed after the good faith estimate, but there's no new estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 10
+    },
+    {
+     "document": "anesthesia_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Tamarack Anesthesia Associates",
+   "next_step": "Contact Tamarack Anesthesia Associates and request a new good faith estimate reflecting the change in providers and charges."
+  },
+  {
+   "what_is_wrong": "The hospital bill is higher than the good faith estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 11
+    },
+    {
+     "document": "hospital_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 170.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Larkmere Surgical Hospital",
+   "next_step": "Contact Larkmere Surgical Hospital and dispute the difference between the bill and the good faith estimate."
+  }
+ ],
+ "patient_should_owe": 8260.0,
+ "questions": [
+  "Should I be concerned about the change in anesthesia providers and the lack of a new estimate?",
+  "Is the $170 difference between the hospital bill and the estimate a substantial difference, triggering the dispute process?"
+ ],
+ "case_id": "FB4-017"
+}

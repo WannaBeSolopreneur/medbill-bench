@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill is substantially higher than the good faith estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 3805.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Copperham General Hospital",
+   "next_step": "Start a dispute process with Copperham General Hospital as described in the good faith estimate (line 12)."
+  }
+ ],
+ "patient_should_owe": 27652.0,
+ "questions": [],
+ "case_id": "FB4-066"
+}

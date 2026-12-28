@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient initially paid $976.00 based on the first EOB (insurer_eob, line 11), but the insurance company later corrected the EOB (insurer_eob_2, line 11) and reduced the patient's share to $512.32. The hospital account ledger (account_ledger, line 12) shows a refund of $463.68 to the patient.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 463.68,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Yarrowcroft General Hospital",
+   "next_step": "Confirm the refund was received and that the account ledger reflects the correct patient share of $512.32."
+  },
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill, line 21) states the patient's share is $549.00, but the third EOB (insurer_eob_3, line 10) states the patient's share is $549.00. The account ledger (account_ledger, line 13) shows a zero balance due from the patient.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 10
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Yarrowcroft General Hospital",
+   "next_step": "Confirm the account ledger is correct and that the patient does not owe any further amount."
+  }
+ ],
+ "patient_should_owe": 512.32,
+ "questions": [
+  "Did the patient receive the $463.68 refund?",
+  "Is the account ledger balance of $0.00 correct, considering the corrected EOB?"
+ ],
+ "case_id": "FB4-035"
+}

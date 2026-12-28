@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient's balance is higher than it should be.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 164.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchmere Mutual Health Plan",
+   "next_step": "Contact Larchmere Mutual Health Plan and ask them to correct the bill to reflect the allowed amount of $238.00."
+  }
+ ],
+ "patient_should_owe": 238.0,
+ "questions": [],
+ "case_id": "FB4-033"
+}

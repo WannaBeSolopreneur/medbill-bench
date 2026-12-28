@@ -1,0 +1,40 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The discount applied is not correct.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 235.94,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Mossrigg Regional Hospital",
+   "next_step": "Contact the hospital billing department and request a recalculation of the financial assistance discount based on the policy. The policy states a 75% discount for income between 250% and 300% of the poverty guideline. The bill shows a $2,925.75 discount, which is more than 75% of the total charges ($3,901.00). The correct discount should be 75% of $3,901.00 = $2,925.75. The hospital bill shows a balance of $975.25 after the discount. The correct balance should be $975.25 - ($2,925.75 - 235.94) = $0.00."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-044"
+}

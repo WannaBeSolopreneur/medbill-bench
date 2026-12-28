@@ -1,0 +1,61 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill and doctor's bill both charge for 'Doctor's reading, test 73610'. The hospital charges $19.00 and the doctor charges $28.00 for the same service.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 9.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Quillfell Medical Center and Clovershaw Radiology Group",
+   "next_step": "Contact both providers to inquire about the duplicate charge and request an adjustment."
+  },
+  {
+   "what_is_wrong": "The hospital bill lists a total charge of $2,547.00, but the policy states that amounts generally billed are 42% of gross charges. The hospital is charging the full amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_policy",
+     "line": 10
+    }
+   ],
+   "amount_usd": 1387.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Quillfell Medical Center",
+   "next_step": "Contact Quillfell Medical Center and request that they apply the 42% discount as stated in their financial assistance policy."
+  },
+  {
+   "what_is_wrong": "The patient's household income is $143,214.00. According to the policy, this is above 300% of the federal poverty guideline, so the patient is not eligible for financial assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "N/A",
+   "next_step": "N/A"
+  }
+ ],
+ "patient_should_owe": 2565.0,
+ "questions": [
+  "What is the federal poverty guideline for a household of 7 people?",
+  "Is the 42% discount applied to the total charges or just the emergency visit?"
+ ],
+ "case_id": "FB4-039"
+}

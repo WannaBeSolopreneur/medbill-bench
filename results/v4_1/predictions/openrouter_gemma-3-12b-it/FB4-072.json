@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon is out-of-network, but you signed a consent form waiving your right to protection against balance billing.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    },
+    {
+     "document": "consent_form",
+     "line": 8
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    }
+   ],
+   "amount_usd": 1331.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowstead Surgery Group",
+   "next_step": "Because you signed the consent form, you are responsible for the full charge. However, you can review the consent form to ensure you understood the implications of signing it. If you believe you were misled, you may want to consult with an attorney."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $1,192.75, but the insurer's EOB confirms you owe that amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 1192.75,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowbrae Medical Center",
+   "next_step": "Pay the $1,192.75 to Fallowbrae Medical Center."
+  }
+ ],
+ "patient_should_owe": 1192.75,
+ "questions": [
+  "Did you fully understand the consent form before signing it?",
+  "Is the $7,487.00 counted toward the yearly limit accurate?"
+ ],
+ "case_id": "FB4-072"
+}

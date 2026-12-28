@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a patient payment of -$762.00, which is unusual. It should be a positive amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 762.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center billing department",
+   "next_step": "Contact Rowanbeck Medical Center billing department and ask them to correct the negative patient payment. You should not be charged for this amount."
+  },
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a balance of $2,726.00, but the insurer EOB (insurer_eob) shows you paid $762.00. The balance should be lower.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1964.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanbeck Medical Center billing department",
+   "next_step": "Contact Rowanbeck Medical Center billing department and provide them with a copy of the EOB. They should adjust your balance to reflect the amount paid by the insurance company."
+  },
+  {
+   "what_is_wrong": "The Hazelstead Imaging Hospital bill (hospital_bill_2) shows a balance of $908.00, but the insurer EOB (insurer_eob_2) shows you paid $700.00. The balance should be lower.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": 208.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hazelstead Imaging Hospital billing department",
+   "next_step": "Contact Hazelstead Imaging Hospital billing department and provide them with a copy of the EOB. They should adjust your balance to reflect the amount paid by the insurance company."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The plan summary (plan_summary) states an in-network deductible of $1,400.00. The insurer EOB (insurer_eob) shows $762.00 applied to the deductible for the first bill. Is the deductible fully met, and how does this affect the second bill?",
+  "The doctor's bill (doctor_bill) and the reading report (reading_report) both reference code 71046-26, but the hospital bill (hospital_bill) does not. Is this a billing error?"
+ ],
+ "case_id": "FB4-074"
+}

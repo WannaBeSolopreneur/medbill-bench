@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The imaging bill shows a balance of $246.00, but the EOB shows the patient paid $246.00 and the insurance paid $0.00.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 246.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Wrencroft Breast Imaging Center and Hazelfell Mutual Health Plan",
+   "next_step": "Contact Wrencroft Breast Imaging Center and Hazelfell Mutual Health Plan to resolve the billing discrepancy."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $417.00, but the EOB shows the patient paid $417.00 and the insurance paid $1,668.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    }
+   ],
+   "amount_usd": 417.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pewterthwaite General Hospital and Hazelfell Mutual Health Plan",
+   "next_step": "Contact Pewterthwaite General Hospital and Hazelfell Mutual Health Plan to resolve the billing discrepancy."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The plan summary states the deductible is $2,500.00, but the EOBs indicate the deductible was applied for both the imaging and hospital bills. Is the deductible being applied correctly?",
+  "The hospital bill lists multiple procedures and charges. Can I get a detailed breakdown of each charge to ensure accuracy?"
+ ],
+ "case_id": "FB4-098"
+}

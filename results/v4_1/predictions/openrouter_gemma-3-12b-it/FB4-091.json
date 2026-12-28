@@ -1,0 +1,28 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a 'Your share' of $1,780.50, but the financial assistance policy limits charges to 42% of gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    }
+   ],
+   "amount_usd": 780.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Coppercombe Medical Center billing department",
+   "next_step": "Contact the hospital billing department and inform them of the financial assistance approval and the 42% charge limit. Provide copies of the assistance letter and policy."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-091"
+}

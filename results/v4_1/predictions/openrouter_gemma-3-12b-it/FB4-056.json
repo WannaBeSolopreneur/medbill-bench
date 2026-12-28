@@ -1,0 +1,61 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Surgeon bill balance is incorrect.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    }
+   ],
+   "amount_usd": 64.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Thornfell Surgery Group",
+   "next_step": "Contact Thornfell Surgery Group and inform them that your balance should be $0.00, as per the insurer's EOB."
+  },
+  {
+   "what_is_wrong": "Anesthesia bill balance is incorrect.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Ravenwold Anesthesia Partners",
+   "next_step": "Contact Ravenwold Anesthesia Partners and inform them that your balance should be $0.00, as the allowed amount was paid by the insurer."
+  },
+  {
+   "what_is_wrong": "Hospital bill balance is incorrect.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hollyholt Medical Center",
+   "next_step": "Contact Hollyholt Medical Center and inform them that your balance should be $0.00, as the allowed amount was paid by the insurer."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The consent form mentions 'Good faith estimate of the surgeon charge: $1,848.00'. Is this estimate different from the actual charge?",
+  "The surgeon is out of network, but you signed a consent form. Do you understand the implications of signing this form?"
+ ],
+ "case_id": "FB4-056"
+}

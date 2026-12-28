@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported your debt to credit agencies before the earliest reporting date.",
+   "evidence": [
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    }
+   ],
+   "amount_usd": 4205.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Cloverham General Hospital",
+   "next_step": "Dispute the credit report with the credit agencies and the hospital. Provide the collection notice showing the earliest reporting date."
+  }
+ ],
+ "patient_should_owe": 4205.0,
+ "questions": [
+  "Is financial assistance available to you? The bills mention it, and it could reduce your balance.",
+  "Do you have any documentation showing you applied for financial assistance?"
+ ],
+ "case_id": "FB4-036"
+}

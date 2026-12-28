@@ -1,0 +1,37 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's bill shows a balance of $4,120.00, but the insurer's EOB indicates you should only owe $520.00.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 3600.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Redgate Shoulder Surgery Group",
+   "next_step": "Contact Redgate Shoulder Surgery Group and provide them with a copy of the EOB to correct the bill."
+  },
+  {
+   "what_is_wrong": "You signed a consent form to waive your protections against balance billing.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 16
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "N/A",
+   "next_step": "Understand that by signing this form, you agreed to potentially pay the full out-of-network charge."
+  }
+ ],
+ "patient_should_owe": 520.0,
+ "questions": [],
+ "case_id": "FB4-005"
+}

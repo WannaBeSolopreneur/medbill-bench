@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's bill shows a balance of $18.69.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 18.69,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Medicare",
+   "next_step": "The surgeon's bill states that the practice accepts Medicare prices and the allowed amounts are the Medicare fee schedule amounts. The patient's share is 20% of the allowed amount. The bill shows the patient's share as $18.69, which is correct."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-079"
+}

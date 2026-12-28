@@ -1,0 +1,28 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill says your coinsurance rate is 20%, but the plan summary says your coinsurance after the deductible is 20%. The EOB shows you paid 20% coinsurance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "plan_summary",
+     "line": 6
+    },
+    {
+     "document": "insurer_eob",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "Insurance company or hospital billing department",
+   "next_step": "Confirm the correct coinsurance rate with the insurance company."
+  }
+ ],
+ "patient_should_owe": 199.4,
+ "questions": [],
+ "case_id": "FB4-087"
+}

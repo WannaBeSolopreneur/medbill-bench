@@ -1,0 +1,41 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill for the emergency room visit (hospital_bill) shows a balance of $640.00, but the payment receipt (payment_receipt) confirms you paid $640.00 and the balance is now $0.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "payment_receipt",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Harrow Point Medical Center billing department",
+   "next_step": "Contact Harrow Point Medical Center billing department to confirm the balance is $0.00 and ensure their records are updated."
+  },
+  {
+   "what_is_wrong": "The hospital bill for the back scan (hospital_bill_2) shows a balance of $900.00. The EOB (insurer_eob_2) confirms you owe $900.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 14
+    }
+   ],
+   "amount_usd": 900.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "You",
+   "next_step": "Pay the $900.00 balance to Alder Falls Imaging Hospital by the due date of December 31, 2026."
+  }
+ ],
+ "patient_should_owe": 900.0,
+ "questions": [],
+ "case_id": "FB4-013"
+}

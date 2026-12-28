@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill lists four units of the 'Heart damage blood test' (code 84484) at $1,116.00, but the visit record only documents four units.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "visit_record",
+     "line": 7
+    }
+   ],
+   "amount_usd": 1116.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cindercote Medical Center billing department",
+   "next_step": "Contact the billing department and point out the discrepancy between the bill and the visit record. Request a corrected bill."
+  }
+ ],
+ "patient_should_owe": 2060.0,
+ "questions": [],
+ "case_id": "FB4-092"
+}

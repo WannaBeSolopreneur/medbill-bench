@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Duplicate charge for needle into a large joint.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 15
+    },
+    {
+     "document": "doctor_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 66.85,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Rowanfell Medical and Surgical Group",
+   "next_step": "Contact Rowanfell Medical and Surgical Group and ask them to remove the duplicate charge for the needle into a large joint."
+  }
+ ],
+ "patient_should_owe": 16.62,
+ "questions": [],
+ "case_id": "FB4-028"
+}

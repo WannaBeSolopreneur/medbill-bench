@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $114.90, but the insurer's EOB shows the patient should only owe $73.50.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 41.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Otterfold Medical Center billing department",
+   "next_step": "Contact Otterfold Medical Center billing department and provide them with the EOB from Gorsebourne Employee Health Plan to correct the bill."
+  }
+ ],
+ "patient_should_owe": 73.5,
+ "questions": [],
+ "case_id": "FB4-077"
+}

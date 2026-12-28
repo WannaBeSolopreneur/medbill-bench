@@ -1,0 +1,45 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill includes charges for services also billed by the doctor.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "doctor_bill",
+     "line": 9
+    }
+   ],
+   "amount_usd": 22.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Saffroncote Memorial Hospital and Fernhurst Radiology Group",
+   "next_step": "Contact both providers and ask them to adjust the bills to avoid double billing for the doctor's reading."
+  },
+  {
+   "what_is_wrong": "The patient may qualify for financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    }
+   ],
+   "amount_usd": 2645.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Saffroncote Memorial Hospital",
+   "next_step": "Review the financial assistance policy (document id: aid_policy) and complete the application (document id: aid_application). The application shows a household income of $127,224.00.  Determine the federal poverty guideline for a household of 6. If the income is below 300% of the guideline, the patient may be eligible for a 100% discount."
+  }
+ ],
+ "patient_should_owe": 2423.0,
+ "questions": [
+  "What is the federal poverty guideline for a household of 6 in 2026?",
+  "Is the patient's income below 300% of the federal poverty guideline?",
+  "Are the charges for the heart damage blood test (document id: hospital_bill, line 15) medically necessary?"
+ ],
+ "case_id": "FB4-097"
+}

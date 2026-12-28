@@ -1,0 +1,40 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The doctor's bill (document: doctor_bill, line: 14) shows a patient balance of $942.69, but the Medicare notice (document: medicare_notice_3, line: 12) shows a patient balance of $942.69.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Contact Medicare to reconcile the bills."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill (document: surgeon_bill, line: 15) shows a patient balance of $61.30.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 61.3,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Contact Medicare to confirm the bill is correct."
+  }
+ ],
+ "patient_should_owe": 61.3,
+ "questions": [
+  "The hospital bills (hospital_bill and hospital_bill_2) are marked as 'SYNTHETIC SAMPLE'. Are these real bills?",
+  "The doctor's bill and Medicare notice for the infusion clinic have slightly different amounts. Should I be concerned?"
+ ],
+ "case_id": "FB4-043"
+}

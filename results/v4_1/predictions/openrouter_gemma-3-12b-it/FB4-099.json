@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill is higher than the estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 224.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Embergate Anesthesia Partners",
+   "next_step": "Dispute the bill with Embergate Anesthesia Partners, referencing the good faith estimate."
+  },
+  {
+   "what_is_wrong": "The hospital bill has a different total than the estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 10
+    },
+    {
+     "document": "hospital_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Rushfold Memorial Hospital",
+   "next_step": "Dispute the bill with Rushfold Memorial Hospital, referencing the good faith estimate."
+  }
+ ],
+ "patient_should_owe": 3663.0,
+ "questions": [
+  "Why does the hospital bill use Medicare coding rules when the patient is self-pay?",
+  "Why is the hospital bill total different from the estimate?"
+ ],
+ "case_id": "FB4-099"
+}

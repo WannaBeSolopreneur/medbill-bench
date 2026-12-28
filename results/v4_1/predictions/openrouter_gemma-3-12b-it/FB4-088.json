@@ -1,0 +1,74 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Surgeon's bill shows a balance of $3,960.40, but the EOB indicates your share should be $161.40.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 14
+    },
+    {
+     "document": "insurer_eob",
+     "line": 12
+    }
+   ],
+   "amount_usd": 3800.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Brambourne Surgery Group",
+   "next_step": "Contact Brambourne Surgery Group and provide them with a copy of the EOB to correct the bill."
+  },
+  {
+   "what_is_wrong": "Hospital bill shows a balance of $1,645.60, but the EOB indicates your share should be $1,020.20.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 625.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramcote Medical Center",
+   "next_step": "Contact Bramcote Medical Center and provide them with a copy of the EOB to correct the bill."
+  },
+  {
+   "what_is_wrong": "Anesthesia bill shows a balance of $130.50, which matches the EOB.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 15
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "none",
+   "next_step": "No action needed."
+  },
+  {
+   "what_is_wrong": "You signed a consent form waiving your protections against balance billing, which may explain the higher charges from the surgeon and hospital.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 14
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "You",
+   "next_step": "Review the consent form and consider if you want to dispute it, although it was signed before the service."
+  }
+ ],
+ "patient_should_owe": 1281.9,
+ "questions": [
+  "Was the consent form fully explained to you before you signed it?",
+  "Is the 'in-network yearly limit on your costs' of $4,500.00 relevant to this case, and has it been exceeded?"
+ ],
+ "case_id": "FB4-088"
+}

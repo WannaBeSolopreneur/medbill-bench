@@ -1,0 +1,74 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Surgeon billed out-of-network despite being in your plan's network.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company and surgeon's office",
+   "next_step": "Contact the insurance company and the surgeon's office to dispute the out-of-network billing. Provide them with the EOB showing in-network status."
+  },
+  {
+   "what_is_wrong": "You signed a consent form waiving your protections against balance billing.",
+   "evidence": [
+    {
+     "document": "consent_form",
+     "line": 14
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "You",
+   "next_step": "While you signed the form, review it carefully. If you feel pressured or misled, you may be able to dispute the charges. Contact the surgeon's office and your insurance company."
+  },
+  {
+   "what_is_wrong": "Hospital bill is higher than allowed amount.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 2000.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Verify that the allowed amount is correct. If not, contact the insurance company to dispute the charges."
+  },
+  {
+   "what_is_wrong": "Anesthesia bill is higher than allowed amount.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Verify that the allowed amount is correct. If not, contact the insurance company to dispute the charges."
+  }
+ ],
+ "patient_should_owe": 453.25,
+ "questions": [
+  "The plan summary states an in-network yearly limit of $4,000.00. The EOBs show $1,617.00 counted toward the yearly limit before this claim. How much of the remaining bills count toward the yearly limit?",
+  "The consent form says 'In-network surgeons available at this facility: Yes'. Why was the surgeon billed out-of-network?"
+ ],
+ "case_id": "FB4-027"
+}

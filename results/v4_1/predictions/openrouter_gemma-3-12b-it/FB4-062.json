@@ -1,0 +1,58 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The imaging bill shows a balance of $301.00, but the insurer's EOB shows the patient pays $301.00.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Emberholt Shared Health Plan",
+   "next_step": "Contact Emberholt Shared Health Plan to confirm the payment amount."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $127.10, but the EOB shows the patient pays $127.10.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Pebblestead Regional Hospital",
+   "next_step": "Contact Pebblestead Regional Hospital to confirm the payment amount."
+  },
+  {
+   "what_is_wrong": "The radiology bill shows a balance of $9.30, but the EOB shows the patient pays $9.30.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 13
+    },
+    {
+     "document": "reading_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindenbeck Radiology Group",
+   "next_step": "Contact Lindenbeck Radiology Group to confirm the payment amount."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-062"
+}

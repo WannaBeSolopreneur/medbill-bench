@@ -1,0 +1,32 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a patient share of $777.20, but the financial assistance policy limits charges to 20% of gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "hospital_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 495.8,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Osierthwaite Memorial Hospital",
+   "next_step": "Contact the hospital billing department and request a revised bill reflecting the 20% charge limit."
+  }
+ ],
+ "patient_should_owe": 281.4,
+ "questions": [],
+ "case_id": "FB4-046"
+}

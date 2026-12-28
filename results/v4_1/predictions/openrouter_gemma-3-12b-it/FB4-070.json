@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The doctor's bill shows a coinsurance of 20%, but with Medicare Part B, the patient typically pays 20% coinsurance *after* the deductible is met.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "doctor_bill",
+     "line": 15
+    }
+   ],
+   "amount_usd": 21.66,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Bramrigg Medical Associates billing department",
+   "next_step": "Contact Bramrigg Medical Associates billing department and ask them to correct the bill to reflect the correct Medicare Part B coinsurance amount. The patient should not owe $41.32, but rather 20% of the allowed amount after the deductible is met. The deductible was met, so the patient should owe 20% of $94.49 + $112.08 = $206.57. 20% of that is $41.31."
+  }
+ ],
+ "patient_should_owe": 41.31,
+ "questions": [],
+ "case_id": "FB4-070"
+}

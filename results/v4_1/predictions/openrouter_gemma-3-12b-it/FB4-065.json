@@ -1,0 +1,61 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a balance of $17.79, but the Medicare notice (medicare_notice) shows you may be billed $17.79.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 17.79,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Larchgarth General Hospital billing department",
+   "next_step": "Contact the hospital billing department and provide them with a copy of the Medicare notice to reconcile the bill."
+  },
+  {
+   "what_is_wrong": "The doctor's bill (doctor_bill) shows a balance of $628.25, but the Medicare notice (medicare_notice_3) shows you may be billed $628.25.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 628.25,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Aldercroft Infusion Clinic billing department",
+   "next_step": "Contact the clinic billing department and provide them with a copy of the Medicare notice to reconcile the bill."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill (surgeon_bill) shows a balance of $71.48, which is 20% of the allowed amounts.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 16
+    }
+   ],
+   "amount_usd": 71.48,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Sorrelcote Medical and Surgical Group billing department",
+   "next_step": "Confirm that the 20% coinsurance is correct for your Medicare plan."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Are you sure you met the Part A deductible during an earlier stay, as stated in medicare_notice_2?",
+  "Are you sure you met the Part B deductible before these claims, as stated in medicare_notice and medicare_notice_3?"
+ ],
+ "case_id": "FB4-065"
+}

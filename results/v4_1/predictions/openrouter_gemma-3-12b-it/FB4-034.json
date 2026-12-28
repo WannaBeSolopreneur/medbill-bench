@@ -1,0 +1,45 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital is reporting the debt to credit agencies.",
+   "evidence": [
+    {
+     "document": "collection_notice",
+     "line": 7
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 6
+    }
+   ],
+   "amount_usd": 5114.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ravendale General Hospital",
+   "next_step": "Apply for financial assistance. If denied, dispute the credit reporting."
+  },
+  {
+   "what_is_wrong": "The visit record shows a cut was stitched on the left forearm, but the hospital bill lists stitches on the small cut.",
+   "evidence": [
+    {
+     "document": "visit_record",
+     "line": 8
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 682.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ravendale General Hospital",
+   "next_step": "Dispute the bill, pointing out the discrepancy between the visit record and the bill."
+  }
+ ],
+ "patient_should_owe": 5114.0,
+ "questions": [
+  "Is financial assistance available and what are the requirements?",
+  "Why are two bills listed for the same patient with different account numbers?",
+  "Is the duplicate X-ray charge on the hospital bill (line 16) valid?"
+ ],
+ "case_id": "FB4-034"
+}

@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "Duplicate X-ray charge.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillshaw Regional Hospital",
+   "next_step": "Contact the hospital billing department and ask them to remove the duplicate charge for the wrist X-ray (code 73110)."
+  }
+ ],
+ "patient_should_owe": 127.0,
+ "questions": [],
+ "case_id": "FB4-061"
+}

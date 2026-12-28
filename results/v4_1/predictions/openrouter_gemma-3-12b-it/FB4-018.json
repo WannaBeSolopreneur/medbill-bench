@@ -1,0 +1,28 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The insurance company initially calculated your share as $480.00 (insurer_eob, line 12), but then recalculated it to $305.00 (insurer_eob_2, line 12). You paid $480.00 (payment_receipt, line 7).",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    }
+   ],
+   "amount_usd": 175.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Meridian Trail Health (insurance company)",
+   "next_step": "Contact Meridian Trail Health and request a refund of $175.00."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-018"
+}

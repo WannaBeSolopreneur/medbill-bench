@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The financial assistance discount was not calculated correctly.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    },
+    {
+     "document": "assistance_policy",
+     "line": 6
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    }
+   ],
+   "amount_usd": 647.6,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Tansyhurst Community Hospital billing department",
+   "next_step": "Contact the hospital billing department and explain that the discount was not calculated correctly. Provide them with copies of the assistance application, decision letter, and policy."
+  }
+ ],
+ "patient_should_owe": 926.2,
+ "questions": [],
+ "case_id": "FB4-058"
+}

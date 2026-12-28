@@ -1,0 +1,49 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill says you owe $1,361.00, but the insurer's EOB says you only owe $857.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "insurer_eob",
+     "line": 11
+    }
+   ],
+   "amount_usd": 504.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing department",
+   "next_step": "Contact the hospital billing department and point out the discrepancy between the bill and the EOB. Provide them with a copy of the EOB."
+  },
+  {
+   "what_is_wrong": "The hospital bill does not reflect the financial assistance you were approved for.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 504.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Mallowcombe Memorial Hospital billing department",
+   "next_step": "Contact the hospital billing department and inform them that you were approved for financial assistance. Ask them to recalculate your bill based on the 18% charge limit outlined in the assistance policy."
+  }
+ ],
+ "patient_should_owe": 857.0,
+ "questions": [
+  "Is the $5,113.00 yearly limit mentioned in the EOB relevant to this claim, and how does it affect my overall costs for the year?",
+  "Does the hospital's 18% charge limit apply before or after insurance?",
+  "What is the 'look-back method' mentioned in the assistance policy?"
+ ],
+ "case_id": "FB4-089"
+}

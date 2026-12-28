@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported the debt to credit agencies before the earliest reporting date.",
+   "evidence": [
+    {
+     "document": "document id: collection_notice",
+     "line": 12
+    },
+    {
+     "document": "document id: credit_report_letter",
+     "line": 5
+    }
+   ],
+   "amount_usd": 5529.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Brindlecroft Community Hospital",
+   "next_step": "Dispute the credit reporting with the credit agencies and the hospital."
+  }
+ ],
+ "patient_should_owe": 5529.0,
+ "questions": [
+  "Is financial assistance available and would I qualify?",
+  "Why was the debt reported to credit agencies before the stated date?"
+ ],
+ "case_id": "FB4-076"
+}

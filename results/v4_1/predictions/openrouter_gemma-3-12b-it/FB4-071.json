@@ -1,0 +1,48 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient overpaid for the outpatient surgery.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 352.24,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Umberstead Medical Center",
+   "next_step": "Contact Umberstead Medical Center and request a refund of $352.24."
+  },
+  {
+   "what_is_wrong": "The patient is being billed for an emergency visit and X-rays, but the insurance has already paid a portion.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    }
+   ],
+   "amount_usd": 102.9,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Umberstead Medical Center",
+   "next_step": "Contact Umberstead Medical Center and ask them to review the bill and adjust it to reflect the insurance payment."
+  }
+ ],
+ "patient_should_owe": 160.2,
+ "questions": [
+  "The account ledger says 'Refund to patient, none issued'. Is this correct, given the overpayment for the surgery?",
+  "The hospital bill mentions a yearly limit of $8,250.00, but the EOBs mention different limits. Which one is correct?"
+ ],
+ "case_id": "FB4-071"
+}

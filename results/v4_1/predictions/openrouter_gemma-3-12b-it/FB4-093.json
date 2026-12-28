@@ -1,0 +1,52 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The imaging bill shows a balance of $311.00 for a screening mammogram, but the EOB shows the plan paid $0.00 and you pay $311.00. The EOB also states that $311.00 was applied to the deductible.",
+   "evidence": [
+    {
+     "document": "imaging_bill",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 311.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Contact the insurance company to confirm the deductible was met and the claim was processed correctly. The patient should not owe this amount."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $331.80, but the EOB shows the plan paid $774.20 and you pay $331.80. The EOB also states that $6,886.00 was counted toward the yearly limit before this claim.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 17
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Contact the insurance company to confirm the claim was processed correctly and the patient's yearly limit was correctly calculated. The patient should not owe this amount."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The documents are synthetic samples. Is this a real case?",
+  "The plan summary states the deductible does not apply to outpatient hospital care, but the EOB for the hospital bill shows $311.00 applied to the deductible. Is this correct?"
+ ],
+ "case_id": "FB4-093"
+}

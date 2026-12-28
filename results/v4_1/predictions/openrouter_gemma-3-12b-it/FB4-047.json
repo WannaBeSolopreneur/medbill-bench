@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (document: hospital_bill, line: 10) charges $10,496.00 for bunion repair, while the good faith estimate (document: good_faith_estimate, line: 7) estimated $1,857.00 for the same service.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    }
+   ],
+   "amount_usd": 8639.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Larchcroft Memorial Hospital billing department",
+   "next_step": "Start a dispute process as outlined in the good faith estimate (document: good_faith_estimate, line: 12)."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill (document: anesthesia_bill, line: 12) charges $1,165.80 for anesthesia, while the good faith estimate (document: good_faith_estimate, line: 9) estimated $965.00 for the same service.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    },
+    {
+     "document": "good_faith_estimate",
+     "line": 9
+    }
+   ],
+   "amount_usd": 200.8,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ravenmere Anesthesia Partners billing department",
+   "next_step": "Start a dispute process."
+  }
+ ],
+ "patient_should_owe": 11882.8,
+ "questions": [
+  "The visit record (document: visit_record, line: 7) shows 4 units of code 84484 (Heart damage blood test), but the hospital bill (document: hospital_bill, line: 12) only lists 6 units. Is this a billing error?",
+  "The hospital bill (document: hospital_bill, line: 15) lists code 85025-76, which is not on the good faith estimate. Is this a correct charge?"
+ ],
+ "case_id": "FB4-047"
+}

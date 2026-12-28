@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic bill shows a balance of $324.39, but the Medicare notice says you may be billed $298.56 for the Infliximab infusion and $25.83 for the drug drip.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 25.77,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Sorreldale Infusion Clinic billing department",
+   "next_step": "Contact the infusion clinic and ask them to correct the bill to match the Medicare notice."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill shows a balance of $57.22, but the bill states your coinsurance rate is 20%. The allowed amounts are the Medicare fee schedule amounts.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 16
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Ottermere Medical and Surgical Group billing department",
+   "next_step": "Contact the surgeon's office and ask them to recalculate your share based on the 20% coinsurance rate of the allowed amounts."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The documents are marked as 'SYNTHETIC SAMPLE'. Is this a real bill or a test case?",
+  "The doctor bill and the Medicare notice have different amounts. Should I pay the amount on the doctor bill or the Medicare notice?"
+ ],
+ "case_id": "FB4-052"
+}

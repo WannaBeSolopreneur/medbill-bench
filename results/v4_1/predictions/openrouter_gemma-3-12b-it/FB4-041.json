@@ -1,0 +1,41 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient may qualify for financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    }
+   ],
+   "amount_usd": 2970.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Hospital financial assistance department",
+   "next_step": "Apply for financial assistance and determine the discount based on household income."
+  },
+  {
+   "what_is_wrong": "The bill includes duplicate charges for the same service.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 363.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Hospital billing department",
+   "next_step": "Contact the hospital billing department to inquire about the duplicate charge and request a correction."
+  }
+ ],
+ "patient_should_owe": 2607.0,
+ "questions": [],
+ "case_id": "FB4-041"
+}

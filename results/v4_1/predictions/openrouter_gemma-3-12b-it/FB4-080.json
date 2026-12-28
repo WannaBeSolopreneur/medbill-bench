@@ -1,0 +1,48 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (document: hospital_bill, line: 10) charges $6,852.00 for the bunion repair, while the good faith estimate (document: good_faith_estimate, line: 7) estimated $8,693.00 for the operating room and recovery, and the surgeon's bill (document: surgeon_bill, line: 11) charges $1,405.00 for the bunion repair. The total charges for the bunion repair across all bills is $6,852 + $1,405 = $8,257.00, which is less than the estimated $8,693.00.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 11
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Hospital billing department",
+   "next_step": "The hospital bill is lower than the estimate, so no action is needed. However, keep the estimate in case the bill changes."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill (document: anesthesia_bill, line: 13) charges $360.80 for anesthesia, but the anesthesia record (document: anesthesia_record, line: 5) states anesthesia started at 1:45 PM and ended at 3:12 PM, which is 1 hour and 27 minutes, or 1.45 hours. The anesthesia bill states 5.8 time units billed at $82.00 per unit, which is 5.8 * $82.00 = $475.60. The bill also states a 50% share of the full price billed, so the final charge is $475.60 * 0.5 = $237.80. This does not match the $360.80 charged.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 13
+    },
+    {
+     "document": "anesthesia_record",
+     "line": 5
+    }
+   ],
+   "amount_usd": -122.99,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Anesthesia billing department",
+   "next_step": "Contact the anesthesia billing department to dispute the overcharge. Provide the anesthesia record showing the actual time spent."
+  }
+ ],
+ "patient_should_owe": 8887.91,
+ "questions": [
+  "Why are there so many blood tests listed on the hospital bill?",
+  "Is the hospital billing department aware of the lower bunion repair charge compared to the estimate?"
+ ],
+ "case_id": "FB4-080"
+}

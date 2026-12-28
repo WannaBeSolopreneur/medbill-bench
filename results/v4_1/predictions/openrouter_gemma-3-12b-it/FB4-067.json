@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The infusion clinic bill shows a balance of $1,665.01, but the Medicare notice says you may be billed $1,641.17.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice",
+     "line": 12
+    }
+   ],
+   "amount_usd": 24.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Juniperstead Infusion Clinic billing department",
+   "next_step": "Contact the infusion clinic and ask them to correct the bill to match the Medicare notice."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill shows a coinsurance of 20%, resulting in a balance of $81.20. However, the allowed amounts listed on the bill suggest a lower share.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    },
+    {
+     "document": "surgeon_bill",
+     "line": 20
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Wrenbourne Medical and Surgical Group billing department",
+   "next_step": "Contact the surgeon's office and ask them to review the allowed amounts and recalculate your share."
+  }
+ ],
+ "patient_should_owe": 1641.17,
+ "questions": [
+  "Why was Nivolumab billed at such a high charge ($11,898.00) and Medicare approved a lower amount ($8,205.84)?",
+  "Is the difference between the allowed amount and the charge for the surgeon's services justified?"
+ ],
+ "case_id": "FB4-067"
+}

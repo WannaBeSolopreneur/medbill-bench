@@ -1,0 +1,37 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill includes a duplicate charge for 'Knee pictures, set of three' (code 73562).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 267.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Lindencroft General Hospital billing department",
+   "next_step": "Contact the hospital billing department and request a correction to remove the duplicate charge."
+  },
+  {
+   "what_is_wrong": "The patient may qualify for financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 22
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Lindencroft General Hospital financial assistance department",
+   "next_step": "Review the financial assistance policy (aid_policy) and application (aid_application) to determine eligibility and apply for assistance."
+  }
+ ],
+ "patient_should_owe": 3560.0,
+ "questions": [],
+ "case_id": "FB4-025"
+}

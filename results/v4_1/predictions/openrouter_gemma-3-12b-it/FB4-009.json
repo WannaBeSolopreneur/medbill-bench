@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The provider is out of network.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 6
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Beacon Ridge Employee Health Plan and Dunmore Vale Breast Imaging Center",
+   "next_step": "Check if the imaging center should have been in-network. If not, negotiate a lower rate or appeal the bill."
+  },
+  {
+   "what_is_wrong": "The deductible was not met, and the patient is responsible for the full amount.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 9
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    },
+    {
+     "document": "plan_summary",
+     "line": 7
+    }
+   ],
+   "amount_usd": 212.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Beacon Ridge Employee Health Plan",
+   "next_step": "The patient owes $212.00. Confirm the deductible amount and whether this charge applies towards it."
+  }
+ ],
+ "patient_should_owe": 212.0,
+ "questions": [
+  "Is the provider out of network? Was prior authorization required?",
+  "Is the $212.00 charge applied to the deductible?"
+ ],
+ "case_id": "FB4-009"
+}

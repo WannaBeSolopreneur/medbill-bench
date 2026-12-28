@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The financial assistance policy states the patient should not be charged more than 28% of the gross charges, but the bill shows a balance of $2,600.00.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 14
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Saint Brannoc Community Hospital",
+   "next_step": "Calculate 28% of the total charges ($8,000.00) and compare it to the current balance of $2,600.00. If the calculated amount is less than $2,600.00, dispute the charge with the hospital."
+  }
+ ],
+ "patient_should_owe": 2240.0,
+ "questions": [
+  "What is 28% of $8,000.00?",
+  "Is the calculation of 28% of the gross charges ($2,240.00) less than the current balance of $2,600.00?"
+ ],
+ "case_id": "FB4-011"
+}

@@ -1,0 +1,28 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The plan initially paid $720 and you paid $780 for the first claim (R441287-1), but then corrected it to pay $1132.24 and you should pay $367.76.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": -412.24,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "The insurance company",
+   "next_step": "Contact the insurance company to request a refund of $412.24."
+  }
+ ],
+ "patient_should_owe": 1041.74,
+ "questions": [
+  "Why did the plan change its mind about the first claim?",
+  "Is the $6,000 in-network yearly limit relevant to these claims?",
+  "The account ledger says 'Refund to patient, none issued' on 11/30/2026. Is this related to the corrected claim?"
+ ],
+ "case_id": "FB4-068"
+}

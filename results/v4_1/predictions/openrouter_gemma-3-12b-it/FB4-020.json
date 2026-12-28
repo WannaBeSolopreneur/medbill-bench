@@ -1,0 +1,32 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $1,700, but the financial assistance policy says approved patients should not be charged more than 28% of gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    },
+    {
+     "document": "assistance_policy",
+     "line": 9
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    }
+   ],
+   "amount_usd": 1120.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Saint Brannoc Community Hospital",
+   "next_step": "Contact the hospital billing department and request a correction to the bill based on the financial assistance policy. Point out that 28% of the total charges ($8,000) is $2,240, and you were charged $1,700. You are due a refund of $1120."
+  }
+ ],
+ "patient_should_owe": 580.0,
+ "questions": [],
+ "case_id": "FB4-020"
+}

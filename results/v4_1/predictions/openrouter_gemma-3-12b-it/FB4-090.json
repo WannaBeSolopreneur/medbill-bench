@@ -1,0 +1,31 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The plan reduced your share of the first surgery bill.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 10
+    }
+   ],
+   "amount_usd": 123.48,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Thorngarth Family Health Plan",
+   "next_step": "Contact Thorngarth Family Health Plan to confirm the refund and ensure it is processed."
+  }
+ ],
+ "patient_should_owe": 148.4,
+ "questions": [
+  "The account ledger says a refund of 'none' was issued, but the EOB shows a payment of $123.48. Which is correct?",
+  "The hospital bill (document id: hospital_bill) shows a balance of $140.00, but the EOB (document id: insurer_eob_3) says you owe $140.00. Is this correct?"
+ ],
+ "case_id": "FB4-090"
+}

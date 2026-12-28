@@ -1,0 +1,35 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital reported the debt to credit agencies before you applied for financial assistance.",
+   "evidence": [
+    {
+     "document": "collection_notice",
+     "line": 12
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 5
+    },
+    {
+     "document": "collection_notice",
+     "line": 11
+    },
+    {
+     "document": "credit_report_letter",
+     "line": 10
+    }
+   ],
+   "amount_usd": 1820.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Wexcombe Regional Hospital",
+   "next_step": "Dispute the credit reporting with the credit agencies and the hospital. Apply for financial assistance immediately."
+  }
+ ],
+ "patient_should_owe": 1820.0,
+ "questions": [
+  "What are the requirements for financial assistance at Wexcombe Regional Hospital?",
+  "What is the process for disputing the credit reporting?"
+ ],
+ "case_id": "FB4-008"
+}

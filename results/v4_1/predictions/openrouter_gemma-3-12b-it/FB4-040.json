@@ -1,0 +1,49 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The financial assistance was applied correctly.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_letter",
+     "line": 7
+    },
+    {
+     "document": "assistance_policy",
+     "line": 7
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "hospital",
+   "next_step": "Confirm the discount is applied correctly to the total bill."
+  },
+  {
+   "what_is_wrong": "The total charges seem high, and the bill includes duplicate services.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 259.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "hospital billing department",
+   "next_step": "Request an itemized bill and review it carefully. Question the duplicate charges for 'Knee pictures, set of three' (code 73562)."
+  }
+ ],
+ "patient_should_owe": 1255.75,
+ "questions": [
+  "The visit record shows procedures on different body parts (left heel and right shin). Does this match the services billed?",
+  "The bill states 'Coding rules: Medicare (CMS)'. Is this correct, given that the patient has no insurance?",
+  "The bill mentions a 'synthetic sample'. Is this a real bill or a test bill?"
+ ],
+ "case_id": "FB4-040"
+}

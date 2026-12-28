@@ -1,0 +1,62 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill says you owe $2,513, but the insurer's EOB says you already paid $882.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    },
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": -1631.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Heathergarth Family Health Plan and Copperfell Memorial Hospital",
+   "next_step": "Contact Heathergarth Family Health Plan to request a refund of $882. Contact Copperfell Memorial Hospital to confirm they received the payment."
+  },
+  {
+   "what_is_wrong": "The hospital bill for Otterwold Imaging Hospital says you owe $1,081, but the insurer's EOB says you already paid $850.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    }
+   ],
+   "amount_usd": -231.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Heathergarth Family Health Plan and Otterwold Imaging Hospital",
+   "next_step": "Contact Heathergarth Family Health Plan to request a refund of $231. Contact Otterwold Imaging Hospital to confirm they received the payment."
+  },
+  {
+   "what_is_wrong": "Your deductible is $1,300, but the EOB for Copperfell Memorial Hospital says $882 was applied to it.",
+   "evidence": [
+    {
+     "document": "plan_summary",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob",
+     "line": 10
+    }
+   ],
+   "amount_usd": 418.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Heathergarth Family Health Plan",
+   "next_step": "Contact Heathergarth Family Health Plan to confirm that the $882 was correctly applied to your deductible."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Is the $882 payment to Copperfell Memorial Hospital confirmed?",
+  "Is the $850 payment to Otterwold Imaging Hospital confirmed?",
+  "Is the remaining deductible balance of $418 correct?"
+ ],
+ "case_id": "FB4-049"
+}

@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The financial assistance policy says the discount applies to 'gross charges,' but the bill applies it to the total charges after some other adjustment.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 22
+    },
+    {
+     "document": "assistance_policy",
+     "line": 5
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cloverhurst Medical Center billing department",
+   "next_step": "Contact the billing department and ask them to apply the 80% discount to the gross charges instead of the total charges."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [],
+ "case_id": "FB4-096"
+}

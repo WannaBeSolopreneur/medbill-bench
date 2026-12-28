@@ -1,0 +1,44 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The anesthesia bill is higher than the estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 9
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 94.3,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Mossgate Anesthesia Partners",
+   "next_step": "Dispute the bill with Mossgate Anesthesia Partners, citing the lower estimate."
+  },
+  {
+   "what_is_wrong": "The hospital bill is higher than the estimate.",
+   "evidence": [
+    {
+     "document": "good_faith_estimate",
+     "line": 7
+    },
+    {
+     "document": "hospital_bill",
+     "line": 10
+    }
+   ],
+   "amount_usd": 239.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pebblefell Memorial Hospital",
+   "next_step": "Dispute the bill with Pebblefell Memorial Hospital, citing the lower estimate."
+  }
+ ],
+ "patient_should_owe": 2877.0,
+ "questions": [
+  "The hospital bill uses Medicare coding rules, but you are self-pay. Will this affect the final bill?",
+  "The anesthesia record shows a slightly different time than the bill. Does this matter?"
+ ],
+ "case_id": "FB4-050"
+}

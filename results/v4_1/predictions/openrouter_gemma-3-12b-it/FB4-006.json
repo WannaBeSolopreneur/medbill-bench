@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill for the emergency room visit shows a balance of $640, but the payment receipt shows a payment of $640 and a zero balance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 15
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "payment_receipt",
+     "line": 9
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Harrow Point Medical Center billing department",
+   "next_step": "Contact Harrow Point Medical Center billing department to confirm the balance is zero and ensure no further charges are sent."
+  },
+  {
+   "what_is_wrong": "The MRI bill shows a balance of $628, but the EOB indicates a deductible of $1200 and the patient has only met $560 of it. The EOB also shows a coinsurance of $68. The patient should only owe $68, not $628.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 12
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 13
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 14
+    }
+   ],
+   "amount_usd": 560.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Alder Falls Imaging Hospital billing department and Clearwell Shared Health Plan",
+   "next_step": "Contact Alder Falls Imaging Hospital billing department and Clearwell Shared Health Plan to dispute the $628 balance and confirm the correct amount due based on the deductible and coinsurance."
+  }
+ ],
+ "patient_should_owe": 68.0,
+ "questions": [
+  "Is the $560 applied to the deductible correct? I thought I had already met the full $1200 deductible.",
+  "Why does the EOB show a coinsurance of $68 when the bill shows $628?"
+ ],
+ "case_id": "FB4-006"
+}

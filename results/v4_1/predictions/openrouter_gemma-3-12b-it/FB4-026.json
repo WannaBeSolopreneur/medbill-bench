@@ -1,0 +1,61 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient may qualify for financial assistance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "aid_policy",
+     "line": 4
+    }
+   ],
+   "amount_usd": 4361.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Fallowgate Memorial Hospital",
+   "next_step": "Apply for financial assistance and determine the discount amount based on household income."
+  },
+  {
+   "what_is_wrong": "The patient's household income exceeds 350% of the federal poverty guideline, so they are not eligible for financial assistance.",
+   "evidence": [
+    {
+     "document": "aid_application",
+     "line": 9
+    },
+    {
+     "document": "aid_policy",
+     "line": 10
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Fallowgate Memorial Hospital",
+   "next_step": "None. The patient is not eligible for financial assistance."
+  },
+  {
+   "what_is_wrong": "The patient is being billed 100% of the gross charges, but the hospital policy states that patients without insurance should be billed 45% of the gross charges.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "aid_policy",
+     "line": 11
+    }
+   ],
+   "amount_usd": 1962.45,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Fallowgate Memorial Hospital",
+   "next_step": "Dispute the bill and request that it be reduced to 45% of the gross charges."
+  }
+ ],
+ "patient_should_owe": 1962.45,
+ "questions": [
+  "What is the federal poverty guideline for a household of 7 in 2026?",
+  "Is the patient's income calculation correct?"
+ ],
+ "case_id": "FB4-026"
+}

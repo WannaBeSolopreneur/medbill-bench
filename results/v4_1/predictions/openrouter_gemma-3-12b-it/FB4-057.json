@@ -1,0 +1,66 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The patient was initially billed $536.00 for an outpatient surgery (insurer_eob, line 11), paid it (payment_receipt, line 7), but the insurer later adjusted the allowed amount and patient share to $373.24 (insurer_eob_2, line 11).",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 11
+    },
+    {
+     "document": "payment_receipt",
+     "line": 7
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 11
+    }
+   ],
+   "amount_usd": 162.76,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Sparrowcote Family Health Plan",
+   "next_step": "Contact the health plan to request a refund of $162.76."
+  },
+  {
+   "what_is_wrong": "The account ledger shows a refund of $43.00 to the patient (account_ledger, line 12), but the EOBs do not mention this refund.",
+   "evidence": [
+    {
+     "document": "account_ledger",
+     "line": 12
+    }
+   ],
+   "amount_usd": 43.0,
+   "amount_kind": "refund_due",
+   "who_must_fix_it": "Flintwold General Hospital",
+   "next_step": "Contact Flintwold General Hospital to confirm the refund and ensure it was processed correctly."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $267.60 for a visit on 2026-11-14 (hospital_bill, line 16), but the EOB indicates the patient's share is $267.60 (insurer_eob_3, line 11). The account ledger shows no balance due (account_ledger, line 13).",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 16
+    },
+    {
+     "document": "insurer_eob_3",
+     "line": 11
+    },
+    {
+     "document": "account_ledger",
+     "line": 13
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Flintwold General Hospital",
+   "next_step": "Contact Flintwold General Hospital to confirm that the balance of $267.60 has been resolved."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "Why does the EOB show a different patient share ($373.24) than the initial EOB ($536.00)?",
+  "Why does the account ledger show a refund of $43.00 that is not mentioned in the EOBs?",
+  "Why does the hospital bill show a balance of $267.60 when the account ledger says the amount due is $0.00?"
+ ],
+ "case_id": "FB4-057"
+}

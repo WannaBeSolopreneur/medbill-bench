@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a balance of $71.29, while the Medicare notice (medicare_notice) shows you may be billed $71.29.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Medicare",
+   "next_step": "Confirm with Medicare that this is correct."
+  },
+  {
+   "what_is_wrong": "The doctor's bill (doctor_bill) shows a balance of $747.87, while the Medicare notice (medicare_notice_3) shows you may be billed $747.87.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 747.87,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Medicare",
+   "next_step": "Confirm with Medicare that this is correct."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill (surgeon_bill) shows a balance of $57.76.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 18
+    }
+   ],
+   "amount_usd": 57.76,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Surgeon's office",
+   "next_step": "Confirm with the surgeon's office that this is correct."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "All the bills are marked as 'SYNTHETIC SAMPLE...'. Are these real bills or test documents?",
+  "The bills state that the Medicare deductible was met before these claims. Can you confirm this is true?"
+ ],
+ "case_id": "FB4-094"
+}

@@ -1,0 +1,24 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a balance of $481.25, but the EOB shows a patient share of $336.75.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 18
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 9
+    }
+   ],
+   "amount_usd": 144.5,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Cinderholt Memorial Hospital billing department",
+   "next_step": "Contact Cinderholt Memorial Hospital billing department and provide them with a copy of the EOB to correct the bill."
+  }
+ ],
+ "patient_should_owe": 336.75,
+ "questions": [],
+ "case_id": "FB4-048"
+}

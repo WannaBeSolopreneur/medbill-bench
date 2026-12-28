@@ -1,0 +1,58 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The discount applied is correct.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 19
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Driftbeck Medical Center",
+   "next_step": "Confirm the discount is correctly applied to the final bill."
+  },
+  {
+   "what_is_wrong": "The discount percentage matches the policy.",
+   "evidence": [
+    {
+     "document": "assistance_policy",
+     "line": 8
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Driftbeck Medical Center",
+   "next_step": "None."
+  },
+  {
+   "what_is_wrong": "The bill lists the same chest picture code twice.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 13
+    },
+    {
+     "document": "hospital_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 179.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Driftbeck Medical Center",
+   "next_step": "Contact Driftbeck Medical Center billing department to inquire about the duplicate charge."
+  }
+ ],
+ "patient_should_owe": 569.75,
+ "questions": [],
+ "case_id": "FB4-081"
+}

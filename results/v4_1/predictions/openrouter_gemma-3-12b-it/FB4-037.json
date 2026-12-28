@@ -1,0 +1,72 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a patient payment of -$1,101.00, which is unusual.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 21
+    }
+   ],
+   "amount_usd": 1101.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital billing department",
+   "next_step": "Contact the hospital billing department and explain that you made a payment of $1,101.00. Request they update the bill to reflect this payment and reduce your balance accordingly."
+  },
+  {
+   "what_is_wrong": "The EOB (insurer_eob) confirms a patient payment of $1,101.00, which contradicts the hospital bill.",
+   "evidence": [
+    {
+     "document": "insurer_eob",
+     "line": 13
+    }
+   ],
+   "amount_usd": 1101.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Quillbeck Memorial Hospital billing department",
+   "next_step": "Contact the hospital billing department and explain that you made a payment of $1,101.00. Request they update the bill to reflect this payment and reduce your balance accordingly."
+  },
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) lists two identical head CT scans (70450) at $294 each.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "hospital_bill",
+     "line": 13
+    }
+   ],
+   "amount_usd": 294.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Quillbeck Memorial Hospital billing department",
+   "next_step": "Contact the hospital billing department and inquire about the duplicate charge for the head CT scan. Provide the reading report (reading_report) as evidence that only one scan was performed."
+  },
+  {
+   "what_is_wrong": "The MRI (hospital_bill_2) has a reduction to plan price of -$945.00, but the EOB (insurer_eob_2) shows the allowed amount is $1,050.00. This is inconsistent.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 11
+    },
+    {
+     "document": "insurer_eob_2",
+     "line": 8
+    }
+   ],
+   "amount_usd": 945.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Heroncroft Imaging Hospital billing department",
+   "next_step": "Contact Heroncroft Imaging Hospital billing department and ask them to reconcile the difference between the reduction to plan price and the allowed amount. Provide the EOB (insurer_eob_2) as evidence."
+  }
+ ],
+ "patient_should_owe": 1050.0,
+ "questions": [
+  "Why was there a negative patient payment on the hospital bill?",
+  "Is the $1,101.00 payment applied to the correct account?",
+  "Why are there two identical head CT scans on the hospital bill?",
+  "Why is the reduction to plan price different from the allowed amount on the MRI bill?"
+ ],
+ "case_id": "FB4-037"
+}

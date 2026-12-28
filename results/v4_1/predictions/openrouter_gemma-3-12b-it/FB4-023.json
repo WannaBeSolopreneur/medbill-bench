@@ -1,0 +1,71 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill (hospital_bill) shows a balance of $71.29, but the Medicare notice (medicare_notice) says you may be billed $71.29. This is consistent.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 12
+    },
+    {
+     "document": "medicare_notice",
+     "line": 10
+    }
+   ],
+   "amount_usd": 71.29,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Medicare",
+   "next_step": "Confirm with Medicare that this is the final amount."
+  },
+  {
+   "what_is_wrong": "The inpatient hospital bill (hospital_bill_2) shows a balance of $0.00, which is correct.",
+   "evidence": [
+    {
+     "document": "hospital_bill_2",
+     "line": 15
+    }
+   ],
+   "amount_usd": 0.0,
+   "amount_kind": "none",
+   "who_must_fix_it": "None",
+   "next_step": "None"
+  },
+  {
+   "what_is_wrong": "The doctor's bill (doctor_bill) shows a balance of $2,518.78, but the Medicare notice (medicare_notice_3) says you may be billed $2,518.78. This is consistent.",
+   "evidence": [
+    {
+     "document": "doctor_bill",
+     "line": 14
+    },
+    {
+     "document": "medicare_notice_3",
+     "line": 12
+    }
+   ],
+   "amount_usd": 2518.78,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Medicare",
+   "next_step": "Confirm with Medicare that this is the final amount."
+  },
+  {
+   "what_is_wrong": "The surgeon's bill (surgeon_bill) shows a balance of $70.02, which is correct.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 17
+    }
+   ],
+   "amount_usd": 70.02,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "None",
+   "next_step": "None"
+  }
+ ],
+ "patient_should_owe": 549.31,
+ "questions": [
+  "All documents are marked as 'SYNTHETIC SAMPLE...'. Are these real bills or test documents?",
+  "The dates of care and dates of the notices don't always match. Is this normal?",
+  "The doctor's bill (doctor_bill) and the Medicare notice (medicare_notice_3) both list the same codes and amounts. Is this normal?"
+ ],
+ "case_id": "FB4-023"
+}

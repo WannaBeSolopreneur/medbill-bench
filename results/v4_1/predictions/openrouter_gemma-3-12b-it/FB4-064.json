@@ -1,0 +1,27 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The hospital bill shows a financial assistance adjustment of $1,474.00, reducing the balance to $2,211.00. However, the assistance letter states a 40% discount was given.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 20
+    },
+    {
+     "document": "assistance_letter",
+     "line": 8
+    }
+   ],
+   "amount_usd": 1474.0,
+   "amount_kind": "can_dispute",
+   "who_must_fix_it": "Pewterwold Medical Center billing department",
+   "next_step": "Contact the billing department to reconcile the financial assistance discount. The discount should be 40% of the gross charges, not a fixed amount."
+  }
+ ],
+ "patient_should_owe": 1355.0,
+ "questions": [
+  "What is the federal poverty guideline for a household of 3 in 2026? This is needed to verify the 40% discount.",
+  "What are the gross charges before the 63% amount billed percentage was applied?"
+ ],
+ "case_id": "FB4-064"
+}

@@ -1,0 +1,61 @@
+{
+ "findings": [
+  {
+   "what_is_wrong": "The surgeon's bill is for an out-of-network provider, but you signed a consent form waiving your right to balance billing protection.",
+   "evidence": [
+    {
+     "document": "surgeon_bill",
+     "line": 7
+    },
+    {
+     "document": "consent_form",
+     "line": 14
+    }
+   ],
+   "amount_usd": 2756.0,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company or surgeon's office",
+   "next_step": "Review the consent form and confirm you understood the implications. Contact the surgeon's office to confirm they will bill you the agreed-upon amount."
+  },
+  {
+   "what_is_wrong": "The hospital bill shows a charge of $18,459.00 for operating room and recovery, but the allowed amount is $9,044.00. You owe 10% coinsurance.",
+   "evidence": [
+    {
+     "document": "hospital_bill",
+     "line": 9
+    },
+    {
+     "document": "hospital_bill",
+     "line": 12
+    }
+   ],
+   "amount_usd": 904.4,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Confirm with the insurance company that the allowed amount is correct."
+  },
+  {
+   "what_is_wrong": "The anesthesia bill shows a charge of $1,171.17, but the allowed amount is $900.90. You owe 10% coinsurance.",
+   "evidence": [
+    {
+     "document": "anesthesia_bill",
+     "line": 11
+    },
+    {
+     "document": "anesthesia_bill",
+     "line": 14
+    }
+   ],
+   "amount_usd": 90.09,
+   "amount_kind": "not_owed",
+   "who_must_fix_it": "Insurance company",
+   "next_step": "Confirm with the insurance company that the allowed amount is correct."
+  }
+ ],
+ "patient_should_owe": 0.0,
+ "questions": [
+  "The plan summary states an in-network yearly limit of $7,500.00, but the EOBs show $6,869.00 already counted toward the limit. Is this correct?",
+  "The surgeon's bill states 'SYNTHETIC SAMPLE...'. Are these real bills?"
+ ],
+ "case_id": "FB4-032"
+}
