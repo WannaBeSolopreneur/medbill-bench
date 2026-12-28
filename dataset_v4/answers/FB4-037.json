@@ -17,6 +17,9 @@
  "accepted_balances_usd": [
   847.1
  ],
+ "accepted_balances_no_tools_usd": [
+  847.1
+ ],
  "findings": [
   {
    "rule": "V21",
@@ -26,13 +29,16 @@
    ],
    "what_is_wrong": "The same service, code 70450 on October 17, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
    "amount_usd": 294.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The second line of code 70450 comes off. It adds 294.00 to what the patient is asked to pay.",
+   "math": "The second line of code 70450 comes off. It adds 294.00 to what the patient is asked to pay. This problem shares dollars with another one. In the fixed order it removes 294.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.3.code",
@@ -341,6 +347,7 @@
     "can_dispute"
    ],
    "math": "The in-network share is 1,101.00. The bill is 3,487.00 above it. This problem shares dollars with another one. In the fixed order it removes 3,487.00. Counted another way it is 3,781.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.your_balance",
@@ -352,7 +359,7 @@
      ]
     },
     {
-     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible",
      "lines": [
       [
        "insurer_eob",
@@ -360,7 +367,19 @@
       ],
       [
        "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
        12
+      ],
+      [
+       "insurer_eob",
+       13
       ]
      ]
     }
@@ -651,6 +670,7 @@
     "can_dispute"
    ],
    "math": "Deductible left: 1,900.00 - 1,101.00 = 799.00. Right share: 824.10. Printed 1,050.00 - 824.10 = 225.90.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible",
@@ -666,11 +686,19 @@
      ]
     },
     {
-     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible",
      "lines": [
       [
        "insurer_eob",
        9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
+       12
       ],
       [
        "insurer_eob",

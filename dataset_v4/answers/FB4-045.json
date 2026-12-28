@@ -11,6 +11,10 @@
  "accepted_balances_usd": [
   17.56
  ],
+ "accepted_balances_no_tools_usd": [
+  17.56,
+  28.52
+ ],
  "findings": [
   {
    "rule": "V12",
@@ -27,6 +31,7 @@
     "can_dispute"
    ],
    "math": "The hospital setting pays the lower facility amount of the fee schedule. The patient's 20% of the difference is 10.96.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "visit_record.place_of_care",

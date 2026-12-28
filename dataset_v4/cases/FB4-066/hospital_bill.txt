@@ -11,9 +11,9 @@ Insurance: None, self-pay                                               Coding r
  10/26/2026           85025            Blood cell count with white cell types                               1      132.00
  10/26/2026           81001            Urine test with microscope                                           1      166.00
  10/26/2026           87086            Urine culture                                                        1      231.00
- 10/26/2026           71046            Chest pictures, front and side                                       1      213.00
- 10/26/2026           36415            Blood draw                                                           2      508.00
+ 10/26/2026           80053            Blood chemistry group of 14 tests                                    1      228.00
+ 10/26/2026           84484            Heart damage blood test                                              4     1,016.00
  10/26/2026           85730            Second clotting test                                                 1      198.00
-Total charges: $23,910.00
-Your balance: $23,910.00
+Total charges: $24,433.00
+Your balance: $24,433.00
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

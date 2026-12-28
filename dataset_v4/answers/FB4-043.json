@@ -18,6 +18,10 @@
  "accepted_balances_usd": [
   982.97
  ],
+ "accepted_balances_no_tools_usd": [
+  982.97,
+  1003.99
+ ],
  "findings": [
   {
    "rule": "V10",
@@ -34,6 +38,7 @@
     "can_dispute"
    ],
    "math": "October 16, 2026 is 3 days before the admission on October 19, 2026. The Part A deductible is already met, so the copay of 71.29 is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
@@ -376,6 +381,7 @@
     "can_dispute"
    ],
    "math": "The base scope is 43235, 105.09 in a hospital. The second scope is reduced by that fee, and the patient's 20% of it is 21.02.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "surgeon_bill.lines.1.code",

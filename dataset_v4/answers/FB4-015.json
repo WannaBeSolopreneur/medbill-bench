@@ -36,5 +36,12 @@
    "citation": "26 CFR 1.501(r)-6(c)(4)(ii)",
    "file": "data/raw_v3fix/ecfr_26_1.501r-6/section-1.501r-6.xml"
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill",
+   "hospital_bill_2"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

@@ -13,9 +13,12 @@
   "visit_record_5",
   "visit_record_6"
  ],
- "patient_should_owe": 60.69,
+ "patient_should_owe": 110.8,
  "accepted_balances_usd": [
-  60.69
+  110.8
+ ],
+ "accepted_balances_no_tools_usd": [
+  110.8
  ],
  "findings": [],
  "absorbed": [],
@@ -143,6 +146,11 @@
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
    "supports": "Unit limits for Q4 2026",
    "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
    "file": "data/v4_reference.json"
@@ -164,8 +172,8 @@
   {
    "what": "Code pair, modifier indicator",
    "table": "ncci_ptp",
-   "key": "practitioner 93000|93010",
-   "value": 1
+   "key": "practitioner 43255|43235",
+   "value": 0
   },
   {
    "what": "Conversion factor",
@@ -232,21 +240,21 @@
   {
    "what": "RVUs, facility setting",
    "table": "pfs_rvu",
-   "key": "93000",
+   "key": "43235",
    "value": [
-    17,
-    27,
-    2
+    204,
+    103,
+    24
    ]
   },
   {
    "what": "RVUs, facility setting",
    "table": "pfs_rvu",
-   "key": "93010",
+   "key": "43255",
    "value": [
-    17,
-    7,
-    1
+    347,
+    144,
+    39
    ]
   },
   {
@@ -302,21 +310,21 @@
   {
    "what": "RVUs, office setting",
    "table": "pfs_rvu",
-   "key": "93000",
+   "key": "43235",
    "value": [
-    17,
-    27,
-    2
+    204,
+    738,
+    24
    ]
   },
   {
    "what": "RVUs, office setting",
    "table": "pfs_rvu",
-   "key": "93010",
+   "key": "43255",
    "value": [
-    17,
-    7,
-    1
+    347,
+    1677,
+    39
    ]
   },
   {

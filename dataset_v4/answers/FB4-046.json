@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   451.8
  ],
+ "accepted_balances_no_tools_usd": [
+  451.8
+ ],
  "findings": [
   {
    "rule": "V19",
@@ -32,6 +35,7 @@
     "can_dispute"
    ],
    "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 71.20. This problem shares dollars with another one. In the fixed order it removes 71.20. Counted another way it is 44.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.lines.7.code or hospital_bill.lines.7.charge",
@@ -220,13 +224,22 @@
     "can_dispute"
    ],
    "math": "The limit is 20% of the gross charges that are right. The bill is 254.20 above it. What the plan paid does not count toward the limit. This problem shares dollars with another one. In the fixed order it removes 254.20. Counted another way it is 281.40.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance or insurer_eob.your_share",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       22
+      ],
+      [
+       "hospital_bill",
        23
+      ],
+      [
+       "insurer_eob",
+       9
       ],
       [
        "insurer_eob",
@@ -471,5 +484,11 @@
    "key": "99283",
    "value": 278890
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

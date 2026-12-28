@@ -8,11 +8,11 @@ Care team role: Hospital                                                Bill typ
 Insurance: None, self-pay                                               Coding rules: Medicare (CMS)
  Date                 Code             Service                                                           Units    Charge
  11/16/2026           28296            Bunion repair                                                        1    6,852.00
- 11/16/2026           71046            Chest pictures, front and side                                       1     340.00
- 11/16/2026           84484            Heart damage blood test                                              1     275.00
- 11/16/2026           80053            Blood chemistry group of 14 tests                                    1     145.00
+ 11/16/2026           80053            Blood chemistry group of 14 tests                                    1      72.00
+ 11/16/2026           71046            Chest pictures, front and side                                       1     235.00
+ 11/16/2026           85610            Clotting time test                                                   1     145.00
  11/16/2026           85025            Blood cell count with white cell types                               1     241.00
- 11/16/2026           36415            Blood draw                                                           2     540.00
-Total charges: $8,393.00
-Your balance: $8,393.00
+ 11/16/2026           84484            Heart damage blood test                                              4    1,080.00
+Total charges: $8,625.00
+Your balance: $8,625.00
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

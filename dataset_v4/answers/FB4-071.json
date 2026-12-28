@@ -16,6 +16,9 @@
  "accepted_balances_usd": [
   160.2
  ],
+ "accepted_balances_no_tools_usd": [
+  160.2
+ ],
  "findings": [
   {
    "rule": "V16",
@@ -34,10 +37,15 @@
     "can_dispute"
    ],
    "math": "The plan's statement sets the share at 160.20. The bill is 102.90 above it. This problem shares dollars with another one. In the fixed order it removes 102.90. Counted another way it is 87.80.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or hospital_bill.your_share",
      "lines": [
+      [
+       "hospital_bill",
+       15
+      ],
       [
        "hospital_bill",
        16
@@ -45,8 +53,12 @@
      ]
     },
     {
-     "about": "insurer_eob_3.your_share",
+     "about": "insurer_eob_3.your_share or insurer_eob_3.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob_3",
+       9
+      ],
       [
        "insurer_eob_3",
        11
@@ -280,6 +292,7 @@
     "can_dispute"
    ],
    "math": "522.00 paid - 352.24 corrected share - 0.00 refunded = 169.76.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",
@@ -528,10 +541,11 @@
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
    "amount_alone_usd": 15.1,
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_3.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -547,11 +561,23 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_3.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       15
+      ],
+      [
+       "hospital_bill",
        16
+      ],
+      [
+       "insurer_eob_3",
+       9
+      ],
+      [
+       "insurer_eob_3",
+       11
       ]
      ]
     }
@@ -605,6 +631,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "A repeated service is listed again with modifier 76 or 77",

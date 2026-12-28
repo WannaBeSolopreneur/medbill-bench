@@ -15,6 +15,9 @@
  "accepted_balances_usd": [
   461.2
  ],
+ "accepted_balances_no_tools_usd": [
+  461.2
+ ],
  "findings": [
   {
    "rule": "V23",
@@ -31,6 +34,7 @@
     "can_dispute"
    ],
    "math": "The in-network share is 882.00. The bill is 2,513.00 above it.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.your_balance",
@@ -42,7 +46,7 @@
      ]
     },
     {
-     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible",
      "lines": [
       [
        "insurer_eob",
@@ -50,7 +54,19 @@
       ],
       [
        "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
        12
+      ],
+      [
+       "insurer_eob",
+       13
       ]
      ]
     }
@@ -289,6 +305,7 @@
     "can_dispute"
    ],
    "math": "The plan's statement sets the share at 850.00. The bill is 231.00 above it.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill_2.your_balance",
@@ -300,8 +317,16 @@
      ]
     },
     {
-     "about": "insurer_eob_2.your_share",
+     "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob_2.applied_to_deductible",
      "lines": [
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ],
       [
        "insurer_eob_2",
        13
@@ -543,6 +568,7 @@
     "can_dispute"
    ],
    "math": "Deductible left: 1,300.00 - 882.00 = 418.00. Right share: 461.20. Printed 850.00 - 461.20 = 388.80.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.deductible_met_before_this_claim or insurer_eob_2.applied_to_deductible",
@@ -558,11 +584,19 @@
      ]
     },
     {
-     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay",
+     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.your_in_network_share or insurer_eob.applied_to_deductible",
      "lines": [
       [
        "insurer_eob",
        9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
+       12
       ],
       [
        "insurer_eob",

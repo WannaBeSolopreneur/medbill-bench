@@ -8,15 +8,15 @@ Insurance: None, self-pay                                                Coding 
 Hospital ownership: Nonprofit, tax-exempt
  Date                 Code             Service                                                            Units   Charge
  10/01/2026           99284            Emergency visit, higher level                                         1    856.00
- 10/01/2026           80053            Blood chemistry group of 14 tests                                     1    109.00
+ 10/01/2026           71046            Chest pictures, front and side                                        1    368.00
  10/01/2026           73030            X-ray of the shoulder, full set                                       1    221.00
  10/01/2026           73030-76         X-ray of the shoulder, full set                                       1    221.00
- 10/01/2026           36415            Blood draw                                                            2    172.00
+ 10/01/2026           84484            Heart damage blood test                                               4    344.00
  10/01/2026           29515            Short leg splint put on                                               1    669.00
- 10/01/2026           85025            Blood cell count with white cell types                                1    182.00
+ 10/01/2026           83036            Three-month blood sugar test                                          1    182.00
  10/01/2026           12001-59         Small cut closed with stitches                                        1    696.00
- 10/01/2026           85730            Second clotting test                                                  1    128.00
-Total charges: $3,254.00
-Financial assistance adjustment: -$1,301.60
-Your balance: $1,952.40
+ 10/01/2026           85610            Clotting time test                                                    1    128.00
+Total charges: $3,685.00
+Financial assistance adjustment: -$1,474.00
+Your balance: $2,211.00
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

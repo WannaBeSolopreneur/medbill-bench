@@ -11,9 +11,12 @@
   "insurer_eob_2",
   "plan_summary"
  ],
- "patient_should_owe": 897.25,
+ "patient_should_owe": 763.0,
  "accepted_balances_usd": [
-  897.25
+  763.0
+ ],
+ "accepted_balances_no_tools_usd": [
+  763.0
  ],
  "findings": [
   {
@@ -23,14 +26,15 @@
     0
    ],
    "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
-   "amount_usd": 1599.75,
+   "amount_usd": 1197.0,
    "also_accepted_usd": [],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The notice came 64.25 hours before surgery, less than 72. The in-network share is 134.25, and the bill is 1,599.75 above it.",
+   "math": "The notice came 64.25 hours before surgery, less than 72. The in-network share is 134.25, and the bill is 1,197.00 above it.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "consent_form.notice_received_by_patient",
@@ -42,15 +46,19 @@
      ]
     },
     {
-     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        12
       ],
       [
        "surgeon_bill",
-       12
+       13
       ]
      ]
     }
@@ -247,24 +255,29 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   },
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
-   "what_is_wrong": "The patient had only $763.00 left before the plan's yearly limit, but is asked to pay more.",
-   "amount_usd": 429.75,
+   "what_is_wrong": "The patient had only $763.00 left before the plan's yearly limit, but is asked to pay more. The claims the plan processed from that statement on share it.",
+   "amount_usd": 564.0,
    "also_accepted_usd": [],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "8,250.00 - 7,487.00 = 763.00 left of the yearly limit. The rest, 429.75, is not owed.",
+   "math": "8,250.00 - 7,487.00 = 763.00 left of the yearly limit. The claims the plan processed from that statement on share it. The rest, 564.00, is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -280,11 +293,35 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       13
+      ],
+      [
+       "hospital_bill",
        14
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       12
+      ],
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ],
+      [
+       "surgeon_bill",
+       13
       ]
      ]
     }
@@ -481,13 +518,17 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   }
  ],
  "absorbed": [],
  "hard_negatives": [],
- "total_not_owed_usd": 2029.5,
+ "total_not_owed_usd": 1761.0,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -509,6 +550,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   }
  ],
  "rules_tested": [

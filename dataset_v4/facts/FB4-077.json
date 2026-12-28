@@ -163,11 +163,11 @@
    "name": "insurer_eob.date_processed",
    "kind": "date",
    "unit": "day_number",
-   "value": 739932,
-   "printed": "November 12, 2026",
+   "value": 739948,
+   "printed": "November 28, 2026",
    "document": "insurer_eob",
    "line": 5,
-   "iso": "2026-11-12"
+   "iso": "2026-11-28"
   },
   {
    "name": "insurer_eob.provider",

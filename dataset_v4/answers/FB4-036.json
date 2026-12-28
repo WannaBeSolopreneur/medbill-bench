@@ -15,6 +15,10 @@
   3061.81,
   3716.0
  ],
+ "accepted_balances_no_tools_usd": [
+  3061.81,
+  3716.0
+ ],
  "findings": [
   {
    "rule": "V14",
@@ -31,6 +35,7 @@
     "can_dispute"
    ],
    "math": "Without a separate site or session 12001 is part of 29515. The patient's part of that line is 489.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.2.code",
@@ -239,6 +244,7 @@
     "can_dispute"
    ],
    "math": "761.00 - 106.81 = 654.19 above the Medicare rate.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.4.charge",
@@ -434,6 +440,7 @@
     "none"
    ],
    "math": "First bills: October 19, 2026 and November 26, 2026. Reported February 17, 2027, day 121 and day 83. The newest bill sets the clock, and 83 is less than 120.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "credit_report_letter.date_reported or credit_report_letter.accounts.2.included or credit_report_letter.total_reported",
@@ -743,5 +750,12 @@
    "key": "DE Voluntary non-profit - Private",
    "value": true
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill",
+   "hospital_bill_2"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

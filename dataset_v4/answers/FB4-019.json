@@ -163,5 +163,11 @@
    "citation": "Federal Register document 2026-00755",
    "file": "data/raw_v3fix/fpl_fr_2026_00755/2026-00755.htm"
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

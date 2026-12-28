@@ -10,9 +10,12 @@
   "anesthesia_bill",
   "anesthesia_record"
  ],
- "patient_should_owe": 10577.6,
+ "patient_should_owe": 10809.6,
  "accepted_balances_usd": [
-  10577.6
+  10809.6
+ ],
+ "accepted_balances_no_tools_usd": [
+  10809.6
  ],
  "findings": [
   {
@@ -30,6 +33,7 @@
     "can_dispute"
    ],
    "math": "(3 base units + 8.3 time units) x 82.00 = 926.60. The patient's part of the difference is 221.40.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge",
@@ -266,6 +270,11 @@
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
    "supports": "Unit limits for Q4 2026",
    "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
    "file": "data/v4_reference.json"
@@ -323,8 +332,8 @@
   {
    "what": "Unit limit",
    "table": "ncci_mue",
-   "key": "outpatient_hospital 36415",
-   "value": 2
+   "key": "outpatient_hospital 84484",
+   "value": 4
   }
  ]
 }

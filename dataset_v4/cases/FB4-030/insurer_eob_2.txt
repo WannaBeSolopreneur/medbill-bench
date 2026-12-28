@@ -7,6 +7,6 @@ Provider: Ottermoor Regional Hospital                                   Patient 
 Network status: In network                                              Type of care: Outpatient care
  Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
  10/19/2026           Outpatient care, all lines                           11,589.00              7,143.00   5,714.40    1,428.60
-Counted toward the yearly limit before this claim: $4,272.00
+Counted toward the yearly limit before this claim: $4,072.00
 Your share: $1,428.60
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

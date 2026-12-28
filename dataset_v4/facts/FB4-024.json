@@ -197,13 +197,22 @@
    "line": 12
   },
   {
+   "name": "surgeon_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -591750,
+   "printed": "-$591.75",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
    "name": "surgeon_bill.your_balance",
    "kind": "money",
    "unit": "mills",
-   "value": 3231000,
-   "printed": "$3,231.00",
+   "value": 2639250,
+   "printed": "$2,639.25",
    "document": "surgeon_bill",
-   "line": 13
+   "line": 14
   },
   {
    "name": "operation_record.patient",
@@ -899,8 +908,8 @@
    "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
    "kind": "money",
    "unit": "mills",
-   "value": 5289000,
-   "printed": "$5,289.00",
+   "value": 5092000,
+   "printed": "$5,092.00",
    "document": "insurer_eob_2",
    "line": 10
   },

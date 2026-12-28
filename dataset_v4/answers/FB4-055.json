@@ -11,6 +11,9 @@
  "accepted_balances_usd": [
   25.94
  ],
+ "accepted_balances_no_tools_usd": [
+  25.94
+ ],
  "findings": [
   {
    "rule": "V14",
@@ -27,6 +30,7 @@
     "can_dispute"
    ],
    "math": "97597 is not payable next to 11042 here. The patient's part of that line is 19.96.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "doctor_bill.lines.2.code",

@@ -13,6 +13,10 @@
  "accepted_balances_usd": [
   77.47
  ],
+ "accepted_balances_no_tools_usd": [
+  77.47,
+  109.98
+ ],
  "findings": [
   {
    "rule": "V13",
@@ -29,6 +33,7 @@
     "can_dispute"
    ],
    "math": "The base scope is 45378, 162.55 in a hospital. The second scope is reduced by that fee, and the patient's 20% of it is 32.51.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "doctor_bill.lines.1.code",
@@ -234,6 +239,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

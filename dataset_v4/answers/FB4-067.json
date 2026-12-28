@@ -17,6 +17,9 @@
  "accepted_balances_usd": [
   914.54
  ],
+ "accepted_balances_no_tools_usd": [
+  914.54
+ ],
  "findings": [
   {
    "rule": "V11",
@@ -33,6 +36,7 @@
     "can_dispute"
    ],
    "math": "November 1, 2026 is day 23 after the surgery. The patient's part of the visit is 11.09.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgery_record.date_of_surgery",
@@ -295,6 +299,7 @@
     "can_dispute"
    ],
    "math": "240 - 120 = 120 extra units at 34.191 per unit, of which the patient pays 20%: 820.58.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used",
@@ -628,6 +633,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

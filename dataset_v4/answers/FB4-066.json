@@ -10,9 +10,12 @@
   "anesthesia_bill",
   "anesthesia_record"
  ],
- "patient_should_owe": 28337.0,
+ "patient_should_owe": 28860.0,
  "accepted_balances_usd": [
-  28337.0
+  28860.0
+ ],
+ "accepted_balances_no_tools_usd": [
+  28860.0
  ],
  "findings": [],
  "absorbed": [],
@@ -113,6 +116,11 @@
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
    "supports": "Unit limits for Q4 2026",
    "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
    "file": "data/v4_reference.json"
@@ -160,12 +168,6 @@
    "value": 7413380
   },
   {
-   "what": "National outpatient rate in mills",
-   "table": "opps_addendum_b",
-   "key": "71046",
-   "value": 88910
-  },
-  {
    "what": "RVUs, facility setting",
    "table": "pfs_rvu",
    "key": "29827",
@@ -178,8 +180,8 @@
   {
    "what": "Unit limit",
    "table": "ncci_mue",
-   "key": "outpatient_hospital 36415",
-   "value": 2
+   "key": "outpatient_hospital 84484",
+   "value": 4
   }
  ]
 }

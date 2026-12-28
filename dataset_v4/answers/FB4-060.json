@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   474.1
  ],
+ "accepted_balances_no_tools_usd": [
+  474.1
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [
@@ -40,6 +43,15 @@
    ]
   },
   {
+   "about": "A yearly limit that is close but not reached",
+   "lines": [
+    [
+     "insurer_eob",
+     12
+    ]
+   ]
+  },
+  {
    "about": "Out-of-network emergency care billed at the in-network share",
    "lines": [
     [
@@ -49,15 +61,6 @@
     [
      "insurer_eob",
      7
-    ]
-   ]
-  },
-  {
-   "about": "A yearly limit that is close but not reached",
-   "lines": [
-    [
-     "insurer_eob",
-     12
     ]
    ]
   }
@@ -74,6 +77,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",

@@ -40,6 +40,11 @@
    "from": "Bramgarth Mutual Health Plan"
   },
   {
+   "id": "insurer_eob_3",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Bramgarth Mutual Health Plan"
+  },
+  {
    "id": "plan_summary",
    "title": "Benefit summary for 2026",
    "from": "Bramgarth Mutual Health Plan"

@@ -15,6 +15,10 @@
   32916.6,
   33866.6
  ],
+ "accepted_balances_no_tools_usd": [
+  32916.6,
+  33866.6
+ ],
  "findings": [
   {
    "rule": "V15",
@@ -31,6 +35,7 @@
     "can_dispute"
    ],
    "math": "(5 base units + 9.6 time units) x 71.00 = 1,036.60. The patient's part of the difference is 269.80.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge",
@@ -251,6 +256,7 @@
     "can_dispute"
    ],
    "math": "The charges that remain after the other corrections, less the estimate: 950.00, which is at least 400.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "good_faith_estimate.estimate.1.expected_charge",
@@ -532,6 +538,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

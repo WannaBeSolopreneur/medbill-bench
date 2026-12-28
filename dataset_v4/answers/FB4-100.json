@@ -16,6 +16,11 @@
  "accepted_balances_usd": [
   73.3
  ],
+ "accepted_balances_no_tools_usd": [
+  73.3,
+  94.04,
+  294.6
+ ],
  "findings": [
   {
    "rule": "V11",
@@ -34,6 +39,7 @@
     "can_dispute"
    ],
    "math": "November 27, 2026 is day 88 after the surgery. The patient's part of the visit is 17.87. This problem shares dollars with another one. In the fixed order it removes 17.87. Counted another way it is 11.01.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgery_record.date_of_surgery",
@@ -247,6 +253,7 @@
     "can_dispute"
    ],
    "math": "The hospital setting pays the lower facility amount of the fee schedule. The patient's 20% of the difference is 200.56. This problem shares dollars with another one. In the fixed order it removes 200.56. Counted another way it is 207.42 or 221.30.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "visit_record.place_of_care or visit_record_2.place_of_care or visit_record_3.place_of_care or visit_record_4.place_of_care or visit_record_5.place_of_care",
@@ -501,6 +508,7 @@
     "can_dispute"
    ],
    "math": "The base scope is 43235, 103.71 in a hospital. The second scope is reduced by that fee, and the patient's 20% of it is 20.74.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "doctor_bill.lines.2.code",
@@ -783,6 +791,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

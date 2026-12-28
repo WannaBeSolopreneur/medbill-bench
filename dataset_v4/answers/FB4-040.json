@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   0.0
  ],
+ "accepted_balances_no_tools_usd": [
+  0.0
+ ],
  "findings": [
   {
    "rule": "V21",
@@ -23,13 +26,16 @@
    ],
    "what_is_wrong": "The same service, code 73562 on October 29, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
    "amount_usd": 64.75,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The second line of code 73562 comes off. It adds 64.75 to what the patient is asked to pay.",
+   "math": "The second line of code 73562 comes off. It adds 64.75 to what the patient is asked to pay. This problem shares dollars with another one. In the fixed order it removes 64.75. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.3.code",
@@ -219,15 +225,18 @@
     "hospital_bill",
     2
    ],
-   "what_is_wrong": "The bill has 3 units of code 36415 for one day. Medicare allows at most 2, and the record shows 2.",
-   "amount_usd": 50.25,
-   "also_accepted_usd": [],
+   "what_is_wrong": "The bill has 3 units of code 36415 for one visit. All blood draws of one visit count as one unit, however often blood was taken.",
+   "amount_usd": 100.5,
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "1 of 3 units come off. The patient's part of them is 50.25.",
+   "math": "2 of 3 units come off. The patient's part of them is 100.50. This problem shares dollars with another one. In the fixed order it removes 100.50. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.2.units",
@@ -235,15 +244,6 @@
       [
        "hospital_bill",
        11
-      ]
-     ]
-    },
-    {
-     "about": "visit_record.units_record.1.units_documented",
-     "lines": [
-      [
-       "visit_record",
-       10
       ]
      ]
     }
@@ -418,7 +418,7 @@
     0
    ],
    "what_is_wrong": "Household income falls in the 100% tier of the hospital's policy, but the patient got 75%.",
-   "amount_usd": 1140.75,
+   "amount_usd": 1090.5,
    "also_accepted_usd": [
     1255.75
    ],
@@ -427,7 +427,8 @@
     "refund_due",
     "can_dispute"
    ],
-   "math": "2026 guideline for 3 people 27,320.00. 250% of it is 68,300.00. Income 68,220.00 is not above it, so the discount is 100%. 1,140.75 is not owed. This problem shares dollars with another one. In the fixed order it removes 1,140.75. Counted another way it is 1,255.75.",
+   "math": "2026 guideline for 3 people 27,320.00. 250% of it is 68,300.00. Income 68,220.00 is not above it, so the discount is 100%. 1,090.50 is not owed. This problem shares dollars with another one. In the fixed order it removes 1,090.50. Counted another way it is 1,255.75.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "assistance_application.household_income_for_the_last_12_months",
@@ -703,6 +704,11 @@
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
    "supports": "Unit limits for Q4 2026",
    "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
    "file": "data/v4_reference.json"
@@ -775,5 +781,11 @@
    "key": "outpatient_hospital 36415",
    "value": 2
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

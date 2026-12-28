@@ -12,11 +12,14 @@
  "accepted_balances_usd": [
   69.0
  ],
+ "accepted_balances_no_tools_usd": [
+  69.0
+ ],
  "findings": [
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
    "what_is_wrong": "The patient had only $69.00 left before the plan's yearly limit, but is asked to pay more.",
@@ -28,6 +31,7 @@
     "can_dispute"
    ],
    "math": "4,750.00 - 4,681.00 = 69.00 left of the yearly limit. The rest, 58.00, is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -43,11 +47,23 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       20
+      ],
+      [
+       "hospital_bill",
        21
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       11
       ]
      ]
     }
@@ -209,6 +225,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "The column 2 code is denied unless an allowed modifier fits",

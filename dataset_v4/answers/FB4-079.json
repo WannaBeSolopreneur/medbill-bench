@@ -16,6 +16,9 @@
  "accepted_balances_usd": [
   6.36
  ],
+ "accepted_balances_no_tools_usd": [
+  6.36
+ ],
  "findings": [
   {
    "rule": "V10",
@@ -32,6 +35,7 @@
     "can_dispute"
    ],
    "math": "October 13, 2026 is 2 days before the admission on October 15, 2026. The Part A deductible is already met, so the copay of 111.65 is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
@@ -310,6 +314,7 @@
     "can_dispute"
    ],
    "math": "November 3, 2026 is day 19 after the surgery. The patient's part of the visit is 12.33.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgery_record.date_of_surgery",

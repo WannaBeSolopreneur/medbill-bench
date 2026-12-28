@@ -16,6 +16,9 @@
  "accepted_balances_usd": [
   663.0
  ],
+ "accepted_balances_no_tools_usd": [
+  663.0
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [

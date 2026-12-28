@@ -7,6 +7,6 @@ Provider: Glimmergate General Hospital                                  Patient 
 Network status: In network                                              Type of care: Outpatient care
  Date of service      Service                                                   Billed            Allowed    Plan paid   You pay
  11/13/2026           Outpatient care, all lines                           13,712.00              8,213.00   6,159.75    2,053.25
-Counted toward the yearly limit before this claim: $1,863.00
+Counted toward the yearly limit before this claim: $1,617.00
 Your share: $2,053.25
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

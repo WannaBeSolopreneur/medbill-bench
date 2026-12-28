@@ -13,6 +13,10 @@
  "accepted_balances_usd": [
   12.38
  ],
+ "accepted_balances_no_tools_usd": [
+  12.38,
+  22.42
+ ],
  "findings": [
   {
    "rule": "V11",
@@ -31,6 +35,7 @@
     "can_dispute"
    ],
    "math": "November 29, 2026 is day 65 after the surgery. The patient's part of the visit is 18.90. This problem shares dollars with another one. In the fixed order it removes 18.90. Counted another way it is 11.13.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgery_record.date_of_surgery",
@@ -171,6 +176,7 @@
     "can_dispute"
    ],
    "math": "The hospital setting pays the lower facility amount of the fee schedule. The patient's 20% of the difference is 10.04. This problem shares dollars with another one. In the fixed order it removes 10.04. Counted another way it is 17.81.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "visit_record.place_of_care or visit_record_2.place_of_care",

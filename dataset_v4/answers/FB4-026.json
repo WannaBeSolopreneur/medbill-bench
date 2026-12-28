@@ -12,6 +12,9 @@
  "accepted_balances_usd": [
   4361.0
  ],
+ "accepted_balances_no_tools_usd": [
+  4361.0
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [
@@ -34,7 +37,7 @@
    ]
   },
   {
-   "about": "An application to a for-profit hospital, which the federal charity care rules do not cover",
+   "about": "Household income just above the highest tier of the policy",
    "lines": [
     [
      "aid_application",
@@ -67,7 +70,12 @@
    "file": "data/v4_reference.json"
   },
   {
-   "supports": "An eligible patient is not charged more than the amounts generally billed",
+   "supports": "The hospital's own written policy, printed in the case, sets the discount, the charge limit and the 240 days, whatever its tax status",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "At a 501(c)(3) hospital the law says so too: an eligible patient is not charged more than the amounts generally billed",
    "citation": "26 CFR 1.501(r)-5(a)(1)",
    "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
   },

@@ -16,6 +16,9 @@
  "accepted_balances_usd": [
   1636.5
  ],
+ "accepted_balances_no_tools_usd": [
+  1636.5
+ ],
  "findings": [
   {
    "rule": "V14",
@@ -25,13 +28,16 @@
    ],
    "what_is_wrong": "Code 28285 was billed apart from code 28296 with modifier 59, but the record shows the same body site and the same session.",
    "amount_usd": 765.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "Without a separate site or session 28285 is part of 28296. The line of 765.00 comes off.",
+   "math": "Without a separate site or session 28285 is part of 28296. The line of 765.00 comes off. This problem shares dollars with another one. In the fixed order it removes 765.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgeon_bill.items.2.code",
@@ -268,6 +274,10 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   },
@@ -278,16 +288,17 @@
     0
    ],
    "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
-   "amount_usd": 2268.75,
+   "amount_usd": 1677.0,
    "also_accepted_usd": [
-    3033.75
+    2442.0
    ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The notice came 67.25 hours before surgery, less than 72. The in-network share is 197.25, and the bill is 2,268.75 above it. This problem shares dollars with another one. In the fixed order it removes 2,268.75. Counted another way it is 3,033.75.",
+   "math": "The notice came 67.25 hours before surgery, less than 72. The in-network share is 197.25, and the bill is 1,677.00 above it. This problem shares dollars with another one. In the fixed order it removes 1,677.00. Counted another way it is 2,442.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "consent_form.notice_received_by_patient",
@@ -299,15 +310,19 @@
      ]
     },
     {
-     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        12
       ],
       [
        "surgeon_bill",
-       13
+       14
       ]
      ]
     }
@@ -524,6 +539,10 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   }
@@ -540,7 +559,7 @@
    ]
   }
  ],
- "total_not_owed_usd": 3033.75,
+ "total_not_owed_usd": 2442.0,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -577,6 +596,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   }
  ],
  "rules_tested": [

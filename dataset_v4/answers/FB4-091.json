@@ -15,6 +15,9 @@
  "accepted_balances_usd": [
   1780.5
  ],
+ "accepted_balances_no_tools_usd": [
+  1780.5
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [
@@ -115,5 +118,11 @@
    "key": "99284",
    "value": 426300
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

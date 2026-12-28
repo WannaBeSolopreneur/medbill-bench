@@ -9,5 +9,6 @@ Insurance: Fernthwaite Shared Health Plan
  Date                 Code             Service                                                      Units     Charge
  11/16/2026           64721            Wrist nerve freed                                               1    1,734.00
 Total charges: $1,734.00
-Your balance: $1,734.00
+Plan payment: -$402.75
+Your balance: $1,331.25
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

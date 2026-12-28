@@ -448,8 +448,8 @@
    "name": "aid_application.household_income_for_the_last_12_months",
    "kind": "money",
    "unit": "mills",
-   "value": 110688000,
-   "printed": "$110,688.00",
+   "value": 175225000,
+   "printed": "$175,225.00",
    "document": "aid_application",
    "line": 9
   },

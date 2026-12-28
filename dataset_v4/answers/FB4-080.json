@@ -15,6 +15,10 @@
   10458.8,
   10908.8
  ],
+ "accepted_balances_no_tools_usd": [
+  10458.8,
+  10908.8
+ ],
  "findings": [
   {
    "rule": "V20",
@@ -24,13 +28,16 @@
    ],
    "what_is_wrong": "The bill has 5 units of code 84484 for one day. Medicare allows at most 4.",
    "amount_usd": 286.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "1 of 5 units come off. The patient's part of them is 286.00.",
+   "math": "1 of 5 units come off. The patient's part of them is 286.00. This problem shares dollars with another one. In the fixed order it removes 286.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.5.units",
@@ -240,6 +247,7 @@
     "can_dispute"
    ],
    "math": "The charges that remain after the other corrections, less the estimate: 450.00, which is at least 400.00. This problem shares dollars with another one. In the fixed order it removes 450.00. Counted another way it is 736.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "good_faith_estimate.estimate.1.expected_charge",
@@ -506,6 +514,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

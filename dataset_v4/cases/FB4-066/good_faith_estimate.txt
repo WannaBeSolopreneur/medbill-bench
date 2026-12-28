@@ -4,10 +4,10 @@ Good faith estimate for scheduled care
 Patient: Marguerite Dimitriou                                           Estimate date: October 8, 2026
 Scheduled date: October 26, 2026                                        Insurance: None, self-pay
  Care team role         Provider                                    Code         Expected service                  Expected charge
- Hospital               Copperham General Hospital                  29827        Operating room and recovery             23,528.00
+ Hospital               Copperham General Hospital                  29827        Operating room and recovery             24,051.00
  Surgeon                Rowangate Surgical Group                    29827        Shoulder scope, tendon repair            3,377.00
  Anesthesia             Kestrelwold Anesthesia Partners             01630        Anesthesia for shoulder surgery          1,050.00
-Total expected charges: $27,955.00
+Total expected charges: $28,478.00
 This estimate shows the costs that are reasonably expected for the care listed. Actual charges
 could differ. You have the right to start a dispute process if your bill is substantially higher
 than this estimate.

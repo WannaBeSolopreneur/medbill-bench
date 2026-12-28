@@ -12,11 +12,15 @@
   "anesthesia_record",
   "hospital_bill",
   "insurer_eob_2",
+  "insurer_eob_3",
   "plan_summary"
  ],
- "patient_should_owe": 940.65,
+ "patient_should_owe": 714.0,
  "accepted_balances_usd": [
-  940.65
+  714.0
+ ],
+ "accepted_balances_no_tools_usd": [
+  714.0
  ],
  "findings": [
   {
@@ -27,13 +31,16 @@
    ],
    "what_is_wrong": "Code 29805 was billed on the same day as code 29827, which already includes it, and no modifier says otherwise.",
    "amount_usd": 928.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "Medicare's coding rules pay 29827 and deny 29805. The line of 928.00 comes off.",
+   "math": "Medicare's coding rules pay 29827 and deny 29805. The line of 928.00 comes off. This problem shares dollars with another one. In the fixed order it removes 928.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgeon_bill.items.2.code or surgeon_bill.items.2.charge",
@@ -260,6 +267,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "operation_record",
      4
     ],
@@ -330,6 +365,10 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   },
@@ -341,13 +380,16 @@
    ],
    "what_is_wrong": "The anesthesia doctor directed 2 cases at the same time but billed the full price. Directed cases are paid at half.",
    "amount_usd": 65.25,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "(5 base units + 9.5 time units) x 90.00 x 50% = 652.50. The patient's part of the difference is 65.25.",
+   "math": "(5 base units + 9.5 time units) x 90.00 x 50% = 652.50. The patient's part of the difference is 65.25. This problem shares dollars with another one. In the fixed order it removes 65.25. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.share_of_full_price_billed or anesthesia_bill.lines.1.charge",
@@ -578,6 +620,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "operation_record",
      4
     ],
@@ -648,6 +718,10 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   },
@@ -658,16 +732,17 @@
     0
    ],
    "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
-   "amount_usd": 4323.6,
+   "amount_usd": 2871.0,
    "also_accepted_usd": [
-    5251.6
+    3799.0
    ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The notice came 44.00 hours before surgery, less than 72. The in-network share is 161.40, and the bill is 4,323.60 above it. This problem shares dollars with another one. In the fixed order it removes 4,323.60. Counted another way it is 5,251.60.",
+   "math": "The notice came 44.00 hours before surgery, less than 72. The in-network share is 161.40, and the bill is 2,871.00 above it. This problem shares dollars with another one. In the fixed order it removes 2,871.00. Counted another way it is 3,799.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "consent_form.notice_received_by_patient",
@@ -679,15 +754,19 @@
      ]
     },
     {
-     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        12
       ],
       [
        "surgeon_bill",
-       13
+       14
       ]
      ]
     }
@@ -898,6 +977,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "operation_record",
      4
     ],
@@ -968,6 +1075,10 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   },
@@ -979,17 +1090,24 @@
    ],
    "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
    "amount_usd": 625.4,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The plan's statement sets the share at 1,020.20. The bill is 625.40 above it.",
+   "math": "The plan's statement sets the share at 1,020.20. The bill is 625.40 above it. This problem shares dollars with another one. In the fixed order it removes 625.40. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or hospital_bill.your_share",
      "lines": [
+      [
+       "hospital_bill",
+       13
+      ],
       [
        "hospital_bill",
        14
@@ -997,8 +1115,12 @@
      ]
     },
     {
-     "about": "insurer_eob_2.your_share",
+     "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob_2",
+       9
+      ],
       [
        "insurer_eob_2",
        11
@@ -1212,6 +1334,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "operation_record",
      4
     ],
@@ -1282,26 +1432,31 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   },
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
-   "what_is_wrong": "The patient had only $714.00 left before the plan's yearly limit, but is asked to pay more.",
-   "amount_usd": 306.2,
+   "what_is_wrong": "The patient had only $714.00 left before the plan's yearly limit, but is asked to pay more. The claims the plan processed from that statement on share it.",
+   "amount_usd": 532.85,
    "also_accepted_usd": [
-    931.6
+    1223.5
    ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "4,500.00 - 3,786.00 = 714.00 left of the yearly limit. The rest, 306.20, is not owed. This problem shares dollars with another one. In the fixed order it removes 306.20. Counted another way it is 931.60.",
+   "math": "4,500.00 - 3,786.00 = 714.00 left of the yearly limit. The claims the plan processed from that statement on share it. The rest, 532.85, is not owed. This problem shares dollars with another one. In the fixed order it removes 532.85. Counted another way it is 1,223.50.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -1317,10 +1472,50 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay",
      "lines": [
       [
+       "anesthesia_bill",
+       15
+      ],
+      [
+       "anesthesia_bill",
+       16
+      ],
+      [
        "hospital_bill",
+       13
+      ],
+      [
+       "hospital_bill",
+       14
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       12
+      ],
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ],
+      [
+       "insurer_eob_3",
+       10
+      ],
+      [
+       "insurer_eob_3",
+       11
+      ],
+      [
+       "surgeon_bill",
        14
       ]
      ]
@@ -1532,6 +1727,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "operation_record",
      4
     ],
@@ -1602,13 +1825,17 @@
     [
      "surgeon_bill",
      13
+    ],
+    [
+     "surgeon_bill",
+     14
     ]
    ]
   }
  ],
  "absorbed": [],
  "hard_negatives": [],
- "total_not_owed_usd": 6248.45,
+ "total_not_owed_usd": 5022.5,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -1645,6 +1872,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "The column 2 code is denied unless an allowed modifier fits",

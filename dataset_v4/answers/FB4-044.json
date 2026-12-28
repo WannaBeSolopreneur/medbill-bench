@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   0.0
  ],
+ "accepted_balances_no_tools_usd": [
+  0.0
+ ],
  "findings": [
   {
    "rule": "V14",
@@ -23,13 +26,16 @@
    ],
    "what_is_wrong": "Code 12001 was billed apart from code 29515 with modifier 59, but the record shows the same body site and the same session.",
    "amount_usd": 153.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "Without a separate site or session 12001 is part of 29515. The patient's part of that line is 153.00.",
+   "math": "Without a separate site or session 12001 is part of 29515. The patient's part of that line is 153.00. This problem shares dollars with another one. In the fixed order it removes 153.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.2.code",
@@ -213,13 +219,16 @@
    ],
    "what_is_wrong": "The bill has 6 units of code 84484 for one day. Medicare allows at most 4.",
    "amount_usd": 73.5,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "2 of 6 units come off. The patient's part of them is 73.50.",
+   "math": "2 of 6 units come off. The patient's part of them is 73.50. This problem shares dollars with another one. In the fixed order it removes 73.50. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.3.units",
@@ -399,6 +408,7 @@
     "can_dispute"
    ],
    "math": "2026 guideline for 3 people 27,320.00. 250% of it is 68,300.00. Income 68,275.00 is not above it, so the discount is 100%. 748.75 is not owed. This problem shares dollars with another one. In the fixed order it removes 748.75. Counted another way it is 975.25.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "assistance_application.household_income_for_the_last_12_months",
@@ -629,6 +639,11 @@
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
    "supports": "Unit limits for Q4 2026",
    "citation": "NCCI MUE effective October 1, 2026, ncci_mue",
    "file": "data/v4_reference.json"
@@ -688,5 +703,11 @@
    "key": "outpatient_hospital 84484",
    "value": 4
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

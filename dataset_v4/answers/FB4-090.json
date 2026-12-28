@@ -18,6 +18,9 @@
  "accepted_balances_usd": [
   140.0
  ],
+ "accepted_balances_no_tools_usd": [
+  140.0
+ ],
  "findings": [
   {
    "rule": "V18",
@@ -34,6 +37,7 @@
     "can_dispute"
    ],
    "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 8.40 comes off.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.lines.4.code or hospital_bill.lines.4.charge",
@@ -340,6 +344,7 @@
     "can_dispute"
    ],
    "math": "650.00 paid - 526.52 corrected share - 0.00 refunded = 123.48.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",

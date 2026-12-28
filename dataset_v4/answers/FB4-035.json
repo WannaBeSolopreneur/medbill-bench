@@ -17,6 +17,9 @@
  "accepted_balances_usd": [
   549.0
  ],
+ "accepted_balances_no_tools_usd": [
+  549.0
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [
@@ -110,6 +113,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

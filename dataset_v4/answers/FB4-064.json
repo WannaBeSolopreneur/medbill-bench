@@ -10,9 +10,12 @@
   "assistance_letter",
   "assistance_policy"
  ],
- "patient_should_owe": 639.5,
+ "patient_should_owe": 747.25,
  "accepted_balances_usd": [
-  639.5
+  747.25
+ ],
+ "accepted_balances_no_tools_usd": [
+  747.25
  ],
  "findings": [
   {
@@ -32,6 +35,7 @@
     "can_dispute"
    ],
    "math": "Without a separate site or session 12001 is part of 29515. The patient's part of that line is 417.60. This problem shares dollars with another one. In the fixed order it removes 417.60. Counted another way it is 174.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.8.code",
@@ -214,16 +218,17 @@
     0
    ],
    "what_is_wrong": "Household income falls in the 75% tier of the hospital's policy, but the patient got 40%.",
-   "amount_usd": 895.3,
+   "amount_usd": 1046.15,
    "also_accepted_usd": [
-    1138.9
+    1289.75
    ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "2026 guideline for 3 people 27,320.00. 300% of it is 81,960.00. Income 75,910.00 is not above it, so the discount is 75%. 895.30 is not owed. This problem shares dollars with another one. In the fixed order it removes 895.30. Counted another way it is 1,138.90.",
+   "math": "2026 guideline for 3 people 27,320.00. 300% of it is 81,960.00. Income 75,910.00 is not above it, so the discount is 75%. 1,046.15 is not owed. This problem shares dollars with another one. In the fixed order it removes 1,046.15. Counted another way it is 1,289.75.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "assistance_application.household_income_for_the_last_12_months",
@@ -438,7 +443,7 @@
    ]
   }
  ],
- "total_not_owed_usd": 1312.9,
+ "total_not_owed_usd": 1463.75,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -469,6 +474,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
@@ -516,6 +526,12 @@
   {
    "what": "National outpatient rate in mills",
    "table": "opps_addendum_b",
+   "key": "71046",
+   "value": 88910
+  },
+  {
+   "what": "National outpatient rate in mills",
+   "table": "opps_addendum_b",
    "key": "73030",
    "value": 88910
   },
@@ -528,8 +544,14 @@
   {
    "what": "Unit limit",
    "table": "ncci_mue",
-   "key": "outpatient_hospital 36415",
-   "value": 2
+   "key": "outpatient_hospital 84484",
+   "value": 4
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

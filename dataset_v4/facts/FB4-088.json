@@ -197,13 +197,22 @@
    "line": 12
   },
   {
+   "name": "surgeon_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -1452600,
+   "printed": "-$1,452.60",
+   "document": "surgeon_bill",
+   "line": 13
+  },
+  {
    "name": "surgeon_bill.your_balance",
    "kind": "money",
    "unit": "mills",
-   "value": 5413000,
-   "printed": "$5,413.00",
+   "value": 3960400,
+   "printed": "$3,960.40",
    "document": "surgeon_bill",
-   "line": 13
+   "line": 14
   },
   {
    "name": "operation_record.patient",
@@ -1158,6 +1167,143 @@
    "value": 1020200,
    "printed": "$1,020.20",
    "document": "insurer_eob_2",
+   "line": 11
+  },
+  {
+   "name": "insurer_eob_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Tamsin Hoshino-Reed",
+   "printed": "Tamsin Hoshino-Reed",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-400513",
+   "printed": "MH-400513",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C5431982",
+   "printed": "C5431982",
+   "document": "insurer_eob_3",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_3.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739945,
+   "printed": "November 25, 2026",
+   "document": "insurer_eob_3",
+   "line": 5,
+   "iso": "2026-11-25"
+  },
+  {
+   "name": "insurer_eob_3.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "AJ-27429",
+   "printed": "AJ-27429",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Brindledale Anesthesia Partners",
+   "printed": "Brindledale Anesthesia Partners",
+   "document": "insurer_eob_3",
+   "line": 8
+  },
+  {
+   "name": "insurer_eob_3.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739918,
+   "printed": "10/29/2026",
+   "document": "insurer_eob_3",
+   "line": 10,
+   "iso": "2026-10-29"
+  },
+  {
+   "name": "insurer_eob_3.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia, all lines",
+   "printed": "Anesthesia, all lines",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1696500,
+   "printed": "1,696.50",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1305000,
+   "printed": "1,305.00",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1174500,
+   "printed": "1,174.50",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130500,
+   "printed": "130.50",
+   "document": "insurer_eob_3",
+   "line": 10
+  },
+  {
+   "name": "insurer_eob_3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 130500,
+   "printed": "$130.50",
+   "document": "insurer_eob_3",
    "line": 11
   },
   {

@@ -142,13 +142,22 @@
    "line": 11
   },
   {
+   "name": "surgeon_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -581400,
+   "printed": "-$581.40",
+   "document": "surgeon_bill",
+   "line": 12
+  },
+  {
    "name": "surgeon_bill.your_balance",
    "kind": "money",
    "unit": "mills",
-   "value": 1848000,
-   "printed": "$1,848.00",
+   "value": 1266600,
+   "printed": "$1,266.60",
    "document": "surgeon_bill",
-   "line": 12
+   "line": 13
   },
   {
    "name": "insurer_eob.patient",

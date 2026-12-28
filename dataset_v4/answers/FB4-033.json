@@ -12,6 +12,9 @@
  "accepted_balances_usd": [
   238.0
  ],
+ "accepted_balances_no_tools_usd": [
+  238.0
+ ],
  "findings": [
   {
    "rule": "V19",
@@ -21,13 +24,16 @@
    ],
    "what_is_wrong": "Code 85027 was billed next to code 85025 on the same day. The second already includes the first, and no modifier says otherwise.",
    "amount_usd": 70.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 70.00.",
+   "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 70.00. This problem shares dollars with another one. In the fixed order it removes 70.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.6.code or hospital_bill.items.6.charge",
@@ -188,6 +194,7 @@
     "can_dispute"
    ],
    "math": "The in-network share is 238.00. The bill is 1,086.00 above it. This problem shares dollars with another one. In the fixed order it removes 1,086.00. Counted another way it is 1,156.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.your_balance",
@@ -199,7 +206,7 @@
      ]
     },
     {
-     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status",
+     "about": "insurer_eob.your_in_network_share or insurer_eob.type_of_care or insurer_eob.network_status or insurer_eob.your_share or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible",
      "lines": [
       [
        "insurer_eob",
@@ -207,7 +214,19 @@
       ],
       [
        "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
        12
+      ],
+      [
+       "insurer_eob",
+       13
       ]
      ]
     }

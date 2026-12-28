@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   617.04
  ],
+ "accepted_balances_no_tools_usd": [
+  617.04
+ ],
  "findings": [
   {
    "rule": "V16",
@@ -23,17 +26,24 @@
    ],
    "what_is_wrong": "The hospital bills more than the share on the plan's own statement for this in-network care.",
    "amount_usd": 504.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The plan's statement sets the share at 857.00. The bill is 504.00 above it.",
+   "math": "The plan's statement sets the share at 857.00. The bill is 504.00 above it. This problem shares dollars with another one. In the fixed order it removes 504.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or hospital_bill.your_share",
      "lines": [
+      [
+       "hospital_bill",
+       19
+      ],
       [
        "hospital_bill",
        20
@@ -41,8 +51,12 @@
      ]
     },
     {
-     "about": "insurer_eob.your_share",
+     "about": "insurer_eob.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        11
@@ -210,13 +224,22 @@
     "can_dispute"
    ],
    "math": "The limit is 18% of the gross charges that are right. The bill is 239.96 above it. What the plan paid does not count toward the limit. This problem shares dollars with another one. In the fixed order it removes 239.96. Counted another way it is 743.96.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance or insurer_eob.your_share",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       19
+      ],
+      [
+       "hospital_bill",
        20
+      ],
+      [
+       "insurer_eob",
+       9
       ],
       [
        "insurer_eob",
@@ -382,10 +405,11 @@
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
    "amount_alone_usd": 474.0,
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -401,11 +425,23 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       19
+      ],
+      [
+       "hospital_bill",
        20
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       11
       ]
      ]
     }
@@ -455,6 +491,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "The column 2 code is denied unless an allowed modifier fits",
@@ -509,5 +555,11 @@
    "key": "99285",
    "value": 608430
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

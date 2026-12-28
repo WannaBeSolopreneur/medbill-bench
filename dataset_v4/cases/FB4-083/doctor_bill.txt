@@ -7,19 +7,19 @@ Bill type: Professional                                                 Insuranc
 Place of service code: 22                                               Medicare payment locality: 14112-99
 Billed by: Hollycombe Medical and Surgical Group
 Part B deductible for 2026: Met before this claim
- Date             Code            Service                                            Units        Charge   Allowed   Your share
- 11/26/2026       99214-24        Office visit, middle complexity                        1        271.00    81.48        16.30
- 11/30/2026       93000           Heart tracing with reading                             1         41.00    14.39         2.88
- 12/07/2026       93010           Reading of a heart tracing                             1         14.00     8.04         1.61
- 12/08/2026       17000           First early skin spot treated                          1        135.00    44.92         8.98
- 12/08/2026       17003           Each further skin spot treated, 2 to 14               13        221.00    21.32         4.26
- 12/13/2026       20610           Needle into a large joint                              1        133.00    37.33         7.47
- 12/13/2026       20610-76        Needle into a large joint                              1        133.00    37.33         7.47
- 12/14/2026       17110           Skin growths treated, up to 14                         1        314.00    58.58        11.72
-Total charges: $1,262.00
+ Date             Code            Service                                            Units          Charge   Allowed   Your share
+ 11/26/2026       99214-24        Office visit, middle complexity                        1          271.00    81.48        16.30
+ 11/30/2026       43255           Upper scope, bleeding stopped                          1        1,585.00   168.25        33.65
+ 12/07/2026       43235           Upper scope, look only                                 1          785.00   104.77        20.95
+ 12/08/2026       17000           First early skin spot treated                          1          135.00    44.92         8.98
+ 12/08/2026       17003           Each further skin spot treated, 2 to 14               13          221.00    21.32         4.26
+ 12/13/2026       20610           Needle into a large joint                              1          133.00    37.33         7.47
+ 12/13/2026       20610-76        Needle into a large joint                              1          133.00    37.33         7.47
+ 12/14/2026       17110           Skin growths treated, up to 14                         1          314.00    58.58        11.72
+Total charges: $3,577.00
 Your coinsurance rate: 20%
-Your share: $60.69
-Your balance: $60.69
+Your share: $110.80
+Your balance: $110.80
 This practice accepts Medicare prices. The allowed amounts are the Medicare fee
 schedule amounts for the locality shown.
 SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

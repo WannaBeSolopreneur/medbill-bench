@@ -11,11 +11,15 @@
   "anesthesia_record",
   "hospital_bill",
   "insurer_eob_2",
+  "insurer_eob_3",
   "plan_summary"
  ],
- "patient_should_owe": 880.56,
+ "patient_should_owe": 631.0,
  "accepted_balances_usd": [
-  880.56
+  631.0
+ ],
+ "accepted_balances_no_tools_usd": [
+  631.0
  ],
  "findings": [
   {
@@ -26,13 +30,16 @@
    ],
    "what_is_wrong": "The anesthesia bill has 9.3 time units. The record shows 93 minutes, which is 6.2 units.",
    "amount_usd": 19.53,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "(5 base units + 6.2 time units) x 63.00 = 705.60. The patient's part of the difference is 19.53.",
+   "math": "(5 base units + 6.2 time units) x 63.00 = 705.60. The patient's part of the difference is 19.53. This problem shares dollars with another one. In the fixed order it removes 19.53. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge",
@@ -267,6 +274,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "plan_summary",
      4
     ],
@@ -317,6 +352,10 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   },
@@ -327,14 +366,15 @@
     0
    ],
    "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
-   "amount_usd": 4188.0,
+   "amount_usd": 2577.0,
    "also_accepted_usd": [],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The notice came 61.75 hours before surgery, less than 72. The in-network share is 179.00, and the bill is 4,188.00 above it.",
+   "math": "The notice came 61.75 hours before surgery, less than 72. The in-network share is 179.00, and the bill is 2,577.00 above it.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "consent_form.notice_received_by_patient",
@@ -346,15 +386,19 @@
      ]
     },
     {
-     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        12
       ],
       [
        "surgeon_bill",
-       12
+       13
       ]
      ]
     }
@@ -565,6 +609,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "plan_summary",
      4
     ],
@@ -615,24 +687,31 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   },
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
-   "what_is_wrong": "The patient had only $631.00 left before the plan's yearly limit, but is asked to pay more.",
-   "amount_usd": 284.2,
-   "also_accepted_usd": [],
+   "what_is_wrong": "The patient had only $631.00 left before the plan's yearly limit, but is asked to pay more. The claims the plan processed from that statement on share it.",
+   "amount_usd": 533.76,
+   "also_accepted_usd": [
+    553.29
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "7,500.00 - 6,869.00 = 631.00 left of the yearly limit. The rest, 284.20, is not owed.",
+   "math": "7,500.00 - 6,869.00 = 631.00 left of the yearly limit. The claims the plan processed from that statement on share it. The rest, 533.76, is not owed. This problem shares dollars with another one. In the fixed order it removes 533.76. Counted another way it is 553.29.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -648,11 +727,51 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_2.your_share or surgeon_bill.your_balance or insurer_eob.your_in_network_share or anesthesia_bill.your_balance or insurer_eob_3.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or insurer_eob.claim.1.you_pay or anesthesia_bill.your_share or insurer_eob_3.claim.1.you_pay",
      "lines": [
+      [
+       "anesthesia_bill",
+       15
+      ],
+      [
+       "anesthesia_bill",
+       16
+      ],
+      [
+       "hospital_bill",
+       13
+      ],
       [
        "hospital_bill",
        14
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       12
+      ],
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ],
+      [
+       "insurer_eob_3",
+       10
+      ],
+      [
+       "insurer_eob_3",
+       11
+      ],
+      [
+       "surgeon_bill",
+       13
       ]
      ]
     }
@@ -863,6 +982,34 @@
      11
     ],
     [
+     "insurer_eob_3",
+     4
+    ],
+    [
+     "insurer_eob_3",
+     5
+    ],
+    [
+     "insurer_eob_3",
+     6
+    ],
+    [
+     "insurer_eob_3",
+     7
+    ],
+    [
+     "insurer_eob_3",
+     8
+    ],
+    [
+     "insurer_eob_3",
+     10
+    ],
+    [
+     "insurer_eob_3",
+     11
+    ],
+    [
      "plan_summary",
      4
     ],
@@ -913,6 +1060,10 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   }
@@ -929,7 +1080,7 @@
    ]
   }
  ],
- "total_not_owed_usd": 4491.73,
+ "total_not_owed_usd": 3130.29,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -966,6 +1117,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   }
  ],
  "rules_tested": [

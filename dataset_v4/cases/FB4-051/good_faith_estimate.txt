@@ -4,10 +4,10 @@ Good faith estimate for scheduled care
 Patient: Clementine Banerjee-Holt                                       Estimate date: October 31, 2026
 Scheduled date: November 16, 2026                                       Insurance: None, self-pay
  Care team role         Provider                                    Code         Expected service              Expected charge
- Hospital               Rushfold Memorial Hospital                  28296        Operating room and recovery          8,393.00
+ Hospital               Rushfold Memorial Hospital                  28296        Operating room and recovery          8,625.00
  Surgeon                Flintstead Surgical Group                   28296        Bunion repair                        1,258.00
  Anesthesia             Embergate Anesthesia Partners               01480        Anesthesia for foot surgery            926.00
-Total expected charges: $10,577.00
+Total expected charges: $10,809.00
 This estimate shows the costs that are reasonably expected for the care listed. Actual charges
 could differ. You have the right to start a dispute process if your bill is substantially higher
 than this estimate.

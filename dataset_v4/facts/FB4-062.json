@@ -163,11 +163,11 @@
    "name": "insurer_eob.date_processed",
    "kind": "date",
    "unit": "day_number",
-   "value": 739929,
-   "printed": "November 9, 2026",
+   "value": 739949,
+   "printed": "November 29, 2026",
    "document": "insurer_eob",
    "line": 5,
-   "iso": "2026-11-09"
+   "iso": "2026-11-29"
   },
   {
    "name": "insurer_eob.network_status",
@@ -1258,6 +1258,143 @@
    "printed": "$127.10",
    "document": "insurer_eob_2",
    "line": 11
+  },
+  {
+   "name": "reading_eob.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Seraphina Albescu",
+   "printed": "Seraphina Albescu",
+   "document": "reading_eob",
+   "line": 4
+  },
+  {
+   "name": "reading_eob.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MD-391663",
+   "printed": "MD-391663",
+   "document": "reading_eob",
+   "line": 4
+  },
+  {
+   "name": "reading_eob.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C9731436",
+   "printed": "C9731436",
+   "document": "reading_eob",
+   "line": 5
+  },
+  {
+   "name": "reading_eob.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739948,
+   "printed": "November 28, 2026",
+   "document": "reading_eob",
+   "line": 5,
+   "iso": "2026-11-28"
+  },
+  {
+   "name": "reading_eob.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Lindenbeck Radiology Group",
+   "printed": "Lindenbeck Radiology Group",
+   "document": "reading_eob",
+   "line": 6
+  },
+  {
+   "name": "reading_eob.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "JG-12584",
+   "printed": "JG-12584",
+   "document": "reading_eob",
+   "line": 6
+  },
+  {
+   "name": "reading_eob.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "reading_eob",
+   "line": 7
+  },
+  {
+   "name": "reading_eob.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reading of a test",
+   "printed": "Reading of a test",
+   "document": "reading_eob",
+   "line": 7
+  },
+  {
+   "name": "reading_eob.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739925,
+   "printed": "11/05/2026",
+   "document": "reading_eob",
+   "line": 9,
+   "iso": "2026-11-05"
+  },
+  {
+   "name": "reading_eob.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Reading of a test, all lines",
+   "printed": "Reading of a test, all lines",
+   "document": "reading_eob",
+   "line": 9
+  },
+  {
+   "name": "reading_eob.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 165000,
+   "printed": "165.00",
+   "document": "reading_eob",
+   "line": 9
+  },
+  {
+   "name": "reading_eob.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 93000,
+   "printed": "93.00",
+   "document": "reading_eob",
+   "line": 9
+  },
+  {
+   "name": "reading_eob.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 83700,
+   "printed": "83.70",
+   "document": "reading_eob",
+   "line": 9
+  },
+  {
+   "name": "reading_eob.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "9.30",
+   "document": "reading_eob",
+   "line": 9
+  },
+  {
+   "name": "reading_eob.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 9300,
+   "printed": "$9.30",
+   "document": "reading_eob",
+   "line": 10
   },
   {
    "name": "plan_summary.plan_year",

@@ -18,6 +18,9 @@
  "accepted_balances_usd": [
   228.88
  ],
+ "accepted_balances_no_tools_usd": [
+  228.88
+ ],
  "findings": [
   {
    "rule": "V10",
@@ -34,6 +37,7 @@
     "can_dispute"
    ],
    "math": "October 7, 2026 is 3 days before the admission on October 10, 2026. The Part A deductible is already met, so the copay of 71.29 is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
@@ -380,6 +384,7 @@
     "can_dispute"
    ],
    "math": "50 - 10 = 40 extra units at 72.094 per unit, of which the patient pays 20%: 576.75.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used",
@@ -760,6 +765,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {

@@ -19,6 +19,10 @@
  "accepted_balances_usd": [
   220.28
  ],
+ "accepted_balances_no_tools_usd": [
+  220.28,
+  240.84
+ ],
  "findings": [
   {
    "rule": "V10",
@@ -35,6 +39,7 @@
     "can_dispute"
    ],
    "math": "October 12, 2026 is 2 days before the admission on October 14, 2026. The Part A deductible is already met, so the copay of 17.79 is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.date_of_care or hospital_bill.items.1.date or medicare_notice.medicare.1.date",
@@ -405,6 +410,7 @@
     "can_dispute"
    ],
    "math": "97597 is not payable next to 11042 here. The patient's part of that line is 5.94.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "surgeon_bill.lines.4.code",
@@ -767,6 +773,7 @@
     "can_dispute"
    ],
    "math": "40 - 10 = 30 extra units at 75.492 per unit, of which the patient pays 20%: 452.95.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "drug_log.drugs.1.ndc_on_package or drug_log.drugs.1.packages_used",
@@ -1129,6 +1136,7 @@
     "can_dispute"
    ],
    "math": "The base scope is 43235, 102.80 in a hospital. The second scope is reduced by that fee, and the patient's 20% of it is 20.56.",
+   "needs_fee_schedule": true,
    "evidence_groups": [
     {
      "about": "surgeon_bill.lines.1.code",

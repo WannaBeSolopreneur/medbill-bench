@@ -197,13 +197,22 @@
    "line": 13
   },
   {
+   "name": "surgeon_bill.plan_payment",
+   "kind": "money",
+   "unit": "mills",
+   "value": -774400,
+   "printed": "-$774.40",
+   "document": "surgeon_bill",
+   "line": 14
+  },
+  {
    "name": "surgeon_bill.your_balance",
    "kind": "money",
    "unit": "mills",
-   "value": 2935000,
-   "printed": "$2,935.00",
+   "value": 2160600,
+   "printed": "$2,160.60",
    "document": "surgeon_bill",
-   "line": 14
+   "line": 15
   },
   {
    "name": "operation_record.patient",
@@ -1146,8 +1155,8 @@
    "name": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim",
    "kind": "money",
    "unit": "mills",
-   "value": 4272000,
-   "printed": "$4,272.00",
+   "value": 4072000,
+   "printed": "$4,072.00",
    "document": "insurer_eob_2",
    "line": 10
   },
@@ -1159,6 +1168,143 @@
    "printed": "$1,428.60",
    "document": "insurer_eob_2",
    "line": 11
+  },
+  {
+   "name": "insurer_eob_3.patient",
+   "kind": "text",
+   "unit": "text",
+   "value": "Emeric Nakashima",
+   "printed": "Emeric Nakashima",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.member_id",
+   "kind": "text",
+   "unit": "text",
+   "value": "MH-101142",
+   "printed": "MH-101142",
+   "document": "insurer_eob_3",
+   "line": 4
+  },
+  {
+   "name": "insurer_eob_3.claim_number",
+   "kind": "text",
+   "unit": "text",
+   "value": "C5500791",
+   "printed": "C5500791",
+   "document": "insurer_eob_3",
+   "line": 5
+  },
+  {
+   "name": "insurer_eob_3.date_processed",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739935,
+   "printed": "November 15, 2026",
+   "document": "insurer_eob_3",
+   "line": 5,
+   "iso": "2026-11-15"
+  },
+  {
+   "name": "insurer_eob_3.provider",
+   "kind": "text",
+   "unit": "text",
+   "value": "Driftwick Anesthesia Partners",
+   "printed": "Driftwick Anesthesia Partners",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.patient_account",
+   "kind": "text",
+   "unit": "text",
+   "value": "FN-80370",
+   "printed": "FN-80370",
+   "document": "insurer_eob_3",
+   "line": 6
+  },
+  {
+   "name": "insurer_eob_3.network_status",
+   "kind": "text",
+   "unit": "text",
+   "value": "In network",
+   "printed": "In network",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.type_of_care",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia",
+   "printed": "Anesthesia",
+   "document": "insurer_eob_3",
+   "line": 7
+  },
+  {
+   "name": "insurer_eob_3.claim.1.date_of_service",
+   "kind": "date",
+   "unit": "day_number",
+   "value": 739908,
+   "printed": "10/19/2026",
+   "document": "insurer_eob_3",
+   "line": 9,
+   "iso": "2026-10-19"
+  },
+  {
+   "name": "insurer_eob_3.claim.1.service",
+   "kind": "text",
+   "unit": "text",
+   "value": "Anesthesia, all lines",
+   "printed": "Anesthesia, all lines",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.billed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 1299480,
+   "printed": "1,299.48",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.allowed",
+   "kind": "money",
+   "unit": "mills",
+   "value": 999600,
+   "printed": "999.60",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.plan_paid",
+   "kind": "money",
+   "unit": "mills",
+   "value": 799680,
+   "printed": "799.68",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.claim.1.you_pay",
+   "kind": "money",
+   "unit": "mills",
+   "value": 199920,
+   "printed": "199.92",
+   "document": "insurer_eob_3",
+   "line": 9
+  },
+  {
+   "name": "insurer_eob_3.your_share",
+   "kind": "money",
+   "unit": "mills",
+   "value": 199920,
+   "printed": "$199.92",
+   "document": "insurer_eob_3",
+   "line": 10
   },
   {
    "name": "plan_summary.plan_year",

@@ -15,6 +15,9 @@
  "accepted_balances_usd": [
   642.8
  ],
+ "accepted_balances_no_tools_usd": [
+  642.8
+ ],
  "findings": [],
  "absorbed": [],
  "hard_negatives": [
@@ -78,6 +81,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   }
  ],
  "rules_tested": [

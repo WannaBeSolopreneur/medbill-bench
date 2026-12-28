@@ -1,0 +1,11 @@
+Emberholt Shared Health Plan
+PO Box 6841 Member help 555-0186
+Explanation of benefits - this is not a bill
+Patient: Seraphina Albescu                                              Member ID: MD-391663
+Claim number: C9731436                                                  Date processed: November 28, 2026
+Provider: Lindenbeck Radiology Group                                    Patient account: JG-12584
+Network status: In network                                              Type of care: Reading of a test
+ Date of service      Service                                                   Billed            Allowed   Plan paid   You pay
+ 11/05/2026           Reading of a test, all lines                             165.00               93.00      83.70       9.30
+Your share: $9.30
+SYNTHETIC SAMPLE FOR FAIRBILL BENCH V4 - FICTIONAL PATIENT, PROVIDER AND PLAN - NOT A REAL BILL

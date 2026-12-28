@@ -16,6 +16,9 @@
  "accepted_balances_usd": [
   336.75
  ],
+ "accepted_balances_no_tools_usd": [
+  336.75
+ ],
  "findings": [
   {
    "rule": "V05",
@@ -32,13 +35,18 @@
     "can_dispute"
    ],
    "math": "The right share is 0.00, so 271.00 is not owed.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance",
+     "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "imaging_bill",
        11
+      ],
+      [
+       "insurer_eob",
+       9
       ],
       [
        "insurer_eob",
@@ -312,10 +320,15 @@
     "can_dispute"
    ],
    "math": "The plan's statement sets the share at 336.75. The bill is 144.50 above it. This problem shares dollars with another one. In the fixed order it removes 144.50. Counted another way it is 88.25.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or hospital_bill.your_share",
      "lines": [
+      [
+       "hospital_bill",
+       18
+      ],
       [
        "hospital_bill",
        19
@@ -323,8 +336,12 @@
      ]
     },
     {
-     "about": "insurer_eob_2.your_share",
+     "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob_2",
+       9
+      ],
       [
        "insurer_eob_2",
        11
@@ -564,10 +581,11 @@
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
    "amount_alone_usd": 56.25,
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -583,11 +601,23 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_2.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       18
+      ],
+      [
+       "hospital_bill",
        19
+      ],
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
       ]
      ]
     }
@@ -666,6 +696,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   }
  ],
  "rules_tested": [

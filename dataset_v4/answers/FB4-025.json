@@ -14,6 +14,9 @@
  "accepted_balances_usd": [
   38.0
  ],
+ "accepted_balances_no_tools_usd": [
+  38.0
+ ],
  "findings": [
   {
    "rule": "V21",
@@ -23,13 +26,16 @@
    ],
    "what_is_wrong": "The same service, code 73562 on November 5, 2026, is on the bill twice. Nothing on the bill or in the records shows a second one.",
    "amount_usd": 267.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The second line of code 73562 comes off. It adds 267.00 to what the patient is asked to pay.",
+   "math": "The second line of code 73562 comes off. It adds 267.00 to what the patient is asked to pay. This problem shares dollars with another one. In the fixed order it removes 267.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.6.code",
@@ -225,13 +231,16 @@
    ],
    "what_is_wrong": "The hospital and Glimmerhurst Radiology Group both billed the reading of the same test, code 73562. The report shows that Glimmerhurst Radiology Group read it.",
    "amount_usd": 34.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 34.00 comes off.",
+   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 34.00 comes off. This problem shares dollars with another one. In the fixed order it removes 34.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.5.code or hospital_bill.items.5.charge",
@@ -436,6 +445,7 @@
     "can_dispute"
    ],
    "math": "Guideline for 2: 21,640.00. Income 57,648.00 is within 300% of it, so the discount is 100%, and no more than 38% of charges may be billed. 3,526.00 is not owed. This problem shares dollars with another one. In the fixed order it removes 3,526.00. Counted another way it is 3,827.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "aid_application.household_income_for_the_last_12_months or aid_application.people_in_household",
@@ -673,7 +683,12 @@
    "file": "data/v4_reference.json"
   },
   {
-   "supports": "An eligible patient is not charged more than the amounts generally billed",
+   "supports": "The hospital's own written policy, printed in the case, sets the discount, the charge limit and the 240 days, whatever its tax status",
+   "citation": "Paper trail in the case, no outside rate",
+   "file": null
+  },
+  {
+   "supports": "At a 501(c)(3) hospital the law says so too: an eligible patient is not charged more than the amounts generally billed",
    "citation": "26 CFR 1.501(r)-5(a)(1)",
    "file": "data/raw_v3fix/ecfr_26_1.501r-5/section-1.501r-5.xml"
   },
@@ -772,5 +787,11 @@
     1
    ]
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

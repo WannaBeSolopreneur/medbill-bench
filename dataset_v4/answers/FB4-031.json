@@ -10,6 +10,9 @@
  "accepted_balances_usd": [
   1459.0
  ],
+ "accepted_balances_no_tools_usd": [
+  1459.0
+ ],
  "findings": [
   {
    "rule": "V21",
@@ -26,6 +29,7 @@
     "can_dispute"
    ],
    "math": "The second line of code 73610 comes off. It adds 200.00 to what the patient is asked to pay.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.5.code",

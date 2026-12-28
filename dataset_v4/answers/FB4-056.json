@@ -17,6 +17,9 @@
  "accepted_balances_usd": [
   744.52
  ],
+ "accepted_balances_no_tools_usd": [
+  744.52
+ ],
  "findings": [
   {
    "rule": "V15",
@@ -33,6 +36,7 @@
     "can_dispute"
    ],
    "math": "(3 base units + 3.9 time units) x 88.00 = 607.20. The patient's part of the difference is 22.88.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.time_units_billed or anesthesia_bill.lines.1.charge",
@@ -309,6 +313,10 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   },
@@ -319,14 +327,15 @@
     0
    ],
    "what_is_wrong": "The notice reached the patient less than 72 hours before a surgery that was booked well ahead, so the consent is not valid and only the in-network share is owed.",
-   "amount_usd": 1783.4,
+   "amount_usd": 1202.0,
    "also_accepted_usd": [],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The notice came 50.75 hours before surgery, less than 72. The in-network share is 64.60, and the bill is 1,783.40 above it.",
+   "math": "The notice came 50.75 hours before surgery, less than 72. The in-network share is 64.60, and the bill is 1,202.00 above it.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "consent_form.notice_received_by_patient",
@@ -338,15 +347,19 @@
      ]
     },
     {
-     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share",
+     "about": "surgeon_bill.your_balance or insurer_eob.your_in_network_share or insurer_eob.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob",
+       9
+      ],
       [
        "insurer_eob",
        12
       ],
       [
        "surgeon_bill",
-       12
+       13
       ]
      ]
     }
@@ -599,13 +612,17 @@
     [
      "surgeon_bill",
      12
+    ],
+    [
+     "surgeon_bill",
+     13
     ]
    ]
   }
  ],
  "absorbed": [],
  "hard_negatives": [],
- "total_not_owed_usd": 1806.28,
+ "total_not_owed_usd": 1224.88,
  "total_disputable_usd": 0,
  "sources": [
   {

@@ -15,6 +15,9 @@
  "accepted_balances_usd": [
   365.1
  ],
+ "accepted_balances_no_tools_usd": [
+  365.1
+ ],
  "findings": [
   {
    "rule": "V19",
@@ -33,6 +36,7 @@
     "can_dispute"
    ],
    "math": "Medicare pays 85025 and denies 85027 on the same day. The patient's part of that line is 94.80. This problem shares dollars with another one. In the fixed order it removes 94.80. Counted another way it is 40.50.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.lines.6.code or hospital_bill.lines.6.charge",
@@ -215,12 +219,13 @@
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
    "what_is_wrong": "The patient had only $504.00 left before the plan's yearly limit, but is asked to pay more.",
    "amount_usd": 238.4,
    "also_accepted_usd": [
+    0.0,
     333.2
    ],
    "accepted_kinds": [
@@ -228,7 +233,8 @@
     "refund_due",
     "can_dispute"
    ],
-   "math": "4,500.00 - 3,996.00 = 504.00 left of the yearly limit. The rest, 238.40, is not owed. This problem shares dollars with another one. In the fixed order it removes 238.40. Counted another way it is 333.20.",
+   "math": "4,500.00 - 3,996.00 = 504.00 left of the yearly limit. The rest, 238.40, is not owed. This problem shares dollars with another one. In the fixed order it removes 238.40. Counted another way it is 0.00 or 333.20.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -244,11 +250,23 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       20
+      ],
+      [
+       "hospital_bill",
        21
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       11
       ]
      ]
     }
@@ -429,13 +447,22 @@
     "can_dispute"
    ],
    "math": "The limit is 15% of the gross charges that are right. The bill is 138.90 above it. What the plan paid does not count toward the limit. This problem shares dollars with another one. In the fixed order it removes 138.90. Counted another way it is 431.60.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance or insurer_eob.your_share",
+     "about": "hospital_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "hospital_bill",
+       20
+      ],
+      [
+       "hospital_bill",
        21
+      ],
+      [
+       "insurer_eob",
+       9
       ],
       [
        "insurer_eob",
@@ -644,6 +671,16 @@
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
   },
   {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
    "supports": "The column 2 code is denied unless an allowed modifier fits",
    "citation": "2026 NCCI Medicare Policy Manual, introduction, page Intro-3",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
@@ -666,6 +703,11 @@
   {
    "supports": "Indicator 1 counts each line, 2 and 3 count the day",
    "citation": "2026 NCCI Medicare Policy Manual, chapter I, page I-28",
+   "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
+  },
+  {
+   "supports": "All blood draws of one visit are one unit",
+   "citation": "2026 NCCI Medicare Policy Manual, chapter V, section G.6",
    "file": "data/raw/cms_reports/reports/2026-ncci-medicare-policy-manual-all-chapters.pdf"
   },
   {
@@ -711,5 +753,11 @@
    "key": "outpatient_hospital 96374",
    "value": 1
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }

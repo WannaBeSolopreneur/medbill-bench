@@ -40,6 +40,11 @@
    "from": "Emberholt Shared Health Plan"
   },
   {
+   "id": "reading_eob",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Emberholt Shared Health Plan"
+  },
+  {
    "id": "plan_summary",
    "title": "Benefit summary for 2026",
    "from": "Emberholt Shared Health Plan"

@@ -45,6 +45,11 @@
    "from": "Dapplemoor Shared Health Plan"
   },
   {
+   "id": "insurer_eob_3",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Dapplemoor Shared Health Plan"
+  },
+  {
    "id": "plan_summary",
    "title": "Benefit summary for 2026",
    "from": "Dapplemoor Shared Health Plan"

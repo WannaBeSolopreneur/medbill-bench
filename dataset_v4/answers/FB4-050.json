@@ -15,6 +15,10 @@
   14390.5,
   14930.5
  ],
+ "accepted_balances_no_tools_usd": [
+  14390.5,
+  14930.5
+ ],
  "findings": [
   {
    "rule": "V19",
@@ -24,13 +28,16 @@
    ],
    "what_is_wrong": "Code 76775 was billed next to code 76770 on the same day. The second already includes the first, and no modifier says otherwise.",
    "amount_usd": 351.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "Medicare pays 76770 and denies 76775 on the same day. The patient's part of that line is 351.00.",
+   "math": "Medicare pays 76770 and denies 76775 on the same day. The patient's part of that line is 351.00. This problem shares dollars with another one. In the fixed order it removes 351.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.3.code or hospital_bill.items.3.charge",
@@ -233,6 +240,7 @@
     "can_dispute"
    ],
    "math": "(7 base units + 3.5 time units) x 67.00 = 703.50. The patient's part of the difference is 93.80.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "anesthesia_bill.time_units_billed or anesthesia_bill.items.1.charge",
@@ -443,6 +451,7 @@
     "can_dispute"
    ],
    "math": "The charges that remain after the other corrections, less the estimate: 540.00, which is at least 400.00. This problem shares dollars with another one. In the fixed order it removes 540.00. Counted another way it is 891.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "good_faith_estimate.estimate.1.expected_charge",

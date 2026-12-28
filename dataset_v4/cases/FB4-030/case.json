@@ -45,6 +45,11 @@
    "from": "Glimmerdale Shared Health Plan"
   },
   {
+   "id": "insurer_eob_3",
+   "title": "Explanation of benefits - this is not a bill",
+   "from": "Glimmerdale Shared Health Plan"
+  },
+  {
    "id": "plan_summary",
    "title": "Benefit summary for 2026",
    "from": "Glimmerdale Shared Health Plan"

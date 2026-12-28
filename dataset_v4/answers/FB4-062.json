@@ -11,11 +11,15 @@
   "doctor_bill",
   "reading_report",
   "insurer_eob_2",
+  "reading_eob",
   "plan_summary"
  ],
- "patient_should_owe": 69.3,
+ "patient_should_owe": 60.0,
  "accepted_balances_usd": [
-  69.3
+  60.0
+ ],
+ "accepted_balances_no_tools_usd": [
+  60.0
  ],
  "findings": [
   {
@@ -26,13 +30,16 @@
    ],
    "what_is_wrong": "The hospital and Lindenbeck Radiology Group both billed the reading of the same test, code 70450. The report shows that Lindenbeck Radiology Group read it.",
    "amount_usd": 9.3,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 9.30 comes off.",
+   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 9.30 comes off. This problem shares dollars with another one. In the fixed order it removes 9.30. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.lines.3.code or hospital_bill.lines.3.charge",
@@ -299,6 +306,30 @@
      12
     ],
     [
+     "reading_eob",
+     4
+    ],
+    [
+     "reading_eob",
+     5
+    ],
+    [
+     "reading_eob",
+     6
+    ],
+    [
+     "reading_eob",
+     7
+    ],
+    [
+     "reading_eob",
+     9
+    ],
+    [
+     "reading_eob",
+     10
+    ],
+    [
      "reading_report",
      4
     ],
@@ -328,20 +359,27 @@
    ],
    "what_is_wrong": "This in-network screening is preventive care that a plan that is not grandfathered must cover with no deductible or other cost to the patient.",
    "amount_usd": 301.0,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "The right share is 0.00, so 301.00 is not owed.",
+   "math": "The right share is 0.00, so 301.00 is not owed. This problem shares dollars with another one. In the fixed order it removes 301.00. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance",
+     "about": "insurer_eob.applied_to_deductible or insurer_eob.your_share or imaging_bill.your_balance or insurer_eob.claim.1.you_pay",
      "lines": [
       [
        "imaging_bill",
        11
+      ],
+      [
+       "insurer_eob",
+       9
       ],
       [
        "insurer_eob",
@@ -617,6 +655,30 @@
      12
     ],
     [
+     "reading_eob",
+     4
+    ],
+    [
+     "reading_eob",
+     5
+    ],
+    [
+     "reading_eob",
+     6
+    ],
+    [
+     "reading_eob",
+     7
+    ],
+    [
+     "reading_eob",
+     9
+    ],
+    [
+     "reading_eob",
+     10
+    ],
+    [
      "reading_report",
      4
     ],
@@ -641,20 +703,21 @@
   {
    "rule": "V17",
    "at": [
-    "hospital_bill",
+    "",
     0
    ],
-   "what_is_wrong": "The patient had only $60.00 left before the plan's yearly limit, but is asked to pay more.",
-   "amount_usd": 57.8,
+   "what_is_wrong": "The patient had only $60.00 left before the plan's yearly limit, but is asked to pay more. The claims the plan processed from that statement on share it.",
+   "amount_usd": 67.1,
    "also_accepted_usd": [
-    67.1
+    377.4
    ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "7,000.00 - 6,940.00 = 60.00 left of the yearly limit. The rest, 57.80, is not owed. This problem shares dollars with another one. In the fixed order it removes 57.80. Counted another way it is 67.10.",
+   "math": "7,000.00 - 6,940.00 = 60.00 left of the yearly limit. The claims the plan processed from that statement on share it. The rest, 67.10, is not owed. This problem shares dollars with another one. In the fixed order it removes 67.10. Counted another way it is 377.40.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.counted_toward_the_yearly_limit_before_this_claim or plan_summary.in_network_yearly_limit_on_your_costs",
@@ -670,11 +733,55 @@
      ]
     },
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or insurer_eob_2.your_share or doctor_bill.your_balance or reading_eob.your_share or imaging_bill.your_balance or insurer_eob.your_share or hospital_bill.your_share or insurer_eob_2.claim.1.you_pay or doctor_bill.your_share or reading_eob.claim.1.you_pay or insurer_eob.claim.1.you_pay or insurer_eob.applied_to_deductible",
      "lines": [
+      [
+       "doctor_bill",
+       12
+      ],
+      [
+       "doctor_bill",
+       13
+      ],
+      [
+       "hospital_bill",
+       18
+      ],
       [
        "hospital_bill",
        19
+      ],
+      [
+       "imaging_bill",
+       11
+      ],
+      [
+       "insurer_eob",
+       9
+      ],
+      [
+       "insurer_eob",
+       10
+      ],
+      [
+       "insurer_eob",
+       11
+      ],
+      [
+       "insurer_eob_2",
+       9
+      ],
+      [
+       "insurer_eob_2",
+       11
+      ],
+      [
+       "reading_eob",
+       9
+      ],
+      [
+       "reading_eob",
+       10
       ]
      ]
     }
@@ -925,6 +1032,30 @@
      12
     ],
     [
+     "reading_eob",
+     4
+    ],
+    [
+     "reading_eob",
+     5
+    ],
+    [
+     "reading_eob",
+     6
+    ],
+    [
+     "reading_eob",
+     7
+    ],
+    [
+     "reading_eob",
+     9
+    ],
+    [
+     "reading_eob",
+     10
+    ],
+    [
      "reading_report",
      4
     ],
@@ -949,7 +1080,7 @@
  ],
  "absorbed": [],
  "hard_negatives": [],
- "total_not_owed_usd": 368.1,
+ "total_not_owed_usd": 377.4,
  "total_disputable_usd": 0,
  "sources": [
   {
@@ -976,6 +1107,16 @@
    "supports": "Emergency cost sharing counts toward the in-network limit",
    "citation": "45 CFR 149.110(b)(3)(v)",
    "file": "data/raw_v3fix/ecfr_45_149.110/section-149.110.xml"
+  },
+  {
+   "supports": "So does cost sharing for an out-of-network provider at an in-network facility",
+   "citation": "45 CFR 149.120(c)(5)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
+  },
+  {
+   "supports": "But not care that the patient validly consented to",
+   "citation": "45 CFR 149.120(b)",
+   "file": "data/raw_v3fix/ecfr_45_149.120/section-149.120.xml"
   },
   {
    "supports": "The reading may be billed by the person who gave it. The manual says so for hearing tests, the case report names the reader",

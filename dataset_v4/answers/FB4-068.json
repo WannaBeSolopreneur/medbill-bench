@@ -19,6 +19,9 @@
  "accepted_balances_usd": [
   391.5
  ],
+ "accepted_balances_no_tools_usd": [
+  391.5
+ ],
  "findings": [
   {
    "rule": "V18",
@@ -28,13 +31,16 @@
    ],
    "what_is_wrong": "The hospital and Cranestead Radiology Group both billed the reading of the same test, code 73562. The report shows that Cranestead Radiology Group read it.",
    "amount_usd": 36.6,
-   "also_accepted_usd": [],
+   "also_accepted_usd": [
+    0.0
+   ],
    "accepted_kinds": [
     "not_owed",
     "refund_due",
     "can_dispute"
    ],
-   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 36.60 comes off.",
+   "math": "One reading may be billed once, by the group that read the test. The hospital's reading line of 36.60 comes off. This problem shares dollars with another one. In the fixed order it removes 36.60. Counted another way it is 0.00.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.lines.5.code or hospital_bill.lines.5.charge",
@@ -375,10 +381,15 @@
     "can_dispute"
    ],
    "math": "The plan's statement sets the share at 354.90. The bill is 290.70 above it. This problem shares dollars with another one. In the fixed order it removes 290.70. Counted another way it is 327.30.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
-     "about": "hospital_bill.your_balance",
+     "about": "hospital_bill.your_balance or hospital_bill.your_share",
      "lines": [
+      [
+       "hospital_bill",
+       20
+      ],
       [
        "hospital_bill",
        21
@@ -386,8 +397,12 @@
      ]
     },
     {
-     "about": "insurer_eob_3.your_share",
+     "about": "insurer_eob_3.your_share or insurer_eob_3.claim.1.you_pay",
      "lines": [
+      [
+       "insurer_eob_3",
+       9
+      ],
       [
        "insurer_eob_3",
        10
@@ -713,6 +728,7 @@
     "can_dispute"
    ],
    "math": "780.00 paid - 367.76 corrected share - 0.00 refunded = 412.24.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "insurer_eob_2.your_share or insurer_eob_2.claim.1.you_pay",

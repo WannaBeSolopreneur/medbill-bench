@@ -13,6 +13,9 @@
  "accepted_balances_usd": [
   557.5
  ],
+ "accepted_balances_no_tools_usd": [
+  557.5
+ ],
  "findings": [
   {
    "rule": "V19",
@@ -31,6 +34,7 @@
     "can_dispute"
    ],
    "math": "Medicare pays 76770 and denies 76775 on the same day. The patient's part of that line is 235.80. This problem shares dollars with another one. In the fixed order it removes 235.80. Counted another way it is 98.25.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "hospital_bill.items.5.code or hospital_bill.items.5.charge",
@@ -191,6 +195,7 @@
     "can_dispute"
    ],
    "math": "2026 guideline for 3 people 27,320.00. 300% of it is 81,960.00. Income 73,510.00 is not above it, so the discount is 75%. 780.50 is not owed. This problem shares dollars with another one. In the fixed order it removes 780.50. Counted another way it is 918.05.",
+   "needs_fee_schedule": false,
    "evidence_groups": [
     {
      "about": "assistance_application.household_income_for_the_last_12_months",
@@ -410,5 +415,11 @@
    "key": "99284",
    "value": 426300
   }
- ]
+ ],
+ "neutral_notice": {
+  "bills": [
+   "hospital_bill"
+  ],
+  "why": "The bill of a 501(c)(3) hospital has no notice with a phone number and a website address for its assistance policy, 26 CFR 1.501(r)-4(b)(5)(i)(D)(2). Saying so is neither right nor wrong here."
+ }
 }
